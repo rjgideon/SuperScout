@@ -1,0 +1,137 @@
+@badge wilderness-survival | Wilderness Survival | What to do when a trip goes wrong: first aid, the survival priorities, staying calm, shelter, fire, signaling and safe water.
+@version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/wilderness-survival/
+@notice Checked December 23, 2026 against Scouting America's Wilderness Survival page, which lists the 2025 version (Scouting America Requirements 33216). The overnight in your own shelter (requirement 5e) is done with adult leaders and the buddy system, following your troop's safety rules.
+@intro The best survival skill is not needing it: a good plan, the right gear and someone at home who knows where you went. But if you get lost, hurt or stranded, knowing what matters first keeps a bad day from becoming a disaster. This badge teaches you to stay calm, stay put, stay warm and help searchers find you.
+
+@section 1 | Hazards and first aid | Treat problems, pack the essentials, plan the trip.
+
+@item 1a | Backcountry first aid
+@todo show or explain first aid for and prevention of dehydration, heatstroke, hypothermia, shock, blisters, eye injuries, ankle and knee sprains, bites of chiggers, ticks, mosquitoes and biting gnats, bee stings, spider bites, scorpion stings, wild mammal bites and venomous snakebites.
+|Problem|Signs|What to do|
+|Dehydration|Thirst, dark urine, headache|Drink small amounts often; rest in shade|
+|Heatstroke|Hot skin, confusion, may stop sweating|Emergency: call for help, cool the person fast with water and shade|
+|Hypothermia|The "umbles": stumbles, mumbles, fumbles, grumbles|Shelter, dry clothes, warm sleeping bag, warm sweet drinks if alert|
+|Shock|Pale, cool, clammy skin; fast pulse|Lay them down, keep warm, call for help|
+|Blisters|Hot spot, then a fluid bubble|Stop early, cover with moleskin or tape|
+|Eye injury|Pain, tearing|Flush with clean water; don't rub; cover both eyes if something is stuck|
+|Sprain|Pain, swelling|Rest, cold, compression wrap, raise it; splint if needed|
+|Chiggers, ticks, mosquitoes, gnats|Itchy bumps; attached tick|Repellent and long sleeves; check for ticks; remove ticks with tweezers|
+|Bee sting|Pain, swelling|Scrape out the stinger, cool it; watch for allergic reaction and use epinephrine if prescribed|
+|Spider bite or scorpion sting|Pain, cramps, spreading redness|Wash, cool compress, keep still, get medical help for black widow, brown recluse or bark scorpion|
+|Wild mammal bite|Wound from any wild animal|Scrub with soap and water 15 minutes, cover, see a doctor about rabies|
+|Venomous snakebite|Fang marks, swelling, pain|Stay calm and still, remove rings, keep the limb at heart level, get to a hospital. No cutting, sucking, ice or tourniquet|
+
+@item 1b | Scout Basic Essentials
+@todo explain how the Scout Basic Essentials address the hazards of survival situations and are basic to a survival kit.
+|Essential|Why it matters when you're lost|
+|Pocketknife|Cuts cord, makes shavings for tinder, builds shelter|
+|First aid kit|Treats injuries before they get worse|
+|Extra clothing|Warmth: the first defense against hypothermia|
+|Rain gear|Keeps you dry, which keeps you warm|
+|Water bottle|Holds and treats water|
+|Flashlight|Lets you move or signal at night|
+|Trail food|Energy and morale|
+|Matches and fire starters|Warmth, signal, boiling water|
+|Sun protection|Prevents sunburn and heat illness|
+|Map and compass|Keeps you from getting lost in the first place|
+
+@item 1c | Trip plan
+@todo explain how a trip plan could help prevent a wilderness survival situation.
+A trip plan tells someone at home **where** you're going, your **route**, **who** is with you, **when** you'll be back, and **what to do** if you're late. If you don't return, searchers know exactly where to start, which can turn days of searching into hours. Then stick to the plan.
+
+@section 2 | Survival priorities | What to do first.
+
+@item 2 | Seven priorities
+@todo explain the importance of each of the seven priorities of survival in a wilderness location.
+!html <figure class="fig"><img src="assets/fig/survival-priorities.svg" alt="The seven survival priorities in order: STOP, first aid, shelter, fire, signal, water, food" loading="lazy"><figcaption>The order changes with the weather: in the desert, water and shade move up.</figcaption></figure>
+
+@section 3 | Avoiding panic | Your mind is your best survival tool.
+
+@item 3 | Stay calm
+@todo describe ways to avoid panic and keep morale high when lost, and explain why it matters.
+Panic makes people run, get more lost, get hurt and forget everything they know.
+- **STOP:** sit down, drink some water, eat a snack.
+- **Breathe slowly:** in for four counts, hold four, out for four, hold four.
+- **Get busy:** working on shelter, fire and signals gives you control.
+- **Stay together** with your buddy or group, and give everyone a job.
+- **Remember:** people are looking for you, especially if you left a trip plan.
+- Keep a positive attitude, sing, or talk about home. Morale keeps people alive.
+
+@section 4 | Kits | Build your own.
+
+@item 4 | First aid kit and survival kit
+@todo put together a personal first aid kit and a personal survival kit, and show how the items are used.
+- **First aid kit:** adhesive bandages, gauze pads, tape, moleskin, antiseptic wipes, gloves, small scissors, tweezers, an elastic wrap, any personal medicine, and a card with emergency numbers.
+- **Survival kit** (fits in a small pouch): whistle, signal mirror, ferro rod or waterproof matches, tinder, emergency blanket or large trash bag, cord, water treatment tablets, small flashlight, compass, energy bar, duct tape wrapped around a pencil, and a note card and pencil.
+Show your counselor how you'd use each item.
+
+@section 5 | Shelter | Weather, clothing, animals and building a shelter.
+
+@item 5a | Five exposure conditions
+@todo describe how you would survive cold and snowy, wet, hot and dry, windy, and at or on the water conditions.
+- **Cold and snowy:** insulate from the ground, stay dry, build a small shelter out of the wind, eat and drink to make heat.
+- **Wet:** put on rain gear early, find or build shelter, keep one set of clothes dry, make fire with dry wood from inside dead branches.
+- **Hot and dry:** rest in the shade during the day, move only in the cool hours, cover your skin, save sweat, not water.
+- **Windy:** get behind rocks, trees or a hill, put on a windproof shell, and watch for wind chill.
+- **On the water:** wear your life jacket, stay with the boat if it floats, and curl up to hold heat in cold water.
+
+@item 5b | Clothing for extremes
+@todo show you know the proper clothing for extremely hot and cold weather and wet conditions.
+!html <figure class="fig"><img src="assets/fig/clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Your clothes are your first shelter.</figcaption></figure>
+
+@item 5c | Bears and raccoons
+@todo explain how to protect yourself from bears and raccoons.
+Never keep food, trash or anything that smells (toothpaste, sunscreen) in your tent. Store them in a bear box, a bear canister or a proper bear hang, as the area requires, and cook and eat away from where you sleep. Raccoons open coolers and packs: lock food away at night and never feed wildlife. If you see a bear, stay calm, don't run, make yourself look big, talk firmly, and back away slowly. Follow the bear rules for the area you're in.
+
+@item 5d | Forest and snow shelters
+@todo describe how to build or find survival shelters in a forest or in snow.
+!html <figure class="fig"><img src="assets/fig/survival-shelters.svg" alt="Four survival shelters: a debris hut, a lean-to, a tarp tent and a tree-well shelter in snow" loading="lazy"><figcaption>Small, dry, out of the wind and insulated from the ground.</figcaption></figure>
+Pick a dry spot out of the wind but not at the bottom of a valley, where cold air sinks. Look around first for a natural shelter, like a fallen tree, a rock overhang or thick evergreens. Never dig into a snowbank that could collapse, and always keep an air hole in any snow shelter.
+
+@item 5e | Build and sleep in a natural shelter
+@todo improvise a natural shelter using low-impact methods and spend a night in it.
+Use dead and fallen material only, not live branches. Test it before dark: lie in it, check for drips and drafts, and add more insulation underneath. When you're done, take it apart and scatter the materials.
+
+@section 6 | Fire | Three fires, no matches.
+
+@item 6 | Three fires without matches
+@todo using three different methods other than matches, build and light three fires.
+!html <figure class="fig"><img src="assets/fig/fire-methods.svg" alt="A fire lay of tinder, kindling and fuel, and five ways to light a fire without matches" loading="lazy"><figcaption>Gather three times more tinder and kindling than you think you'll need.</figcaption></figure>
+
+@section 7 | Signaling | Help rescuers find you.
+
+@item 7a | Signals for searchers
+@todo explain and show how lost or stranded Scouts could signal ground, air or water search teams.
+- **Sound:** three blasts on a whistle, repeated. It carries farther than shouting and uses less energy.
+- **Sight:** bright clothing or a tarp spread in the open, a signal mirror, a flashlight flashed three times.
+- **Smoke:** add green leaves to a fire for white smoke on dark ground; three fires in a triangle mean distress.
+- **Phone:** if you have signal, call 911. Text if calls fail, and save battery.
+
+@item 7b | Signal mirror
+@todo demonstrate how to use a signal mirror.
+!html <figure class="fig"><img src="assets/fig/signal-mirror.svg" alt="Aiming a signal mirror: reflect sunlight through the V of your fingers onto an aircraft" loading="lazy"><figcaption>Many signal mirrors have a sighting hole that makes aiming easier.</figcaption></figure>
+
+@item 7c | Five ground-to-air signals
+@todo describe from memory five ground-to-air signals and tell what they mean.
+!html <figure class="fig"><img src="assets/fig/ground-air-signals.svg" alt="Five ground-to-air signals: V need help, X need medical help, N no, Y yes, and an arrow for going this way" loading="lazy"><figcaption>Big, simple shapes that pilots can read from the air.</figcaption></figure>
+
+@section 8 | Water | Make it safe.
+
+@item 8 | Three ways to treat water
+@todo demonstrate three ways to treat water found outdoors to prepare it for drinking.
+!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>Clear water can still carry germs that make you sick.</figcaption></figure>
+A UV light pen is a fourth method: stir it in clear water for the time on the device.
+
+@section 9 | Food | Why foraging is a bad bet.
+
+@item 9 | Wild food
+@todo explain why it usually isn't wise to eat wild plants or wildlife in a survival situation.
+Many plants and mushrooms are poisonous and look like safe ones, and a mistake can kill you. Catching animals burns more energy than you usually get back, and raw or undercooked meat can make you sick. Digesting food also uses water. You can live for weeks without food, so put your energy into shelter, signals and water, and eat only the trail food you brought.
+
+@section 10 | Careers and hobbies | Pick one.
+
+@item 10 | Career or hobby
+@todo do ONE: (a) research a career related to this badge, including training, costs, job outlook, pay, duties and advancement, and discuss it with your counselor; or (b) explore how these skills could become a hobby or volunteer work, including training, costs and organizations, and discuss your goals.
+Careers: park ranger, wilderness EMT, search and rescue, wildland firefighter, outdoor guide, survival instructor. Volunteer: many counties have search-and-rescue teams that train teens; Scouts can also join Order of the Arrow trail crews or high-adventure staffs.
