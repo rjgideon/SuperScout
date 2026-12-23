@@ -61,7 +61,7 @@ Use the workspace below to draw your schematic on this page. Add parts from the 
 - Don't move the joint while it cools. A good joint is smooth and shaped like a small volcano. Leaded solder dries shiny. Lead-free solder can look dull even when the joint is good, so go by the shape.
 @src SparkFun: how to solder | https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all
 @src DigiKey: leaded vs. lead-free solder | https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering
-!html <figure class="fig"><img src="assets/fig/solder-joints.svg" alt="A good shiny cone joint compared with too little solder, too much solder, a cold joint and a solder bridge" loading="lazy"><figcaption>What good and bad joints look like up close.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/solder-joints.svg" alt="A good, smooth volcano-shaped joint compared with too little solder, too much solder, a cold joint and a solder bridge" loading="lazy"><figcaption>What good and bad joints look like up close.</figcaption></figure>
 ## Desoldering
 !html <figure class="fig"><img src="assets/fig/desolder.svg" alt="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder" loading="lazy"><figcaption>Two tools for removing solder.</figcaption></figure>
 Use **desoldering braid** (copper wick that soaks up melted solder) or a **solder sucker** (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.
