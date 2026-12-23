@@ -319,10 +319,10 @@
     tools: ['rest', 'cold', 'wrapankle', 'raise', 'walkoff', 'rub', 'hotwater', 'tourniquet'], no: { hotwater: 'Heat brings more swelling in the first two days.' },
     art: function (d) { return W((d.raise ? '<g transform="rotate(-8 180 200)">' : '<g>') + A.foot(K[0]) + '<ellipse cx="128" cy="172" rx="34" ry="28" fill="#A85A9B" opacity="' + (d.wrapankle ? 0 : 0.35) + '"/>' + (d.wrapankle ? '<g stroke="#D9B48C" stroke-width="17" fill="none"><path d="M90 128h78M90 146h78M88 164l84 8M90 186l92 0M112 164l64 62M176 182l34 48"/></g><g stroke="#A97F54" stroke-width="2" fill="none"><path d="M90 137h78M89 155h80M100 176h80"/></g>' : '') + (d.cold && !d.wrapankle ? A.cold(128, 160, -4) : '') + '</g>' + (d.raise ? '<rect x="180" y="226" width="130" height="50" rx="12" fill="#B4531A" stroke="#7D3A12" stroke-width="3"/>' : '') + B([d.rest && 'Off the foot', d.wrapankle && 'Toes still pink'])); },
     steps: [
-      { need: 'rest', ask: 'Start with R.', say: '<strong>Rest.</strong> Stop, and get the weight off it.' },
-      { need: 'cold', ask: 'Next is I.', say: '<strong>Ice.</strong> A cold pack wrapped in a thin cloth, no more than 20 minutes at a time. A cold creek works too.' },
-      { need: 'wrapankle', ask: 'Then C.', say: '<strong>Compression.</strong> A snug figure-eight wrap. If toes go numb, cold or blue, it\u2019s too tight.' },
-      { need: 'raise', ask: 'And E.', say: '<strong>Elevation.</strong> Prop it above heart level when you can.' }],
+      { need: 'rest', ask: 'Think R.I.C.E. What does the R tell you to do?', say: '<strong>Rest.</strong> Stop, and get the weight off it.' },
+      { need: 'cold', ask: 'Next is I. What helps the swelling?', say: '<strong>Ice.</strong> A cold pack wrapped in a thin cloth, no more than 20 minutes at a time. A cold creek works too.' },
+      { need: 'wrapankle', ask: 'Then C. How do you support it?', say: '<strong>Compression.</strong> A snug figure-eight wrap. If toes go numb, cold or blue, it\u2019s too tight.' },
+      { need: 'raise', ask: 'Last is E. Where should the foot go?', say: '<strong>Elevation.</strong> Prop it above heart level when you can.' }],
     after: 'Can\u2019t put weight on it, looks crooked, or is numb? Treat it as a broken bone: splint it as you found it and get help.', src: a('Mayo Clinic: sprains', MC + 'first-aid-sprain/basics/art-20056622') + '; ' + rc('muscle, bone and joint injuries', 'muscle-bone-joint-injury') };
 
   function game(ids) { return ids.map(function (k) { return C[k]; }); }

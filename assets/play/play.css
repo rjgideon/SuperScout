@@ -121,3 +121,9 @@
 @media (prefers-reduced-motion:reduce){.play *,.pl-ghost{animation:none!important;transition:none!important}}
 @media (max-width:560px){.pl-body{padding:12px 14px 16px}.pl-head{padding:10px 14px}.pl-intro{margin:12px 14px 0}.pl-tool{width:calc(33.3% - 7px)}.pl-tile{font-size:16px;padding:8px 9px}}
 @media print{.play{display:none}}
+.pl-code{max-width:300px;margin-bottom:4px;padding:5px 6px 5px 12px;border-radius:8px;border-left:8px solid #17406B;background:#E6EEF7;color:#0E2A47;font-weight:600;list-style-position:outside;display:list-item}
+.pl-code .pl-chip{float:right;min-height:32px!important;margin:-1px 0 0 8px;background:#fff}
+.pl-code::after{content:"";display:block;clear:both}
+.pl-code.L,.pl-code.R{border-left-color:#5B3A8E;background:#EFE8F8}
+.pl-code.X,.pl-code.U,.pl-code.I{border-left-color:#B4531A;background:#FCEBDD}
+.pl-code.on{outline:3px solid #F2B632}
