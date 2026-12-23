@@ -1,4 +1,4 @@
-# Super Scout Merit Badge Guides
+# Super Scout Study Guides
 
 Static site: plain HTML, CSS and JavaScript. No build step, no accounts, no tracking.
 

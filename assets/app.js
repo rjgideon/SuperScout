@@ -1,4 +1,4 @@
-/* Super Scout Merit Badge Guides: filters, search and saved progress.
+/* Super Scout Study Guides: filters, search and saved progress.
    Progress is stored only in this browser (localStorage). Nothing is sent anywhere. */
 (function () {
   'use strict';
