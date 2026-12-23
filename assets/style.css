@@ -187,7 +187,10 @@ dl.glossary dt{font-weight:700;margin-top:12px}dl.glossary dd{margin:2px 0 12px}
 .code code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 /* figures */
 .fig{margin:16px 0 20px;padding:0}
-.fig img{display:block;width:100%;max-width:860px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.fig-box{max-width:860px;border:1px solid var(--line);border-radius:12px;background:#fff;overflow-x:auto;box-shadow:0 2px 8px rgba(20,40,30,.06)}
+.fig-box svg{display:block;width:100%;height:auto}
+@media (max-width:640px){.fig-box svg{width:700px}.fig-box.small svg{width:100%}.fig-box:not(.small)+figcaption::after{content:" Swipe the picture sideways to see all of it."}}
+@media print{.fig-box{overflow:visible}.fig-box svg{width:100%}}
 .fig figcaption{font-size:16px;color:var(--muted);margin-top:6px}
 .sym{display:inline-block;vertical-align:middle}
 .sym-table td:nth-child(2){min-width:80px;text-align:center}

@@ -124,7 +124,10 @@
   function toStars(score, max) { var p = max ? score / max : 1; return p >= 0.9 ? 3 : p >= 0.65 ? 2 : 1; }
 
   // ---------- mounting ----------
-  SS.add = function (id, game) { game.id = id; SS.games[id] = game; SS.order.push(id); };
+  SS.add = function (id, game) { game.id = id; SS.games[id] = game; SS.order.push(id); if (started) later(); };
+  // Game files load after this one, so mount again whenever a late game arrives (mounting twice is harmless)
+  var started = false, wait = null;
+  function later() { if (!wait) wait = setTimeout(function () { wait = null; SS.mountAll(); }, 0); }
 
   function mount(host) {
     var id = host.getAttribute('data-play'), g = SS.games[id];
@@ -169,8 +172,17 @@
     g.mount(body, api);
   }
   SS.mountAll = function (root) { [].forEach.call((root || document).querySelectorAll('[data-play]'), mount); };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { SS.mountAll(); });
-  else setTimeout(function () { SS.mountAll(); }, 0);
+  function start() { started = true; SS.mountAll(); }
+  if (document.readyState === 'complete') setTimeout(start, 0);
+  else {
+    document.addEventListener('DOMContentLoaded', start);
+    window.addEventListener('load', function () {
+      start();
+      // a link straight to an activity: the page grew while it loaded, so line it up again
+      var t = /^#play-/.test(location.hash) && document.getElementById(location.hash.slice(1));
+      if (t) t.scrollIntoView({ block: 'start' });
+    });
+  }
 
   function dots(n) {
     var el = h('div.pl-dots', { 'aria-hidden': 'true' });

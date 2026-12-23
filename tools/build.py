@@ -30,7 +30,7 @@ Body lines: '## h3', '- bullet', '1. step', '| a | b |' table rows (first row = 
   '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
 Inline: **bold**, [text](url)
 """
-import html, os, re, sys
+import hashlib, html, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
@@ -211,6 +211,35 @@ def parse(path):
         elif mode == 'after': r['after'].append(ln)
         elif ln.strip(): sys.exit('stray line in %s: %r' % (path, ln))
     return r
+
+
+
+# ---------- finishing touches on every page ----------
+def inline_figs(page):
+    """Put each figure's SVG in the page itself, so it uses the site's font and can be swiped on a phone."""
+    seen = {}
+
+    def one(m):
+        name, alt = m.group(1), m.group(2)
+        svg = open(os.path.join(ROOT, 'assets', 'fig', name + '.svg'), encoding='utf-8').read().strip()
+        svg = re.sub(r'<title>.*?</title>', '', svg, count=1, flags=re.S)
+        seen[name] = seen.get(name, 0) + 1
+        pre = 'f-%s%s-' % (name, seen[name] if seen[name] > 1 else '')
+        svg = re.sub(r'\bid="([^"]+)"', lambda i: 'id="%s%s"' % (pre, i.group(1)), svg)
+        svg = re.sub(r'url\(#([^)]+)\)', lambda i: 'url(#%s%s)' % (pre, i.group(1)), svg)
+        svg = re.sub(r'href="#([^"]+)"', lambda i: 'href="#%s%s"' % (pre, i.group(1)), svg)
+        svg = re.sub(r'aria-label="[^"]*"', 'aria-label="%s"' % alt, svg, count=1)
+        w = int(re.search(r'viewBox="0 0 (\d+)', svg).group(1))
+        return '<div class="fig-box%s">%s</div>' % (' small' if w < 560 else '', svg)
+    return re.sub(r'<img src="assets/fig/([\w-]+)\.svg" alt="([^"]*)"[^>]*>', one, page)
+
+
+def stamp(page):
+    """Add a short version to our own css and js links, so browsers never mix old files with a new page."""
+    def one(m):
+        data = open(os.path.join(ROOT, m.group(1)), 'rb').read()
+        return m.group(0)[:-1] + '?v=' + hashlib.md5(data).hexdigest()[:8] + '"'
+    return re.sub(r'(?:href|src)="(assets/[\w./-]+\.(?:css|js))"', one, page)
 
 
 # ---------- shared page parts ----------
@@ -406,7 +435,7 @@ def main():
     for lst in (ranks, badges):
         for i, r in enumerate(lst):
             page = guide(r, lst[i - 1] if i else None, lst[i + 1] if i + 1 < len(lst) else None, i + 1 if lst is ranks else None)
-            open(os.path.join(ROOT, r['file']), 'w', encoding='utf-8').write(page)
+            open(os.path.join(ROOT, r['file']), 'w', encoding='utf-8').write(stamp(inline_figs(page)))
             print('%-34s %3d items %3d activities %3d sources' % (r['file'], r['n'], len(r['used']), len({x[1] for s in r['sections'] for it in s['items'] for x in it['src']} | {x[1] for x in r['sources']})))
     allb = sorted([(r['title'], card(r)) for r in badges] + [(p[0], planned(p)) for p in PLANNED])
     total = len({g for r in ranks + badges for g in r['used']})
@@ -416,8 +445,8 @@ def main():
     for k, v in {'HEAD': head('Super Scout Study Guides', 'Independent, plain-language study guides for Scouts BSA ranks and merit badges, with hands-on activities for Scouts.', home=True),
                  'FOOT': foot(home=True), 'RANKS': '\n'.join(card(r, i + 1) for i, r in enumerate(ranks)), 'BADGES': '\n'.join(c for _, c in allb), 'CHIPS': chips, 'NACT': str(total), 'NGUIDES': str(len(badges))}.items():
         t = t.replace('{{%s}}' % k, v)
-    open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(t)
-    open(os.path.join(ROOT, 'activities.html'), 'w', encoding='utf-8').write(activities(ranks, badges))
+    open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(stamp(t))
+    open(os.path.join(ROOT, 'activities.html'), 'w', encoding='utf-8').write(stamp(activities(ranks, badges)))
     unused = set(GAMES) - {g for r in ranks + badges for g in r['used']}
     if unused: print('NOT PLACED:', ', '.join(sorted(unused)))
     print('total activities', total)
