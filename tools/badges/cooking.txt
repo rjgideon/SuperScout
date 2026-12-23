@@ -1,0 +1,157 @@
+@badge cooking | Cooking | Food safety, nutrition, meal planning and real cooking at home, at camp and on the trail.
+@version Follows the requirements on scouting.org (checked Dec 23, 2026)
+@eagle yes
+@official https://www.scouting.org/merit-badges/cooking/
+@notice Checked December 23, 2026 against Scouting America's Cooking page, which lists the 2025 version. Cooking is one of the 13 Eagle-required badges.
+@intro Cooking is one of the longest Eagle-required badges because you cook three separate sets of meals: at home, at a campout and on a trail hike or backpacking trip. Plan ahead, because those meals need the right trips on your troop calendar.
+@intro Two rules from the official page catch Scouts every year. First, meals you cook for requirements 4, 5 and 6 count only for Cooking, not for rank or other badges, and meals cooked for rank or other badges don't count here. Second, you can't repeat a menu across requirements 4, 5 and 6. If local rules ban fires, your counselor can adjust the fire requirement, and the camp and trail meals can be on different trips.
+
+@section 1 | Health and safety | Hazards, first aid, food storage, allergies and labels.
+
+@item 1a | Cooking hazards
+@todo explain the most likely hazards in cooking activities and how you'd anticipate, prevent, reduce and respond to them.
+## Common hazards
+| Hazard | Prevent it | If it happens |
+| Burns and scalds | Pot handles turned in, hot pads, stay with the stove | Cool with running water, see 1b |
+| Cuts | Sharp knife, cutting board that doesn't slide, cut away from you | Pressure on the wound, see 1b |
+| Grease fire | Never leave hot oil; keep a lid nearby | Turn off heat and smother with a lid. **Never use water.** |
+| Stove or fuel accidents | Use stoves outdoors only, let them cool before refueling | Move people away, shut off fuel if safe |
+| Carbon monoxide | Never use a stove or charcoal inside a tent or closed space | Get to fresh air, call 911 |
+| Food poisoning | Keep cold food cold, cook to safe temperatures, wash hands | Rest, fluids, seek care for severe symptoms |
+@q A pan of oil catches fire. Why not throw water on it?
+@a Water sinks under the oil, flashes into steam and throws burning oil everywhere. Smother it with a lid and turn off the heat.
+
+@item 1b | First aid for kitchen injuries
+@todo show first aid for and prevention of burns and scalds, cuts, choking and allergic reactions.
+## Quick reference
+- **Burns and scalds:** cool the area under cool running water for at least 10 minutes. Remove rings or tight items before swelling starts. Cover loosely with a clean dressing. No ice, butter or ointment on a fresh burn. Get medical help for large, deep or blistered burns, or burns on the face, hands or groin.
+- **Cuts:** apply direct pressure with a clean cloth, clean minor cuts with water, and bandage. Get help if bleeding won't stop or the cut is deep.
+- **Choking:** if the person can cough or talk, encourage coughing. If they can't, call for help and give abdominal thrusts (some courses teach back blows first). Use the method from your First Aid training.
+- **Allergic reaction:** watch for hives, swelling of lips or tongue, and trouble breathing. For a severe reaction (anaphylaxis), help the person use their prescribed epinephrine auto-injector and call 911.
+@q Someone grabs a hot skillet handle. What's your first step?
+@a Cool the burn under cool running water right away, for at least 10 minutes.
+
+@item 1c | Storing and preparing food safely
+@todo describe how to store, transport and prepare meat, fish, chicken, eggs, dairy and fresh vegetables, and how to prevent cross-contamination.
+## Key numbers
+- Keep the refrigerator or cooler at **40°F or below.** Bacteria grow fastest between 40°F and 140°F (the "danger zone").
+- Don't leave perishable food out more than **2 hours** (1 hour above 90°F).
+- Cook to safe internal temperatures, checked with a food thermometer: **poultry 165°F**, **ground meat 160°F**, **steaks, chops and fish 145°F**.
+## Cross-contamination
+Raw meat juices can carry germs onto foods that won't be cooked. Use separate cutting boards for raw meat and vegetables, store raw meat on the bottom of the cooler in sealed bags, wash hands and surfaces after handling raw meat, and never put cooked food back on a plate that held raw meat.
+@q Your cooler has raw chicken, cheese and lettuce. How should you pack it?
+@a Chicken sealed in a bag on the bottom, near the ice, so its juices can't drip onto the cheese or lettuce.
+
+@item 1d | Allergies, intolerances and food illness
+@todo discuss food allergies, food intolerance and food-related illnesses, and why anyone who prepares food needs to know about them.
+An **allergy** is the immune system reacting to a food, and even a trace can cause a severe reaction. An **intolerance** (like lactose intolerance) causes digestive discomfort but isn't an immune reaction. **Food-related illnesses** include food poisoning from bacteria like Salmonella and E. coli. A cook serves other people, so ask about allergies before planning a menu, and keep allergen-free food separate.
+@discuss How would you plan a patrol menu if one Scout has a peanut allergy?
+
+@item 1e | Reading food labels
+@todo discuss why reading food labels matters and how to identify common allergens such as peanuts, tree nuts, milk, eggs, wheat, soy and shellfish.
+U.S. labels must name major allergens, either in the ingredient list or in a "Contains:" line under it. Also look for "may contain" or "made in a facility with" warnings, which matter for severe allergies.
+
+@section 2 | Nutrition | MyPlate, label terms and your own eating plan.
+
+@item 2a | MyPlate food groups
+@todo using MyPlate or the current USDA model, give five examples for each food group (fruits, vegetables, grains, proteins, dairy), the recommended daily amounts and the serving size.
+## Example amounts for a 2,000-calorie day
+| Group | Daily amount | Examples |
+| Fruits | 2 cups | Apple, banana, berries, orange, raisins |
+| Vegetables | 2½ cups | Broccoli, carrots, spinach, peppers, sweet potato |
+| Grains | 6 ounce-equivalents | Whole-wheat bread, oatmeal, brown rice, tortilla, pasta |
+| Protein | 5½ ounce-equivalents | Chicken, fish, beans, eggs, peanut butter |
+| Dairy | 3 cups | Milk, yogurt, cheese, fortified soy milk |
+Your own amounts depend on age, size and activity. Get yours from the MyPlate Plan tool at myplate.gov. One slice of bread or ½ cup of cooked rice counts as one ounce-equivalent of grains.
+
+@item 2b | Limit oils and sugars
+@todo explain why you should limit oils and sugars.
+Oils and added sugars pack a lot of calories with few other nutrients. Too much added sugar is linked to tooth decay and weight gain, and too much saturated fat raises the risk of heart disease. Some oils (olive, canola) are healthier choices, but they're still calorie-dense.
+
+@item 2c | Five days of activity and calories
+@todo track your daily activity and calorie needs for five days, then discuss an appropriate one-day meal plan for yourself with your counselor, based on MyPlate.
+Write down each day's activity (school, sports, Scouting, screen time) and use the MyPlate Plan tool to see how calorie needs change with activity. Then build a one-day plan that fits.
+
+@item 2d | Your eating habits
+@todo discuss your current eating habits and how you could eat healthier, based on MyPlate.
+Easy upgrades: make half your plate fruits and vegetables, choose water over soda, pick whole grains, and keep healthy snacks handy.
+
+@item 2e | Label terms
+@todo discuss the label terms calorie, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrate, dietary fiber, sugar and protein, and explain how to work out the carbohydrates and other values for two servings.
+Every number on a Nutrition Facts label is for **one serving**. If you eat two servings, double every number. If a serving of cereal has 24 grams of total carbohydrate, two servings have 48 grams.
+@q A bag of chips lists 150 calories per serving and 3 servings per bag. You eat the whole bag. How many calories?
+@a 450 calories.
+
+@section 3 | Cooking basics | Methods, stoves vs. fires, timing and the senses.
+
+@item 3a | Ten cooking methods
+@todo for baking, boiling, broiling, pan frying, simmering, microwaving, air frying, grilling, foil cooking and Dutch oven cooking, describe the equipment, how temperature is controlled, and one food cooked that way.
+| Method | Equipment | Temperature control | Example |
+| Baking | Oven, baking pans | Oven dial | Muffins |
+| Boiling | Pot, stove | High heat; water stops at 212°F | Pasta |
+| Broiling | Oven broiler | Distance from the heat | Fish fillet |
+| Pan frying | Skillet, oil | Burner setting | Grilled cheese |
+| Simmering | Pot, stove | Low heat, small bubbles | Chili |
+| Microwaving | Microwave, safe dish | Power level and time | Steamed vegetables |
+| Air frying | Air fryer | Dial or digital setting | Chicken tenders |
+| Grilling | Grill, charcoal or gas | Burner setting or coal amount | Burgers |
+| Foil cooking | Heavy foil, coals | Coal placement, flipping | Foil-pack potatoes and sausage |
+| Dutch oven | Cast-iron Dutch oven, coals | Number of coals on lid and bottom | Cobbler |
+@q For Dutch oven baking, where do most of the coals go?
+@a On the lid. Baking uses roughly two-thirds of the coals on top and one-third underneath.
+
+@item 3b | Camp stove vs. fire
+@todo discuss the benefits of a camp stove on an outing compared with a charcoal or wood fire.
+Stoves light quickly, give steady and adjustable heat, work in rain, and leave no fire scar, which fits Leave No Trace. Fires are allowed only where rules permit and need wood or charcoal, but they're great for foil cooking and Dutch ovens.
+
+@item 3c | Timing a meal
+@todo describe how to manage your time so every part of a meal is ready when it should be.
+Work backward from serving time. Start with what takes longest (rice or a roast), then fit in quicker items. Write a simple timeline: "5:00 start rice, 5:15 start chicken, 5:25 heat vegetables, 5:30 serve."
+
+@item 3d | Taste, texture and smell
+@todo explain and give examples of how taste, texture and smell affect what we eat.
+Most of what we call flavor is smell, which is why food tastes bland when you have a cold. The five basic tastes are sweet, salty, sour, bitter and umami (savory). Texture matters too: soggy fries or crunchy, crisp ones.
+
+@section 4 | Cooking at home | Plan three days, then cook four items for an adult.
+
+@item 4a-c | Plan, shop and discuss home meals
+@todo plan three days of meals (three breakfasts, three lunches, three dinners) plus one dessert for yourself and at least one adult using MyPlate, with special needs and food safety in mind; list equipment; find recipes, make a shopping list and figure the cost of each meal; and discuss it all with your counselor.
+A spreadsheet works well: one row per meal, with the recipe, ingredients, amounts and cost. Check your pantry before you shop.
+
+@item 4d-f | Cook, time and evaluate home meals
+@todo using at least five of the ten cooking methods from requirement 3, cook and serve one breakfast, one lunch, one dinner and one dessert from your plan to yourself and at least one adult; time each meal to be ready on schedule and have an adult verify it to your counselor; and after each meal, get feedback on presentation and taste, evaluate it yourself and discuss what you learned.
+The meals can be on different days, and the adult doesn't have to be the same each time. Count your methods before you cook to be sure you'll reach five.
+
+@section 5 | Camp cooking | Plan and cook for your patrol outdoors.
+
+@item 5a-c | Plan, shop and discuss camp menu
+@todo plan two breakfasts, one lunch, one dinner, one snack and one dessert for your patrol or a group of up to eight youth (including you), with special needs and food safety in mind; list equipment; find or create recipes and scale them to the group; make a shopping list and budget with the per-person cost; and discuss it with your counselor.
+To scale a recipe, divide the number of people by the number the recipe serves and multiply each ingredient. A recipe for 4 scaled for 8 means doubling everything.
+@q The total food cost is $96 for 8 Scouts. What's the per-person cost?
+@a $12 per person.
+
+@item 5d-e | Cook outdoors for the group
+@todo outdoors, cook two of the four meals on a camp stove or backpacking stove, the third in a skillet or Dutch oven over campfire coals, and the fourth in a foil pack or on a skewer; also make one snack and one dessert, and serve everything to your patrol or a group of youth.
+
+@item 5f-h | Evaluate, clean up and Leave No Trace
+@todo after each meal, collect feedback and evaluate it yourself; lead the cleanup of equipment, utensils and the site, and properly store or dispose of leftovers, dishwater and trash; and discuss how you followed Leave No Trace and the Outdoor Code.
+A three-pot dishwashing setup works well: hot soapy wash water, hot rinse water, and a sanitizing rinse. Strain food bits out of dishwater and pack them out with the trash, then scatter the strained water away from camp and water sources as your camp's rules allow.
+
+@section 6 | Trail and backpacking meals | Light food, no refrigeration.
+
+@item 6a-c | Plan trail meals
+@todo plan one day of trail meals (breakfast, lunch, dinner and a snack) for three to five people, light and needing no refrigeration; list equipment; make a shopping list with amounts and cost; and discuss it with your counselor, including how you'll repackage food to cut bulk, weight and trash.
+Good trail foods: oatmeal packets, tortillas, peanut butter, foil-pouch tuna or chicken, instant rice or couscous, dried fruit, trail mix. Repackage into zip bags, label them, and leave cardboard boxes at home.
+
+@item 6d-e | Cook on the trail and evaluate
+@todo on a trail hike or backpacking trip, prepare and serve two meals and a snack from your plan, with at least one meal cooked over a fire or an approved trail stove with supervision; then collect feedback, evaluate and discuss.
+
+@item 6f | Share the load and protect food
+@todo explain how to divide food and cooking gear among the group, how to clean the cooking area, and how to store food to protect it from animals.
+Split the weight fairly, and keep each meal's ingredients together so one person's pack has a whole meal. In bear country, use bear canisters or hang food as the area requires, and cook and store food well away from where you sleep.
+
+@section 7 | Careers and hobbies | Pick one.
+
+@item 7 | Careers or hobbies in cooking
+@todo do ONE: (a) identify three cooking-related careers, research one in depth (training, education, certification, costs, job prospects, salary, advancement) and discuss whether it interests you; or (b) identify how cooking could support a hobby or healthy lifestyle, research training, costs and organizations, and share your short- and long-term goals.
+Careers: chef, baker, dietitian, food scientist, restaurant manager, caterer, food safety inspector, food writer. Hobbies: barbecue competitions, baking, Dutch oven cooking, canning and preserving.

@@ -10,7 +10,10 @@ Static site: plain HTML, CSS and JavaScript. No build step, no accounts, no trac
 - `assets/style.css` - shared styles
 - `assets/app.js` - filters, search, and the progress tracker (saved in the visitor's browser only)
 
-## Adding a new badge guide
+## Merit badge guides (counselor badges)
+Communication, Cooking and Sustainability (and later badges) are built from text files in `tools/badges/`. Edit the text file, then run `python3 tools/build_badges.py tools/badges .` from the repository folder. Markup notes are at the top of `tools/build_badges.py`.
+
+## Adding a new badge guide by hand
 1. Copy `american-business.html` to a new file, set `data-guide` on `<body>` to a new unique name.
 2. Replace the content; keep each tracked item as `<details class="part" id="part-KEY">` with a matching `<input type="checkbox" data-track="KEY">`.
 3. On `index.html`, change that badge card from "Planned" to a link to the new page.

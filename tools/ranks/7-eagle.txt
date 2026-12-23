@@ -44,9 +44,11 @@ The other seven badges can be any you choose. Study guides for Eagle-required ba
 
 @item 3f | Communication
 @todo earn the Communication merit badge.
+Study guide: [Communication](communication.html).
 
 @item 3g | Cooking
 @todo earn the Cooking merit badge.
+Study guide: [Cooking](cooking.html).
 
 @item 3h | Personal Fitness
 @todo earn the Personal Fitness merit badge.
@@ -57,6 +59,7 @@ It has a long tracking requirement, so start early.
 
 @item 3j | Environmental Science or Sustainability
 @todo earn the Environmental Science or the Sustainability merit badge.
+Study guide: [Sustainability](sustainability.html).
 
 @item 3k | Personal Management
 @todo earn the Personal Management merit badge.

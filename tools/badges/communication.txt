@@ -1,0 +1,143 @@
+@badge communication | Communication | How to listen, speak, write and present so people understand you, from a five-minute speech to running a court of honor.
+@version Follows the requirements on scouting.org (checked Dec 23, 2026)
+@eagle yes
+@official https://www.scouting.org/merit-badges/communication/
+@notice Checked December 23, 2026 against Scouting America's Communication page, which showed no 2026 change. Communication is one of the 13 Eagle-required badges.
+@intro Communication is a skill you use every day: texting a friend, asking a teacher for help, leading a patrol meeting. This badge has you practice every direction of it. You'll listen carefully, speak to a group, write for readers you can't see, teach someone, and run a program. Most requirements need real events (a speech at a meeting, a public meeting, a court of honor), so look at your troop calendar early and plan around it.
+
+@section 1 | Look at how you communicate | Pick one way to study your own communication habits.
+
+@item 1 | Study your own communication
+@todo do ONE of these: (a) keep a one-day log of how and how long you communicate, (b) keep a three-day listening journal with four kinds of listening, (c) have a small group share personal stories and watch how each person communicates, or (d) list as many ways to communicate as you can and say when each would be a poor choice. Discuss what you found with your counselor.
+## Choosing an option
+- **Option (a), the one-day log**, is the quickest. Carry a note card or use your phone's notes. Every time you communicate, write the time, who, how (talking, text, video call, email, a note, body language) and roughly how long.
+- **Option (b), the listening journal**, takes three days. You need at least one example of each kind of listening below.
+- **Option (c), the story circle**, works well at a patrol meeting.
+- **Option (d), the list**, is good if you like brainstorming. Aim for 20 or more methods.
+## Four kinds of listening (for option b)
+| Kind | Why you listen | Example |
+| To get information | You need facts or directions | A teacher explains the homework |
+| To be persuaded | Someone wants you to agree or buy | An ad, a campaign speech, a friend pitching a movie |
+| To enjoy | For fun or beauty | Music, a funny podcast, a campfire story |
+| To understand feelings | Someone needs to be heard | A friend tells you a bad day story |
+## What to look for
+Whatever you choose, look for patterns. Do you text more than you talk? Do you interrupt? Which method do people answer fastest? Then pick one or two ways to improve, like putting the phone away during dinner conversations.
+@discuss What surprised you about your own habits, and what one change will you try this week?
+@q Your grandmother lost her hearing aid, and you need to tell her the troop dinner moved to 6 p.m. Which methods would be poor choices, and why?
+@a A phone call would be a poor choice because she may not hear it clearly. A written note, a text or showing her the new time on paper would work better. That's the kind of thinking option (d) asks for.
+
+@section 2 | Present yourself or persuade | Pick one: show who you are, or sell an idea.
+
+@item 2 | Describe yourself or make a pitch
+@todo do ONE of these: (a) create an original way to describe yourself (a collage, story, drawings, photos, song or skit) and present it to your counselor, or (b) choose a product, service or idea you believe in, build a sales plan around its strengths, try to persuade your counselor, and talk about how persuasive you were.
+## Option (a): describing yourself
+Pick a format you're comfortable with. A collage might show your family, hobbies, a place you love and a goal. Plan a two- or three-minute talk that walks through it. Your counselor is listening for whether you chose details that really tell someone who you are.
+## Option (b): a persuasive pitch
+A simple pitch has four parts:
+- **Hook:** a question or fact that makes the listener care. "How many times have you lost your house key this year?"
+- **Problem:** what's wrong without your product or idea.
+- **Solution and benefits:** what your choice does, and why it's better than the alternatives. Benefits beat features: "never locked out again" sells better than "Bluetooth tracker."
+- **Ask:** tell the listener exactly what you want them to do.
+Expect questions and objections ("It costs too much"), and plan an answer for the two most likely ones.
+@discuss Which part of your presentation worked best, and what would you change if you did it again?
+@q What's the difference between a feature and a benefit?
+@a A feature is what a product has or does ("waterproof"). A benefit is what that means for the person ("your phone survives the canoe trip"). People are persuaded by benefits.
+
+@section 3 | Give a speech | A five-minute speech at a group meeting.
+
+@item 3 | Five-minute speech
+@todo write a five-minute speech and give it at a group meeting.
+## Planning
+A group meeting can be your troop or patrol meeting, a class or a club, as long as your counselor agrees. Five minutes is about 600 to 700 spoken words. Pick a topic you know or care about: a trip you took, how to do a skill, why something matters.
+## A simple structure
+- **Opening (30 seconds):** a story, question or surprising fact, then tell them what you'll cover.
+- **Body (about 4 minutes):** two or three main points, each with an example or story.
+- **Closing (30 seconds):** sum up and end with a memorable line or a call to action.
+## Delivery tips
+- Practice out loud at least three times, and time yourself.
+- Use note cards with key words, not a full script, so you look at the audience.
+- Slow down. Nervous speakers rush. Pause after important points.
+- Pick three friendly faces in different parts of the room and talk to them.
+@q You practiced and your speech runs 7 minutes. What should you cut first?
+@a Cut a whole point or example rather than speaking faster. A rushed talk is harder to follow than a shorter one.
+
+@section 4 | Introduce a speaker | Interview someone and introduce them as a guest speaker.
+
+@item 4 | Interview and introduction
+@todo interview someone you respect for their position, talent, career or life experience, learn as much as you can about them, then deliver an introduction of them as a guest speaker to your counselor. Include why an audience would want to hear them, and show how you'd call to invite them.
+## The interview
+Prepare 8 to 10 open questions (ones that can't be answered yes or no). "What was the hardest part of becoming a nurse?" gets better stories than "Do you like nursing?" Take notes, ask follow-ups, and thank them.
+## A good introduction (about one minute)
+- Their name and why they're here
+- Two or three facts that show they're worth hearing (experience, achievements)
+- One personal or surprising detail that makes them human
+- Why this audience will care about their topic
+- End by saying their name clearly and leading the applause
+## The invitation call
+Practice the call with your counselor playing the guest. Say who you are and what group you represent, the date, time and place, the topic and how long they'd speak, and why you chose them. Then give a way to reach you and thank them.
+@q Why save the speaker's name for the end of the introduction as well as the start?
+@a The audience hears it last right before the speaker stands, so they remember it, and it signals clearly that it's time to welcome them.
+
+@section 5 | Report on a public meeting | Listen to several sides and report them fairly.
+
+@item 5 | Public meeting report
+@todo with your counselor's approval, attend a public meeting where several points of view on one issue are presented (such as a city council or school board meeting, or a debate). Listen actively, take careful notes, and prepare an objective report of all points of view.
+## Active listening
+Active listening means focusing on what the speaker is saying, not on what you'll say next. Note each speaker's main point and the reasons they give. Many city councils and school boards post agendas online and stream meetings, but ask your counselor whether a recorded meeting is acceptable.
+## Writing an objective report
+- Name the issue and the decision being made.
+- Give each viewpoint in a fair, neutral way, with its main reasons.
+- Use neutral words: "argued" or "said," not "claimed" or "ranted."
+- Keep your own opinion out of the report. You can share it with your counselor afterward if asked.
+@q A speaker you disagree with made a good point. Does it belong in your report?
+@a Yes. An objective report includes every side's strongest points, whether or not you agree.
+
+@section 6 | Teach something | Plan, teach and check that the person learned.
+
+@item 6 | Teach a skill
+@todo with your counselor's approval, develop a plan to teach a skill or inform someone about something, prepare teaching aids, carry out the plan, and check with your counselor whether the person learned what you intended.
+## Use EDGE
+Scouts already know a good teaching method from rank advancement:
+- **Explain** how it's done.
+- **Demonstrate** while you explain.
+- **Guide** the learner while they try it.
+- **Enable** them to do it on their own.
+## Teaching aids
+Pictures, a poster, a short handout, real equipment or a slide show all help. Pick what fits the skill: a knot needs rope, not slides.
+## Checking learning
+Decide before you start how you'll know it worked. For a skill, the learner shows it on their own. For information, they explain it back or answer a few questions.
+@q How is this requirement different from the speech in requirement 3?
+@a The goal here isn't just to deliver a message but to make sure someone else can now do or explain something. You have to check the result.
+
+@section 7 | Write for readers | A letter to the editor, a blog or webpage, or a printed piece.
+
+@item 7 | Written communication
+@todo do ONE of these: (a) write to the editor of a magazine or local newspaper with your opinion or information on a topic, (b) create a webpage or blog on a special interest with at least three articles or entries, one photo or illustration and one link to a helpful outside page, or (c) use desktop publishing to produce a newsletter, brochure, flyer or other printed piece for a group, with at least one article and one photo or illustration.
+## Option (a): letter to the editor
+Keep it short (most papers want about 150 to 250 words), make one clear point, support it with a fact or example, and include your name and town. Check the publication's rules before you send it.
+## Option (b): webpage or blog
+You don't have to publish it online. **If you do, get permission from your parent or guardian and your counselor first,** and follow Scouting America's digital safety guidelines: no home address, school name or personal phone number.
+## Option (c): print piece
+Free tools like Google Docs, Canva or Microsoft Publisher work fine. Use a clear headline, short paragraphs, one or two fonts and plenty of white space.
+@q You want to put a photo of your patrol on your blog. What should you do first?
+@a Get permission from the people in the photo (and their parents for youth), and your own parent or guardian and counselor if you're publishing it.
+
+@section 8 | Plan and run a program | Court of honor, campfire or interfaith service, as master of ceremonies.
+
+@item 8 | Program and master of ceremonies
+@todo plan a troop or crew court of honor, campfire program or interfaith worship service: get the patrol leaders' council to approve it, write the script, prepare the program, and serve as master of ceremonies.
+## Steps
+- Talk with your Scoutmaster about when the next event is. Courts of honor are often only a few times a year, so plan early.
+- Draft an outline (opening, main parts, closing) and present it to the patrol leaders' council for approval.
+- Write a script: what you'll say between each part, who does what, and how long each part takes.
+- Prepare a printed or posted program so the audience can follow along.
+- Rehearse with everyone who has a role, then serve as master of ceremonies (MC).
+## Being a good MC
+An MC keeps things moving and makes everyone else look good. Introduce each part and person clearly, keep an eye on the clock, and have a backup plan (an extra song or skit) if something runs short.
+@discuss What would you do if a Scout scheduled for a skit didn't show up?
+
+@section 9 | Careers | Research communication careers.
+
+@item 9 | Careers in communication
+@todo research three career opportunities in communication, pick one and find out the education, training and experience it needs, and discuss with your counselor why it might interest you.
+Communication careers include journalist, public relations specialist, marketing manager, speech-language pathologist, teacher, technical writer, broadcaster, interpreter or translator, social media manager and lawyer. For the one you pick, look up typical education, starting pay and job outlook (the U.S. Bureau of Labor Statistics Occupational Outlook Handbook is a good free source).

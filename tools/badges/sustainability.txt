@@ -1,0 +1,119 @@
+@badge sustainability | Sustainability | How the choices you, your family and your community make about water, food, energy and "stuff" affect what's left for the people who come after you.
+@version Follows the requirements on scouting.org (checked Dec 23, 2026)
+@eagle yes
+@official https://www.scouting.org/merit-badges/sustainability/
+@notice Checked December 23, 2026 against Scouting America's Sustainability page. Sustainability is Eagle-required as an alternative to Environmental Science: you need one of the two.
+@intro Most of this badge is "pick one and discuss it with your counselor," so you get to choose topics that interest you. Several options take time: tracking food waste takes two weeks, and requirement 8 needs a campout. Start those first. Keep a notebook or a folder on your phone for notes, photos and lists, since you'll show them to your counselor.
+
+@section 1 | What sustainability means | Put it in your own words.
+
+@item 1 | Define sustainability
+@todo describe sustainability in your own words, explain why it matters to society, and how you can help meet today's needs without hurting future generations' ability to meet theirs.
+## A working definition
+Sustainability means using resources (water, soil, energy, materials) in a way that can keep going. If you take water out of a lake faster than rain refills it, the lake shrinks and someday runs out. That's unsustainable. If you take it out no faster than it's refilled, the lake can serve people for generations.
+## Three parts people often talk about
+- **Environment:** clean air, water, soil and healthy wildlife.
+- **Economy:** people can earn a living and afford what they need.
+- **Society:** communities are safe, healthy and fair.
+A sustainable choice tries to balance all three, not just one.
+@discuss Give an example from your own life of something you use that could run out or get worse if everyone kept using it the way you do.
+@q A town cuts down a forest for lumber and plants nothing back. Why isn't that sustainable?
+@a The forest can't replace itself, so future people lose the lumber, the wildlife habitat, the soil protection and the clean water the forest provided.
+
+@section 2 | Water | Pick one water option and discuss it.
+
+@item 2 | Water
+@todo do ONE and discuss it with your counselor: (a) evaluate your household's water use, including seasonal changes from a year of bills if available, and find three ways to use less; (b) explain why water is necessary, diagram where your household's clean water comes from and where it goes after use, and give two ways to protect your community's water; or (c) find out whether flooding or drought affects where you live, and identify three conservation or flood-control practices tried there or somewhere that interests you.
+## Option (a) tips
+Water bills usually list use in gallons or in "units" (often 748 gallons per unit, called a CCF). Summer use is often higher because of lawn watering. Easy savings: shorter showers, fixing leaks, running only full dishwasher and laundry loads, and watering lawns early in the morning.
+## Option (b) tips
+Your diagram might go: lake, river or aquifer, then water treatment plant, then pipes to your home, then drains and sewer, then wastewater treatment plant, then back to a river. If your home has a well and septic system, draw that instead. Your city's water utility usually posts an annual water quality report that names the source.
+## Option (c) tips
+Look up your area on the U.S. Drought Monitor and your county's flood maps. Practices include rain barrels, drought-tolerant landscaping, watering limits, levees, retention ponds and restoring wetlands.
+@q Which uses more water: a 10-minute shower or a dishwasher load?
+@a Usually the shower. A standard showerhead uses about 2 gallons a minute (about 20 gallons), while a modern dishwasher uses roughly 3 to 5 gallons per load.
+
+@section 3 | Food | Pick one food option and discuss it.
+
+@item 3 | Food
+@todo do ONE and discuss it with your counselor: (a) explore the sustainability of plant-based, animal-based and aquaculture (farmed fish) foods, and trace where four foods come from and how they're processed and shipped to you; (b) identify four things that limit food availability in different parts of the world, how each affects worldwide food supplies, and three ways people or communities can grow their own food; or (c) make a plan to cut your household's food waste, measure a starting point, and track results for two weeks.
+## Option (a): trace your food
+Pick four foods, like milk, eggs, canned tuna, avocados or ketchup. For each, find out where it's grown or raised, how it's processed, how far it travels and how it's kept cold or fresh. Compare: foods that travel far by air, or need lots of water or feed, usually cost more resources.
+## Option (b): what limits food
+Common factors: drought and climate, poor soil, war and conflict, poverty, poor roads and storage, and pests. Ways to grow your own: backyard or container gardens, community gardens, school gardens, raising chickens where allowed.
+## Option (c): food waste plan
+- **Baseline:** for a few days, weigh or count what gets thrown away (a kitchen scale or "number of plates scraped" works).
+- **Plan:** shop with a list, use leftovers, store food properly, freeze what you won't eat in time, compost scraps.
+- **Track for two weeks** and compare with your baseline.
+@q What does "aquaculture" mean?
+@a Raising fish, shellfish or water plants in controlled areas like ponds or ocean pens, instead of catching them in the wild.
+
+@section 4 | Community | Pick one community option and discuss it.
+
+@item 4 | Community
+@todo do ONE and discuss it with your counselor: (a) sketch a sustainable community and explain how housing, workplaces, shops, schools and transportation affect energy, pollution, resources and the economy; (b) identify one unsustainable practice in your community and write a plan to fix it; or (c) identify five sustainability factors in housing and rate your own home on them.
+## Ideas for each option
+- **(a)** Put homes, schools and shops close enough to walk or bike, add bus lines, parks and trees, and keep industry away from homes and water sources. Explain why each choice helps.
+- **(b)** Examples: no recycling at the park, lots of empty lots with standing water, idling cars at school pickup. A good written plan names the problem, who could fix it, the steps, the cost and how you'd know it worked.
+- **(c)** Housing factors include insulation and windows, heating and cooling efficiency, water fixtures, size of the home, lighting, landscaping and distance to school and work.
+
+@section 5 | Energy | Pick one energy option and discuss it.
+
+@item 5 | Energy
+@todo do ONE and discuss it with your counselor: (a) learn about coal, gas, geothermal, hydropower, nuclear, petroleum, solar and wind, and describe how three common U.S. sources affect sustainability; (b) list eight ways your family uses energy and, for one home use and one transportation use, give three ways to use less; or (c) list five ways your family could save energy at home, with the benefits and risks of each, and try them if you can.
+## Energy sources at a glance
+| Source | Renewable? | Notes |
+| Coal | No | Reliable but highest carbon emissions and mining impacts |
+| Natural gas | No | Cleaner-burning than coal, still a fossil fuel |
+| Petroleum | No | Main fuel for cars, trucks and planes |
+| Nuclear | No (uranium is limited) | Almost no air pollution while running; long-lived waste |
+| Hydropower | Yes | Dams change rivers and fish habitat |
+| Wind | Yes | Only when the wind blows; needs storage or backup |
+| Solar | Yes | Only in daylight; panel materials must be mined and recycled |
+| Geothermal | Yes | Works best where Earth's heat is near the surface |
+## Option (c) ideas with a catch to discuss
+Raising the thermostat in summer saves energy but could be unsafe for babies or elderly relatives in extreme heat. Lowering the water heater to 120°F saves energy and prevents scalds. That benefits-and-risks thinking is what your counselor wants to hear.
+@q Name the three largest sources of U.S. electricity.
+@a Natural gas is the largest. Nuclear and coal have traditionally been next, with wind growing fast. Check the U.S. Energy Information Administration (eia.gov) for this year's numbers.
+
+@section 6 | Stuff | Pick one option about the things we own and throw away.
+
+@item 6 | Stuff
+@todo do ONE and discuss it with your counselor: (a) list 15 of your own items, sort them into needs and wants, and donate, repurpose or recycle what you no longer need; (b) list five ways having too much stuff affects you, your family, your community and the world, looking at cost, time, upkeep, health, storage and waste, and how to avoid piling up stuff; or (c) research waste's effects on land, water and air, the "trash vortex," the plastic recycling numbers, and the lifespan and recyclability of one household electronic device.
+## Option (c) background
+- The **trash vortex** (often called the Great Pacific Garbage Patch) is an area of the North Pacific where ocean currents swirl and collect floating plastic, mostly as tiny broken-down pieces.
+- **Plastic numbers 1 to 7** inside the recycling triangle tell what kind of plastic it is. Numbers 1 (PET, drink bottles) and 2 (HDPE, milk jugs) are the most widely recycled. Check your own city's rules for the others.
+- Phones typically last a few years. Electronics contain metals worth recovering, and many stores take them back for recycling.
+@q Is a soap bar a need or a want? What about a fifth hoodie?
+@a The soap is a need (hygiene). The fifth hoodie is a want, since you likely already have enough to stay warm.
+
+@section 7 | Big-picture topics | Pick two and discuss them.
+
+@item 7 | Two global topics
+@todo do TWO and discuss them with your counselor: (a) pick one of eight UN Sustainable Development Goals (Zero Hunger, Clean Water and Sanitation, Affordable and Clean Energy, Sustainable Cities and Communities, Responsible Consumption and Production, Climate Action, Life Below Water, Life on Land) and summarize it and its impact; (b) explain how Earth's life-support systems (soil, climate, fresh water, atmosphere, nutrients, oceans, ecosystems, species) support life and interact, and what happens when they're disrupted; (c) explain product life cycles (design, sourcing, production, use, disposal or reuse) using one product; (d) learn how world population affects sustainability and discuss three human activities that put Earth at risk; (e) explain species decline, its human causes, what can reverse it and how it affects sustainability; or (f) find a world map of temperature change over 100 or more years, name three factors scientists believe affect global weather and temperature, and discuss how climate change affects food, water or other resources.
+## Picking well
+Choose the two you find most interesting; you'll be discussing them, so real curiosity helps.
+## Example: product life cycle of a plastic water bottle
+Design (shape, plastic type), sourcing (oil and gas become PET plastic), production (molding, filling, shipping), use (minutes to hours), and end of life (landfill, litter, or recycling into new bottles or fleece clothing). Ask where the biggest impacts are and how a reusable bottle changes the cycle.
+@discuss For the topics you chose, which human actions make things better, and which make them worse?
+
+@section 8 | Sustainability in Scouting and at home | Do all three parts.
+
+@item 8a | Observe on a campout
+@todo on a campout or other outdoor Scouting activity, take notes on the sustainability practices you and other Scouts use, looking at transportation, forestry, soil conservation, water, habitat, buildings, campsites and sanitation, and share what you learned.
+Things to notice: carpooling, staying on trails, using established fire rings, packing out trash, washing dishes away from water, how camp buildings are heated and lit, and how the camp handles wastewater and latrines.
+
+@item 8b | Oath, Law, Leave No Trace and the Outdoor Code
+@todo discuss how living by the Scout Oath, Scout Law, Leave No Trace Seven Principles and the Outdoor Code helps promote sustainability.
+Connect them: a Scout is **thrifty** (don't waste), **helpful** (leave a place better), and **reverent** (respect creation). The Leave No Trace principles include "dispose of waste properly" and "leave what you find." The Outdoor Code includes being conservation-minded.
+@discuss Which Scout Law point fits sustainability best, in your opinion?
+
+@item 8c | Five household changes
+@todo identify five behavior changes you and your family could make to improve your household's sustainability, and discuss each with your counselor.
+Ideas: a reusable bottle for each family member, a compost bin, combining errands into one trip, line-drying clothes, switching to LED bulbs, buying used, planning meals to cut food waste.
+
+@section 9 | Careers | Research a sustainability career.
+
+@item 9 | Careers in sustainability
+@todo learn about sustainability careers, pick one and find out the education, training and experience it needs, then discuss why it might interest you.
+Examples: environmental engineer, sustainability manager, urban planner, solar or wind technician, water resources engineer, conservation scientist, recycling coordinator, green building architect. The Bureau of Labor Statistics Occupational Outlook Handbook lists education and pay for many of these.
