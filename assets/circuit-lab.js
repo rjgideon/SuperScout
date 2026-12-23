@@ -169,7 +169,7 @@
     }
     if (d.kind === 'wire') { line(-40, 0, 40, 0); return; }
     if (d.kind === 'battery') {
-      line(-40, 0, -6, 0); line(6, 0, 40, 0); line(-6, -16, -6, 16, 3); line(6, -9, 6, 9, 6);
+      line(-40, 0, -6, 0); line(6, 0, 40, 0); line(-6, -9, -6, 9, 6); line(6, -16, 6, 16, 3); // long thin plate is +
       text(-14, -18, '\u2212', 16); text(14, -18, '+', 16); text(0, 32, d.short); return;
     }
     if (d.kind === 'switch') {
