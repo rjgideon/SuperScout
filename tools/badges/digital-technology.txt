@@ -91,7 +91,7 @@ Look at a phone or tablet with your family. For each app, say what it's for, who
 
 @item 4c | Malware and protection
 @todo explain what malware is and how to protect your digital devices and the information stored on them.
-**Malware** is software made to cause harm. Types include **viruses** (spread to other files), **ransomware** (locks your files and demands money), **spyware** (watches what you do) and **trojans** (pretend to be something useful).
+**Malware** is software made to cause harm. Types include **viruses** (spread to other files), **ransomware** (locks your files and demands money), **spyware** (watches what you do) and **Trojans** (pretend to be something useful).
 - Install apps only from official app stores.
 - Keep the operating system and apps updated.
 - Use antivirus protection and strong, different passwords.

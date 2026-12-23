@@ -45,7 +45,7 @@ Use the workspace below to draw your schematic on this page. Add parts from the 
 @q In a 555 blinker, which two parts set how fast it blinks?
 @a A resistor and a capacitor. Bigger values make it blink more slowly.
 
-@section 3 | Soldering | Join and unjoin parts properly.
+@section 3 | Soldering | Join parts with solder, and take them apart cleanly.
 
 @item 3a | Solder and desolder
 @todo show the correct way to solder and desolder.

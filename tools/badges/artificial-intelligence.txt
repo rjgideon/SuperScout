@@ -33,7 +33,7 @@
 
 @item 2a-c | AI in daily life, work and school
 @todo identify 10 examples of AI in everyday life, 5 in the workplace and 5 that can help at school.
-- **Everyday:** voice assistants, maps traffic predictions, streaming recommendations, spam filters, face unlock, photo search ("show me dogs"), autocorrect, translation apps, online shopping suggestions, smart thermostats.
+- **At home and on the go:** voice assistants, maps traffic predictions, streaming recommendations, spam filters, face unlock, photo search ("show me dogs"), autocorrect, translation apps, online shopping suggestions, smart thermostats.
 - **Work:** customer-service chatbots, fraud detection at banks, doctors' X-ray screening tools, warehouse robots, writing and coding assistants.
 - **School:** tutoring chatbots, translation for language learners, speech-to-text for notes, practice-quiz generators, accessibility tools that read text aloud.
 
@@ -77,7 +77,7 @@ Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a
 
 @item 3a-c | Automation in daily life, work and school
 @todo identify 10 examples of automation in everyday life, 5 in the workplace and 5 that can help at school.
-- **Everyday:** dishwasher cycles, automatic doors, sprinkler timers, autopay bills, phone backups, traffic lights, garage door sensors, scheduled thermostats, auto-replies, coffee makers with timers.
+- **At home and on the go:** dishwasher cycles, automatic doors, sprinkler timers, autopay bills, phone backups, traffic lights, garage door sensors, scheduled thermostats, auto-replies, coffee makers with timers.
 - **Work:** assembly-line robots, automatic payroll, inventory reordering, email routing, packaging machines.
 - **School:** automatic grading of multiple-choice quizzes, attendance systems, homework reminder notifications, bell schedules, library self-checkout.
 Automation follows set rules; AI makes judgments. Many systems combine both.

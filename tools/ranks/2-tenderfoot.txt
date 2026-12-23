@@ -170,7 +170,7 @@ Remember **STOP**:
 - **Think.** How did you get here? What landmarks do you remember?
 - **Observe.** Look around and listen. Check your map and compass.
 - **Plan.** If you aren't sure where to go, stay put. It is easier for searchers to find someone who stays in one place.
-Use your whistle: **three blasts** is the signal for help. Make yourself easy to see, stay warm and dry, and stay put.
+Use your whistle: **three blasts** means "help." Make yourself easy to see, stay warm and dry, and stay put.
 @q What is the universal distress signal with a whistle?
 @a Three blasts, repeated.
 
@@ -186,13 +186,13 @@ Use your whistle: **three blasts** is the signal for help. Make yourself easy to
 
 @item 5d | Durable surfaces
 @todo explain why you should hike on trails and other durable surfaces, and give examples you saw on an outing.
-Walking off-trail crushes plants and causes erosion; shortcutting switchbacks makes gullies. Durable surfaces handle foot traffic: established trails, rock, gravel, dry grass, sand and snow.
+Walking off-trail crushes plants and causes erosion; cutting across switchbacks makes gullies. Durable surfaces handle foot traffic: established trails, rock, gravel, dry grass, sand and snow.
 @discuss Name two durable surfaces you walked on during your last outing.
 
 @section 6 | Fitness | Testing yourself, making a 30-day plan and showing improvement.
 
 @item 6a | Record your fitness baseline
-@todo record your best in four tests: pushups in 60 seconds, situps or curl-ups in 60 seconds, back-saver sit-and-reach distance, and a 1-mile walk or run time.
+@todo record your best in four tests: pushups in 60 seconds, sit-ups or curl-ups in 60 seconds, back-saver sit-and-reach distance, and a 1-mile walk or run time.
 Ask a leader to show good form before you test. Write your scores in your handbook.
 | Test | What you record |
 | Pushups | Number in 60 seconds |

@@ -83,7 +83,7 @@ If you get one: don't click or reply, tell a parent, report it (most email apps 
 For (1), Scouting America's page suggests news sources like WIRED's security section. For (2), its suggestions include the movie WarGames (PG) and the book The Cuckoo's Egg by Cliff Stoll.
 
 @item 4f | Your attack surface
-@todo list everything in your own cyber attack surface: all the ways someone could try to reach your personal information or devices.
+@todo list everything in your own attack surface: all the ways someone could try to reach your personal information or devices.
 Your **attack surface** is every door into your digital life: email and social accounts, game accounts, apps, your phone, laptop, home Wi-Fi router, smart speakers, school accounts, and even a lost or unlocked device.
 
 @section 5 | Cyber defenses | Tools, updates and hands-on security.

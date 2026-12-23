@@ -51,7 +51,7 @@
 @todo under supervision, do THREE: (a) install or build equipment for storing tools; (b) build a workbench; (c) repair a piece of furniture; (d) paint or varnish furniture, a door or house trim; (e) repair a sagging door or gate; (f) repair a loose step or railing; or (g) repair a fence.
 - **(a) Tool storage:** a pegboard with hooks, a wall shelf on brackets screwed into studs, or a rack for rakes and shovels made from scrap wood.
 - **(b) Workbench:** a simple frame of 2x4s with a plywood top, about waist height. Screw it together and check it's square and doesn't wobble.
-- **(c) Furniture:** for a wobbly chair, clean old glue out of the joint, add fresh wood glue and clamp it overnight. Tighten loose screws, or fill stripped holes with glued toothpicks and redrive the screw.
+- **(c) Furniture:** for a wobbly chair, clean old glue out of the joint, add fresh wood glue and clamp it overnight. Tighten loose screws, or fill stripped holes with glued toothpicks and drive the screw back in.
 - **(d) Paint or varnish:** clean, sand lightly, wipe off the dust, prime bare wood, and brush with the grain in thin coats. Let each coat dry.
 - **(e) Sagging door or gate:** tighten the hinge screws. If they spin, use longer screws that reach the framing. A gate can be fixed with a diagonal brace or turnbuckle kit.
 - **(f) Loose step or railing:** find what moved, then add screws or construction adhesive into solid wood. A railing must hold your full weight before it's done.
