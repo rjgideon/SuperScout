@@ -13,17 +13,21 @@
 @todo show or explain first aid for and prevention of dehydration, heatstroke, hypothermia, shock, blisters, eye injuries, ankle and knee sprains, bites of chiggers, ticks, mosquitoes and biting gnats, bee stings, spider bites, scorpion stings, wild mammal bites and venomous snakebites.
 |Problem|Signs|What to do|
 |Dehydration|Thirst, dark urine, headache|Drink small amounts often; rest in shade|
-|Heatstroke|Hot skin, confusion, may stop sweating|Emergency: call for help, cool the person fast with water and shade|
+|Heatstroke|Hot skin and **confusion**, sweating or not|Emergency: call for help, then cool them fast in cold water up to the neck, such as a lake edge with people holding them. No lake? Use shade, wet cloth and hard fanning|
 |Hypothermia|The "umbles": stumbles, mumbles, fumbles, grumbles|Shelter, dry clothes, warm sleeping bag, warm sweet drinks if alert|
 |Shock|Pale, cool, clammy skin; fast pulse|Lay them down, keep warm, call for help|
 |Blisters|Hot spot, then a fluid bubble|Stop early, cover with moleskin or tape|
-|Eye injury|Pain, tearing|Flush with clean water; don't rub; cover both eyes if something is stuck|
-|Sprain|Pain, swelling|Rest, cold, compression wrap, raise it; splint if needed|
-|Chiggers, ticks, mosquitoes, gnats|Itchy bumps; attached tick|Repellent and long sleeves; check for ticks; remove ticks with tweezers|
-|Bee sting|Pain, swelling|Scrape out the stinger, cool it; watch for allergic reaction and use epinephrine if prescribed|
+|Eye injury|Pain, tearing|Flush dust with clean water; don't rub. If something is stuck in the eye, don't pull it out: cover the eye with a cup so nothing presses on it, and get help|
+|Sprain|Pain, swelling|Rest, cold for up to 20 minutes at a time, snug wrap, raise it; splint it if you must move|
+|Chiggers, ticks, mosquitoes, gnats|Itchy bumps; attached tick|Repellent and long sleeves; check for ticks; grip ticks close to the skin with tweezers and pull straight up|
+|Bee sting|Pain, swelling|Get the stinger out fast with a fingernail or tweezers, then cool it; watch for allergic reaction and use epinephrine if prescribed|
 |Spider bite or scorpion sting|Pain, cramps, spreading redness|Wash, cool compress, keep still, get medical help for black widow, brown recluse or bark scorpion|
 |Wild mammal bite|Wound from any wild animal|Scrub with soap and water 15 minutes, cover, see a doctor about rabies|
-|Venomous snakebite|Fang marks, swelling, pain|Stay calm and still, remove rings, keep the limb at heart level, get to a hospital. No cutting, sucking, ice or tourniquet|
+|Venomous snakebite|Fang marks, swelling, pain|Stay calm and still, remove rings, don't raise the limb high, get to a hospital. No cutting, sucking, ice or tourniquet|
+Sources differ a little on snakebite. The Red Cross says to keep the bite lower than the heart, and Mayo Clinic says about heart level. Both agree on the big things: call 911, keep the person still, and get to a hospital.
+!play fa-wild
+@src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
+@src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
 
 @item 1b | Scout Basic Essentials
 @todo explain how the Scout Basic Essentials address the hazards of survival situations and are basic to a survival kit.
@@ -48,6 +52,9 @@ A trip plan tells someone at home **where** you're going, your **route**, **who*
 @item 2 | Seven priorities
 @todo explain the importance of each of the seven priorities of survival in a wilderness location.
 !html <figure class="fig"><img src="assets/fig/survival-priorities.svg" alt="The seven survival priorities in order: STOP, first aid, shelter, fire, signal, water, food" loading="lazy"><figcaption>The order changes with the weather: in the desert, water and shade move up.</figcaption></figure>
+!play ws-order
+!play ws-night
+@src Troop Leader Resources: wilderness survival | https://troopleader.scouting.org/program-features/wilderness-survival/information
 
 @section 3 | Avoiding panic | Your mind is your best survival tool.
 
@@ -68,6 +75,7 @@ Panic makes people run, get more lost, get hurt and forget everything they know.
 - **First aid kit:** adhesive bandages, gauze pads, tape, moleskin, antiseptic wipes, gloves, small scissors, tweezers, an elastic wrap, any personal medicine, and a card with emergency numbers.
 - **Survival kit** (fits in a small pouch): whistle, signal mirror, ferro rod or waterproof matches, tinder, emergency blanket or large trash bag, cord, water treatment tablets, small flashlight, compass, energy bar, duct tape wrapped around a pencil, and a note card and pencil.
 Show your counselor how you'd use each item.
+!play ws-kit
 
 @section 5 | Shelter | Weather, clothing, animals and building a shelter.
 
@@ -85,12 +93,15 @@ Show your counselor how you'd use each item.
 
 @item 5c | Bears and raccoons
 @todo explain how to protect yourself from bears and raccoons.
-Never keep food, trash or anything that smells (toothpaste, sunscreen) in your tent. Store them in a bear box, a bear canister or a proper bear hang, as the area requires, and cook and eat away from where you sleep. Raccoons open coolers and packs: lock food away at night and never feed wildlife. If you see a bear, stay calm, don't run, make yourself look big, talk firmly, and back away slowly. Follow the bear rules for the area you're in.
+Never keep food, trash or anything that smells (toothpaste, sunscreen) in your tent. Store them in a bear box, a bear canister or a proper bear hang, as the area requires, and cook and eat away from where you sleep. Raccoons open coolers and packs: lock food away at night and never feed wildlife. If you see a bear, stay calm, don't run, talk in a calm voice, and back away slowly. If a **brown (grizzly) bear** makes contact, play dead on your stomach with your hands behind your neck. If a **black bear** attacks, don't play dead: fight back. If any bear comes into your tent, fight back. Follow the bear rules for the area you're in.
+!play ws-bear
+@src National Park Service: bear safety | https://www.nps.gov/subjects/bears/safety.htm
 
 @item 5d | Forest and snow shelters
 @todo describe how to build or find survival shelters in a forest or in snow.
 !html <figure class="fig"><img src="assets/fig/survival-shelters.svg" alt="Four survival shelters: a debris hut, a lean-to, a tarp tent and a tree-well shelter in snow" loading="lazy"><figcaption>Small, dry, out of the wind and insulated from the ground.</figcaption></figure>
 Pick a dry spot out of the wind but not at the bottom of a valley, where cold air sinks. Look around first for a natural shelter, like a fallen tree, a rock overhang or thick evergreens. Never dig into a snowbank that could collapse, and always keep an air hole in any snow shelter.
+!play ws-shelter
 
 @item 5e | Build and sleep in a natural shelter
 @todo improvise a natural shelter using low-impact methods and spend a night in it.
@@ -114,10 +125,13 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 @item 7b | Signal mirror
 @todo demonstrate how to use a signal mirror.
 !html <figure class="fig"><img src="assets/fig/signal-mirror.svg" alt="Aiming a signal mirror: reflect sunlight through the V of your fingers onto an aircraft" loading="lazy"><figcaption>Many signal mirrors have a sighting hole that makes aiming easier.</figcaption></figure>
+!play ws-mirror
 
 @item 7c | Five ground-to-air signals
 @todo describe from memory five ground-to-air signals and tell what they mean.
 !html <figure class="fig"><img src="assets/fig/ground-air-signals.svg" alt="Five ground-to-air signals: V need help, X need medical help, N no, Y yes, and an arrow for going this way" loading="lazy"><figcaption>Big, simple shapes that pilots can read from the air.</figcaption></figure>
+!play ws-signals
+@src UK Coastguard agency: life-saving signals | https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1035412/Life_Saving_Signals.pdf
 
 @section 8 | Water | Make it safe.
 
@@ -125,6 +139,8 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 @todo demonstrate three ways to treat water found outdoors to prepare it for drinking.
 !html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>Clear water can still carry germs that make you sick.</figcaption></figure>
 A UV light pen is a fourth method: stir it in clear water for the time on the device.
+!play ws-water
+@src CDC: make water safe in an emergency | https://www.cdc.gov/water-emergency/about/index.html
 
 @section 9 | Food | Why foraging is a bad bet.
 

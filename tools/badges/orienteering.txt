@@ -12,22 +12,27 @@
 @item 1 | First aid and hazards
 @todo show you know first aid for cuts, scratches, blisters, snakebite, insect stings, tick bites, sunburn, heatstroke, heat exhaustion, hypothermia and dehydration, and explain why you should be able to identify poisonous plants and animals in your area.
 |Problem|What to do|
-|Cuts and scratches|Clean with water, apply antibiotic ointment if allowed, cover|
+|Cuts and scratches|Rinse with clean running water, press to stop bleeding, and cover. A thin layer of petroleum jelly or antibiotic ointment keeps it moist|
 |Blisters|Stop at the first "hot spot" and cover it with moleskin or tape|
-|Snakebite|Keep calm and still, keep the bitten limb at heart level, remove rings, get to medical care fast. No cutting, sucking or ice|
-|Stings|Scrape the stinger out; watch for an allergic reaction and use the person's epinephrine if they have one|
-|Ticks|Check your body after every event; pull straight out with tweezers close to the skin|
+|Snakebite|Call 911. Keep calm and still, take off rings, and don't raise the bitten limb high. No cutting, sucking, ice or tourniquet|
+|Stings|Get the stinger out as fast as you can with a fingernail or tweezers; watch for an allergic reaction and use the person's epinephrine if they have one|
+|Ticks|Check your body after every event; grip close to the skin with tweezers and pull straight up, slow and steady|
+|Sunburn|Get out of the sun, cool the skin, drink water, and cover up|
 |Heat exhaustion|Shade, cool water, rest|
-|Heatstroke|Emergency: hot, confused, may stop sweating. Call 911 and cool the person fast|
+|Heatstroke|Emergency: hot and **confused**, sweating or not. Call 911, then cool them fast in cold water up to the neck, or with any cold water you have|
 |Hypothermia|Get out of wind and wet, dry clothes, warm drinks if alert|
 |Dehydration|Drink before you're thirsty, carry water|
 You'll be running off trail through brush, so knowing poison ivy, poison oak, venomous snakes and stinging insects in your area keeps you from walking into them.
+!play fa-trail
+@src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
+@src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
 
 @section 2 | What orienteering is | The sport.
 
 @item 2 | Explain orienteering
 @todo explain what orienteering is.
-Competitors use a special map and a compass to find a series of **controls** (orange and white flags) as fast as possible. In **cross-country** (point-to-point) events you visit them in order. In **score** events you get as many as you can, in any order, before time runs out. Courses are rated by color, from white (beginner) and yellow up through orange, brown, green, red and blue (expert).
+Competitors use a special map and a compass to find a series of **controls** (orange and white flags) as fast as possible. In **cross-country** (point-to-point) events you visit them in order. In **score** events you get as many as you can, in any order, before time runs out. Courses are rated by color, from white (beginner) and yellow (advanced beginner) through orange (intermediate) to brown, green, red and blue. Those last four are all advanced, and what changes is mostly the length.
+@src Indiana Crossroads Orienteering: what the course colors mean | https://sites.google.com/a/indyo.org/indiana-crossroads-orienteering/faq/what-the-course-colors-mean
 
 @section 3 | The compass | How it works and how to follow a bearing.
 
@@ -39,6 +44,7 @@ Earth acts like a giant magnet. A compass needle is a tiny magnet balanced so it
 @item 3b | Take and follow a bearing
 @todo in the field, show how to take a compass bearing and follow it.
 !html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
+!play or-compass
 
 @section 4 | Topographic maps | Terrain, symbols, declination, distance and orienting.
 
@@ -46,6 +52,8 @@ Earth acts like a giant magnet. A compass needle is a tiny magnet balanced so it
 @todo explain how a topographic map shows terrain features, and point out and name five terrain features on a map and in the field.
 !html <figure class="fig"><img src="assets/fig/contours.svg" alt="A hill in side view and as contour lines, plus map patterns for a hill, ridge, saddle, valley and depression" loading="lazy"><figcaption>Each contour line connects points at the same height.</figcaption></figure>
 The **contour interval** (on the map's margin) tells you the height between lines, often 5 meters on orienteering maps.
+!play or-contour
+!play or-terrain
 
 @item 4b | Ten map symbols
 @todo point out and name 10 symbols on a topographic map.
@@ -56,6 +64,8 @@ The **contour interval** (on the map's margin) tells you the height between line
 !html <figure class="fig"><img src="assets/fig/declination.svg" alt="True north and magnetic north arrows with the declination angle between them, and rules for adjusting a bearing" loading="lazy"><figcaption>Small angle, big miss over distance.</figcaption></figure>
 @q Your map says declination is 4° east. You measure 80° on the map. What do you set on your compass?
 @a 76°. With east declination, subtract: 80 − 4 = 76.
+!play or-decl
+@src U.S. Geological Survey: map to compass | https://www.usgs.gov/educational-resources/method-1
 
 @item 4d | Magnetic north lines
 @todo show a topographic map with magnetic north-south lines.
@@ -74,29 +84,15 @@ Set the bezel to 0 (N at the index line). Lay the compass on the map with its ed
 @item 5 | 100-meter pace course
 @todo set up a 100-meter pace course, find your walking and running pace for 100 meters, and tell why pace-counting matters.
 Measure 100 meters on a flat field or track. Count every time your **left** foot touches down (a pace is two steps). Walk it three times and average; then run it. Most Scouts walk about 60 to 70 paces per 100 meters. Your count goes up uphill and in thick brush. Pace counting tells you when you've gone far enough, so you don't walk past a control or stop too soon.
-## Try it: map to paces
-!htmlblock
-<div class="lab" id="pace-tool">
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
-<label>Distance on the map (mm)<br><input type="number" id="pc-mm" value="35" min="0"></label>
-<label>Map scale 1 :<br><select id="pc-scale"><option value="10000">10,000 (orienteering)</option><option value="15000">15,000 (orienteering)</option><option value="24000">24,000 (USGS topo)</option></select></label>
-<label>Your paces per 100 m<br><input type="number" id="pc-pace" value="65" min="1"></label>
-</div>
-<p aria-live="polite" style="font-size:20px;margin:16px 0 0"><strong><span id="pc-out"></span></strong></p>
-</div>
-<style>#pace-tool input,#pace-tool select{width:100%;font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px;box-sizing:border-box}</style>
-<script>
-(function(){function v(i){return parseFloat(document.getElementById(i).value)||0;}
-function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-pace'));document.getElementById('pc-out').textContent=Math.round(m)+' meters on the ground \u2248 '+paces+' paces';}
-['pc-mm','pc-scale','pc-pace'].forEach(function(i){document.getElementById(i).addEventListener('input',run);});run();})();
-</script>
-!endhtml
+!play or-pace
 
 @section 6 | Control descriptions and techniques | Read the clues and pick smart routes.
 
 @item 6a | Twenty control symbols
 @todo identify 20 international control description symbols and tell what each means.
 The International Orienteering Federation (IOF) publishes the standard symbol chart, and most club websites have a printable copy. Learn them in groups: landforms (hill, knoll, saddle, gully, pit), rocks (cliff, boulder, stony ground), water (lake, stream, marsh, well), vegetation (thicket, clearing, distinct tree) and man-made features (path, fence, building, ruin). Make flash cards and quiz a buddy.
+!play or-symbols
+@src IOF: International Specification for Control Descriptions | https://www.orienteer.ab.ca/pdf-files/control-description-updated-A4-2019.pdf
 
 @item 6b | Control description sheet
 @todo show a control description sheet and explain the information it gives.
@@ -114,6 +110,7 @@ The International Orienteering Federation (IOF) publishes the standard symbol ch
 - **Handrail:** a line feature like a trail, stream or fence that you follow.
 - **Relocation:** finding where you are when you're lost: stop, orient the map, and match big features around you, or go back to the last place you were sure of.
 - **Rough vs. fine orienteering:** move fast with big features and a rough bearing on easy stretches; slow down and use exact bearings and pacing near the control.
+!play or-terms
 
 @section 7 | Compete | Three events and three reports.
 

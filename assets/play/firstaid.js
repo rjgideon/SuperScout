@@ -72,7 +72,7 @@
       { need: 'phone', ask: 'Now what?', say: 'Call 911 for any venomous or unknown snakebite, even if they feel fine. The real treatment, antivenom, is at the hospital.' },
       { need: ['rings', 'still'], name: 'Take off tight things, keep still', ask: 'Help is coming. Two things to do for the leg.', mid: 'What else will slow the trouble?', say: 'Remove bands, jewelry and tight shoes before it swells, and keep the person calm with the leg still.' },
       { need: 'soap', name: 'Wash and cover', ask: 'The bite itself?', say: 'Wash it with soap and water and cover it with a clean, dry dressing. Mark the edge of the swelling and write the time.' }],
-    after: 'Sources differ on leg position. The Red Cross says to keep the bite lower than the heart; Mayo Clinic says about heart level. Both agree: keep it still, and don\u2019t raise it high.', src: rc('venomous snakebites', 'venomous-snake-bites') + '; ' + a('Mayo Clinic: snakebites', MC + 'first-aid-snakebites/basics/art-20056681') };
+    after: 'Sources differ on leg position. The Red Cross says to keep the bite lower than the heart; Mayo Clinic says about heart level. Both agree: keep it still, and don\u2019t raise it high.', src: rc('venomous snakebites', 'venomous-snake-bites') + '; ' + a('Mayo Clinic: snakebites', MC + 'first-aid-snake-bites/basics/art-20056681') };
 
   C.nose = { name: 'Nosebleed', title: 'Dodgeball to the face', story: 'A ball bumped a Scout\u2019s nose. It\u2019s bleeding from one side, and they\u2019re alert.',
     tools: ['gloves', 'leanfwd', 'pinch', 'time', 'leanback', 'press', 'ice', 'drinkwater'], no: { press: 'Pushing cloth into the nose can restart the bleeding. Pinch from the outside.', drinkwater: 'Not while it\u2019s bleeding.' },
