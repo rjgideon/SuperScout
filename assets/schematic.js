@@ -82,7 +82,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'cl-part'; b.innerHTML = iconSVG(k);
     b.setAttribute('aria-label', 'Add ' + SYM[k].name); b.setAttribute('data-tip', SYM[k].name); b.title = SYM[k].name;
-    b.addEventListener('click', function () { if (dragged) return; addPart(k, snap(W / 2), snap(H / 2)); });
+    b.addEventListener('click', function () { if (dragged) return; var f = freeSpot(k); addPart(k, f[0], f[1]); });
     b.addEventListener('pointerdown', function (e) { startPaletteDrag(e, k); });
     palette.appendChild(b);
   });
@@ -128,6 +128,19 @@
     if (SYM[k].nolabel) return '';
     while (data.parts.some(function (p) { return p.label === pre + n; })) n++;
     return pre + n;
+  }
+  // a tapped part goes to the open spot nearest the middle, never on top of another part
+  function freeSpot(k) {
+    var best = null, bd = 1e9, x, y;
+    for (y = 60; y <= H - 60; y += 20) for (x = 80; x <= W - 80; x += 20) {
+      var clear = data.parts.every(function (p) {
+        var big = p.k === 'ic' || k === 'ic';
+        return Math.abs(p.x - x) >= (big ? 140 : 120) || Math.abs(p.y - y) >= (big ? 120 : 100);
+      });
+      var d = Math.pow(x - W / 2, 2) + Math.pow(y - H / 2, 2);
+      if (clear && d < bd) { bd = d; best = [x, y]; }
+    }
+    return best || [snap(W / 2) + 20 * (data.parts.length % 6), snap(H / 2) + 20 * (data.parts.length % 6)];
   }
   function addPart(k, x, y) {
     var p = { id: 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), k: k, x: x, y: y, r: 0, label: nextLabel(k), value: SYM[k].value };
