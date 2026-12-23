@@ -1,0 +1,128 @@
+@badge welding | Welding | How metal is joined with heat: safety and protective gear, how the arc works, cutting methods, setting up a welder and running your first beads and joints.
+@version Follows the current requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/welding/
+@notice Checked December 23, 2026 against Scouting America's Welding page. You'll weld only with your counselor present, in a shop they've approved; this guide gets you ready for that, it doesn't replace hands-on training.
+@intro Welding melts two pieces of metal so they flow together and cool into one. It builds bridges, ships, cars and the frame of almost every building. The heat and light are intense, so safety comes first in this badge: requirements 1 through 5 must be finished before you strike your first arc.
+
+@section 1 | Hazards and first aid | What can hurt you and how to prevent it.
+
+@item 1a | Welding hazards
+@todo explain the hazards you're most likely to encounter while welding and how to anticipate, prevent and lessen them.
+|Hazard|Prevent it|
+|Arc light (UV and infrared)|Helmet with the right shade; screens to protect people nearby|
+|Burns and sparks|Flame-resistant clothing, gloves, boots; let metal cool or use pliers|
+|Fire|Clear anything that burns from about 35 feet around; keep an extinguisher and a fire watch|
+|Electric shock|Dry gloves and clothes, undamaged cables, never weld standing in water|
+|Fumes and gases|Good ventilation, keep your head out of the smoke, never weld coated or galvanized metal without proper training and extraction|
+|Compressed gas cylinders|Chain upright, keep caps on when not in use, open valves slowly|
+|Noise and flying chips|Earplugs when grinding, safety glasses when chipping slag|
+
+@item 1b | First aid
+@todo show you know first aid for and prevention of welding injuries and illnesses: electrical shock, eye injuries, burns, fume inhalation, dizziness, skin irritation, and exposure to hazardous chemicals, filler metals and welding gases.
+- **Electrical shock:** don't touch the person until the power is off. Call 911, check breathing, and start CPR if needed.
+- **Arc eye** (flash burn from looking at the arc): eyes feel gritty and painful hours later. Rest in a dark room, use cool compresses, and see a doctor. Never rub them.
+- **Metal in the eye:** don't rub; flush with clean water and get medical help.
+- **Burns:** cool with running water for at least 10 minutes, cover loosely, and get help for anything larger than your palm or blistered.
+- **Fumes, dizziness or headache:** get to fresh air right away; get medical care if it doesn't pass quickly. Metal fume fever feels like the flu.
+- **Skin irritation:** UV light can sunburn skin through thin shirts; cover all skin.
+- **Chemical exposure:** follow the safety data sheet's first aid section and wash skin with soap and water.
+
+@section 2 | Safety gear and safety data sheets | Gear up and know your materials.
+
+@item 2a | Safety data sheets
+@todo discuss general safety precautions and safety data sheets (SDS) related to welding, and explain why the SDS is important.
+Every product, from filler wire to shielding gas to cleaning solvent, comes with a **safety data sheet**. It lists the hazards, the protective gear needed, safe handling and storage, and first aid. Read it before you use a new material, and know where the shop keeps them. Welding fumes from different metals carry different hazards, which is why the SDS matters.
+
+@item 2b | Dressed to weld
+@todo describe the safety gear and clothing required for welding, then present yourself properly dressed in protective equipment, clothing and footwear.
+!html <figure class="fig"><img src="assets/fig/welding-ppe.svg" alt="A welder in helmet, safety glasses, flame-resistant jacket, leather gloves, cuffless pants and leather boots" loading="lazy"><figcaption>Cover every bit of skin. Sparks find gaps.</figcaption></figure>
+
+@item 2c | Caring for equipment
+@todo explain and demonstrate how to care for and store welding equipment, tools, protective clothing and footwear.
+- Coil cables loosely and hang them; check for cracks or bare wire.
+- Close cylinder valves and replace caps when done; store cylinders chained upright.
+- Keep stick electrodes dry in their container; moisture causes bad welds.
+- Clean the helmet lens and replace scratched cover lenses.
+- Store gloves and jackets away from oil and grease, which can catch fire.
+- Put tools back, sweep up, and check for smoldering sparks for 30 minutes after welding.
+
+@section 3 | How welding works | Key terms and what happens at the arc.
+
+@item 3 | Terms and the welding process
+@todo explain welding, electrode, slag and oxidation, and describe the welding process: how heat is made, what filler metal is added and what protects the molten metal from the air.
+!html <figure class="fig"><img src="assets/fig/weld-arc.svg" alt="Cross-section of stick welding: coated electrode, arc, shielding gas, molten weld pool, slag and finished bead on base metal" loading="lazy"><figcaption>Stick welding shown up close.</figcaption></figure>
+- **Welding:** joining metal by melting the pieces (usually with added filler metal) so they fuse as they cool.
+- **Electrode:** the rod or wire that carries electric current to the arc. In stick and MIG, it melts and becomes filler. In TIG, a tungsten electrode doesn't melt, and filler is added by hand.
+- **Slag:** the glassy crust left when flux melts and hardens on top of the weld. Chip and brush it off.
+- **Oxidation:** oxygen reacting with hot metal. It makes welds weak and full of bubbles (porosity), which is why the pool needs shielding.
+**Heat** comes from an electric arc jumping between the electrode and the metal, or from a gas flame in oxy-fuel welding. **Shielding** comes from flux (stick and flux-core) or from a gas like argon or carbon dioxide (MIG and TIG).
+
+@section 4 | Cutting metal | Mechanical and thermal methods.
+
+@item 4 | Cutting methods
+@todo name the different mechanical and thermal cutting methods, choose one and describe how to use it, and give one advantage and one limitation.
+|Type|Methods|
+|Mechanical|Hacksaw, band saw, shears, abrasive cutoff saw, angle grinder with cutoff wheel|
+|Thermal|Oxy-fuel torch, plasma cutter, laser, air carbon arc|
+**Example: plasma cutting.** An electric arc heats compressed air into plasma that melts the metal while the air blows it away. Attach the work clamp, set the amps for the metal thickness, hold the torch tip just off the metal, pull the trigger at the edge, and move at a steady speed.
+- **Advantage:** fast, clean cuts in any metal that conducts electricity, including aluminum and stainless steel.
+- **Limitation:** needs electricity and an air compressor, and very thick plates need a big machine.
+**Oxy-fuel** heats steel red-hot, then a jet of oxygen burns through it. It's portable and cuts thick steel, but it only works on carbon steel, not aluminum or stainless.
+
+@section 5 | Processes and setup | Compare two processes, then set one up.
+
+@item 5a | Two welding processes
+@todo select two welding processes, list the equipment each needs, and give one advantage and one limitation of each.
+|Process|Equipment|Advantage|Limitation|
+|Stick (SMAW)|Power source, electrode holder (stinger), work clamp, cables, flux-coated rods|Simple, cheap, works outdoors in wind|Slag to clean; harder to learn on thin metal|
+|MIG (GMAW)|Power source with wire feeder, gun, wire spool, gas cylinder and regulator, work clamp|Easiest to learn, fast, little cleanup|Wind blows the shielding gas away|
+|Flux-core (FCAW)|Like MIG, but hollow wire filled with flux; often no gas|Works outdoors, good on thicker steel|Smoke and slag|
+|TIG (GTAW)|Power source, TIG torch, tungsten, filler rods, argon, often a foot pedal|Cleanest, most precise welds on any metal|Slow and takes the most skill|
+
+@item 5b | Set up a welder
+@todo choose one process and set it up, including gas regulators, work clamps, cables, filler materials and equipment settings, and have your counselor inspect and approve the area.
+!html <figure class="fig"><img src="assets/fig/mig-setup.svg" alt="A MIG welder setup: power source with wire feeder, shielding gas cylinder with regulator, gun and cable, and work clamp on the workpiece" loading="lazy"><figcaption>Most Scouts start with MIG.</figcaption></figure>
+1. Clear the area and set up screens. Find the fire extinguisher.
+2. Chain the gas cylinder, attach the regulator, open the cylinder valve slowly, and set the flow.
+3. Load the wire spool, feed the wire through the drive rolls and gun, and fit the right contact tip.
+4. Clean a spot of bare metal and attach the work clamp there.
+5. Set voltage and wire speed from the chart inside the machine's door for your metal thickness.
+6. Ask your counselor to inspect everything before you weld.
+
+@section 6 | Weld | After requirements 1 through 5 are finished.
+
+@item 6a | Weld your initial
+@todo sketch your initial on a metal plate with a scribe or soapstone, and weld a bead following it.
+!html <figure class="fig"><img src="assets/fig/weld-beads.svg" alt="A welded initial, a plate covered with overlapping beads, and the travel angle for holding the gun" loading="lazy"><figcaption>Your first beads won't be pretty. Everyone's first beads look like that.</figcaption></figure>
+Pick a letter with straight lines if you can. Steady hands help: brace your arm on the table and move your whole body, not just your wrist.
+
+@item 6b | Pad a plate
+@todo cover a small plate, about 3 by 3 by 1/4 inch, with weld beads side by side.
+
+@item 6c | Tack a butt joint
+@todo tack two plates together in a square-groove butt joint.
+!html <figure class="fig"><img src="assets/fig/weld-joints.svg" alt="End views of a square-groove butt joint, a T joint and a lap joint with weld shapes" loading="lazy"><figcaption>Tack, check, then weld.</figcaption></figure>
+
+@item 6d | Weld the butt joint
+@todo weld the plates from 6c together on both sides.
+
+@item 6e | T joint
+@todo tack two plates in a T joint, have your counselor inspect it, then weld it with a fillet weld on both sides.
+Aim the wire or rod at about 45° into the corner so both plates melt evenly.
+
+@item 6f | Lap joint
+@todo tack two plates in a lap joint, have your counselor inspect it, then weld it with a fillet weld on both sides.
+Point a little more toward the bottom plate, because the top plate's thin edge melts faster.
+@q Your bead is tall and narrow, and sits on top of the metal. What's likely wrong?
+@a Too little heat or moving too slowly with too much wire. Try a little more voltage, or a slightly faster travel speed, so the weld flows into the metal instead of piling on top.
+
+@section 7 | Careers | Welding jobs and the American Welding Society.
+
+@item 7a | Welding careers
+@todo find out about three welding careers, pick one, learn the education, training and experience it needs, and discuss why it might interest you.
+Careers: structural welder, pipe welder, pipefitter, underwater welder, motorsports fabricator, welding inspector, robotic welding technician, welding engineer, welding instructor. Many welders train at a technical school or community college, or through an apprenticeship, and earn certifications by passing weld tests.
+
+@item 7b | American Welding Society
+@todo discuss the role of the American Welding Society in the welding profession.
+The **American Welding Society (AWS)** writes the standards that say how welds must be made and tested for bridges, buildings and pipelines. It runs certification programs, like Certified Welder and Certified Welding Inspector, publishes training materials, offers scholarships, and hosts competitions for students.
