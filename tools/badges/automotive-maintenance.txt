@@ -1,0 +1,290 @@
+@badge automotive-maintenance | Automotive Maintenance | How a car works and how to keep it safe and running: fluids, tires, engines, electrical systems, drive trains and brakes.
+@version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/automotive-maintenance/
+@notice Checked December 23, 2026 against Scouting America's Automotive Maintenance page, which lists the 2025 version (Scouting America Requirements 33216). You'll need a car or truck and its owner's manual for many steps; if your family doesn't have one, your counselor can help you find one.
+@intro You don't have to want to be a mechanic to earn this badge. Almost everyone drives, and knowing what's under the hood helps you stay safe, save money and not get talked into repairs you don't need. Work with an adult every time you're under the hood, keep the engine off and cool unless a step needs it running, and keep the owner's manual handy: it's the final word for your vehicle.
+
+@section 1 | Safety and registration | Staying safe, how cars are powered and the paperwork.
+
+@item 1a | Hazards
+@todo explain the hazards you're most likely to run into during automotive maintenance, and how to anticipate, prevent or lessen them.
+- **Burns:** engines, exhaust and radiators stay hot long after driving. Let the car cool, and never open a hot radiator cap.
+- **Moving parts:** fans and belts can start on their own. Keep hands, hair, sleeves and jewelry away.
+- **Crushing:** never get under a car held up only by a jack. Use jack stands on solid, level ground.
+- **Chemicals:** oil, coolant and battery acid hurt skin and eyes, and coolant is poisonous.
+- **Batteries:** they can spark and give off explosive gas. No flames nearby.
+- **Fumes:** never run an engine in a closed garage. Carbon monoxide has no smell and can kill.
+
+@item 1b | Safety gear
+@todo discuss the safety equipment, tools and clothing used when checking or repairing a vehicle, and use them while working on this badge.
+Safety glasses, nitrile or mechanic's gloves, closed-toe shoes, fitted clothes with no loose sleeves, a fire extinguisher within reach, wheel chocks, jack stands and a drop light or headlamp. Tie back long hair.
+
+@item 1c | How vehicles are powered
+@todo explain the different ways motor vehicles are powered.
+|Type|How it works|
+|Gasoline|A spark lights a fuel and air mixture inside the engine|
+|Diesel|Squeezed air gets hot enough to light the fuel; no spark plugs|
+|Hybrid (HEV)|Gas engine plus an electric motor and a small battery that charges itself|
+|Plug-in hybrid (PHEV)|Bigger battery you can plug in; drives some miles on electricity alone|
+|Battery electric (EV)|Only electric motors and a large battery; plugs in to charge|
+|Hydrogen fuel cell|Makes electricity from hydrogen and oxygen; only water comes out the tailpipe|
+Some vehicles also run on propane, natural gas or E85 (gasoline mixed with ethanol).
+
+@item 1d | High-voltage safety
+@todo explain the safety considerations when working on a vehicle with a high-voltage electrical system.
+Hybrids and EVs carry hundreds of volts, enough to kill. High-voltage cables and parts are **bright orange**. Never touch, cut or unplug them. Only trained technicians with special insulated gloves and tools service them, after shutting the system down as the manual says and waiting for it to discharge. You can still check tires, wipers and washer fluid like any other car.
+
+@item 1e | The maintenance schedule
+@todo review the maintenance chart in the owner's manual and explain its requirements and time limits.
+The chart lists what to do and when, by miles **or** months, whichever comes first (for example, change the oil every 7,500 miles or 12 months). Many manuals have a **severe service** schedule for short trips, towing, dusty roads or extreme heat, which means more frequent service. Bring your owner's manual to your counselor and point out three items.
+
+@item 1f | Seat belts and airbags
+@todo explain the purpose, importance and limitations of safety belts and passive restraints.
+Seat belts keep you from being thrown into the dashboard, through the windshield or out of the car. Airbags are **supplemental**: they work with belts, not instead of them. An airbag inflates in a fraction of a second with enough force to injure someone sitting too close, so sit at least 10 inches back, and kids under 13 should ride in the back seat. Neither works if the belt is worn behind your back or under your arm.
+
+@item 1g | Inspections
+@todo find out your state's requirements for emissions and safety inspections, including how often a vehicle needs inspecting.
+Rules are different in every state, and some have changed recently. Texas, for example, ended the yearly safety inspection for most passenger cars in 2025 but still requires emissions testing in some counties. Look up your state's DMV or transportation website and write down what's required and how often.
+
+@item 1h | Registration
+@todo explain why a vehicle must be registered and find out your family car's annual registration renewal fee.
+Registration connects the car to its owner, pays for roads and lets police identify vehicles. Driving without current registration can mean a ticket. The renewal notice or your state's DMV website shows the fee.
+
+@section 2 | General maintenance | Fluids, fuses, belts, lights and filters.
+
+@item 2a | Check the fluids
+@todo demonstrate how to check brake fluid, engine oil, coolant, power steering fluid, windshield washer fluid, transmission fluid, and the battery fluid (if possible) and terminals.
+!html <figure class="fig"><img src="assets/fig/under-hood.svg" alt="Top view of an engine compartment showing where to find the oil dipstick, coolant, brake fluid, washer fluid, battery, fuse box and air filter" loading="lazy"><figcaption>Use the owner's manual to find each one in your vehicle.</figcaption></figure>
+- **Engine oil:** pull the dipstick, wipe it, push it all the way in, pull it again. Oil should sit between the two marks and look amber to dark brown, not milky.
+- **Coolant:** look at the see-through reservoir. The level should be between MIN and MAX when cold.
+- **Brake fluid:** check the reservoir near the driver's side firewall. Low fluid can mean worn pads or a leak.
+- **Power steering:** many newer cars use electric steering and have no fluid. If yours has a reservoir, read the cap's dipstick.
+- **Washer fluid:** fill the blue-capped tank with washer fluid, not plain water, which can freeze.
+- **Transmission:** some cars have a dipstick (checked with the engine running and warm); many newer cars are sealed and checked by a shop.
+- **Battery:** look for white or green crust on the terminals and loose clamps. Most batteries are sealed, so there's no fluid to check.
+
+@item 2b | Fuses
+@todo locate the fuse boxes, find the type and size of the fuses, and demonstrate how to replace a burned-out fuse.
+Most cars have one fuse box under the hood and one inside, near the dashboard or kick panel. The cover or manual shows what each fuse protects. Blade fuses are color-coded by amps:
+|Color|Amps|
+|Tan|5|
+|Red|10|
+|Blue|15|
+|Yellow|20|
+|Clear|25|
+|Green|30|
+Turn the car off, pull the fuse with the plastic puller from the box, and look for a broken metal strip inside. Replace it with **the same amp rating** only. A fuse that keeps blowing means there's a problem to fix.
+
+@item 2c | Belts and hoses
+@todo demonstrate how to check the condition and tension of belts and hoses.
+With the engine **off and cool**, look at the serpentine belt for cracks, missing chunks, fraying or a shiny glazed surface. Press it midway between pulleys; it should feel tight (most move about half an inch). Squeeze the radiator and heater hoses: they should be firm, not mushy, cracked, bulging or leaking at the clamps.
+
+@item 2d | Lights
+@todo check all of the vehicle's lights, including interior lights, instrument lights, warning lights and exterior bulbs.
+With a helper outside, check headlights (low and high), parking lights, turn signals, hazards, brake lights (including the high center one), reverse lights and license plate light. Inside, check the dome light and dashboard lights. When you start the car, the warning lights should briefly light up and then go out.
+
+@item 2e | Air filter
+@todo locate and check the air filter or filters.
+Unclip the air filter box (usually a big black plastic box connected to the engine by a tube). Hold the filter up to a light. If you can't see light through it, or it's full of dirt and leaves, it needs replacing. Many cars also have a cabin air filter behind the glove box.
+
+@section 3 | Dashboard | Gauges, warning lights and messages.
+
+@item 3a | Gauges
+@todo explain the fuel gauge, speedometer, tachometer, oil pressure and engine temperature gauge, and point each one out.
+- **Speedometer:** how fast you're going.
+- **Tachometer:** how fast the engine is spinning, in thousands of revolutions per minute (RPM).
+- **Fuel gauge:** how much fuel is left; the arrow next to the pump icon shows which side the fuel door is on.
+- **Temperature gauge:** should stay near the middle. In the red means stop and let the engine cool.
+- **Oil pressure:** many cars show only a warning light instead of a gauge.
+
+@item 3b | Warning lights
+@todo explain the dashboard symbols and the difference between yellow and red ones, using the owner's manual if needed.
+!html <figure class="fig"><img src="assets/fig/dash-lights.svg" alt="Dashboard warning lights grouped by color: red means stop soon, yellow means check soon, green or blue means a system is on" loading="lazy"><figcaption>Red means a problem now. Yellow means get it checked soon.</figcaption></figure>
+@q The red oil-can light comes on while you're driving. What should you do?
+@a Pull over safely as soon as you can and turn off the engine. Low oil pressure can wreck an engine in minutes. Check the oil level and call for help instead of driving on.
+
+@item 3c | Driver information messages
+@todo explain the messages and alerts on the dashboard or driver information center, including maintenance reminders.
+Many cars show text messages like "Oil life 15%", "Maintenance required", "Low tire pressure, front left", or "Key not detected". The oil-life reminder is calculated from how the car is driven. After the oil is changed, it has to be reset (the manual shows how).
+
+@section 4 | Tires | Specs, pressure, alignment, wear and disposal.
+
+@item 4a | Tire specs
+@todo explain the difference between the tire manufacturer's and the vehicle manufacturer's specifications, and show where to find each.
+!html <figure class="fig"><img src="assets/fig/tire-sidewall.svg" alt="A tire sidewall code explained, and tread wear bars" loading="lazy"><figcaption>The sidewall describes the tire. The door sticker describes what your car needs.</figcaption></figure>
+The **tire maker's** specs are on the sidewall: size, load, speed rating and the **maximum** pressure the tire can hold. The **vehicle maker's** specs are on a sticker inside the driver's door jamb: the right tire size and the pressure to use for your car. Always inflate to the door sticker, not the sidewall.
+
+@item 4b | Check pressure and the spare
+@todo demonstrate how to check tire pressure and properly inflate a tire, and check the spare tire.
+Check when tires are **cold** (before driving or after sitting three hours). Unscrew the valve cap, press the gauge on firmly and read it. Add air in short bursts and check again until it matches the door sticker. Put the cap back. Don't forget the spare: many compact spares need 60 psi, and some cars have a repair kit instead of a spare.
+
+@item 4c | Wheel alignment
+@todo explain why wheel alignment matters to tire life, and explain caster, camber and toe adjustments.
+!html <figure class="fig"><img src="assets/fig/alignment.svg" alt="Camber, caster and toe wheel alignment angles" loading="lazy"><figcaption>Bad alignment makes tires scrub sideways and wear out early.</figcaption></figure>
+Hitting potholes and curbs can knock wheels out of line. Signs include the car pulling to one side, a crooked steering wheel, or tires worn on one edge.
+
+@item 4d | Wear bar indicator
+@todo explain the purpose of the lateral-wear bar indicator.
+Small raised bars molded across the bottom of the tread grooves. When the tread wears down level with them (2/32 inch), the tire no longer grips well on wet roads and must be replaced.
+
+@item 4e | Old tires
+@todo explain how to dispose of old tires according to local laws.
+Most states ban tires from regular trash and landfills because they trap water (breeding mosquitoes) and burn badly. Tire shops take old tires for a small fee when you buy new ones, and many counties hold tire collection days. Recycled tires become playground surfaces, asphalt and fuel.
+
+@section 5 | Engine | How it runs and what oil does.
+
+@item 5a | How an engine works
+@todo explain how an internal combustion engine works, the differences between gasoline and diesel engines, and how a gasoline-electric hybrid is powered.
+!html <figure class="fig"><img src="assets/fig/four-stroke.svg" alt="Intake, compression, power and exhaust strokes of a gasoline engine" loading="lazy"><figcaption>Suck, squeeze, bang, blow: four strokes for every power pulse.</figcaption></figure>
+Pistons move up and down and turn a **crankshaft**, which turns the wheels through the transmission. **Diesels** have no spark plugs, use higher compression, and get more pulling power and better mileage. A **hybrid** uses an electric motor at low speeds and to help the gas engine accelerate. It recharges its battery from the engine and from **regenerative braking**, where the motor acts as a generator while slowing down.
+
+@item 5b | Engine oil
+@todo discuss the purpose of engine oil and explain the API service code, the SAE number and the viscosity rating.
+Oil keeps metal parts from grinding against each other, carries away heat and dirt, and helps seal the pistons.
+- **SAE viscosity number**, like **5W-30**: the first number (with W for winter) is how easily it flows cold; lower is thinner and better for cold starts. The second number is how thick it stays when the engine is hot.
+- **API service "donut"** on the bottle shows the viscosity and the service category. Gasoline categories start with S (newer is later in the alphabet, like SP), and diesel categories start with C.
+
+@item 5c | Which oil and how much
+@todo explain where to find the recommended oil type and amount for the vehicle.
+The owner's manual lists it, usually in a "Specifications" or "Capacities" section, and many cars print it on the oil fill cap too. Example: "0W-20, 4.4 quarts with filter."
+
+@section 6 | Cooling system | Keeping the engine from overheating.
+
+@item 6a | Why coolant matters
+@todo explain why the cooling system needs coolant and why choosing the right type matters.
+Coolant (antifreeze mixed with water) carries heat from the engine to the radiator, keeps the system from freezing in winter or boiling in summer, and protects metal parts from rust. Different cars need different formulas, and mixing the wrong types can turn into sludge and cause damage. Go by the manual, not the color.
+
+@item 6b | Flushing coolant
+@todo explain how to flush and change the coolant, and how to dispose of the used coolant.
+With the engine **cold**, drain the old coolant from the radiator's drain valve into a pan, flush with water if the manual says to, close the valve, and refill with the right coolant mix. Run the engine with the heater on to push out air bubbles, then top off. Used coolant tastes sweet and is poisonous to pets and children. Never pour it on the ground or down a drain; take it in a sealed container to an auto parts store or hazardous waste site.
+
+@section 7 | Fuel system | Air, fuel and the onboard computer.
+
+@item 7a | Air and fuel together
+@todo explain how the air and fuel systems work together and why the engine needs an air filter and a fuel filter.
+The engine needs about 14.7 parts of air for every 1 part of gasoline (by weight) to burn cleanly. The **air filter** keeps dust from sanding down the inside of the engine. The **fuel filter** catches dirt and rust that could clog the injectors.
+
+@item 7b | Fuel injection and the computer
+@todo explain how fuel injection works and how the onboard computer works with it.
+Fuel injectors are tiny electric valves that spray a fine mist of fuel into the engine. The **engine computer** (ECU) reads sensors for air flow, engine speed, temperature and oxygen in the exhaust, then decides exactly how long to open each injector, many times a second. If something's wrong, it turns on the check engine light and saves a trouble code a scan tool can read.
+
+@section 8 | Ignition and electrical | Starting, charging, sparks and jump-starts.
+
+@item 8a | Diagram an electrical system
+@todo diagram and explain the parts of ONE: the starting and charging system, a hybrid or EV inverter, or the lighting system.
+!html <figure class="fig"><img src="assets/fig/starting-charging.svg" alt="The battery powers the starter through the ignition switch, the engine turns the alternator by a belt, and the alternator recharges the battery" loading="lazy"><figcaption>The starting and charging system is the easiest to diagram.</figcaption></figure>
+An **inverter** in a hybrid or EV changes the battery's DC power into AC for the motor, and back to DC when regenerative braking charges the battery. A **lighting system** runs from the battery through fuses, switches and relays to each bulb, then back through the car's metal frame (ground).
+
+@item 8b | Firing order
+@todo explain the engine's firing order.
+The cylinders don't all fire at once. They fire in a set order so the crankshaft gets smooth, balanced pushes. A common four-cylinder order is **1-3-4-2**. The order is often cast into the intake manifold or printed in the repair manual.
+
+@item 8c | Spark gap
+@todo explain the purpose of the spark gap.
+The spark plug's gap is the tiny space between its two electrodes, often less than a millimeter. Electricity jumps the gap to make the spark. Too small, and the spark is weak; too wide, and the spark may not jump at all, causing misfires. The manual gives the exact gap.
+
+@item 8d | Jumper cables
+@todo demonstrate how to safely connect jumper cables to a car battery.
+!html <figure class="fig"><img src="assets/fig/jump-start.svg" alt="Jumper cable order: red to dead positive, red to good positive, black to good negative, black to bare metal on the dead car" loading="lazy"><figcaption>The last clamp goes on bare metal, away from the battery, because a battery can give off explosive gas.</figcaption></figure>
+Wear safety glasses, and check the manual first: some cars (especially hybrids and EVs) have special jump-start points. Never let the clamps touch each other.
+
+@item 8e | EV range and charging
+@todo discuss what affects an electric vehicle's range, and explain how to recharge an electric or plug-in hybrid vehicle.
+Range drops in **cold weather** (the battery works less well and the heater uses power), at **high highway speeds**, with **heavy loads or towing**, on **hills**, and with **underinflated tires**.
+|Charger|Power|Roughly adds|
+|Level 1|Regular 120-volt outlet|3–5 miles of range per hour|
+|Level 2|240-volt outlet, like a dryer's|About 20–30 miles per hour|
+|DC fast|Public stations|Up to about 80% in 20–60 minutes|
+To charge, park, plug the connector into the charge port, and pay through the station's app or card reader if needed.
+
+@item 8f | Systems that need electricity
+@todo explain what other vehicle systems depend on a reliable electrical system.
+Nearly everything: fuel injection, the engine computer, ignition, power steering, ABS, airbags, lights, wipers, door locks, windows, the backup camera, GPS, the radio and climate control. In an EV, the electrical system **is** the drive system.
+
+@section 9 | Drive train | Getting power to the wheels.
+
+@item 9a | Diagram the drive train
+@todo diagram the drive train and explain its parts.
+!html <figure class="fig"><img src="assets/fig/drivetrain.svg" alt="Top views of front-wheel, rear-wheel and four-wheel drive cars showing the engine, transmission, driveshaft, differential and driven wheels" loading="lazy"><figcaption>Draw your family car's version for your counselor.</figcaption></figure>
+- **Transmission:** changes gears so the engine stays in its best speed range.
+- **Driveshaft:** a spinning tube that carries power from front to back.
+- **Differential:** lets the left and right wheels turn at different speeds in a turn.
+- **Axles:** carry power from the differential to the wheels.
+- **Transfer case:** in four-wheel drive, splits power between front and rear.
+
+@item 9b | Automatic or standard
+@todo explain the difference between automatic and standard transmissions.
+A **standard** (manual) transmission uses a clutch pedal and a stick shift; the driver picks each gear. An **automatic** shifts on its own using fluid pressure and the car's computer. Many newer cars use a **CVT**, which has no fixed gears and changes smoothly.
+
+@item 9c | Automatic transmission fluid
+@todo explain the types of automatic transmission fluid.
+Each automaker specifies its own fluid, such as Dexron, Mercon, ATF+4 or a special CVT fluid. They aren't interchangeable, and the wrong one can damage the transmission. Check the manual or the dipstick handle.
+
+@item 9d | Other drive train lubricants
+@todo explain the lubricants used in a standard transmission, a differential and a transfer case.
+These use thick **gear oil**, often rated like 75W-90, which protects gears under heavy pressure. Some manual transmissions use special manual transmission fluid or even ATF, and limited-slip differentials need an added friction modifier. Again, the manual names the right one.
+
+@item 9e | Front, rear or four-wheel drive
+@todo explain the difference between front-wheel, rear-wheel and four-wheel drive.
+- **Front-wheel drive:** the front wheels pull. Good traction in rain and snow because the engine's weight sits on them. Most cars.
+- **Rear-wheel drive:** the rear wheels push. Better for towing and handling. Many trucks and sports cars.
+- **Four-wheel or all-wheel drive:** power goes to all four wheels. Best traction off-road and in snow, but uses more fuel.
+
+@section 10 | Brakes | How they work and how to check them.
+
+@item 10a | How brakes work
+@todo explain the brake system, including antilock brakes, and how it works.
+!html <figure class="fig"><img src="assets/fig/brakes.svg" alt="Brake pedal pushing fluid to a caliper, and a disc brake compared with a drum brake" loading="lazy"><figcaption>Brakes turn motion into heat through friction.</figcaption></figure>
+Pressing the pedal pushes fluid from the master cylinder through the lines. Because fluid can't be squeezed, it pushes the brake parts at each wheel with great force. **ABS** watches each wheel's speed; if one starts to lock up and skid, it rapidly releases and reapplies that brake. Keep firm pressure on the pedal and steer, and don't pump it.
+
+@item 10b | Disc or drum
+@todo explain the differences between disc and drum brakes.
+**Disc brakes** squeeze a spinning rotor with pads, cool quickly and work well when wet. **Drum brakes** push curved shoes outward inside a spinning drum. They cost less and are often used on rear wheels and for the parking brake.
+
+@item 10c | Check the brakes
+@todo demonstrate how to check a vehicle's brakes and recommend repairs if needed.
+- **Fluid:** level between the marks; fluid should be clear to amber, not dark brown.
+- **Pads:** look through the wheel spokes. Less than about 1/8 inch (3 mm) of pad left means it's time to replace them.
+- **Rotors:** deep grooves or a raised lip at the edge need attention.
+- **Sounds and feel:** squealing (many pads have a built-in squealer), grinding, pulling to one side, a soft or sinking pedal, or shaking when stopping.
+Write down what you found and what you'd recommend.
+
+@section 11 | Projects | Pick two.
+
+@item 11 | Two projects
+@todo do TWO: (a) compare three vehicles you'd like to buy (one new, one used), including insurance costs, complete the pamphlet's operation and maintenance chart, and work out the cost per mile; (b) clean a vehicle inside and out, wax it, and use a vinyl and rubber protectant, explaining clear-coat paint and why protectant matters; (c) find the manufacturer's jack, place it correctly and change a tire; or (d) change the oil and filter and explain how to dispose of the old oil and filter.
+## Try it: cost per mile
+!htmlblock
+<div class="lab" id="cpm-tool">
+<p class="muted">For option (a). Enter yearly numbers for one vehicle.</p>
+<div class="cpm-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+<label>Miles per year<br><input type="number" id="cpm-miles" value="12000" min="1"></label>
+<label>Miles per gallon<br><input type="number" id="cpm-mpg" value="28" min="1"></label>
+<label>Fuel price per gallon ($)<br><input type="number" id="cpm-fuel" value="3.10" step="0.01" min="0"></label>
+<label>Insurance per year ($)<br><input type="number" id="cpm-ins" value="1800" min="0"></label>
+<label>Maintenance and tires per year ($)<br><input type="number" id="cpm-maint" value="700" min="0"></label>
+<label>Value lost per year ($)<br><input type="number" id="cpm-dep" value="2500" min="0"></label>
+<label>Registration and fees per year ($)<br><input type="number" id="cpm-reg" value="100" min="0"></label>
+</div>
+<p aria-live="polite" style="font-size:20px;margin:16px 0 0"><strong>Cost per mile: <span id="cpm-out"></span></strong></p>
+<p class="muted" id="cpm-detail"></p>
+</div>
+<style>#cpm-tool input{width:100%;font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px;box-sizing:border-box}</style>
+<script>
+(function(){var ids=['miles','mpg','fuel','ins','maint','dep','reg'];function v(k){return parseFloat(document.getElementById('cpm-'+k).value)||0;}
+function run(){var m=v('miles'),g=v('mpg'),fuel=g>0?m/g*v('fuel'):0,tot=fuel+v('ins')+v('maint')+v('dep')+v('reg');
+document.getElementById('cpm-out').textContent=m>0?('$'+(tot/m).toFixed(2)):'enter miles';
+document.getElementById('cpm-detail').textContent='Fuel $'+Math.round(fuel).toLocaleString()+' + other costs $'+Math.round(tot-fuel).toLocaleString()+' = $'+Math.round(tot).toLocaleString()+' a year.';}
+ids.forEach(function(k){document.getElementById('cpm-'+k).addEventListener('input',run);});run();})();
+</script>
+!endhtml
+- **(b)** Clear coat is a thin, see-through layer that protects the colored paint. Wash in the shade with car soap (not dish soap, which strips wax), use clean microfiber cloths, and wax to protect the clear coat from sun and bird droppings. Protectant keeps rubber seals and plastic from drying out and cracking.
+- **(c)** Park on flat ground, set the parking brake, chock a wheel, and loosen the lug nuts before jacking. Put the jack only at the lift point shown in the manual. Tighten lug nuts in a star pattern.
+- **(d)** Used oil can be recycled. Pour it into a sealed container and take it and the drained filter to an auto parts store or recycling center. A single oil change can pollute a huge amount of water if dumped.
+
+@section 12 | Careers | Explore the automotive industry.
+
+@item 12 | Automotive careers
+@todo find out about three careers in the automotive industry, pick one, learn the education, training and experience it needs, and discuss why it might interest you.
+Ideas: automotive or diesel technician, EV technician, collision repair technician, service advisor, parts manager, automotive engineer, car designer, race team mechanic, dealership manager. Technicians often train at a technical school or community college and earn ASE certifications.
