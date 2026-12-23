@@ -49,6 +49,11 @@ Super Scout Study Guides</a>
 <div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Artificial Intelligence page, which lists the 2025 version (Scouting America Requirements 33216). This badge has no printed pamphlet; Scouting America suggests asking its Scoutly chatbot on scouting.org about each requirement. You still need a registered counselor.</p>
 <p>AI is already part of your day: the maps app that reroutes you, the video site that picks what's next, the spam filter that cleans your inbox. This badge explains how it works, where its limits are, and how to use it responsibly. A good rule all the way through: AI is a tool to help you think, not a way to skip thinking. Ask your parent or guardian before signing up for any AI tool, since many have age limits.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-ai-terms">Speak AI</a></li><li><a href="#play-ai-not">AI or Not?</a></li><li><a href="#play-ai-time">AI through time</a></li><li><a href="#play-ai-auto">Build a workflow</a></li><li><a href="#play-ai-ethics">What would you do?</a></li><li><a href="#play-ai-fake">Deepfake response</a></li><li><a href="#play-ai-train">Train a tiny AI</a></li><li><a href="#play-ai-prompt">Prompt builder</a></li></ul>
+</nav>
 <div class="layout">
 <nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
@@ -62,7 +67,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-7">Practical application</a></li>
 <li><a href="#req-8">Careers</a></li>
 </ol>
-<ul><li><a href="#tracker">Progress tracker</a></li></ul>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 18 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -75,7 +80,7 @@ Super Scout Study Guides</a>
 <p class="short">Sixteen terms to know.</p>
 
 <details class="part" id="part-1">
-<summary><span class="itemno">1</span> <span>Define the key terms</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1</span> <span>Define the key terms</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: define these terms and share them with your counselor: artificial intelligence, AI agents, automation, basic programming, bots, data, databases, digital workers, general AI, machine learning, narrow AI, superintelligent AI, tasks, triggers, workflows and variables.</p>
 <figure class="fig"><img src="assets/fig/ai-family.svg" alt="Nested boxes: AI contains machine learning, which contains deep learning; plus narrow, general and superintelligent AI" loading="lazy"><figcaption>How the big AI terms fit together.</figcaption></figure>
@@ -100,6 +105,7 @@ Super Scout Study Guides</a>
 <tr><td>Variable</td><td>A named value that can change, like today's temperature</td></tr>
 </tbody></table></div>
 <figure class="fig"><img src="assets/fig/automation-flow.svg" alt="A trigger at 6:30 a.m. starts three tasks in a workflow" loading="lazy"><figcaption>Trigger, tasks and workflow in one picture.</figcaption></figure>
+<section data-play="ai-terms" id="play-ai-terms"><p class="notice"><strong>Activity: Speak AI.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="1"> My counselor has signed off 1</label>
 </div>
 </details>
@@ -121,45 +127,23 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-2d">
-<summary><span class="itemno">2d</span> <span>"AI or Not?"</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2d</span> <span>"AI or Not?"</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: play 10 rounds of the "AI or Not?" game with your counselor, decide whether each scenario uses AI, and discuss your answers.</p>
 <p>Your counselor runs the official game. Warm up with the practice version below. The key question: does it <strong>learn from data or make a judgment</strong>, or does it just <strong>follow a fixed rule</strong>?</p>
-<div class="lab" id="ai-or-not">
-<p id="aon-q" style="font-weight:700;font-size:20px;margin:0 0 12px"></p>
-<p><button type="button" class="btn btn-small" id="aon-ai">AI</button> <button type="button" class="btn btn-outline btn-small" id="aon-not">Not AI</button></p>
-<p id="aon-fb" aria-live="polite" style="min-height:3.2em"></p>
-<p><button type="button" class="btn btn-outline btn-small" id="aon-next">Next scenario</button> <span id="aon-score" style="margin-left:10px;font-weight:700"></span></p>
-</div>
-<script>
-(function(){var Q=[
-['A phone unlocks when it recognizes your face.',1,'AI: it learned what your face looks like from examples.'],
-['A microwave stops after the 2 minutes you set.',0,'Not AI: a fixed timer, no learning or judgment.'],
-['A streaming app suggests a show based on what you watched.',1,'AI: it learns your patterns and predicts what you will like.'],
-['A light turns on when a motion sensor sees movement.',0,'Not AI: a simple if-this-then-that rule (that is automation).'],
-['An email app moves a scam message to the spam folder.',1,'AI: spam filters learn from millions of examples of spam.'],
-['A calculator adds 47 + 85.',0,'Not AI: it follows exact math rules.'],
-['A maps app predicts traffic and finds a faster route.',1,'AI: it learns traffic patterns from lots of data.'],
-['A thermostat switches on the heat at 6:00 a.m. every day.',0,'Not AI: a schedule (automation), unless it learns your habits on its own.'],
-['A chatbot writes a poem about camping.',1,'AI: a language model generates new text from patterns it learned.'],
-['A vending machine gives a soda when you press B4.',0,'Not AI: a fixed button-to-product rule.'],
-['A photo app finds all your pictures with dogs in them.',1,'AI: image recognition learned what dogs look like.'],
-['A traffic light changes every 60 seconds.',0,'Not AI: a fixed timer.']];
-var i=-1,score=0,asked=0,done=false,q=document.getElementById('aon-q'),fb=document.getElementById('aon-fb'),sc=document.getElementById('aon-score');
-function next(){i=(i+1)%Q.length;done=false;q.textContent=Q[i][0];fb.textContent='';}
-function ans(a){if(done)return;done=true;asked++;var ok=(a===Q[i][1]);if(ok)score++;fb.textContent=(ok?'Right! ':'Not quite. ')+Q[i][2];sc.textContent=score+' of '+asked+' right';}
-document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});document.getElementById('aon-not').addEventListener('click',function(){ans(0);});document.getElementById('aon-next').addEventListener('click',next);next();})();
-</script>
+<section data-play="ai-not" id="play-ai-not"><p class="notice"><strong>Activity: AI or Not?.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="2d"> My counselor has signed off 2d</label>
 </div>
 </details>
 
 <details class="part" id="part-2e">
-<summary><span class="itemno">2e</span> <span>AI timeline</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2e</span> <span>AI timeline</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: create a timeline with five key milestones in the development of AI.</p>
 <figure class="fig"><img src="assets/fig/ai-timeline.svg" alt="Timeline of AI milestones from 1950 to 2022" loading="lazy"><figcaption>Pick five of these, or research others, for your own timeline.</figcaption></figure>
 <p>Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a desert race (2005); voice assistants on phones (2011).</p>
+<section data-play="ai-time" id="play-ai-time"><p class="notice"><strong>Activity: AI through time.</strong> Turn on JavaScript to play it.</p></section>
+<p class="src">Checked against: <a href="https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai">Live Science: turning points in AI</a></p>
 <label class="markdone"><input type="checkbox" data-track="2e"> My counselor has signed off 2e</label>
 </div>
 </details>
@@ -182,10 +166,11 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 </details>
 
 <details class="part" id="part-3d">
-<summary><span class="itemno">3d</span> <span>How automation helps</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3d</span> <span>How automation helps</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how automation performs repetitive tasks without a person, and how it reduces errors and saves resources.</p>
 <p>A machine does the same steps the same way every time and doesn't get tired or bored, so it makes fewer mistakes on repetitive work. It can run all night, use exactly the right amount of material, and free people for jobs that need creativity and judgment.</p>
+<section data-play="ai-auto" id="play-ai-auto"><p class="notice"><strong>Activity: Build a workflow.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="3d"> My counselor has signed off 3d</label>
 </div>
 </details>
@@ -204,6 +189,7 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 <tr><td>1968</td><td>The programmable logic controller (PLC) runs factory machines</td></tr>
 <tr><td>2000s</td><td>Software robots automate office tasks</td></tr>
 </tbody></table></div>
+<p class="src">Checked against: <a href="https://aventine.org/robotics/history-of-robotics">Aventine: a short history of robotics</a>; <a href="https://control.com/technical-articles/origin-story-meet-unimate-the-first-industrial-robot/">Control.com: Unimate, the first industrial robot</a></p>
 <label class="markdone"><input type="checkbox" data-track="3e"> My counselor has signed off 3e</label>
 </div>
 </details>
@@ -227,10 +213,11 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 </details>
 
 <details class="part" id="part-4b">
-<summary><span class="itemno">4b</span> <span>"What Would You Do?"</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>"What Would You Do?"</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: play and discuss five rounds of the "What Would You Do?" ethical scenarios with your counselor.</p>
 <p>Practice thinking through situations like these: a friend asks you to use AI to write their whole essay; an AI chatbot gives you a medical tip; you could make a funny AI picture of a classmate. Ask: Is it honest? Could it hurt someone? Would I be OK if everyone knew?</p>
+<section data-play="ai-ethics" id="play-ai-ethics"><p class="notice"><strong>Activity: What would you do?.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="4b"> My counselor has signed off 4b</label>
 </div>
 </details>
@@ -274,10 +261,11 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 </details>
 
 <details class="part" id="part-5b">
-<summary><span class="itemno">5b</span> <span>If a deepfake affects you</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span>If a deepfake affects you</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe what to do if you or someone you know is affected by a deepfake.</p>
-<p>Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying, threatening or sexual, adults should report it to the school and the police. Support the person it targeted.</p>
+<p>Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying or threatening, adults should report it to the school and the police. <strong>If it's a sexual picture of anyone under 18, don't save or send it, not even as proof.</strong> Tell a trusted adult right away and let them report it. Support the person it targeted.</p>
+<section data-play="ai-fake" id="play-ai-fake"><p class="notice"><strong>Activity: Deepfake response.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="5b"> My counselor has signed off 5b</label>
 </div>
 </details>
@@ -286,21 +274,23 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 <p class="short">Using AI well.</p>
 
 <details class="part" id="part-6a">
-<summary><span class="itemno">6a</span> <span>How AI learns and its limits</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6a</span> <span>How AI learns and its limits</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss how AI learns and its limitations.</p>
 <p>Machine learning finds patterns in huge amounts of examples. A model shown millions of cat photos learns what "cat" looks like; a chatbot learns which words tend to follow others. Limits: it only knows what was in its training data, can be out of date, can copy biases, doesn't truly understand, and can make up facts confidently.</p>
+<section data-play="ai-train" id="play-ai-train"><p class="notice"><strong>Activity: Train a tiny AI.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="6a"> My counselor has signed off 6a</label>
 </div>
 </details>
 
 <details class="part" id="part-6b-c">
-<summary><span class="itemno">6b-c</span> <span>Communicating with AI and prompt engineering</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6b-c</span> <span>Communicating with AI and prompt engineering</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: identify five ways to communicate effectively with AI, and explain why prompt engineering matters for better output.</p>
 <p><strong>Prompt engineering</strong> means writing instructions that get useful results.</p>
 <figure class="fig"><img src="assets/fig/prompts.svg" alt="A vague prompt compared with a clear prompt" loading="lazy"><figcaption>Same tool, very different results.</figcaption></figure>
 <p>Five methods: give context (who you are), state the task clearly, add details and limits, ask for a format (list, table, 100 words), and refine by following up ("make it simpler").</p>
+<section data-play="ai-prompt" id="play-ai-prompt"><p class="notice"><strong>Activity: Prompt builder.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="6b-c"> My counselor has signed off 6b-c</label>
 </div>
 </details>
@@ -337,6 +327,15 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 <label class="markdone"><input type="checkbox" data-track="8"> My counselor has signed off 8</label>
 </div>
 </details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouting.org/merit-badges/artificial-intelligence/">Scouting America: official requirements</a></li>
+<li><a href="https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai">Live Science: turning points in AI</a></li>
+<li><a href="https://aventine.org/robotics/history-of-robotics">Aventine: a short history of robotics</a></li>
+<li><a href="https://control.com/technical-articles/origin-story-meet-unimate-the-first-industrial-robot/">Control.com: Unimate, the first industrial robot</a></li>
+</ul>
 
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
@@ -378,5 +377,7 @@ document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});
 </div>
 </footer>
 <script src="assets/app.js"></script>
+<script src="assets/play/play.js" defer></script>
+<script src="assets/play/ai.js" defer></script>
 </body>
 </html>

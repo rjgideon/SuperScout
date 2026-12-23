@@ -31,6 +31,7 @@ The other eight badges can be any you choose. Study guides for Eagle-required ba
 > Citizenship in Society was discontinued on February 27, 2026, which dropped the Eagle-required list from 14 to 13 and raised electives from 7 to 8. A Life Scout who started it before that date may, with council approval, count it toward Eagle if it is finished by December 31, 2026. Check with your Scoutmaster and council if this applies to you.
 @q You earned both Environmental Science and Sustainability. How do they count?
 @a One counts as Eagle-required (3i); the other counts as one of your eight electives.
+@src Scouting America: Citizenship in Society discontinuance | https://www.scouting.org/program-updates/citizenship-in-society-merit-badge-discontinuance/
 
 @item 3a | First Aid
 @todo earn the First Aid merit badge.

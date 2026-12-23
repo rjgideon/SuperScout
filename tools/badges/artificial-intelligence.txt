@@ -30,6 +30,7 @@
 | Workflow | A chain of tasks that happen in order |
 | Variable | A named value that can change, like today's temperature |
 !html <figure class="fig"><img src="assets/fig/automation-flow.svg" alt="A trigger at 6:30 a.m. starts three tasks in a workflow" loading="lazy"><figcaption>Trigger, tasks and workflow in one picture.</figcaption></figure>
+!play ai-terms
 
 @section 2 | AI basics | Where AI shows up, a game, and a timeline.
 
@@ -42,38 +43,14 @@
 @item 2d | "AI or Not?"
 @todo play 10 rounds of the "AI or Not?" game with your counselor, decide whether each scenario uses AI, and discuss your answers.
 Your counselor runs the official game. Warm up with the practice version below. The key question: does it **learn from data or make a judgment**, or does it just **follow a fixed rule**?
-!htmlblock
-<div class="lab" id="ai-or-not">
-<p id="aon-q" style="font-weight:700;font-size:20px;margin:0 0 12px"></p>
-<p><button type="button" class="btn btn-small" id="aon-ai">AI</button> <button type="button" class="btn btn-outline btn-small" id="aon-not">Not AI</button></p>
-<p id="aon-fb" aria-live="polite" style="min-height:3.2em"></p>
-<p><button type="button" class="btn btn-outline btn-small" id="aon-next">Next scenario</button> <span id="aon-score" style="margin-left:10px;font-weight:700"></span></p>
-</div>
-<script>
-(function(){var Q=[
-['A phone unlocks when it recognizes your face.',1,'AI: it learned what your face looks like from examples.'],
-['A microwave stops after the 2 minutes you set.',0,'Not AI: a fixed timer, no learning or judgment.'],
-['A streaming app suggests a show based on what you watched.',1,'AI: it learns your patterns and predicts what you will like.'],
-['A light turns on when a motion sensor sees movement.',0,'Not AI: a simple if-this-then-that rule (that is automation).'],
-['An email app moves a scam message to the spam folder.',1,'AI: spam filters learn from millions of examples of spam.'],
-['A calculator adds 47 + 85.',0,'Not AI: it follows exact math rules.'],
-['A maps app predicts traffic and finds a faster route.',1,'AI: it learns traffic patterns from lots of data.'],
-['A thermostat switches on the heat at 6:00 a.m. every day.',0,'Not AI: a schedule (automation), unless it learns your habits on its own.'],
-['A chatbot writes a poem about camping.',1,'AI: a language model generates new text from patterns it learned.'],
-['A vending machine gives a soda when you press B4.',0,'Not AI: a fixed button-to-product rule.'],
-['A photo app finds all your pictures with dogs in them.',1,'AI: image recognition learned what dogs look like.'],
-['A traffic light changes every 60 seconds.',0,'Not AI: a fixed timer.']];
-var i=-1,score=0,asked=0,done=false,q=document.getElementById('aon-q'),fb=document.getElementById('aon-fb'),sc=document.getElementById('aon-score');
-function next(){i=(i+1)%Q.length;done=false;q.textContent=Q[i][0];fb.textContent='';}
-function ans(a){if(done)return;done=true;asked++;var ok=(a===Q[i][1]);if(ok)score++;fb.textContent=(ok?'Right! ':'Not quite. ')+Q[i][2];sc.textContent=score+' of '+asked+' right';}
-document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});document.getElementById('aon-not').addEventListener('click',function(){ans(0);});document.getElementById('aon-next').addEventListener('click',next);next();})();
-</script>
-!endhtml
+!play ai-not
 
 @item 2e | AI timeline
 @todo create a timeline with five key milestones in the development of AI.
 !html <figure class="fig"><img src="assets/fig/ai-timeline.svg" alt="Timeline of AI milestones from 1950 to 2022" loading="lazy"><figcaption>Pick five of these, or research others, for your own timeline.</figcaption></figure>
 Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a desert race (2005); voice assistants on phones (2011).
+!play ai-time
+@src Live Science: turning points in AI | https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai
 
 @section 3 | Automation basics | Machines doing repeated work.
 
@@ -87,6 +64,7 @@ Automation follows set rules; AI makes judgments. Many systems combine both.
 @item 3d | How automation helps
 @todo explain how automation performs repetitive tasks without a person, and how it reduces errors and saves resources.
 A machine does the same steps the same way every time and doesn't get tired or bored, so it makes fewer mistakes on repetitive work. It can run all night, use exactly the right amount of material, and free people for jobs that need creativity and judgment.
+!play ai-auto
 
 @item 3e | Automation timeline
 @todo create a timeline of five significant milestones in automation.
@@ -97,6 +75,8 @@ A machine does the same steps the same way every time and doesn't get tired or b
 | 1961 | Unimate, the first industrial robot, works in a car factory |
 | 1968 | The programmable logic controller (PLC) runs factory machines |
 | 2000s | Software robots automate office tasks |
+@src Aventine: a short history of robotics | https://aventine.org/robotics/history-of-robotics
+@src Control.com: Unimate, the first industrial robot | https://control.com/technical-articles/origin-story-meet-unimate-the-first-industrial-robot/
 
 @section 4 | Ethics in AI | Using AI fairly and honestly.
 
@@ -111,6 +91,7 @@ A machine does the same steps the same way every time and doesn't get tired or b
 @item 4b | "What Would You Do?"
 @todo play and discuss five rounds of the "What Would You Do?" ethical scenarios with your counselor.
 Practice thinking through situations like these: a friend asks you to use AI to write their whole essay; an AI chatbot gives you a medical tip; you could make a funny AI picture of a classmate. Ask: Is it honest? Could it hurt someone? Would I be OK if everyone knew?
+!play ai-ethics
 
 @item 4c | Your own AI guidelines
 @todo develop your own ethical guidelines for using AI.
@@ -134,19 +115,22 @@ A **deepfake** is a video, picture or voice recording made or changed by AI to s
 
 @item 5b | If a deepfake affects you
 @todo describe what to do if you or someone you know is affected by a deepfake.
-Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying, threatening or sexual, adults should report it to the school and the police. Support the person it targeted.
+Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying or threatening, adults should report it to the school and the police. **If it's a sexual picture of anyone under 18, don't save or send it, not even as proof.** Tell a trusted adult right away and let them report it. Support the person it targeted.
+!play ai-fake
 
 @section 6 | Developing AI skills | Using AI well.
 
 @item 6a | How AI learns and its limits
 @todo discuss how AI learns and its limitations.
 Machine learning finds patterns in huge amounts of examples. A model shown millions of cat photos learns what "cat" looks like; a chatbot learns which words tend to follow others. Limits: it only knows what was in its training data, can be out of date, can copy biases, doesn't truly understand, and can make up facts confidently.
+!play ai-train
 
 @item 6b-c | Communicating with AI and prompt engineering
 @todo identify five ways to communicate effectively with AI, and explain why prompt engineering matters for better output.
 **Prompt engineering** means writing instructions that get useful results.
 !html <figure class="fig"><img src="assets/fig/prompts.svg" alt="A vague prompt compared with a clear prompt" loading="lazy"><figcaption>Same tool, very different results.</figcaption></figure>
 Five methods: give context (who you are), state the task clearly, add details and limits, ask for a format (list, table, 100 words), and refine by following up ("make it simpler").
+!play ai-prompt
 
 @item 6d | Three clear instructions for school
 @todo demonstrate three examples of writing clear instructions for a school-related task.

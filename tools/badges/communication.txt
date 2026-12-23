@@ -23,11 +23,14 @@
 | To be persuaded | Someone wants you to agree or buy | An ad, a campaign speech, a friend pitching a movie |
 | To enjoy | For fun or beauty | Music, a funny podcast, a campfire story |
 | To understand feelings | Someone needs to be heard | A friend tells you a bad day story |
+!play cm-listen
+@src Wisconsin Technical Colleges: types of listening | https://wtcs.pressbooks.pub/communications/chapter/3-1-types-of-listening/
 ## What to look for
 Whatever you choose, look for patterns. Do you text more than you talk? Do you interrupt? Which method do people answer fastest? Then pick one or two ways to improve, like putting the phone away during dinner conversations.
 @discuss What surprised you about your own habits, and what one change will you try this week?
 @q Your grandmother lost her hearing aid, and you need to tell her the troop dinner moved to 6 p.m. Which methods would be poor choices, and why?
 @a A phone call would be a poor choice because she may not hear it clearly. A written note, a text or showing her the new time on paper would work better. That's the kind of thinking option (d) asks for.
+!play cm-channel
 
 @section 2 | Present yourself or persuade | Pick one: show who you are, or sell an idea.
 
@@ -43,6 +46,7 @@ A simple pitch has four parts:
 - **Solution and benefits:** what your choice does, and why it's better than the alternatives. Benefits beat features: "never locked out again" sells better than "Bluetooth tracker."
 - **Ask:** tell the listener exactly what you want them to do.
 Expect questions and objections ("It costs too much"), and plan an answer for the two most likely ones.
+!play cm-benefit
 @discuss Which part of your presentation worked best, and what would you change if you did it again?
 @q What's the difference between a feature and a benefit?
 @a A feature is what a product has or does ("waterproof"). A benefit is what that means for the person ("your phone survives the canoe trip"). People are persuaded by benefits.
@@ -53,7 +57,7 @@ Expect questions and objections ("It costs too much"), and plan an answer for th
 @todo write a five-minute speech and give it at a group meeting.
 !html <figure class="fig"><img src="assets/fig/speech-structure.svg" alt="A speech split into opening, body and closing, with the body taking most of the time" loading="lazy"><figcaption>Most of your five minutes goes to the body.</figcaption></figure>
 ## Planning
-A group meeting can be your troop or patrol meeting, a class or a club, as long as your counselor agrees. Five minutes is about 600 to 700 spoken words. Pick a topic you know or care about: a trip you took, how to do a skill, why something matters.
+A group meeting can be your troop or patrol meeting, a class or a club, as long as your counselor agrees. Five minutes is about 625 to 750 spoken words. Pick a topic you know or care about: a trip you took, how to do a skill, why something matters.
 ## A simple structure
 - **Opening (30 seconds):** a story, question or surprising fact, then tell them what you'll cover.
 - **Body (about 4 minutes):** two or three main points, each with an example or story.
@@ -64,6 +68,8 @@ A group meeting can be your troop or patrol meeting, a class or a club, as long 
 - Use note cards with key words, not a full script, so you look at the audience.
 - Slow down. Nervous speakers rush. Pause after important points.
 - Pick three friendly faces in different parts of the room and talk to them.
+!play ps-structure
+@src University of Minnesota: vocal delivery | https://open.lib.umn.edu/commpractice/chapter/vocal-delivery/
 @q You practiced and your speech runs 7 minutes. What should you cut first?
 @a Cut a whole point or example rather than speaking faster. A rushed talk is harder to follow than a shorter one.
 
@@ -95,6 +101,7 @@ Active listening means focusing on what the speaker is saying, not on what you'l
 - Give each viewpoint in a fair, neutral way, with its main reasons.
 - Use neutral words: "argued" or "said," not "claimed" or "ranted."
 - Keep your own opinion out of the report. You can share it with your counselor afterward if asked.
+!play cm-fair
 @q A speaker you disagree with made a good point. Does it belong in your report?
 @a Yes. An objective report includes every side's strongest points, whether or not you agree.
 
@@ -113,6 +120,7 @@ Scouts already know a good teaching method from rank advancement:
 Pictures, a poster, a short handout, real equipment or a slide show all help. Pick what fits the skill: a knot needs rope, not slides.
 ## Checking learning
 Decide before you start how you'll know it worked. For a skill, the learner shows it on their own. For information, they explain it back or answer a few questions.
+!play cm-edge
 @q How is this requirement different from the speech in requirement 3?
 @a The goal here isn't just to deliver a message but to make sure someone else can now do or explain something. You have to check the result.
 
@@ -126,7 +134,7 @@ Keep it short (most papers want about 150 to 250 words), make one clear point, s
 ## Option (b): webpage or blog
 You don't have to publish it online. **If you do, get permission from your parent or guardian and your counselor first,** and follow Scouting America's digital safety guidelines: no home address, school name or personal phone number.
 ## Option (c): print piece
-Free tools like Google Docs, Canva or Microsoft Publisher work fine. Use a clear headline, short paragraphs, one or two fonts and plenty of white space.
+Free tools like Google Docs, Canva or Microsoft Word work fine. Use a clear headline, short paragraphs, one or two fonts and plenty of white space.
 @q You want to put a photo of your patrol on your blog. What should you do first?
 @a Get permission from the people in the photo (and their parents for youth), and your own parent or guardian and counselor if you're publishing it.
 
@@ -143,6 +151,7 @@ Free tools like Google Docs, Canva or Microsoft Publisher work fine. Use a clear
 - Rehearse with everyone who has a role, then serve as master of ceremonies (MC).
 ## Being a good MC
 An MC keeps things moving and makes everyone else look good. Introduce each part and person clearly, keep an eye on the clock, and have a backup plan (an extra song or skit) if something runs short.
+!play cm-court
 @discuss What would you do if a Scout scheduled for a skit didn't show up?
 
 @section 9 | Careers | Research communication careers.

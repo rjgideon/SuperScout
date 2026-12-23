@@ -49,6 +49,11 @@ Super Scout Study Guides</a>
 <div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Programming page, which lists the 2025 version (Scouting America Requirements 33216).</p>
 <p>The heart of this badge is requirement 5: three programs in three different languages and environments. Each must take input, make a decision, compute something and show output. Talk with your counselor early about which languages to use; Scratch, Python and JavaScript make a good beginner trio, and all three are free.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-pg-history">Languages through time</a></li><li><a href="#play-pg-lang">Pick a language</a></li><li><a href="#play-pg-license">Can I do that?</a></li><li><a href="#play-pg-robot">Robot trail</a></li><li><a href="#play-pg-order">Put the program together</a></li><li><a href="#play-pg-bugs">Bug hunt</a></li></ul>
+</nav>
 <div class="layout">
 <nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
@@ -60,7 +65,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-5">Project</a></li>
 <li><a href="#req-6">Careers or a hobby</a></li>
 </ol>
-<ul><li><a href="#tracker">Progress tracker</a></li></ul>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 12 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -98,7 +103,7 @@ Super Scout Study Guides</a>
 <p class="short">How programming got here.</p>
 
 <details class="part" id="part-2">
-<summary><span class="itemno">2</span> <span>History of programming</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2</span> <span>History of programming</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss the history of programming and how languages evolved, including at least three milestones.</p>
 <figure class="fig"><img src="assets/fig/prog-timeline.svg" alt="A timeline of programming from Ada Lovelace in 1843 through FORTRAN, C, Python, JavaScript and Scratch to AI coding assistants" loading="lazy"><figcaption>Pick three milestones for your counselor.</figcaption></figure>
@@ -117,6 +122,8 @@ Super Scout Study Guides</a>
 <tr><td>2020s</td><td>AI assistants help programmers write and check code</td></tr>
 </tbody></table></div>
 <p>The big trend: each step made languages closer to human thinking and further from the machine's 1s and 0s.</p>
+<section data-play="pg-history" id="play-pg-history"><p class="notice"><strong>Activity: Languages through time.</strong> Turn on JavaScript to play it.</p></section>
+<p class="src">Checked against: <a href="https://www.computerhistory.org/timeline/software-languages">Computer History Museum: software and languages timeline</a></p>
 <label class="markdone"><input type="checkbox" data-track="2"> My counselor has signed off 2</label>
 </div>
 </details>
@@ -125,7 +132,7 @@ Super Scout Study Guides</a>
 <p class="short">Languages today and devices you use.</p>
 
 <details class="part" id="part-3a">
-<summary><span class="itemno">3a</span> <span>Five popular languages</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span>Five popular languages</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: list five popular programming languages, and describe which industries mainly use them and why.</p>
 <div class="table-box"><table>
@@ -139,6 +146,7 @@ Super Scout Study Guides</a>
 <tr><td>SQL</td><td>Banking, retail, any database</td><td>Built for asking questions of data</td></tr>
 <tr><td>Swift</td><td>iPhone and Mac apps</td><td>Apple's own language</td></tr>
 </tbody></table></div>
+<section data-play="pg-lang" id="play-pg-lang"><p class="notice"><strong>Activity: Pick a language.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="3a"> My counselor has signed off 3a</label>
 </div>
 </details>
@@ -179,7 +187,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4c">
-<summary><span class="itemno">4c</span> <span>Freeware, open source and commercial</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4c</span> <span>Freeware, open source and commercial</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the differences between freeware, open-source and commercial software, and why it's important to respect the terms of use of each.</p>
 <figure class="fig"><img src="assets/fig/licenses.svg" alt="Four kinds of software licenses from public domain and open source to freeware and commercial" loading="lazy"><figcaption>Always read the license before you copy or share code.</figcaption></figure>
@@ -191,6 +199,7 @@ Super Scout Study Guides</a>
 <tr><td>Commercial</td><td>Paid</td><td>No</td></tr>
 </tbody></table></div>
 <p>Respecting terms of use is a matter of honesty and law: a Scout is trustworthy. Open-source licenses often require you to give credit or share your changes.</p>
+<section data-play="pg-license" id="play-pg-license"><p class="notice"><strong>Activity: Can I do that?.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="4c"> My counselor has signed off 4c</label>
 </div>
 </details>
@@ -199,19 +208,20 @@ Super Scout Study Guides</a>
 <p class="short">Three programs in three languages.</p>
 
 <details class="part" id="part-5a">
-<summary><span class="itemno">5a</span> <span>Program in your first language</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span>Program in your first language</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: using the first language and development environment you chose with your counselor, write or modify a program that takes input and produces output based on computations and decisions; debug it, demonstrate it, and explain how it handles input, decisions and output.</p>
 <figure class="fig"><img src="assets/fig/flowchart.svg" alt="A flowchart for the water planner program: input, compute, a yes or no decision, and two outputs" loading="lazy"><figcaption>Plan it once, then write it in all three languages.</figcaption></figure>
+<section data-play="pg-robot" id="play-pg-robot"><p class="notice"><strong>Activity: Robot trail.</strong> Turn on JavaScript to play it.</p></section>
 <h3>Example in Scratch</h3>
-<p>Make the cat ask "How many minutes did you hike?" (the <strong>ask and wait</strong> block), multiply the <strong>answer</strong> by 3 to estimate distance in hundreds of steps, then use an <strong>if/else</strong> block: if the result is over 100, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.</p>
+<p>Make the cat ask "How many minutes did you hike?" (the <strong>ask and wait</strong> block), multiply the <strong>answer</strong> by 100 to estimate your steps (most people take about 100 steps a minute at an easy walk), then use an <strong>if/else</strong> block: if the result is over 6,000, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.</p>
 <figure class="fig"><img src="assets/fig/code-blocks.svg" alt="Colored drag-and-drop code blocks that ask for Scouts and days, compute liters and choose a message" loading="lazy"><figcaption>The water planner as blocks.</figcaption></figure>
 <label class="markdone"><input type="checkbox" data-track="5a"> My counselor has signed off 5a</label>
 </div>
 </details>
 
 <details class="part" id="part-5b">
-<summary><span class="itemno">5b</span> <span>Program in your second language</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span>Program in your second language</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do the same in your second language and environment.</p>
 <h3>Example in Python</h3>
@@ -224,13 +234,14 @@ if liters &gt; 50:
     print("That's a lot! Check whether camp has drinkable water.")
 else:
     print("You can carry that in jugs.")</code></pre>
-<p>Free places to run Python: the Thonny editor, or online at trinket.io or replit.com (with a parent's OK for any online account).</p>
+<p>Free places to run Python: the Thonny editor, which you install on a computer, or replit.com, which runs online (get a parent's OK before you install anything or make an account).</p>
+<section data-play="pg-order" id="play-pg-order"><p class="notice"><strong>Activity: Put the program together.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="5b"> My counselor has signed off 5b</label>
 </div>
 </details>
 
 <details class="part" id="part-5c">
-<summary><span class="itemno">5c</span> <span>Program in your third language</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5c</span> <span>Program in your third language</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do the same in your third language and environment.</p>
 <h3>Example in JavaScript (runs in any browser)</h3>
@@ -243,6 +254,7 @@ else { bag = "a 40°F sleeping bag"; }
 alert("Bring " + bag + ".");</code></pre>
 <h3>Debugging tips</h3>
 <p>Read the error message, check spelling and capital letters, print out values to see what the program is really doing, and change one thing at a time. Explaining your code out loud often reveals the bug.</p>
+<section data-play="pg-bugs" id="play-pg-bugs"><p class="notice"><strong>Activity: Bug hunt.</strong> Turn on JavaScript to play it.</p></section>
 <details class="check"><summary>Check yourself: Your Python program crashes when someone types "five" instead of 5. Why?</summary>
 <p>int() can't turn the word "five" into a number. You could check the input first and ask again if it isn't a number.</p></details>
 <label class="markdone"><input type="checkbox" data-track="5c"> My counselor has signed off 5c</label>
@@ -260,6 +272,13 @@ alert("Bring " + bag + ".");</code></pre>
 <label class="markdone"><input type="checkbox" data-track="6"> My counselor has signed off 6</label>
 </div>
 </details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouting.org/merit-badges/programming/">Scouting America: official requirements</a></li>
+<li><a href="https://www.computerhistory.org/timeline/software-languages">Computer History Museum: software and languages timeline</a></li>
+</ul>
 
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
@@ -295,5 +314,7 @@ alert("Bring " + bag + ".");</code></pre>
 </div>
 </footer>
 <script src="assets/app.js"></script>
+<script src="assets/play/play.js" defer></script>
+<script src="assets/play/programming.js" defer></script>
 </body>
 </html>

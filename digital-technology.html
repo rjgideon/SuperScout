@@ -49,6 +49,11 @@ Super Scout Study Guides</a>
 <div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Digital Technology page, which lists the 2025 version.</p>
 <p>Almost everything you see on a screen is really a long list of numbers. In this badge you'll find out how that works, how programs run, how data crosses the internet, and how to use digital tools to make real things for your troop. You'll also learn the rules about copying other people's work and what to do with old electronics. Get your parent or guardian's permission before you go online, install anything or share files.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-dt-bits">Your name in binary</a></li><li><a href="#play-dt-pixels">Pixel painter</a></li><li><a href="#play-dt-sound">Turn a sound into numbers</a></li><li><a href="#play-dt-lossy">Lossy or lossless?</a></li><li><a href="#play-dt-run">What happens when you tap an app?</a></li><li><a href="#play-dt-codes">Scan it</a></li><li><a href="#play-dt-packets">Packet delivery</a></li><li><a href="#play-dt-ip">Who owns what?</a></li><li><a href="#play-dt-ewaste">Retire a phone</a></li></ul>
+</nav>
 <div class="layout">
 <nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
@@ -63,7 +68,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-8">E-waste</a></li>
 <li><a href="#req-9">Careers and hobbies</a></li>
 </ol>
-<ul><li><a href="#tracker">Progress tracker</a></li></ul>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 21 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -119,7 +124,7 @@ Super Scout Study Guides</a>
 <p class="short">Bits, compression, devices and networks.</p>
 
 <details class="part" id="part-3a">
-<summary><span class="itemno">3a</span> <span>Digitizing text, sound and pictures</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span>Digitizing text, sound and pictures</span> <span class="play-mark">3 activities</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how text, sounds and pictures are digitized for storage.</p>
 <figure class="fig"><img src="assets/fig/digitize.svg" alt="Text stored as letter codes, a picture stored as pixels, and sound stored as measured samples" loading="lazy"><figcaption>Everything becomes numbers, and numbers are stored as bits (1s and 0s).</figcaption></figure>
@@ -128,25 +133,15 @@ Super Scout Study Guides</a>
 <li><strong>Pictures:</strong> the image is split into a grid of <strong>pixels</strong>. Each pixel gets numbers for how much red, green and blue it has.</li>
 <li><strong>Sound:</strong> a microphone turns sound into a wave. The computer measures (samples) the wave tens of thousands of times a second and stores each measurement as a number.</li>
 </ul>
-<h3>Try it: your name in binary</h3>
-<div class="lab" id="bin-tool">
-<label for="bin-text"><strong>Type a word</strong></label>
-<input id="bin-text" type="text" maxlength="16" value="SCOUT" style="width:100%;font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px">
-<div id="bin-out" aria-live="polite" style="margin-top:12px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.8"></div>
-<p class="muted" id="bin-count"></p>
-</div>
-<script>
-(function(){var i=document.getElementById('bin-text'),o=document.getElementById('bin-out'),n=document.getElementById('bin-count');
-function run(){var s=i.value,rows=[],bits=0;for(var k=0;k<s.length;k++){var c=s.charCodeAt(k);if(c>255)continue;var b=('00000000'+c.toString(2)).slice(-8);bits+=8;rows.push('<div><strong>'+(s[k]===' '?'(space)':s[k].replace(/&/g,'&amp;').replace(/</g,'&lt;'))+'</strong> &rarr; '+c+' &rarr; '+b+'</div>');}
-o.innerHTML=rows.join('');n.textContent=bits?('That word takes '+bits+' bits ('+(bits/8)+' bytes) to store.'):'';}
-i.addEventListener('input',run);run();})();
-</script>
+<section data-play="dt-bits" id="play-dt-bits"><p class="notice"><strong>Activity: Your name in binary.</strong> Turn on JavaScript to play it.</p></section>
+<section data-play="dt-pixels" id="play-dt-pixels"><p class="notice"><strong>Activity: Pixel painter.</strong> Turn on JavaScript to play it.</p></section>
+<section data-play="dt-sound" id="play-dt-sound"><p class="notice"><strong>Activity: Turn a sound into numbers.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="3a"> My counselor has signed off 3a</label>
 </div>
 </details>
 
 <details class="part" id="part-3b">
-<summary><span class="itemno">3b</span> <span>Lossy and lossless compression</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3b</span> <span>Lossy and lossless compression</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the difference between lossy and lossless data compression, and give an example where each might be used.</p>
 <figure class="fig"><img src="assets/fig/lossy-lossless.svg" alt="An original picture, a lossless copy that looks identical, and a lossy copy that is blocky" loading="lazy"><figcaption>Lossy compression throws away detail you may not notice to make the file much smaller.</figcaption></figure>
@@ -155,6 +150,7 @@ i.addEventListener('input',run);run();})();
 <li><strong>Lossless</strong> keeps every bit, so the file comes back exactly the same. Use it for documents, programs and ZIP files, where one wrong bit would break things. PNG pictures and FLAC music are lossless.</li>
 <li><strong>Lossy</strong> throws away details people barely notice. Use it for photos (JPEG), music (MP3, AAC) and streaming video, where a smaller file matters more than perfection.</li>
 </ul>
+<section data-play="dt-lossy" id="play-dt-lossy"><p class="notice"><strong>Activity: Lossy or lossless?.</strong> Turn on JavaScript to play it.</p></section>
 <details class="check"><summary>Check yourself: Would you use lossy compression for your troop's budget spreadsheet? Why or why not?</summary>
 <p>No. Lossy compression could change numbers. A spreadsheet needs lossless compression so it comes back exactly right.</p></details>
 <label class="markdone"><input type="checkbox" data-track="3b"> My counselor has signed off 3b</label>
@@ -200,11 +196,12 @@ i.addEventListener('input',run);run();})();
 <p class="short">What runs on your device and how it reads the world.</p>
 
 <details class="part" id="part-4a">
-<summary><span class="itemno">4a</span> <span>How a program runs</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>How a program runs</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what a program or software application ("app") is, and how it is created and executed by the CPU and memory.</p>
 <figure class="fig"><img src="assets/fig/cpu-memory.svg" alt="An app moves from storage into memory, the CPU runs its instructions, and the results show on the screen" loading="lazy"><figcaption>The CPU repeats fetch, decode and execute billions of times a second.</figcaption></figure>
 <p>A <strong>program</strong> is a list of instructions. A programmer writes it in a language like Python or Scratch, and a tool turns it into machine code the CPU understands. When you open an app, it's copied from <strong>storage</strong> into <strong>memory (RAM)</strong>, and the <strong>CPU</strong> reads and runs the instructions one after another.</p>
+<section data-play="dt-run" id="play-dt-run"><p class="notice"><strong>Activity: What happens when you tap an app?.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="4a"> My counselor has signed off 4a</label>
 </div>
 </details>
@@ -235,7 +232,7 @@ i.addEventListener('input',run);run();})();
 </details>
 
 <details class="part" id="part-4d">
-<summary><span class="itemno">4d</span> <span>Barcodes, QR codes and RFID</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4d</span> <span>Barcodes, QR codes and RFID</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe how a barcode, a QR code and RFID work, the kind of information each can hold, and give examples of where they are used.</p>
 <figure class="fig"><img src="assets/fig/barcode-qr-rfid.svg" alt="A barcode, a QR code and an RFID tag, with what each holds and where it is used" loading="lazy"><figcaption>Three ways a machine can read information about an object.</figcaption></figure>
@@ -244,6 +241,7 @@ i.addEventListener('input',run);run();})();
 <li><strong>QR code:</strong> a square grid read by a camera. It holds much more, like a web address or a paragraph of text, and still works if part is damaged.</li>
 <li><strong>RFID:</strong> a tiny chip with an antenna. A reader sends a radio signal, and the tag answers with its ID, even from a few feet away and without being seen.</li>
 </ul>
+<section data-play="dt-codes" id="play-dt-codes"><p class="notice"><strong>Activity: Scan it.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="4d"> My counselor has signed off 4d</label>
 </div>
 </details>
@@ -252,7 +250,7 @@ i.addEventListener('input',run);run();})();
 <p class="short">Moving data, searching and secure websites.</p>
 
 <details class="part" id="part-5a">
-<summary><span class="itemno">5a</span> <span>Two ways data travels</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span>Two ways data travels</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain two ways data are transferred over the internet.</p>
 <figure class="fig"><img src="assets/fig/packets.svg" alt="A photo split into numbered packets that take different routes through routers and are reassembled" loading="lazy"><figcaption>Your photo is cut into packets, and each one finds its own way.</figcaption></figure>
@@ -261,6 +259,7 @@ i.addEventListener('input',run);run();})();
 <li><strong>Wireless:</strong> Wi-Fi and cell towers use radio waves, and satellites beam data down from space.</li>
 </ul>
 <p>Either way, data is broken into <strong>packets</strong>, each labeled with where it's going. Routers pass them along, and the receiving device puts them back in order.</p>
+<section data-play="dt-packets" id="play-dt-packets"><p class="notice"><strong>Activity: Packet delivery.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="5a"> My counselor has signed off 5a</label>
 </div>
 </details>
@@ -283,8 +282,9 @@ i.addEventListener('input',run);run();})();
 <summary><span class="itemno">5c</span> <span>Secure websites</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how to connect to a website that uses HTTPS and how your browser knows it can trust the site's certificate.</p>
-<figure class="fig"><img src="assets/fig/https-padlock.svg" alt="A browser address bar showing a padlock and an https address" loading="lazy"><figcaption>The padlock means the connection is encrypted.</figcaption></figure>
-<p>Type the address starting with <strong>https://</strong>. The site sends a <strong>certificate</strong>, like an ID card, signed by a company the browser already trusts (a certificate authority). If the signature checks out and the name matches the site, the browser shows the padlock and encrypts everything you send. A padlock means the connection is private, not that the site is honest, so still check the address is spelled right.</p>
+<figure class="fig"><img src="assets/fig/https-padlock.svg" alt="A browser address bar showing a padlock and an https address" loading="lazy"><figcaption>The icon and the https both mean the connection is encrypted.</figcaption></figure>
+<p>Type the address starting with <strong>https://</strong>. The site sends a <strong>certificate</strong>, like an ID card, signed by a company the browser already trusts (a certificate authority). If the signature checks out and the name matches the site, the browser encrypts everything you send. Look for <strong>https://</strong> in the address. Many browsers show a padlock too, but Chrome switched to a "tune" icon in 2023 because people thought the padlock meant a site was trustworthy. It only means the connection is private, so still check that the address is spelled right.</p>
+<p class="src">Checked against: <a href="https://www.bleepingcomputer.com/news/google/google-will-remove-secure-website-indicators-in-chrome-117/">BleepingComputer: Chrome drops the padlock</a></p>
 <label class="markdone"><input type="checkbox" data-track="5c"> My counselor has signed off 5c</label>
 </div>
 </details>
@@ -311,7 +311,7 @@ i.addEventListener('input',run);run();})();
 <p class="short">Who owns digital work.</p>
 
 <details class="part" id="part-7a">
-<summary><span class="itemno">7a</span> <span>Intellectual property</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">7a</span> <span>Intellectual property</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain copyright, patents, trademarks and trade secrets, and how they apply to digital technology.</p>
 <div class="table-box"><table>
@@ -323,6 +323,7 @@ i.addEventListener('input',run);run();})();
 <tr><td>Trade secret</td><td>Private business know-how</td><td>A search engine's ranking recipe</td></tr>
 </tbody></table></div>
 <p>Copying a game, song or movie you didn't pay for is breaking copyright, even if it's easy to do.</p>
+<section data-play="dt-ip" id="play-dt-ip"><p class="notice"><strong>Activity: Who owns what?.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="7a"> My counselor has signed off 7a</label>
 </div>
 </details>
@@ -351,14 +352,16 @@ i.addEventListener('input',run);run();})();
 <p class="short">Pick two.</p>
 
 <details class="part" id="part-8">
-<summary><span class="itemno">8</span> <span>Electronics disposal (pick two)</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">8</span> <span>Electronics disposal (pick two)</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do TWO: (a) explain why it's important to properly dispose of digital devices, and name three hazardous chemicals they can contain; (b) explain why you should use a certified recycler; (c) research an organization that takes donations of old devices; (d) visit an e-waste recycling center; (e) visit a battery recycling center.</p>
 <ul>
-<li><strong>Hazards:</strong> <strong>lead</strong> (in solder and old TV tubes), <strong>mercury</strong> (in older flat-screen backlights) and <strong>cadmium</strong> (in rechargeable batteries) can leak into soil and water from a landfill. Lithium batteries can start fires in trash trucks.</li>
+<li><strong>Hazards:</strong> <strong>lead</strong> (in solder and old TV tubes), <strong>mercury</strong> (in older flat-screen backlights) and <strong>cadmium</strong> (in older nickel-cadmium rechargeable batteries) can leak into soil and water from a landfill. Lithium batteries can start fires in trash trucks.</li>
 <li><strong>Certified recyclers</strong> (look for R2 or e-Stewards certification) handle those chemicals safely and wipe your data instead of shipping old devices overseas to be burned or dumped.</li>
-<li>Many electronics stores take old phones, cables and batteries for free. Tape the ends of lithium batteries before dropping them off.</li>
+<li>Many electronics stores take old phones, cables and batteries for free. Tape the ends of lithium batteries before dropping them off, and never put them in the trash or a recycling bin.</li>
 </ul>
+<section data-play="dt-ewaste" id="play-dt-ewaste"><p class="notice"><strong>Activity: Retire a phone.</strong> Turn on JavaScript to play it.</p></section>
+<p class="src">Checked against: <a href="https://www.epa.gov/recycle/used-lithium-ion-batteries">EPA: used lithium-ion batteries</a></p>
 <label class="markdone"><input type="checkbox" data-track="8"> My counselor has signed off 8</label>
 </div>
 </details>
@@ -374,6 +377,14 @@ i.addEventListener('input',run);run();})();
 <label class="markdone"><input type="checkbox" data-track="9"> My counselor has signed off 9</label>
 </div>
 </details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouting.org/merit-badges/digital-technology/">Scouting America: official requirements</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/google/google-will-remove-secure-website-indicators-in-chrome-117/">BleepingComputer: Chrome drops the padlock</a></li>
+<li><a href="https://www.epa.gov/recycle/used-lithium-ion-batteries">EPA: used lithium-ion batteries</a></li>
+</ul>
 
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
@@ -418,5 +429,7 @@ i.addEventListener('input',run);run();})();
 </div>
 </footer>
 <script src="assets/app.js"></script>
+<script src="assets/play/play.js" defer></script>
+<script src="assets/play/digital.js" defer></script>
 </body>
 </html>

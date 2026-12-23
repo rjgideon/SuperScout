@@ -34,8 +34,12 @@ Water bills usually list use in gallons or in "units" (often 748 gallons per uni
 Your diagram might go: lake, river or aquifer, then water treatment plant, then pipes to your home, then drains and sewer, then wastewater treatment plant, then back to a river. If your home has a well and septic system, draw that instead. Your city's water utility usually posts an annual water quality report that names the source.
 ## Option (c) tips
 Look up your area on the U.S. Drought Monitor and your county's flood maps. Practices include rain barrels, drought-tolerant landscaping, watering limits, levees, retention ponds and restoring wetlands.
+!play su-water
+@src EPA WaterSense: statistics and facts | https://www.epa.gov/watersense/statistics-and-facts
+@src EPA WaterSense: showerheads | https://www.epa.gov/watersense/showerheads
+@src EPA WaterSense: toilets | https://www.epa.gov/watersense/residential-toilets
 @q Which uses more water: a 10-minute shower or a dishwasher load?
-@a Usually the shower. A standard showerhead uses about 2 gallons a minute (about 20 gallons), while a modern dishwasher uses roughly 3 to 5 gallons per load.
+@a Usually the shower. A standard showerhead uses up to 2.5 gallons a minute, so 10 minutes is about 25 gallons. A water-saving one uses 2 gallons a minute or less. A modern dishwasher uses about 3 to 5 gallons a load.
 
 @section 3 | Food | Pick one food option and discuss it.
 
@@ -77,10 +81,12 @@ Common factors: drought and climate, poor soil, war and conflict, poverty, poor 
 | Wind | Yes | Only when the wind blows; needs storage or backup |
 | Solar | Yes | Only in daylight; panel materials must be mined and recycled |
 | Geothermal | Yes | Works best where Earth's heat is near the surface |
+!play su-grid
 ## Option (c) ideas with a catch to discuss
-Raising the thermostat in summer saves energy but could be unsafe for babies or elderly relatives in extreme heat. Lowering the water heater to 120°F saves energy and prevents scalds. That benefits-and-risks thinking is what your counselor wants to hear.
+Raising the thermostat in summer saves energy but could be unsafe for babies or elderly relatives in extreme heat. Lowering the water heater to 120°F saves energy and makes scalds less likely, though some homes with someone in poor health are told to keep it hotter to stop germs. That benefits-and-risks thinking is what your counselor wants to hear.
 @q Name the three largest sources of U.S. electricity.
-@a Natural gas is the largest. Nuclear and coal have traditionally been next, with wind growing fast. Check the U.S. Energy Information Administration (eia.gov) for this year's numbers.
+@a In 2025: natural gas (about 41%), nuclear (about 18%) and coal (about 17%). Wind made about 11%, solar 7% and hydropower 6%. The order changes, so check for the newest numbers.
+@src U.S. Energy Information Administration: electricity in the U.S. | https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
 
 @section 6 | Stuff | Pick one option about the things we own and throw away.
 
@@ -88,9 +94,14 @@ Raising the thermostat in summer saves energy but could be unsafe for babies or 
 @todo do ONE and discuss it with your counselor: (a) list 15 of your own items, sort them into needs and wants, and donate, repurpose or recycle what you no longer need; (b) list five ways having too much stuff affects you, your family, your community and the world, looking at cost, time, upkeep, health, storage and waste, and how to avoid piling up stuff; or (c) research waste's effects on land, water and air, the "trash vortex," the plastic recycling numbers, and the lifespan and recyclability of one household electronic device.
 !html <figure class="fig"><img src="assets/fig/waste-hierarchy.svg" alt="Waste choices from best to worst: refuse and reduce, reuse and repair, recycle, recover, landfill" loading="lazy"><figcaption>Start at the top of the list.</figcaption></figure>
 ## Option (c) background
-- The **trash vortex** (often called the Great Pacific Garbage Patch) is an area of the North Pacific where ocean currents swirl and collect floating plastic, mostly as tiny broken-down pieces.
+- The **trash vortex** (often called the Great Pacific Garbage Patch) is an area of the North Pacific where ocean currents swirl and collect floating plastic. It isn't a solid island you could walk on. Most of it is tiny broken-down pieces, spread out and hard to see.
 - **Plastic numbers 1 to 7** inside the recycling triangle tell what kind of plastic it is. Numbers 1 (PET, drink bottles) and 2 (HDPE, milk jugs) are the most widely recycled. Check your own city's rules for the others.
-- Phones typically last a few years. Electronics contain metals worth recovering, and many stores take them back for recycling.
+- Phones typically last a few years. Electronics contain metals worth recovering, and many stores take them back for recycling. Never put a lithium battery, or a device with one inside, in the trash or a recycling bin. It can start a fire.
+!play su-needs
+!play su-bin
+@src NOAA: garbage patches | https://oceanservice.noaa.gov/facts/garbagepatch.html
+@src EPA: used lithium-ion batteries | https://www.epa.gov/recycle/used-lithium-ion-batteries
+@src EPA: how to recycle common items | https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables
 @q Is a soap bar a need or a want? What about a fifth hoodie?
 @a The soap is a need (hygiene). The fifth hoodie is a want, since you likely already have enough to stay warm.
 
@@ -102,6 +113,8 @@ Raising the thermostat in summer saves energy but could be unsafe for babies or 
 Choose the two you find most interesting; you'll be discussing them, so real curiosity helps.
 ## Example: product life cycle of a plastic water bottle
 Design (shape, plastic type), sourcing (oil and gas become PET plastic), production (molding, filling, shipping), use (minutes to hours), and end of life (landfill, litter, or recycling into new bottles or fleece clothing). Ask where the biggest impacts are and how a reusable bottle changes the cycle.
+!play su-cycle
+!play su-goals
 @discuss For the topics you chose, which human actions make things better, and which make them worse?
 
 @section 8 | Sustainability in Scouting and at home | Do all three parts.

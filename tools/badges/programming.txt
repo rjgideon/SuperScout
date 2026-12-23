@@ -36,6 +36,8 @@ Your counselor may ask what you learned. Key ideas: never share personal details
 | 2007 | Scratch lets beginners program with drag-and-drop blocks |
 | 2020s | AI assistants help programmers write and check code |
 The big trend: each step made languages closer to human thinking and further from the machine's 1s and 0s.
+!play pg-history
+@src Computer History Museum: software and languages timeline | https://www.computerhistory.org/timeline/software-languages
 
 @section 3 | General knowledge | Languages today and devices you use.
 
@@ -49,6 +51,7 @@ The big trend: each step made languages closer to human thinking and further fro
 | C# | Games (Unity), Windows apps | Strong tools from Microsoft |
 | SQL | Banking, retail, any database | Built for asking questions of data |
 | Swift | iPhone and Mac apps | Apple's own language |
+!play pg-lang
 
 @item 3b | Programmed devices you rely on
 @todo describe three programmed devices you rely on every day.
@@ -75,14 +78,16 @@ When you "buy" most software or a game, you actually buy a **license**: permissi
 | Open source | Usually free | Yes, under its license (such as MIT or GPL) |
 | Commercial | Paid | No |
 Respecting terms of use is a matter of honesty and law: a Scout is trustworthy. Open-source licenses often require you to give credit or share your changes.
+!play pg-license
 
 @section 5 | Project | Three programs in three languages.
 
 @item 5a | Program in your first language
 @todo using the first language and development environment you chose with your counselor, write or modify a program that takes input and produces output based on computations and decisions; debug it, demonstrate it, and explain how it handles input, decisions and output.
 !html <figure class="fig"><img src="assets/fig/flowchart.svg" alt="A flowchart for the water planner program: input, compute, a yes or no decision, and two outputs" loading="lazy"><figcaption>Plan it once, then write it in all three languages.</figcaption></figure>
+!play pg-robot
 ## Example in Scratch
-Make the cat ask "How many minutes did you hike?" (the **ask and wait** block), multiply the **answer** by 3 to estimate distance in hundreds of steps, then use an **if/else** block: if the result is over 100, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.
+Make the cat ask "How many minutes did you hike?" (the **ask and wait** block), multiply the **answer** by 100 to estimate your steps (most people take about 100 steps a minute at an easy walk), then use an **if/else** block: if the result is over 6,000, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.
 !html <figure class="fig"><img src="assets/fig/code-blocks.svg" alt="Colored drag-and-drop code blocks that ask for Scouts and days, compute liters and choose a message" loading="lazy"><figcaption>The water planner as blocks.</figcaption></figure>
 
 @item 5b | Program in your second language
@@ -99,7 +104,8 @@ if liters &gt; 50:
 else:
     print("You can carry that in jugs.")</code></pre>
 !endhtml
-Free places to run Python: the Thonny editor, or online at trinket.io or replit.com (with a parent's OK for any online account).
+Free places to run Python: the Thonny editor, which you install on a computer, or replit.com, which runs online (get a parent's OK before you install anything or make an account).
+!play pg-order
 
 @item 5c | Program in your third language
 @todo do the same in your third language and environment.
@@ -115,6 +121,7 @@ alert("Bring " + bag + ".");</code></pre>
 !endhtml
 ## Debugging tips
 Read the error message, check spelling and capital letters, print out values to see what the program is really doing, and change one thing at a time. Explaining your code out loud often reveals the bug.
+!play pg-bugs
 @q Your Python program crashes when someone types "five" instead of 5. Why?
 @a int() can't turn the word "five" into a number. You could check the input first and ask again if it isn't a number.
 

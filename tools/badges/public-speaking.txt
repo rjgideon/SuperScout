@@ -18,6 +18,7 @@ Pick two or three things that make you, you, and tell a short story about each.
 - **Body:** where you're from and your family; a hobby or sport, with a story; something you're proud of or working toward.
 - **Closing:** what you want to do someday, then "Thank you."
 Practice out loud with the timer at least three times. Three minutes feels much longer when you're the one talking.
+!play ps-structure
 
 @section 2 | Body language and visual aids | A three- to five-minute talk on any topic.
 
@@ -30,6 +31,7 @@ Practice out loud with the timer at least three times. Three minutes feels much 
 - Talk to the audience, not to your slides or poster.
 - Slides: one idea per slide, few words, big pictures.
 - Practice with the aid so nothing surprises you.
+!play ps-body
 @q You're using slides and keep turning to read them. What should you change?
 @a Put fewer words on each slide and practice until the slide is just a reminder. Glance at it, then turn back and talk to the audience.
 
@@ -42,6 +44,7 @@ Practice out loud with the timer at least three times. Three minutes feels much 
 - If PREP doesn't fit, try **past, present, future**: how it used to be, how it is now, where it's going.
 - Don't apologize ("Sorry, I don't know much about this"). Just start.
 - Practice at home: have someone pull a topic from a hat, like "your favorite food" or "should school start later?", and talk for two minutes on the timer.
+!play ps-topic
 
 @section 4 | Prepared speech | Eight to ten minutes, researched and outlined.
 
@@ -51,9 +54,10 @@ Practice out loud with the timer at least three times. Three minutes feels much 
 1. **Pick a topic** your audience will care about: a high adventure trip, a skill they'll need, a cause in your town.
 2. **Research** from at least three reliable sources: books, experts you interview, websites from organizations you trust. Write down where each fact came from.
 3. **Outline** your opening, two to four main points with examples, and closing.
-4. **Write it out** once, then turn it into short note cards. A spoken speech runs about 120 to 150 words a minute, so 8 to 10 minutes is roughly 1,000 to 1,500 words.
+4. **Write it out** once, then turn it into short note cards. A spoken speech runs about 125 to 150 words a minute, so 8 to 10 minutes is roughly 1,000 to 1,500 words.
 5. **Practice** out loud in front of a mirror, your family or a phone camera. Time it, and count your ums.
 6. **Deliver** it like you're talking to friends: slow down, look up, pause after important points.
+@src University of Minnesota: vocal delivery | https://open.lib.umn.edu/commpractice/chapter/vocal-delivery/
 
 @section 5 | Parliamentary procedure | Running a meeting by the rules of order.
 
@@ -67,9 +71,12 @@ Rules of order let a group make decisions fairly: one topic at a time, one speak
 |Motion|A formal proposal: "I move that we camp at Lake Grapevine in April."|
 |Second|Another member agrees it's worth discussing|
 |Amend|Change a motion: "I move to amend by striking April and inserting May."|
-|Table|Set a motion aside for later|
+|Table|Set a motion aside for now, so something more urgent can come first|
 |Point of order|Tells the chair a rule isn't being followed|
 |Adjourn|End the meeting|
 **A typical agenda:** call to order, read and approve minutes, reports, old business, new business, announcements, adjourn.
+!play ps-motion
+!play ps-rules
+@src North Dakota State University: parliamentary procedure basics | https://www.ndsu.edu/agriculture/sites/default/files/2025-08/CV2269%20Parliamentary%20Procedure%20Basics.pdf
 @q During debate, two Scouts keep talking at once. As chair, what do you do?
 @a Call the meeting to order, remind everyone to wait to be recognized by the chair, then call on one speaker at a time.

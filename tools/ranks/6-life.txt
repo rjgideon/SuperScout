@@ -27,6 +27,7 @@
 | Eagle | 21 | 13 |
 !play r-badges
 Check your Eagle-required list on the [Eagle Scout guide](rank-eagle.html#req-3). Study guides for these badges are being added to [the merit badge list](index.html#badges).
+@src Scouting America: Citizenship in Society discontinuance | https://www.scouting.org/program-updates/citizenship-in-society-merit-badge-discontinuance/
 
 @section 4 | Service | Six hours, with conservation.
 

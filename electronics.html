@@ -49,6 +49,11 @@ Super Scout Study Guides</a>
 <div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.</p>
 <p>Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-ex-parts">Parts bin</a></li><li><a href="#play-ex-gates">Gate lab</a></li><li><a href="#play-ex-binary">Binary light board</a></li><li><a href="#play-ex-ohm">Light the LED</a></li><li><a href="#play-ex-tools">Right tool, right test</a></li><li><a href="#play-ex-bands">Resistor trainer</a></li></ul>
+</nav>
 <section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
 <script src="assets/circuit-lab.js" defer></script>
 <script src="assets/schematic.js" defer></script>
@@ -63,7 +68,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-5">Measuring and the parts themselves</a></li>
 <li><a href="#req-6">Careers</a></li>
 </ol>
-<ul><li><a href="#tracker">Progress tracker</a></li></ul>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -83,7 +88,7 @@ Super Scout Study Guides</a>
 <ul>
 <li><strong>Unplug first.</strong> Never work on a device while it's plugged in or has batteries in it.</li>
 <li><strong>Capacitors can hold a charge</strong> after a device is unplugged. Large ones in power supplies, microwaves and old TVs can give a dangerous shock. Leave those to adults trained to discharge them.</li>
-<li><strong>Soldering irons run around 650 to 750°F.</strong> Always return the iron to its stand, never touch the tip, and unplug it when done.</li>
+<li><strong>Soldering irons run at about 620 to 750°F.</strong> Always return the iron to its stand, never touch the tip, and unplug it when done.</li>
 <li><strong>Wear safety glasses</strong> when soldering or clipping wire leads, which can fly.</li>
 <li><strong>Ventilate</strong> to avoid breathing flux fumes. Wash your hands after handling solder, especially solder with lead.</li>
 <li><strong>Static electricity</strong> can ruin chips. Touch a grounded metal object or wear an anti-static wrist strap before handling them.</li>
@@ -114,7 +119,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-2b">
-<summary><span class="itemno">2b</span> <span>Explain each part</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2b</span> <span>Explain each part</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the purpose of each part in your schematic.</p>
 <ul>
@@ -124,6 +129,7 @@ Super Scout Study Guides</a>
 <li><strong>Integrated circuit:</strong> many transistors and other parts on one chip that do a job, like a timer or a logic gate.</li>
 <li><strong>LED:</strong> lights up when current flows the right way through it.</li>
 </ul>
+<section data-play="ex-parts" id="play-ex-parts"><p class="notice"><strong>Activity: Parts bin.</strong> Turn on JavaScript to play it.</p></section>
 <details class="check"><summary>Check yourself: In a 555 blinker, which two parts set how fast it blinks?</summary>
 <p>A resistor and a capacitor. Bigger values make it blink more slowly.</p></details>
 <label class="markdone"><input type="checkbox" data-track="2b"> My counselor has signed off 2b</label>
@@ -144,14 +150,15 @@ Super Scout Study Guides</a>
 <li>Heat the <strong>joint</strong> (the pad and the lead together) for about a second.</li>
 <li>Feed solder into the joint, not onto the iron. It should flow around the lead.</li>
 <li>Remove the solder, then the iron. Total time: about 2 to 3 seconds.</li>
-<li>Don't move the joint while it cools. A good joint is shiny and shaped like a small cone or volcano.</li>
+<li>Don't move the joint while it cools. A good joint is smooth and shaped like a small volcano. Leaded solder dries shiny. Lead-free solder can look dull even when the joint is good, so go by the shape.</li>
 </ul>
 <figure class="fig"><img src="assets/fig/solder-joints.svg" alt="A good shiny cone joint compared with too little solder, too much solder, a cold joint and a solder bridge" loading="lazy"><figcaption>What good and bad joints look like up close.</figcaption></figure>
 <h3>Desoldering</h3>
 <figure class="fig"><img src="assets/fig/desolder.svg" alt="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder" loading="lazy"><figcaption>Two tools for removing solder.</figcaption></figure>
 <p>Use <strong>desoldering braid</strong> (copper wick that soaks up melted solder) or a <strong>solder sucker</strong> (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.</p>
-<details class="check"><summary>Check yourself: Your joint looks dull and lumpy. What probably happened?</summary>
+<details class="check"><summary>Check yourself: Your joint is lumpy, cracked or balled up on the pad. What probably happened?</summary>
 <p>It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.</p></details>
+<p class="src">Checked against: <a href="https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all">SparkFun: how to solder</a>; <a href="https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering">DigiKey: leaded vs. lead-free solder</a></p>
 <label class="markdone"><input type="checkbox" data-track="3a"> My counselor has signed off 3a</label>
 </div>
 </details>
@@ -179,7 +186,7 @@ Super Scout Study Guides</a>
 <p class="short">Discuss three areas, convert binary, and build one circuit.</p>
 
 <details class="part" id="part-4a">
-<summary><span class="itemno">4a</span> <span>Control, digital and analog electronics</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>Control, digital and analog electronics</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss using electronics for control, the basic principles of digital logic, and three analog uses of electronics.</p>
 <h3>Control</h3>
@@ -193,6 +200,7 @@ Super Scout Study Guides</a>
 <tr><td>OR</td><td>Either input is 1</td><td>Challenge 5, two switches in parallel</td></tr>
 <tr><td>NOT</td><td>The input is 0</td><td>Flips the input</td></tr>
 </tbody></table></div>
+<section data-play="ex-gates" id="play-ex-gates"><p class="notice"><strong>Activity: Gate lab.</strong> Turn on JavaScript to play it.</p></section>
 <h3>Analog</h3>
 <p>Analog circuits handle smoothly changing signals: an audio amplifier, a radio receiver, a dimmer or volume knob, and a temperature sensor.</p>
 <details class="check"><summary>Check yourself: You need a light that turns on only when it's dark AND someone is moving nearby. Which gate fits?</summary>
@@ -202,7 +210,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary><span class="itemno">4b</span> <span>Binary numbers</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>Binary numbers</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: convert three decimal numbers to binary and three binary numbers to decimal.</p>
 <p>Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.</p>
@@ -216,6 +224,7 @@ Super Scout Study Guides</a>
 </tbody></table></div>
 <p><strong>Decimal to binary:</strong> find the biggest place value that fits, write 1, subtract, and keep going. 13 = 8 + 4 + 1, so 1101.</p>
 <p><strong>Binary to decimal:</strong> add the place values under each 1. 10110 = 16 + 4 + 2 = 22.</p>
+<section data-play="ex-binary" id="play-ex-binary"><p class="notice"><strong>Activity: Binary light board.</strong> Turn on JavaScript to play it.</p></section>
 <p class="notice">There are 10 kinds of people in the world: those who understand binary and those who don't.</p>
 <p>Get it? In binary, 10 means 2. Try it on your counselor.</p>
 <details class="check"><summary>Check yourself: What is 1111 in decimal, and what is 64 in binary?</summary>
@@ -237,13 +246,14 @@ Super Scout Study Guides</a>
 <p class="short">Ohm's law, test equipment, color codes and assembly types.</p>
 
 <details class="part" id="part-5a">
-<summary><span class="itemno">5a</span> <span>Ohm's law</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span>Ohm's law</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: solve a simple problem about current, voltage and resistance using Ohm's law.</p>
 <p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.</p>
 <figure class="fig"><img src="assets/fig/ohms-law.svg" alt="Ohm's law triangle with V on top, I and R on the bottom" loading="lazy"><figcaption>Cover V and you see I × R; cover I and you see V ÷ R.</figcaption></figure>
 <h3>Worked example</h3>
 <p>A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor drops 9 − 2 = 7 V, so R = 7 ÷ 0.02 = 350 Ω. The nearest common size above it is 390 Ω or 470 Ω. Try this in Circuit Lab challenge 3.</p>
+<section data-play="ex-ohm" id="play-ex-ohm"><p class="notice"><strong>Activity: Light the LED.</strong> Turn on JavaScript to play it.</p></section>
 <details class="check"><summary>Check yourself: A 12 V source pushes current through a 600 Ω resistor. What's the current?</summary>
 <p>I = 12 ÷ 600 = 0.02 A, or 20 mA.</p></details>
 <label class="markdone"><input type="checkbox" data-track="5a"> My counselor has signed off 5a</label>
@@ -251,7 +261,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5b">
-<summary><span class="itemno">5b</span> <span>Test equipment</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span>Test equipment</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain why test equipment is needed, and name three types and how they work.</p>
 <p>You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.</p>
@@ -261,12 +271,13 @@ Super Scout Study Guides</a>
 <li><strong>Logic probe:</strong> lights up to show whether a digital point is high (1) or low (0).</li>
 <li><strong>Bench power supply</strong> and <strong>function generator:</strong> provide steady voltage or test signals.</li>
 </ul>
+<section data-play="ex-tools" id="play-ex-tools"><p class="notice"><strong>Activity: Right tool, right test.</strong> Turn on JavaScript to play it.</p></section>
 <label class="markdone"><input type="checkbox" data-track="5b"> My counselor has signed off 5b</label>
 </div>
 </details>
 
 <details class="part" id="part-5c">
-<summary><span class="itemno">5c</span> <span>Resistor color codes</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5c</span> <span>Resistor color codes</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show your counselor how to read a resistor's color bands to find its resistance.</p>
 <figure class="fig"><img src="assets/fig/resistor-bands.svg" alt="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled" loading="lazy"><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
@@ -285,6 +296,7 @@ Super Scout Study Guides</a>
 <tr><td>White</td><td>9</td><td></td></tr>
 </tbody></table></div>
 <p>On a four-band resistor, the first two bands are digits, the third is the multiplier and the fourth is tolerance (gold ±5%, silver ±10%). Start reading from the end away from the gold or silver band.</p>
+<section data-play="ex-bands" id="play-ex-bands"><p class="notice"><strong>Activity: Resistor trainer.</strong> Turn on JavaScript to play it.</p></section>
 <details class="check"><summary>Check yourself: What are the bands on a 470 Ω resistor?</summary>
 <p>Yellow (4), violet (7), brown (×10), then a tolerance band such as gold.</p></details>
 <label class="markdone"><input type="checkbox" data-track="5c"> My counselor has signed off 5c</label>
@@ -320,6 +332,14 @@ Super Scout Study Guides</a>
 <label class="markdone"><input type="checkbox" data-track="6"> My counselor has signed off 6</label>
 </div>
 </details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouting.org/merit-badges/electronics/">Scouting America: official requirements</a></li>
+<li><a href="https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all">SparkFun: how to solder</a></li>
+<li><a href="https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering">DigiKey: leaded vs. lead-free solder</a></li>
+</ul>
 
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
@@ -357,5 +377,7 @@ Super Scout Study Guides</a>
 </div>
 </footer>
 <script src="assets/app.js"></script>
+<script src="assets/play/play.js" defer></script>
+<script src="assets/play/electronics.js" defer></script>
 </body>
 </html>

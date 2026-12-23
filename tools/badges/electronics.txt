@@ -17,7 +17,7 @@
 ## Key precautions
 - **Unplug first.** Never work on a device while it's plugged in or has batteries in it.
 - **Capacitors can hold a charge** after a device is unplugged. Large ones in power supplies, microwaves and old TVs can give a dangerous shock. Leave those to adults trained to discharge them.
-- **Soldering irons run around 650 to 750°F.** Always return the iron to its stand, never touch the tip, and unplug it when done.
+- **Soldering irons run at about 620 to 750°F.** Always return the iron to its stand, never touch the tip, and unplug it when done.
 - **Wear safety glasses** when soldering or clipping wire leads, which can fly.
 - **Ventilate** to avoid breathing flux fumes. Wash your hands after handling solder, especially solder with lead.
 - **Static electricity** can ruin chips. Touch a grounded metal object or wear an anti-static wrist strap before handling them.
@@ -44,6 +44,7 @@ Use the workspace below to draw your schematic on this page. Add parts from the 
 - **Transistor:** a switch or amplifier controlled by a small current (bipolar) or voltage (MOSFET).
 - **Integrated circuit:** many transistors and other parts on one chip that do a job, like a timer or a logic gate.
 - **LED:** lights up when current flows the right way through it.
+!play ex-parts
 @q In a 555 blinker, which two parts set how fast it blinks?
 @a A resistor and a capacitor. Bigger values make it blink more slowly.
 
@@ -57,12 +58,14 @@ Use the workspace below to draw your schematic on this page. Add parts from the 
 - Heat the **joint** (the pad and the lead together) for about a second.
 - Feed solder into the joint, not onto the iron. It should flow around the lead.
 - Remove the solder, then the iron. Total time: about 2 to 3 seconds.
-- Don't move the joint while it cools. A good joint is shiny and shaped like a small cone or volcano.
+- Don't move the joint while it cools. A good joint is smooth and shaped like a small volcano. Leaded solder dries shiny. Lead-free solder can look dull even when the joint is good, so go by the shape.
+@src SparkFun: how to solder | https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all
+@src DigiKey: leaded vs. lead-free solder | https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering
 !html <figure class="fig"><img src="assets/fig/solder-joints.svg" alt="A good shiny cone joint compared with too little solder, too much solder, a cold joint and a solder bridge" loading="lazy"><figcaption>What good and bad joints look like up close.</figcaption></figure>
 ## Desoldering
 !html <figure class="fig"><img src="assets/fig/desolder.svg" alt="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder" loading="lazy"><figcaption>Two tools for removing solder.</figcaption></figure>
 Use **desoldering braid** (copper wick that soaks up melted solder) or a **solder sucker** (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.
-@q Your joint looks dull and lumpy. What probably happened?
+@q Your joint is lumpy, cracked or balled up on the pad. What probably happened?
 @a It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.
 
 @item 3b | Avoid heat damage
@@ -86,6 +89,7 @@ Digital circuits work with only two states: on (1) and off (0). Logic gates comb
 | AND | Both inputs are 1 | Challenge 4, two switches in series |
 | OR | Either input is 1 | Challenge 5, two switches in parallel |
 | NOT | The input is 0 | Flips the input |
+!play ex-gates
 ## Analog
 Analog circuits handle smoothly changing signals: an audio amplifier, a radio receiver, a dimmer or volume knob, and a temperature sensor.
 @q You need a light that turns on only when it's dark AND someone is moving nearby. Which gate fits?
@@ -101,6 +105,7 @@ Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 
 | 42 = 101010 | 1 | 0 | 1 | 0 | 1 | 0 |
 **Decimal to binary:** find the biggest place value that fits, write 1, subtract, and keep going. 13 = 8 + 4 + 1, so 1101.
 **Binary to decimal:** add the place values under each 1. 10110 = 16 + 4 + 2 = 22.
+!play ex-binary
 > There are 10 kinds of people in the world: those who understand binary and those who don't.
 Get it? In binary, 10 means 2. Try it on your counselor.
 @q What is 1111 in decimal, and what is 64 in binary?
@@ -118,6 +123,7 @@ Kits make this easy: a light-sensing night light (control), a logic gate or coun
 !html <figure class="fig"><img src="assets/fig/ohms-law.svg" alt="Ohm's law triangle with V on top, I and R on the bottom" loading="lazy"><figcaption>Cover V and you see I × R; cover I and you see V ÷ R.</figcaption></figure>
 ## Worked example
 A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor drops 9 − 2 = 7 V, so R = 7 ÷ 0.02 = 350 Ω. The nearest common size above it is 390 Ω or 470 Ω. Try this in Circuit Lab challenge 3.
+!play ex-ohm
 @q A 12 V source pushes current through a 600 Ω resistor. What's the current?
 @a I = 12 ÷ 600 = 0.02 A, or 20 mA.
 
@@ -128,6 +134,7 @@ You can't see electricity, so you measure it to troubleshoot and to check that a
 - **Oscilloscope:** draws a graph of voltage over time, so you can see signals that change quickly.
 - **Logic probe:** lights up to show whether a digital point is high (1) or low (0).
 - **Bench power supply** and **function generator:** provide steady voltage or test signals.
+!play ex-tools
 
 @item 5c | Resistor color codes
 @todo show your counselor how to read a resistor's color bands to find its resistance.
@@ -144,6 +151,7 @@ You can't see electricity, so you measure it to troubleshoot and to check that a
 | Gray | 8 | |
 | White | 9 | |
 On a four-band resistor, the first two bands are digits, the third is the multiplier and the fourth is tolerance (gold ±5%, silver ±10%). Start reading from the end away from the gold or silver band.
+!play ex-bands
 @q What are the bands on a 470 Ω resistor?
 @a Yellow (4), violet (7), brown (×10), then a tolerance band such as gold.
 

@@ -21,6 +21,7 @@ Campers can trample plants, cause erosion, leave trash, feed wildlife by acciden
 @todo help plan a menu for one campout with at least one breakfast, one lunch and one dinner, and cooking for at least two of those meals. Explain how it follows MyPlate or the current USDA model and meets nutrition needs.
 Sample: pancakes, sausage and fruit for breakfast; sandwiches, carrots and an apple for lunch; chili, cornbread and salad for dinner. Check that every meal has protein, fruits or vegetables, whole grains, and a dairy option.
 In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid in place of the MyPlate picture. Either one can guide your menu, so ask your leader which to show.
+@src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
 !play r-menu
 
 @item 2b | Budget and shopping list

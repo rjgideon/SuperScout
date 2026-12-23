@@ -22,6 +22,7 @@ Your **digital footprint** is everything about you online: posts, photos, commen
 - Use a gamer tag that isn't your real name.
 @q A photo of you in your school jersey in front of your house. What could it reveal?
 @a Your school, your team, what your house looks like and possibly where it is, especially if location data is saved in the photo.
+!play cy-photo
 
 @item 1c | Screens and physical safety
 @todo discuss first aid and prevention for injuries from repeated device use (eyestrain, repetitive strain, handling electronics) and how to stay physically safe while using a mobile device, such as while walking or biking.
@@ -41,6 +42,7 @@ Use the 20-20-20 rule for your eyes, keep wrists straight, sit up straight with 
 - **Unlocked device:** don't snoop or post as that person. Lock it or tell the owner.
 - **You see a password:** look away, don't use it, and quietly tell the person to change it.
 - **Insecure website:** don't explore or "test" it. Report it to the owner or an adult. Accessing systems without permission is illegal, even if it's easy.
+!play cy-choice
 
 @section 3 | Fundamentals | What needs protecting and why.
 
@@ -51,6 +53,7 @@ Examples: **personal devices** (phones, laptops) hold photos, messages and accou
 @item 3b | The C.I.A. Triad
 @todo explain confidentiality, integrity and availability (the C.I.A. Triad) and why they're the foundation of cybersecurity.
 !html <figure class="fig"><img src="assets/fig/cia-triad.svg" alt="Three connected boxes: Confidentiality, Integrity and Availability" loading="lazy"><figcaption>Every security tool protects one or more of these three.</figcaption></figure>
+!play cy-cia
 
 @section 4 | Threats, vulnerabilities and attacks | How attackers get in.
 
@@ -60,6 +63,7 @@ Examples: **personal devices** (phones, laptops) hold photos, messages and accou
 - **Threat:** someone or something that could take advantage of it, like a hacker or malware.
 - **Exploit:** the actual method or code that uses the weakness to break in.
 Think of a house: an unlocked window is the vulnerability, a burglar is the threat, and climbing through the window is the exploit.
+!play cy-vte
 
 @item 4b | One type of malware
 @todo pick one type of malware (virus, worm, Trojan, backdoor, spyware, ransomware), find out how it works and explain the harm it can cause.
@@ -69,6 +73,7 @@ Think of a house: an unlocked window is the vulnerability, a burglar is the thre
 | Trojan | Pretends to be a useful program | Opens the door for other attacks |
 | Spyware | Hides and watches what you do | Steals passwords and data |
 | Ransomware | Locks your files and demands payment | Lost files, money and downtime |
+!play cy-mal
 
 @item 4c | Public Wi-Fi
 @todo identify two risks of public Wi-Fi and how to reduce or avoid them.
@@ -79,6 +84,9 @@ Think of a house: an unlocked window is the vulnerability, a burglar is the thre
 **Spoofing** is faking an identity, like an email that looks like it's from a company. **Phishing** uses a fake message to trick you into clicking a link, sharing a password or sending money.
 !html <figure class="fig"><img src="assets/fig/phishing.svg" alt="A made-up phishing email with five numbered warning signs" loading="lazy"><figcaption>Five warning signs in a made-up phishing email.</figcaption></figure>
 If you get one: don't click or reply, tell a parent, report it (most email apps have a Report phishing button) and delete it. If you're unsure, go to the real website by typing its address yourself.
+!play cy-phish
+!play cy-inbox
+@src Federal Trade Commission: phishing scams | https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams
 
 @item 4e | Current events
 @todo do ONE: (1) read about a recent cybersecurity incident such as a data breach and explain how it happened and its consequences; or (2) with permission, watch a movie or read a book where cybersecurity plays a big role, and discuss how realistic it was.
@@ -100,12 +108,15 @@ Your **attack surface** is every door into your digital life: email and social a
 
 @item 5b | Installing updates
 @todo explain why installing updates matters and what problems they prevent; then show how to check for, install and confirm the latest updates on a device you have permission to use.
-Updates patch vulnerabilities that attackers already know about. Most big attacks use holes that a patch had already fixed. On Windows: Settings, then Windows Update. On a Mac: System Settings, then General, then Software Update. On iPhone: Settings, General, Software Update. On Android: Settings, System, Software update.
+Updates patch vulnerabilities that attackers already know about. Most big attacks use holes that a patch had already fixed. On Windows: Settings, then Windows Update. On a Mac: System Settings, then General, then Software Update. On iPhone: Settings, General, Software Update. On Android: usually Settings, System, Software update, though the menu differs by brand.
 
 @item 5c | System security (pick three)
 @todo with your parent or guardian's permission, do THREE: (1) explain good passwords and set a strong one; (2) explain and use multi-factor authentication; (3) set up a password manager; (4) run a virus scan; (5) view running programs or processes; (6) view open network connections from a command line; (7) back up a mobile device; (8) make a checklist of five ways your family can secure your home computer or network; (9) find and, with permission, fix a vulnerability.
 !html <figure class="fig"><img src="assets/fig/passwords.svg" alt="Weak passwords compared with a long passphrase of four random words and a number" loading="lazy"><figcaption>For option 1: length beats complexity.</figcaption></figure>
 !html <figure class="fig"><img src="assets/fig/mfa.svg" alt="Three kinds of proof: a password, a code from a phone app and a fingerprint" loading="lazy"><figcaption>For option 2: multi-factor authentication combines two kinds of proof.</figcaption></figure>
+National standards experts at NIST suggest at least 15 characters, a passphrase you can picture, a password manager to keep track, and MFA wherever it's offered. Use a different password for every account, so one leak doesn't open them all.
+!play cy-pass
+@src NIST: how to create a good password | https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password
 ## Tips for the other options
 - **(5) Running processes:** Task Manager on Windows (Ctrl+Shift+Esc), Activity Monitor on a Mac.
 - **(6) Network connections:** open Command Prompt or Terminal and type **netstat -an**.
@@ -122,26 +133,17 @@ Updates patch vulnerabilities that attackers already know about. Most big attack
 @item 6b | Check a website's encryption
 @todo show how you can tell your connection to a website is encrypted.
 !html <figure class="fig"><img src="assets/fig/https-padlock.svg" alt="A browser address bar showing a padlock and an https address" loading="lazy"><figcaption>Check the address bar.</figcaption></figure>
+Look for **https://** at the start of the address. Many browsers also show a padlock, but Chrome replaced it with a "tune" icon in 2023 because people thought the padlock meant a site was safe to trust. It only means the connection is private. A scam site can have one too. Press the icon to see the details of the connection.
+@src BleepingComputer: Chrome drops the padlock | https://www.bleepingcomputer.com/news/google/google-will-remove-secure-website-indicators-in-chrome-117/
 
 @item 6c | Hands-on cryptography (pick one)
 @todo do ONE: (1) create your own code, such as a substitution cipher, use it to encrypt and decrypt a message and describe its strengths and weaknesses; (2) set up an app from an official app store that uses end-to-end encryption and explain how it works; (3) use a hashing tool to make a checksum, have someone change the file, and compare checksums; or (4) create a PGP email key, exchange public keys and send an encrypted message.
 !html <figure class="fig"><img src="assets/fig/caesar-wheel.svg" alt="A Caesar cipher wheel with a shift of 3" loading="lazy"><figcaption>A Caesar cipher is the simplest substitution cipher.</figcaption></figure>
-## Try it: Caesar cipher
-!htmlblock
-<div class="lab" id="caesar-tool">
-<label for="cz-text"><strong>Message</strong></label>
-<textarea id="cz-text" rows="2" style="width:100%;font:inherit;padding:8px;border:2px solid var(--green);border-radius:8px">BE PREPARED</textarea>
-<p><label for="cz-shift"><strong>Shift</strong></label> <input id="cz-shift" type="number" min="1" max="25" value="3" style="width:70px;font:inherit;min-height:40px;padding:0 8px;border:2px solid var(--green);border-radius:6px"> <button type="button" class="btn btn-small" id="cz-enc">Encrypt</button> <button type="button" class="btn btn-outline btn-small" id="cz-dec">Decrypt</button></p>
-<p aria-live="polite"><strong>Result:</strong> <span id="cz-out" style="font-size:20px;letter-spacing:.05em"></span></p>
-</div>
-<script>
-(function(){var tx=document.getElementById('cz-text'),sh=document.getElementById('cz-shift'),out=document.getElementById('cz-out');
-function run(d){var k=((parseInt(sh.value,10)||0)%26+26)%26;if(d)k=(26-k)%26;out.textContent=tx.value.replace(/[a-z]/gi,function(c){var b=c<='Z'?65:97;return String.fromCharCode((c.charCodeAt(0)-b+k)%26+b);});}
-document.getElementById('cz-enc').addEventListener('click',function(){run(false);});document.getElementById('cz-dec').addEventListener('click',function(){run(true);});run(false);})();
-</script>
-!endhtml
+!play cy-caesar
+!play cy-crack
 ## Option 3: checksums
-!html <figure class="fig"><img src="assets/fig/hash-check.svg" alt="Two messages differing by one character give completely different SHA-256 checksums" loading="lazy"><figcaption>A tiny change makes a completely different checksum.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/hash-check.svg" alt="Two messages differing by one character give completely different SHA-256 checksums" loading="lazy"><figcaption>A tiny change makes a completely different checksum. These are the real SHA-256 fingerprints of both messages.</figcaption></figure>
+!play cy-hash
 On Windows, open PowerShell and type **Get-FileHash** followed by the file name. On a Mac, open Terminal and type **shasum -a 256** followed by the file name.
 
 @section 7 | Connected devices | The Internet of Things.

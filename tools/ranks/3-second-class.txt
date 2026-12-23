@@ -73,6 +73,7 @@ Safety: use stoves only with adult supervision, on a stable surface, outdoors (n
 @todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and show how to transport, store and prepare the food.
 - Balance your plate: protein, vegetables, fruits, whole grains, and dairy or another calcium source.
 - In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid. The requirement lets you use MyPlate or the current USDA model, so ask your leader which one they'd like you to show.
+@src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
 - Keep cold food cold (cooler with ice, at 40 degrees F or colder) and keep raw meat apart from other food.
 - Wash hands before cooking; cook meat and eggs all the way through.
 Good nutrition keeps your energy up for hiking and helps you stay warm.

@@ -76,6 +76,7 @@ U.S. labels must name nine major allergens: the seven in the requirement plus **
 @todo using MyPlate or the current USDA model, give five examples for each food group (fruits, vegetables, grains, proteins, dairy), the recommended daily amounts and the serving size.
 !html <figure class="fig"><img src="assets/fig/myplate.svg" alt="A MyPlate diagram with fruits, vegetables, grains, protein and dairy, and tips for a balanced meal" loading="lazy"><figcaption>Half the plate is fruits and vegetables.</figcaption></figure>
 > **What changed in 2026:** in January 2026 the USDA put out new Dietary Guidelines and a new food pyramid in place of the MyPlate picture. For 2,000 calories a day it suggests 3 servings of vegetables, 2 of fruit, 3 of dairy, 2 to 4 of whole grains, and more protein than before. The requirement says you may use MyPlate **or** the current USDA model, so ask your counselor which one to use, then stick with it.
+@src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
 ## MyPlate amounts for a 2,000-calorie day
 | Group | Daily amount | Examples |
 | Fruits | 2 cups | Apple, banana, berries, orange, raisins |
