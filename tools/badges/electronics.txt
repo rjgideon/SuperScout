@@ -1,0 +1,155 @@
+@badge electronics | Electronics | Schematics, soldering, digital logic, binary numbers and Ohm's law, plus a circuit lab where you build working circuits right on the page.
+@version Follows the requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/electronics/
+@notice Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.
+@intro Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.
+@introhtml <section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
+@introhtml <script src="assets/circuit-lab.js" defer></script>
+
+@section 1 | Safety | Stay safe around electronics.
+
+@item 1 | Safety precautions
+@todo describe the safety precautions for using, building, changing or repairing electronic devices.
+## Key precautions
+- **Unplug first.** Never work on a device while it's plugged in or has batteries in it.
+- **Capacitors can hold a charge** after a device is unplugged. Large ones in power supplies, microwaves and old TVs can give a dangerous shock. Leave those to adults trained to discharge them.
+- **Soldering irons run around 650 to 750°F.** Always return the iron to its stand, never touch the tip, and unplug it when done.
+- **Wear safety glasses** when soldering or clipping wire leads, which can fly.
+- **Ventilate** to avoid breathing flux fumes. Wash your hands after handling solder, especially solder with lead.
+- **Static electricity** can ruin chips. Touch a grounded metal object or wear an anti-static wrist strap before handling them.
+- **Batteries:** don't short them, puncture lithium batteries, or mix old and new cells.
+- Never work on household wiring (120 V or 240 V). That's for licensed electricians.
+@q You unplugged an old TV to look inside. Is it now safe to touch everything?
+@a No. Capacitors in the power supply can stay charged for a long time and give a serious shock. Don't open high-voltage devices.
+
+@section 2 | Schematics | Draw a circuit diagram and explain the parts.
+
+@item 2a | Draw a schematic
+@todo draw a simple schematic diagram that includes resistors, capacitors and transistors or integrated circuits, using correct symbols and labeling every part.
+## Common symbols
+| Part | Symbol | Label |
+| Resistor | Zigzag line (or a small rectangle in European drawings) | R1, R2 |
+| Capacitor | Two parallel lines; one curved line marks a polarized capacitor | C1 |
+| Battery | Long and short lines; the long line is + | B1 |
+| LED | Triangle and bar with two arrows pointing out | D1 or LED1 |
+| Transistor (NPN) | Circle with base, collector and emitter; the arrow points out on the emitter | Q1 |
+| Integrated circuit | Rectangle with numbered pins | U1 |
+| Ground | Three shrinking horizontal lines | GND |
+A good first project: an LED blinker using a 555 timer IC, two resistors and a capacitor. Its schematic is easy to find and uses every symbol this requirement asks for. Free tools like Fritzing or KiCad can draw schematics, but a neat hand drawing is fine.
+
+@item 2b | Explain each part
+@todo explain the purpose of each part in your schematic.
+- **Resistor:** limits current or divides voltage.
+- **Capacitor:** stores and releases charge, smooths voltage, or sets timing with a resistor.
+- **Transistor:** a switch or amplifier controlled by a small current (bipolar) or voltage (MOSFET).
+- **Integrated circuit:** many transistors and other parts on one chip that do a job, like a timer or a logic gate.
+- **LED:** lights up when current flows the right way through it.
+@q In a 555 blinker, which two parts set how fast it blinks?
+@a A resistor and a capacitor. Bigger values make it blink more slowly.
+
+@section 3 | Soldering | Join and unjoin parts properly.
+
+@item 3a | Solder and desolder
+@todo show the correct way to solder and desolder.
+## Soldering steps
+- Clean the tip and coat it with a little solder ("tinning").
+- Heat the **joint** (the pad and the lead together) for about a second.
+- Feed solder into the joint, not onto the iron. It should flow around the lead.
+- Remove the solder, then the iron. Total time: about 2 to 3 seconds.
+- Don't move the joint while it cools. A good joint is shiny and shaped like a small cone or volcano.
+## Desoldering
+Use **desoldering braid** (copper wick that soaks up melted solder) or a **solder sucker** (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.
+@q Your joint looks dull and lumpy. What probably happened?
+@a It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.
+
+@item 3b | Avoid heat damage
+@todo show how to avoid heat damage to electronic parts.
+Work quickly, and use a **heat sink**, like an alligator clip or tweezers clamped on the lead between the joint and the part's body, to draw heat away. Sensitive parts like transistors and ICs can go in sockets so you never solder the chip itself.
+
+@item 3c | Printed circuit boards
+@todo explain what a printed circuit board does and the precautions to take when soldering one.
+A **printed circuit board (PCB)** holds parts in place and connects them with thin copper paths called traces, replacing loose wires. Precautions: don't overheat a pad (it can peel off the board), avoid solder "bridges" that connect neighboring pads, and check the part's orientation before soldering.
+
+@section 4 | Control, logic and a project | Discuss three areas, convert binary, and build one circuit.
+
+@item 4a | Control, digital and analog electronics
+@todo discuss using electronics for control, the basic principles of digital logic, and three analog uses of electronics.
+## Control
+Electronics can sense something and act on it: a night light that turns on in the dark, a thermostat, or a garage door that stops when something is in the way.
+## Digital logic
+Digital circuits work with only two states: on (1) and off (0). Logic gates combine them:
+| Gate | Output is 1 when | Circuit Lab challenge |
+| AND | Both inputs are 1 | Challenge 4, two switches in series |
+| OR | Either input is 1 | Challenge 5, two switches in parallel |
+| NOT | The input is 0 | Flips the input |
+## Analog
+Analog circuits handle smoothly changing signals: an audio amplifier, a radio receiver, a dimmer or volume knob, and a temperature sensor.
+@q You need a light that turns on only when it's dark AND someone is moving nearby. Which gate fits?
+@a An AND gate: both conditions must be true.
+
+@item 4b | Binary numbers
+@todo convert three decimal numbers to binary and three binary numbers to decimal.
+Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.
+| Place values | 32 | 16 | 8 | 4 | 2 | 1 |
+| 13 = 001101 | 0 | 0 | 1 | 1 | 0 | 1 |
+| 25 = 011001 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 42 = 101010 | 1 | 0 | 1 | 0 | 1 | 0 |
+**Decimal to binary:** find the biggest place value that fits, write 1, subtract, and keep going. 13 = 8 + 4 + 1, so 1101.
+**Binary to decimal:** add the place values under each 1. 10110 = 16 + 4 + 2 = 22.
+@q What is 1111 in decimal, and what is 64 in binary?
+@a 1111 = 8 + 4 + 2 + 1 = 15. 64 = 1000000.
+
+@item 4c | Build a circuit
+@todo do ONE: build a control device, a digital circuit or an analog circuit; find or create its schematic; and explain to your counselor how it works.
+Kits make this easy: a light-sensing night light (control), a logic gate or counter with a 7400-series chip (digital), or a small audio amplifier with an LM386 chip (analog). Explain the job of each part, using your schematic.
+
+@section 5 | Measuring and the parts themselves | Ohm's law, test equipment, color codes and assembly types.
+
+@item 5a | Ohm's law
+@todo solve a simple problem about current, voltage and resistance using Ohm's law.
+**V = I × R**: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in a triangle with V on top and I and R below.
+## Worked example
+A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor drops 9 − 2 = 7 V, so R = 7 ÷ 0.02 = 350 Ω. The nearest common size above it is 390 Ω or 470 Ω. Try this in Circuit Lab challenge 3.
+@q A 12 V source pushes current through a 600 Ω resistor. What's the current?
+@a I = 12 ÷ 600 = 0.02 A, or 20 mA.
+
+@item 5b | Test equipment
+@todo explain why test equipment is needed, and name three types and how they work.
+You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.
+- **Multimeter:** measures voltage (probes across a part), current (in series with the circuit) and resistance (power off). The most useful tool to own.
+- **Oscilloscope:** draws a graph of voltage over time, so you can see signals that change quickly.
+- **Logic probe:** lights up to show whether a digital point is high (1) or low (0).
+- **Bench power supply** and **function generator:** provide steady voltage or test signals.
+
+@item 5c | Resistor color codes
+@todo show your counselor how to read a resistor's color bands to find its resistance.
+| Color | Digit | Multiplier |
+| Black | 0 | ×1 |
+| Brown | 1 | ×10 |
+| Red | 2 | ×100 |
+| Orange | 3 | ×1,000 |
+| Yellow | 4 | ×10,000 |
+| Green | 5 | ×100,000 |
+| Blue | 6 | ×1,000,000 |
+| Violet | 7 | |
+| Gray | 8 | |
+| White | 9 | |
+On a four-band resistor, the first two bands are digits, the third is the multiplier and the fourth is tolerance (gold ±5%, silver ±10%). Start reading from the end away from the gold or silver band.
+@q What are the bands on a 470 Ω resistor?
+@a Yellow (4), violet (7), brown (×10), then a tolerance band such as gold.
+
+@item 5d | Through-hole vs. surface mount
+@todo explain the differences between through-hole and surface-mount assembly, and give three advantages of each.
+**Through-hole** parts have wire leads that go through holes in the board and are soldered on the other side. **Surface-mount (SMT)** parts are tiny and soldered directly onto pads on the board's surface.
+| Through-hole advantages | Surface-mount advantages |
+| Easier to solder by hand | Much smaller, so devices can be tiny |
+| Stronger joints for big or stressed parts (connectors, switches) | Cheaper for machines to place by the thousands |
+| Easy to swap and prototype on breadboards | Parts can go on both sides of the board |
+| | Better at high speeds because the leads are short |
+
+@section 6 | Careers | Research electronics careers.
+
+@item 6 | Careers in electronics
+@todo identify three careers that use electronics, research one (training, education, certification, costs, job outlook, starting pay, advancement) and discuss whether it interests you.
+Examples: electrical or electronics engineer, electronics technician, avionics technician, robotics engineer, biomedical equipment technician, audio engineer, embedded software developer. The Bureau of Labor Statistics Occupational Outlook Handbook has education and pay information.

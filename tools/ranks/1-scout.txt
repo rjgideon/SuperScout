@@ -127,7 +127,7 @@ Merit badges let you explore more than 130 subjects, from Camping to Programming
 - Contact the counselor (always with a buddy, as Scouting's safety rules require).
 - Do the requirements, then meet with the counselor to show your work.
 - Your counselor signs off, and you are recognized at a court of honor.
-Some badges are **Eagle-required**. You need 14 of them, plus 7 more of any kind, for Eagle.
+Some badges are **Eagle-required**. You need 13 of them, plus 8 more of any kind, for Eagle.
 @q Do you need permission before starting a merit badge?
 @a Yes. Talk with your Scoutmaster first, who will help you find a registered counselor.
 

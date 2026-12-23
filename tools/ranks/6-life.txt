@@ -21,8 +21,8 @@
 | Rank | Total badges | Eagle-required |
 | Star | 6 | 4 |
 | Life | 11 | 7 |
-| Eagle | 21 | 14 |
-Check your Eagle-required list on the [Eagle Scout guide](rank-eagle.html#req-3). Study guides for these badges are coming to [the merit badge list](index.html#badges).
+| Eagle | 21 | 13 |
+Check your Eagle-required list on the [Eagle Scout guide](rank-eagle.html#req-3). Study guides for these badges are being added to [the merit badge list](index.html#badges).
 
 @section 4 | Service | Six hours, with conservation.
 

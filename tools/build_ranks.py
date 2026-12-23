@@ -128,7 +128,7 @@ def build(r, titles):
     for t in r['tags']:
         o.append('<span class="tag tag-plain">%s</span>' % inline(t))
     o.append('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>\n</div>\n</div>' % OFFICIAL)
-    o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words, so use the Scouts BSA Handbook or Scouting America\'s website for the exact wording, and work with your troop leaders, who sign off each requirement. Checked December 23, 2026: the current rank requirements are the version that took effect January 1, 2024. Scouting America\'s January 1, 2026 updates changed merit badges, not ranks.</p>')
+    o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words, so use the Scouts BSA Handbook or Scouting America\'s website for the exact wording, and work with your troop leaders, who sign off each requirement. Checked December 23, 2026: the current rank requirements are the version that took effect January 1, 2024. Scouting America\'s January 1, 2026 updates changed merit badges, not ranks. On February 27, 2026, Scouting America discontinued the Citizenship in Society merit badge, so Eagle now needs 13 Eagle-required badges and 8 electives.</p>')
     for p in r['intro']:
         o.append('<p>%s</p>' % inline(p))
     o.append('<div class="layout">\n<nav class="toc" aria-label="Requirements">\n<h2>Jump to</h2>\n<ol>')

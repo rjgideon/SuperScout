@@ -101,3 +101,25 @@ th{background:var(--green-tint)}
 dl.glossary{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 20px}
 dl.glossary dt{font-weight:700;margin-top:12px}dl.glossary dd{margin:2px 0 12px}
 @media print{.site-header,.site-nav,.toc,.site-footer,.btn{display:none}details.part,details.check{border:0}details>summary::after{content:""}}
+/* circuit lab (Electronics guide) */
+.lab{background:#fff;border:2px solid var(--green);border-radius:12px;padding:20px;margin:0 0 32px}
+.lab h2{margin:0 0 8px}
+.cl-head select{font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px;background:#fff;color:var(--ink);max-width:100%}
+.cl-goal{font-weight:600;margin:12px 0}
+.cl-board{background:var(--cream);border:1px solid var(--line);border-radius:10px;touch-action:none}
+.cl-board svg{display:block;width:100%;height:auto;max-height:420px}
+.cl-slot{cursor:pointer}
+.cl-slot:focus-visible{outline:none}.cl-slot:focus-visible rect{stroke:var(--orange);stroke-width:3}
+.cl-meter{font-weight:700;margin:12px 0 4px}
+.cl-status{min-height:1.6em;margin:0 0 12px}
+.cl-status.good{color:var(--green);font-weight:700}
+.cl-status.bad{color:var(--orange-text);font-weight:700}
+.cl-label{margin:8px 0}
+.cl-tray{display:flex;flex-wrap:wrap;gap:10px;min-height:52px;padding:10px;border:2px dashed var(--line);border-radius:10px;touch-action:none}
+.cl-part{min-height:44px;padding:0 14px;border-radius:8px;border:2px solid var(--green);background:var(--green-tint);color:var(--green-dark);font:inherit;font-size:16px;font-weight:700;cursor:grab;touch-action:none}
+.cl-part.is-selected{background:var(--green);color:#fff}
+.cl-empty{color:var(--muted);align-self:center}
+.cl-ghost{position:fixed;z-index:50;transform:translate(-50%,-50%);pointer-events:none;padding:8px 14px;border-radius:8px;background:var(--green);color:#fff;font-weight:700;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.cl-help,.cl-tip{font-size:16px;color:var(--muted)}
+.cl-tip:not(:empty){background:var(--green-tint);color:var(--ink);border-radius:8px;padding:10px 14px}
+@media print{.lab{display:none}}

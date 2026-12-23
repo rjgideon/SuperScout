@@ -24,7 +24,6 @@
 - First Aid
 - Citizenship in the Community
 - Citizenship in the Nation
-- Citizenship in Society
 - Citizenship in the World
 - Communication
 - Cooking
@@ -35,7 +34,7 @@
 - Swimming **or** Hiking **or** Cycling
 - Camping
 - Family Life
-Study guides for these badges are coming to [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
+Citizenship in Society was removed from this list on February 27, 2026, when Scouting America discontinued it. Study guides for these badges are being added to [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
 @q You've earned Swimming and Hiking. How many Eagle-required badges is that for Star?
 @a Only one counts as Eagle-required, because they're in the same "or" group. The other still counts as one of your six badges.
 

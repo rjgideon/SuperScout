@@ -10,6 +10,7 @@ Markup per file (same body markup as tools/build_ranks.py):
   @official https://www.scouting.org/merit-badges/...
   @notice extra sentence for the top notice (optional, may repeat)
   @intro paragraph (may repeat)
+  @introhtml raw HTML placed after the intro paragraphs (may repeat), e.g. an interactive activity
   @section id | Heading | short description
   @item key | Title
   @todo what the Scout needs to do
@@ -42,7 +43,7 @@ def body(lines):
 
 
 def parse(path):
-    r = {'intro': [], 'sections': [], 'after': [], 'notice': [], 'eagle': False, 'version': '', 'official': ''}
+    r = {'intro': [], 'sections': [], 'after': [], 'notice': [], 'introhtml': [], 'eagle': False, 'version': '', 'official': ''}
     cur = None; mode = None
     for raw in open(path, encoding='utf-8'):
         ln = raw.rstrip('\n')
@@ -56,6 +57,7 @@ def parse(path):
             elif tag == '@official': r['official'] = val
             elif tag == '@notice': r['notice'].append(val)
             elif tag == '@intro': r['intro'].append(val)
+            elif tag == '@introhtml': r['introhtml'].append(val)
             elif tag == '@section':
                 sid, head, short = [x.strip() for x in val.split('|', 2)]
                 r['sections'].append({'id': sid, 'head': head, 'short': short, 'items': []}); mode = None
@@ -120,6 +122,7 @@ def build(r):
     o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. %s</p>' % extra)
     for p in r['intro']:
         o.append('<p>%s</p>' % inline(p))
+    o.extend(r['introhtml'])
     o.append('<div class="layout">\n<nav class="toc" aria-label="Requirements">\n<h2>Jump to</h2>\n<ol>')
     for s in r['sections']:
         o.append('<li><a href="#req-%s">%s</a></li>' % (s['id'], inline(s['head'])))

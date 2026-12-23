@@ -1,4 +1,4 @@
-@rank eagle | Eagle Scout | Six months active as a Life Scout, references, 21 merit badges including 14 Eagle-required, six months of leadership, the Eagle Scout service project, your life purpose statement, a conference and the Eagle board of review.
+@rank eagle | Eagle Scout | Six months active as a Life Scout, references, 21 merit badges including 13 Eagle-required, six months of leadership, the Eagle Scout service project, your life purpose statement, a conference and the Eagle board of review.
 @tags 7 requirements ; Highest rank
 @intro Eagle is the highest rank in Scouts BSA. Everything except merit badges must be done as a Life Scout, and all requirements except the board of review must be finished before your 18th birthday. Start planning early, and keep copies of everything.
 
@@ -20,12 +20,13 @@
 Ask each person first, and give them a heads-up that someone may contact them.
 @discuss How will the Oath and Law guide your life after Scouts: in college, at work, with family?
 
-@section 3 | Merit badges | 21 total, including 14 Eagle-required. Track each one below.
+@section 3 | Merit badges | 21 total, including 13 Eagle-required. Track each one below.
 @item 3 | Twenty-one merit badges
-@todo earn a total of 21 merit badges (ten more than Life), including the 14 Eagle-required badges listed below as 3a to 3n. For the "or" groups, only one badge counts toward the 14; extras count as electives.
-The other seven badges can be any you choose. Study guides for Eagle-required badges are coming to [the merit badge list](index.html#badges).
+@todo earn a total of 21 merit badges (ten more than Life), including the 13 Eagle-required badges listed below as 3a to 3m. For the "or" groups, only one badge counts toward the 13; extras count as electives.
+The other eight badges can be any you choose. Study guides for Eagle-required badges are being added to [the merit badge list](index.html#badges).
+> Citizenship in Society was discontinued on February 27, 2026, which dropped the Eagle-required list from 14 to 13 and raised electives from 7 to 8. A Life Scout who started it before that date may, with council approval, count it toward Eagle if it is finished by December 31, 2026. Check with your Scoutmaster and council if this applies to you.
 @q You earned both Environmental Science and Sustainability. How do they count?
-@a One counts as Eagle-required (3j); the other counts as one of your seven electives.
+@a One counts as Eagle-required (3i); the other counts as one of your eight electives.
 
 @item 3a | First Aid
 @todo earn the First Aid merit badge.
@@ -36,43 +37,40 @@ The other seven badges can be any you choose. Study guides for Eagle-required ba
 @item 3c | Citizenship in the Nation
 @todo earn the Citizenship in the Nation merit badge.
 
-@item 3d | Citizenship in Society
-@todo earn the Citizenship in Society merit badge.
-
-@item 3e | Citizenship in the World
+@item 3d | Citizenship in the World
 @todo earn the Citizenship in the World merit badge.
 
-@item 3f | Communication
+@item 3e | Communication
 @todo earn the Communication merit badge.
 Study guide: [Communication](communication.html).
 
-@item 3g | Cooking
+@item 3f | Cooking
 @todo earn the Cooking merit badge.
 Study guide: [Cooking](cooking.html).
 
-@item 3h | Personal Fitness
+@item 3g | Personal Fitness
 @todo earn the Personal Fitness merit badge.
 It has a long tracking requirement, so start early.
 
-@item 3i | Emergency Preparedness or Lifesaving
+@item 3h | Emergency Preparedness or Lifesaving
 @todo earn the Emergency Preparedness or the Lifesaving merit badge.
 
-@item 3j | Environmental Science or Sustainability
+@item 3i | Environmental Science or Sustainability
 @todo earn the Environmental Science or the Sustainability merit badge.
 Study guide: [Sustainability](sustainability.html).
 
-@item 3k | Personal Management
+@item 3j | Personal Management
 @todo earn the Personal Management merit badge.
 It has a long tracking requirement, so start early.
 
-@item 3l | Swimming, Hiking or Cycling
+@item 3k | Swimming, Hiking or Cycling
 @todo earn the Swimming, Hiking or Cycling merit badge.
 
-@item 3m | Camping
+@item 3l | Camping
 @todo earn the Camping merit badge.
 It requires a number of camping nights, so keep a log from your first campout.
 
-@item 3n | Family Life
+@item 3m | Family Life
 @todo earn the Family Life merit badge.
 It has a long tracking requirement, so start early.
 
