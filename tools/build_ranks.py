@@ -102,6 +102,7 @@ HEAD = '''<!doctype html>
 </head>
 <body data-guide="rank-{key}">
 <a class="skip" href="#main">Skip to content</a>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your counselor.</div>
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html">
