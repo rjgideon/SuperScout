@@ -1,6 +1,8 @@
 @badge wilderness-survival | Wilderness Survival | What to do when a trip goes wrong: first aid, the survival priorities, staying calm, shelter, fire, signaling and safe water.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group outdoors
+@card Survive a night lost in the woods, aim a signal mirror and treat backcountry injuries.
 @official https://www.scouting.org/merit-badges/wilderness-survival/
 @notice Checked December 23, 2026 against Scouting America's Wilderness Survival page, which lists the 2025 version (Scouting America Requirements 33216). The overnight in your own shelter (requirement 5e) is done with adult leaders and the buddy system, following your troop's safety rules.
 @intro The best survival skill is not needing it: a good plan, the right gear and someone at home who knows where you went. But if you get lost, hurt or stranded, knowing what matters first keeps a bad day from becoming a disaster. This badge teaches you to stay calm, stay put, stay warm and help searchers find you.

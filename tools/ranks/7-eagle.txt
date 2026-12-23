@@ -1,5 +1,6 @@
 @rank eagle | Eagle Scout | Six months active as a Life Scout, references, 21 merit badges including 13 Eagle-required, six months of leadership, the Eagle Scout service project, your life purpose statement, a conference and the Eagle board of review.
 @tags 7 requirements ; Highest rank
+@card 21 merit badges, leadership and the Eagle Scout service project.
 @intro Eagle is the highest rank in Scouts BSA. Everything except merit badges must be done as a Life Scout, and all requirements except the board of review must be finished before your 18th birthday. Start planning early, and keep copies of everything.
 
 @section 1 | Being active | Time in your troop as a Life Scout.

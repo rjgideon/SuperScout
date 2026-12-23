@@ -1,5 +1,6 @@
 @rank star | Star | Four months active as a First Class Scout, six merit badges, six hours of service, a leadership position, personal safety, a conference and a board of review.
 @tags 8 requirements ; Fifth of seven ranks
+@card Merit badges, service hours and your first position of responsibility.
 @intro Star is the first rank built on time, merit badges, service and leadership instead of outdoor skills. Everything for Star must be done after you earn First Class, except merit badges, which can be earned any time after you join.
 
 @section 1 | Being active | Time in your troop as a First Class Scout.

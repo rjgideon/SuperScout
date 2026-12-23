@@ -1,6 +1,8 @@
 @badge cybersecurity | Cybersecurity | How to protect yourself, your devices and your information online: threats, defenses, encryption and the ethics of acting responsibly.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group stem
+@card Catch phishing messages, test passwords, crack a cipher and lock down your devices.
 @official https://www.scouting.org/merit-badges/cybersecurity/
 @notice Checked December 23, 2026 against Scouting America's Cybersecurity page, which lists the 2025 version (Scouting America Requirements 33216). Cybersecurity is one of Scouting America's newest badges, launched in October 2025.
 @intro Cybersecurity is about keeping information safe: making sure only the right people can see it, nobody changes it without permission, and it's there when you need it. You'll learn how attackers trick people and break into systems, then practice real defenses on your own devices. Always get your parent or guardian's permission before changing settings or installing anything, and only test computers and networks you have permission to use.

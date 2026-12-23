@@ -1,6 +1,8 @@
 @badge electricity | Electricity | Electrical safety at home and outdoors, how electricity is made and measured, and hands-on projects with magnets, motors and switches.
 @version Follows the requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group stem
+@card Trip a breaker on purpose, wire a three-way switch and handle electrical emergencies.
 @official https://www.scouting.org/merit-badges/electricity/
 @notice Checked December 23, 2026 against Scouting America's Electricity page, which showed no 2025 or 2026 change. Never work on household wiring for this badge: projects use batteries only.
 @intro Electricity badge starts with safety, because household current can kill. Then it moves into how electricity works, how your home is wired and protected, how your family pays for power, and some fun builds. Try the [Circuit Lab on the Electronics guide](electronics.html#circuit-lab) to practice series and parallel circuits before requirement 10.

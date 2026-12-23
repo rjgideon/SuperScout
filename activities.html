@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activities | Super Scout</title>
+<meta name="description" content="Every hands-on activity on Super Scout in one place: simulations, sorting games, puzzles and labs for Scouts.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/play/play.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>
+Super Scout Study Guides</a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#ranks">Ranks</a>
+<a href="index.html#badges">Merit badges</a>
+<a href="activities.html" aria-current="true">Activities</a>
+<a href="index.html#counselors">For counselors</a>
+<a href="index.html#about">About</a>
+</nav>
+</div>
+</header>
+
+<main id="main" data-activities>
+<div class="guide-head"><div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span><div><p class="eyebrow">Learn by doing</p>
+<h1>Activities</h1></div></div>
+<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>
+<p class="meta"><span class="tag">5 activities</span> <span class="tag tag-eagle" data-star-total>0 of 15 stars</span></p>
+</div></div>
+<section id="ranks" class="section"><div class="wrap">
+<h2>Ranks</h2>
+<div class="act-groups">
+</div></div></section>
+<section id="badges" class="section band"><div class="wrap">
+<h2>Merit badges</h2>
+<div class="act-groups">
+<div class="act"><div class="card-top"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5L5.5 4h13L20 9.5M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12.5V20h13v-7.5M9.5 20v-4.5h5V20"/></svg></span><h3><a href="american-business.html">American Business</a></h3></div>
+<ul><li><a href="american-business.html#play-ab-permission">Who says yes?</a><span class="act-kind">Sort it</span><span class="act-stars" data-stars="ab-permission"></span></li><li><a href="american-business.html#play-ab-areas">Which area is it?</a><span class="act-kind">Sort it</span><span class="act-stars" data-stars="ab-areas"></span></li><li><a href="american-business.html#play-ab-stand">Run the lemonade stand</a><span class="act-kind">Business simulation</span><span class="act-stars" data-stars="ab-stand"></span></li><li><a href="american-business.html#play-ab-insurance">Cover the disaster</a><span class="act-kind">Match it</span><span class="act-stars" data-stars="ab-insurance"></span></li><li><a href="american-business.html#play-ab-ethics">The bike shop dilemma</a><span class="act-kind">Choose your path</span><span class="act-stars" data-stars="ab-ethics"></span></li></ul></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+<script src="assets/play/play.js"></script>
+<script>document.querySelectorAll("[data-stars]").forEach(function(e){var n=SS.best(e.getAttribute("data-stars"));e.innerHTML=SS.starRow(n);e.setAttribute("role","img");e.setAttribute("aria-label",n+" of 3 stars");window.st=(window.st||0)+n;});document.querySelector("[data-star-total]").textContent=(window.st||0)+" of 15 stars";</script>
+</body>
+</html>

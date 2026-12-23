@@ -81,14 +81,23 @@
     reset.addEventListener('blur', function () { armed = false; reset.textContent = label; });
   }
 
-  // Open a section when someone follows a link to it
+  render();
+})();
+
+/* Open the requirement that holds a link's target, then bring the target into view */
+(function () {
+  'use strict';
   function openFromHash() {
-    var id = location.hash.slice(1);
-    if (!id) return;
-    var el = document.getElementById(id);
-    if (el && el.tagName === 'DETAILS') el.open = true;
+    var el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!el) return;
+    if (el.tagName === 'DETAILS') el.open = true;
+    for (var p = el.parentElement; p; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true;
+    setTimeout(function () { el.scrollIntoView(); }, 60);
   }
   window.addEventListener('hashchange', openFromHash);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a && a.getAttribute('href') === location.hash) openFromHash();
+  });
   openFromHash();
-  render();
 })();

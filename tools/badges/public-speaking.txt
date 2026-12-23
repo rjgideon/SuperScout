@@ -1,6 +1,8 @@
 @badge public-speaking | Public Speaking | Introduce yourself, give prepared and impromptu talks, use body language and visual aids, and run a meeting by the rules of order.
 @version Follows the current requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group life
+@card Practice with a speech timer, spin up impromptu topics and run a meeting by the rules.
 @official https://www.scouting.org/merit-badges/public-speaking/
 @notice Checked December 23, 2026 against Scouting America's Public Speaking page. The page lists five requirements and shows no recent update notice.
 @intro Almost everyone gets nervous before speaking, even people who do it for a living. The trick isn't to stop being nervous; it's to be so prepared that the nerves don't matter. You'll give four talks for this badge, from two minutes to ten, and learn how meetings are run. Use the speech timer below to practice: speakers in many clubs use the same green, yellow and red signals.

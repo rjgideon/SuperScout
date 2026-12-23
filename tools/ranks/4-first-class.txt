@@ -1,5 +1,6 @@
 @rank first-class | First Class | Ten activities and three campouts, serving as patrol cook, lashings, orienteering and GPS, plants and weather, the swimmer test and boating, more first aid, citizenship, service and recruiting.
 @tags 13 requirements ; Fourth of seven ranks
+@card Patrol cook, lashings, navigation, the swimmer test, CPR and moving an injured person.
 @intro First Class means you can take care of yourself and others outdoors. Many Scouts aim to finish it within about a year of joining. After First Class, advancement shifts to leadership, merit badges and service.
 
 @section 1 | Camping | Activities and outdoor ethics.

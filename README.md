@@ -1,25 +1,23 @@
 # Super Scout Study Guides
 
-Static site: plain HTML, CSS and JavaScript. No build step, no accounts, no tracking.
+Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pages serves the `main` branch.
 
-## Files
-- `index.html` - home page (merit badge cards with filters and search, Ranks section, counselor/about info)
-- `american-business.html` - American Business merit badge guide (2023 requirements)
-- `rank-scout.html` through `rank-eagle.html` - rank guides, Scout to Eagle (2024 rank requirements, still current as checked Dec 23, 2026)
-- `tools/` - source text for the rank guides and the script that builds them
-- `assets/style.css` - shared styles
-- `assets/app.js` - filters, search, and the progress tracker (saved in the visitor's browser only)
+## How it fits together
+- `tools/ranks/*.txt` and `tools/badges/*.txt` - the text of every guide
+- `tools/index.html` - home page template
+- `tools/build.py` - builds every page from those files. Run `python3 tools/build.py` from the repository folder after any change. Don't edit the `.html` files in the main folder by hand; the next build replaces them.
+- `assets/style.css`, `assets/app.js` - shared styles, home page filters and the progress tracker (saved in the visitor's browser only)
+- `assets/play/play.js`, `assets/play/play.css` - the engine behind the activities (sorting, matching, ordering, stories, spot-the-hazard, hands-on simulations, quizzes, custom labs)
+- `assets/play/<guide>.js` - the activities themselves
+- `tools/figures/*.py` - scripts that draw the pictures in `assets/fig/`
 
-## Merit badge guides (counselor badges)
-Communication, Cooking and Sustainability (and later badges) are built from text files in `tools/badges/`. Edit the text file, then run `python3 tools/build_badges.py tools/badges .` from the repository folder. Markup notes are at the top of `tools/build_badges.py`.
+## Editing a guide
+Markup notes are at the top of `tools/build.py`. The builder keeps page order and headings the same everywhere: ranks come before merit badges, and every guide runs requirements, More help, Sources, Progress tracker.
 
-## Adding a new badge guide by hand
-1. Copy `american-business.html` to a new file, set `data-guide` on `<body>` to a new unique name.
-2. Replace the content; keep each tracked item as `<details class="part" id="part-KEY">` with a matching `<input type="checkbox" data-track="KEY">`.
-3. On `index.html`, change that badge card from "Planned" to a link to the new page.
+## Adding an activity
+1. Add it to a file in `assets/play/` with `SS.add('some-id', SS.sort({ title: '...', ... }))`. The first property must be `title`.
+2. Put `!play some-id` on a line of its own in the guide's text file.
+3. Build. The activity is listed at the top of its guide and on `activities.html` by itself.
 
-## Editing a rank guide
-Edit the text file in `tools/ranks/`, then run `python3 tools/build_ranks.py tools/ranks .` from the repository folder. The script rewrites the `rank-*.html` pages. Markup notes are at the top of `tools/build_ranks.py`.
-
-## Hosting plan
-Private GitHub repository, deployed free by Cloudflare Pages (auto-deploys on every push).
+## Facts and sources
+Give each checked fact a source with `@src Title | https://...` under its item. The builder shows it there and again in the guide's Sources section.

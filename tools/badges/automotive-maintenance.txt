@@ -1,6 +1,8 @@
 @badge automotive-maintenance | Automotive Maintenance | How a car works and how to keep it safe and running: fluids, tires, engines, electrical systems, drive trains and brakes.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group life
+@card Hook up jumper cables in the right order, read the dashboard and learn what is under the hood.
 @official https://www.scouting.org/merit-badges/automotive-maintenance/
 @notice Checked December 23, 2026 against Scouting America's Automotive Maintenance page, which lists the 2025 version (Scouting America Requirements 33216). You'll need a car or truck and its owner's manual for many steps; if your family doesn't have one, your counselor can help you find one.
 @intro You don't have to want to be a mechanic to earn this badge. Almost everyone drives, and knowing what's under the hood helps you stay safe, save money and not get talked into repairs you don't need. Work with an adult every time you're under the hood, keep the engine off and cool unless a step needs it running, and keep the owner's manual handy: it's the final word for your vehicle.

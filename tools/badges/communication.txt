@@ -1,6 +1,8 @@
 @badge communication | Communication | How to listen, speak, write and present so people understand you, from a five-minute speech to running a court of honor.
 @version Follows the requirements on scouting.org (checked Dec 23, 2026)
 @eagle yes
+@group life
+@card Listen well, speak up, write for readers and run a court of honor.
 @official https://www.scouting.org/merit-badges/communication/
 @notice Checked December 23, 2026 against Scouting America's Communication page, which showed no 2026 change. Communication is one of the 13 Eagle-required badges.
 @intro Communication is a skill you use every day: texting a friend, asking a teacher for help, leading a patrol meeting. This badge has you practice every direction of it. You'll listen carefully, speak to a group, write for readers you can't see, teach someone, and run a program. Most requirements need real events (a speech at a meeting, a public meeting, a court of honor), so look at your troop calendar early and plan around it.

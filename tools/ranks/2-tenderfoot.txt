@@ -1,5 +1,6 @@
 @rank tenderfoot | Tenderfoot | Your first campout, patrol cooking, knife and ax skills, basic first aid, a 30-day fitness challenge, the U.S. flag and your first service hour.
 @tags 11 requirements ; Second of seven ranks
+@card First campout, patrol cooking, first aid for everyday injuries, fitness and the flag.
 @intro Tenderfoot is where you start doing Scouting outdoors. Most of it happens on your first campout or two, so bring this guide along in your head and your handbook in your pack.
 
 @section 1 | Camping | Getting ready for an overnight, sleeping in a tent you pitched, and living the Outdoor Code.

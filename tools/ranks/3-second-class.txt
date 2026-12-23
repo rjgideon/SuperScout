@@ -1,5 +1,6 @@
 @rank second-class | Second Class | More camping, building and putting out fires, stoves and cooking, map and compass, wildlife, water rescue, emergency first aid, money, service and personal safety.
 @tags 12 requirements ; Third of seven ranks
+@card Fires and stoves, map and compass, water rescue and emergency first aid.
 @intro Second Class asks you to do more on your own: choose a campsite, build a fire, cook a hot meal, find your way and help in an emergency. You can work on it at the same time as Tenderfoot.
 
 @section 1 | Camping and outdoor ethics | Activities, Leave No Trace and choosing a patrol site.

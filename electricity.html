@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Electricity Merit Badge Study Guide | Super Scout</title>
-<meta name="claude:search" content="A study guide for the Electricity merit badge. Scouts open each requirement to read explanations, discussion questions and self-checks, and tick off progress that saves in the browser. Forest green and cream design.">
-<meta name="description" content="A plain-language study guide for the Electricity merit badge, with examples, discussion questions, self-checks and a progress tracker.">
+<meta name="description" content="A plain-language study guide for the Electricity merit badge in Scouts BSA, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/play/play.css">
 </head>
 <body data-guide="electricity">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your counselor.</div>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html">
@@ -21,17 +23,21 @@
 Super Scout Study Guides</a>
 <nav class="site-nav" aria-label="Main">
 <a href="index.html#ranks">Ranks</a>
-<a href="index.html#badges">Merit badges</a>
+<a href="index.html#badges" aria-current="true">Merit badges</a>
+<a href="activities.html">Activities</a>
 <a href="index.html#counselors">For counselors</a>
 <a href="index.html#about">About</a>
 </nav>
 </div>
 </header>
 
-<main id="main" class="wrap">
-<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electricity</p>
+<main id="main">
 <div class="guide-head">
-<h1>Electricity</h1>
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electricity</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2.5L5.5 13.5h5.5l-1.5 8 8.5-11.5h-6z"/></svg></span><div>
+<p class="eyebrow">Merit badge</p>
+<h1>Electricity</h1></div></div>
 <p class="lead">Electrical safety at home and outdoors, how electricity is made and measured, and hands-on projects with magnets, motors and switches.</p>
 <div class="meta">
 <span class="tag">Follows the requirements on scouting.org (checked Dec 23, 2026)</span>
@@ -39,10 +45,12 @@ Super Scout Study Guides</a>
 <a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/electricity/">Official requirements</a>
 </div>
 </div>
+</div>
+<div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Electricity page, which showed no 2025 or 2026 change. Never work on household wiring for this badge: projects use batteries only.</p>
 <p>Electricity badge starts with safety, because household current can kill. Then it moves into how electricity works, how your home is wired and protected, how your family pays for power, and some fun builds. Try the <a href="electronics.html#circuit-lab">Circuit Lab on the Electronics guide</a> to practice series and parallel circuits before requirement 10.</p>
 <div class="layout">
-<nav class="toc" aria-label="Requirements">
+<nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
 <ol>
 <li><a href="#req-1">Electrical emergencies</a></li>
@@ -57,7 +65,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-10">Projects</a></li>
 <li><a href="#req-11">Careers</a></li>
 </ol>
-<p style="margin:12px 0 0;font-size:16px"><a href="#tracker">Progress tracker</a></p>
+<ul><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 23 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -66,11 +74,11 @@ Super Scout Study Guides</a>
 
 <div class="content">
 
-<h2 id="req-1">Requirement 1: Electrical emergencies</h2>
+<h2 id="req-1"><span class="reqno">Requirement 1</span> Electrical emergencies</h2>
 <p class="short">Seven situations you should know how to handle.</p>
 
 <details class="part" id="part-1a">
-<summary>1a. Shut off power <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1a</span> <span>Shut off power</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how to turn off power to a single circuit and to the whole house.</p>
 <figure class="fig"><img src="assets/fig/breaker-panel.svg" alt="A breaker panel with a main breaker at the top and labeled circuit breakers below" loading="lazy"><figcaption>A home breaker panel. Ask a parent to show you yours.</figcaption></figure>
@@ -80,7 +88,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1b">
-<summary>1b. Rescue from a live wire <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1b</span> <span>Rescue from a live wire</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to rescue someone touching a live wire in the home.</p>
 <p><strong>Don't touch the person</strong>, or the current can flow through you too. Shut off the power at the breaker or unplug the device first. If you can't, stand on something dry and push the wire or person away with a dry, non-metal object like a wooden broom handle. Then call 911 and give first aid.</p>
@@ -91,7 +99,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1c">
-<summary>1c. Car accident with a power line <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1c</span> <span>Car accident with a power line</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe how to safely leave a car after an accident if a power line may be touching it.</p>
 <figure class="fig"><img src="assets/fig/power-line-car.svg" alt="A power line lying across a car, with the advice to stay inside and call 911" loading="lazy"><figcaption>If a power line falls on your car, stay put.</figcaption></figure>
@@ -101,7 +109,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1d">
-<summary>1d. Unconscious after a shock <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1d</span> <span>Unconscious after a shock</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show first aid for an unconscious person who appears to have been shocked.</p>
 <p>Make sure the power is off before you touch them. Call 911, check for breathing, and start CPR and use an AED if they aren't breathing normally, as your First Aid training taught.</p>
@@ -110,7 +118,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1e">
-<summary>1e. Electrical burns <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1e</span> <span>Electrical burns</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to treat an electrical burn.</p>
 <p>Once the power is off, cool the burn with cool water and cover it loosely with a clean, dry dressing. Electrical burns can be much deeper than they look and can affect the heart, so the person always needs medical care. Look for an entry and an exit wound.</p>
@@ -119,7 +127,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1f">
-<summary>1f. Electrical fire <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1f</span> <span>Electrical fire</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what to do in an electrical fire.</p>
 <p><strong>Never use water</strong> on an electrical fire. If it's small and safe, shut off power and use a fire extinguisher rated for electrical fires (Class C, often labeled ABC). Otherwise, get everyone out and call 911 from outside.</p>
@@ -128,7 +136,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1g">
-<summary>1g. Caught outside in a lightning storm <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1g</span> <span>Caught outside in a lightning storm</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what to do if you're outdoors during an electrical storm.</p>
 <p>"When thunder roars, go indoors." A building or a hard-topped car is safe; a tent or picnic shelter is not. If you can't reach shelter, get off peaks and ridges, away from water, tall lone trees and metal fences, and spread your group out so one strike can't hit everyone. Wait 30 minutes after the last thunder.</p>
@@ -136,11 +144,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-2">Requirement 2: Home safety inspection</h2>
+<h2 id="req-2"><span class="reqno">Requirement 2</span> Home safety inspection</h2>
 <p class="short">Look for hazards and talk about them.</p>
 
 <details class="part" id="part-2">
-<summary>2. Home electrical inspection <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2</span> <span>Home electrical inspection</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: complete an electrical home safety inspection with a checklist from the pamphlet or one your counselor approves, and discuss what you found.</p>
 <p>Look for frayed or pinched cords, cords under rugs, overloaded power strips or "daisy-chained" strips, missing outlet covers, warm outlets or switches, ground-fault (GFCI) outlets near water that don't trip when tested, and smoke alarms that need testing.</p>
@@ -148,11 +156,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-3">Requirement 3: Electromagnet</h2>
+<h2 id="req-3"><span class="reqno">Requirement 3</span> Electromagnet</h2>
 <p class="short">Build one and show attraction and repulsion.</p>
 
 <details class="part" id="part-3">
-<summary>3. Make an electromagnet <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3</span> <span>Make an electromagnet</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: make a simple electromagnet and use it to show attraction and repulsion.</p>
 <figure class="fig"><img src="assets/fig/electromagnet.svg" alt="Insulated wire coiled around an iron nail and connected to a D cell battery, picking up paper clips" loading="lazy"><figcaption>A homemade electromagnet.</figcaption></figure>
@@ -161,11 +169,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-4">Requirement 4: Kinds of current and how it's made</h2>
+<h2 id="req-4"><span class="reqno">Requirement 4</span> Kinds of current and how it's made</h2>
 <p class="short">AC, DC and generation.</p>
 
 <details class="part" id="part-4a">
-<summary>4a. AC and DC <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>AC and DC</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the difference between direct current and alternating current, the pros and cons of each, and a practical use of each.</p>
 <figure class="fig"><img src="assets/fig/ac-dc.svg" alt="Direct current drawn as a flat line and alternating current drawn as a wave" loading="lazy"><figcaption>DC stays steady; AC swings back and forth.</figcaption></figure>
@@ -175,7 +183,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary>4b. Three ways to make electricity <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>Three ways to make electricity</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain three ways electricity is produced.</p>
 <ul>
@@ -187,11 +195,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-5">Requirement 5: Batteries and bells</h2>
+<h2 id="req-5"><span class="reqno">Requirement 5</span> Batteries and bells</h2>
 <p class="short">Diagram and explain.</p>
 
 <details class="part" id="part-5">
-<summary>5. Battery and electric bell diagram <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5</span> <span>Battery and electric bell diagram</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: draw a simple diagram showing how a battery and an electric bell work, and describe what each part does.</p>
 <figure class="fig"><img src="assets/fig/electric-bell.svg" alt="Diagram of an electric bell with battery, push button, electromagnet, iron arm, hammer, contact and gong" loading="lazy"><figcaption>You can trace this drawing for your own diagram, then explain each part.</figcaption></figure>
@@ -200,11 +208,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-6">Requirement 6: Overloads, fuses and breakers</h2>
+<h2 id="req-6"><span class="reqno">Requirement 6</span> Overloads, fuses and breakers</h2>
 <p class="short">Keep circuits safe.</p>
 
 <details class="part" id="part-6a">
-<summary>6a. Circuit overloading <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6a</span> <span>Circuit overloading</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: define circuit overloading and say what you've done to prevent it at home.</p>
 <p>An overload happens when devices on one circuit draw more current than its wires are built for, which heats the wires and can start a fire. Prevention: don't run several high-power devices (space heater, hair dryer, microwave) on the same circuit, and don't chain power strips.</p>
@@ -213,7 +221,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-6b">
-<summary>6b. Check a circuit for overload <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6b</span> <span>Check a circuit for overload</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: find out whether a branch circuit is overloaded, by adding up the current of its devices or by using the power equation.</p>
 <p><strong>Power (watts) = volts × amps</strong>, so amps = watts ÷ volts.</p>
@@ -233,7 +241,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-6c">
-<summary>6c. Why fuses blow and breakers trip <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6c</span> <span>Why fuses blow and breakers trip</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain why a fuse blows or a circuit breaker trips.</p>
 <p>Both protect the wires. A <strong>fuse</strong> has a thin metal strip that melts when too much current flows. A <strong>breaker</strong> is a switch that flips off automatically from heat or a magnetic pull when current gets too high.</p>
@@ -242,7 +250,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-6d">
-<summary>6d. Find and reset <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6d</span> <span>Find and reset</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how to find a blown fuse and a tripped breaker, and show how to safely reset a breaker.</p>
 <p>A blown fuse has a broken strip or a darkened window. A tripped breaker sits in the middle or OFF position. To reset: unplug or switch off things on that circuit, push the breaker fully to OFF, then back to ON. If it trips again right away, stop and have an adult call an electrician.</p>
@@ -250,11 +258,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-7">Requirement 7: Room wiring diagram</h2>
+<h2 id="req-7"><span class="reqno">Requirement 7</span> Room wiring diagram</h2>
 <p class="short">Map one room.</p>
 
 <details class="part" id="part-7">
-<summary>7. Floor plan wiring diagram <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">7</span> <span>Floor plan wiring diagram</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: draw a floor plan of one room showing its lights, switches and outlets, and which fuse or breaker protects each.</p>
 <p>Use standard symbols (a circle with two lines for an outlet, an "S" for a switch, a circle with an X or a labeled circle for a light). With a parent, switch off one breaker at a time and use a plug-in night light or lamp to see which outlets go dark.</p>
@@ -262,11 +270,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-8">Requirement 8: Your electric bill</h2>
+<h2 id="req-8"><span class="reqno">Requirement 8</span> Your electric bill</h2>
 <p class="short">Read the meter and save energy.</p>
 
 <details class="part" id="part-8a">
-<summary>8a. Read the meter and figure the cost <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">8a</span> <span>Read the meter and figure the cost</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: read your electric meter or bill, find how much energy has been used since the last bill, and figure the cost.</p>
 <p>Energy is measured in <strong>kilowatt-hours (kWh)</strong>. Subtract the last reading from today's. If you've used 400 kWh and the rate is 14 cents per kWh, the energy cost is 400 × $0.14 = $56.</p>
@@ -275,7 +283,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-8b">
-<summary>8b. Taxes and fees <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">8b</span> <span>Taxes and fees</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the other charges on the bill that are taxes or fees.</p>
 <p>Bills often include a fixed customer or service charge, delivery or transmission charges, fuel adjustment charges, and state and local taxes.</p>
@@ -284,7 +292,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-8c">
-<summary>8c. Five ways to save <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">8c</span> <span>Five ways to save</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss five ways your family can save energy.</p>
 <p>LED bulbs, turning off lights and devices, adjusting the thermostat, running full dishwasher and laundry loads, unplugging chargers and "vampire" devices, and sealing drafts.</p>
@@ -292,11 +300,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-9">Requirement 9: Vocabulary</h2>
+<h2 id="req-9"><span class="reqno">Requirement 9</span> Vocabulary</h2>
 <p class="short">Terms, units, conditions and equipment.</p>
 
 <details class="part" id="part-9">
-<summary>9. Explain the terms <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">9</span> <span>Explain the terms</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the electrical terms, units, conditions and equipment listed in the requirement.</p>
 <div class="table-box"><table>
@@ -314,11 +322,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-10">Requirement 10: Projects</h2>
+<h2 id="req-10"><span class="reqno">Requirement 10</span> Projects</h2>
 <p class="short">Pick two.</p>
 
 <details class="part" id="part-10">
-<summary>10. Two projects <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">10</span> <span>Two projects</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do TWO: (a) wire a buzzer, bell or light to a battery with a key or switch; (b) make and run a simple electric motor (a kit is OK if your counselor approves first); (c) build a simple rheostat and show it works; (d) build a single-pole, double-throw switch and show it works; (e) explain how three-way switch wiring works in a lighting circuit; or (f) connect two lights in series with a battery and switch, then in parallel, and discuss the difference.</p>
 <h3>Tips</h3>
@@ -337,11 +345,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-11">Requirement 11: Careers</h2>
+<h2 id="req-11"><span class="reqno">Requirement 11</span> Careers</h2>
 <p class="short">Research electricity careers.</p>
 
 <details class="part" id="part-11">
-<summary>11. Careers in electricity <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">11</span> <span>Careers in electricity</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: identify three careers that use electricity skills, research one in depth, and discuss whether it interests you.</p>
 <p>Electrician, line worker, electrical engineer, power plant operator, wind turbine or solar technician, HVAC technician. Electricians usually train through a paid apprenticeship of about four years.</p>
@@ -352,8 +360,8 @@ Super Scout Study Guides</a>
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
 <p class="progress-label">Your progress: <span data-progress-text>0 of 23 done</span></p>
-<div class="bar" aria-hidden="true" style="margin-bottom:16px"><span data-progress-bar></span></div>
-<div class="table-box"><table class="tracker">
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
 <thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
 <tbody>
 <tr><td>1a</td><td><a href="#part-1a">Shut off power</a></td><td><input type="checkbox" data-track="1a" aria-label="1a done"></td></tr>
@@ -381,15 +389,16 @@ Super Scout Study Guides</a>
 <tr><td>11</td><td><a href="#part-11">Careers in electricity</a></td><td><input type="checkbox" data-track="11" aria-label="11 done"></td></tr>
 </tbody></table></div>
 <button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
-<p class="meta" style="margin-top:32px"><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></p>
-
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="digital-technology.html">Previous: Digital Technology</a><a class="btn btn-small" href="electronics.html">Next: Electronics</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
+</div>
 </div>
 </div>
 </main>
 
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow your counselor's guidance.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
 </div>
 </footer>
 <script src="assets/app.js"></script>

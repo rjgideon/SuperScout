@@ -1,6 +1,8 @@
 @badge digital-technology | Digital Technology | How computers, phones and the internet turn text, pictures and sound into numbers, and how to use them safely, legally and responsibly.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group stem
+@card Paint with pixels and bits, send packets across a network and learn who owns digital work.
 @official https://www.scouting.org/merit-badges/digital-technology/
 @notice Checked December 23, 2026 against Scouting America's Digital Technology page, which lists the 2025 version.
 @intro Almost everything you see on a screen is really a long list of numbers. In this badge you'll find out how that works, how programs run, how data crosses the internet, and how to use digital tools to make real things for your troop. You'll also learn the rules about copying other people's work and what to do with old electronics. Get your parent or guardian's permission before you go online, install anything or share files.

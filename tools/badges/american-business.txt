@@ -1,0 +1,371 @@
+@badge american-business | American Business | How the free enterprise system works, how businesses handle money, and how ethics and labor laws shape the way companies treat people.
+@version Follows the 2023 requirements (checked Dec 23, 2026)
+@eagle no
+@group business
+@card Run a snack stand, sort out who needs permission to use what, and see how money, ethics and labor laws fit together.
+@official https://www.scouting.org/merit-badges/american-business
+@notice Checked December 23, 2026 against Scouting America's American Business page, which lists the 2023 version.
+
+@section 1 | How American business works | The free enterprise system, the history that built modern business, the five main areas of business, labor unions, and how business affects the economy.
+
+@item 1a | Free enterprise, freedom and license, and the Scout Oath and Law
+@todo explain four features of the U.S. free enterprise system, the difference between freedom and license, and how the Scout Oath and Scout Law apply to business.
+!html <figure class="fig"><img src="assets/fig/circular-flow.svg" alt="Money flows from households to businesses for goods, and from businesses to households as wages and profits" loading="lazy"><figcaption>Free enterprise is a loop of choices.</figcaption></figure>
+## What is free enterprise?
+Free enterprise (also called a market economy or capitalism) is a system where people and businesses, not the government, make most decisions about what to make, how to make it, and what to charge. You need four features; here are six to choose from:
+- **Private property.** People can own land, tools, buildings and ideas and decide how to use them. Buy a lawn mower, and you can start a mowing business with it.
+- **Profit motive.** People take risks because they hope to earn more than they spend. That hope pushes them to invent, improve and work hard.
+- **Competition.** Businesses chase the same customers, so they work to offer better quality, service or prices. Think of phone makers racing to add features every year.
+- **Freedom of choice.** Consumers choose what to buy, workers choose where to work, and entrepreneurs choose what business to start.
+- **Voluntary exchange.** A sale happens only when both sides agree.
+- **Limited government role.** Government sets rules (contracts, safety, fair competition) and protects rights, but does not run most businesses.
+## Freedom and license
+The official requirement asks for the difference but doesn't define either word, and **license** has two real meanings. Learn both, because your counselor may have either one in mind.
+| Word | What it means | In business |
+| **Freedom** | You may choose for yourself. You don't need anyone's permission, as long as you follow the law and respect other people's rights. | Picking a name, a location, your hours and your prices |
+| **License** (permission) | Permission from whoever has the right to say yes: the **owner** of something, or a **government agency**. It comes with rules, and it often costs money. | Printing a team's logo on shirts, using a movie character, driving a delivery truck, running a food cart |
+| **License** (freedom misused) | An older meaning: using freedom with no regard for rules or for other people. | Lying in an ad, or dumping waste in a creek to save money |
+## License as permission: the everyday meaning
+Think about a professional team's logo or a famous cartoon character on a T-shirt. Anyone is free to start a T-shirt business. Nobody is free to print that logo or character and sell it, because it belongs to someone. The owner can say yes by granting a **license**, a written agreement that says what you may use, for how long and what you'll pay. The payment is often a **royalty**, a share of each sale. That's why real team gear says "officially licensed."
+- **Owners give licenses** for things they own: logos and brand names (trademarks), and songs, characters, photos and software (copyright).
+- **Governments give licenses** for things that affect public safety, such as driving, serving food, flying a plane or wiring a house.
+- Having a license is not owning. You may do only what it allows, and it can end.
+!play ab-permission
+## License as freedom misused: the older meaning
+You'll find this one in the dictionary and in old books. In 1690 the philosopher John Locke wrote that a "state of liberty" is not "a state of licence." He meant that being free doesn't mean you may do whatever you like to others. A business is free to set its prices, but it isn't free to lie, cheat or put people in danger.
+**One way to say it to your counselor:** "Freedom is being able to choose for myself. License is permission from an owner or the government to do something I'm not free to do on my own. Some people also use the word for freedom without responsibility."
+## The Scout Oath and Law at work
+| Scout Law point | What it looks like in business |
+| Trustworthy | Honest advertising, keeping promises and contracts, accurate records |
+| Loyal | Standing by customers, coworkers and the community |
+| Helpful | Good customer service, solving real problems for people |
+| Friendly and Courteous | Treating every customer and employee with respect |
+| Kind | Fair treatment of workers, giving back to the community |
+| Obedient | Following laws, safety rules and regulations |
+| Cheerful | A positive attitude, even with a difficult customer |
+| Thrifty | Careful budgeting, avoiding waste, saving for hard times |
+| Brave | Speaking up when something is wrong, even under pressure |
+| Clean | Safe, clean workplaces and clean dealings |
+| Reverent | Respecting the beliefs of customers and coworkers |
+
+The Scout Oath fits too. "Duty to country" means paying taxes and obeying laws. "Help other people at all times" means building businesses that serve people, not just take from them.
+@discuss Can you think of a business you trust? What did it do to earn that trust? Then find something at home that says "officially licensed." Who owns the design, and who made the product?
+@q You want to sell mugs with your favorite team's logo at the school fair. You bought the mugs and drew the logo yourself. Do you need a license?
+@a Yes. You own the mugs and you're free to sell mugs, but the team owns the logo. Drawing it yourself doesn't change that. You'd need the team's permission, a license, first. Or design your own artwork, which needs nobody's permission.
+@src Official requirement 1(a), American Business (Scouting America PDF) | https://filestore.scouting.org/filestore/merit_badge_reqandres/american_business.pdf
+@src Merriam-Webster, "license" | https://www.merriam-webster.com/dictionary/license
+@src U.S. Copyright Office, How to Obtain Permission | https://www.copyright.gov/circs/circ16a.pdf
+@src University of Oregon, trademark licensing definitions | https://communications.uoregon.edu/licensing-definitions
+@src U.S. Small Business Administration, licenses and permits | https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits
+@src John Locke, Second Treatise (1690) | https://cooperative-individualism.org/locke-john_of-the-state-of-nature-liberty-versus-licence-1690.htm
+
+@item 1b | The Industrial Revolution and three people who shaped business
+@todo describe the Industrial Revolution and the developments that began the modern industrial era in the U.S., then discuss three people who influenced American business and what each did.
+## What was the Industrial Revolution?
+Before the late 1700s, most goods were made by hand at home or in small shops, and most people farmed. The Industrial Revolution was the shift to making goods with machines, in factories, with new power sources. It began in Great Britain in the mid-1700s and spread to the United States in the late 1700s and 1800s. Cities grew, people worked factory shifts instead of farm seasons, and the country could produce far more.
+## Key American developments
+- **1790s:** Samuel Slater builds one of the first successful water-powered textile mills in Rhode Island. Eli Whitney's cotton gin (1793) speeds up cotton processing, which also made slavery in the South far more profitable. He later promoted interchangeable parts for muskets; it took other inventors decades to make the idea really work.
+- **Early 1800s:** Steamboats and canals, like the Erie Canal (finished 1825), make moving goods cheaper.
+- **1840s:** The telegraph sends business messages across the country in minutes.
+- **1869:** The first transcontinental railroad links East and West into one national market.
+- **Late 1800s:** Cheap steel, oil refining, electric power and the telephone create giant new industries.
+- **1913:** Henry Ford's moving assembly line makes cars affordable for ordinary families.
+## People to choose from
+Pick three, and try to include at least one from a different era than the others.
+- **Andrew Carnegie:** built a steel empire, then gave most of his fortune to libraries and education.
+- **John D. Rockefeller:** built Standard Oil into a near-monopoly, which led to antitrust laws protecting competition.
+- **Cornelius Vanderbilt:** built shipping and railroad networks that tied the country together.
+- **J.P. Morgan:** a banker who financed and reorganized railroads and helped form giant companies like U.S. Steel.
+- **Thomas Edison:** turned invention into a business with his research lab and helped build the electric power industry.
+- **Henry Ford:** the moving assembly line and the $5 workday, which helped create a middle class that could buy what it made.
+- **Madam C.J. Walker:** built a hair care company in the early 1900s, trained thousands of Black women as sales agents, and is often described as one of the first American women to become a self-made millionaire.
+- **More recent leaders:** Sam Walton (Walmart and retail logistics), Bill Gates (PC software), Steve Jobs (Apple), Oprah Winfrey (media).
+@discuss Did the Industrial Revolution make life better, worse, or both for workers? Many of these leaders were praised and criticized. What do you think of how they treated workers and competitors?
+@q Why did interchangeable parts matter so much?
+@a If every part is made to the same exact size, any part fits any product. Workers don't need to hand-fit each piece, broken items can be fixed with spare parts, and factories can make goods faster and cheaper. It is the foundation of mass production.
+@src ASME, Eli Whitney | https://www.asme.org/engineering-topics/articles/manufacturing-processing/eli-whitney
+@src Guinness World Records, first self-made millionairess | https://www.guinnessworldrecords.com/world-records/first-self-made-millionairess
+
+@item 1c | The five primary areas of business
+@todo name and describe the five primary areas of business: accounting, finance, economics, marketing and management. You will use all five again in Requirement 5.
+!html <figure class="fig"><img src="assets/fig/five-areas.svg" alt="Accounting, finance, economics, marketing and management around a pizza shop, with what each looks at" loading="lazy"><figcaption>Every business, even a lemonade stand, uses all five.</figcaption></figure>
+| Area | The big question | Example at a pizza shop |
+| **Accounting** | Where did the money go, and are the records accurate? | Recording sales and bills, figuring taxes, preparing financial statements |
+| **Finance** | Where will we get money, and how should we use it? | Getting a loan for a new oven, deciding whether to open a second location |
+| **Economics** | What is happening in the market around us? | Watching cheese prices, local job growth and competitors' prices |
+| **Marketing** | Who are our customers, and how do we reach them? | Choosing the menu and prices, social media ads, Tuesday specials |
+| **Management** | How do we organize people and work to reach our goals? | Hiring and training staff, schedules, goals, solving problems |
+
+**Memory trick:** accounting looks back, finance looks ahead, economics looks around, marketing looks at the customer, and management looks at the team.
+!play ab-areas
+@q A company studies whether a recession next year might hurt sales. Which area is that?
+@a Economics. It is about conditions outside the company. Finance and management then use that information to decide what to do.
+
+@item 1d | Labor unions: history, cooperation and unions today
+@todo explain the history of U.S. labor unions, why unions and employers should cooperate, and name two major unions today.
+## What is a union?
+A labor union is a group of workers who join together to bargain with their employer about pay, hours, benefits and safety. One worker asking for a raise has little power; hundreds asking together have much more. This is called **collective bargaining**, and the agreement is a **contract**.
+## A short history
+- **1800s:** Factory work often meant 12-hour days, six days a week, dangerous machines and child labor. Skilled workers formed small craft unions.
+- **1869 and 1886:** The Knights of Labor, then the American Federation of Labor (AFL) led by Samuel Gompers, organized workers nationally around wages, hours and conditions.
+- **1894:** Strikes such as the Pullman Strike turned violent, and courts often sided with employers.
+- **1911:** The Triangle Shirtwaist Factory fire in New York killed 146 workers, many of them young women, partly because an exit door was locked. New safety laws followed.
+- **1935:** The National Labor Relations Act (Wagner Act) protected the right to organize and bargain. Industrial unions grew through the Congress of Industrial Organizations (CIO).
+- **1947:** The Taft-Hartley Act limited some union activities.
+- **1955:** The AFL and CIO merged into the AFL-CIO.
+- **Today:** About one in ten American wage and salary workers belongs to a union (10.0% in 2025), far fewer than in the 1950s. The rate is about 33% for government workers, like teachers and firefighters, and about 6% in private companies.
+## Why cooperate?
+Both sides need the business to succeed; if it fails, nobody has a job. Strikes and lockouts cost workers paychecks and companies customers. Working together, they can improve safety, train workers, raise productivity and share the rewards, much like a patrol that does better when everyone pulls together.
+## Major unions today (name any two)
+- National Education Association (NEA): teachers and school staff
+- Service Employees International Union (SEIU): health care and service workers
+- International Brotherhood of Teamsters: drivers, warehouse and delivery workers
+- United Auto Workers (UAW): auto and manufacturing workers
+- American Federation of Teachers (AFT)
+- International Brotherhood of Electrical Workers (IBEW)
+@discuss Does anyone in your family belong to a union? Ask what it does for them. The American Labor merit badge goes much deeper on this topic.
+@q What did the 1935 Wagner Act change?
+@a It gave most private-sector workers a legal right to form unions and bargain collectively, and it created the National Labor Relations Board to enforce that right.
+@src Bureau of Labor Statistics, union membership in 2025 | https://www.bls.gov/opub/ted/2026/union-membership-rate-10-0-percent-in-2025.htm
+@src OSHA, the Triangle Shirtwaist Factory fire | https://www.osha.gov/aboutosha/40-years/trianglefactoryfireaccount
+
+@item 1e | How business affects local, national and global economies
+@todo discuss with your counselor how business affects the economy at three levels.
+- **Local:** Businesses create jobs for your neighbors, pay property and sales taxes that fund schools and roads, and sponsor teams and events. When a big factory opens or closes, restaurants, stores and home values all feel it.
+- **National:** All the goods and services businesses produce add up to the country's gross domestic product (GDP). Business investment and hiring drive growth. When businesses cut back at the same time, the country can slide into a recession.
+- **Global:** A smartphone might be designed in California, use chips made in Asia and materials mined in Africa or South America, and be assembled in yet another country. A factory shutdown or blocked shipping lane in one place can cause shortages everywhere.
+@discuss Try this: Pick one item you use every day (shoes, a game console, cereal). Where was it made? Where did its materials come from? How many businesses touched it before it reached you?
+
+@section 2 | Money and finance | The three financial statements, how the economy and government affect business money, how businesses raise money, and how insurance protects them.
+
+@item 2a | The three financial statements
+@todo explain the income statement, balance sheet and statement of cash flows, and how each helps leaders make decisions.
+!html <figure class="fig"><img src="assets/fig/financial-statements.svg" alt="A sample income statement, balance sheet and cash flow statement for a lemonade stand" loading="lazy"><figcaption>The same numbers seen three ways.</figcaption></figure>
+Example: your troop runs a popcorn and coffee stand at a football game.
+## Income statement: "Did we make money?"
+Also called the profit and loss statement (P&L). It covers a **period of time**, like a month or a year.
+| Line | Amount |
+| Revenue (sales) | $800 |
+| Minus cost of supplies | − $300 |
+| Minus booth rental | − $100 |
+| **Net income (profit)** | **$400** |
+
+Leaders use it to see which products earn money and where costs are too high.
+## Balance sheet: "What do we own and owe?"
+A snapshot at **one moment**, always following **Assets = Liabilities + Owner's Equity**. Assets are what you own (cash, the popcorn machine). Liabilities are what you owe (money borrowed from the troop committee). Equity is what truly belongs to the owners. Leaders use it to judge whether a business is strong or carrying too much debt.
+## Statement of cash flows: "Where did the cash actually go?"
+Cash in and out in three groups: **operating** (day-to-day sales and bills), **investing** (buying or selling equipment) and **financing** (borrowing, repaying, owners adding or taking money). Leaders use it to make sure they can pay bills on time.
+## Now run one
+!play ab-stand
+@q How can a business show a profit and still run out of cash?
+@a Profit counts sales when they happen, even if customers haven't paid yet. If customers pay slowly, or the business spends its cash on a big machine, it can be profitable on paper and still unable to pay this week's bills. That's why leaders watch all three statements.
+
+@item 2b | Interest rates, taxes and government spending
+@todo explain how changes in interest rates, taxes and government spending affect the flow of money into and out of business.
+- **Interest rates** are the price of borrowing. The Federal Reserve raises or lowers a key rate, and banks follow. Higher rates make loans costlier, so businesses build and hire less and customers delay big purchases like cars and homes. Lower rates make borrowing cheaper, and spending usually picks up.
+- **Taxes** take a share of income and sales. Higher taxes leave less to spend or invest; lower taxes or credits (for research or hiring) leave more to grow. Businesses pay income, payroll and property taxes and collect sales tax for the state.
+- **Government spending** puts money into the economy. Highways, defense contracts and research funding mean revenue and jobs for the companies doing the work. Spending cuts can mean lost contracts and layoffs.
+@q Interest rates jump from 4% to 8%. What happens to a home builder?
+@a Mortgages cost more, so fewer families buy new homes, and the builder's own construction loans cost more too. It will likely slow building and hire fewer workers.
+
+@item 2c | How businesses raise money (capital)
+@todo explain how sole proprietorships and partnerships get capital, and describe four ways corporations get capital.
+!html <figure class="fig"><img src="assets/fig/stock-bond.svg" alt="Stock as owning a slice of a company compared with a bond as a loan paid back with interest" loading="lazy"><figcaption>Owners take more risk for a chance at more reward.</figcaption></figure>
+**Capital** is the money and equipment a business uses to start and grow. The three basic types of business:
+- **Sole proprietorship:** one owner, who keeps all profit and is personally responsible for all debts.
+- **Partnership:** two or more owners who share profits, decisions and responsibility.
+- **Corporation:** a separate legal "person" owned by shareholders, who usually aren't personally responsible for its debts.
+## Sole proprietors and partners usually use
+- Their own savings
+- Loans or gifts from family and friends
+- Bank loans and lines of credit, sometimes backed by the U.S. Small Business Administration
+- A new partner who contributes money
+- Profits reinvested in the business
+- Crowdfunding, where many people chip in small amounts online
+## Four (or more) ways corporations raise capital
+- **Selling stock (equity):** investors buy shares and own a piece of the company. The first public sale is an initial public offering (IPO).
+- **Selling bonds (debt):** investors lend money; the company pays interest and repays later.
+- **Bank loans and lines of credit.**
+- **Retained earnings:** keeping profits in the company instead of paying them out.
+- **Venture capital or private equity:** investment firms put in money for a share of ownership, often in young, fast-growing companies.
+@q What's the big difference between stock and bonds?
+@a Stock is ownership: shareholders share the profits and risk, and the company never repays them. Bonds are a loan: bondholders don't own the company, but must be paid interest and repaid whether or not there's a profit.
+
+@item 2d | Five kinds of business insurance
+@todo name five types of insurance useful to businesses and what each is for.
+Insurance means paying a regular fee (a premium) so a big, unexpected loss doesn't wipe out the business. Choose any five:
+| Type | Protects against |
+| General liability | A customer is hurt on your property or by your work and sues |
+| Property | Fire, storms or theft damaging buildings, equipment or inventory |
+| Workers' compensation | Medical bills and lost wages when an employee is hurt on the job (required for most employers in most states) |
+| Commercial auto | Accidents in company vehicles |
+| Professional liability (errors and omissions) | Claims that your advice or service caused someone a loss |
+| Product liability | Claims that a product you made or sold hurt someone |
+| Business interruption | Lost income when a disaster forces a temporary closing |
+| Cyber liability | Data breaches, hacking and ransomware |
+| Key person life insurance | The death of an owner or leader the business depends on |
+!play ab-insurance
+@discuss If you started a lawn care business with a truck and trailer, which three types would you buy first, and why?
+
+@section 3 | Profit, planet and ethics | Why profit matters, green marketing and sustainability, ethics in decisions, and physical stores versus online businesses.
+
+@item 3a | The place of profit in business
+@todo explain the role profit plays in business.
+!html <figure class="fig"><img src="assets/fig/profit-bar.svg" alt="A bar showing $350 of costs and $150 of profit from $500 of sales, a 30 percent profit margin" loading="lazy"><figcaption>Profit is what is left after every bill is paid.</figcaption></figure>
+**Profit = Revenue − Costs.** It is what's left after every bill is paid, and it does real work:
+- **Reward for risk:** owners risk money and time; profit is their payoff.
+- **Fuel for growth:** profit pays for equipment, new locations, new products and more jobs.
+- **A signal:** profit says customers value what you offer; losses say change something.
+- **Taxes and giving:** profitable companies pay taxes and can support the community.
+- **A safety cushion** for slow seasons and emergencies.
+Even nonprofits, like your council, must bring in more than they spend to keep camps open. They put the surplus back into the mission instead of paying owners.
+@q Your stand sells $500 of snacks and supplies cost $350. What are the profit and profit margin?
+@a Profit is $150. Profit margin is profit ÷ revenue: $150 ÷ $500 = 30%. You keep 30 cents of every sales dollar.
+
+@item 3b | Green marketing and sustainable business practices
+@todo describe green marketing and sustainable business practices.
+**Sustainable business** meets today's needs without hurting future generations' ability to meet theirs. Many companies talk about the **triple bottom line**: people, planet and profit. Examples:
+- Using less energy and switching to renewable power
+- Cutting waste, recycling and using less packaging
+- Designing products that last longer or can be repaired
+- Buying from suppliers that treat workers and land responsibly
+**Green marketing** promotes a product's environmental benefits: "made from recycled materials," "energy efficient," "compostable packaging." Done honestly, it helps customers choose well and rewards companies doing the right thing.
+**Watch out for greenwashing:** making a product sound greener than it is, with vague words like "natural" or "earth friendly" and no proof. The Federal Trade Commission's "Green Guides" warn businesses against misleading environmental claims.
+**Scout connection:** Leave No Trace is sustainability for the outdoors. A sustainable business tries to leave its "campsite" better than it found it.
+@q A water bottle label says only "eco-friendly!" Is that good green marketing?
+@a Probably not. It's vague and gives no proof. Better: "bottle made from 100% recycled plastic," backed up by the company.
+
+@item 3c | How ethics affects business decisions
+@todo explain how ethics affects business decisions.
+**Ethics** means knowing and doing what's right, even when no one is watching and even when the wrong choice pays more. Something can be legal and still unethical.
+## A quick ethics test
+- Is it legal?
+- Is it fair to everyone affected: customers, workers, owners and the community?
+- Would I be comfortable if it showed up on the news, or if my family found out?
+- Does it fit the Scout Oath and Law?
+## Real cases to talk about
+- **Doing it right:** In 1982, after someone poisoned Tylenol capsules on store shelves, Johnson & Johnson pulled the product nationwide at great cost and introduced tamper-resistant packaging. Customers came back because they trusted the company.
+- **Doing it wrong:** Enron hid huge debts with misleading accounting and collapsed in 2001. Thousands lost jobs and retirement savings.
+- **Doing it wrong:** In 2015, Volkswagen was caught using software that cheated on diesel emissions tests. It paid billions in penalties and damaged its reputation.
+!play ab-ethics
+@q Scenario: Your manager tells customers a used part is brand new. What do you do?
+@a A strong answer shows courage and judgment: ask the manager about it privately, refuse to repeat the false claim yourself, and if it continues, take it to the owner or someone higher up. Talk with your counselor about how hard that is when your job is on the line; that's exactly when "Brave" and "Trustworthy" matter most.
+
+@item 3d | Brick-and-mortar vs. online businesses
+@todo discuss the differences between running a physical store and an online business.
+|  | Brick-and-mortar | Online |
+| Main costs | Rent, utilities, store staff, fixtures | Website, hosting, shipping, digital ads, returns |
+| Customers | People who can get to the store | Anyone with internet access |
+| Hours | Limited open hours | Open 24/7 |
+| Experience | See, touch and try; take it home now | Convenient and easy to compare, but you wait for delivery |
+| Building trust | Face-to-face service, local reputation | Reviews, secure checkout, easy returns |
+| Big risks | High fixed costs; location matters | Huge competition, cyberattacks, shipping problems |
+
+Many businesses do both: order online and pick up in the store, or try something on in a shop and order your size online. That mix is often called omnichannel retail.
+@discuss Think of a store in your town that also sells online. Which part of its business is growing faster, and why?
+
+@section 4 | The U.S. Department of Labor and labor laws | Describe what the Department of Labor does, then discuss **two** of these laws with your counselor: FLSA, the Occupational Safety and Health Act, FMLA or ERISA. Tip: the FLSA's child labor rules apply to you if you have, or want, a job.
+
+@item 4 | The Department of Labor and two labor laws
+@todo describe the role of the U.S. Department of Labor, then discuss two of these with your counselor: FLSA, OSHA, FMLA or ERISA.
+## What the Department of Labor does
+Created in 1913, the U.S. Department of Labor works to protect and improve the welfare of workers, job seekers and retirees. It enforces federal laws on wages, hours, workplace safety, and retirement and health plans. Parts you may hear about:
+- **Wage and Hour Division:** minimum wage, overtime and child labor rules
+- **Occupational Safety and Health Administration (OSHA):** workplace safety
+- **Bureau of Labor Statistics:** data on jobs, pay and prices, including the unemployment rate
+- **Employee Benefits Security Administration:** retirement and health plans
+- **Employment and Training Administration:** job training and unemployment insurance, run with the states
+## Option 1: Fair Labor Standards Act (FLSA), 1938
+- **Minimum wage:** the federal minimum has been $7.25 an hour since 2009. Many states and cities set higher minimums, and employers must pay whichever is higher.
+- **Overtime:** most hourly workers get 1.5 times their regular pay for hours over 40 in a workweek.
+- **Child labor (non-farm jobs):** 14 is generally the minimum age. At 14 and 15: no more than 3 hours on a school day or 18 hours in a school week, not before 7 a.m. or after 7 p.m. (9 p.m. from June 1 through Labor Day), and no hazardous jobs. At 16 and 17: no federal hour limits, but still no hazardous jobs, like running most power-driven meat slicers or forklifts. Your state may be stricter.
+- **Records:** employers must keep accurate records of hours and pay.
+It was passed during the Great Depression, when many people worked long hours for little pay and children worked in factories and mines.
+## Option 2: Occupational Safety and Health Act, 1970
+- Created OSHA and requires employers to keep workplaces free of known serious hazards.
+- Employers must follow safety standards (guarding machines, protective equipment, fall protection) and train workers about hazards.
+- Workers can report unsafe conditions and request an inspection, and employers may not punish them for it.
+- Employers keep records of serious injuries and post information about workers' rights.
+**Scout connection:** think of the safety briefing before COPE or shooting sports. OSHA expects the same "safety first" mindset on the job.
+## Option 3: Family and Medical Leave Act (FMLA), 1993
+Eligible employees can take up to **12 weeks of unpaid, job-protected leave** in a 12-month period for a new child (birth, adoption or foster care), to care for a spouse, child or parent with a serious health condition, or for their own serious health condition. It covers employers with 50 or more employees, and workers who have been there at least 12 months and worked 1,250 hours in the past year. Health insurance continues, and the worker returns to the same or an equal job. Some states add paid leave.
+## Option 4: Employee Retirement Income Security Act (ERISA), 1974
+ERISA doesn't require employers to offer retirement or health plans, but if they do, it requires clear information for employees, managers who act in employees' best interest (a fiduciary duty), rules for **vesting** (how long until employer contributions are truly yours), and it created the Pension Benefit Guaranty Corporation to protect many traditional pensions if a company fails. Before ERISA, some workers lost pensions they had counted on.
+@q You're 15. Can you work until 10 p.m. on a school night at a burger place?
+@a No. Under the FLSA, 14- and 15-year-olds can't work past 7 p.m. during the school year (9 p.m. from June 1 through Labor Day), or more than 3 hours on a school day. Your state may be stricter.
+@src U.S. Department of Labor, child labor rules for non-farm jobs | https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+
+@section 5 | Study a real business | Choose a business, research how it handles accounting, finance, economics, marketing and management, and share what you found with your counselor.
+
+@item 5 | Research a business across all five areas
+@todo choose a business, research how it handles accounting, finance, economics, marketing and management, and share what you learned.
+## Step 1: Pick your business
+- **A local business** (a family restaurant, bike shop or landscaping company) is great if you can talk to the owner. Ask a parent or guardian before contacting anyone.
+- **A large public company** must publish an annual report with its financial statements, usually on its "Investor Relations" web page.
+- Pick something you care about: outdoor gear, a video game company, a sports team, the place a parent works.
+## Step 2: Research worksheet
+| Area | Questions to answer |
+| Accounting | How does it track money? Who keeps the records? Is it profitable? What are its biggest costs? |
+| Finance | How did it get starting money? How does it pay for growth? Does it carry a lot of debt? |
+| Economics | Who are its competitors? How do interest rates, material prices or a recession affect it? Is its industry growing? |
+| Marketing | Who is its target customer? How does it set prices and advertise? What makes it different? |
+| Management | How many employees? Who leads it and how is it organized? What is its mission? How does it treat employees? |
+
+## Step 3: Share your findings
+Ask your counselor what format works: a one-page summary, a short slide deck or a poster with a section per area. End with your opinion: is it well run, and what would you change if you were in charge?
+
+@section 6 | Careers or a business leader interview | Do **either** option A or option B.
+
+@item 6 | Option A (careers) or option B (interview)
+@todo Pick one of the five areas, find three careers in it, research the education, training and experience one of them needs, and discuss it with your counselor, including why it interests you.
+## Option A: Explore careers in one area of business
+| Area | Sample careers |
+| Accounting | Certified public accountant (CPA), auditor, tax preparer, forensic accountant |
+| Finance | Financial analyst, loan officer, financial planner, investment banker |
+| Economics | Economist, market research analyst, policy analyst, data analyst |
+| Marketing | Brand manager, social media manager, sales representative, advertising specialist |
+| Management | Operations manager, human resources manager, project manager, business owner |
+
+**Where to research:** the Bureau of Labor Statistics [Occupational Outlook Handbook](https://www.bls.gov/ooh/) is free and lists duties, pay, education and job outlook. For licensed careers like CPA, each state sets the rules.
+**Questions to answer:** What does a typical day look like? What degree or certification is needed, and how long does it take? What experience helps? Which high school classes would help now? Which Scouting skills carry over?
+## Option B: Interview a business leader
+Interview a business leader about the company and their career path, discuss the role of ethics in business decisions, and share what you learned.
+- Get a parent's or guardian's permission and follow Scouting America's Youth Protection guidelines. Bring a parent or buddy, or meet by video call with a parent present.
+- Ask politely by email or phone, explain it's for a merit badge, and suggest 20 to 30 minutes.
+- Look up the company first so your questions show you did your homework.
+**Questions you could ask:**
+- What does your company do, and who are its customers?
+- How did you get to your current job? What did you study?
+- What does a normal day look like?
+- What's the hardest decision you've made at work?
+- Have you faced an ethical dilemma at work? How did you handle it?
+- How does your company make sure employees act ethically?
+- What skills matter most in your field?
+- What advice would you give a teenager interested in business?
+Afterward, write down what you learned while it's fresh, send a thank-you note within a couple of days, and be ready to tell your counselor the most surprising thing you heard.
+
+@after
+## Glossary
+| Term | Meaning |
+| **Assets** | Everything a business owns that has value: cash, equipment, buildings, inventory. |
+| **Capital** | Money and equipment used to start or grow a business. |
+| **Collective bargaining** | Workers, usually through a union, negotiating as a group with an employer about pay and conditions. |
+| **Copyright** | The rights of whoever creates a song, story, picture, character or program to decide who may copy and sell it. |
+| **Entrepreneur** | A person who starts a business and takes on the risk of it failing. |
+| **Equity** | The owners' share of a business: what's left if all debts were paid. Also, ownership shares (stock). |
+| **GDP (gross domestic product)** | The total value of all goods and services a country produces in a year. |
+| **Greenwashing** | Misleading claims that a product or company is better for the environment than it really is. |
+| **Liabilities** | What a business owes: loans, unpaid bills, wages owed. |
+| **License** | Permission to do or use something, given by its owner or by a government agency. Also, in an older sense, freedom used without responsibility. |
+| **Monopoly** | One company controlling almost all of a market, leaving customers no real choice. |
+| **Premium** | The regular payment that keeps an insurance policy active. |
+| **Recession** | A significant, widespread drop in economic activity lasting more than a few months, usually with rising unemployment. |
+| **Revenue** | All the money a business brings in from sales before costs are subtracted. |
+| **Royalty** | A payment to the owner of something you use under a license, often a percentage of each sale. |
+| **Trademark** | A name, logo or symbol that tells customers which company a product comes from. |
+
+## Related merit badges and resources
+- **Related merit badges:** American Labor, Entrepreneurship, Personal Management, Salesmanship, Citizenship in the Nation and Citizenship in the World.
+- **Careers:** [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/)
+- **Labor laws:** [U.S. Department of Labor](https://www.dol.gov)
+- **Small business basics:** [U.S. Small Business Administration](https://www.sba.gov)

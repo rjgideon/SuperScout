@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Electronics Merit Badge Study Guide | Super Scout</title>
-<meta name="claude:search" content="A study guide for the Electronics merit badge. Scouts open each requirement to read explanations, discussion questions and self-checks, and tick off progress that saves in the browser. Forest green and cream design.">
-<meta name="description" content="A plain-language study guide for the Electronics merit badge, with examples, discussion questions, self-checks and a progress tracker.">
+<meta name="description" content="A plain-language study guide for the Electronics merit badge in Scouts BSA, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/play/play.css">
 </head>
 <body data-guide="electronics">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your counselor.</div>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html">
@@ -21,17 +23,21 @@
 Super Scout Study Guides</a>
 <nav class="site-nav" aria-label="Main">
 <a href="index.html#ranks">Ranks</a>
-<a href="index.html#badges">Merit badges</a>
+<a href="index.html#badges" aria-current="true">Merit badges</a>
+<a href="activities.html">Activities</a>
 <a href="index.html#counselors">For counselors</a>
 <a href="index.html#about">About</a>
 </nav>
 </div>
 </header>
 
-<main id="main" class="wrap">
-<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electronics</p>
+<main id="main">
 <div class="guide-head">
-<h1>Electronics</h1>
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electronics</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12h4M17.5 12h4M6.5 6.5v11l9-5.5zM15.5 6.5v11M17 4.5l2-2M20 6.5l2-2"/></svg></span><div>
+<p class="eyebrow">Merit badge</p>
+<h1>Electronics</h1></div></div>
 <p class="lead">Schematics, soldering, digital logic, binary numbers and Ohm's law, plus a circuit lab where you build working circuits right on the page.</p>
 <div class="meta">
 <span class="tag">Follows the requirements on scouting.org (checked Dec 23, 2026)</span>
@@ -39,13 +45,15 @@ Super Scout Study Guides</a>
 <a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/electronics/">Official requirements</a>
 </div>
 </div>
+</div>
+<div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.</p>
 <p>Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.</p>
 <section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
 <script src="assets/circuit-lab.js" defer></script>
 <script src="assets/schematic.js" defer></script>
 <div class="layout">
-<nav class="toc" aria-label="Requirements">
+<nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
 <ol>
 <li><a href="#req-1">Safety</a></li>
@@ -55,7 +63,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-5">Measuring and the parts themselves</a></li>
 <li><a href="#req-6">Careers</a></li>
 </ol>
-<p style="margin:12px 0 0;font-size:16px"><a href="#tracker">Progress tracker</a></p>
+<ul><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -64,11 +72,11 @@ Super Scout Study Guides</a>
 
 <div class="content">
 
-<h2 id="req-1">Requirement 1: Safety</h2>
+<h2 id="req-1"><span class="reqno">Requirement 1</span> Safety</h2>
 <p class="short">Stay safe around electronics.</p>
 
 <details class="part" id="part-1">
-<summary>1. Safety precautions <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1</span> <span>Safety precautions</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the safety precautions for using, building, changing or repairing electronic devices.</p>
 <h3>Key precautions</h3>
@@ -88,11 +96,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-2">Requirement 2: Schematics</h2>
+<h2 id="req-2"><span class="reqno">Requirement 2</span> Schematics</h2>
 <p class="short">Draw a circuit diagram and explain the parts.</p>
 
 <details class="part" id="part-2a">
-<summary>2a. Draw a schematic <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2a</span> <span>Draw a schematic</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: draw a simple schematic diagram that includes resistors, capacitors and transistors or integrated circuits, using correct symbols and labeling every part.</p>
 <h3>Common symbols</h3>
@@ -101,13 +109,12 @@ Super Scout Study Guides</a>
 <h3>Draw it here</h3>
 <p>Use the workspace below to draw your schematic on this page. Add parts from the tray, switch to <strong>Draw wires</strong> to connect pins, and type a label and value for each part. Press <strong>Load the 555 blinker example</strong> to see a finished one. Your drawing saves in this browser, and you can download it as a picture or print it for your counselor.</p>
 <div id="schematic-pad" class="lab"></div>
-
 <label class="markdone"><input type="checkbox" data-track="2a"> My counselor has signed off 2a</label>
 </div>
 </details>
 
 <details class="part" id="part-2b">
-<summary>2b. Explain each part <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2b</span> <span>Explain each part</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the purpose of each part in your schematic.</p>
 <ul>
@@ -123,11 +130,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-3">Requirement 3: Soldering</h2>
+<h2 id="req-3"><span class="reqno">Requirement 3</span> Soldering</h2>
 <p class="short">Join parts with solder, and take them apart cleanly.</p>
 
 <details class="part" id="part-3a">
-<summary>3a. Solder and desolder <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span>Solder and desolder</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show the correct way to solder and desolder.</p>
 <h3>Soldering steps</h3>
@@ -150,7 +157,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3b">
-<summary>3b. Avoid heat damage <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3b</span> <span>Avoid heat damage</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to avoid heat damage to electronic parts.</p>
 <figure class="fig"><img src="assets/fig/heatsink.svg" alt="An alligator clip clamped on a resistor lead between the joint and the resistor body" loading="lazy"><figcaption>A clip works as a heat sink.</figcaption></figure>
@@ -160,7 +167,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3c">
-<summary>3c. Printed circuit boards <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3c</span> <span>Printed circuit boards</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what a printed circuit board does and the precautions to take when soldering one.</p>
 <p>A <strong>printed circuit board (PCB)</strong> holds parts in place and connects them with thin copper paths called traces, replacing loose wires. Precautions: don't overheat a pad (it can peel off the board), avoid solder "bridges" that connect neighboring pads, and check the part's orientation before soldering.</p>
@@ -168,11 +175,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-4">Requirement 4: Control, logic and a project</h2>
+<h2 id="req-4"><span class="reqno">Requirement 4</span> Control, logic and a project</h2>
 <p class="short">Discuss three areas, convert binary, and build one circuit.</p>
 
 <details class="part" id="part-4a">
-<summary>4a. Control, digital and analog electronics <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>Control, digital and analog electronics</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss using electronics for control, the basic principles of digital logic, and three analog uses of electronics.</p>
 <h3>Control</h3>
@@ -195,7 +202,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary>4b. Binary numbers <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>Binary numbers</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: convert three decimal numbers to binary and three binary numbers to decimal.</p>
 <p>Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.</p>
@@ -218,7 +225,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4c">
-<summary>4c. Build a circuit <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4c</span> <span>Build a circuit</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do ONE: build a control device, a digital circuit or an analog circuit; find or create its schematic; and explain to your counselor how it works.</p>
 <p>Kits make this easy: a light-sensing night light (control), a logic gate or counter with a 7400-series chip (digital), or a small audio amplifier with an LM386 chip (analog). Explain the job of each part, using your schematic.</p>
@@ -226,11 +233,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-5">Requirement 5: Measuring and the parts themselves</h2>
+<h2 id="req-5"><span class="reqno">Requirement 5</span> Measuring and the parts themselves</h2>
 <p class="short">Ohm's law, test equipment, color codes and assembly types.</p>
 
 <details class="part" id="part-5a">
-<summary>5a. Ohm's law <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span>Ohm's law</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: solve a simple problem about current, voltage and resistance using Ohm's law.</p>
 <p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.</p>
@@ -244,7 +251,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5b">
-<summary>5b. Test equipment <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span>Test equipment</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain why test equipment is needed, and name three types and how they work.</p>
 <p>You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.</p>
@@ -259,7 +266,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5c">
-<summary>5c. Resistor color codes <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5c</span> <span>Resistor color codes</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show your counselor how to read a resistor's color bands to find its resistance.</p>
 <figure class="fig"><img src="assets/fig/resistor-bands.svg" alt="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled" loading="lazy"><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
@@ -285,7 +292,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5d">
-<summary>5d. Through-hole vs. surface mount <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5d</span> <span>Through-hole vs. surface mount</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the differences between through-hole and surface-mount assembly, and give three advantages of each.</p>
 <p><strong>Through-hole</strong> parts have wire leads that go through holes in the board and are soldered on the other side. <strong>Surface-mount (SMT)</strong> parts are tiny and soldered directly onto pads on the board's surface.</p>
@@ -302,11 +309,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-6">Requirement 6: Careers</h2>
+<h2 id="req-6"><span class="reqno">Requirement 6</span> Careers</h2>
 <p class="short">Research electronics careers.</p>
 
 <details class="part" id="part-6">
-<summary>6. Careers in electronics <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6</span> <span>Careers in electronics</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: identify three careers that use electronics, research one (training, education, certification, costs, job outlook, starting pay, advancement) and discuss whether it interests you.</p>
 <p>Examples: electrical or electronics engineer, electronics technician, avionics technician, robotics engineer, biomedical equipment technician, audio engineer, embedded software developer. The Bureau of Labor Statistics Occupational Outlook Handbook has education and pay information.</p>
@@ -317,8 +324,8 @@ Super Scout Study Guides</a>
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
 <p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
-<div class="bar" aria-hidden="true" style="margin-bottom:16px"><span data-progress-bar></span></div>
-<div class="table-box"><table class="tracker">
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
 <thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
 <tbody>
 <tr><td>1</td><td><a href="#part-1">Safety precautions</a></td><td><input type="checkbox" data-track="1" aria-label="1 done"></td></tr>
@@ -337,15 +344,16 @@ Super Scout Study Guides</a>
 <tr><td>6</td><td><a href="#part-6">Careers in electronics</a></td><td><input type="checkbox" data-track="6" aria-label="6 done"></td></tr>
 </tbody></table></div>
 <button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
-<p class="meta" style="margin-top:32px"><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></p>
-
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="electricity.html">Previous: Electricity</a><a class="btn btn-small" href="home-repairs.html">Next: Home Repairs</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
+</div>
 </div>
 </div>
 </main>
 
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow your counselor's guidance.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
 </div>
 </footer>
 <script src="assets/app.js"></script>

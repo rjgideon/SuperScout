@@ -1,0 +1,72 @@
+{{HEAD}}
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">Study guides for Scouts BSA, the Scouting America program for ages 11 to 17</p>
+<h1>Learn it by doing it</h1>
+<p class="lead">Every rank from Scout to Eagle, plus {{NGUIDES}} merit badges, in plain language with pictures. Treat a scraped knee, follow a compass bearing, build a circuit and escape the woods, all on this page before you try the real thing.</p>
+<p class="meta"><a class="btn" href="#ranks">Start with the ranks</a> <a class="btn btn-outline" href="#badges">Browse merit badges</a> <a class="btn btn-outline" href="activities.html">See all {{NACT}} activities</a></p>
+</div>
+<div class="hero-art"><svg viewBox="0 0 360 320" role="img" aria-label="A tent under the stars beside a lake and mountains"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17406B"/><stop offset=".6" stop-color="#3C6E86"/><stop offset="1" stop-color="#F2B632"/></linearGradient><clipPath id="disc"><circle cx="180" cy="160" r="150"/></clipPath></defs><circle cx="180" cy="160" r="156" fill="#F2B632"/><g clip-path="url(#disc)"><rect width="360" height="320" fill="url(#sky)"/><g fill="#FFF3CF"><circle cx="96" cy="62" r="2.4"/><circle cx="140" cy="40" r="1.8"/><circle cx="196" cy="66" r="2"/><circle cx="246" cy="44" r="2.6"/><circle cx="284" cy="88" r="1.8"/><circle cx="70" cy="108" r="1.8"/><circle cx="166" cy="88" r="1.6"/></g><path d="M0 220L70 128l42 46 62-88 70 98 40-42 90 90v90H0z" fill="#1F4D3A"/><path d="M174 86l24 34-14 8-10-10-12 12-9-14z" fill="#F8F5EC"/><path d="M0 214c60-14 120 8 180 0s120-10 180 2v110H0z" fill="#0F2E22"/><path d="M36 232c50-8 100-6 130 2 20 6-40 16-86 14S0 240 36 232z" fill="#5FA3B5"/><path d="M212 174l66 86H146z" fill="#F2B632"/><path d="M212 174l66 86h-44z" fill="#D9952A"/><path d="M212 196l20 64h-40z" fill="#5A2E12"/><path d="M212 174l-4-10M212 174l5-10" stroke="#F8F5EC" stroke-width="3" stroke-linecap="round"/><path d="M52 262l14-46 14 46zM60 236l6-30 7 30zM300 254l12-46 13 46zM306 226l6-28 7 28z" fill="#143C2C"/></g></svg></div>
+</div>
+</section>
+
+<section id="ranks" class="section band">
+<div class="wrap">
+<h2>Ranks</h2>
+<p class="sub">Step-by-step help for each rank, from Scout to Eagle. These guides follow the current rank requirements, which took effect January 1, 2024. On February 27, 2026, Citizenship in Society was discontinued, so Eagle now needs 13 Eagle-required badges instead of 14.</p>
+<div class="grid">
+{{RANKS}}
+</div>
+</div>
+</section>
+
+<section id="badges" class="section">
+<div class="wrap">
+<h2>Merit badges</h2>
+<p class="sub">Guides for the badges Scouts ask about most. Each one shows which version of the requirements it follows and the date it was checked.</p>
+<form class="search" role="search">
+<label class="sr-only" for="badge-search">Search badges</label>
+<input id="badge-search" type="search" placeholder="Search for a badge, like Cooking" autocomplete="off">
+<button class="btn" type="submit">Search</button>
+</form>
+<ul class="chips" aria-label="Filter badges">
+{{CHIPS}}
+</ul>
+<div class="grid">
+{{BADGES}}
+</div>
+<p id="no-results" class="empty" role="status">No badges match yet. Try another word or filter.</p>
+</div>
+</section>
+
+<section class="section band">
+<div class="wrap">
+<h2>How each guide works</h2>
+<div class="steps">
+<div><p class="num">1</p><h3>Read it in plain language</h3><p>Each requirement opens to show what it means, with pictures and examples from everyday life and Scouting.</p></div>
+<div><p class="num">2</p><h3>Play it</h3><p>Simulations, puzzles and labs let you make choices, get them wrong safely and see why.</p></div>
+<div><p class="num">3</p><h3>Think it through</h3><p>"Be ready to discuss" and "Check yourself" questions help you find your own answers before you meet your troop leader or counselor.</p></div>
+<div><p class="num">4</p><h3>Track your progress</h3><p>Tick off each part as it's signed. Your checkmarks and stars stay on your device.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap two">
+<div id="counselors">
+<h2>For counselors and parents</h2>
+<p>These guides support advancement; they don't replace it. Troop leaders still sign off rank requirements, Scouts still work with a registered counselor for merit badges, and everyone uses the official requirements. Each guide links to the official page and lists the sources its facts were checked against.</p>
+<p>The first aid activities are practice in thinking through the steps. They don't replace hands-on training from a certified instructor.</p>
+<p>Progress and stars save only in the Scout's own browser. This site has no accounts, no comments and collects no information.</p>
+</div>
+<div id="about">
+<h2>About</h2>
+<p>Written by an Eagle Scout and Vigil Honor member of the Order of the Arrow to help Scouts learn the material, not just check boxes.</p>
+<p>This project was built using AI, to show how new technology can be put to work learning new skills and helping others. Each guide names the version of the official requirements it follows, the date it was checked and the sources behind it, so Scouts and counselors can confirm it for themselves.</p>
+</div>
+</div>
+</section>
+</main>
+{{FOOT}}

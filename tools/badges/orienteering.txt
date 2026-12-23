@@ -1,6 +1,8 @@
 @badge orienteering | Orienteering | Find your way with map and compass: bearings, topographic maps, declination, pacing, control descriptions and race techniques.
 @version Follows the current requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group outdoors
+@card Take bearings on a working compass, read contour lines and handle declination.
 @official https://www.scouting.org/merit-badges/orienteering/
 @notice Checked December 23, 2026 against Scouting America's Orienteering page. Youth Protection calls for the buddy system, so requirement 7a can be done in pairs or groups.
 @intro Orienteering is a race where the map matters more than your legs. You get a detailed map, find checkpoints called controls in the woods, and choose your own route between them. Smart route choices beat fast running. You'll need a baseplate compass (a simple one is fine) and a local orienteering club, which you can find through Orienteering USA.

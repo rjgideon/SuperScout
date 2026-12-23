@@ -1,5 +1,6 @@
 @rank life | Life | Six months active as a Star Scout, five more merit badges, six hours of service with conservation, six months of leadership, teaching a younger Scout, a conference and a board of review.
 @tags 8 requirements ; Sixth of seven ranks
+@card More merit badges, conservation service and teaching a younger Scout.
 @intro Life is where you start mentoring younger Scouts and planning for Eagle. Everything except merit badges must be done after your Star board of review.
 
 @section 1 | Being active | Time in your troop as a Star Scout.

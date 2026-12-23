@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orienteering Merit Badge Study Guide | Super Scout</title>
-<meta name="claude:search" content="A study guide for the Orienteering merit badge. Scouts open each requirement to read explanations, discussion questions and self-checks, and tick off progress that saves in the browser. Forest green and cream design.">
-<meta name="description" content="A plain-language study guide for the Orienteering merit badge, with examples, discussion questions, self-checks and a progress tracker.">
+<meta name="description" content="A plain-language study guide for the Orienteering merit badge in Scouts BSA, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/play/play.css">
 </head>
 <body data-guide="orienteering">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your counselor.</div>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html">
@@ -21,17 +23,21 @@
 Super Scout Study Guides</a>
 <nav class="site-nav" aria-label="Main">
 <a href="index.html#ranks">Ranks</a>
-<a href="index.html#badges">Merit badges</a>
+<a href="index.html#badges" aria-current="true">Merit badges</a>
+<a href="activities.html">Activities</a>
 <a href="index.html#counselors">For counselors</a>
 <a href="index.html#about">About</a>
 </nav>
 </div>
 </header>
 
-<main id="main" class="wrap">
-<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Orienteering</p>
+<main id="main">
 <div class="guide-head">
-<h1>Orienteering</h1>
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Orienteering</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.800 8.200l-2.3 5.3-5.3 2.3 2.3-5.3zM12 3v1.800M12 19.200V21M3 12h1.800M19.200 12H21"/></svg></span><div>
+<p class="eyebrow">Merit badge</p>
+<h1>Orienteering</h1></div></div>
 <p class="lead">Find your way with map and compass: bearings, topographic maps, declination, pacing, control descriptions and race techniques.</p>
 <div class="meta">
 <span class="tag">Follows the current requirements on scouting.org (checked Dec 23, 2026)</span>
@@ -39,10 +45,12 @@ Super Scout Study Guides</a>
 <a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/orienteering/">Official requirements</a>
 </div>
 </div>
+</div>
+<div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Orienteering page. Youth Protection calls for the buddy system, so requirement 7a can be done in pairs or groups.</p>
 <p>Orienteering is a race where the map matters more than your legs. You get a detailed map, find checkpoints called controls in the woods, and choose your own route between them. Smart route choices beat fast running. You'll need a baseplate compass (a simple one is fine) and a local orienteering club, which you can find through Orienteering USA.</p>
 <div class="layout">
-<nav class="toc" aria-label="Requirements">
+<nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
 <ol>
 <li><a href="#req-1">First aid and safety</a></li>
@@ -56,7 +64,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-9">Officiate</a></li>
 <li><a href="#req-10">Teach</a></li>
 </ol>
-<p style="margin:12px 0 0;font-size:16px"><a href="#tracker">Progress tracker</a></p>
+<ul><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 19 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -65,11 +73,11 @@ Super Scout Study Guides</a>
 
 <div class="content">
 
-<h2 id="req-1">Requirement 1: First aid and safety</h2>
+<h2 id="req-1"><span class="reqno">Requirement 1</span> First aid and safety</h2>
 <p class="short">Be ready for what you might meet off trail.</p>
 
 <details class="part" id="part-1">
-<summary>1. First aid and hazards <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1</span> <span>First aid and hazards</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show you know first aid for cuts, scratches, blisters, snakebite, insect stings, tick bites, sunburn, heatstroke, heat exhaustion, hypothermia and dehydration, and explain why you should be able to identify poisonous plants and animals in your area.</p>
 <div class="table-box"><table>
@@ -90,11 +98,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-2">Requirement 2: What orienteering is</h2>
+<h2 id="req-2"><span class="reqno">Requirement 2</span> What orienteering is</h2>
 <p class="short">The sport.</p>
 
 <details class="part" id="part-2">
-<summary>2. Explain orienteering <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2</span> <span>Explain orienteering</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what orienteering is.</p>
 <p>Competitors use a special map and a compass to find a series of <strong>controls</strong> (orange and white flags) as fast as possible. In <strong>cross-country</strong> (point-to-point) events you visit them in order. In <strong>score</strong> events you get as many as you can, in any order, before time runs out. Courses are rated by color, from white (beginner) and yellow up through orange, brown, green, red and blue (expert).</p>
@@ -102,11 +110,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-3">Requirement 3: The compass</h2>
+<h2 id="req-3"><span class="reqno">Requirement 3</span> The compass</h2>
 <p class="short">How it works and how to follow a bearing.</p>
 
 <details class="part" id="part-3a">
-<summary>3a. How a compass works <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span>How a compass works</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how a compass works and describe the features of an orienteering compass.</p>
 <figure class="fig"><img src="assets/fig/compass-parts.svg" alt="A baseplate orienteering compass with its direction-of-travel arrow, index line, rotating bezel, orienting arrow and lines, magnetic needle and ruler labeled" loading="lazy"><figcaption>A baseplate compass does double duty on the map and in the field.</figcaption></figure>
@@ -116,20 +124,19 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3b">
-<summary>3b. Take and follow a bearing <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3b</span> <span>Take and follow a bearing</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: in the field, show how to take a compass bearing and follow it.</p>
 <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
-
 <label class="markdone"><input type="checkbox" data-track="3b"> My counselor has signed off 3b</label>
 </div>
 </details>
 
-<h2 id="req-4">Requirement 4: Topographic maps</h2>
+<h2 id="req-4"><span class="reqno">Requirement 4</span> Topographic maps</h2>
 <p class="short">Terrain, symbols, declination, distance and orienting.</p>
 
 <details class="part" id="part-4a">
-<summary>4a. Terrain features <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>Terrain features</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain how a topographic map shows terrain features, and point out and name five terrain features on a map and in the field.</p>
 <figure class="fig"><img src="assets/fig/contours.svg" alt="A hill in side view and as contour lines, plus map patterns for a hill, ridge, saddle, valley and depression" loading="lazy"><figcaption>Each contour line connects points at the same height.</figcaption></figure>
@@ -139,21 +146,19 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary>4b. Ten map symbols <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>Ten map symbols</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: point out and name 10 symbols on a topographic map.</p>
 <figure class="fig"><img src="assets/fig/topo-symbols.svg" alt="Sixteen common topographic map symbols including contour lines, woods, streams, roads, trails, buildings and benchmarks" loading="lazy"><figcaption>Check your map's legend: orienteering maps use their own set of symbols.</figcaption></figure>
-
 <label class="markdone"><input type="checkbox" data-track="4b"> My counselor has signed off 4b</label>
 </div>
 </details>
 
 <details class="part" id="part-4c">
-<summary>4c. Declination <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4c</span> <span>Declination</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain declination and why you must consider it when using map and compass together.</p>
 <figure class="fig"><img src="assets/fig/declination.svg" alt="True north and magnetic north arrows with the declination angle between them, and rules for adjusting a bearing" loading="lazy"><figcaption>Small angle, big miss over distance.</figcaption></figure>
-
 <details class="check"><summary>Check yourself: Your map says declination is 4° east. You measure 80° on the map. What do you set on your compass?</summary>
 <p>76°. With east declination, subtract: 80 − 4 = 76.</p></details>
 <label class="markdone"><input type="checkbox" data-track="4c"> My counselor has signed off 4c</label>
@@ -161,7 +166,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4d">
-<summary>4d. Magnetic north lines <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4d</span> <span>Magnetic north lines</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show a topographic map with magnetic north-south lines.</p>
 <p>Orienteering maps already have magnetic north lines printed on them. On a regular topo map, draw your own: set your compass to the declination, lay it on the map, and draw parallel lines a few centimeters apart in the direction the needle would point.</p>
@@ -170,7 +175,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4e">
-<summary>4e. Measure distance <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4e</span> <span>Measure distance</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to measure distances on a map using an orienteering compass.</p>
 <p>Lay the compass ruler or the matching scale along your route. For a winding trail, measure it in short straight pieces and add them up. Use the calculator below to turn map distance into meters and paces.</p>
@@ -179,7 +184,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4f">
-<summary>4f. Orient the map <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4f</span> <span>Orient the map</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to orient a map using a compass.</p>
 <p>Set the bezel to 0 (N at the index line). Lay the compass on the map with its edge along a north line, travel arrow pointing to the top of the map. Turn the map and compass together until the red needle sits in the orienting arrow. Now everything on the map lines up with the real world. Keep it oriented as you move.</p>
@@ -187,11 +192,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-5">Requirement 5: Pacing</h2>
+<h2 id="req-5"><span class="reqno">Requirement 5</span> Pacing</h2>
 <p class="short">Know how far you've gone.</p>
 
 <details class="part" id="part-5">
-<summary>5. 100-meter pace course <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5</span> <span>100-meter pace course</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: set up a 100-meter pace course, find your walking and running pace for 100 meters, and tell why pace-counting matters.</p>
 <p>Measure 100 meters on a flat field or track. Count every time your <strong>left</strong> foot touches down (a pace is two steps). Walk it three times and average; then run it. Most Scouts walk about 60 to 70 paces per 100 meters. Your count goes up uphill and in thick brush. Pace counting tells you when you've gone far enough, so you don't walk past a control or stop too soon.</p>
@@ -210,16 +215,15 @@ Super Scout Study Guides</a>
 function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-pace'));document.getElementById('pc-out').textContent=Math.round(m)+' meters on the ground \u2248 '+paces+' paces';}
 ['pc-mm','pc-scale','pc-pace'].forEach(function(i){document.getElementById(i).addEventListener('input',run);});run();})();
 </script>
-
 <label class="markdone"><input type="checkbox" data-track="5"> My counselor has signed off 5</label>
 </div>
 </details>
 
-<h2 id="req-6">Requirement 6: Control descriptions and techniques</h2>
+<h2 id="req-6"><span class="reqno">Requirement 6</span> Control descriptions and techniques</h2>
 <p class="short">Read the clues and pick smart routes.</p>
 
 <details class="part" id="part-6a">
-<summary>6a. Twenty control symbols <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6a</span> <span>Twenty control symbols</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: identify 20 international control description symbols and tell what each means.</p>
 <p>The International Orienteering Federation (IOF) publishes the standard symbol chart, and most club websites have a printable copy. Learn them in groups: landforms (hill, knoll, saddle, gully, pit), rocks (cliff, boulder, stony ground), water (lake, stream, marsh, well), vegetation (thicket, clearing, distinct tree) and man-made features (path, fence, building, ruin). Make flash cards and quiz a buddy.</p>
@@ -228,17 +232,16 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </details>
 
 <details class="part" id="part-6b">
-<summary>6b. Control description sheet <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6b</span> <span>Control description sheet</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show a control description sheet and explain the information it gives.</p>
 <figure class="fig"><img src="assets/fig/control-description.svg" alt="A sample control description sheet with columns A to H explained" loading="lazy"><figcaption>The sheet tells you exactly where on the feature the flag hangs.</figcaption></figure>
-
 <label class="markdone"><input type="checkbox" data-track="6b"> My counselor has signed off 6b</label>
 </div>
 </details>
 
 <details class="part" id="part-6c">
-<summary>6c. Technique terms <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6c</span> <span>Technique terms</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain these terms and when you'd use them: attack point, collecting feature, catching feature, aiming off, contouring, reading ahead, handrail, relocation, and rough versus fine orienteering.</p>
 <figure class="fig"><img src="assets/fig/nav-techniques.svg" alt="A sample orienteering map showing a handrail trail, an attack point, a catching feature stream and aiming off to reach a control" loading="lazy"><figcaption>Most of these techniques work together on a single leg.</figcaption></figure>
@@ -257,11 +260,11 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </div>
 </details>
 
-<h2 id="req-7">Requirement 7: Compete</h2>
+<h2 id="req-7"><span class="reqno">Requirement 7</span> Compete</h2>
 <p class="short">Three events and three reports.</p>
 
 <details class="part" id="part-7a">
-<summary>7a. Three events <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">7a</span> <span>Three events</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: take part in three orienteering events, one of them a cross-country course. Pairs or groups of Scouts may compete together.</p>
 <p>Look for club meets, which almost always include a beginner course, or a Scout-O at a district camporee. Some parks have permanent courses, but check that the map is a real orienteering map.</p>
@@ -270,7 +273,7 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </details>
 
 <details class="part" id="part-7b">
-<summary>7b. Event reports <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">7b</span> <span>Event reports</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: after each event, write a report with a copy of the master map and control description sheet, the route you took, how you could improve your time between controls, and your major weaknesses with what you'd do to improve.</p>
 <p>Draw your route on the map right after you finish, while you still remember it. Note where you lost time: a bad route choice, a missed attack point, or relocating after getting lost.</p>
@@ -278,11 +281,11 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </div>
 </details>
 
-<h2 id="req-8">Requirement 8: Set a course</h2>
+<h2 id="req-8"><span class="reqno">Requirement 8</span> Set a course</h2>
 <p class="short">Pick one.</p>
 
 <details class="part" id="part-8">
-<summary>8. Set up a course <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">8</span> <span>Set up a course</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do ONE: set up a cross-country course at least 2,000 meters long with at least five controls, or a score course with at least 12 controls and a time limit of at least 60 minutes with point values; prepare the master map and control description sheet.</p>
 <p>Get permission to use the land. Put controls on clear features that are on the map, make the first legs easy, and give harder controls more points in a score course. Walk the course yourself and check every flag. Flagging tape with a code word written on it works as a cheap control marker.</p>
@@ -290,11 +293,11 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </div>
 </details>
 
-<h2 id="req-9">Requirement 9: Officiate</h2>
+<h2 id="req-9"><span class="reqno">Requirement 9</span> Officiate</h2>
 <p class="short">Help run an event.</p>
 
 <details class="part" id="part-9">
-<summary>9. Act as an official <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">9</span> <span>Act as an official</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: act as an official during an orienteering event, which may be the course you set up for requirement 8.</p>
 <p>Jobs include start official (sends runners off at their times), finish timer, course checker and safety sweep (collects controls and makes sure everyone is back).</p>
@@ -302,11 +305,11 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 </div>
 </details>
 
-<h2 id="req-10">Requirement 10: Teach</h2>
+<h2 id="req-10"><span class="reqno">Requirement 10</span> Teach</h2>
 <p class="short">Share what you know.</p>
 
 <details class="part" id="part-10">
-<summary>10. Teach your patrol <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">10</span> <span>Teach your patrol</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: teach orienteering techniques to your patrol, troop or crew.</p>
 <p>Pick one skill, like taking a bearing or orienting the map, show it, have everyone try it, then run a short game, such as a compass walk in a field, to practice it.</p>
@@ -317,8 +320,8 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
 <p class="progress-label">Your progress: <span data-progress-text>0 of 19 done</span></p>
-<div class="bar" aria-hidden="true" style="margin-bottom:16px"><span data-progress-bar></span></div>
-<div class="table-box"><table class="tracker">
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
 <thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
 <tbody>
 <tr><td>1</td><td><a href="#part-1">First aid and hazards</a></td><td><input type="checkbox" data-track="1" aria-label="1 done"></td></tr>
@@ -342,15 +345,16 @@ function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-
 <tr><td>10</td><td><a href="#part-10">Teach your patrol</a></td><td><input type="checkbox" data-track="10" aria-label="10 done"></td></tr>
 </tbody></table></div>
 <button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
-<p class="meta" style="margin-top:32px"><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></p>
-
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="home-repairs.html">Previous: Home Repairs</a><a class="btn btn-small" href="programming.html">Next: Programming</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
+</div>
 </div>
 </div>
 </main>
 
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow your counselor's guidance.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
 </div>
 </footer>
 <script src="assets/app.js"></script>

@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Programming Merit Badge Study Guide | Super Scout</title>
-<meta name="claude:search" content="A study guide for the Programming merit badge. Scouts open each requirement to read explanations, discussion questions and self-checks, and tick off progress that saves in the browser. Forest green and cream design.">
-<meta name="description" content="A plain-language study guide for the Programming merit badge, with examples, discussion questions, self-checks and a progress tracker.">
+<meta name="description" content="A plain-language study guide for the Programming merit badge in Scouts BSA, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/play/play.css">
 </head>
 <body data-guide="programming">
 <a class="skip" href="#main">Skip to content</a>
-<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your counselor.</div>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="index.html">
@@ -21,17 +23,21 @@
 Super Scout Study Guides</a>
 <nav class="site-nav" aria-label="Main">
 <a href="index.html#ranks">Ranks</a>
-<a href="index.html#badges">Merit badges</a>
+<a href="index.html#badges" aria-current="true">Merit badges</a>
+<a href="activities.html">Activities</a>
 <a href="index.html#counselors">For counselors</a>
 <a href="index.html#about">About</a>
 </nav>
 </div>
 </header>
 
-<main id="main" class="wrap">
-<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Programming</p>
+<main id="main">
 <div class="guide-head">
-<h1>Programming</h1>
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Programming</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></svg></span><div>
+<p class="eyebrow">Merit badge</p>
+<h1>Programming</h1></div></div>
 <p class="lead">How code makes devices work, where programming came from, who owns software, and three programs you write yourself in three different languages.</p>
 <div class="meta">
 <span class="tag">Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)</span>
@@ -39,10 +45,12 @@ Super Scout Study Guides</a>
 <a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/programming/">Official requirements</a>
 </div>
 </div>
+</div>
+<div class="wrap guide-main">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Programming page, which lists the 2025 version (Scouting America Requirements 33216).</p>
 <p>The heart of this badge is requirement 5: three programs in three different languages and environments. Each must take input, make a decision, compute something and show output. Talk with your counselor early about which languages to use; Scratch, Python and JavaScript make a good beginner trio, and all three are free.</p>
 <div class="layout">
-<nav class="toc" aria-label="Requirements">
+<nav class="toc" aria-label="On this page">
 <h2>Jump to</h2>
 <ol>
 <li><a href="#req-1">Safety</a></li>
@@ -52,7 +60,7 @@ Super Scout Study Guides</a>
 <li><a href="#req-5">Project</a></li>
 <li><a href="#req-6">Careers or a hobby</a></li>
 </ol>
-<p style="margin:12px 0 0;font-size:16px"><a href="#tracker">Progress tracker</a></p>
+<ul><li><a href="#tracker">Progress tracker</a></li></ul>
 <div class="progress-box">
 <p class="progress-label">Your progress: <span data-progress-text>0 of 12 done</span></p>
 <div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
@@ -61,11 +69,11 @@ Super Scout Study Guides</a>
 
 <div class="content">
 
-<h2 id="req-1">Requirement 1: Safety</h2>
+<h2 id="req-1"><span class="reqno">Requirement 1</span> Safety</h2>
 <p class="short">Digital safety and avoiding screen injuries.</p>
 
 <details class="part" id="part-1a">
-<summary>1a. Digital Safety video <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1a</span> <span>Digital Safety video</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: with your parent or guardian's permission, watch Scouting America's Personal Safety Awareness "Digital Safety" video.</p>
 <p>Your counselor may ask what you learned. Key ideas: never share personal details with people you meet online, tell a trusted adult if something online makes you uncomfortable, and think before you post.</p>
@@ -74,7 +82,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-1b">
-<summary>1b. Screen and typing injuries <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1b</span> <span>Screen and typing injuries</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss first aid and prevention for injuries from programming, such as repetitive stress injuries and eyestrain.</p>
 <ul>
@@ -86,11 +94,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-2">Requirement 2: History</h2>
+<h2 id="req-2"><span class="reqno">Requirement 2</span> History</h2>
 <p class="short">How programming got here.</p>
 
 <details class="part" id="part-2">
-<summary>2. History of programming <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2</span> <span>History of programming</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss the history of programming and how languages evolved, including at least three milestones.</p>
 <figure class="fig"><img src="assets/fig/prog-timeline.svg" alt="A timeline of programming from Ada Lovelace in 1843 through FORTRAN, C, Python, JavaScript and Scratch to AI coding assistants" loading="lazy"><figcaption>Pick three milestones for your counselor.</figcaption></figure>
@@ -113,11 +121,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-3">Requirement 3: General knowledge</h2>
+<h2 id="req-3"><span class="reqno">Requirement 3</span> General knowledge</h2>
 <p class="short">Languages today and devices you use.</p>
 
 <details class="part" id="part-3a">
-<summary>3a. Five popular languages <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span>Five popular languages</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: list five popular programming languages, and describe which industries mainly use them and why.</p>
 <div class="table-box"><table>
@@ -136,7 +144,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3b">
-<summary>3b. Programmed devices you rely on <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3b</span> <span>Programmed devices you rely on</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe three programmed devices you rely on every day.</p>
 <p>Examples: a phone, a microwave (its timer and power settings are programmed), a car (dozens of small computers control the engine and brakes), a traffic light, a smart thermostat, a game console. For each, think about what input it takes, what it decides, and what it outputs.</p>
@@ -144,11 +152,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-4">Requirement 4: Intellectual property</h2>
+<h2 id="req-4"><span class="reqno">Requirement 4</span> Intellectual property</h2>
 <p class="short">Who owns software and how you can use it.</p>
 
 <details class="part" id="part-4a">
-<summary>4a. Four kinds of intellectual property <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span>Four kinds of intellectual property</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the four types of intellectual property used to protect computer programs.</p>
 <ul>
@@ -162,7 +170,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary>4b. Licensing vs. owning <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span>Licensing vs. owning</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the difference between licensing software and owning it.</p>
 <p>When you "buy" most software or a game, you actually buy a <strong>license</strong>: permission to use it under certain rules. The company still owns the code. Owning would mean holding the copyright, which lets you copy, change and sell it.</p>
@@ -171,7 +179,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4c">
-<summary>4c. Freeware, open source and commercial <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4c</span> <span>Freeware, open source and commercial</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the differences between freeware, open-source and commercial software, and why it's important to respect the terms of use of each.</p>
 <figure class="fig"><img src="assets/fig/licenses.svg" alt="Four kinds of software licenses from public domain and open source to freeware and commercial" loading="lazy"><figcaption>Always read the license before you copy or share code.</figcaption></figure>
@@ -187,24 +195,23 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-5">Requirement 5: Project</h2>
+<h2 id="req-5"><span class="reqno">Requirement 5</span> Project</h2>
 <p class="short">Three programs in three languages.</p>
 
 <details class="part" id="part-5a">
-<summary>5a. Program in your first language <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span>Program in your first language</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: using the first language and development environment you chose with your counselor, write or modify a program that takes input and produces output based on computations and decisions; debug it, demonstrate it, and explain how it handles input, decisions and output.</p>
 <figure class="fig"><img src="assets/fig/flowchart.svg" alt="A flowchart for the water planner program: input, compute, a yes or no decision, and two outputs" loading="lazy"><figcaption>Plan it once, then write it in all three languages.</figcaption></figure>
 <h3>Example in Scratch</h3>
 <p>Make the cat ask "How many minutes did you hike?" (the <strong>ask and wait</strong> block), multiply the <strong>answer</strong> by 3 to estimate distance in hundreds of steps, then use an <strong>if/else</strong> block: if the result is over 100, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.</p>
 <figure class="fig"><img src="assets/fig/code-blocks.svg" alt="Colored drag-and-drop code blocks that ask for Scouts and days, compute liters and choose a message" loading="lazy"><figcaption>The water planner as blocks.</figcaption></figure>
-
 <label class="markdone"><input type="checkbox" data-track="5a"> My counselor has signed off 5a</label>
 </div>
 </details>
 
 <details class="part" id="part-5b">
-<summary>5b. Program in your second language <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span>Program in your second language</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do the same in your second language and environment.</p>
 <h3>Example in Python</h3>
@@ -223,7 +230,7 @@ else:
 </details>
 
 <details class="part" id="part-5c">
-<summary>5c. Program in your third language <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5c</span> <span>Program in your third language</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do the same in your third language and environment.</p>
 <h3>Example in JavaScript (runs in any browser)</h3>
@@ -242,11 +249,11 @@ alert("Bring " + bag + ".");</code></pre>
 </div>
 </details>
 
-<h2 id="req-6">Requirement 6: Careers or a hobby</h2>
+<h2 id="req-6"><span class="reqno">Requirement 6</span> Careers or a hobby</h2>
 <p class="short">Pick one.</p>
 
 <details class="part" id="part-6">
-<summary>6. Careers or hobbies <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6</span> <span>Careers or hobbies</span> <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do ONE: (a) research one career related to programming (training, costs, job outlook, salary, duties, advancement), with your parent or guardian's permission for interviews or visits, and discuss it; or (b) explore how programming could support a hobby or healthy lifestyle, research training, costs and organizations, and discuss your short- and long-term goals.</p>
 <p>Careers: software developer, web developer, game developer, data scientist, cybersecurity analyst, robotics engineer. Hobbies: game making, robotics clubs, building websites, coding competitions, home automation.</p>
@@ -257,8 +264,8 @@ alert("Bring " + bag + ".");</code></pre>
 <h2 id="tracker">Progress tracker</h2>
 <p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
 <p class="progress-label">Your progress: <span data-progress-text>0 of 12 done</span></p>
-<div class="bar" aria-hidden="true" style="margin-bottom:16px"><span data-progress-bar></span></div>
-<div class="table-box"><table class="tracker">
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
 <thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
 <tbody>
 <tr><td>1a</td><td><a href="#part-1a">Digital Safety video</a></td><td><input type="checkbox" data-track="1a" aria-label="1a done"></td></tr>
@@ -275,15 +282,16 @@ alert("Bring " + bag + ".");</code></pre>
 <tr><td>6</td><td><a href="#part-6">Careers or hobbies</a></td><td><input type="checkbox" data-track="6" aria-label="6 done"></td></tr>
 </tbody></table></div>
 <button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
-<p class="meta" style="margin-top:32px"><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></p>
-
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="orienteering.html">Previous: Orienteering</a><a class="btn btn-small" href="public-speaking.html">Next: Public Speaking</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
+</div>
 </div>
 </div>
 </main>
 
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow your counselor's guidance.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
 </div>
 </footer>
 <script src="assets/app.js"></script>

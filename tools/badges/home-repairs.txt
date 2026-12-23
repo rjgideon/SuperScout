@@ -1,6 +1,8 @@
 @badge home-repairs | Home Repairs | Safe, practical fixes around the house: sealing drafts, fixing furniture, simple electrical work, plumbing, walls and floors.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group life
+@card Set a ladder at the right angle, fix a running toilet and find the hazards before they find you.
 @official https://www.scouting.org/merit-badges/home-repairs/
 @notice Checked December 23, 2026 against Scouting America's Home Repairs page, which lists the 2025 version (Scouting America Requirements 33216). A parent, guardian or your counselor must supervise every repair.
 @intro Knowing how to fix things saves your family money and makes you the person people call when something breaks. Every repair in this badge is done with an adult watching. Plan before you start: read the steps, gather the tools, protect the floor, and know how to shut off the power or water before you touch anything.

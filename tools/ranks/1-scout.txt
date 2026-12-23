@@ -1,5 +1,6 @@
 @rank scout | Scout | Your first rank: the Scout Oath and Law, how a troop runs itself, three useful knots, pocketknife safety and staying safe.
 @tags 7 requirements ; First of seven ranks
+@card The Oath and Law, how a troop runs, three knots, rope care and pocketknife safety.
 @intro The Scout rank is about joining. You learn what Scouts promise, how your troop and patrol work, and a few skills you will use on your very first campout. Most Scouts finish it in their first few weeks.
 
 @section 1 | What Scouts stand for | The Oath, Law, motto, slogan, Scout spirit, the sign, salute and handshake, the First Class badge, the Outdoor Code, Leave No Trace and the Pledge of Allegiance.

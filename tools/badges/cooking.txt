@@ -1,6 +1,8 @@
 @badge cooking | Cooking | Food safety, nutrition, meal planning and real cooking at home, at camp and on the trail.
 @version Follows the requirements on scouting.org (checked Dec 23, 2026)
 @eagle yes
+@group life outdoors
+@card Beat the danger zone, cook to safe temperatures and plan meals for home, camp and trail.
 @official https://www.scouting.org/merit-badges/cooking/
 @notice Checked December 23, 2026 against Scouting America's Cooking page, which lists the 2025 version. Cooking is one of the 13 Eagle-required badges.
 @intro Cooking is one of the longest Eagle-required badges because you cook three separate sets of meals: at home, at a campout and on a trail hike or backpacking trip. Plan ahead, because those meals need the right trips on your troop calendar.

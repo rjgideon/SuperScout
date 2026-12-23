@@ -1,6 +1,8 @@
 @badge programming | Programming | How code makes devices work, where programming came from, who owns software, and three programs you write yourself in three different languages.
 @version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group stem
+@card Steer a robot with code blocks, hunt bugs and learn who owns software.
 @official https://www.scouting.org/merit-badges/programming/
 @notice Checked December 23, 2026 against Scouting America's Programming page, which lists the 2025 version (Scouting America Requirements 33216).
 @intro The heart of this badge is requirement 5: three programs in three different languages and environments. Each must take input, make a decision, compute something and show output. Talk with your counselor early about which languages to use; Scratch, Python and JavaScript make a good beginner trio, and all three are free.

@@ -1,6 +1,8 @@
 @badge electronics | Electronics | Schematics, soldering, digital logic, binary numbers and Ohm's law, plus a circuit lab where you build working circuits right on the page.
 @version Follows the requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group stem
+@card Build circuits in the Circuit Lab, draw schematics, read resistor bands and count in binary.
 @official https://www.scouting.org/merit-badges/electronics/
 @notice Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.
 @intro Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.

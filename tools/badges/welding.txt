@@ -1,6 +1,8 @@
 @badge welding | Welding | How metal is joined with heat: safety and protective gear, how the arc works, cutting methods, setting up a welder and running your first beads and joints.
 @version Follows the current requirements on scouting.org (checked Dec 23, 2026)
 @eagle no
+@group life stem
+@card Run a practice bead, gear up for the shop and learn to read a weld.
 @official https://www.scouting.org/merit-badges/welding/
 @notice Checked December 23, 2026 against Scouting America's Welding page. You'll weld only with your counselor present, in a shop they've approved; this guide gets you ready for that, it doesn't replace hands-on training.
 @intro Welding melts two pieces of metal so they flow together and cool into one. It builds bridges, ships, cars and the frame of almost every building. The heat and light are intense, so safety comes first in this badge: requirements 1 through 5 must be finished before you strike your first arc.
