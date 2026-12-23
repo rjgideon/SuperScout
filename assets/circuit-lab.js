@@ -201,6 +201,16 @@
     }
   }
 
+  // A small SVG of a part's schematic symbol, used in the tray and while dragging
+  function icon(p) {
+    var sv = document.createElementNS(NS, 'svg');
+    sv.setAttribute('viewBox', '-46 -34 92 72'); sv.setAttribute('width', '84'); sv.setAttribute('height', '64');
+    sv.setAttribute('aria-hidden', 'true'); sv.setAttribute('focusable', 'false');
+    var g = el('g', {}, sv);
+    symbol(g, { id: p.id, flip: false, on: false }, { cur: [0], short: false }, 0, g, function (x, y) { return [x, y]; }, false);
+    return sv;
+  }
+
   // ---- UI ----
   var cur = 0, placed = [], pool = [], selected = null;
   root.innerHTML =
@@ -209,7 +219,7 @@
     '<div class="cl-board"><svg id="cl-svg" viewBox="0 0 460 320" role="img" aria-label="Circuit board"></svg></div>' +
     '<p class="cl-meter" id="cl-meter" aria-live="polite"></p>' +
     '<p class="cl-status" id="cl-status" aria-live="polite"></p>' +
-    '<p class="cl-label"><strong>Parts</strong> (drag one onto an empty spot, or tap a part and then tap a spot)</p>' +
+    '<p class="cl-label"><strong>Parts</strong> (drag one onto an empty spot, or tap a part and then tap a spot; point at a symbol to see its name)</p>' +
     '<div class="cl-tray" id="cl-tray"></div>' +
     '<p class="cl-help">Tap a switch to turn it on or off. Tap a battery or LED to flip it around. Drag a placed part back to the parts tray to remove it.</p>' +
     '<p><button type="button" class="btn btn-outline btn-small" id="cl-reset">Start this challenge over</button></p>' +
@@ -278,7 +288,10 @@
     pool.forEach(function (p, j) {
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'cl-part' + (selected === j ? ' is-selected' : '');
-      b.textContent = PARTS[p.id].label;
+      b.appendChild(icon(p));
+      b.setAttribute('aria-label', PARTS[p.id].label);
+      b.setAttribute('data-tip', PARTS[p.id].label);
+      b.title = PARTS[p.id].label;
       b.setAttribute('aria-pressed', selected === j ? 'true' : 'false');
       b.addEventListener('click', function () { if (justDragged) return; selected = selected === j ? null : j; render(); });
       b.addEventListener('pointerdown', function (e) { startDrag(e, { from: 'tray', j: j }); });
@@ -329,7 +342,7 @@
     if (!drag.moved) {
       drag.moved = true;
       var p = drag.src.from === 'tray' ? pool[drag.src.j] : placed[drag.src.k];
-      drag.ghost = document.createElement('div'); drag.ghost.className = 'cl-ghost'; drag.ghost.textContent = PARTS[p.id].label;
+      drag.ghost = document.createElement('div'); drag.ghost.className = 'cl-ghost'; drag.ghost.appendChild(icon(p));
       document.body.appendChild(drag.ghost);
     }
     e.preventDefault();
