@@ -126,3 +126,31 @@ dl.glossary dt{font-weight:700;margin-top:12px}dl.glossary dd{margin:2px 0 12px}
 .cl-help,.cl-tip{font-size:16px;color:var(--muted)}
 .cl-tip:not(:empty){background:var(--green-tint);color:var(--ink);border-radius:8px;padding:10px 14px}
 @media print{.lab{display:none}}
+.code{background:var(--ink);color:#F7F5EF;border-radius:8px;padding:14px 16px;overflow-x:auto;font-size:15px;line-height:1.5}
+.code code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+/* figures */
+.fig{margin:16px 0 20px;padding:0}
+.fig img{display:block;width:100%;max-width:860px;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+.fig figcaption{font-size:16px;color:var(--muted);margin-top:6px}
+.sym{display:inline-block;vertical-align:middle}
+.sym-table td:nth-child(2){min-width:80px;text-align:center}
+/* schematic workspace */
+.sp-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.sp-tools .btn[disabled]{opacity:.45;cursor:not-allowed}
+.sp-props{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 10px}
+.sp-props label{font-weight:600;font-size:16px}
+.sp-props input{font:inherit;font-size:16px;width:120px;min-height:40px;padding:0 8px;margin-left:6px;border:2px solid var(--green);border-radius:6px}
+.sp-hint{font-size:16px;color:var(--muted);margin:0 0 8px}
+.sp-board{background:#fff;border:1px solid var(--line);border-radius:10px;touch-action:none;overflow:hidden}
+.sp-board svg{display:block;width:100%;height:auto}
+.sp-part{cursor:move}.sp-part:focus-visible{outline:none}.sp-part:focus-visible rect{stroke:var(--orange);stroke-width:2}
+.sp-pin{cursor:crosshair}
+.sp-lbl{font:600 15px "Source Sans 3",Arial,sans-serif;fill:var(--ink)}
+.sp-val{font:400 13px "Source Sans 3",Arial,sans-serif;fill:var(--muted)}
+.sp-palette{display:flex;flex-wrap:wrap;gap:8px;padding:10px;border:2px dashed var(--line);border-radius:10px}
+.sp-check{background:var(--green-tint);border-radius:10px;padding:10px 16px;margin:12px 0}
+.sp-check p{margin:4px 0}.sp-check ul{list-style:none;padding:0;margin:0}
+.sp-check li.ok{color:var(--green);font-weight:700}
+.sp-note{font-size:15px;color:var(--muted)}
+.sp-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media print{body.print-schematic *{visibility:hidden}body.print-schematic .sp-board,body.print-schematic .sp-board *{visibility:visible}body.print-schematic .sp-board{position:absolute;left:0;top:0;width:100%;border:0}}

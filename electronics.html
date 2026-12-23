@@ -42,6 +42,7 @@ Super Scout Study Guides</a>
 <p>Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.</p>
 <section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
 <script src="assets/circuit-lab.js" defer></script>
+<script src="assets/schematic.js" defer></script>
 <div class="layout">
 <nav class="toc" aria-label="Requirements">
 <h2>Jump to</h2>
@@ -94,18 +95,12 @@ Super Scout Study Guides</a>
 <div class="part-body">
 <p class="todo">What you need to do: draw a simple schematic diagram that includes resistors, capacitors and transistors or integrated circuits, using correct symbols and labeling every part.</p>
 <h3>Common symbols</h3>
-<div class="table-box"><table>
-<thead><tr><th>Part</th><th>Symbol</th><th>Label</th></tr></thead>
-<tbody>
-<tr><td>Resistor</td><td>Zigzag line (or a small rectangle in European drawings)</td><td>R1, R2</td></tr>
-<tr><td>Capacitor</td><td>Two parallel lines; one curved line marks a polarized capacitor</td><td>C1</td></tr>
-<tr><td>Battery</td><td>Long and short lines; the long line is +</td><td>B1</td></tr>
-<tr><td>LED</td><td>Triangle and bar with two arrows pointing out</td><td>D1 or LED1</td></tr>
-<tr><td>Transistor (NPN)</td><td>Circle with base, collector and emitter; the arrow points out on the emitter</td><td>Q1</td></tr>
-<tr><td>Integrated circuit</td><td>Rectangle with numbered pins</td><td>U1</td></tr>
-<tr><td>Ground</td><td>Three shrinking horizontal lines</td><td>GND</td></tr>
-</tbody></table></div>
-<p>A good first project: an LED blinker using a 555 timer IC, two resistors and a capacitor. Its schematic is easy to find and uses every symbol this requirement asks for. Free tools like Fritzing or KiCad can draw schematics, but a neat hand drawing is fine.</p>
+<div class="table-box"><table class="sym-table"><thead><tr><th>Part</th><th>Symbol</th><th>What to look for</th><th>Label</th></tr></thead><tbody><tr><td>Resistor</td><td><span class="sym" data-sym="resistor" role="img" aria-label="Resistor symbol"></span></td><td>Zigzag line (a small rectangle in European drawings)</td><td>R1, R2</td></tr><tr><td>Capacitor</td><td><span class="sym" data-sym="capacitor" role="img" aria-label="Capacitor symbol"></span></td><td>Two parallel plates</td><td>C1</td></tr><tr><td>Polarized capacitor</td><td><span class="sym" data-sym="polcap" role="img" aria-label="Polarized capacitor symbol"></span></td><td>One curved plate; the + side must face the higher voltage</td><td>C2</td></tr><tr><td>Battery</td><td><span class="sym" data-sym="battery" role="img" aria-label="Battery symbol"></span></td><td>Long line is +, short thick line is −</td><td>B1</td></tr><tr><td>LED</td><td><span class="sym" data-sym="led" role="img" aria-label="LED symbol"></span></td><td>Triangle points the way current flows; arrows show light coming out</td><td>D1</td></tr><tr><td>NPN transistor</td><td><span class="sym" data-sym="npn" role="img" aria-label="NPN transistor symbol"></span></td><td>Base on the left; the arrow on the emitter points out</td><td>Q1</td></tr><tr><td>Integrated circuit</td><td><span class="sym" data-sym="ic" role="img" aria-label="Integrated circuit symbol"></span></td><td>Box with numbered pins; pin 1 is next to the notch</td><td>U1</td></tr><tr><td>Switch</td><td><span class="sym" data-sym="switch" role="img" aria-label="Switch symbol"></span></td><td>A gap with a lever that closes it</td><td>S1</td></tr><tr><td>Ground</td><td><span class="sym" data-sym="ground" role="img" aria-label="Ground symbol"></span></td><td>Three shrinking lines: the 0 volt reference</td><td>GND</td></tr></tbody></table></div>
+<p>A good first project: an LED blinker using a 555 timer IC, resistors and a capacitor. It uses every kind of part this requirement asks for.</p>
+<h3>Draw it here</h3>
+<p>Use the workspace below to draw your schematic on this page. Add parts from the tray, switch to <strong>Draw wires</strong> to connect pins, and type a label and value for each part. Press <strong>Load the 555 blinker example</strong> to see a finished one. Your drawing saves in this browser, and you can download it as a picture or print it for your counselor.</p>
+<div id="schematic-pad" class="lab"></div>
+
 <label class="markdone"><input type="checkbox" data-track="2a"> My counselor has signed off 2a</label>
 </div>
 </details>
@@ -135,6 +130,7 @@ Super Scout Study Guides</a>
 <div class="part-body">
 <p class="todo">What you need to do: show the correct way to solder and desolder.</p>
 <h3>Soldering steps</h3>
+<figure class="fig"><img src="assets/fig/solder-steps.svg" alt="Four soldering steps: tin the tip, heat the pad and lead, add solder, then remove solder and iron" loading="lazy"><figcaption>The whole joint takes about 2 to 3 seconds.</figcaption></figure>
 <ul>
 <li>Clean the tip and coat it with a little solder ("tinning").</li>
 <li>Heat the <strong>joint</strong> (the pad and the lead together) for about a second.</li>
@@ -142,7 +138,9 @@ Super Scout Study Guides</a>
 <li>Remove the solder, then the iron. Total time: about 2 to 3 seconds.</li>
 <li>Don't move the joint while it cools. A good joint is shiny and shaped like a small cone or volcano.</li>
 </ul>
+<figure class="fig"><img src="assets/fig/solder-joints.svg" alt="A good shiny cone joint compared with too little solder, too much solder, a cold joint and a solder bridge" loading="lazy"><figcaption>What good and bad joints look like up close.</figcaption></figure>
 <h3>Desoldering</h3>
+<figure class="fig"><img src="assets/fig/desolder.svg" alt="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder" loading="lazy"><figcaption>Two tools for removing solder.</figcaption></figure>
 <p>Use <strong>desoldering braid</strong> (copper wick that soaks up melted solder) or a <strong>solder sucker</strong> (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.</p>
 <details class="check"><summary>Check yourself: Your joint looks dull and lumpy. What probably happened?</summary>
 <p>It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.</p></details>
@@ -154,6 +152,7 @@ Super Scout Study Guides</a>
 <summary>3b. Avoid heat damage <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to avoid heat damage to electronic parts.</p>
+<figure class="fig"><img src="assets/fig/heatsink.svg" alt="An alligator clip clamped on a resistor lead between the joint and the resistor body" loading="lazy"><figcaption>A clip works as a heat sink.</figcaption></figure>
 <p>Work quickly, and use a <strong>heat sink</strong>, like an alligator clip or tweezers clamped on the lead between the joint and the part's body, to draw heat away. Sensitive parts like transistors and ICs can go in sockets so you never solder the chip itself.</p>
 <label class="markdone"><input type="checkbox" data-track="3b"> My counselor has signed off 3b</label>
 </div>
@@ -199,6 +198,7 @@ Super Scout Study Guides</a>
 <div class="part-body">
 <p class="todo">What you need to do: convert three decimal numbers to binary and three binary numbers to decimal.</p>
 <p>Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.</p>
+<figure class="fig"><img src="assets/fig/binary-13.svg" alt="Binary place value boxes showing 13 as 1101" loading="lazy"><figcaption>Add the place values under each 1.</figcaption></figure>
 <div class="table-box"><table>
 <thead><tr><th>Place values</th><th>32</th><th>16</th><th>8</th><th>4</th><th>2</th><th>1</th></tr></thead>
 <tbody>
@@ -230,7 +230,8 @@ Super Scout Study Guides</a>
 <summary>5a. Ohm's law <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: solve a simple problem about current, voltage and resistance using Ohm's law.</p>
-<p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in a triangle with V on top and I and R below.</p>
+<p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.</p>
+<figure class="fig"><img src="assets/fig/ohms-law.svg" alt="Ohm's law triangle with V on top, I and R on the bottom" loading="lazy"><figcaption>Cover V and you see I × R; cover I and you see V ÷ R.</figcaption></figure>
 <h3>Worked example</h3>
 <p>A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor drops 9 − 2 = 7 V, so R = 7 ÷ 0.02 = 350 Ω. The nearest common size above it is 390 Ω or 470 Ω. Try this in Circuit Lab challenge 3.</p>
 <details class="check"><summary>Check yourself: A 12 V source pushes current through a 600 Ω resistor. What's the current?</summary>
@@ -258,6 +259,7 @@ Super Scout Study Guides</a>
 <summary>5c. Resistor color codes <span class="done-mark">Done</span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show your counselor how to read a resistor's color bands to find its resistance.</p>
+<figure class="fig"><img src="assets/fig/resistor-bands.svg" alt="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled" loading="lazy"><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
 <div class="table-box"><table>
 <thead><tr><th>Color</th><th>Digit</th><th>Multiplier</th></tr></thead>
 <tbody>
@@ -284,6 +286,7 @@ Super Scout Study Guides</a>
 <div class="part-body">
 <p class="todo">What you need to do: explain the differences between through-hole and surface-mount assembly, and give three advantages of each.</p>
 <p><strong>Through-hole</strong> parts have wire leads that go through holes in the board and are soldered on the other side. <strong>Surface-mount (SMT)</strong> parts are tiny and soldered directly onto pads on the board's surface.</p>
+<figure class="fig"><img src="assets/fig/tht-smt.svg" alt="Side view of a through-hole resistor with leads through the board, and a surface-mount chip on pads" loading="lazy"><figcaption>Side views of the two kinds of assembly.</figcaption></figure>
 <div class="table-box"><table>
 <thead><tr><th>Through-hole advantages</th><th>Surface-mount advantages</th></tr></thead>
 <tbody>

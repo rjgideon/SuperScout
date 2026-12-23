@@ -1,0 +1,115 @@
+@badge programming | Programming | How code makes devices work, where programming came from, who owns software, and three programs you write yourself in three different languages.
+@version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/programming/
+@notice Checked December 23, 2026 against Scouting America's Programming page, which lists the 2025 version (Scouting America Requirements 33216).
+@intro The heart of this badge is requirement 5: three programs in three different languages and environments. Each must take input, make a decision, compute something and show output. Talk with your counselor early about which languages to use; Scratch, Python and JavaScript make a good beginner trio, and all three are free.
+
+@section 1 | Safety | Digital safety and avoiding screen injuries.
+
+@item 1a | Digital Safety video
+@todo with your parent or guardian's permission, watch Scouting America's Personal Safety Awareness "Digital Safety" video.
+Your counselor may ask what you learned. Key ideas: never share personal details with people you meet online, tell a trusted adult if something online makes you uncomfortable, and think before you post.
+
+@item 1b | Screen and typing injuries
+@todo discuss first aid and prevention for injuries from programming, such as repetitive stress injuries and eyestrain.
+- **Eyestrain:** follow the 20-20-20 rule (every 20 minutes, look at something 20 feet away for 20 seconds), keep the screen about an arm's length away and reduce glare.
+- **Repetitive stress (wrists, hands, neck):** keep wrists straight, sit with feet flat and the screen at eye level, and take short breaks to stretch.
+- If pain or numbness keeps coming back, rest and talk with a parent and doctor.
+
+@section 2 | History | How programming got here.
+
+@item 2 | History of programming
+@todo discuss the history of programming and how languages evolved, including at least three milestones.
+## Milestones to choose from
+| Year | Milestone |
+| 1843 | Ada Lovelace writes what's often called the first computer program, for Charles Babbage's Analytical Engine |
+| 1940s | Early computers like ENIAC are programmed by rewiring cables and setting switches |
+| 1950s | Grace Hopper's team builds the first compilers, leading to COBOL; IBM releases FORTRAN |
+| 1964 | BASIC makes programming easier for students |
+| 1972 | The C language is created; it still underlies operating systems today |
+| 1991 | Python is released, designed to be easy to read |
+| 1995 | Java and JavaScript appear; JavaScript makes web pages interactive |
+| 2007 | Scratch lets beginners program with drag-and-drop blocks |
+| 2020s | AI assistants help programmers write and check code |
+The big trend: each step made languages closer to human thinking and further from the machine's 1s and 0s.
+
+@section 3 | General knowledge | Languages today and devices you use.
+
+@item 3a | Five popular languages
+@todo list five popular programming languages, and describe which industries mainly use them and why.
+| Language | Common uses | Why |
+| Python | Data science, AI, automation, education | Easy to read, huge libraries |
+| JavaScript | Websites and web apps | Runs in every web browser |
+| Java | Business systems, Android apps | Runs on many kinds of computers |
+| C and C++ | Games, operating systems, devices | Very fast, close to the hardware |
+| C# | Games (Unity), Windows apps | Strong tools from Microsoft |
+| SQL | Banking, retail, any database | Built for asking questions of data |
+| Swift | iPhone and Mac apps | Apple's own language |
+
+@item 3b | Programmed devices you rely on
+@todo describe three programmed devices you rely on every day.
+Examples: a phone, a microwave (its timer and power settings are programmed), a car (dozens of small computers control the engine and brakes), a traffic light, a smart thermostat, a game console. For each, think about what input it takes, what it decides, and what it outputs.
+
+@section 4 | Intellectual property | Who owns software and how you can use it.
+
+@item 4a | Four kinds of intellectual property
+@todo explain the four types of intellectual property used to protect computer programs.
+- **Copyright:** protects the actual code you write, automatically, as soon as it exists.
+- **Patent:** protects a new invention or process, such as a new way to compress video. It must be applied for and approved.
+- **Trademark:** protects names and logos, like a software brand name.
+- **Trade secret:** protects valuable information kept private, like a company's secret search formula.
+
+@item 4b | Licensing vs. owning
+@todo describe the difference between licensing software and owning it.
+When you "buy" most software or a game, you actually buy a **license**: permission to use it under certain rules. The company still owns the code. Owning would mean holding the copyright, which lets you copy, change and sell it.
+
+@item 4c | Freeware, open source and commercial
+@todo describe the differences between freeware, open-source and commercial software, and why it's important to respect the terms of use of each.
+| Type | Cost | Can you see and change the code? |
+| Freeware | Free | Usually not |
+| Open source | Usually free | Yes, under its license (such as MIT or GPL) |
+| Commercial | Paid | No |
+Respecting terms of use is a matter of honesty and law: a Scout is trustworthy. Open-source licenses often require you to give credit or share your changes.
+
+@section 5 | Project | Three programs in three languages.
+
+@item 5a | Program in your first language
+@todo using the first language and development environment you chose with your counselor, write or modify a program that takes input and produces output based on computations and decisions; debug it, demonstrate it, and explain how it handles input, decisions and output.
+## Example in Scratch
+Make the cat ask "How many minutes did you hike?" (the **ask and wait** block), multiply the **answer** by 3 to estimate distance in hundreds of steps, then use an **if/else** block: if the result is over 100, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.
+
+@item 5b | Program in your second language
+@todo do the same in your second language and environment.
+## Example in Python
+!html <pre class="code"><code># Campout water planner: input, computation, decision, output
+scouts = int(input("How many Scouts are going? "))
+days = int(input("How many days? "))
+liters = scouts * days * 3        # about 3 liters per person per day
+print("Bring", liters, "liters of water.")
+if liters &gt; 50:
+    print("That's a lot! Check whether camp has drinkable water.")
+else:
+    print("You can carry that in jugs.")</code></pre>
+Free places to run Python: the Thonny editor, or online at trinket.io or replit.com (with a parent's OK for any online account).
+
+@item 5c | Program in your third language
+@todo do the same in your third language and environment.
+## Example in JavaScript (runs in any browser)
+!html <pre class="code"><code>// Paste into a browser's developer console, or an HTML file
+let temp = Number(prompt("Forecast low temperature (°F)?"));
+let bag;
+if (temp &lt; 20) { bag = "a 0°F sleeping bag"; }
+else if (temp &lt; 40) { bag = "a 20°F sleeping bag"; }
+else { bag = "a 40°F sleeping bag"; }
+alert("Bring " + bag + ".");</code></pre>
+## Debugging tips
+Read the error message, check spelling and capital letters, print out values to see what the program is really doing, and change one thing at a time. Explaining your code out loud often reveals the bug.
+@q Your Python program crashes when someone types "five" instead of 5. Why?
+@a int() can't turn the word "five" into a number. You could check the input first and ask again if it isn't a number.
+
+@section 6 | Careers or a hobby | Pick one.
+
+@item 6 | Careers or hobbies
+@todo do ONE: (a) research one career related to programming (training, costs, job outlook, salary, duties, advancement), with your parent or guardian's permission for interviews or visits, and discuss it; or (b) explore how programming could support a hobby or healthy lifestyle, research training, costs and organizations, and discuss your short- and long-term goals.
+Careers: software developer, web developer, game developer, data scientist, cybersecurity analyst, robotics engineer. Hobbies: game making, robotics clubs, building websites, coding competitions, home automation.
