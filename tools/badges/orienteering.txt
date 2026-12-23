@@ -1,0 +1,142 @@
+@badge orienteering | Orienteering | Find your way with map and compass: bearings, topographic maps, declination, pacing, control descriptions and race techniques.
+@version Follows the current requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/orienteering/
+@notice Checked December 23, 2026 against Scouting America's Orienteering page. Youth Protection calls for the buddy system, so requirement 7a can be done in pairs or groups.
+@intro Orienteering is a race where the map matters more than your legs. You get a detailed map, find checkpoints called controls in the woods, and choose your own route between them. Smart route choices beat fast running. You'll need a baseplate compass (a simple one is fine) and a local orienteering club, which you can find through Orienteering USA.
+
+@section 1 | First aid and safety | Be ready for what you might meet off trail.
+
+@item 1 | First aid and hazards
+@todo show you know first aid for cuts, scratches, blisters, snakebite, insect stings, tick bites, sunburn, heatstroke, heat exhaustion, hypothermia and dehydration, and explain why you should be able to identify poisonous plants and animals in your area.
+|Problem|What to do|
+|Cuts and scratches|Clean with water, apply antibiotic ointment if allowed, cover|
+|Blisters|Stop at the first "hot spot" and cover it with moleskin or tape|
+|Snakebite|Keep calm and still, keep the bitten limb at heart level, remove rings, get to medical care fast. No cutting, sucking or ice|
+|Stings|Scrape the stinger out; watch for an allergic reaction and use the person's epinephrine if they have one|
+|Ticks|Check your body after every event; pull straight out with tweezers close to the skin|
+|Heat exhaustion|Shade, cool water, rest|
+|Heatstroke|Emergency: hot, confused, may stop sweating. Call 911 and cool the person fast|
+|Hypothermia|Get out of wind and wet, dry clothes, warm drinks if alert|
+|Dehydration|Drink before you're thirsty, carry water|
+You'll be running off trail through brush, so knowing poison ivy, poison oak, venomous snakes and stinging insects in your area keeps you from walking into them.
+
+@section 2 | What orienteering is | The sport.
+
+@item 2 | Explain orienteering
+@todo explain what orienteering is.
+Competitors use a special map and a compass to find a series of **controls** (orange and white flags) as fast as possible. In **cross-country** (point-to-point) events you visit them in order. In **score** events you get as many as you can, in any order, before time runs out. Courses are rated by color, from white (beginner) and yellow up through orange, brown, green, red and blue (expert).
+
+@section 3 | The compass | How it works and how to follow a bearing.
+
+@item 3a | How a compass works
+@todo explain how a compass works and describe the features of an orienteering compass.
+!html <figure class="fig"><img src="assets/fig/compass-parts.svg" alt="A baseplate orienteering compass with its direction-of-travel arrow, index line, rotating bezel, orienting arrow and lines, magnetic needle and ruler labeled" loading="lazy"><figcaption>A baseplate compass does double duty on the map and in the field.</figcaption></figure>
+Earth acts like a giant magnet. A compass needle is a tiny magnet balanced so it can spin, and its red end lines up with Earth's magnetic field, pointing toward magnetic north. Keep it away from metal, cars and phones, which pull the needle off.
+
+@item 3b | Take and follow a bearing
+@todo in the field, show how to take a compass bearing and follow it.
+!html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
+
+@section 4 | Topographic maps | Terrain, symbols, declination, distance and orienting.
+
+@item 4a | Terrain features
+@todo explain how a topographic map shows terrain features, and point out and name five terrain features on a map and in the field.
+!html <figure class="fig"><img src="assets/fig/contours.svg" alt="A hill in side view and as contour lines, plus map patterns for a hill, ridge, saddle, valley and depression" loading="lazy"><figcaption>Each contour line connects points at the same height.</figcaption></figure>
+The **contour interval** (on the map's margin) tells you the height between lines, often 5 meters on orienteering maps.
+
+@item 4b | Ten map symbols
+@todo point out and name 10 symbols on a topographic map.
+!html <figure class="fig"><img src="assets/fig/topo-symbols.svg" alt="Sixteen common topographic map symbols including contour lines, woods, streams, roads, trails, buildings and benchmarks" loading="lazy"><figcaption>Check your map's legend: orienteering maps use their own set of symbols.</figcaption></figure>
+
+@item 4c | Declination
+@todo explain declination and why you must consider it when using map and compass together.
+!html <figure class="fig"><img src="assets/fig/declination.svg" alt="True north and magnetic north arrows with the declination angle between them, and rules for adjusting a bearing" loading="lazy"><figcaption>Small angle, big miss over distance.</figcaption></figure>
+@q Your map says declination is 4° east. You measure 80° on the map. What do you set on your compass?
+@a 76°. With east declination, subtract: 80 − 4 = 76.
+
+@item 4d | Magnetic north lines
+@todo show a topographic map with magnetic north-south lines.
+Orienteering maps already have magnetic north lines printed on them. On a regular topo map, draw your own: set your compass to the declination, lay it on the map, and draw parallel lines a few centimeters apart in the direction the needle would point.
+
+@item 4e | Measure distance
+@todo show how to measure distances on a map using an orienteering compass.
+Lay the compass ruler or the matching scale along your route. For a winding trail, measure it in short straight pieces and add them up. Use the calculator below to turn map distance into meters and paces.
+
+@item 4f | Orient the map
+@todo show how to orient a map using a compass.
+Set the bezel to 0 (N at the index line). Lay the compass on the map with its edge along a north line, travel arrow pointing to the top of the map. Turn the map and compass together until the red needle sits in the orienting arrow. Now everything on the map lines up with the real world. Keep it oriented as you move.
+
+@section 5 | Pacing | Know how far you've gone.
+
+@item 5 | 100-meter pace course
+@todo set up a 100-meter pace course, find your walking and running pace for 100 meters, and tell why pace-counting matters.
+Measure 100 meters on a flat field or track. Count every time your **left** foot touches down (a pace is two steps). Walk it three times and average; then run it. Most Scouts walk about 60 to 70 paces per 100 meters. Your count goes up uphill and in thick brush. Pace counting tells you when you've gone far enough, so you don't walk past a control or stop too soon.
+## Try it: map to paces
+!htmlblock
+<div class="lab" id="pace-tool">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
+<label>Distance on the map (mm)<br><input type="number" id="pc-mm" value="35" min="0"></label>
+<label>Map scale 1 :<br><select id="pc-scale"><option value="10000">10,000 (orienteering)</option><option value="15000">15,000 (orienteering)</option><option value="24000">24,000 (USGS topo)</option></select></label>
+<label>Your paces per 100 m<br><input type="number" id="pc-pace" value="65" min="1"></label>
+</div>
+<p aria-live="polite" style="font-size:20px;margin:16px 0 0"><strong><span id="pc-out"></span></strong></p>
+</div>
+<style>#pace-tool input,#pace-tool select{width:100%;font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px;box-sizing:border-box}</style>
+<script>
+(function(){function v(i){return parseFloat(document.getElementById(i).value)||0;}
+function run(){var m=v('pc-mm')*v('pc-scale')/1000,paces=Math.round(m/100*v('pc-pace'));document.getElementById('pc-out').textContent=Math.round(m)+' meters on the ground \u2248 '+paces+' paces';}
+['pc-mm','pc-scale','pc-pace'].forEach(function(i){document.getElementById(i).addEventListener('input',run);});run();})();
+</script>
+!endhtml
+
+@section 6 | Control descriptions and techniques | Read the clues and pick smart routes.
+
+@item 6a | Twenty control symbols
+@todo identify 20 international control description symbols and tell what each means.
+The International Orienteering Federation (IOF) publishes the standard symbol chart, and most club websites have a printable copy. Learn them in groups: landforms (hill, knoll, saddle, gully, pit), rocks (cliff, boulder, stony ground), water (lake, stream, marsh, well), vegetation (thicket, clearing, distinct tree) and man-made features (path, fence, building, ruin). Make flash cards and quiz a buddy.
+
+@item 6b | Control description sheet
+@todo show a control description sheet and explain the information it gives.
+!html <figure class="fig"><img src="assets/fig/control-description.svg" alt="A sample control description sheet with columns A to H explained" loading="lazy"><figcaption>The sheet tells you exactly where on the feature the flag hangs.</figcaption></figure>
+
+@item 6c | Technique terms
+@todo explain these terms and when you'd use them: attack point, collecting feature, catching feature, aiming off, contouring, reading ahead, handrail, relocation, and rough versus fine orienteering.
+!html <figure class="fig"><img src="assets/fig/nav-techniques.svg" alt="A sample orienteering map showing a handrail trail, an attack point, a catching feature stream and aiming off to reach a control" loading="lazy"><figcaption>Most of these techniques work together on a single leg.</figcaption></figure>
+- **Attack point:** an easy-to-find feature near the control. Go there fast, then navigate carefully the last short bit.
+- **Collecting features:** things you pass along the way (a fence, a pond) that prove you're on track. Tick them off.
+- **Catching feature:** something just past the control that tells you you've gone too far.
+- **Aiming off:** aim to one side of a line feature on purpose, so you know which way to turn when you hit it.
+- **Contouring:** going around a hill at the same height instead of up and over.
+- **Reading ahead:** studying the next leg while you're still moving.
+- **Handrail:** a line feature like a trail, stream or fence that you follow.
+- **Relocation:** finding where you are when you're lost: stop, orient the map, and match big features around you, or go back to the last place you were sure of.
+- **Rough vs. fine orienteering:** move fast with big features and a rough bearing on easy stretches; slow down and use exact bearings and pacing near the control.
+
+@section 7 | Compete | Three events and three reports.
+
+@item 7a | Three events
+@todo take part in three orienteering events, one of them a cross-country course. Pairs or groups of Scouts may compete together.
+Look for club meets, which almost always include a beginner course, or a Scout-O at a district camporee. Some parks have permanent courses, but check that the map is a real orienteering map.
+
+@item 7b | Event reports
+@todo after each event, write a report with a copy of the master map and control description sheet, the route you took, how you could improve your time between controls, and your major weaknesses with what you'd do to improve.
+Draw your route on the map right after you finish, while you still remember it. Note where you lost time: a bad route choice, a missed attack point, or relocating after getting lost.
+
+@section 8 | Set a course | Pick one.
+
+@item 8 | Set up a course
+@todo do ONE: set up a cross-country course at least 2,000 meters long with at least five controls, or a score course with at least 12 controls and a time limit of at least 60 minutes with point values; prepare the master map and control description sheet.
+Get permission to use the land. Put controls on clear features that are on the map, make the first legs easy, and give harder controls more points in a score course. Walk the course yourself and check every flag. Flagging tape with a code word written on it works as a cheap control marker.
+
+@section 9 | Officiate | Help run an event.
+
+@item 9 | Act as an official
+@todo act as an official during an orienteering event, which may be the course you set up for requirement 8.
+Jobs include start official (sends runners off at their times), finish timer, course checker and safety sweep (collects controls and makes sure everyone is back).
+
+@section 10 | Teach | Share what you know.
+
+@item 10 | Teach your patrol
+@todo teach orienteering techniques to your patrol, troop or crew.
+Pick one skill, like taking a bearing or orienting the map, show it, have everyone try it, then run a short game, such as a compass walk in a field, to practice it.
