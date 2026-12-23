@@ -15,7 +15,7 @@ Markup per file (same body markup as tools/build_ranks.py):
   @item key | Title
   @todo what the Scout needs to do
   (body lines: '## h3', '- bullet', '| a | b |' table rows (first = header), '> note', plain paragraph,
-   '!html <raw html>' for raw HTML such as an interactive activity)
+   '!html <raw html>' for one line of raw HTML, or '!htmlblock' ... '!endhtml' for several lines, such as code)
   @discuss text
   @q question
   @a answer (may repeat)
@@ -29,8 +29,19 @@ from build_ranks import inline, body_html  # shared markup helpers
 
 def body(lines):
     """body_html plus '!html' raw lines."""
-    out, buf = [], []
+    out, buf, raw = [], [], None
     for ln in lines:
+        if raw is not None:
+            if ln.strip() == '!endhtml':
+                out.append('\n'.join(raw)); raw = None
+            else:
+                raw.append(ln)
+            continue
+        if ln.strip() == '!htmlblock':
+            if buf:
+                out.append(body_html(buf)); buf = []
+            raw = []
+            continue
         if ln.startswith('!html '):
             if buf:
                 out.append(body_html(buf)); buf = []

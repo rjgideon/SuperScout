@@ -82,7 +82,8 @@ Make the cat ask "How many minutes did you hike?" (the **ask and wait** block), 
 @item 5b | Program in your second language
 @todo do the same in your second language and environment.
 ## Example in Python
-!html <pre class="code"><code># Campout water planner: input, computation, decision, output
+!htmlblock
+<pre class="code"><code># Campout water planner: input, computation, decision, output
 scouts = int(input("How many Scouts are going? "))
 days = int(input("How many days? "))
 liters = scouts * days * 3        # about 3 liters per person per day
@@ -91,18 +92,21 @@ if liters &gt; 50:
     print("That's a lot! Check whether camp has drinkable water.")
 else:
     print("You can carry that in jugs.")</code></pre>
+!endhtml
 Free places to run Python: the Thonny editor, or online at trinket.io or replit.com (with a parent's OK for any online account).
 
 @item 5c | Program in your third language
 @todo do the same in your third language and environment.
 ## Example in JavaScript (runs in any browser)
-!html <pre class="code"><code>// Paste into a browser's developer console, or an HTML file
+!htmlblock
+<pre class="code"><code>// Paste into a browser's developer console, or an HTML file
 let temp = Number(prompt("Forecast low temperature (°F)?"));
 let bag;
 if (temp &lt; 20) { bag = "a 0°F sleeping bag"; }
 else if (temp &lt; 40) { bag = "a 20°F sleeping bag"; }
 else { bag = "a 40°F sleeping bag"; }
 alert("Bring " + bag + ".");</code></pre>
+!endhtml
 ## Debugging tips
 Read the error message, check spelling and capital letters, print out values to see what the program is really doing, and change one thing at a time. Explaining your code out loud often reveals the bug.
 @q Your Python program crashes when someone types "five" instead of 5. Why?
