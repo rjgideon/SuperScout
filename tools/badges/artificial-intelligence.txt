@@ -1,0 +1,163 @@
+@badge artificial-intelligence | Artificial Intelligence | What AI and automation are, where you already use them, how to use AI honestly and well, and how to spot deepfakes.
+@version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/artificial-intelligence/
+@notice Checked December 23, 2026 against Scouting America's Artificial Intelligence page, which lists the 2025 version (Scouting America Requirements 33216). This badge has no printed pamphlet; Scouting America suggests asking its Scoutly chatbot on scouting.org about each requirement. You still need a registered counselor.
+@intro AI is already part of your day: the maps app that reroutes you, the video site that picks what's next, the spam filter that cleans your inbox. This badge explains how it works, where its limits are, and how to use it responsibly. A good rule all the way through: AI is a tool to help you think, not a way to skip thinking. Ask your parent or guardian before signing up for any AI tool, since many have age limits.
+
+@section 1 | Key concepts | Sixteen terms to know.
+
+@item 1 | Define the key terms
+@todo define these terms and share them with your counselor: artificial intelligence, AI agents, automation, basic programming, bots, data, databases, digital workers, general AI, machine learning, narrow AI, superintelligent AI, tasks, triggers, workflows and variables.
+!html <figure class="fig"><img src="assets/fig/ai-family.svg" alt="Nested boxes: AI contains machine learning, which contains deep learning; plus narrow, general and superintelligent AI" loading="lazy"><figcaption>How the big AI terms fit together.</figcaption></figure>
+| Term | Meaning in plain words |
+| Artificial intelligence (AI) | Computers doing things that usually need human thinking, like understanding language or recognizing pictures |
+| AI agent | An AI that can take steps on its own toward a goal, like searching, then summarizing, then sending |
+| Automation | Machines or software doing a job automatically, without a person each time |
+| Basic programming | Writing step-by-step instructions a computer follows |
+| Bot | A program that does an automated job, like answering chat questions |
+| Data | Facts and information: numbers, words, pictures, sounds |
+| Database | An organized collection of data that's easy to search |
+| Digital worker | Software that does a set of office tasks the way a person would, like filling in forms |
+| General AI | AI that could learn any task a human can. It doesn't exist yet |
+| Machine learning (ML) | AI that learns patterns from examples instead of following hand-written rules |
+| Narrow AI | AI that does one kind of task. All AI today is narrow |
+| Superintelligent AI | An imagined AI smarter than people at everything |
+| Task | One step of work, like "send an email" |
+| Trigger | The event that starts an automation, like "it's 6:30 a.m." |
+| Workflow | A chain of tasks that happen in order |
+| Variable | A named value that can change, like today's temperature |
+!html <figure class="fig"><img src="assets/fig/automation-flow.svg" alt="A trigger at 6:30 a.m. starts three tasks in a workflow" loading="lazy"><figcaption>Trigger, tasks and workflow in one picture.</figcaption></figure>
+
+@section 2 | AI basics | Where AI shows up, a game, and a timeline.
+
+@item 2a-c | AI in daily life, work and school
+@todo identify 10 examples of AI in everyday life, 5 in the workplace and 5 that can help at school.
+- **Everyday:** voice assistants, maps traffic predictions, streaming recommendations, spam filters, face unlock, photo search ("show me dogs"), autocorrect, translation apps, online shopping suggestions, smart thermostats.
+- **Work:** customer-service chatbots, fraud detection at banks, doctors' X-ray screening tools, warehouse robots, writing and coding assistants.
+- **School:** tutoring chatbots, translation for language learners, speech-to-text for notes, practice-quiz generators, accessibility tools that read text aloud.
+
+@item 2d | "AI or Not?"
+@todo play 10 rounds of the "AI or Not?" game with your counselor, decide whether each scenario uses AI, and discuss your answers.
+Your counselor runs the official game. Warm up with the practice version below. The key question: does it **learn from data or make a judgment**, or does it just **follow a fixed rule**?
+!htmlblock
+<div class="lab" id="ai-or-not">
+<p id="aon-q" style="font-weight:700;font-size:20px;margin:0 0 12px"></p>
+<p><button type="button" class="btn btn-small" id="aon-ai">AI</button> <button type="button" class="btn btn-outline btn-small" id="aon-not">Not AI</button></p>
+<p id="aon-fb" aria-live="polite" style="min-height:3.2em"></p>
+<p><button type="button" class="btn btn-outline btn-small" id="aon-next">Next scenario</button> <span id="aon-score" style="margin-left:10px;font-weight:700"></span></p>
+</div>
+<script>
+(function(){var Q=[
+['A phone unlocks when it recognizes your face.',1,'AI: it learned what your face looks like from examples.'],
+['A microwave stops after the 2 minutes you set.',0,'Not AI: a fixed timer, no learning or judgment.'],
+['A streaming app suggests a show based on what you watched.',1,'AI: it learns your patterns and predicts what you will like.'],
+['A light turns on when a motion sensor sees movement.',0,'Not AI: a simple if-this-then-that rule (that is automation).'],
+['An email app moves a scam message to the spam folder.',1,'AI: spam filters learn from millions of examples of spam.'],
+['A calculator adds 47 + 85.',0,'Not AI: it follows exact math rules.'],
+['A maps app predicts traffic and finds a faster route.',1,'AI: it learns traffic patterns from lots of data.'],
+['A thermostat switches on the heat at 6:00 a.m. every day.',0,'Not AI: a schedule (automation), unless it learns your habits on its own.'],
+['A chatbot writes a poem about camping.',1,'AI: a language model generates new text from patterns it learned.'],
+['A vending machine gives a soda when you press B4.',0,'Not AI: a fixed button-to-product rule.'],
+['A photo app finds all your pictures with dogs in them.',1,'AI: image recognition learned what dogs look like.'],
+['A traffic light changes every 60 seconds.',0,'Not AI: a fixed timer.']];
+var i=-1,score=0,asked=0,done=false,q=document.getElementById('aon-q'),fb=document.getElementById('aon-fb'),sc=document.getElementById('aon-score');
+function next(){i=(i+1)%Q.length;done=false;q.textContent=Q[i][0];fb.textContent='';}
+function ans(a){if(done)return;done=true;asked++;var ok=(a===Q[i][1]);if(ok)score++;fb.textContent=(ok?'Right! ':'Not quite. ')+Q[i][2];sc.textContent=score+' of '+asked+' right';}
+document.getElementById('aon-ai').addEventListener('click',function(){ans(1);});document.getElementById('aon-not').addEventListener('click',function(){ans(0);});document.getElementById('aon-next').addEventListener('click',next);next();})();
+</script>
+!endhtml
+
+@item 2e | AI timeline
+@todo create a timeline with five key milestones in the development of AI.
+!html <figure class="fig"><img src="assets/fig/ai-timeline.svg" alt="Timeline of AI milestones from 1950 to 2022" loading="lazy"><figcaption>Pick five of these, or research others, for your own timeline.</figcaption></figure>
+Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a desert race (2005); voice assistants on phones (2011).
+
+@section 3 | Automation basics | Machines doing repeated work.
+
+@item 3a-c | Automation in daily life, work and school
+@todo identify 10 examples of automation in everyday life, 5 in the workplace and 5 that can help at school.
+- **Everyday:** dishwasher cycles, automatic doors, sprinkler timers, autopay bills, phone backups, traffic lights, garage door sensors, scheduled thermostats, auto-replies, coffee makers with timers.
+- **Work:** assembly-line robots, automatic payroll, inventory reordering, email routing, packaging machines.
+- **School:** automatic grading of multiple-choice quizzes, attendance systems, homework reminder notifications, bell schedules, library self-checkout.
+Automation follows set rules; AI makes judgments. Many systems combine both.
+
+@item 3d | How automation helps
+@todo explain how automation performs repetitive tasks without a person, and how it reduces errors and saves resources.
+A machine does the same steps the same way every time and doesn't get tired or bored, so it makes fewer mistakes on repetitive work. It can run all night, use exactly the right amount of material, and free people for jobs that need creativity and judgment.
+
+@item 3e | Automation timeline
+@todo create a timeline of five significant milestones in automation.
+| Year | Milestone |
+| 1785 | Oliver Evans builds an automated flour mill |
+| 1804 | Jacquard's loom weaves patterns from punched cards |
+| 1913 | Ford's moving assembly line |
+| 1961 | Unimate, the first industrial robot, works in a car factory |
+| 1968 | The programmable logic controller (PLC) runs factory machines |
+| 2000s | Software robots automate office tasks |
+
+@section 4 | Ethics in AI | Using AI fairly and honestly.
+
+@item 4a | Ethical concerns
+@todo research ethical concerns and responsible use of AI, including bias, privacy and AI decision-making.
+- **Bias:** AI learns from data made by people, so it can copy their unfairness. A hiring AI trained on past hires might favor one group.
+- **Privacy:** AI tools may save what you type. Never enter personal details, passwords or other people's information.
+- **Decision-making:** who's responsible when AI is wrong? Important decisions (medical, legal, school discipline) need a human to check.
+- **Honesty:** turning in AI-written work as your own is cheating. Follow your school's rules and say when you used AI.
+- **Accuracy:** AI can sound confident and still be wrong ("hallucinations"). Check facts against trusted sources.
+
+@item 4b | "What Would You Do?"
+@todo play and discuss five rounds of the "What Would You Do?" ethical scenarios with your counselor.
+Practice thinking through situations like these: a friend asks you to use AI to write their whole essay; an AI chatbot gives you a medical tip; you could make a funny AI picture of a classmate. Ask: Is it honest? Could it hurt someone? Would I be OK if everyone knew?
+
+@item 4c | Your own AI guidelines
+@todo develop your own ethical guidelines for using AI.
+A starting point you can make your own:
+- I'll use AI to learn and brainstorm, not to do my work for me.
+- I'll say when I used AI.
+- I'll check AI's facts.
+- I won't share private information about myself or others.
+- I won't make AI images or audio of real people without their permission.
+
+@item 4d | The Turing test
+@todo explain the Turing test.
+Proposed by Alan Turing in 1950: a person chats by text with a hidden human and a hidden machine. If the person can't reliably tell which is the machine, the machine "passes." It tests whether a machine can act human, not whether it truly understands.
+
+@section 5 | Deepfakes | Fake videos, photos and voices.
+
+@item 5a | What a deepfake is
+@todo explain what a deepfake is and how it can affect a person.
+A **deepfake** is a video, picture or voice recording made or changed by AI to show someone doing or saying something they never did. It can be used to embarrass, bully, scam or spread false news.
+!html <figure class="fig"><img src="assets/fig/deepfake-clues.svg" alt="A face with a list of clues that it might be a deepfake" loading="lazy"><figcaption>Deepfakes keep getting better, so these clues won't always show. When in doubt, check trusted sources.</figcaption></figure>
+
+@item 5b | If a deepfake affects you
+@todo describe what to do if you or someone you know is affected by a deepfake.
+Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying, threatening or sexual, adults should report it to the school and the police. Support the person it targeted.
+
+@section 6 | Developing AI skills | Using AI well.
+
+@item 6a | How AI learns and its limits
+@todo discuss how AI learns and its limitations.
+Machine learning finds patterns in huge amounts of examples. A model shown millions of cat photos learns what "cat" looks like; a chatbot learns which words tend to follow others. Limits: it only knows what was in its training data, can be out of date, can copy biases, doesn't truly understand, and can make up facts confidently.
+
+@item 6b-c | Communicating with AI and prompt engineering
+@todo identify five ways to communicate effectively with AI, and explain why prompt engineering matters for better output.
+**Prompt engineering** means writing instructions that get useful results.
+!html <figure class="fig"><img src="assets/fig/prompts.svg" alt="A vague prompt compared with a clear prompt" loading="lazy"><figcaption>Same tool, very different results.</figcaption></figure>
+Five methods: give context (who you are), state the task clearly, add details and limits, ask for a format (list, table, 100 words), and refine by following up ("make it simpler").
+
+@item 6d | Three clear instructions for school
+@todo demonstrate three examples of writing clear instructions for a school-related task.
+Examples: "Quiz me with 10 multiple-choice questions on the water cycle for 7th grade, one at a time, and explain any I get wrong." "Explain photosynthesis like I'm 11, in under 100 words, with one everyday example." "Check my paragraph for grammar mistakes and list them, but don't rewrite it."
+
+@section 7 | Practical application | Pick one.
+
+@item 7 | AI project or lesson
+@todo do ONE with your counselor's approval: (a) plan and build an AI project based on your interests or a community need, including its goals, the data it needs and ethical concerns, then share how you made it; or (b) design and teach a short AI lesson to your patrol or a group of Scouts, with an AI-generated, age-appropriate explanation of AI, everyday and workplace examples, and an interactive demo of using AI for school, Scouting or advancement.
+Project ideas for (a): train an image classifier with Google's free Teachable Machine to sort recyclables, or build a simple chatbot that answers troop FAQs. For (b), the "AI or Not?" practice game above makes a good opener.
+
+@section 8 | Careers | Pick one.
+
+@item 8 | Careers in AI and automation
+@todo do ONE: (a) identify three AI or automation careers, research one (training, certification, costs, job outlook, pay, advancement) and discuss whether it interests you; or (b) interview an AI or automation professional about their work, challenges, vision for the future and training, and share what you learned.
+Careers: machine learning engineer, data scientist, robotics engineer, automation technician, AI ethics researcher, AI product manager.
