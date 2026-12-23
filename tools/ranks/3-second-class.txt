@@ -1,0 +1,228 @@
+@rank second-class | Second Class | More camping, building and putting out fires, stoves and cooking, map and compass, wildlife, water rescue, emergency first aid, money, service and personal safety.
+@tags 12 requirements ; Third of seven ranks
+@intro Second Class asks you to do more on your own: choose a campsite, build a fire, cook a hot meal, find your way and help in an emergency. You can work on it at the same time as Tenderfoot.
+
+@section 1 | Camping and outdoor ethics | Activities, Leave No Trace and choosing a patrol site.
+
+@item 1a | Five activities, including two campouts
+@todo since joining Scouts BSA, take part in five troop or patrol activities (not meetings). At least three must be outdoors, and at least two of those must be overnight campouts. On campouts, sleep in a tent you pitched or a shelter you helped build, like a lean-to, snow cave or tepee.
+Keep a simple log in your handbook: date, activity, where, and whether it was outdoors or overnight. Service projects, hikes and campouts count; regular meetings do not.
+@q You went on a day hike, a service project and one campout. How many more outdoor overnights do you need?
+@a At least one more overnight campout (you need two), plus enough activities to reach five total with at least three outdoors.
+
+@item 1b | Leave No Trace from memory
+@todo say the seven Leave No Trace principles from memory and explain how you follow them on outings.
+- Know before you go
+- Choose the right path
+- Trash your trash
+- Leave what you find
+- Be careful with fire
+- Respect wildlife
+- Be kind to other visitors
+Have one real example from your outings for each.
+@discuss Which principle is hardest for your patrol to follow, and why?
+
+@item 1c | Choose a patrol site
+@todo on a campout, pick a site for your patrol and recommend it to your patrol leader, senior patrol leader or troop guide. Explain what to think about when picking a site and where to put tents.
+- **Safety:** no dead branches overhead, not in a dry streambed or low area that floods, away from cliffs.
+- **Ground:** flat, high, and durable (already-used sites, gravel, dry grass).
+- **Water and bathroom:** within a reasonable walk, but tents at least 200 feet from lakes and streams.
+- **Weather:** shelter from wind; think about where the morning sun will hit.
+- **Others:** space from other groups for privacy and quiet.
+@q Why not camp in a dry gully?
+@a A rainstorm, even miles away, can fill it with fast water.
+
+@section 2 | Fire, stoves and cooking | When to use fire, building and putting out a fire, stoves, cooking a hot meal, and two knots.
+
+@item 2a | When to use a fire
+@todo explain when it is and is not appropriate to use a fire for cooking or other purposes.
+Use a fire only where it is allowed, in an existing fire ring, and when you really need it. Skip it during fire bans, dry and windy weather, places where wood is scarce, or when a stove will do. A stove is usually the Leave No Trace choice.
+
+@item 2b | Prepare tinder, kindling and fuel
+@todo use a pocketknife, and a saw or ax if needed, to prepare tinder, kindling and fuel wood.
+- **Tinder:** catches a spark or match: dry grass, wood shavings, fuzz sticks, birch bark from dead trees.
+- **Kindling:** sticks from pencil-lead to thumb-thick.
+- **Fuel:** wrist-thick dead and down wood. Gather only what you need, and only dead and down wood.
+@q Why do you need kindling between tinder and fuel?
+@a Tinder burns too fast to light big wood. Kindling catches from tinder and gets hot enough to light the fuel.
+
+@item 2c | Build, light and put out a fire
+@todo at an approved place and time, build a fire with your materials using a minimal-impact method. Unless fire rules forbid it, light it, keep it burning safely for at least two minutes, then put it out with as little impact as possible, and get rid of the ashes properly.
+- Have water and a shovel ready before you strike a match.
+- Build a tepee or log-cabin lay over a small pile of tinder; light it from the upwind side.
+- To put it out: **drown, stir, and feel**. Pour water, stir the ashes, pour again, and hold your hand just above the ashes. If it's warm, it's not out.
+- In a fire ring, leave it clean; in a temporary fire site, scatter cold ashes and restore the spot.
+
+@item 2d | Camp stoves
+@todo explain when to use a lightweight stove or a propane stove, set one up and light it (unless fire rules forbid it), and describe its safety rules.
+- **Lightweight backpacking stove:** small, for backpacking and boiling water for one or two people.
+- **Propane stove:** heavier two-burner stove, for cooking patrol meals at a car-camping site.
+Safety: use stoves only with adult supervision, on a stable surface, outdoors (never in a tent), let them cool before refueling, check fittings for leaks, and store fuel away from flames.
+@q Why should you never cook in a tent?
+@a Fire risk, and stoves give off carbon monoxide, which can poison you in a closed space.
+
+@item 2e | Plan and cook a hot breakfast or lunch
+@todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and show how to transport, store and prepare the food.
+- Balance your plate: fruits, vegetables, grains, protein and dairy.
+- Keep cold food cold (cooler with ice, at 40 degrees F or colder) and meat separate from other food.
+- Wash hands before cooking; cook meat and eggs all the way through.
+Good nutrition keeps your energy up for hiking and helps you stay warm.
+@discuss What would you cook? Walk through your shopping list and how you'd keep it safe until cooking time.
+
+@item 2f | Sheet bend
+@todo show the sheet bend and describe a time you would use it.
+The sheet bend joins two ropes, even of different sizes or materials. Example: tying a thin rope to a thicker one to make a longer clothesline.
+
+@item 2g | Bowline
+@todo show the bowline and describe a time you would use it.
+The bowline makes a loop that won't slip or tighten. Example: tying a rope around a tree or around a person in a rescue. Memory story: "The rabbit comes up the hole, around the tree, and back down the hole."
+
+@section 3 | Navigation | Compass and map, a 5-mile hike, hike safety, and finding direction without a compass.
+
+@item 3a | Compass and map basics
+@todo show how a compass works and how to orient a map, then use a map to point out and explain five map symbols.
+- A compass needle is magnetized and points to magnetic north.
+- To orient a map, line up its north with the compass's north so the map matches the land.
+- Common symbols: trail (dashed line), building, water (blue), contour lines (brown, showing elevation), campground, road types, and vegetation (green).
+@q On a topographic map, what do contour lines that are close together mean?
+@a The land is steep there.
+
+@item 3b | Five-mile hike with map and compass
+@todo using a map and compass together, finish a 5-mile hike (or a 10-mile bike ride) approved by your adult leader and your parent or guardian.
+Plan the route with your patrol, mark checkpoints, carry the Scout Basic Essentials, and use the map to check where you are along the way. Wheelchair or crutch users may do a "trip" instead of a hike.
+
+@item 3c | Hike hazards
+@todo describe hazards or injuries you might meet on the hike and how to help prevent them.
+Blisters, dehydration, sunburn, heat or cold, getting lost, traffic on roads, falls on steep or wet trail, and wildlife. Prevent them with good footwear, water, layers, a buddy, a plan and staying on the trail.
+
+@item 3d | Find direction without a compass
+@todo show how to find directions in the day and at night without a compass or electronic device.
+- **Shadow-stick method:** push a stick into the ground and mark the shadow tip. Wait 15 minutes and mark again. A line from the first mark to the second points roughly east.
+- **Watch method (north of the equator):** point the hour hand at the sun. Halfway between it and 12 is about south (use 1 o'clock during daylight saving time).
+- **North Star:** find the Big Dipper; the two stars at the end of its cup point to Polaris, the North Star.
+@q In the shadow-stick method, which way does the first mark point?
+@a West. The sun moves east to west, so the shadow moves west to east: first mark is west, second is east.
+
+@section 4 | Wildlife | Identifying animals where you live or camp.
+
+@item 4 | Ten kinds of wild animals
+@todo identify or show evidence of at least ten kinds of wild animals (birds, mammals, reptiles, fish, mollusks and so on) where you live or camp. Evidence can be tracks, signs or photos you took.
+Keep a list or photo log with the animal, where you saw it, and how you knew (saw it, track, scat, call, nest). A field guide or nature app helps, but you must be able to tell your leader what each one is.
+
+@section 5 | Swimming and water rescue | Swim safety, the beginner test and reaching and throwing rescues.
+
+@item 5a | Safe swim precautions
+@todo explain the precautions for a safe swim.
+Scouting's **Safe Swim Defense**: a qualified adult supervises; everyone has a health check; a safe swim area is marked; lifeguards and a lookout are posted; swimmers stay in their ability groups; the buddy system is used with regular buddy checks; and everyone follows discipline and the rules.
+
+@item 5b | BSA beginner test
+@todo jump feetfirst into water over your head, level off, swim 25 feet on the surface, stop, turn sharply, swim back, and return to where you started.
+Practice at a pool with a lifeguard before the test. Any stroke works; what matters is staying calm and in control.
+
+@item 5c | Reaching and throwing rescues
+@todo show water rescues by reaching with your arm or leg, reaching with an object, and throwing lines and objects.
+Remember: **Reach, throw, row, don't go.** Lie down on the dock to reach, or reach with a pole, paddle or towel. If they're too far, throw a ring buoy, throw bag or anything that floats.
+
+@item 5d | Why not swim out
+@todo explain why you should not try a swimming rescue when you can reach or throw, and why and how a rescuer avoids contact with the victim.
+A panicking person can grab and push a rescuer under, so two people end up in trouble. Trained lifeguards use a float and keep it between them and the victim.
+@q What is the order of rescue methods?
+@a Reach, throw, row, and go (swim) only if trained and nothing else will work.
+
+@section 6 | First aid and emergencies | More first aid, hurry cases, prevention, emergency response and vehicle accidents.
+
+@item 6a | First aid for more injuries
+@todo show first aid for: an object in the eye; a bite from a warm-blooded animal; puncture wounds (splinter, nail, fishhook); serious burns (second-degree); heat exhaustion; shock; heatstroke, dehydration, hypothermia and hyperventilation.
+| Problem | What to do |
+| Object in the eye | Don't rub. Flush with clean water. If it's stuck, cover both eyes and get help. |
+| Animal bite | Wash well with soap and water, cover, and get medical help. Report it; rabies is a concern. |
+| Splinter | Clean, pull out with tweezers, wash and cover. |
+| Nail or puncture | Let it bleed a little, wash, cover, and get medical care (tetanus shot). |
+| Fishhook | If deep or near the eye, leave it, pad it and get help. |
+| Second-degree burn (blisters) | Cool with running water, don't pop blisters, cover loosely, get medical help. |
+| Heat exhaustion | Shade, cool damp cloths, sips of water, rest. |
+| Heatstroke (hot, confused, may stop sweating) | Emergency: call 911 and cool them fast with water and fanning. |
+| Shock | Call 911, have them lie down, keep them warm, and don't give food or drink. |
+| Dehydration | Small sips of water or a sports drink; rest in the shade. |
+| Hypothermia | Get them out of wind and wet, change into dry clothes, warm with blankets and warm (not hot) drinks if alert. |
+| Hyperventilation | Calm them and coach slow, steady breaths. Get help if it doesn't pass. |
+@q What's the key difference between heat exhaustion and heatstroke?
+@a Heatstroke is life-threatening: the person is very hot and confused or unconscious. Call 911 and cool them fast.
+
+@item 6b | Hurry cases
+@todo show what to do for these emergencies: stopped breathing, stroke, severe bleeding and swallowed poison.
+- **Stopped breathing:** call 911, start CPR if trained, and use an AED if one is there.
+- **Stroke:** remember **FAST**: Face drooping, Arm weakness, Speech trouble, Time to call 911.
+- **Severe bleeding:** press firmly on the wound with a cloth and keep pressing; call 911. Trained rescuers may use a tourniquet.
+- **Swallowed poison:** call Poison Control (1-800-222-1222) or 911; don't make them throw up unless told to.
+
+@item 6c | Preventing injuries
+@todo explain what you can do on a campout or hike to prevent or lessen the injuries in 6a and 6b.
+Drink water, wear sun protection and layers, use the buddy system, handle tools safely, keep food and trash away from animals, and know where help is.
+
+@item 6d | Emergency plans
+@todo explain what to do in an accident that needs emergency help at home and in the backcountry. Explain what counts as an emergency and what to tell a responder.
+At home: call 911. In the backcountry: one person stays with the victim, two go for help if possible, and carry written notes.
+Tell responders: **where** you are, **what** happened, **how many** people are hurt, their condition, and what care you've given. Don't hang up until they say so.
+
+@item 6e | Vehicle accidents
+@todo explain how to respond if you come upon a vehicle accident.
+Stay safe first: stay off the road and away from traffic, fire or leaking fuel. Call 911 with the location. Don't move injured people unless there's immediate danger. Help others stay calm until responders arrive.
+
+@section 7 | Fitness and health | Staying active and the dangers of drugs and other harmful practices.
+
+@item 7a | Four weeks of activity
+@todo after finishing Tenderfoot 6c, be physically active at least 30 minutes a day, five days a week, for four weeks, and keep track.
+Anything that gets you moving counts: sports practice, biking, swimming, running, hiking. Track it on a calendar.
+
+@item 7b | Share and set a goal
+@todo share the challenges and successes from 7a, set a goal to keep being active, and make a plan.
+
+@item 7c | Dangers of drugs, alcohol and tobacco
+@todo take part in a program about the dangers of drugs, alcohol, tobacco and vaping, and other harmful practices. Talk it over with your family, explain the dangers of addiction, and tell your Scoutmaster which parts of the Oath and Law connect to what you learned.
+School health programs and troop sessions often count; check with your Scoutmaster. Connect it to "keep myself physically strong, mentally awake, and morally straight" and to the Law's "clean" and "brave".
+
+@section 8 | Citizenship and money | Flag ceremonies, respect for the flag, earning money, comparing prices and service.
+
+@item 8a | Flag ceremony
+@todo take part in a flag ceremony for your school, place of worship, chartered organization, community or Scouting activity.
+
+@item 8b | Respect for the flag
+@todo explain the respect due the U.S. flag.
+Never let it touch the ground; fly it from sunrise to sunset unless it is lit; salute it during the Pledge and anthem; retire worn flags with a dignified ceremony, usually by burning.
+
+@item 8c | Earn money for a goal
+@todo with your parent or guardian, decide on an amount to earn based on the cost of a specific item. Make a written plan, follow it (changes are allowed), and discuss what changed and whether you reached your goal.
+Example: earn $60 for a sleeping pad by doing yard work for two neighbors. Write down how much, by when, and how.
+
+@item 8d | Compare prices
+@todo compare the cost of your item at three or more places and decide where to buy it. After 8c, decide whether to spend the money as planned, save some or all of it, or use it for something else.
+
+@item 8e | Two hours of service
+@todo do at least two hours of service in projects your Scoutmaster approves, and explain how your service relates to the Scout Oath.
+Connect it to "help other people at all times" and your duty to country and community.
+
+@section 9 | Personal safety | Personal safety and bullying.
+
+@item 9a | The three R's
+@todo explain the three R's of personal safety and protection.
+Recognize, Resist, Report. Recognize when something or someone seems unsafe (online too), resist by saying no and getting away, and report it to a trusted adult.
+
+@item 9b | Bullying
+@todo describe bullying and what to do when someone bullies you or another person.
+Bullying is hurting someone on purpose, again and again, when there's an imbalance of power: hitting, name-calling, leaving people out, or online harassment. If it happens to you, tell a trusted adult. If you see it, don't join in, support the person, and get an adult. Speaking up is being brave.
+
+@section 10 | Scout spirit | Living the Oath and Law.
+
+@item 10 | Scout spirit
+@todo show Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four different points of the Scout Law (not the ones you used for Tenderfoot).
+
+@section 11 | Scoutmaster conference | A conversation with your Scoutmaster.
+
+@item 11 | Scoutmaster conference
+@todo after your Tenderfoot conference, take part in a Scoutmaster conference while working on Second Class.
+
+@section 12 | Board of review | A review with your troop committee.
+
+@item 12 | Board of review
+@todo successfully complete your Second Class board of review.

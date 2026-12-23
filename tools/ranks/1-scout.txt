@@ -1,0 +1,208 @@
+@rank scout | Scout | Your first rank: the Scout Oath and Law, how a troop runs itself, three useful knots, pocketknife safety and staying safe.
+@tags 7 requirements ; First of seven ranks
+@intro The Scout rank is about joining. You learn what Scouts promise, how your troop and patrol work, and a few skills you will use on your very first campout. Most Scouts finish it in their first few weeks.
+
+@section 1 | What Scouts stand for | The Oath, Law, motto, slogan, Scout spirit, the sign, salute and handshake, the First Class badge, the Outdoor Code, Leave No Trace and the Pledge of Allegiance.
+
+@item 1a | Scout Oath, Scout Law, motto and slogan
+@todo say the Scout Oath, Scout Law, Scout motto and Scout slogan from memory, and explain what each means in your own words.
+## The Scout Oath
+On my honor I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
+The Oath has three duties. **Duty to God and country** means living by your faith and being a good citizen. **Duty to others** means helping people without being asked. **Duty to self** means taking care of your body, your mind and your choices.
+## The Scout Law: 12 points
+A Scout is **trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.**
+| Point | What it looks like |
+| Trustworthy | You tell the truth and keep your promises. |
+| Loyal | You stand by your family, friends, troop and country. |
+| Helpful | You do things for others without expecting a reward. |
+| Friendly | You are a friend to everyone, even people who are different from you. |
+| Courteous | You are polite: please, thank you, and holding the door. |
+| Kind | You treat people and animals gently. |
+| Obedient | You follow the rules of your family, school and troop, and speak up the right way if a rule seems unfair. |
+| Cheerful | You look for the bright side, even in the rain. |
+| Thrifty | You work, save money and avoid waste. |
+| Brave | You do what is right even when you are scared or others laugh. |
+| Clean | You keep your body, your words and your campsite clean. |
+| Reverent | You respect God and the beliefs of others. |
+## Motto and slogan
+The motto is **Be Prepared**: be ready in mind and body for whatever comes. The slogan is **Do a Good Turn Daily**: help someone every day without being asked.
+Memory trick: practice the Law in groups of three (trustworthy, loyal, helpful / friendly, courteous, kind / obedient, cheerful, thrifty / brave, clean, reverent).
+@discuss Which point of the Scout Law is hardest for you, and why? What is a Good Turn you could do this week?
+@q What are the three duties in the Scout Oath?
+@a Duty to God and country, duty to other people, and duty to yourself (staying physically strong, mentally awake and morally straight).
+
+@item 1b | Scout spirit
+@todo explain what Scout spirit is, and describe ways you have shown it by living the Oath, Law, motto and slogan.
+Scout spirit means living the Oath and Law every day, not only at troop meetings. Leaders look for it in how you treat people and what you do when no one is watching.
+- Telling the truth when you broke something (trustworthy)
+- Including the new Scout who is sitting alone (friendly, kind)
+- Packing your rain gear because the forecast might be wrong (Be Prepared)
+- Shoveling a neighbor's walk without being asked (Good Turn)
+@discuss Think of two times you showed Scout spirit at home or school, not just at Scouts. Be ready to tell them as short stories.
+@q Does Scout spirit only count at Scout events?
+@a No. Scout spirit is about how you live everywhere: at home, at school, online and in your community.
+
+@item 1c | Scout sign, salute and handshake
+@todo show the Scout sign, salute and handshake, and explain when to use each.
+- **Scout sign:** raise your right hand to shoulder height, palm forward, three middle fingers up, thumb holding down the little finger. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
+- **Scout salute:** same hand shape, but touch your fingertips to your eyebrow or the brim of your hat. Use it to salute the U.S. flag when you are in uniform.
+- **Scout handshake:** shake with your **left** hand, the hand closest to your heart, as a sign of friendship. Use it to greet other Scouts and leaders.
+@q When do you use the Scout salute?
+@a To salute the U.S. flag, for example during a flag ceremony or the Pledge of Allegiance, when you are in uniform.
+
+@item 1d | The First Class badge
+@todo describe the First Class Scout badge, explain what each part stands for, and tell why it matters.
+- **Fleur-de-lis (three-pointed shape):** the north point on a compass. It shows a Scout can find the right way. The three points stand for the three parts of the Oath.
+- **Two stars:** truth and knowledge.
+- **Eagle and shield:** freedom and being ready to defend it.
+- **Scroll with "Be Prepared":** the ends turn up like a smile, because a Scout smiles while doing their duty.
+- **Knot under the scroll:** a reminder to Do a Good Turn Daily.
+It matters because First Class is the goal of your first year or so in Scouting. When you earn it, you have the outdoor skills to take care of yourself and others.
+@q Why is the scroll turned up at the ends?
+@a To look like a smile: a Scout does their duty cheerfully.
+
+@item 1e | Outdoor Code and Leave No Trace
+@todo say the Outdoor Code from memory, list the seven Leave No Trace principles, and explain how the two are different.
+## The Outdoor Code
+As an American, I will do my best to: be clean in my outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded.
+## Leave No Trace Seven Principles
+- Know before you go (plan ahead and prepare)
+- Choose the right path (travel and camp on durable surfaces)
+- Trash your trash (dispose of waste properly)
+- Leave what you find
+- Be careful with fire (minimize campfire impacts)
+- Respect wildlife
+- Be kind to other visitors
+## How they differ
+The Outdoor Code is a **promise about attitude**: how you will think and act outdoors. Leave No Trace is a **set of practical skills**: specific things you do so the land looks like nobody was there. The Code is the why; Leave No Trace is the how.
+@q Which is a personal promise and which is a set of practical methods?
+@a The Outdoor Code is the promise. Leave No Trace gives the practical methods for keeping that promise.
+
+@item 1f | Pledge of Allegiance
+@todo say the Pledge of Allegiance from memory and explain what it means in your own words.
+I pledge allegiance to the Flag of the United States of America, and to the Republic for which it stands, one Nation under God, indivisible, with liberty and justice for all.
+- **Pledge allegiance:** promise to be loyal.
+- **Republic:** a country where people elect representatives to make laws.
+- **Indivisible:** cannot be split apart.
+- **Liberty and justice for all:** freedom and fairness for every person.
+Face the flag, stand at attention, and put your right hand over your heart. In uniform, give the Scout salute instead.
+@q What does "indivisible" mean in the Pledge?
+@a The nation cannot be divided; the states stay united as one country.
+
+@section 2 | How a troop works | Scout-led leadership, the four steps of advancement, the ranks and merit badges.
+
+@item 2a | How Scouts lead the troop
+@todo after going to at least one troop meeting, describe how the Scouts lead the troop.
+Your troop is run by youth, not adults. Adults coach and keep everyone safe; Scouts plan and lead.
+- **Senior patrol leader (SPL):** elected by the Scouts, runs meetings and leads the patrol leaders' council.
+- **Patrol leaders:** lead each patrol and represent it at the patrol leaders' council.
+- **Patrol leaders' council (PLC):** plans the troop's meetings and outings.
+- **Scoutmaster:** the adult who trains and guides youth leaders.
+@q Who plans the troop's meetings and outings?
+@a The patrol leaders' council, led by the senior patrol leader, with coaching from the Scoutmaster.
+
+@item 2b | The four steps of advancement
+@todo describe the four steps of advancement.
+- **You learn** a skill from a leader, a book or another Scout.
+- **You are tested** by showing a qualified leader you can do it.
+- **You are reviewed** at a board of review for each rank after Scout.
+- **You are recognized**, usually at a court of honor.
+Testing is not a written exam. You show what you can do or explain what you know.
+@q What happens at a board of review?
+@a A few adults from the troop committee talk with you about your experiences in the troop and how the rank went. It is a conversation, not a retest of skills.
+
+@item 2c | The ranks and how you earn them
+@todo describe the Scouts BSA ranks and how each is earned.
+There are seven ranks: **Scout, Tenderfoot, Second Class, First Class, Star, Life and Eagle.**
+- **Scout to First Class:** outdoor and life skills. You can work on all four at once, but you earn them in order.
+- **Star, Life and Eagle:** time being active, merit badges, service hours and leadership.
+You must earn Eagle before your 18th birthday.
+@q Can you work on Tenderfoot and Second Class requirements before you earn Scout rank?
+@a Yes. You can work on Scout through First Class at the same time, but the ranks are awarded in order.
+
+@item 2d | Merit badges
+@todo describe what merit badges are and how you earn them.
+Merit badges let you explore more than 130 subjects, from Camping to Programming.
+- Talk with your Scoutmaster and get the name of a registered merit badge counselor.
+- Contact the counselor (always with a buddy, as Scouting's safety rules require).
+- Do the requirements, then meet with the counselor to show your work.
+- Your counselor signs off, and you are recognized at a court of honor.
+Some badges are **Eagle-required**. You need 14 of them, plus 7 more of any kind, for Eagle.
+@q Do you need permission before starting a merit badge?
+@a Yes. Talk with your Scoutmaster first, who will help you find a registered counselor.
+
+@section 3 | Your patrol | The patrol method and patrol spirit.
+
+@item 3a | The patrol method
+@todo explain the patrol method and describe the kinds of patrols in your troop.
+A patrol is a small group of about 6 to 8 Scouts who camp, cook and work together. The patrol method means Scouts learn leadership by running their own small team.
+- **New Scout patrol:** for first-year Scouts, often helped by an older troop guide.
+- **Regular patrols:** Scouts who have finished their first year.
+- **Older Scout or venture patrols:** for older Scouts doing more challenging activities.
+@discuss What kind of patrol are you in? Who is your patrol leader?
+
+@item 3b | Patrol name, emblem, flag and yell
+@todo know your patrol's name, emblem, flag and yell, and explain how they build patrol spirit.
+A name, flag and yell give your patrol an identity. They help you feel like a team, and they make patrol competitions more fun.
+@discuss Be ready to show your patrol flag and do your patrol yell. How did your patrol choose its name?
+
+@section 4 | Knots and rope care | Three basic knots and how to keep rope from unraveling.
+
+@item 4a | Square knot, two half-hitches and taut-line hitch
+@todo tie a square knot, two half-hitches and a taut-line hitch, and explain how each is used.
+| Knot | What it does | Example |
+| Square knot | Joins two ropes of the same size | Tying a bandage or a bundle of firewood |
+| Two half-hitches | Ties a rope to a post or ring | Tying a dining fly line to a tree |
+| Taut-line hitch | A loop you can slide to tighten or loosen | Tent guylines |
+Square knot memory trick: right over left and under, then left over right and under. If it looks lumpy and twisted, you tied a granny knot.
+@q Why use a taut-line hitch on tent lines?
+@a Because it slides to adjust tension but holds under load. You can tighten a line that sags overnight without retying it.
+
+@item 4b | Whipping and fusing rope
+@todo show how to whip the end of a rope and fuse the end of a synthetic rope.
+- **Whipping:** wrap strong thread or string tightly around the rope end to stop it from unraveling. It works on any rope.
+- **Fusing:** carefully melt the end of a **synthetic** rope (nylon, polypropylene) with a flame so the fibers stick together. Natural rope (cotton, manila) burns instead of melting, so whip it.
+Fuse only with an adult nearby, away from your face. Melted plastic is very hot and sticky.
+@q Can you fuse a manila rope?
+@a No. Manila is a natural fiber, so it burns. Whip it instead.
+
+@section 5 | Pocketknife safety | Using a pocketknife safely and responsibly.
+
+@item 5 | Pocketknife safety
+@todo explain what you need to know about using a pocketknife safely and responsibly.
+- Keep the blade closed when you are not using it.
+- Cut **away** from your body and keep your fingers behind the edge.
+- Check your **blood circle**: hold the closed knife at arm's length and turn in a circle. Nobody should be inside it.
+- Hand a knife to someone closed, or handle-first.
+- A sharp knife is safer than a dull one, because you don't have to force it.
+- Never throw a knife or carry one where knives are banned, like school.
+Many troops use a **Totin' Chip** card to show you have learned knife, saw and ax safety. Breaking the rules can mean losing the privilege.
+@q What is a blood circle?
+@a The area you could reach with your arm and an open blade. Check it before cutting, and make sure no one is inside it.
+
+@section 6 | Personal safety | Child abuse prevention and personal safety awareness.
+
+@item 6 | Personal safety with a parent or guardian
+@todo with a parent or guardian, do the exercises in the child abuse prevention pamphlet in the front of the Scouts BSA Handbook, and watch the Personal Safety Awareness videos (with your parent or guardian's permission).
+This is a talk between you and your family. It covers how to spot unsafe situations, online and in person, and who you can tell.
+Remember the three R's:
+- **Recognize** situations that could be unsafe.
+- **Resist** by saying no and getting away.
+- **Report** to a parent or another adult you trust.
+If anyone, including an adult, ever makes you feel uncomfortable or asks you to keep a secret from your parents, tell a trusted adult. It is never your fault.
+@q What are the three R's of personal safety?
+@a Recognize, Resist, Report.
+
+@section 7 | Scoutmaster conference | A conversation with your Scoutmaster.
+
+@item 7 | Scoutmaster conference
+@todo after you join and while working on Scout rank, take part in a Scoutmaster conference.
+It is a friendly talk, not a test. Your Scoutmaster wants to know how you are settling in, what you enjoy and what your goals are.
+- Wear your uniform as well as you can.
+- Bring your handbook.
+- Think about one goal for your next rank.
+@discuss What do you hope to do in Scouting this year?
+
+@after
+## What comes next
+Tenderfoot builds right on top of Scout rank: your first campout, cooking, first aid and a fitness challenge. You may already be working on it.

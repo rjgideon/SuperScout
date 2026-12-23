@@ -1,0 +1,72 @@
+@rank star | Star | Four months active as a First Class Scout, six merit badges, six hours of service, a leadership position, personal safety, a conference and a board of review.
+@tags 8 requirements ; Fifth of seven ranks
+@intro Star is the first rank built on time, merit badges, service and leadership instead of outdoor skills. Everything for Star must be done after you earn First Class, except merit badges, which can be earned any time after you join.
+
+@section 1 | Being active | Time in your troop as a First Class Scout.
+
+@item 1 | Four months active
+@todo be active in your troop for at least four months as a First Class Scout.
+"Active" usually means you're registered, in good standing, and taking part as your troop expects. If you have school sports or a job, talk with your Scoutmaster; active doesn't mean perfect attendance. Count from the date of your First Class board of review.
+@q You passed your First Class board of review on March 10. When is the earliest you could finish the four months?
+@a July 10.
+
+@section 2 | Scout spirit | Living the Oath and Law.
+
+@item 2 | Scout spirit
+@todo as a First Class Scout, show Scout spirit by living the Oath and Law, and tell how you have done your duty to God and lived the Oath and Law in your everyday life.
+@discuss Have two or three real stories ready: one about duty to God, and others about the Oath and Law at home, school or online.
+
+@section 3 | Merit badges | Six badges, four of them Eagle-required.
+
+@item 3 | Six merit badges
+@todo earn six merit badges, including at least four from the list of Eagle-required badges, and write down their names and dates.
+## Eagle-required badges (pick at least four for Star)
+- First Aid
+- Citizenship in the Community
+- Citizenship in the Nation
+- Citizenship in Society
+- Citizenship in the World
+- Communication
+- Cooking
+- Personal Fitness
+- Emergency Preparedness **or** Lifesaving
+- Environmental Science **or** Sustainability
+- Personal Management
+- Swimming **or** Hiking **or** Cycling
+- Camping
+- Family Life
+Study guides for these badges are coming to [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
+@q You've earned Swimming and Hiking. How many Eagle-required badges is that for Star?
+@a Only one counts as Eagle-required, because they're in the same "or" group. The other still counts as one of your six badges.
+
+@section 4 | Service | Six hours as a First Class Scout.
+
+@item 4 | Six hours of service
+@todo while a First Class Scout, do six hours of service in projects your Scoutmaster approves.
+Troop service projects, helping with another Scout's Eagle project, and community events usually count when your Scoutmaster approves them. Keep a log of dates, hours and what you did.
+
+@section 5 | Leadership | Four months in a position of responsibility.
+
+@item 5 | Four months of leadership
+@todo while a First Class Scout, serve actively in your troop for four months in one or more of the approved positions of responsibility, or do a leadership project your Scoutmaster approves for the troop.
+## Approved troop positions
+Patrol leader, assistant senior patrol leader, senior patrol leader, troop guide, Order of the Arrow troop representative, den chief, scribe, librarian, historian, quartermaster, bugler, junior assistant Scoutmaster, chaplain aide, instructor, webmaster, outdoor ethics guide.
+Venturing crew and Sea Scout ship members and Lone Scouts have their own lists in the official requirements. **Assistant patrol leader does not count.**
+Before you start, ask your Scoutmaster what the job involves and what "doing it well" looks like.
+@discuss Which position interests you? What would you do to make the troop better in that role?
+
+@section 6 | Personal safety | Child abuse prevention and personal safety awareness.
+
+@item 6 | Personal safety with a parent or guardian
+@todo with a parent or guardian, do the exercises in the child abuse prevention pamphlet in the front of the Scouts BSA Handbook, and watch the Personal Safety Awareness videos (with permission). If your family doesn't have internet access, your Scoutmaster may waive the video part.
+You did this for Scout rank, but you're older now, so the conversation covers more, especially online safety.
+
+@section 7 | Scoutmaster conference | A conversation with your Scoutmaster.
+
+@item 7 | Scoutmaster conference
+@todo while a First Class Scout, take part in a Scoutmaster conference.
+
+@section 8 | Board of review | A review with your troop committee.
+
+@item 8 | Board of review
+@todo successfully complete your Star board of review.

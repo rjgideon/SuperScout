@@ -1,0 +1,252 @@
+@rank tenderfoot | Tenderfoot | Your first campout, patrol cooking, knife and ax skills, basic first aid, a 30-day fitness challenge, the U.S. flag and your first service hour.
+@tags 11 requirements ; Second of seven ranks
+@intro Tenderfoot is where you start doing Scouting outdoors. Most of it happens on your first campout or two, so bring this guide along in your head and your handbook in your pack.
+
+@section 1 | Camping | Getting ready for an overnight, sleeping in a tent you pitched, and living the Outdoor Code.
+
+@item 1a | Pack for an overnight campout
+@todo show up ready for an overnight campout, show your personal and camping gear, and show how you pack and carry it.
+## The Scout Basic Essentials
+Carry these on every outing:
+- Pocketknife
+- First-aid kit
+- Extra clothing for the weather (rain jacket, warm layer)
+- Rain gear
+- Water bottle, filled
+- Flashlight or headlamp
+- Trail food
+- Matches and fire starters
+- Sun protection (sunscreen, hat, sunglasses)
+- Map and compass
+## Overnight gear
+Add a sleeping bag rated for the weather, a sleeping pad, mess kit and utensils, toiletries, and clothes in layers. Use the troop's tent or your own.
+## Packing tips
+- Heavy items go in the middle of the pack, close to your back.
+- Things you need during the day (rain jacket, water, snacks, first-aid kit) go on top or in outside pockets.
+- Pack clothes in plastic bags so they stay dry.
+- Cotton stays wet and makes you cold. Pick wool or synthetic layers when it is cool or rainy.
+@q Why should heavy items be packed close to your back?
+@a It keeps the weight centered over your hips, so you stay balanced and the pack feels lighter.
+
+@item 1b | Spend a night in a tent you helped pitch
+@todo spend at least one night on a patrol or troop campout, sleeping in a tent you helped pitch.
+- Pick flat, high ground with no rocks, roots or low spots where water can pool.
+- Look up for dead branches ("widowmakers") that could fall.
+- Use a ground cloth folded so it does not stick out past the tent floor, or rain will run under you.
+- Stake the corners, then tighten guylines (your taut-line hitch).
+@q Why tuck the ground cloth under the tent edges?
+@a If it sticks out, rain lands on it and flows under the tent, soaking your floor.
+
+@item 1c | Living the Outdoor Code and Leave No Trace
+@todo tell how you used the Outdoor Code and Leave No Trace on your outings.
+Give real examples from your trips, such as:
+- Packing out every wrapper and twist tie (trash your trash)
+- Using an existing fire ring instead of making a new one (be careful with fire)
+- Staying on the trail instead of cutting switchbacks (choose the right path)
+- Keeping quiet at night so other campers can sleep (be kind to other visitors)
+@discuss What is one thing your patrol could do better next campout to leave even less trace?
+
+@section 2 | Cooking | Helping with a patrol meal, cleaning up safely, and why patrols eat together.
+
+@item 2a | Help prepare a patrol meal
+@todo on a campout, help prepare one of your patrol's meals, and explain why everyone in the patrol should share in cooking and cleanup.
+Every Scout takes turns cooking and cleaning so the work is fair, everyone learns, and no one gets stuck with dishes all weekend. Many patrols use a **duty roster** that rotates jobs: cook, assistant cook, water and fire, cleanup.
+@q What is a duty roster?
+@a A chart that rotates jobs among patrol members so everyone takes turns cooking, cleaning and doing camp chores.
+
+@item 2b | Clean up safely
+@todo on a campout, safely clean the pots, utensils and dishes used to prepare, serve and eat a meal.
+A common camp setup uses three pots or tubs:
+- **Wash:** hot water with a little biodegradable soap.
+- **Rinse:** hot, clean water.
+- **Sanitize:** water with a sanitizer your leaders approve, or a final rinse in very hot water.
+Scrape food scraps into the trash first. Strain dishwater and pack out the bits, then scatter the water at least 200 feet from streams and lakes. Let dishes air-dry on a clean surface.
+@q Why strain food bits out of the dishwater?
+@a Food scraps attract animals and leave a mess. Packing them out follows Leave No Trace.
+
+@item 2c | Why patrols eat together
+@todo explain why it matters that your patrol eats together.
+Eating together builds teamwork and friendship. It is when the patrol talks over the day, makes plans and makes sure everyone got enough food. It also makes cooking and cleanup more efficient.
+@discuss What was the best and worst meal your patrol cooked? What did you learn from it?
+
+@section 3 | Tools and knots | Using your knots and caring for a knife, saw and ax.
+
+@item 3a | Use a square knot
+@todo show a practical use of the square knot.
+Good uses: tying a triangle bandage sling, closing a stuff sack, tying two equal-size ropes together for a light job. It is not safe for heavy loads or climbing, because it can slip.
+
+@item 3b | Use two half-hitches
+@todo show a practical use of two half-hitches.
+Good uses: tying a line to a tree, post or tent pole; hanging a clothesline; tying up a canoe to a ring.
+
+@item 3c | Use a taut-line hitch
+@todo show a practical use of the taut-line hitch.
+Good uses: tent and dining-fly guylines, a clothesline you need to tighten. Tie it around a stake and slide the knot to adjust.
+@q Which knot would you use for a tent guyline you need to tighten in the morning?
+@a The taut-line hitch, because it slides to adjust and holds under tension.
+
+@item 3d | Knife, saw and ax care and use
+@todo show how to care for, sharpen and use a knife, saw and ax, and describe when to use each.
+| Tool | Best for | Safety notes |
+| Pocketknife | Small cutting, shaving tinder, food | Cut away from you, close when done |
+| Bow or folding saw | Cutting dead branches to length | Steady the wood; keep your free hand away from the blade |
+| Ax | Splitting larger wood | Clear the area; check overhead; use a chopping block; sheath it when done |
+## Sharpening a knife
+Hold the blade at a low, steady angle on a sharpening stone (about the thickness of two coins under the back edge). Push the edge into the stone as if slicing a thin layer off, then flip and repeat on the other side. Keep tools dry and lightly oiled.
+Only cut dead and down wood. Never cut living trees.
+@q When would you use a saw instead of an ax?
+@a To cut branches or logs to length. A saw is more controlled and safer for most camp jobs; an ax is for splitting.
+
+@section 4 | First aid | Treating common outdoor injuries, poisonous plants, prevention, and your own first-aid kit.
+
+@item 4a | First aid for common injuries
+@todo show first aid for: cuts and scrapes; blisters on the hand and foot; minor burns or scalds (first-degree); insect stings and tick bites; venomous snakebite; nosebleed; frostbite and sunburn; and choking.
+Before helping anyone, check that the scene is safe, and put on gloves if blood is involved. Tell an adult.
+| Problem | What to do |
+| Cuts and scrapes | Press with a clean cloth to stop bleeding, wash with clean water, cover with a bandage. |
+| Blisters | Treat a hot spot early with tape or moleskin. Cover a blister with a donut-shaped pad; don't pop it unless a leader says so. |
+| Minor burns | Cool with cool, running water for several minutes. No ice, butter or ointment. Cover loosely. |
+| Insect stings | Scrape the stinger out with a card edge, wash, apply cold. Watch for swelling of the face or trouble breathing; that is an emergency (call 911). |
+| Tick bites | Grab the tick close to the skin with fine tweezers and pull straight out, slowly. Wash the area. Tell an adult and watch for a rash or fever. |
+| Venomous snakebite | Keep the person calm and still, remove rings and watches, keep the bite near heart level, and get medical help fast. Do not cut, suck, ice or put on a tourniquet. |
+| Nosebleed | Sit up, lean forward, and pinch the soft part of the nose for about 10 minutes. |
+| Frostbite | Get indoors or into shelter. Warm the area gently against skin or in warm (not hot) water. Don't rub it, and don't rewarm if it could freeze again. |
+| Sunburn | Get into the shade, cool the skin, drink water. Prevent it with sunscreen and a hat. |
+| Choking | If the person can't cough, speak or breathe, call for help and give abdominal thrusts (the Heimlich maneuver), or back blows and abdominal thrusts as you were trained, until the object comes out. |
+@discuss Practice each one with a partner. Which ones are emergencies that need 911?
+@q Someone has a nosebleed. Should they tilt their head back?
+@a No. Lean forward and pinch the soft part of the nose. Tilting back sends blood down the throat.
+
+@item 4b | Poisonous and hazardous plants
+@todo describe common poisonous or hazardous plants, find any that grow where you live or camp, and explain how to treat exposure.
+- **Poison ivy:** "leaves of three, let it be." Can be a vine or a bush.
+- **Poison oak:** three leaves shaped like oak leaves; common in the West and Southeast.
+- **Poison sumac:** 7 to 13 leaflets on a stem, grows in wet, swampy areas.
+- Others to know: stinging nettle, and any plant your area warns about.
+## Treatment
+Wash the skin with soap and cool water as soon as possible. Wash clothes and gear too, because the oil (urushiol) stays on them. Calamine or anti-itch cream helps. Get medical help if the rash is on the face or covers a large area. Never burn these plants; the smoke is dangerous to breathe.
+@q Why wash your clothes after touching poison ivy?
+@a The plant's oil stays on clothes and gear and can give you a rash again later.
+
+@item 4c | Preventing these injuries
+@todo explain what you can do on outings to prevent or reduce these injuries and exposures.
+- Wear good, broken-in boots and wool or synthetic socks (blisters).
+- Use sunscreen, a hat and sunglasses (sunburn).
+- Use insect repellent, wear long pants, and do tick checks every evening (stings and ticks).
+- Watch where you step and put your hands; don't reach into rock piles (snakes).
+- Dress in layers and stay dry in the cold (frostbite).
+- Learn to recognize poisonous plants and stay on the trail.
+- Use knives and axes safely (cuts).
+
+@item 4d | Personal first-aid kit
+@todo put together a personal first-aid kit for campouts and hikes, and explain how to use each item.
+A good small kit fits in a zip-top bag:
+- Adhesive bandages in several sizes
+- Sterile gauze pads and adhesive tape
+- Moleskin or blister pads
+- Soap or hand sanitizer
+- Antiseptic wipes
+- Disposable gloves
+- Tweezers
+- A mouth-barrier for rescue breathing
+- Scissors (or use your pocketknife)
+- Pencil and paper, to write down what happened
+Any medicine you take goes to an adult leader as your troop requires.
+@discuss Bring your kit and explain each item.
+
+@section 5 | Hiking safety | The buddy system, what to do if lost, safe hiking rules and staying on durable surfaces.
+
+@item 5a | The buddy system
+@todo explain why the buddy system matters for safety outdoors and at home, and use it on a troop or patrol outing.
+Two Scouts who know where each other are at all times. Each buddy can help or go for help if the other gets hurt or lost. Leaders use buddy checks, where everyone grabs their buddy and raises hands, to count everyone fast. At home, it means going places with a friend and telling family where you'll be.
+
+@item 5b | If you get lost
+@todo describe what to do if you get lost on a hike or campout.
+Remember **STOP**:
+- **Stay calm.** Sit down, drink water, eat a snack.
+- **Think.** How did you get here? What landmarks do you remember?
+- **Observe.** Look around and listen. Check your map and compass.
+- **Plan.** If you aren't sure where to go, stay put. It is easier for searchers to find someone who stays in one place.
+Use your whistle: **three blasts** is the signal for help. Make yourself easy to see, stay warm and dry, and stay put.
+@q What is the universal distress signal with a whistle?
+@a Three blasts, repeated.
+
+@item 5c | Safe hiking rules
+@todo explain the rules for safe, responsible hiking on roads and cross-country, by day and at night.
+- On roads, walk on the **left side, facing traffic**, in single file.
+- At night, wear light-colored or reflective clothing and carry a flashlight. Avoid road hikes at night if you can.
+- Cross-country: stay with your group, keep the slowest hiker in front so no one falls behind, and have a leader at the back.
+- Tell someone your route and when you'll be back.
+- Carry the Scout Basic Essentials.
+@q Which side of the road do you walk on, and why?
+@a The left side, facing traffic, so you can see cars coming and step out of the way.
+
+@item 5d | Durable surfaces
+@todo explain why you should hike on trails and other durable surfaces, and give examples you saw on an outing.
+Walking off-trail crushes plants and causes erosion; shortcutting switchbacks makes gullies. Durable surfaces handle foot traffic: established trails, rock, gravel, dry grass, sand and snow.
+@discuss Name two durable surfaces you walked on during your last outing.
+
+@section 6 | Fitness | Testing yourself, making a 30-day plan and showing improvement.
+
+@item 6a | Record your fitness baseline
+@todo record your best in four tests: pushups in 60 seconds, situps or curl-ups in 60 seconds, back-saver sit-and-reach distance, and a 1-mile walk or run time.
+Ask a leader to show good form before you test. Write your scores in your handbook.
+| Test | What you record |
+| Pushups | Number in 60 seconds |
+| Situps or curl-ups | Number in 60 seconds |
+| Back-saver sit-and-reach | Distance reached |
+| 1-mile walk or run | Time |
+
+@item 6b | Make a 30-day plan
+@todo make a plan to improve in each of the four activities and track your activity for at least 30 days.
+A simple plan: practice three to five days a week, a few more reps each week, stretch daily and walk or run a little farther over time. Track it on a calendar or in a notes app. Ask a parent if you have any health concerns.
+
+@item 6c | Show improvement
+@todo after 30 days, retest and show any improvement in each activity.
+Any improvement counts. The point is learning that steady practice works.
+@discuss What was hardest about sticking to your plan? What helped?
+
+@section 7 | Citizenship | The U.S. flag and your first service hour.
+
+@item 7a | Display, raise, lower and fold the flag
+@todo show how to display, raise, lower and fold the U.S. flag.
+- **Raise** the flag briskly; **lower** it slowly and with ceremony. Don't let it touch the ground.
+- On a wall, the blue field (the union) goes to the top left, as seen by viewers.
+- At half-staff, raise it to the top first, then lower it halfway.
+- **Fold** it in half lengthwise twice, then in triangles starting from the striped end, until only blue with stars shows.
+@q When raising a flag to half-staff, what do you do first?
+@a Raise it all the way to the top for a moment, then lower it to half-staff.
+
+@item 7b | One hour of service
+@todo do at least one hour of service in one or more projects your Scoutmaster approves, and explain how your service relates to the Scout slogan and motto.
+Ideas: a park cleanup, a food drive, helping at a charter organization event. Connect it: service is a big Good Turn (slogan), and helping people in need is being prepared to help (motto).
+
+@section 8 | Teaching | Scouting's Teaching EDGE method.
+
+@item 8 | Teach a square knot with EDGE
+@todo describe the steps of Scouting's Teaching EDGE method, then use it to teach someone to tie a square knot.
+- **E**xplain how to do it.
+- **D**emonstrate while they watch.
+- **G**uide them while they try it, giving tips.
+- **E**nable them to do it on their own.
+@q What does the G in EDGE stand for?
+@a Guide: the learner tries it while you coach them.
+
+@section 9 | Scout spirit | Living the Oath and Law.
+
+@item 9 | Scout spirit
+@todo show Scout spirit by living the Oath and Law, and tell how you have done your duty to God and lived four points of the Scout Law in your everyday life.
+Pick four points of the Law and have a real example for each. You will use different points for Second Class and First Class, so keep track of which ones you used.
+@discuss Which four points will you talk about? Write your examples down before your conference.
+
+@section 10 | Scoutmaster conference | A conversation with your Scoutmaster.
+
+@item 10 | Scoutmaster conference
+@todo after finishing Scout rank's conference, take part in a Scoutmaster conference while working on Tenderfoot.
+Talk about your first campouts, what you liked, and your goal for Second Class.
+
+@section 11 | Board of review | A review with your troop committee.
+
+@item 11 | Board of review
+@todo successfully complete your Tenderfoot board of review.
+Three or more adults from the troop committee will ask how things are going in your patrol, what you learned and what you would like to do next. Wear your uniform and be yourself.

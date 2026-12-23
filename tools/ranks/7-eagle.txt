@@ -1,0 +1,109 @@
+@rank eagle | Eagle Scout | Six months active as a Life Scout, references, 21 merit badges including 14 Eagle-required, six months of leadership, the Eagle Scout service project, your life purpose statement, a conference and the Eagle board of review.
+@tags 7 requirements ; Highest rank
+@intro Eagle is the highest rank in Scouts BSA. Everything except merit badges must be done as a Life Scout, and all requirements except the board of review must be finished before your 18th birthday. Start planning early, and keep copies of everything.
+
+@section 1 | Being active | Time in your troop as a Life Scout.
+
+@item 1 | Six months active
+@todo be active in your troop for at least six months as a Life Scout.
+
+@section 2 | Scout spirit and references | Living the Oath and Law, and people who will recommend you.
+
+@item 2 | Scout spirit and references
+@todo as a Life Scout, show Scout spirit by living the Oath and Law. Tell how you have done your duty to God, how you have lived the Oath and Law in your everyday life, and how they will guide your life ahead. List on your Eagle Scout Rank Application the names of people who know you and would recommend you.
+## References you'll list
+- Your parents or guardians
+- A religious reference (if you aren't part of a religious group, your parent or guardian can give this)
+- An educational reference (a teacher, coach or counselor)
+- Your employer, if you have a job
+- Two other references
+Ask each person first, and give them a heads-up that someone may contact them.
+@discuss How will the Oath and Law guide your life after Scouts: in college, at work, with family?
+
+@section 3 | Merit badges | 21 total, including 14 Eagle-required. Track each one below.
+@item 3 | Twenty-one merit badges
+@todo earn a total of 21 merit badges (ten more than Life), including the 14 Eagle-required badges listed below as 3a to 3n. For the "or" groups, only one badge counts toward the 14; extras count as electives.
+The other seven badges can be any you choose. Study guides for Eagle-required badges are coming to [the merit badge list](index.html#badges).
+@q You earned both Environmental Science and Sustainability. How do they count?
+@a One counts as Eagle-required (3j); the other counts as one of your seven electives.
+
+@item 3a | First Aid
+@todo earn the First Aid merit badge.
+
+@item 3b | Citizenship in the Community
+@todo earn the Citizenship in the Community merit badge.
+
+@item 3c | Citizenship in the Nation
+@todo earn the Citizenship in the Nation merit badge.
+
+@item 3d | Citizenship in Society
+@todo earn the Citizenship in Society merit badge.
+
+@item 3e | Citizenship in the World
+@todo earn the Citizenship in the World merit badge.
+
+@item 3f | Communication
+@todo earn the Communication merit badge.
+
+@item 3g | Cooking
+@todo earn the Cooking merit badge.
+
+@item 3h | Personal Fitness
+@todo earn the Personal Fitness merit badge.
+It has a long tracking requirement, so start early.
+
+@item 3i | Emergency Preparedness or Lifesaving
+@todo earn the Emergency Preparedness or the Lifesaving merit badge.
+
+@item 3j | Environmental Science or Sustainability
+@todo earn the Environmental Science or the Sustainability merit badge.
+
+@item 3k | Personal Management
+@todo earn the Personal Management merit badge.
+It has a long tracking requirement, so start early.
+
+@item 3l | Swimming, Hiking or Cycling
+@todo earn the Swimming, Hiking or Cycling merit badge.
+
+@item 3m | Camping
+@todo earn the Camping merit badge.
+It requires a number of camping nights, so keep a log from your first campout.
+
+@item 3n | Family Life
+@todo earn the Family Life merit badge.
+It has a long tracking requirement, so start early.
+
+@section 4 | Leadership | Six months in a position of responsibility.
+
+@item 4 | Six months of leadership
+@todo while a Life Scout, serve actively in your troop for six months in one or more positions of responsibility.
+Same list as Star and Life, except **bugler and assistant patrol leader don't count**, and a leadership project can't replace the position. Most Scouts serve as patrol leader, senior patrol leader, assistant senior patrol leader, troop guide, junior assistant Scoutmaster, instructor or a similar role.
+
+@section 5 | Eagle Scout service project | Planning, developing and leading a project for your community.
+
+@item 5 | Eagle Scout service project
+@todo while a Life Scout, plan, develop and give leadership to others in a service project that helps a religious institution, school or your community. It must benefit an organization other than Scouting America. Before you start, get the project proposal approved by the organization that benefits, your Scoutmaster and troop committee, and your council or district. Use the Eagle Scout Service Project Workbook.
+## The project in phases
+- **Proposal:** what the project is, who benefits, and a rough plan. Get all approvals before doing any work.
+- **Final plan:** detailed materials, tools, budget, fundraising (which may need council approval), safety plan and schedule.
+- **Do the project:** lead your team. Your job is to lead, not to do all the work yourself.
+- **Report:** what happened, changes from the plan, hours worked, and what you learned. Get signatures.
+Common ideas: building benches or trail markers for a park, a food or clothing drive, a little library, refurbishing a playground. The important part is **leadership**: planning, directing others and solving problems.
+> Use the current workbook from Scouting America's website and talk with your district's Eagle advisor or coach early. Keep digital and paper copies of every signed page.
+@discuss How will you show you led the project, not just worked on it?
+
+@section 6 | Conference and life purpose | Your Scoutmaster conference and your statement of ambitions.
+
+@item 6 | Scoutmaster conference and life purpose statement
+@todo while a Life Scout, take part in a Scoutmaster conference. Before your board of review, attach to your Eagle application a statement of your ambitions and life purpose, and a list of positions held in your religious institution, school, camp, community or other organizations where you showed leadership, plus any honors and awards.
+Your life purpose statement explains who you want to become and how Scouting shaped that. A page is plenty. Be honest; there's no "right" career answer.
+
+@section 7 | Eagle board of review | The final review.
+
+@item 7 | Eagle board of review
+@todo successfully complete your Eagle board of review.
+The board is usually run by your district or council with three to six members. It may happen after your 18th birthday, as long as everything else was done before then and the timing follows the Guide to Advancement. Bring your handbook, project workbook and a positive attitude.
+
+@after
+## After Eagle
+You can keep earning **Eagle Palms** for more time, leadership and merit badges, and keep serving your troop as a mentor until you turn 18.

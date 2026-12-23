@@ -1,0 +1,210 @@
+@rank first-class | First Class | Ten activities and three campouts, serving as patrol cook, lashings, orienteering and GPS, plants and weather, the swimmer test and boating, more first aid, citizenship, service and recruiting.
+@tags 13 requirements ; Fourth of seven ranks
+@intro First Class means you can take care of yourself and others outdoors. Many Scouts aim to finish it within about a year of joining. After First Class, advancement shifts to leadership, merit badges and service.
+
+@section 1 | Camping | Activities and outdoor ethics.
+
+@item 1a | Ten activities, including three campouts
+@todo since joining Scouts BSA, take part in ten troop or patrol activities (not meetings). At least six must be outdoors, and at least three of those must be overnight campouts. On campouts, sleep in a tent you pitched or a shelter you helped build.
+Activities you counted for Second Class count here too. Keep your activity log up to date.
+@q You've done four campouts and three day hikes, and one service project indoors. Are you done with 1a?
+@a Not yet. That's eight activities, seven of them outdoors with four overnights. You need two more activities to reach ten.
+
+@item 1b | Camping's impact on the outdoors
+@todo explain how camping can affect the environment and other people outdoors, and why the Outdoor Code and Leave No Trace matter.
+Campers can trample plants, cause erosion, leave trash, feed wildlife by accident, scar the ground with fires and disturb other visitors with noise. The Outdoor Code and Leave No Trace keep places healthy so others, including future Scouts, can enjoy them.
+
+@section 2 | Patrol cook | Planning a menu, budgeting, equipment, food safety and cooking for your patrol.
+
+@item 2a | Plan a campout menu
+@todo help plan a menu for one campout with at least one breakfast, one lunch and one dinner, and cooking for at least two of those meals. Explain how it follows MyPlate or USDA guidelines and meets nutrition needs.
+Sample: pancakes, sausage and fruit for breakfast; sandwiches, carrots and an apple for lunch; chili, cornbread and salad for dinner. Check every meal has grains, protein, fruits or vegetables, and a dairy option.
+
+@item 2b | Budget and shopping list
+@todo using your menu, make a budget and a list of how much food you need to feed three or more youth, and get the ingredients.
+Work out portions per person, multiply by the number eating, and price items at a store. Divide the total by the number of Scouts to get the cost per person.
+
+@item 2c | Cooking gear
+@todo show which pans, utensils and other gear you need to cook and serve these meals.
+Think through each recipe: pots and pans, spatula, ladle, cutting board, knife, measuring cups, serving spoons, cooler, water jug, cleanup tubs, fuel and stove.
+
+@item 2d | Food safety and waste
+@todo show how to safely handle and store fresh meat, dairy, eggs, vegetables and other perishables, and how to properly dispose of garbage, cans, plastic, wastewater and other trash.
+- Keep cold food at 40 degrees F or colder; pack raw meat sealed on the bottom of the cooler.
+- Use separate cutting boards for raw meat and vegetables.
+- Cook meat and eggs fully; refrigerate leftovers fast or toss them.
+- Pack out all trash and recycling; strain and scatter wastewater 200 feet from water.
+
+@item 2e | Serve as cook
+@todo on one campout, serve as the cook. Supervise your helpers using a stove or building a fire, cook the breakfast, lunch and dinner you planned, and supervise cleanup.
+Good cooks plan a timeline, assign jobs clearly, keep the cooking area clean and safe, and make sure everyone gets fed.
+@discuss What would you do differently next time you cook for the patrol?
+
+@section 3 | Lashings | When to lash, the timber and clove hitches, three lashings and a camp gadget.
+
+@item 3a | When to lash
+@todo discuss when you should and should not use lashings.
+Lash when you need a sturdy temporary structure: a camp table, tripod or flagpole. Don't lash where it harms trees, where cutting poles isn't allowed, or for anything that has to hold a person's weight without expert supervision.
+
+@item 3b | Timber hitch and clove hitch
+@todo show the timber hitch and the clove hitch.
+- **Timber hitch:** starts a diagonal lashing and drags logs; it tightens under pull and comes loose easily.
+- **Clove hitch:** starts and finishes most lashings; ties a line to a pole.
+
+@item 3c | Square, shear and diagonal lashings
+@todo show the square, shear and diagonal lashings by joining two or more poles.
+- **Square lashing:** joins poles that cross at right angles.
+- **Shear lashing:** joins two poles side by side, to make an A-frame or extend a pole.
+- **Diagonal lashing:** joins poles that cross at an angle and would spring apart, like the brace on a frame.
+Each lashing has wraps (around the poles) and fraps (between the poles to tighten).
+@q What's the difference between wraps and fraps?
+@a Wraps go around the poles to bind them; fraps go between the poles, around the wraps, to pull them tight.
+
+@item 3d | Build a camp gadget
+@todo use lashings to build a useful camp gadget or structure.
+Ideas: a washstand, a pot rack, a tripod for a lantern, a camp table, a flagpole.
+
+@section 4 | Orienteering and GPS | A map and compass course and electronic navigation.
+
+@item 4a | Orienteering course
+@todo using a map and compass, finish an orienteering course of at least one mile that requires measuring the height or width of things (like a tree, tower, canyon or ditch).
+Measure height with the stick method: hold a stick at arm's length and line up the top and bottom of the tree, then turn the stick sideways and have a buddy walk to where the top of the stick lands; measure that distance. Know your **pace**: count your steps over 100 feet so you can measure distance by walking.
+
+@item 4b | GPS navigation
+@todo on a campout or hike, use a handheld GPS, a phone GPS app or another electronic navigation system to find where you are, a destination and the route there, then follow it.
+Learn coordinates (latitude and longitude), how to drop a waypoint and how to follow a track. Carry a map and compass too, because batteries die and signals drop.
+
+@section 5 | Nature and weather | Plants, forecasts, weather warning signs and extreme weather.
+
+@item 5a | Ten native plants
+@todo identify or show evidence of at least ten kinds of native plants where you live or camp. Evidence can be fallen leaves or fruit, photos, or a collection you made.
+Native means it grew naturally in your area before people brought plants in. Photograph instead of picking when you can.
+
+@item 5b | Getting a forecast
+@todo name two ways to get a weather forecast for an activity, and explain why forecasts matter when planning.
+National Weather Service (weather.gov), a weather radio, a trusted weather app or local news. Forecasts tell you what to pack, whether to change plans, and what dangers to watch for.
+
+@item 5c | Natural signs of bad weather
+@todo describe at least three natural signs that hazardous weather is coming, the dangers it could bring, and what to do.
+- **Tall, dark, building clouds (cumulonimbus):** thunderstorms with lightning. Get off ridges and away from water and lone trees.
+- **Wind shifts and a sudden temperature drop:** a front is coming; secure camp, get rain gear out.
+- **A ring around the sun or moon, or thickening high clouds:** rain may arrive within a day.
+- **Thunder:** if you can hear it, you're close enough to be struck. Seek shelter and wait 30 minutes after the last thunder.
+
+@item 5d | Extreme weather in your area
+@todo describe extreme weather where you live (like tornadoes, floods, blizzards, extreme heat or hurricanes), how to judge the risk ahead of time, backup plans, and how to prepare and respond.
+Think through your region's biggest risks. For each: watch versus warning, where you'd take shelter, a backup plan for the outing and what to pack.
+@q What's the difference between a watch and a warning?
+@a A watch means conditions are right for the event; a warning means it is happening or about to, so take action now.
+
+@section 6 | Aquatics | The swimmer test, boating safety, boat parts, body position and a line rescue.
+
+@item 6a | BSA swimmer test
+@todo pass the BSA swimmer test.
+Jump feetfirst into water over your head. Swim 75 yards in a strong stroke (sidestroke, breaststroke, trudgen or crawl), then 25 yards with an easy resting backstroke, without stopping. Then float, resting, as long as you can. Practice the whole test with a lifeguard first.
+
+@item 6b | Safe trip afloat
+@todo explain the precautions for a safe trip afloat.
+Scouting's **Safety Afloat**: qualified supervision; health check; swimming ability; everyone wears a properly fitted life jacket; boats are in good shape; a float plan is filed; the group is prepared for weather and emergencies; and everyone follows discipline.
+
+@item 6c | Parts of a boat and paddle
+@todo name the basic parts of a canoe, kayak or other boat, and of a paddle or oar.
+- **Boat:** bow (front), stern (back), port (left), starboard (right), hull, keel, gunwales (top edges), thwarts (crossbars), seats.
+- **Paddle:** grip, shaft, throat, blade, tip.
+
+@item 6d | Body position in a boat
+@todo describe how to position your body in a boat depending on its type and size, and why it matters.
+Stay low and centered, keep your weight balanced side to side, and move carefully along the centerline. Kneeling in a canoe lowers your center of gravity. Good position keeps the boat stable and keeps you from tipping.
+
+@item 6e | Line rescue
+@todo with a helper and a practice victim about 30 feet from shore in deep water, show a line rescue as both the tender and the rescuer.
+The tender stays on shore and holds the line; the rescuer swims out with a floating line or rescue tube, the victim grabs it, and the tender pulls them in. Practice only with a lifeguard present.
+
+@section 7 | First aid and emergencies | Bandages, moving a person, heart attack and CPR, utilities, an emergency plan and safe water.
+
+@item 7a | Bandages
+@todo show bandages for a sprained ankle and for injuries to the head, upper arm and collarbone.
+- **Sprained ankle:** figure-eight wrap over a sock and shoe; ice and elevate.
+- **Head:** a gauze pad held with a triangle bandage.
+- **Upper arm:** pad, then a roller or triangle bandage.
+- **Collarbone:** arm in a sling with a second bandage around the chest to hold it still.
+
+@item 7b | Moving an injured person
+@todo by yourself and with a partner, show how to move someone from a smoke-filled room, and how to carry someone with a sprained ankle at least 25 yards.
+- **Smoke:** stay low where air is cleaner; drag the person by the shoulders or by their clothing, protecting their head.
+- **Sprained ankle:** walking assist (their arm over your shoulders), or a two-person seat carry.
+Move someone only when staying would be more dangerous.
+
+@item 7c | Heart attack signs and CPR
+@todo name the five most common signs of a heart attack, and explain the steps of CPR.
+## Warning signs
+- Pressure, squeezing or pain in the center of the chest
+- Pain spreading to the shoulders, arms, back, neck or jaw
+- Shortness of breath
+- Cold sweat, nausea or lightheadedness
+- Unusual tiredness or a feeling that something is very wrong
+## CPR steps
+Check the scene, tap and shout, call 911 and get an AED, check breathing. If they're not breathing normally: push hard and fast in the center of the chest (about 100 to 120 a minute, at least 2 inches deep for adults), and give rescue breaths if trained. Use the AED as soon as it arrives. Real CPR training from a certified instructor is the best way to learn.
+@q What does an AED do?
+@a It checks the heart's rhythm and can deliver a shock to restore a normal heartbeat. It talks you through each step.
+
+@item 7d | Home utilities
+@todo name the utilities in your home or meeting place, describe their hazards, and how to respond to emergencies with them.
+Electricity, natural gas or propane, water, and sometimes heating oil. Know where the breaker box, water shutoff and gas shutoff are. If you smell gas, get everyone out and call the gas company or 911 from outside. Stay away from downed power lines.
+
+@item 7e | Home emergency plan
+@todo make an emergency action plan for your home that covers fire, storm, power outage and water outage.
+Include two ways out of each room, a meeting place outside, where to shelter in a storm, an emergency kit (water, food, flashlights, batteries, first-aid kit, medicines), and family contact numbers.
+
+@item 7f | Safe drinking water in an emergency
+@todo explain how to get safe water to drink in an emergency.
+Store a gallon per person per day. To treat water: boil it at a rolling boil for at least one minute, use a filter rated for the job, or use treatment tablets or chemicals as directed. Water heaters and ice cubes are emergency sources at home.
+
+@section 8 | Fitness | Staying active.
+
+@item 8a | Four more weeks of activity
+@todo after Second Class 7a, be physically active at least 30 minutes a day, five days a week, for four weeks, and keep track.
+
+@item 8b | Share and set a goal
+@todo share the challenges and successes from 8a, and set a goal to keep physical activity part of your daily life.
+
+@section 9 | Citizenship and service | Your rights and duties, an environmental issue, reducing trash, and service.
+
+@item 9a | Rights and duties of citizens
+@todo visit and talk with an approved person (like an elected official, judge, lawyer, government worker, principal or teacher) about the constitutional rights and obligations of a U.S. citizen.
+- **Rights:** freedom of speech, religion, press and assembly; a fair trial; voting.
+- **Obligations:** obey laws, pay taxes, serve on a jury, stay informed, and vote when you're old enough.
+Go with your buddy and set it up through your leader.
+
+@item 9b | An environmental issue
+@todo investigate an environmental issue in your community, share what you learned with your patrol or troop, and say what you or your community could do about it.
+Examples: litter in a local creek, invasive plants in a park, water use during drought, recycling rates.
+
+@item 9c | Reduce your trash
+@todo on a Scouting or family outing, notice the trash you make. Before your next similar outing, decide how to reduce, recycle or reuse it, follow that plan, and compare the results.
+Example: repackage food into reusable containers at home to cut wrappers.
+
+@item 9d | Three hours of service
+@todo do three hours of service in projects your Scoutmaster approves. They must be different from the projects you used for Tenderfoot and Second Class. Explain how the service relates to the Scout Law.
+
+@section 10 | Sharing Scouting | Inviting someone to Scouting.
+
+@item 10 | Invite someone
+@todo tell someone who could join, or a Scout who has stopped coming, about your Scouting activities. Invite them to an outing, service project or meeting, give them joining information or encourage them to come back, and tell your Scoutmaster or another leader what you did.
+
+@section 11 | Scout spirit | Living the Oath and Law.
+
+@item 11 | Scout spirit
+@todo show Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four points of the Scout Law that you didn't use for earlier ranks.
+Between Tenderfoot, Second Class and First Class, you will have talked about all twelve points.
+
+@section 12 | Scoutmaster conference | A conversation with your Scoutmaster.
+
+@item 12 | Scoutmaster conference
+@todo after your Second Class conference, take part in a Scoutmaster conference while working on First Class.
+Good time to talk about leadership positions and merit badges for Star.
+
+@section 13 | Board of review | A review with your troop committee.
+
+@item 13 | Board of review
+@todo successfully complete your First Class board of review.
