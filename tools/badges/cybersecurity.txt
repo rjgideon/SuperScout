@@ -1,0 +1,165 @@
+@badge cybersecurity | Cybersecurity | How to protect yourself, your devices and your information online: threats, defenses, encryption and the ethics of acting responsibly.
+@version Follows the 2025 requirements on scouting.org (checked Dec 23, 2026)
+@eagle no
+@official https://www.scouting.org/merit-badges/cybersecurity/
+@notice Checked December 23, 2026 against Scouting America's Cybersecurity page, which lists the 2025 version (Scouting America Requirements 33216). Cybersecurity is one of Scouting America's newest badges, launched in October 2025.
+@intro Cybersecurity is about keeping information safe: making sure only the right people can see it, nobody changes it without permission, and it's there when you need it. You'll learn how attackers trick people and break into systems, then practice real defenses on your own devices. Always get your parent or guardian's permission before changing settings or installing anything, and only test computers and networks you have permission to use.
+
+@section 1 | Safety | Digital safety, your digital footprint and physical safety.
+
+@item 1a | Digital Safety video
+@todo with your parent or guardian's permission, watch the Personal Safety Awareness "Digital Safety" video.
+Be ready to share what you learned: never share personal details with people you meet online, and tell a trusted adult when something online feels wrong.
+
+@item 1b | Protect your digital footprint
+@todo explain how to protect your digital footprint on social media, apps and online games, and show how to set privacy settings to protect your personal information, including photos and your location.
+Your **digital footprint** is everything about you online: posts, photos, comments, game chats and the data apps collect. It's hard to erase.
+- Set accounts to private and review who can see your posts.
+- Turn off location sharing in apps that don't need it, and remove location data from photos before posting.
+- Don't post your school, address, phone number or when your family is away.
+- Use a gamer tag that isn't your real name.
+@q A photo of you in your school jersey in front of your house. What could it reveal?
+@a Your school, your team, what your house looks like and possibly where it is, especially if location data is saved in the photo.
+
+@item 1c | Screens and physical safety
+@todo discuss first aid and prevention for injuries from repeated device use (eyestrain, repetitive strain, handling electronics) and how to stay physically safe while using a mobile device, such as while walking or biking.
+Use the 20-20-20 rule for your eyes, keep wrists straight, sit up straight with the screen at eye level, and take breaks. Never text while walking across a street or riding a bike. Don't use a phone or laptop that's swollen, cracked or hot, and charge devices on a hard surface.
+
+@section 2 | Ethics | Doing the right thing online.
+
+@item 2a | Scout Law online
+@todo relate three points of the Scout Law to what people do on the internet or with connected devices.
+- **Trustworthy:** don't pretend to be someone you're not, and keep other people's passwords secret.
+- **Kind:** don't cyberbully or pile on in comments.
+- **Obedient:** follow school and family rules about devices, and the law.
+- **Courteous:** use good manners in chats and games.
+
+@item 2b | Ethical choices in cyberspace
+@todo discuss examples of ethical and unethical behavior online, including what to do if you find an unlocked computer or phone, see someone's password, or find a website that isn't properly secured, and how the Scout Law and your values should guide you.
+- **Unlocked device:** don't snoop or post as that person. Lock it or tell the owner.
+- **You see a password:** look away, don't use it, and quietly tell the person to change it.
+- **Insecure website:** don't explore or "test" it. Report it to the owner or an adult. Accessing systems without permission is illegal, even if it's easy.
+
+@section 3 | Fundamentals | What needs protecting and why.
+
+@item 3a | Systems that need protecting
+@todo describe three types of computer systems that need protecting, and why.
+Examples: **personal devices** (phones, laptops) hold photos, messages and accounts; **hospital systems** keep medical records and keep equipment running; **power grids and water plants** keep cities working; **banks and stores** hold money and card numbers; **schools** hold student records.
+
+@item 3b | The C.I.A. Triad
+@todo explain confidentiality, integrity and availability (the C.I.A. Triad) and why they're the foundation of cybersecurity.
+!html <figure class="fig"><img src="assets/fig/cia-triad.svg" alt="Three connected boxes: Confidentiality, Integrity and Availability" loading="lazy"><figcaption>Every security tool protects one or more of these three.</figcaption></figure>
+
+@section 4 | Threats, vulnerabilities and attacks | How attackers get in.
+
+@item 4a | Vulnerability, threat and exploit
+@todo define vulnerability, threat and exploit, with an example of each for a website or app you use.
+- **Vulnerability:** a weakness, like an app that hasn't been updated or a weak password.
+- **Threat:** someone or something that could take advantage of it, like a hacker or malware.
+- **Exploit:** the actual method or code that uses the weakness to break in.
+Think of a house: an unlocked window is the vulnerability, a burglar is the threat, and climbing through the window is the exploit.
+
+@item 4b | One type of malware
+@todo pick one type of malware (virus, worm, Trojan, backdoor, spyware, ransomware), find out how it works and explain the harm it can cause.
+| Malware | How it works | Harm |
+| Virus | Attaches to a file and spreads when the file is opened | Damages or deletes files |
+| Worm | Spreads on its own across networks | Slows or crashes networks |
+| Trojan | Pretends to be a useful program | Opens the door for other attacks |
+| Spyware | Hides and watches what you do | Steals passwords and data |
+| Ransomware | Locks your files and demands payment | Lost files, money and downtime |
+
+@item 4c | Public Wi-Fi
+@todo identify two risks of public Wi-Fi and how to reduce or avoid them.
+!html <figure class="fig"><img src="assets/fig/public-wifi.svg" alt="A laptop on free cafe Wi-Fi with a possible fake hotspot or snooper nearby" loading="lazy"><figcaption>Free Wi-Fi is convenient, but you don't know who runs it or who else is on it.</figcaption></figure>
+
+@item 4d | Spoofing and phishing
+@todo describe spoofing and phishing, how to recognize a message or website trying to trick you, and what to do if you find one.
+**Spoofing** is faking an identity, like an email that looks like it's from a company. **Phishing** uses a fake message to trick you into clicking a link, sharing a password or sending money.
+!html <figure class="fig"><img src="assets/fig/phishing.svg" alt="A made-up phishing email with five numbered warning signs" loading="lazy"><figcaption>Five warning signs in a made-up phishing email.</figcaption></figure>
+If you get one: don't click or reply, tell a parent, report it (most email apps have a Report phishing button) and delete it. If you're unsure, go to the real website by typing its address yourself.
+
+@item 4e | Current events
+@todo do ONE: (1) read about a recent cybersecurity incident such as a data breach and explain how it happened and its consequences; or (2) with permission, watch a movie or read a book where cybersecurity plays a big role, and discuss how realistic it was.
+For (1), Scouting America's page suggests news sources like WIRED's security section. For (2), its suggestions include the movie WarGames (PG) and the book The Cuckoo's Egg by Cliff Stoll.
+
+@item 4f | Your attack surface
+@todo list everything in your own cyber attack surface: all the ways someone could try to reach your personal information or devices.
+Your **attack surface** is every door into your digital life: email and social accounts, game accounts, apps, your phone, laptop, home Wi-Fi router, smart speakers, school accounts, and even a lost or unlocked device.
+
+@section 5 | Cyber defenses | Tools, updates and hands-on security.
+
+@item 5a | Three defense technologies
+@todo describe three technologies used to defend a computer or network, such as access controls, antivirus, firewalls, intrusion detection or prevention, and VPNs.
+- **Firewall:** a gatekeeper that blocks unwanted network traffic.
+- **Antivirus:** scans for and removes known malware.
+- **Access controls:** passwords, permissions and MFA decide who can use what.
+- **Intrusion detection/prevention:** watches for suspicious activity and raises alarms or blocks it.
+- **VPN:** creates an encrypted tunnel for your internet traffic.
+
+@item 5b | Installing updates
+@todo explain why installing updates matters and what problems they prevent; then show how to check for, install and confirm the latest updates on a device you have permission to use.
+Updates patch vulnerabilities that attackers already know about. Most big attacks use holes that a patch had already fixed. On Windows: Settings, then Windows Update. On a Mac: System Settings, then General, then Software Update. On iPhone: Settings, General, Software Update. On Android: Settings, System, Software update.
+
+@item 5c | System security (pick three)
+@todo with your parent or guardian's permission, do THREE: (1) explain good passwords and set a strong one; (2) explain and use multi-factor authentication; (3) set up a password manager; (4) run a virus scan; (5) view running programs or processes; (6) view open network connections from a command line; (7) back up a mobile device; (8) make a checklist of five ways your family can secure your home computer or network; (9) find and, with permission, fix a vulnerability.
+!html <figure class="fig"><img src="assets/fig/passwords.svg" alt="Weak passwords compared with a long passphrase of four random words and a number" loading="lazy"><figcaption>For option 1: length beats complexity.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/mfa.svg" alt="Three kinds of proof: a password, a code from a phone app and a fingerprint" loading="lazy"><figcaption>For option 2: multi-factor authentication combines two kinds of proof.</figcaption></figure>
+## Tips for the other options
+- **(5) Running processes:** Task Manager on Windows (Ctrl+Shift+Esc), Activity Monitor on a Mac.
+- **(6) Network connections:** open Command Prompt or Terminal and type **netstat -an**.
+- **(8) Home checklist ideas:** change the router's default password, use WPA3 or WPA2 Wi-Fi encryption, keep devices updated, use MFA, back up important files.
+
+@section 6 | Cryptography | Secret codes, real encryption and file fingerprints.
+
+@item 6a | Where encryption is used
+@todo explain three situations where encryption is used in cybersecurity, what kind is used and why it matters.
+- **Websites (HTTPS/TLS):** protects passwords and card numbers on the way to the site.
+- **Messaging apps (end-to-end encryption):** only you and the person you're talking to can read messages.
+- **Phones and laptops (disk encryption):** a lost device's data can't be read without your passcode.
+
+@item 6b | Check a website's encryption
+@todo show how you can tell your connection to a website is encrypted.
+!html <figure class="fig"><img src="assets/fig/https-padlock.svg" alt="A browser address bar showing a padlock and an https address" loading="lazy"><figcaption>Check the address bar.</figcaption></figure>
+
+@item 6c | Hands-on cryptography (pick one)
+@todo do ONE: (1) create your own code, such as a substitution cipher, use it to encrypt and decrypt a message and describe its strengths and weaknesses; (2) set up an app from an official app store that uses end-to-end encryption and explain how it works; (3) use a hashing tool to make a checksum, have someone change the file, and compare checksums; or (4) create a PGP email key, exchange public keys and send an encrypted message.
+!html <figure class="fig"><img src="assets/fig/caesar-wheel.svg" alt="A Caesar cipher wheel with a shift of 3" loading="lazy"><figcaption>A Caesar cipher is the simplest substitution cipher.</figcaption></figure>
+## Try it: Caesar cipher
+!htmlblock
+<div class="lab" id="caesar-tool">
+<label for="cz-text"><strong>Message</strong></label>
+<textarea id="cz-text" rows="2" style="width:100%;font:inherit;padding:8px;border:2px solid var(--green);border-radius:8px">BE PREPARED</textarea>
+<p><label for="cz-shift"><strong>Shift</strong></label> <input id="cz-shift" type="number" min="1" max="25" value="3" style="width:70px;font:inherit;min-height:40px;padding:0 8px;border:2px solid var(--green);border-radius:6px"> <button type="button" class="btn btn-small" id="cz-enc">Encrypt</button> <button type="button" class="btn btn-outline btn-small" id="cz-dec">Decrypt</button></p>
+<p aria-live="polite"><strong>Result:</strong> <span id="cz-out" style="font-size:20px;letter-spacing:.05em"></span></p>
+</div>
+<script>
+(function(){var tx=document.getElementById('cz-text'),sh=document.getElementById('cz-shift'),out=document.getElementById('cz-out');
+function run(d){var k=((parseInt(sh.value,10)||0)%26+26)%26;if(d)k=(26-k)%26;out.textContent=tx.value.replace(/[a-z]/gi,function(c){var b=c<='Z'?65:97;return String.fromCharCode((c.charCodeAt(0)-b+k)%26+b);});}
+document.getElementById('cz-enc').addEventListener('click',function(){run(false);});document.getElementById('cz-dec').addEventListener('click',function(){run(true);});run(false);})();
+</script>
+!endhtml
+## Option 3: checksums
+!html <figure class="fig"><img src="assets/fig/hash-check.svg" alt="Two messages differing by one character give completely different SHA-256 checksums" loading="lazy"><figcaption>A tiny change makes a completely different checksum.</figcaption></figure>
+On Windows, open PowerShell and type **Get-FileHash** followed by the file name. On a Mac, open Terminal and type **shasum -a 256** followed by the file name.
+
+@section 7 | Connected devices | The Internet of Things.
+
+@item 7 | Four connected devices
+@todo describe four devices you encounter that could connect to the internet, why that's useful, what risks it creates and how to protect them.
+| Device | Useful because | Risk | Protection |
+| Smart speaker | Answers questions, controls lights | Listens in the home | Mute the mic, review recordings |
+| Video doorbell | See visitors from anywhere | Camera feed could be hacked | Strong password, MFA, updates |
+| Smart TV | Streaming apps | Tracks viewing habits | Turn off tracking in settings |
+| Game console | Online play | Chat with strangers, account theft | Parental controls, MFA |
+
+@section 8 | Activities | Pick one.
+
+@item 8 | Cybersecurity activity
+@todo do ONE: (a) learn about a cybersecurity competition, camp or activity you could join and share its type, time commitment and ages; (b) take part in a cybersecurity competition with your troop, school or another approved group; or (c) give a presentation to a group on a cybersecurity topic, with at least one demonstration or hands-on activity.
+Ideas: CyberPatriot (a national youth cyber defense competition), picoCTF (a free online capture-the-flag challenge from Carnegie Mellon), or a troop presentation using the Caesar cipher tool above as your hands-on activity.
+
+@section 9 | Careers | Pick one.
+
+@item 9 | Careers in cybersecurity
+@todo do ONE: (a) identify three cybersecurity careers, research one (training, education, certifications, costs, job outlook, pay, advancement) and discuss whether it interests you; or (b) visit a business or organization that works in cybersecurity, learn about its roles and how people got their training, and share what you learned.
+Careers: security analyst, penetration tester (ethical hacker), incident responder, digital forensics investigator, security engineer, cryptographer. Common certifications include CompTIA Security+.
