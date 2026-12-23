@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Speaking Merit Badge Study Guide | Super Scout</title>
+<meta name="claude:search" content="A study guide for the Public Speaking merit badge. Scouts open each requirement to read explanations, discussion questions and self-checks, and tick off progress that saves in the browser. Forest green and cream design.">
+<meta name="description" content="A plain-language study guide for the Public Speaking merit badge, with examples, discussion questions, self-checks and a progress tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-guide="public-speaking">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>
+Super Scout Study Guides</a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#ranks">Ranks</a>
+<a href="index.html#badges">Merit badges</a>
+<a href="index.html#counselors">For counselors</a>
+<a href="index.html#about">About</a>
+</nav>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Public Speaking</p>
+<div class="guide-head">
+<h1>Public Speaking</h1>
+<p class="lead">Introduce yourself, give prepared and impromptu talks, use body language and visual aids, and run a meeting by the rules of order.</p>
+<div class="meta">
+<span class="tag">Follows the current requirements on scouting.org (checked Dec 23, 2026)</span>
+<span class="tag tag-plain">Not Eagle-required</span>
+<a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/public-speaking/">Official requirements</a>
+</div>
+</div>
+<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Public Speaking page. The page lists five requirements and shows no recent update notice.</p>
+<p>Almost everyone gets nervous before speaking, even people who do it for a living. The trick isn't to stop being nervous; it's to be so prepared that the nerves don't matter. You'll give four talks for this badge, from two minutes to ten, and learn how meetings are run. Use the speech timer below to practice: speakers in many clubs use the same green, yellow and red signals.</p>
+<div class="lab" id="speech-timer"><h2>Speech timer</h2><p class="muted">Pick your talk, press Start, and speak. The light turns green at the minimum time, yellow near the end and red at the limit. Tap "Um" each time you say um, uh or like.</p><p><label for="st-kind"><strong>Talk</strong></label> <select id="st-kind" style="font:inherit;min-height:44px;padding:0 8px;border:2px solid var(--green);border-radius:8px"><option value="180,240,300">Introduction or prepared talk (3 to 5 min)</option><option value="120,150,180">Impromptu talk (at least 2 min)</option><option value="480,540,600">Speech (8 to 10 min)</option></select></p><div id="st-light" aria-live="polite" style="display:flex;align-items:center;gap:20px;margin:16px 0"><div id="st-dot" style="width:72px;height:72px;border-radius:50%;background:#D9D4C7;border:3px solid var(--green)"></div><div><div id="st-time" style="font-size:44px;font-weight:700;font-variant-numeric:tabular-nums">0:00</div><div id="st-msg" class="muted">Ready</div></div></div><p><button type="button" class="btn btn-small" id="st-go">Start</button> <button type="button" class="btn btn-outline btn-small" id="st-reset">Reset</button> <button type="button" class="btn btn-outline btn-small" id="st-um">Um (<span id="st-umn">0</span>)</button></p></div><script>(function(){var t0=null,acc=0,iv=null,um=0,$=function(i){return document.getElementById(i);};function lim(){return $('st-kind').value.split(',').map(Number);}function fmt(s){s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}function tick(){var s=acc+(t0?(Date.now()-t0)/1000:0),L=lim(),c='#D9D4C7',m='Keep going';if(s>=L[2]){c='#C0392B';m='Time is up. Wrap up now.';}else if(s>=L[1]){c='#F2C14E';m='Start your closing.';}else if(s>=L[0]){c='#2E7D4F';m='You have reached the minimum.';}if(!t0&&s===0)m='Ready';$('st-time').textContent=fmt(s);$('st-dot').style.background=c;$('st-msg').textContent=m;}$('st-go').addEventListener('click',function(){if(t0){acc+=(Date.now()-t0)/1000;t0=null;clearInterval(iv);this.textContent='Start';}else{t0=Date.now();iv=setInterval(tick,250);this.textContent='Pause';}tick();});$('st-reset').addEventListener('click',function(){t0=null;acc=0;um=0;clearInterval(iv);$('st-go').textContent='Start';$('st-umn').textContent='0';tick();});$('st-um').addEventListener('click',function(){um++;$('st-umn').textContent=um;});$('st-kind').addEventListener('change',tick);tick();})();</script>
+<div class="layout">
+<nav class="toc" aria-label="Requirements">
+<h2>Jump to</h2>
+<ol>
+<li><a href="#req-1">Introduce yourself</a></li>
+<li><a href="#req-2">Body language and visual aids</a></li>
+<li><a href="#req-3">Impromptu talk</a></li>
+<li><a href="#req-4">Prepared speech</a></li>
+<li><a href="#req-5">Parliamentary procedure</a></li>
+</ol>
+<p style="margin:12px 0 0;font-size:16px"><a href="#tracker">Progress tracker</a></p>
+<div class="progress-box">
+<p class="progress-label">Your progress: <span data-progress-text>0 of 5 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+</div>
+</nav>
+
+<div class="content">
+
+<h2 id="req-1">Requirement 1: Introduce yourself</h2>
+<p class="short">A three- to five-minute talk about you.</p>
+
+<details class="part" id="part-1">
+<summary>1. Self-introduction <span class="done-mark">Done</span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: give a three- to five-minute introduction of yourself to an audience such as your troop, your class or another group.</p>
+<figure class="fig"><img src="assets/fig/speech-structure.svg" alt="A speech split into opening, body and closing, with the body taking most of the time" loading="lazy"><figcaption>Use this shape for every talk in this badge.</figcaption></figure>
+<p>Pick two or three things that make you, you, and tell a short story about each.</p>
+<ul>
+<li><strong>Opening:</strong> your name and one surprising fact ("I've eaten a cricket on purpose").</li>
+<li><strong>Body:</strong> where you're from and your family; a hobby or sport, with a story; something you're proud of or working toward.</li>
+<li><strong>Closing:</strong> what you want to do someday, then "Thank you."</li>
+</ul>
+<p>Practice out loud with the timer at least three times. Three minutes feels much longer when you're the one talking.</p>
+<label class="markdone"><input type="checkbox" data-track="1"> My counselor has signed off 1</label>
+</div>
+</details>
+
+<h2 id="req-2">Requirement 2: Body language and visual aids</h2>
+<p class="short">A three- to five-minute talk on any topic.</p>
+
+<details class="part" id="part-2">
+<summary>2. Talk with body language and visual aids <span class="done-mark">Done</span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: prepare a three- to five-minute talk on a topic of your choice that uses body language and visual aids.</p>
+<figure class="fig"><img src="assets/fig/body-language.svg" alt="Good and poor speaking posture: stand tall with open gestures, and avoid crossed arms or hands in pockets" loading="lazy"><figcaption>Your body tells the audience whether to trust you before you say a word.</figcaption></figure>
+<p><strong>Visual aids</strong> help people remember: an object you can hold up (a backpacking stove, a knot board), a poster, a map, a short slide show or a demonstration.</p>
+<ul>
+<li>Make it big enough for the back row to see.</li>
+<li>Show it when you talk about it, then put it away so it doesn't distract.</li>
+<li>Talk to the audience, not to your slides or poster.</li>
+<li>Slides: one idea per slide, few words, big pictures.</li>
+<li>Practice with the aid so nothing surprises you.</li>
+</ul>
+<details class="check"><summary>Check yourself: You're using slides and keep turning to read them. What should you change?</summary>
+<p>Put fewer words on each slide and practice until the slide is just a reminder. Glance at it, then turn back and talk to the audience.</p></details>
+<label class="markdone"><input type="checkbox" data-track="2"> My counselor has signed off 2</label>
+</div>
+</details>
+
+<h2 id="req-3">Requirement 3: Impromptu talk</h2>
+<p class="short">At least two minutes, no time to prepare.</p>
+
+<details class="part" id="part-3">
+<summary>3. Impromptu talk <span class="done-mark">Done</span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: give an impromptu talk of at least two minutes, either in a group discussion or before your counselor, on a subject your counselor picks that interests you but isn't known to you in advance.</p>
+<figure class="fig"><img src="assets/fig/prep-method.svg" alt="The PREP method for impromptu speaking: point, reason, example, point, with a sample answer" loading="lazy"><figcaption>A simple pattern turns a blank mind into a two-minute talk.</figcaption></figure>
+<ul>
+<li>Take a slow breath before you start. A short pause looks confident.</li>
+<li>If PREP doesn't fit, try <strong>past, present, future</strong>: how it used to be, how it is now, where it's going.</li>
+<li>Don't apologize ("Sorry, I don't know much about this"). Just start.</li>
+<li>Practice at home: have someone pull a topic from a hat, like "your favorite food" or "should school start later?", and talk for two minutes on the timer.</li>
+</ul>
+<label class="markdone"><input type="checkbox" data-track="3"> My counselor has signed off 3</label>
+</div>
+</details>
+
+<h2 id="req-4">Requirement 4: Prepared speech</h2>
+<p class="short">Eight to ten minutes, researched and outlined.</p>
+
+<details class="part" id="part-4">
+<summary>4. Eight- to ten-minute speech <span class="done-mark">Done</span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: select a topic of interest to your audience, collect and organize information, prepare an outline, write an eight- to ten-minute speech, practice it, and deliver it in a conversational way.</p>
+<figure class="fig"><img src="assets/fig/outline-cards.svg" alt="A speech outline with numbered main points turned into short note cards" loading="lazy"><figcaption>Speak from cards, not a script, so it sounds like a conversation.</figcaption></figure>
+<p>1. <strong>Pick a topic</strong> your audience will care about: a high adventure trip, a skill they'll need, a cause in your town.</p>
+<p>2. <strong>Research</strong> from at least three reliable sources: books, experts you interview, websites from organizations you trust. Write down where each fact came from.</p>
+<p>3. <strong>Outline</strong> your opening, two to four main points with examples, and closing.</p>
+<p>4. <strong>Write it out</strong> once, then turn it into short note cards. A spoken speech runs about 120 to 150 words a minute, so 8 to 10 minutes is roughly 1,000 to 1,500 words.</p>
+<p>5. <strong>Practice</strong> out loud in front of a mirror, your family or a phone camera. Time it, and count your ums.</p>
+<p>6. <strong>Deliver</strong> it like you're talking to friends: slow down, look up, pause after important points.</p>
+<label class="markdone"><input type="checkbox" data-track="4"> My counselor has signed off 4</label>
+</div>
+</details>
+
+<h2 id="req-5">Requirement 5: Parliamentary procedure</h2>
+<p class="short">Running a meeting by the rules of order.</p>
+
+<details class="part" id="part-5">
+<summary>5. Rules of order <span class="done-mark">Done</span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show you know parliamentary procedure by leading a discussion or meeting by accepted rules of order, or by answering questions on them.</p>
+<figure class="fig"><img src="assets/fig/motion-steps.svg" alt="Seven steps of a motion under rules of order: recognized, move, second, chair states, debate, vote, announce" loading="lazy"><figcaption>Most groups follow Robert's Rules of Order.</figcaption></figure>
+<p>Rules of order let a group make decisions fairly: one topic at a time, one speaker at a time, the majority decides, and everyone gets heard.</p>
+<div class="table-box"><table>
+<thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Chair</td><td>The person running the meeting, like the senior patrol leader</td></tr>
+<tr><td>Quorum</td><td>The minimum number of members needed to do business</td></tr>
+<tr><td>Motion</td><td>A formal proposal: "I move that we camp at Lake Grapevine in April."</td></tr>
+<tr><td>Second</td><td>Another member agrees it's worth discussing</td></tr>
+<tr><td>Amend</td><td>Change a motion: "I move to amend by striking April and inserting May."</td></tr>
+<tr><td>Table</td><td>Set a motion aside for later</td></tr>
+<tr><td>Point of order</td><td>Tells the chair a rule isn't being followed</td></tr>
+<tr><td>Adjourn</td><td>End the meeting</td></tr>
+</tbody></table></div>
+<p><strong>A typical agenda:</strong> call to order, read and approve minutes, reports, old business, new business, announcements, adjourn.</p>
+<details class="check"><summary>Check yourself: During debate, two Scouts keep talking at once. As chair, what do you do?</summary>
+<p>Call the meeting to order, remind everyone to wait to be recognized by the chair, then call on one speaker at a time.</p></details>
+<label class="markdone"><input type="checkbox" data-track="5"> My counselor has signed off 5</label>
+</div>
+</details>
+
+<h2 id="tracker">Progress tracker</h2>
+<p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, so Scoutbook and your blue card stay the official record.</p>
+<p class="progress-label">Your progress: <span data-progress-text>0 of 5 done</span></p>
+<div class="bar" aria-hidden="true" style="margin-bottom:16px"><span data-progress-bar></span></div>
+<div class="table-box"><table class="tracker">
+<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="#part-1">Self-introduction</a></td><td><input type="checkbox" data-track="1" aria-label="1 done"></td></tr>
+<tr><td>2</td><td><a href="#part-2">Talk with body language and visual aids</a></td><td><input type="checkbox" data-track="2" aria-label="2 done"></td></tr>
+<tr><td>3</td><td><a href="#part-3">Impromptu talk</a></td><td><input type="checkbox" data-track="3" aria-label="3 done"></td></tr>
+<tr><td>4</td><td><a href="#part-4">Eight- to ten-minute speech</a></td><td><input type="checkbox" data-track="4" aria-label="4 done"></td></tr>
+<tr><td>5</td><td><a href="#part-5">Rules of order</a></td><td><input type="checkbox" data-track="5" aria-label="5 done"></td></tr>
+</tbody></table></div>
+<button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
+<p class="meta" style="margin-top:32px"><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></p>
+
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow your counselor's guidance.</p>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
