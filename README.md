@@ -9,7 +9,7 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 - `assets/style.css`, `assets/app.js` - shared styles, home page filters and the progress tracker (saved in the visitor's browser only)
 - `assets/play/play.js`, `assets/play/play.css` - the engine behind the activities (sorting, matching, ordering, stories, spot-the-hazard, hands-on simulations, quizzes, custom labs)
 - `assets/play/<guide>.js` - the activities themselves
-- `tools/figures/*.py` - scripts that draw the pictures in `assets/fig/`
+- `assets/fig/*.svg` - the pictures. The builder copies each one into its page, so they use the site font and can be swiped on a phone. `tools/figures/*.py` drew the first versions, and some have been corrected by hand since, so edit the SVG and rebuild.
 
 ## Editing a guide
 Markup notes are at the top of `tools/build.py`. The builder keeps page order and headings the same everywhere: ranks come before merit badges, and every guide runs requirements, More help, Sources, Progress tracker.
