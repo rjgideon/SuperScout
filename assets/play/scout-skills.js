@@ -209,7 +209,7 @@
       function label() { how.textContent = "Site " + (lv + 1) + " of " + LV.length; }
       svgBox.addEventListener("pointerdown", function (e) {
         function at(ev) { var r = svgBox.getBoundingClientRect(); mv((ev.clientX - r.left) / r.width * 480, (ev.clientY - r.top) / r.height * 300); }
-        if (lv >= LV.length) return; at(e); e.preventDefault();
+        if (lv >= LV.length) return; at(e); e.preventDefault(); wrap.focus({ preventScroll: true });
         function up() { window.removeEventListener("pointermove", at); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up); }
         window.addEventListener("pointermove", at); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
       });

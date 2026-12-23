@@ -431,7 +431,7 @@
         if (n === 30) { over = true; if (beat) stopBeat(); b.disabled = true; fb.reset(); api.finish(inZone, 27, "<p>If you’re trained, this is where you’d give 2 breaths and start again. If not, keep pushing without a break until help or an AED takes over.</p>", inZone >= 24 ? "Steady as a drum." : "Good effort. Try matching the beat.", true); }
       }
       var b = SS.btn("Push", function (e) { if (e.detail === 0) push(); }); b.style.minHeight = "96px"; b.style.minWidth = "min(100%,260px)"; b.style.fontSize = "26px"; b.style.touchAction = "manipulation";
-      b.addEventListener("pointerdown", function (e) { e.preventDefault(); push(); });
+      b.addEventListener("pointerdown", function (e) { e.preventDefault(); b.focus({ preventScroll: true }); push(); });
       function stopBeat() { clearInterval(beat); beat = null; mb.textContent = "Play a 110 beat"; }
       var mb = SS.btn("Play a 110 beat", function () { if (beat) { stopBeat(); return; } try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); if (audio.resume) audio.resume(); } catch (e) { fb.say(null, "This browser can’t play the beat."); return; } mb.textContent = "Stop the beat"; beat = setInterval(function () { if (!document.contains(mb)) { clearInterval(beat); return; } var o = audio.createOscillator(), g = audio.createGain(); o.frequency.value = 660; g.gain.setValueAtTime(.25, audio.currentTime); g.gain.exponentialRampToValueAtTime(.001, audio.currentTime + .08); o.connect(g); g.connect(audio.destination); o.start(); o.stop(audio.currentTime + .09); }, 60000 / 110); }, "btn-outline");
       draw(0); body.appendChild(art); body.appendChild(cnt); body.appendChild(h("p.pl-actions", b, mb)); body.appendChild(fb); api._t = { push: push };
