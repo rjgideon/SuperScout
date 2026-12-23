@@ -13,14 +13,17 @@ Keep a simple log in your handbook: date, activity, where, and whether it was ou
 
 @item 1b | Leave No Trace from memory
 @todo say the seven Leave No Trace principles from memory and explain how you follow them on outings.
-- Know before you go
-- Choose the right path
-- Trash your trash
-- Leave what you find
-- Be careful with fire
-- Respect wildlife
-- Be kind to other visitors
+| The principle | Short version |
+| Plan ahead and prepare | Know before you go |
+| Travel and camp on durable surfaces | Choose the right path |
+| Dispose of waste properly | Trash your trash |
+| Leave what you find | Leave what you find |
+| Minimize campfire impacts | Be careful with fire |
+| Respect wildlife | Respect wildlife |
+| Be considerate of others | Be kind to other visitors |
 Have one real example from your outings for each.
+!play r-lnt2
+@src Leave No Trace: the 7 Principles | https://lnt.org/7-principles
 @discuss Which principle is hardest for your patrol to follow, and why?
 
 @item 1c | Choose a patrol site
@@ -30,6 +33,7 @@ Have one real example from your outings for each.
 - **Water and bathroom:** within a reasonable walk, but tents at least 200 feet from lakes and streams.
 - **Weather:** shelter from wind; think about where the morning sun will hit.
 - **Others:** space from other groups for privacy and quiet.
+!play r-site
 @q Why not camp in a dry gully?
 @a A rainstorm, even miles away, can fill it with fast water.
 
@@ -54,19 +58,22 @@ Use a fire only where it is allowed, in an existing fire ring, and when you real
 - Build a tepee or log-cabin lay over a small pile of tinder; light it from the upwind side.
 - To put it out: **drown, stir, and feel**. Pour water, stir the ashes, pour again, and hold your hand just above the ashes. If it's warm, it's not out.
 - In a fire ring, leave it clean; in a temporary fire site, scatter cold ashes and restore the spot.
+!play r-fire
 
 @item 2d | Camp stoves
 @todo explain when to use a lightweight stove or a propane stove, set one up and light it (unless fire rules forbid it), and describe its safety rules.
 - **Lightweight backpacking stove:** small, for backpacking and boiling water for one or two people.
 - **Propane stove:** heavier two-burner stove, for cooking patrol meals at a car-camping site.
 Safety: use stoves only with adult supervision, on a stable surface, outdoors (never in a tent), let them cool before refueling, check fittings for leaks, and store fuel away from flames.
+!play r-stove
 @q Why should you never cook in a tent?
 @a Fire risk, and stoves give off carbon monoxide, which can poison you in a closed space.
 
 @item 2e | Plan and cook a hot breakfast or lunch
 @todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and show how to transport, store and prepare the food.
-- Balance your plate: fruits, vegetables, grains, protein and dairy.
-- Keep cold food cold (cooler with ice, at 40 degrees F or colder) and meat separate from other food.
+- Balance your plate: protein, vegetables, fruits, whole grains, and dairy or another calcium source.
+- In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid. The requirement lets you use MyPlate or the current USDA model, so ask your leader which one they'd like you to show.
+- Keep cold food cold (cooler with ice, at 40 degrees F or colder) and keep raw meat apart from other food.
 - Wash hands before cooking; cook meat and eggs all the way through.
 Good nutrition keeps your energy up for hiking and helps you stay warm.
 @discuss What would you cook? Walk through your shopping list and how you'd keep it safe until cooking time.
@@ -79,6 +86,7 @@ The sheet bend joins two ropes, even of different sizes or materials. Example: t
 @item 2g | Bowline
 @todo show the bowline and describe a time you would use it.
 The bowline makes a loop that won't slip or tighten. Example: tying a rope around a tree or around a person in a rescue. Memory story: "The rabbit comes up the hole, around the tree, and back down the hole."
+!play r-whichknot
 
 @section 3 | Navigation | Compass and map, a 5-mile hike, hike safety, and finding direction without a compass.
 
@@ -88,6 +96,7 @@ The bowline makes a loop that won't slip or tighten. Example: tying a rope aroun
 - A compass needle is magnetized and points to magnetic north.
 - To orient a map, line up its north with the compass's north so the map matches the land.
 - Common symbols: trail (dashed line), building, water (blue), contour lines (brown, showing elevation), campground, road types, and vegetation (green).
+!play r-symbols
 @q On a topographic map, what do contour lines that are close together mean?
 @a The land is steep there.
 
@@ -105,6 +114,8 @@ Blisters, dehydration, sunburn, heat or cold, getting lost, traffic on roads, fa
 - **Shadow-stick method:** push a stick into the ground and mark the shadow tip. Wait 15 minutes and mark again. A line from the first mark to the second points roughly east.
 - **Watch method (north of the equator):** point the hour hand at the sun. Halfway between it and 12 is about south (use 1 o'clock during daylight saving time).
 - **North Star:** find the Big Dipper; the two stars at the end of its cup point to Polaris, the North Star.
+!play r-shadow
+@src The Art of Manliness: direction without a compass | https://www.artofmanliness.com/skills/survival/find-direction-without-compass/
 @q In the shadow-stick method, which way does the first mark point?
 @a West. The sun moves east to west, so the shadow moves west to east: first mark is west, second is east.
 
@@ -113,12 +124,15 @@ Blisters, dehydration, sunburn, heat or cold, getting lost, traffic on roads, fa
 @item 4 | Ten kinds of wild animals
 @todo identify or show evidence of at least ten kinds of wild animals (birds, mammals, reptiles, fish, mollusks and so on) where you live or camp. Evidence can be tracks, signs or photos you took.
 Keep a list or photo log with the animal, where you saw it, and how you knew (saw it, track, scat, call, nest). A field guide or nature app helps, but you must be able to tell your leader what each one is.
+!play r-tracks
 
 @section 5 | Swimming and water rescue | Swim safety, the beginner test and reaching and throwing rescues.
 
 @item 5a | Safe swim precautions
 @todo explain the precautions for a safe swim.
 Scouting's **Safe Swim Defense**: a qualified adult supervises; everyone has a health check; a safe swim area is marked; lifeguards and a lookout are posted; swimmers stay in their ability groups; the buddy system is used with regular buddy checks; and everyone follows discipline and the rules.
+!play r-swim
+@src Scouting America: aquatics safety | https://www.scouting.org/health-and-safety/safety-moments/aquatics-safety/
 
 @item 5b | BSA beginner test
 @todo jump feetfirst into water over your head, level off, swim 25 feet on the surface, stop, turn sharply, swim back, and return to where you started.
@@ -128,6 +142,7 @@ Practice at a pool with a lifeguard before the test. Any stroke works; what matt
 @todo show water rescues by reaching with your arm or leg, reaching with an object, and throwing lines and objects.
 !html <figure class="fig"><img src="assets/fig/reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw first.</figcaption></figure>
 Remember: **Reach, throw, row, don't go.** Lie down on the dock to reach, or reach with a pole, paddle or towel. If they're too far, throw a ring buoy, throw bag or anything that floats.
+!play r-rescue
 
 @item 5d | Why not swim out
 @todo explain why you should not try a swimming rescue when you can reach or throw, and why and how a rescuer avoids contact with the victim.
@@ -140,27 +155,33 @@ A panicking person can grab and push a rescuer under, so two people end up in tr
 @item 6a | First aid for more injuries
 @todo show first aid for: an object in the eye; a bite from a warm-blooded animal; puncture wounds (splinter, nail, fishhook); serious burns (second-degree); heat exhaustion; shock; heatstroke, dehydration, hypothermia and hyperventilation.
 | Problem | What to do |
-| Object in the eye | Don't rub. Flush with clean water. If it's stuck, cover both eyes and get help. |
-| Animal bite | Wash well with soap and water, cover, and get medical help. Report it; rabies is a concern. |
+| Object in the eye | Don't rub. Blink, then flush with clean water. If something is stuck in the eye, don't pull it out. Shield it with a cup, or loosely cover both eyes, and get help. Chemicals: flush for at least 15 minutes. |
+| Animal bite | Wash well with soap and running water, cover, and see a doctor. Report it; rabies is a concern. Don't try to catch the animal. |
 | Splinter | Clean, pull out with tweezers, wash and cover. |
-| Nail or puncture | Let it bleed a little, wash, cover, and get medical care (tetanus shot). |
+| Nail or puncture | Wash with soap and water, cover, and ask a doctor about a tetanus shot. If something is deep or still stuck in, leave it in place and get help. |
 | Fishhook | If deep or near the eye, leave it, pad it and get help. |
-| Second-degree burn (blisters) | Cool with running water, don't pop blisters, cover loosely, get medical help. |
-| Heat exhaustion | Shade, cool damp cloths, sips of water, rest. |
-| Heatstroke (hot, confused, may stop sweating) | Emergency: call 911 and cool them fast with water and fanning. |
+| Second-degree burn (blisters) | Cool under running water for 5 to 20 minutes, don't pop the blisters, cover loosely with a clean, dry dressing, and get medical help. |
+| Heat exhaustion | Move to shade, loosen clothes, use cool damp cloths, and give sips of water or a sports drink. No salt tablets. Call 911 if they get worse, refuse water or become confused. |
+| Heatstroke (hot, confused, may stop sweating) | Emergency: call 911 and cool them fast. Cold water up to the neck is best (a tub, a stream or a tarp full of water), with someone holding their head up. If you can't, use cold wet cloths, ice packs and fanning. |
 | Shock | Call 911, have them lie down, keep them warm, and don't give food or drink. |
 | Dehydration | Small sips of water or a sports drink; rest in the shade. |
 | Hypothermia | Get them out of wind and wet, change into dry clothes, warm with blankets and warm (not hot) drinks if alert. |
-| Hyperventilation | Calm them and coach slow, steady breaths. Get help if it doesn't pass. |
+| Hyperventilation | Stay calm and coach slow breaths through pursed lips, as if blowing out a candle. Don't use a paper bag. Call 911 for chest pain, fainting or a first attack that won't stop. |
+!play fa-serious
+@src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
+@src MedlinePlus: hyperventilation | https://medlineplus.gov/ency/article/003071.htm
 @q What's the key difference between heat exhaustion and heatstroke?
-@a Heatstroke is life-threatening: the person is very hot and confused or unconscious. Call 911 and cool them fast.
+@a Heatstroke is life-threatening: the person is very hot and confused or unconscious. Call 911 and cool them fast, in cold water if you can.
 
 @item 6b | Hurry cases
 @todo show what to do for these emergencies: stopped breathing, stroke, severe bleeding and swallowed poison.
 - **Stopped breathing:** call 911, start CPR if trained, and use an AED if one is there.
-- **Stroke:** remember **FAST**: Face drooping, Arm weakness, Speech trouble, Time to call 911.
+- **Stroke:** remember **FAST**: Face drooping, Arm weakness, Speech trouble, Time to call 911. Some groups teach **BE FAST**, which adds sudden trouble with Balance or Eyesight. Note the time it started.
 - **Severe bleeding:** press firmly on the wound with a cloth and keep pressing; call 911. Trained rescuers may use a tourniquet.
 - **Swallowed poison:** call Poison Control (1-800-222-1222) or 911; don't make them throw up unless told to.
+!play fa-hurry
+@src Red Cross: life-threatening bleeding | https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
+@src Red Cross: stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/stroke
 
 @item 6c | Preventing injuries
 @todo explain what you can do on a campout or hike to prevent or lessen the injuries in 6a and 6b.
@@ -170,6 +191,7 @@ Drink water, wear sun protection and layers, use the buddy system, handle tools 
 @todo explain what to do in an accident that needs emergency help at home and in the backcountry. Explain what counts as an emergency and what to tell a responder.
 At home: call 911. In the backcountry: one person stays with the victim, two go for help if possible, and carry written notes.
 Tell responders: **where** you are, **what** happened, **how many** people are hurt, their condition, and what care you've given. Don't hang up until they say so.
+!play r-911
 
 @item 6e | Vehicle accidents
 @todo explain how to respond if you come upon a vehicle accident.
@@ -196,10 +218,13 @@ School health programs and troop sessions often count; check with your Scoutmast
 @item 8b | Respect for the flag
 @todo explain the respect due the U.S. flag.
 Never let it touch the ground; fly it from sunrise to sunset unless it is lit; salute it during the Pledge and anthem; retire worn flags with a dignified ceremony, usually by burning.
+!play r-flag
+@src American Legion: U.S. Flag Code | https://www.legion.org/advocacy/flag-advocacy/flag-code
 
 @item 8c | Earn money for a goal
 @todo with your parent or guardian, decide on an amount to earn based on the cost of a specific item. Make a written plan, follow it (changes are allowed), and discuss what changed and whether you reached your goal.
 Example: earn $60 for a sleeping pad by doing yard work for two neighbors. Write down how much, by when, and how.
+!play r-save
 
 @item 8d | Compare prices
 @todo compare the cost of your item at three or more places and decide where to buy it. After 8c, decide whether to spend the money as planned, save some or all of it, or use it for something else.
@@ -213,6 +238,7 @@ Connect it to "help other people at all times" and your duty to country and comm
 @item 9a | The three R's
 @todo explain the three R's of personal safety and protection.
 Recognize, Resist, Report. Recognize when something or someone seems unsafe (online too), resist by saying no and getting away, and report it to a trusted adult.
+!play r-rrr
 
 @item 9b | Bullying
 @todo describe bullying and what to do when someone bullies you or another person.

@@ -8,6 +8,7 @@
 @item 1 | Six months active
 @todo be active in your troop for at least six months as a Life Scout.
 !html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>The last rank on the trail.</figcaption></figure>
+!play r-dates
 
 @section 2 | Scout spirit and references | Living the Oath and Law, and people who will recommend you.
 
@@ -26,6 +27,7 @@ Ask each person first, and give them a heads-up that someone may contact them.
 @item 3 | Twenty-one merit badges
 @todo earn a total of 21 merit badges (ten more than Life), including the 13 Eagle-required badges listed below as 3a to 3m. For the "or" groups, only one badge counts toward the 13; extras count as electives.
 The other eight badges can be any you choose. Study guides for Eagle-required badges are being added to [the merit badge list](index.html#badges).
+!play r-badges
 > Citizenship in Society was discontinued on February 27, 2026, which dropped the Eagle-required list from 14 to 13 and raised electives from 7 to 8. A Life Scout who started it before that date may, with council approval, count it toward Eagle if it is finished by December 31, 2026. Check with your Scoutmaster and council if this applies to you.
 @q You earned both Environmental Science and Sustainability. How do they count?
 @a One counts as Eagle-required (3i); the other counts as one of your eight electives.
@@ -92,6 +94,10 @@ Same list as Star and Life, except **bugler and assistant patrol leader don't co
 - **Do the project:** lead your team. Your job is to lead, not to do all the work yourself.
 - **Report:** what happened, changes from the plan, hours worked, and what you learned. Get signatures.
 Common ideas: building benches or trail markers for a park, a food or clothing drive, a little library, refurbishing a playground. The important part is **leadership**: planning, directing others and solving problems.
+The project can't be only a fundraiser, can't benefit a business, and usually can't be routine work the place does anyway. There is no required number of hours.
+!play r-project
+!play r-projorder
+@src Guide to Advancement, section 9: the Eagle Scout rank | https://filestore.scouting.org/filestore/pdf/gta-section-9.pdf
 > Use the current workbook from Scouting America's website and talk with your district's Eagle advisor or coach early. Keep digital and paper copies of every signed page.
 @discuss How will you show you led the project, not just worked on it?
 

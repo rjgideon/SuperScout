@@ -165,6 +165,7 @@
       },
       star: function (n) { save(id, n); label(); document.dispatchEvent(new CustomEvent('ss-stars')); }
     };
+    g.api = api;
     g.mount(body, api);
   }
   SS.mountAll = function (root) { [].forEach.call((root || document).querySelectorAll('[data-play]'), mount); };
@@ -496,11 +497,11 @@
           return o.scenes.length > 1 ? h('strong', 'All cases done!') : null;
         }
         var tray = h('div.pl-tray', { 'aria-label': 'Things you can use' }, SS.shuffle(s.tools).map(function (id) {
-          var T = o.tools[id], b = h('button.pl-tool', { type: 'button', onclick: function () { use(id, b); } }, h('span.pl-ico', { html: T.icon, 'aria-hidden': 'true' }), h('span', T.label));
+          var T = o.tools[id], b = h('button.pl-tool', { type: 'button', 'data-t': id, onclick: function () { use(id, b); } }, h('span.pl-ico', { html: T.icon, 'aria-hidden': 'true' }), h('span', T.label));
           SS.drag(b, { targets: function () { return [art]; }, drop: function () { use(id, b); } });
           return b;
         }));
-        var hint = h('button.pl-hintb', { type: 'button', onclick: function () { slips++; var n = needs()[0]; [].forEach.call(tray.children, function (b) { if (b.textContent === o.tools[n].label) { b.classList.add('hint'); setTimeout(function () { b.classList.remove('hint'); }, 1800); } }); fb.say(null, 'Look for: <strong>' + o.tools[n].label + '</strong>.'); } }, 'Need a hint?');
+        var hint = h('button.pl-hintb', { type: 'button', onclick: function () { slips++; var n = needs()[0]; [].forEach.call(tray.children, function (b) { if (b.getAttribute('data-t') === n) { b.classList.add('hint'); setTimeout(function () { b.classList.remove('hint'); }, 1800); } }); fb.say(null, 'Look for: <strong>' + o.tools[n].label + '</strong>.'); } }, 'Need a hint?');
         draw(); meter(); prompt();
         stage.appendChild(h('div.pl-sim',
           h('div.pl-simart', art, barBox),

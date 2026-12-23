@@ -9,6 +9,7 @@
 @todo be active in your troop for at least four months as a First Class Scout.
 !html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>Star is the first of the three leadership ranks.</figcaption></figure>
 "Active" usually means you're registered, in good standing, and taking part as your troop expects. If you have school sports or a job, talk with your Scoutmaster; active doesn't mean perfect attendance. Count from the date of your First Class board of review.
+!play r-dates
 @q You passed your First Class board of review on March 10. When is the earliest you could finish the four months?
 @a July 10.
 
@@ -37,6 +38,7 @@
 - Camping
 - Family Life
 Citizenship in Society was removed from this list on February 27, 2026, when Scouting America discontinued it. Study guides for these badges are being added to [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
+!play r-badges
 @q You've earned Swimming and Hiking. How many Eagle-required badges is that for Star?
 @a Only one counts as Eagle-required, because they're in the same "or" group. The other still counts as one of your six badges.
 
@@ -54,6 +56,8 @@ Troop service projects, helping with another Scout's Eagle project, and communit
 Patrol leader, assistant senior patrol leader, senior patrol leader, troop guide, Order of the Arrow troop representative, den chief, scribe, librarian, historian, quartermaster, bugler, junior assistant Scoutmaster, chaplain aide, instructor, webmaster, outdoor ethics guide.
 Venturing crew and Sea Scout ship members and Lone Scouts have their own lists in the official requirements. **Assistant patrol leader does not count.**
 Before you start, ask your Scoutmaster what the job involves and what "doing it well" looks like.
+!play r-jobs
+!play r-counts
 @discuss Which position interests you? What would you do to make the troop better in that role?
 
 @section 6 | Personal safety | Child abuse prevention and personal safety awareness.

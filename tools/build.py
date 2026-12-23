@@ -82,7 +82,7 @@ def emblem(key, num=None):
 def load_games():
     """Find SS.add('id', SS.kind({ title: '...' in assets/play/*.js."""
     games, needs = {}, {}
-    pat = re.compile(r"SS\.add\('([^']+)',\s*SS\.(\w+)\(\{\s*title:\s*'((?:[^'\\]|\\.)*)'(?:,\s*kind:\s*'([^']*)')?")
+    pat = re.compile(r"""SS\.add\(["']([^"']+)["'],\s*SS\.(\w+)\(\{\s*title:\s*(?:'((?:[^'\\]|\\.)*)'|"([^"]*)")(?:,\s*kind:\s*["']([^"']*)["'])?""")
     for f in sorted(os.listdir(PLAY)):
         if not f.endswith('.js') or f == 'play.js':
             continue
@@ -90,9 +90,10 @@ def load_games():
         m = re.match(r'// needs: (.+)', src)
         needs[f] = m.group(1).split() if m else []
         found = pat.findall(src)
-        if len(found) != src.count("SS.add('"):
-            sys.exit('%s: every activity must start SS.add(\'id\', SS.kind({ title: \'...\'  (found %d of %d)' % (f, len(found), src.count("SS.add('")))
-        for gid, kind, title, custom in found:
+        if len(found) != len(re.findall(r"SS\.add\([\"']", src)):
+            sys.exit('%s: every activity must start SS.add(\'id\', SS.kind({ title: \'...\'  (found %d of %d)' % (f, len(found), len(re.findall(r"SS\.add\([\"']", src))))
+        for gid, kind, t1, t2, custom in found:
+            title = t1 or t2
             if gid in games:
                 sys.exit('activity id used twice: ' + gid)
             games[gid] = {'title': title.replace("\\'", "'"), 'kind': custom or KINDS.get(kind, 'Try it'), 'file': f}
@@ -380,7 +381,7 @@ def planned(p):
 
 
 def activities(ranks, badges):
-    total = sum(len(r['used']) for r in ranks + badges)
+    total = len({g for r in ranks + badges for g in r['used']})
     o = [head('Activities | ' + SITE, 'Every hands-on activity on Super Scout in one place: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities')]
     o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
     o.append('<div class="guide-title">%s<div><p class="eyebrow">Learn by doing</p>\n<h1>Activities</h1></div></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
@@ -392,7 +393,7 @@ def activities(ranks, badges):
                     emblem(r['key'], i + 1 if gid == 'ranks' else None), r['file'], r['title'],
                     ''.join('<li><a href="%s#play-%s">%s</a><span class="act-kind">%s</span><span class="act-stars" data-stars="%s"></span></li>' % (r['file'], g, html.escape(GAMES[g]['title'], quote=False), GAMES[g]['kind'], g) for g in r['used'])))
         o.append('</div></div></section>')
-    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script>document.querySelectorAll("[data-stars]").forEach(function(e){var n=SS.best(e.getAttribute("data-stars"));e.innerHTML=SS.starRow(n);e.setAttribute("role","img");e.setAttribute("aria-label",n+" of 3 stars");window.st=(window.st||0)+n;});document.querySelector("[data-star-total]").textContent=(window.st||0)+" of %d stars";</script>\n' % (total * 3)))
+    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script>document.querySelectorAll("[data-stars]").forEach(function(e){var n=SS.best(e.getAttribute("data-stars"));e.innerHTML=SS.starRow(n);e.setAttribute("role","img");e.setAttribute("aria-label",n+" of 3 stars");window.sg=window.sg||{};window.sg[e.getAttribute("data-stars")]=n;});document.querySelector("[data-star-total]").textContent=Object.keys(window.sg||{}).reduce(function(a,k){return a+window.sg[k]},0)+" of %d stars";</script>\n' % (total * 3)))
     return '\n'.join(o)
 
 
@@ -408,7 +409,7 @@ def main():
             open(os.path.join(ROOT, r['file']), 'w', encoding='utf-8').write(page)
             print('%-34s %3d items %3d activities %3d sources' % (r['file'], r['n'], len(r['used']), len({x[1] for s in r['sections'] for it in s['items'] for x in it['src']} | {x[1] for x in r['sources']})))
     allb = sorted([(r['title'], card(r)) for r in badges] + [(p[0], planned(p)) for p in PLANNED])
-    total = sum(len(r['used']) for r in ranks + badges)
+    total = len({g for r in ranks + badges for g in r['used']})
     t = open(os.path.join(TOOLS, 'index.html'), encoding='utf-8').read()
     chips = '\n'.join('<li><button class="chip" type="button" data-filter="%s" aria-pressed="%s">%s</button></li>' % (g, 'true' if g == 'all' else 'false', n)
                       for g, n in [('all', 'All'), ('eagle', 'Eagle-required')] + GROUPS)

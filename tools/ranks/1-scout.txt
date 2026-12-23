@@ -28,6 +28,8 @@ A Scout is **trustworthy, loyal, helpful, friendly, courteous, kind, obedient, c
 ## Motto and slogan
 The motto is **Be Prepared**: be ready in mind and body for whatever comes. The slogan is **Do a Good Turn Daily**: help someone every day without being asked.
 Memory trick: practice the Law in groups of three (trustworthy, loyal, helpful / friendly, courteous, kind / obedient, cheerful, thrifty / brave, clean, reverent).
+!play r-oath
+!play r-law
 @discuss Which point of the Scout Law is hardest for you, and why? What is a Good Turn you could do this week?
 @q What are the three duties in the Scout Oath?
 @a Duty to God and country, duty to other people, and duty to yourself (staying physically strong, mentally awake and morally straight).
@@ -45,9 +47,10 @@ Scout spirit means living the Oath and Law every day, not only at troop meetings
 
 @item 1c | Scout sign, salute and handshake
 @todo show the Scout sign, salute and handshake, and explain when to use each.
-- **Scout sign:** raise your right hand to shoulder height, palm forward, three middle fingers up, thumb holding down the little finger. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
+- **Scout sign:** raise your right hand, palm forward, with your upper arm level and your forearm straight up. Hold three middle fingers up, thumb holding down the little finger. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
 - **Scout salute:** same hand shape, but touch your fingertips to your eyebrow or the brim of your hat. Use it to salute the U.S. flag when you are in uniform.
 - **Scout handshake:** shake with your **left** hand, the hand closest to your heart, as a sign of friendship. Use it to greet other Scouts and leaders.
+!play r-sign
 @q When do you use the Scout salute?
 @a To salute the U.S. flag, for example during a flag ceremony or the Pledge of Allegiance, when you are in uniform.
 
@@ -67,15 +70,19 @@ It matters because First Class is the goal of your first year or so in Scouting.
 ## The Outdoor Code
 As an American, I will do my best to: be clean in my outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded.
 ## Leave No Trace Seven Principles
-- Know before you go (plan ahead and prepare)
-- Choose the right path (travel and camp on durable surfaces)
-- Trash your trash (dispose of waste properly)
-- Leave what you find
-- Be careful with fire (minimize campfire impacts)
-- Respect wildlife
-- Be kind to other visitors
+| The principle | Short version |
+| Plan ahead and prepare | Know before you go |
+| Travel and camp on durable surfaces | Choose the right path |
+| Dispose of waste properly | Trash your trash |
+| Leave what you find | Leave what you find |
+| Minimize campfire impacts | Be careful with fire |
+| Respect wildlife | Respect wildlife |
+| Be considerate of others | Be kind to other visitors |
+The left side is the wording used by the Leave No Trace organization. The right side is the shorter set made for kids, which is easier to memorize.
+!play r-lnt
 ## How they differ
 The Outdoor Code is a **promise about attitude**: how you will think and act outdoors. Leave No Trace is a **set of practical skills**: specific things you do so the land looks like nobody was there. The Code is the why; Leave No Trace is the how.
+@src Leave No Trace: the 7 Principles | https://lnt.org/7-principles
 @q Which is a personal promise and which is a set of practical methods?
 @a The Outdoor Code is the promise. Leave No Trace gives the practical methods for keeping that promise.
 
@@ -87,6 +94,7 @@ I pledge allegiance to the Flag of the United States of America, and to the Repu
 - **Indivisible:** cannot be split apart.
 - **Liberty and justice for all:** freedom and fairness for every person.
 Face the flag, stand at attention, and put your right hand over your heart. In uniform, give the Scout salute instead.
+!play r-pledge
 @q What does "indivisible" mean in the Pledge?
 @a The nation cannot be divided; the states stay united as one country.
 
@@ -99,6 +107,7 @@ Your troop is run by youth, not adults. Adults coach and keep everyone safe; Sco
 - **Patrol leaders:** lead each patrol and represent it at the patrol leaders' council.
 - **Patrol leaders' council (PLC):** plans the troop's meetings and outings.
 - **Scoutmaster:** the adult who trains and guides youth leaders.
+!play r-who
 @q Who plans the troop's meetings and outings?
 @a The patrol leaders' council, led by the senior patrol leader, with coaching from the Scoutmaster.
 
@@ -109,6 +118,7 @@ Your troop is run by youth, not adults. Adults coach and keep everyone safe; Sco
 - **You are reviewed** at a board of review for each rank after Scout.
 - **You are recognized**, usually at a court of honor.
 Testing is not a written exam. You show what you can do or explain what you know.
+!play r-steps
 @q What happens at a board of review?
 @a A few adults from the troop committee talk with you about your experiences in the troop and how the rank went. It is a conversation, not a retest of skills.
 
@@ -158,6 +168,8 @@ A name, flag and yell give your patrol an identity. They help you feel like a te
 | Two half-hitches | Ties a rope to a post or ring | Tying a dining fly line to a tree |
 | Taut-line hitch | A loop you can slide to tighten or loosen | Tent guylines |
 Square knot memory trick: right over left and under, then left over right and under. If it looks lumpy and twisted, you tied a granny knot.
+!play r-square
+!play r-whichknot
 @q Why use a taut-line hitch on tent lines?
 @a Because it slides to adjust tension but holds under load. You can tighten a line that sags overnight without retying it.
 
@@ -181,6 +193,7 @@ Fuse only with an adult nearby, away from your face. Melted plastic is very hot 
 - A sharp knife is safer than a dull one, because you don't have to force it.
 - Never throw a knife or carry one where knives are banned, like school.
 Many troops use a **Totin' Chip** card to show you have learned knife, saw and ax safety. Breaking the rules can mean losing the privilege.
+!play r-circle
 @q What is a blood circle?
 @a The area you could reach with your arm and an open blade. Check it before cutting, and make sure no one is inside it.
 
@@ -194,6 +207,7 @@ Remember the three R's:
 - **Resist** by saying no and getting away.
 - **Report** to a parent or another adult you trust.
 If anyone, including an adult, ever makes you feel uncomfortable or asks you to keep a secret from your parents, tell a trusted adult. It is never your fault.
+!play r-rrr
 @q What are the three R's of personal safety?
 @a Recognize, Resist, Report.
 

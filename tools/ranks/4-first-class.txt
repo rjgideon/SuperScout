@@ -18,8 +18,10 @@ Campers can trample plants, cause erosion, leave trash, feed wildlife by acciden
 @section 2 | Patrol cook | Planning a menu, budgeting, equipment, food safety and cooking for your patrol.
 
 @item 2a | Plan a campout menu
-@todo help plan a menu for one campout with at least one breakfast, one lunch and one dinner, and cooking for at least two of those meals. Explain how it follows MyPlate or USDA guidelines and meets nutrition needs.
-Sample: pancakes, sausage and fruit for breakfast; sandwiches, carrots and an apple for lunch; chili, cornbread and salad for dinner. Check every meal has grains, protein, fruits or vegetables, and a dairy option.
+@todo help plan a menu for one campout with at least one breakfast, one lunch and one dinner, and cooking for at least two of those meals. Explain how it follows MyPlate or the current USDA model and meets nutrition needs.
+Sample: pancakes, sausage and fruit for breakfast; sandwiches, carrots and an apple for lunch; chili, cornbread and salad for dinner. Check that every meal has protein, fruits or vegetables, whole grains, and a dairy option.
+In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid in place of the MyPlate picture. Either one can guide your menu, so ask your leader which to show.
+!play r-menu
 
 @item 2b | Budget and shopping list
 @todo using your menu, make a budget and a list of how much food you need to feed three or more youth, and get the ingredients.
@@ -36,6 +38,7 @@ Think through each recipe: pots and pans, spatula, ladle, cutting board, knife, 
 - Use separate cutting boards for raw meat and vegetables.
 - Cook meat and eggs fully; refrigerate leftovers fast or toss them.
 - Pack out all trash and recycling; strain and scatter wastewater 200 feet from water.
+!play r-cooler
 
 @item 2e | Serve as cook
 @todo on one campout, serve as the cook. Supervise your helpers using a stove or building a fire, cook the breakfast, lunch and dinner you planned, and supervise cleanup.
@@ -61,6 +64,7 @@ Lash when you need a sturdy temporary structure: a camp table, tripod or flagpol
 - **Shear lashing:** joins two poles side by side, to make an A-frame or extend a pole.
 - **Diagonal lashing:** joins poles that cross at an angle and would spring apart, like the brace on a frame.
 Each lashing has wraps (around the poles) and fraps (between the poles to tighten).
+!play r-lash
 @q What's the difference between wraps and fraps?
 @a Wraps go around the poles to bind them; fraps go between the poles, around the wraps, to pull them tight.
 
@@ -74,6 +78,7 @@ Ideas: a washstand, a pot rack, a tripod for a lantern, a camp table, a flagpole
 @todo using a map and compass, finish an orienteering course of at least one mile that requires measuring the height or width of things (like a tree, tower, canyon or ditch).
 !html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
 Measure height with the stick method: hold a stick at arm's length and line up the top and bottom of the tree, then turn the stick sideways and have a buddy walk to where the top of the stick lands; measure that distance. Know your **pace**: count your steps over 100 feet so you can measure distance by walking.
+!play r-height
 
 @item 4b | GPS navigation
 @todo on a campout or hike, use a handheld GPS, a phone GPS app or another electronic navigation system to find where you are, a destination and the route there, then follow it.
@@ -96,10 +101,14 @@ National Weather Service (weather.gov), a weather radio, a trusted weather app o
 - **Wind shifts and a sudden temperature drop:** a front is coming; secure camp, get rain gear out.
 - **A ring around the sun or moon, or thickening high clouds:** rain may arrive within a day.
 - **Thunder:** if you can hear it, you're close enough to be struck. Seek shelter and wait 30 minutes after the last thunder.
+Inside a sturdy building or a hard-topped vehicle is the only safe place in lightning. A tent, tarp or picnic shelter gives no protection.
+!play r-storm
+@src National Weather Service: lightning safety outdoors | https://www.weather.gov/safety/lightning-outdoors
 
 @item 5d | Extreme weather in your area
 @todo describe extreme weather where you live (like tornadoes, floods, blizzards, extreme heat or hurricanes), how to judge the risk ahead of time, backup plans, and how to prepare and respond.
 Think through your region's biggest risks. For each: watch versus warning, where you'd take shelter, a backup plan for the outing and what to pack.
+!play r-watch
 @q What's the difference between a watch and a warning?
 @a A watch means conditions are right for the event; a warning means it is happening or about to, so take action now.
 
@@ -107,16 +116,31 @@ Think through your region's biggest risks. For each: watch versus warning, where
 
 @item 6a | BSA swimmer test
 @todo pass the BSA swimmer test.
-Jump feetfirst into water over your head. Swim 75 yards in a strong stroke (sidestroke, breaststroke, trudgen or crawl), then 25 yards with an easy resting backstroke, without stopping. Then float, resting, as long as you can. Practice the whole test with a lifeguard first.
+Jump feetfirst into water over your head, level off, and swim 75 yards in a strong manner (sidestroke, breaststroke, trudgen or crawl). Then swim 25 yards with an easy, resting backstroke. Do all 100 yards in one swim without stops, with at least one sharp turn. Then rest by floating. Practice the whole test with a lifeguard first.
+!play r-lap
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
 
 @item 6b | Safe trip afloat
 @todo explain the precautions for a safe trip afloat.
-Scouting's **Safety Afloat**: qualified supervision; health check; swimming ability; everyone wears a properly fitted life jacket; boats are in good shape; a float plan is filed; the group is prepared for weather and emergencies; and everyone follows discipline.
+Scouting's **Safety Afloat** has nine points:
+1. **Qualified supervision** by a trained adult
+2. **Personal health review** for everyone
+3. **Swimming ability**, shown by a yearly swim test
+4. **Life jackets**, properly fitted and worn by everyone
+5. **Buddy system**, with buddy boats too
+6. **Skill proficiency:** everyone knows how to handle the boat first
+7. **Planning:** a float plan, a weather check and a backup plan
+8. **Equipment** that suits the water and is in good shape
+9. **Discipline:** rules only work when people follow them
+!play r-afloat
+@src Scouting America: Safety Afloat | https://www.scouting.org/Home/OutdoorProgram/Safety/safety-afloat.aspx
+@src Scouting America: aquatics safety | https://www.scouting.org/health-and-safety/safety-moments/aquatics-safety/
 
 @item 6c | Parts of a boat and paddle
 @todo name the basic parts of a canoe, kayak or other boat, and of a paddle or oar.
 - **Boat:** bow (front), stern (back), port (left), starboard (right), hull, keel, gunwales (top edges), thwarts (crossbars), seats.
 - **Paddle:** grip, shaft, throat, blade, tip.
+!play r-boat
 
 @item 6d | Body position in a boat
 @todo describe how to position your body in a boat depending on its type and size, and why it matters.
@@ -134,30 +158,40 @@ The tender stays on shore and holds the line; the rescuer swims out with a float
 - **Head:** a gauze pad held with a triangle bandage.
 - **Upper arm:** pad, then a roller or triangle bandage.
 - **Collarbone:** arm in a sling with a second bandage around the chest to hold it still.
+After any bandage, check fingers or toes past it. If they turn cold, numb or blue, it's too tight.
+!play r-bandage
+@src Red Cross: muscle, bone and joint injuries | https://www.redcross.org/take-a-class/resources/learn-first-aid/muscle-bone-joint-injury
 
 @item 7b | Moving an injured person
 @todo by yourself and with a partner, show how to move someone from a smoke-filled room, and how to carry someone with a sprained ankle at least 25 yards.
 - **Smoke:** stay low where air is cleaner; drag the person by the shoulders or by their clothing, protecting their head.
 - **Sprained ankle:** walking assist (their arm over your shoulders), or a two-person seat carry.
 Move someone only when staying would be more dangerous.
+!play r-carry
 
 @item 7c | Heart attack signs and CPR
 @todo name the five most common signs of a heart attack, and explain the steps of CPR.
 !html <figure class="fig"><img src="assets/fig/cpr.svg" alt="Hand position for chest compressions and the steps of hands-only CPR" loading="lazy"><figcaption>Take a CPR class to practice for real.</figcaption></figure>
 ## Warning signs
-- Pressure, squeezing or pain in the center of the chest
-- Pain spreading to the shoulders, arms, back, neck or jaw
+The CDC lists five main symptoms:
+- Chest pain or discomfort: pressure, squeezing or fullness
+- Feeling weak, light-headed or faint, maybe with a cold sweat
+- Pain or discomfort in the jaw, neck or back
+- Pain or discomfort in one or both arms or shoulders
 - Shortness of breath
-- Cold sweat, nausea or lightheadedness
-- Unusual tiredness or a feeling that something is very wrong
+Unusual tiredness, nausea or vomiting can happen too, and are more likely in women. Call 911 right away. Don't wait to see if it passes.
 ## CPR steps
-Check the scene, tap and shout, call 911 and get an AED, check breathing. If they're not breathing normally: push hard and fast in the center of the chest (about 100 to 120 a minute, at least 2 inches deep for adults), and give rescue breaths if trained. Use the AED as soon as it arrives. Real CPR training from a certified instructor is the best way to learn.
+Check the scene, tap and shout, call 911 and get an AED, check breathing. If they're not breathing normally: push hard and fast in the center of the chest (about 100 to 120 a minute, at least 2 inches deep for adults), and let the chest rise all the way back up. If you're trained, give 2 breaths after every 30 pushes. If not, keep pushing without stopping. Use the AED as soon as it arrives. Real CPR training from a certified instructor is the best way to learn.
+!play r-cpr
+@src CDC: heart attack symptoms | https://www.cdc.gov/heart-disease/about/heart-attack.html
+@src Red Cross: CPR steps | https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps
 @q What does an AED do?
 @a It checks the heart's rhythm and can deliver a shock to restore a normal heartbeat. It talks you through each step.
 
 @item 7d | Home utilities
 @todo name the utilities in your home or meeting place, describe their hazards, and how to respond to emergencies with them.
-Electricity, natural gas or propane, water, and sometimes heating oil. Know where the breaker box, water shutoff and gas shutoff are. If you smell gas, get everyone out and call the gas company or 911 from outside. Stay away from downed power lines.
+Electricity, natural gas or propane, water, and sometimes heating oil. Know where the breaker box, water shutoff and gas shutoff are. If you smell gas, get everyone out and call the gas company or 911 from outside. Don't flip switches or use a phone inside, because a spark can light gas. Stay at least 35 feet from downed power lines.
+!play r-gas
 
 @item 7e | Home emergency plan
 @todo make an emergency action plan for your home that covers fire, storm, power outage and water outage.
@@ -166,7 +200,9 @@ Include two ways out of each room, a meeting place outside, where to shelter in 
 @item 7f | Safe drinking water in an emergency
 @todo explain how to get safe water to drink in an emergency.
 !html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>The same methods work at home in an emergency.</figcaption></figure>
-Store a gallon per person per day. To treat water: boil it at a rolling boil for at least one minute, use a filter rated for the job, or use treatment tablets or chemicals as directed. Water heaters and ice cubes are emergency sources at home.
+Store a gallon per person per day. To treat water: boil it at a rolling boil for one minute (three minutes above 6,500 feet), or use treatment tablets or plain household bleach exactly as directed and wait 30 minutes. Many filters stop germs like Giardia but not viruses, so treat the water after filtering. Water heaters and ice cubes are emergency sources at home. None of this removes fuel or chemicals, so find another source if water smells odd.
+!play r-water
+@src CDC: make water safe in an emergency | https://www.cdc.gov/water-emergency/about/index.html
 
 @section 8 | Fitness | Staying active.
 

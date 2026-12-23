@@ -1,0 +1,139 @@
+/* Shared drawings and icons for the care simulations. Flat, mild and friendly on purpose. */
+(function () {
+  'use strict';
+  var A = SS.art = {};
+  A.skins = ['#F2C9A5', '#C98F62', '#8A5A3B', '#E0AC7E', '#A9714B'];
+  function dark(hex, f) { return '#' + [1, 3, 5].map(function (i) { return ('0' + Math.round(parseInt(hex.substr(i, 2), 16) * (f || 0.72)).toString(16)).slice(-2); }).join(''); }
+  A.dark = dark;
+  function wrap(inner, bg) { return '<svg viewBox="0 0 360 280" xmlns="http://www.w3.org/2000/svg"><rect width="360" height="280" fill="' + (bg || '#E3F0EA') + '"/>' + inner + '</svg>'; }
+  A.wrap = wrap;
+  /* body part from thick rounded strokes: outlines first, then fill, so the joints blend */
+  function limb(parts, skin) {
+    var o = dark(skin), a = '', b = '';
+    parts.forEach(function (p) { a += '<path d="' + p[0] + '" stroke="' + o + '" stroke-width="' + (p[1] + 5) + '"/>'; b += '<path d="' + p[0] + '" stroke="' + skin + '" stroke-width="' + p[1] + '"/>'; });
+    return '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' + a + b + '</g>';
+  }
+  var ARM = [['M-30 150 L120 152', 92], ['M100 152 L222 152', 72], ['M214 152 L248 152', 84], ['M264 122 L316 112', 19], ['M270 141 L334 136', 20], ['M270 161 L330 163', 20], ['M264 180 L314 189', 18], ['M228 122 L262 88', 22]];
+  A.arm = function (skin) { return '<rect x="-10" y="92" width="60" height="122" rx="10" fill="#4A6B8A"/>' + limb(ARM, skin) + '<path d="M-10 92h52q10 60 0 122h-52z" fill="#5B7FA3" stroke="#3B5873" stroke-width="3"/>' + '<g fill="none" stroke="' + dark(skin) + '" stroke-width="2" stroke-linecap="round"><path d="M322 107l8-1M338 131l8 0M334 158l8 1M318 186l7 2"/></g>'; };
+  A.knee = function (skin) { return limb([['M-30 96 L196 112', 100], ['M200 112 L214 320', 84]], skin) + '<path d="M-10 40L92 48q12 54 0 112L-10 152z" fill="#7A8F5A" stroke="#56683B" stroke-width="3"/><path d="M176 92q22-16 46 0M170 136q26 18 54-2" fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>'; };
+  A.foot = function (skin) { return limb([['M130 -30 L128 170', 76], ['M124 200 L262 214', 58], ['M118 206 L122 208', 80], ['M262 216 L290 220', 44]], skin) + '<g fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round"><path d="M286 200q10 6 12 14M118 160q-6 10 0 18" opacity=".7"/></g><rect y="250" width="360" height="30" fill="#B9A27A"/>'; };
+  A.sole = function (skin) { return limb([['M178 236 L180 150', 96], ['M184 150 L186 104', 112], ['M140 62 L140 60', 34], ['M172 48 L172 46', 30], ['M200 48 L200 46', 28], ['M224 58 L224 56', 26], ['M244 74 L244 72', 24]], skin); };
+  A.palm = function (skin) { return limb([['M176 310 L178 190', 118], ['M130 150 L118 74', 32], ['M164 140 L160 48', 33], ['M200 140 L204 54', 32], ['M232 154 L246 84', 29], ['M128 214 L70 162', 36]], skin) + '<path d="M130 176q40 22 96 0M134 214q20-24 44-22" fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>'; };
+  /* o: {skin,hair,shirt,mood:'ok|worry|pain|faint|panic',droop,red,pale,tilt,extra(under face),over} */
+  A.bust = function (o) {
+    var s = o.pale ? '#D9D6CE' : o.skin, d = dark(s), hr = o.hair || '#3A2A20', m = o.mood || 'worry';
+    var eyes = m === 'faint' ? '<path d="M146 122q8 6 16 0M198 122q8 6 16 0" stroke="#2A2A2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
+      : '<g fill="#fff" stroke="#2A2A2A" stroke-width="1.5"><ellipse cx="154" cy="122" rx="10" ry="' + (m === 'panic' ? 10 : 7) + '"/><ellipse cx="206" cy="122" rx="10" ry="' + (m === 'panic' ? 10 : 7) + '"/></g><circle cx="155" cy="123" r="4" fill="#2A2A2A"/><circle cx="207" cy="123" r="4" fill="#2A2A2A"/>';
+    var brow = m === 'ok' ? '<path d="M142 107q12-6 24 0M194 107q12-6 24 0"' : '<path d="M142 110q12-9 24-6M194 104q12-3 24 6"';
+    var mouth = o.droop ? '<path d="M158 168q16 0 24-2 14-2 20 10"' : m === 'ok' ? '<path d="M158 162q22 18 44 0"' : m === 'panic' ? '<path d="M168 162q12-8 24 0 4 16-12 16-16 0-12-16z"' : m === 'faint' ? '<path d="M164 170h30"' : '<path d="M160 172q20-14 40 0"';
+    return '<g' + (o.tilt ? ' transform="rotate(' + o.tilt + ' 180 200)"' : '') + '>' +
+      '<path d="M70 300q0-84 84-92h52q84 8 84 92z" fill="' + (o.shirt || '#B4531A') + '" stroke="' + dark(o.shirt || '#B4531A') + '" stroke-width="3"/>' +
+      '<path d="M156 176v38q24 18 48 0v-38z" fill="' + s + '" stroke="' + d + '" stroke-width="3"/>' + (o.extra || '') +
+      '<ellipse cx="180" cy="122" rx="64" ry="74" fill="' + s + '" stroke="' + d + '" stroke-width="3"/>' +
+      '<ellipse cx="115" cy="126" rx="10" ry="15" fill="' + s + '" stroke="' + d + '" stroke-width="3"/><ellipse cx="245" cy="126" rx="10" ry="15" fill="' + s + '" stroke="' + d + '" stroke-width="3"/>' +
+      (o.red ? '<g fill="#D9462B" opacity=".42"><ellipse cx="140" cy="146" rx="20" ry="13"/><ellipse cx="220" cy="146" rx="20" ry="13"/><ellipse cx="180" cy="82" rx="40" ry="14"/><ellipse cx="180" cy="140" rx="9" ry="12"/></g>' : '') +
+      '<path d="M116 110q-6-66 64-68t66 66q-14-34-46-38-52 2-84 40z" fill="' + hr + '"/>' + eyes + brow + ' stroke="' + hr + '" stroke-width="4" fill="none" stroke-linecap="round"/>' +
+      '<path d="M180 128q-8 16 2 20" stroke="' + d + '" stroke-width="3" fill="none" stroke-linecap="round"/>' + mouth + ' stroke="#7A2E22" stroke-width="4" fill="' + (m === 'panic' ? '#7A2E22' : 'none') + '" stroke-linecap="round"/>' + (o.over || '') + '</g>';
+  };
+  /* person lying on their back, seen from the side. o:{skin,hair,shirt,feetUp,blanket,side} */
+  A.lying = function (o) {
+    var s = o.pale ? '#D9D6CE' : o.skin, d = dark(s), sh = o.shirt || '#4A6B8A', up = o.feetUp ? -34 : 0;
+    return '<rect y="196" width="360" height="84" fill="#9DBF8A"/><path d="M0 196h360" stroke="#7FA36C" stroke-width="3"/>' +
+      (o.feetUp ? '<rect x="292" y="166" width="58" height="34" rx="8" fill="#B4531A" stroke="#7D3A12" stroke-width="3"/>' : '') +
+      '<g stroke-linecap="round" fill="none"><path d="M206 184L262 ' + (184 + up * 0.5) + 'L322 ' + (186 + up) + '" stroke="#3E4A3A" stroke-width="34"/><path d="M206 184L262 ' + (184 + up * 0.5) + 'L322 ' + (186 + up) + '" stroke="#5B6B54" stroke-width="29"/></g><path d="M326 ' + (166 + up) + 'v-14q12 0 16 10l2 26h-18z" fill="#3A2A20"/>' +
+      '<rect x="106" y="150" width="112" height="52" rx="22" fill="' + sh + '" stroke="' + dark(sh) + '" stroke-width="3"/>' +
+      '<path d="M130 172L190 184" stroke="' + d + '" stroke-width="21" stroke-linecap="round"/><path d="M130 172L190 184" stroke="' + s + '" stroke-width="16" stroke-linecap="round"/><path d="M122 166l34 9" stroke="' + sh + '" stroke-width="24" stroke-linecap="round"/>' +
+      '<circle cx="78" cy="170" r="31" fill="' + s + '" stroke="' + d + '" stroke-width="3"/><path d="M50 184q-10-34 20-46-16 26 2 60-14 0-22-14z" fill="' + (o.hair || '#3A2A20') + '"/>' +
+      '<path d="M86 146q6 5 12 1" stroke="#2A2A2A" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M106 164l6 6-7 3" stroke="' + d + '" stroke-width="3" fill="none"/><path d="M96 184q5 3 9 0" stroke="#7A2E22" stroke-width="3" fill="none" stroke-linecap="round"/>' +
+      (o.blanket ? '<path d="M112 146q50-16 110 6t116 ' + (10 + up) + 'v52H112z" fill="#C8453A" stroke="#8E2C24" stroke-width="3"/><path d="M116 172q100-14 220 4M116 188q100-10 220 6" stroke="#F0B8A8" stroke-width="4" fill="none"/>' : '') + (o.over || '');
+  };
+  // ---- overlays ----
+  A.gauze = function (x, y, w, h, r) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + (r || 0) + ')"><rect x="' + -w / 2 + '" y="' + -h / 2 + '" width="' + w + '" height="' + h + '" rx="4" fill="#fff" stroke="#A9B4BC" stroke-width="2"/><path d="M' + -w / 2 + ' ' + -h / 6 + 'h' + w + 'M' + -w / 2 + ' ' + h / 6 + 'h' + w + 'M' + -w / 6 + ' ' + -h / 2 + 'v' + h + 'M' + w / 6 + ' ' + -h / 2 + 'v' + h + '" stroke="#D7DEE3" stroke-width="1.5"/></g>'; };
+  A.strip = function (x, y, w, r) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + (r || 0) + ')"><rect x="' + -w / 2 + '" y="-15" width="' + w + '" height="30" rx="15" fill="#E8B98C" stroke="#B4834F" stroke-width="2.5"/><rect x="' + -w / 5 + '" y="-15" width="' + w * 0.4 + '" height="30" fill="#F4D7B8" stroke="#B4834F" stroke-width="1.5"/><g fill="#B4834F"><circle cx="' + -w * 0.34 + '" cy="-5" r="1.6"/><circle cx="' + -w * 0.34 + '" cy="5" r="1.6"/><circle cx="' + w * 0.34 + '" cy="-5" r="1.6"/><circle cx="' + w * 0.34 + '" cy="5" r="1.6"/></g></g>'; };
+  A.water = function (x, y, h) { return '<g transform="translate(' + x + ' ' + y + ')"><path d="M-26 ' + -h + 'h30q14 0 14 14v8h-20v-6h-24z" fill="#9AA7B1" stroke="#66747F" stroke-width="2.5"/><path d="M-1 ' + (22 - h) + 'C-4 -20-3-10-8 6M8 ' + (22 - h) + 'C8-20 8-8 8 8M17 ' + (22 - h) + 'C18-18 20-8 24 6" stroke="#5AA7DD" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85"/><path d="M-22 12q8-8 16 0t16 0 16 0 14 0" stroke="#5AA7DD" stroke-width="4" fill="none" stroke-linecap="round"/></g>'; };
+  A.scrape = function (x, y, clean) { return '<g transform="translate(' + x + ' ' + y + ')"><ellipse rx="25" ry="17" fill="#E5836B" opacity=".6"/><path d="M-17-6l28-4M-19 1l36-3M-15 8l28-1" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>' + (clean ? '' : '<g fill="#6B5636"><circle cx="-9" cy="-9" r="2.5"/><circle cx="8" cy="5" r="2.5"/><circle cx="15" cy="-6" r="2"/><circle cx="-14" cy="6" r="2"/></g><path d="M4 12q-2 10 2 16" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>') + '</g>'; };
+  A.cut = function (x, y, r, flow) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + (r || 0) + ')"><path d="M-22 0q22-10 44 0-22 10-44 0z" fill="#B02A20"/>' + (flow ? '<path d="M-8 4q-2 14 0 ' + (flow * 14) + 'M8 4q4 12 2 ' + (flow * 18) + '" stroke="#C0392B" stroke-width="6" fill="none" stroke-linecap="round"/>' : '') + '</g>'; };
+  A.burn = function (x, y, rx, ry, blister) { return '<g transform="translate(' + x + ' ' + y + ')"><ellipse rx="' + rx + '" ry="' + ry + '" fill="#E0503A" opacity=".55"/><ellipse rx="' + rx * 0.6 + '" ry="' + ry * 0.6 + '" fill="#E0503A" opacity=".5"/>' + (blister ? '<g fill="#F6D9B8" stroke="#D08A62" stroke-width="2"><ellipse cx="-10" cy="-3" rx="11" ry="8"/><ellipse cx="12" cy="4" rx="8" ry="6"/></g>' : '') + '</g>'; };
+  A.cold = function (x, y, r) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + (r || 0) + ')"><rect x="-36" y="-22" width="72" height="44" rx="10" fill="#F4EFE4" stroke="#B8AB8D" stroke-width="2.5"/><rect x="-24" y="-13" width="48" height="26" rx="6" fill="#7DB9E8" stroke="#3E7FB1" stroke-width="2"/><path d="M0-9v18M-8-5l16 10M8-5L-8 5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g>'; };
+  A.badges = function (list) { list = list.filter(Boolean); return '<g transform="translate(10 ' + (276 - 30 * list.length) + ')">' + list.map(function (t, i) { return '<g transform="translate(0 ' + i * 30 + ')"><rect width="' + (t.length * 8 + 36) + '" height="25" rx="12.5" fill="#1E7145"/><path d="M10 13l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="27" y="17" font-family="Source Sans 3,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">' + t + '</text></g>'; }).join('') + '</g>'; };
+
+  // ---- tool icons, 48 x 48 ----
+  function ic(s) { return '<svg viewBox="0 0 48 48" fill="none" stroke="#223" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + s + '</svg>'; }
+  var T = SS.tools = {};
+  function tool(id, label, art, no) { T[id] = { label: label, icon: ic(art), no: no }; }
+  tool('gloves', 'Put on gloves', '<path d="M14 42V26l-4-7 4-3 4 5V9h4v10-13h4v13-11h4v12-8h4v18l-3 12z" fill="#8FC7E8"/>', 'Gloves are for touching blood or other body fluids. This case doesn\u2019t need them first.');
+  tool('gauze', 'Press with clean gauze', '<rect x="8" y="10" width="32" height="28" rx="3" fill="#fff"/><path d="M8 19h32M8 29h32M18 10v28M30 10v28" stroke="#9AA"/>', 'There\u2019s no bleeding to stop here.');
+  tool('water', 'Cool running water', '<path d="M8 12h20q8 0 8 8v4h-8v-4H8z" fill="#B7C3CB"/><path d="M30 30v8M34 28v12M26 28v10" stroke="#3E8FCB" stroke-width="3.5"/>');
+  tool('rinse', 'Rinse with clean water', '<path d="M8 12h20q8 0 8 8v4h-8v-4H8z" fill="#B7C3CB"/><path d="M30 30v8M34 28v12M26 28v10" stroke="#3E8FCB" stroke-width="3.5"/>');
+  tool('soap', 'Wash skin with soap', '<rect x="8" y="22" width="26" height="16" rx="6" fill="#F6C9D8"/><circle cx="34" cy="16" r="5" fill="#DDF1FB"/><circle cx="26" cy="11" r="3.5" fill="#DDF1FB"/><circle cx="40" cy="26" r="3" fill="#DDF1FB"/>');
+  tool('ointment', 'Antibiotic ointment', '<path d="M10 34L28 12l10 9-20 21z" fill="#F4E9A8"/><path d="M28 12l5-5 10 9-5 5z" fill="#D9952A"/><path d="M18 24l8 8"/>', 'Save ointment for a small wound after it is clean.');
+  tool('bandage', 'Cover with a bandage', '<rect x="4" y="16" width="40" height="16" rx="8" fill="#E8B98C" transform="rotate(-28 24 24)"/><rect x="17" y="16" width="14" height="16" fill="#F7E1CA" transform="rotate(-28 24 24)"/>');
+  tool('dressing', 'Loose, dry dressing', '<path d="M7 16q17-8 34 0v18q-17 6-34 0z" fill="#fff"/><path d="M13 20v11M20 18v14M28 18v14M35 20v11" stroke="#AAB"/>');
+  tool('butter', 'Rub on butter', '<path d="M6 30l8-10h26v14H14z" fill="#FBE27A"/><path d="M6 30h26l8-10M32 30v4"/>', 'Butter holds the heat in and can carry germs. It\u2019s an old myth.');
+  tool('ice', 'Ice straight on skin', '<path d="M12 16l12-6 12 6v16l-12 7-12-7z" fill="#CBE8FA"/><path d="M12 16l12 7 12-7M24 23v16"/>', 'Ice right on the skin can damage it.');
+  tool('cold', 'Cold pack in a cloth', '<rect x="7" y="13" width="34" height="23" rx="6" fill="#F4EFE4"/><rect x="13" y="18" width="22" height="13" rx="3" fill="#7DB9E8"/><path d="M24 20v9M20 22l8 5M28 22l-8 5" stroke="#fff"/>');
+  tool('peroxide', 'Hydrogen peroxide', '<path d="M16 18h16v22H16zM20 18v-8h8v8" fill="#8A5A3B"/><path d="M19 25h10v8H19z" fill="#fff"/><path d="M21 29h6" stroke-width="2"/>', 'Peroxide and iodine can irritate the wound. Clean running water works better.');
+  tool('tweezers', 'Fine-tipped tweezers', '<path d="M24 6q-10 14-6 24l5 12 1-10M24 6q10 14 6 24l-5 12-1-10" fill="#C9D3DA"/>');
+  tool('match', 'Hot match', '<path d="M10 40l18-20" stroke="#B98A4E" stroke-width="4"/><path d="M30 20q-8-6 2-14 0 6 5 8 3 6-7 6z" fill="#F2A33A"/>', 'Heat doesn\u2019t help here, and it can burn the person.');
+  tool('jelly', 'Petroleum jelly', '<path d="M10 20h28v18q-14 5-28 0z" fill="#CFE3F2"/><rect x="8" y="12" width="32" height="9" rx="3" fill="#3E7FB1"/>', 'Smothering it with jelly doesn\u2019t help and wastes time.');
+  tool('phone', 'Call 911', '<rect x="13" y="5" width="22" height="38" rx="4" fill="#2C3A44"/><rect x="16" y="10" width="16" height="24" fill="#C8453A"/><text x="24" y="26" font-size="9.5" font-weight="700" fill="#fff" stroke="none" text-anchor="middle" font-family="Arial">911</text><circle cx="24" cy="38.5" r="1.5" fill="#fff" stroke="none"/>', 'This one doesn\u2019t need 911 yet. Tell an adult, and call if it gets worse.');
+  tool('poison', 'Call Poison Help', '<rect x="13" y="5" width="22" height="38" rx="4" fill="#2C3A44"/><rect x="16" y="10" width="16" height="24" fill="#3B8A5A"/><path d="M20 14h8v3l3 5v9H17v-9l3-5z" fill="#fff" stroke-width="1.6"/><circle cx="24" cy="38.5" r="1.5" fill="#fff" stroke="none"/>');
+  tool('adult', 'Get medical care', '<rect x="8" y="14" width="32" height="25" rx="4" fill="#fff"/><path d="M18 14v-5h12v5" /><path d="M24 20v13M17.5 26.500h13" stroke="#C8453A" stroke-width="5"/>');
+  tool('moleskin', 'Moleskin with a hole', '<rect x="8" y="10" width="32" height="28" rx="8" fill="#E8C9A8"/><ellipse cx="24" cy="24" rx="8" ry="7" fill="#fff"/>');
+  tool('pop', 'Pop it', '<path d="M8 40l22-22M28 14l6 6" stroke-width="3"/><circle cx="35" cy="12" r="4" fill="#E8B98C"/>', 'Unbroken skin keeps germs out. Leave it alone.');
+  tool('rub', 'Rub it hard', '<path d="M12 30q6-14 14-10l10 6q4 4-2 6l-8-1M8 38h26" fill="#F2C9A5"/><path d="M10 14q6-6 12 0t12 0" stroke="#C8453A"/>', 'Rubbing makes the damage worse.');
+  tool('wetcloth', 'Wet cloths and fanning', '<path d="M8 14h24q6 12 0 24H8q5-12 0-24z" fill="#9CCBEA"/><path d="M37 14q5 5 0 10M42 18q3 3 0 6" stroke="#3E8FCB"/>');
+  tool('shade', 'Move to a cool, shady spot', '<path d="M6 24q18-28 36 0z" fill="#3F7F5B"/><path d="M24 24v16"/><circle cx="39" cy="9" r="4" fill="#F2B632"/>');
+  tool('sips', 'Small sips of a cool drink', '<path d="M14 14h20l-3 26H17z" fill="#BFE0F5"/><path d="M26 14l5-9h5" /><path d="M16 24h16" stroke="#3E8FCB"/>');
+  tool('chug', 'Chug a big bottle fast', '<path d="M18 16h12v26H18zM20 16V8h8v8" fill="#8CC5EC"/><path d="M36 12l5 5M36 22l5-5" stroke="#C8453A"/>', 'Drinking fast can make someone throw up. Slow, small sips stay down.');
+  tool('salt', 'Salt tablets', '<circle cx="16" cy="28" r="8" fill="#fff"/><circle cx="32" cy="22" r="8" fill="#fff"/><path d="M12 24l8 8M28 18l8 8" stroke="#AAB"/>', 'Salt tablets don\u2019t treat heat illness and can make it worse.');
+  tool('icebath', 'Cool them in cold water', '<path d="M5 24h38l-4 16H9z" fill="#9CCBEA"/><path d="M5 24h38" stroke-width="3"/><path d="M14 18l4-4 4 4-4 4zM28 17l3-3 3 3-3 3z" fill="#fff"/>');
+  tool('dry', 'Take off wet clothes', '<path d="M14 8l10 5 10-5 8 8-6 6v18H12V22l-6-6z" fill="#F2B632"/>');
+  tool('blanket', 'Wrap in a blanket', '<path d="M6 14q18-8 36 0v24q-18 5-36 0z" fill="#C8453A"/><path d="M6 22q18-7 36 0M6 30q18-6 36 0" stroke="#F6C9BC"/>');
+  tool('warmdrink', 'Sips of warm broth', '<path d="M8 20h26v12q0 8-8 8h-10q-8 0-8-8zM34 23h4q4 0 4 4t-4 5h-4" fill="#E9A15B"/><path d="M16 14q-3-3 0-6M24 14q-3-3 0-6"/>');
+  tool('hotwater', 'Soak in very hot water', '<path d="M6 24h36l-4 16H10z" fill="#F0826A"/><path d="M16 18q-4-4 0-9M25 18q-4-4 0-9M34 18q-4-4 0-9" stroke="#C8453A"/>', 'Numb skin can\u2019t feel a burn. Very hot water can hurt it badly.');
+  tool('lukewarm', 'Soak in warm water', '<path d="M6 24h36l-4 16H10z" fill="#9CCBEA"/><path d="M24 8v11" stroke="#C8453A" stroke-width="4"/><circle cx="24" cy="19" r="3.5" fill="#C8453A" stroke="none"/><text x="24" y="36" font-size="9" font-weight="700" fill="#223" stroke="none" text-anchor="middle" font-family="Arial">100\u00b0F</text>');
+  tool('rings', 'Take off rings and watch', '<circle cx="24" cy="28" r="11" stroke="#D9952A" stroke-width="4.5"/><path d="M19 14l5-6 5 6-5 5z" fill="#9CD4EA"/>');
+  tool('still', 'Keep them calm and still', '<circle cx="24" cy="12" r="6" fill="#F2C9A5"/><path d="M12 40v-8q0-10 12-10t12 10v8z" fill="#4A6B8A"/><path d="M5 20q-3 5 0 10M43 20q3 5 0 10" stroke="#3B8A5A"/>');
+  tool('suck', 'Cut it and suck it out', '<path d="M8 34L30 10l6 6L14 36z" fill="#C9D3DA"/><path d="M30 34l10 8M40 34l-10 8" stroke="#C8453A" stroke-width="4"/>', 'Cutting and sucking don\u2019t remove venom. They add a wound and germs.');
+  tool('tourniquet', 'Tourniquet', '<path d="M8 16h32v14H8z" fill="#2C3A44"/><path d="M16 8l16 6" stroke="#8A96A0" stroke-width="5"/><path d="M8 23h32" stroke="#8A96A0"/>', 'A tourniquet is only for life-threatening bleeding on an arm or leg.');
+  tool('leanfwd', 'Sit up, lean forward', '<circle cx="31" cy="12" r="6" fill="#F2C9A5"/><path d="M26 19q-10 6-10 20h18" stroke-width="7" stroke="#4A6B8A"/><path d="M38 20l4 5-6 1" stroke="#3B8A5A"/>');
+  tool('leanback', 'Tilt the head back', '<circle cx="17" cy="12" r="6" fill="#F2C9A5"/><path d="M20 19q8 8 8 20H14" stroke-width="7" stroke="#4A6B8A"/><path d="M10 6L5 11l6 2" stroke="#C8453A"/>', 'Tilting back sends blood down the throat, which can cause choking or an upset stomach.');
+  tool('pinch', 'Pinch the soft nose', '<path d="M22 6q-4 16-10 22 2 8 12 8t12-8Q30 22 26 6" fill="#F2C9A5"/><path d="M6 24l7 4M42 24l-7 4" stroke="#C8453A" stroke-width="5"/>');
+  tool('backblows', '5 back blows', '<circle cx="28" cy="11" r="6" fill="#F2C9A5"/><path d="M26 18q-9 5-9 21" stroke="#4A6B8A" stroke-width="8"/><path d="M4 20l9 2M8 14l6 5" stroke="#C8453A" stroke-width="3"/><text x="36" y="38" font-size="15" font-weight="700" fill="#223" stroke="none" text-anchor="middle" font-family="Arial">5</text>');
+  tool('thrusts', '5 abdominal thrusts', '<circle cx="18" cy="10" r="5.5" fill="#F2C9A5"/><path d="M18 17v22" stroke="#4A6B8A" stroke-width="10"/><path d="M36 28H24M28 24l-5 4 5 4" stroke="#C8453A" stroke-width="3"/><text x="37" y="20" font-size="15" font-weight="700" fill="#223" stroke="none" text-anchor="middle" font-family="Arial">5</text>');
+  tool('drinkwater', 'Give a glass of water', '<path d="M14 12h20l-3 28H17z" fill="#BFE0F5"/><path d="M15 20h18" stroke="#3E8FCB"/>', 'Not now. It could go down the wrong way.');
+  tool('asks', 'Ask: \u201cAre you choking?\u201d', '<path d="M6 8h36v22H22l-8 9v-9H6z" fill="#fff"/><path d="M20 15q4-5 8 0 1 3-4 5v2M24 26v.500" stroke-width="3"/>');
+  tool('eyewash', 'Flush the eye with water', '<path d="M5 30q19-20 38 0-19 14-38 0z" fill="#fff"/><circle cx="24" cy="30" r="6" fill="#4A6B8A"/><path d="M24 6v9M17 8v7M31 8v7" stroke="#3E8FCB" stroke-width="3.5"/>');
+  tool('pullout', 'Pull it out', '<path d="M12 40L34 12" stroke-width="4"/><path d="M34 12l-9 1M34 12l1 9" stroke="#C8453A" stroke-width="3"/>', 'Pulling can do more damage. Leave deep or stuck objects for a professional.');
+  tool('pad', 'Pad around it, don\u2019t press', '<circle cx="24" cy="24" r="15" stroke="#E8DCC6" stroke-width="9"/><circle cx="24" cy="24" r="19.5"/><circle cx="24" cy="24" r="10.5"/>');
+  tool('epi', 'Their epinephrine', '<rect x="8" y="17" width="28" height="13" rx="4" fill="#F2B632"/><path d="M36 23h6" stroke="#C8453A" stroke-width="4"/><rect x="4" y="19" width="5" height="9" fill="#4A6B8A"/>', 'Epinephrine is for a severe allergic reaction, and only the person\u2019s own prescription.');
+  tool('wait', 'Wait and see', '<circle cx="24" cy="25" r="16" fill="#fff"/><path d="M24 15v10l7 5"/>', 'Waiting costs time the person may not have.');
+  tool('liedown', 'Help them lie flat', '<circle cx="9" cy="26" r="5" fill="#F2C9A5"/><path d="M16 28h26" stroke="#4A6B8A" stroke-width="9"/><path d="M4 38h40"/>');
+  tool('walkoff', 'Tell them to walk it off', '<circle cx="24" cy="9" r="5" fill="#F2C9A5"/><path d="M24 15v13l-7 12M24 28l8 11M24 19l-8 6M24 19l9 5"/>', 'Moving makes this worse.');
+  tool('breathe', 'Coach slow breaths', '<circle cx="15" cy="20" r="9" fill="#F2C9A5"/><path d="M27 18h12q4 0 4-4M27 24h15M27 30h9q4 0 4 4" stroke="#3E8FCB" stroke-width="3"/>');
+  tool('bag', 'Breathe into a paper bag', '<path d="M12 14l24-3v28H12z" fill="#C9A26B"/><path d="M12 14l6 5 6-6 6 5 6-7"/>', 'Rebreathing air from a bag can be dangerous if the real cause is asthma or a heart problem. Slow breathing is safer.');
+  tool('cpr', 'Start CPR', '<path d="M24 41C6 29 4 18 12 12q7-4 12 4 5-8 12-4 8 6-12 29z" fill="#C8453A"/><path d="M8 25h9l3-6 5 12 3-6h12" stroke="#fff"/>', 'CPR is for someone who isn\u2019t responding and isn\u2019t breathing normally.');
+  tool('aed', 'Use the AED', '<rect x="7" y="11" width="34" height="27" rx="5" fill="#3B8A5A"/><path d="M26 14l-8 12h6l-2 9 9-13h-6z" fill="#fff" stroke="none"/>', 'The AED is for someone whose heart may have stopped.');
+  tool('check', 'Tap, shout, check breathing', '<path d="M12 30V16q0-3 3-3t3 3v8-14q0-3 3-3t3 3v14-10q0-3 3-3t3 3v16q0 12-10 12-6 0-12-10z" fill="#F2C9A5"/><path d="M36 10q5 5 0 10M41 7q7 8 0 16" stroke="#C8453A"/>');
+  tool('scene', 'Check that the scene is safe', '<path d="M4 25q20-24 40 0-20 20-40 0z" fill="#fff"/><circle cx="24" cy="25" r="7" fill="#3B8A5A"/>');
+  tool('press', 'Press hard and don\u2019t let up', '<rect x="9" y="28" width="30" height="11" rx="3" fill="#fff"/><path d="M16 26V12q0-3 3-3t3 3v-2q0-3 3-3t3 3v2q0-3 3-3t2 3v14z" fill="#F2C9A5"/><path d="M6 14v10M42 14v10" stroke="#C8453A" stroke-width="3"/>');
+  tool('peek', 'Lift the cloth to look', '<path d="M8 36h32M10 30q16-24 30-14" /><path d="M30 10l10 5-7 8" stroke="#C8453A"/>', 'Every peek pulls the clot apart and the bleeding starts again.');
+  tool('vomit', 'Make them throw up', '<circle cx="17" cy="15" r="8" fill="#F2C9A5"/><path d="M24 20q10 2 10 20M22 22q4 6 2 18" stroke="#7FA36C" stroke-width="4"/>', 'Some poisons burn again on the way up. Only do this if Poison Help tells you to.');
+  tool('info', 'Find the container', '<path d="M15 14h18v26H15zM19 14V8h10v6" fill="#fff"/><path d="M15 21h18v11H15z" fill="#C8453A"/><path d="M20 26h8" stroke="#fff"/>');
+  tool('time', 'Note the time it started', '<circle cx="24" cy="25" r="16" fill="#fff"/><path d="M24 15v10l7 5"/><path d="M10 8l5-4M38 8l-5-4"/>');
+  tool('recovery', 'Roll onto their side', '<circle cx="10" cy="25" r="5" fill="#F2C9A5"/><path d="M17 28h12l12 6M29 28l6-7" stroke="#4A6B8A" stroke-width="8"/>', 'The recovery position is for someone who is unresponsive but breathing, or who may vomit.');
+  tool('wrapankle', 'Wrap with elastic bandage', '<path d="M20 5v24q0 4 4 5l14 4" stroke="#F2C9A5" stroke-width="13"/><path d="M13 16h14M13 23h14M15 31l13-5M22 38l6-10M30 41l4-11" stroke="#B4834F" stroke-width="3.5"/>');
+  tool('raise', 'Raise it on a pack', '<rect x="25" y="22" width="17" height="18" rx="4" fill="#B4531A"/><path d="M4 38l24-18h12" stroke="#4A6B8A" stroke-width="7"/>');
+  tool('rest', 'Stop and rest', '<path d="M6 30h32v8H6z" fill="#B98A4E"/><circle cx="17" cy="11" r="5" fill="#F2C9A5"/><path d="M17 17v11h14v10" stroke="#4A6B8A" stroke-width="6"/>');
+  tool('freshair', 'Get them to fresh air', '<path d="M8 40V12h16v28z" fill="#B98A4E"/><path d="M28 18h8q5 0 5-5M28 25h14M28 32h8q5 0 5 5" stroke="#3E8FCB" stroke-width="3"/>');
+  tool('poweroff', 'Shut off the power', '<rect x="12" y="6" width="24" height="36" rx="3" fill="#E1E6EA"/><rect x="18" y="22" width="12" height="14" rx="2" fill="#C8453A"/><text x="24" y="17" font-size="8.5" font-weight="700" fill="#223" stroke="none" text-anchor="middle" font-family="Arial">OFF</text>');
+  tool('grab', 'Grab the person', '<path d="M6 24h14q4-8 8-2l12 4q4 2 0 4l-16 4H6z" fill="#F2C9A5"/><path d="M30 6l-4 8h6l-4 8" stroke="#F2A33A" stroke-width="3"/>', 'Stop! The current can flow into you too. Now there would be two victims.');
+  tool('darkroom', 'Rest in a dark room', '<rect x="7" y="8" width="34" height="32" rx="3" fill="#33404A"/><path d="M29 15a10 10 0 1 0 5 15 9 9 0 0 1-5-15z" fill="#F2D27A"/>');
+  tool('contacts', 'Take out contact lenses', '<path d="M5 26q19-18 38 0-19 14-38 0z" fill="#fff"/><circle cx="24" cy="26" r="8" fill="#BFE0F5"/><path d="M36 14l5-6" stroke="#3B8A5A" stroke-width="3"/>');
+  tool('aloe', 'Aloe or plain lotion', '<path d="M24 42Q8 30 12 8q10 10 12 34Q26 18 38 8q2 24-14 34z" fill="#7DBE5C"/>');
+  tool('moresun', 'Get back in the sun', '<circle cx="24" cy="24" r="9" fill="#F2B632"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/>', 'More sun means a deeper burn. Cover up and stay out of it until the skin heals.');
+  tool('nailpull', 'Clean fingernail or tweezers', '<path d="M8 38L26 20q6-6 10-2 4 5-2 10L16 44z" fill="#F2C9A5"/><path d="M31 18l6-7" stroke-width="3"/><circle cx="39" cy="9" r="2" fill="#223"/>');
+  tool('squeeze', 'Wait until tomorrow', '<circle cx="24" cy="25" r="16" fill="#fff"/><path d="M24 15v10l-7 5"/>', 'Don\u2019t wait on this one.');
+  tool('keepcalm', 'Stay with them, reassure', '<circle cx="16" cy="14" r="6" fill="#F2C9A5"/><circle cx="33" cy="14" r="6" fill="#8A5A3B"/><path d="M6 40q0-16 10-16 6 0 8 6 3-6 9-6 9 0 9 16z" fill="#4A6B8A"/>');
+})();

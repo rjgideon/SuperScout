@@ -26,6 +26,7 @@ Add a sleeping bag rated for the weather, a sleeping pad, mess kit and utensils,
 - Things you need during the day (rain jacket, water, snacks, first-aid kit) go on top or in outside pockets.
 - Pack clothes in plastic bags so they stay dry.
 - Cotton stays wet and makes you cold. Pick wool or synthetic layers when it is cool or rainy.
+!play r-pack
 @q Why should heavy items be packed close to your back?
 @a It keeps the weight centered over your hips, so you stay balanced and the pack feels lighter.
 
@@ -35,6 +36,7 @@ Add a sleeping bag rated for the weather, a sleeping pad, mess kit and utensils,
 - Look up for dead branches ("widowmakers") that could fall.
 - Use a ground cloth folded so it does not stick out past the tent floor, or rain will run under you.
 - Stake the corners, then tighten guylines (your taut-line hitch).
+!play r-site
 @q Why tuck the ground cloth under the tent edges?
 @a If it sticks out, rain lands on it and flows under the tent, soaking your floor.
 
@@ -44,7 +46,7 @@ Give real examples from your trips, such as:
 - Packing out every wrapper and twist tie (trash your trash)
 - Using an existing fire ring instead of making a new one (be careful with fire)
 - Staying on the trail instead of cutting switchbacks (choose the right path)
-- Keeping quiet at night so other campers can sleep (be kind to other visitors)
+- Keeping quiet at night so other campers can sleep (be considerate of others)
 @discuss What is one thing your patrol could do better next campout to leave even less trace?
 
 @section 2 | Cooking | Helping with a patrol meal, cleaning up safely, and why patrols eat together.
@@ -63,6 +65,7 @@ A common camp setup uses three pots or tubs:
 - **Rinse:** hot, clean water.
 - **Sanitize:** water with a sanitizer your leaders approve, or a final rinse in very hot water.
 Scrape food scraps into the trash first. Strain dishwater and pack out the bits, then scatter the water at least 200 feet from streams and lakes. Let dishes air-dry on a clean surface.
+!play r-dishes
 @q Why strain food bits out of the dishwater?
 @a Food scraps attract animals and leave a mess. Packing them out follows Leave No Trace.
 
@@ -97,6 +100,7 @@ Good uses: tent and dining-fly guylines, a clothesline you need to tighten. Tie 
 ## Sharpening a knife
 Hold the blade at a low, steady angle on a sharpening stone (about the thickness of two coins under the back edge). Push the edge into the stone as if slicing a thin layer off, then flip and repeat on the other side. Keep tools dry and lightly oiled.
 Only cut dead and down wood. Never cut living trees.
+!play r-tools
 @q When would you use a saw instead of an ax?
 @a To cut branches or logs to length. A saw is more controlled and safer for most camp jobs; an ax is for splitting.
 
@@ -106,16 +110,21 @@ Only cut dead and down wood. Never cut living trees.
 @todo show first aid for: cuts and scrapes; blisters on the hand and foot; minor burns or scalds (first-degree); insect stings and tick bites; venomous snakebite; nosebleed; frostbite and sunburn; and choking.
 Before helping anyone, check that the scene is safe, and put on gloves if blood is involved. Tell an adult.
 | Problem | What to do |
-| Cuts and scrapes | Press with a clean cloth to stop bleeding, wash with clean water, cover with a bandage. |
+| Cuts and scrapes | Press with a clean cloth to stop bleeding. Rinse with clean running water and wash around the cut with soap. Cover with a bandage and change it daily. |
 | Blisters | Treat a hot spot early with tape or moleskin. Cover a blister with a donut-shaped pad; don't pop it unless a leader says so. |
-| Minor burns | Cool with cool, running water for several minutes. No ice, butter or ointment. Cover loosely. |
-| Insect stings | Scrape the stinger out with a card edge, wash, apply cold. Watch for swelling of the face or trouble breathing; that is an emergency (call 911). |
-| Tick bites | Grab the tick close to the skin with fine tweezers and pull straight out, slowly. Wash the area. Tell an adult and watch for a rash or fever. |
-| Venomous snakebite | Keep the person calm and still, remove rings and watches, keep the bite near heart level, and get medical help fast. Do not cut, suck, ice or put on a tourniquet. |
-| Nosebleed | Sit up, lean forward, and pinch the soft part of the nose for about 10 minutes. |
-| Frostbite | Get indoors or into shelter. Warm the area gently against skin or in warm (not hot) water. Don't rub it, and don't rewarm if it could freeze again. |
+| Minor burns | Hold under cool, running water for at least 5 and up to 20 minutes. Take rings off early. No ice, butter or petroleum jelly. Cover loosely with a clean, dry dressing. |
+| Insect stings | Get the stinger out right away with a fingernail or tweezers. Speed matters more than the method. Wash, then hold something cold on it. Swelling of the face or trouble breathing is an emergency (call 911). |
+| Tick bites | Grab the tick close to the skin with fine tweezers and pull straight up, slow and steady. Don't twist, burn or smother it. Wash the area and tell an adult. Watch for a rash or fever for a few weeks. |
+| Venomous snakebite | Move away from the snake and call 911. Keep the person calm and still, and take off rings and watches before swelling starts. Do not cut, suck, ice or put on a tourniquet. |
+| Nosebleed | Sit up, lean forward, and pinch the soft part of the nose for 10 to 15 minutes without peeking. |
+| Frostbite | Get indoors or into shelter. Warm the area gently against skin or in warm water, about 99 to 104 degrees F (it should feel warm, not hot, to an unhurt hand). Don't rub it, and don't rewarm it if it could freeze again. |
 | Sunburn | Get into the shade, cool the skin, drink water. Prevent it with sunscreen and a hat. |
-| Choking | If the person can't cough, speak or breathe, call for help and give abdominal thrusts (the Heimlich maneuver), or back blows and abdominal thrusts as you were trained, until the object comes out. |
+| Choking | If the person can't cough, speak or breathe, have someone call 911. Give 5 back blows between the shoulder blades, then 5 abdominal thrusts. Repeat until the object comes out or they pass out. |
+> **Where good sources differ:** for snakebite, the Red Cross says to keep the bite lower than the heart, and the Mayo Clinic says to rest it at about heart level. Both agree on what matters most: stay still and get to a hospital fast. Older handbooks show choking care that starts with abdominal thrusts. Since 2025 the American Heart Association teaches 5 back blows first, as the Red Cross does.
+!play fa-everyday
+@src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
+@src Mayo Clinic: cuts and scrapes | https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711
+@src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
 @discuss Practice each one with a partner. Which ones are emergencies that need 911?
 @q Someone has a nosebleed. Should they tilt their head back?
 @a No. Lean forward and pinch the soft part of the nose. Tilting back sends blood down the throat.
@@ -128,7 +137,9 @@ Before helping anyone, check that the scene is safe, and put on gloves if blood 
 - **Poison sumac:** 7 to 13 leaflets on a stem, grows in wet, swampy areas.
 - Others to know: stinging nettle, and any plant your area warns about.
 ## Treatment
-Wash the skin with soap and cool water as soon as possible. Wash clothes and gear too, because the oil (urushiol) stays on them. Calamine or anti-itch cream helps. Get medical help if the rash is on the face or covers a large area. Never burn these plants; the smoke is dangerous to breathe.
+Rinse the skin with soapy, lukewarm water as soon as possible. Wash clothes and gear too, because the oil (urushiol) stays on them. Calamine or anti-itch cream helps. Get medical help if the rash is on the face or covers a large area. Never burn these plants; the smoke is dangerous to breathe. The rash itself isn't contagious. It seems to spread because oil touched other spots, or is still on your gear.
+!play r-plants
+@src Cleveland Clinic: poison ivy, oak and sumac | https://my.clevelandclinic.org/health/diseases/10655-poison-plants-poison-ivy--poison-oak--poison-sumac
 @q Why wash your clothes after touching poison ivy?
 @a The plant's oil stays on clothes and gear and can give you a rash again later.
 
@@ -156,6 +167,7 @@ A good small kit fits in a zip-top bag:
 - Scissors (or use your pocketknife)
 - Pencil and paper, to write down what happened
 Any medicine you take goes to an adult leader as your troop requires.
+!play r-kit
 @discuss Bring your kit and explain each item.
 
 @section 5 | Hiking safety | The buddy system, what to do if lost, safe hiking rules and staying on durable surfaces.
@@ -172,6 +184,7 @@ Remember **STOP**:
 - **Observe.** Look around and listen. Check your map and compass.
 - **Plan.** If you aren't sure where to go, stay put. It is easier for searchers to find someone who stays in one place.
 Use your whistle: **three blasts** means "help." Make yourself easy to see, stay warm and dry, and stay put.
+!play r-lost
 @q What is the universal distress signal with a whistle?
 @a Three blasts, repeated.
 
@@ -182,6 +195,7 @@ Use your whistle: **three blasts** means "help." Make yourself easy to see, stay
 - Cross-country: stay with your group, keep the slowest hiker in front so no one falls behind, and have a leader at the back.
 - Tell someone your route and when you'll be back.
 - Carry the Scout Basic Essentials.
+!play r-hike
 @q Which side of the road do you walk on, and why?
 @a The left side, facing traffic, so you can see cars coming and step out of the way.
 
@@ -195,6 +209,7 @@ Walking off-trail crushes plants and causes erosion; cutting across switchbacks 
 @item 6a | Record your fitness baseline
 @todo record your best in four tests: pushups in 60 seconds, sit-ups or curl-ups in 60 seconds, back-saver sit-and-reach distance, and a 1-mile walk or run time.
 Ask a leader to show good form before you test. Write your scores in your handbook.
+!play r-minute
 | Test | What you record |
 | Pushups | Number in 60 seconds |
 | Situps or curl-ups | Number in 60 seconds |
@@ -218,6 +233,9 @@ Any improvement counts. The point is learning that steady practice works.
 - On a wall, the blue field (the union) goes to the top left, as seen by viewers.
 - At half-staff, raise it to the top first, then lower it halfway.
 - **Fold** it in half lengthwise twice, then in triangles starting from the striped end, until only blue with stars shows.
+- Before you lower a flag from half-staff, raise it to the top again first.
+!play r-flag
+@src American Legion: U.S. Flag Code | https://www.legion.org/advocacy/flag-advocacy/flag-code
 @q When raising a flag to half-staff, what do you do first?
 @a Raise it all the way to the top for a moment, then lower it to half-staff.
 
@@ -234,6 +252,8 @@ Ideas: a park cleanup, a food drive, helping at a charter organization event. Co
 - **D**emonstrate while they watch.
 - **G**uide them while they try it, giving tips.
 - **E**nable them to do it on their own.
+!play r-square
+!play r-edge
 @q What does the G in EDGE stand for?
 @a Guide: the learner tries it while you coach them.
 

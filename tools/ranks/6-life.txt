@@ -8,6 +8,7 @@
 @item 1 | Six months active
 @todo be active in your troop for at least six months as a Star Scout.
 !html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>Life is the last stop before Eagle.</figcaption></figure>
+!play r-dates
 @q You earned Star on September 1. When is the earliest you could finish six months?
 @a March 1.
 
@@ -24,6 +25,7 @@
 | Star | 6 | 4 |
 | Life | 11 | 7 |
 | Eagle | 21 | 13 |
+!play r-badges
 Check your Eagle-required list on the [Eagle Scout guide](rank-eagle.html#req-3). Study guides for these badges are being added to [the merit badge list](index.html#badges).
 
 @section 4 | Service | Six hours, with conservation.
@@ -31,6 +33,7 @@ Check your Eagle-required list on the [Eagle Scout guide](rank-eagle.html#req-3)
 @item 4 | Six hours of service, three in conservation
 @todo while a Star Scout, do six hours of service in projects your Scoutmaster approves. At least three hours must be conservation projects.
 Conservation ideas: trail repair, removing invasive plants, planting trees, cleaning up a stream, building wildlife habitat. Ask your Scoutmaster before you start so the hours count.
+!play r-conserve
 
 @section 5 | Leadership | Six months in a position of responsibility.
 
@@ -52,6 +55,7 @@ Assistant patrol leader still does not count. Think about which role you'll want
 | g | First Class 7a and 7b (bandages and moving a person) |
 | h | Three requirements from one Eagle-required merit badge, approved by your Scoutmaster |
 Remember EDGE: **Explain, Demonstrate, Guide, Enable.** The goal is that the younger Scout can really do it, not that you did a demonstration.
+!play r-edge
 @q Your student watched you tie lashings but couldn't do them alone. Are you done?
 @a No. You've done Explain and Demonstrate, but not Guide and Enable. Keep coaching until they can do it on their own.
 
