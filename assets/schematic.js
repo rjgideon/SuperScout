@@ -190,6 +190,7 @@
         var step = { ArrowLeft: [-GRID, 0], ArrowRight: [GRID, 0], ArrowUp: [0, -GRID], ArrowDown: [0, GRID] }[e.key];
         if (step) { e.preventDefault(); p.x = clamp(p.x + step[0], 0, W); p.y = clamp(p.y + step[1], 0, H); data.wires.forEach(function (w) { if (w.a[0] === p.id || w.b[0] === p.id) w.via = []; }); save(); render(); focusPart(p.id); }
         else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sel = { t: 'part', id: p.id }; render(); focusPart(p.id); }
+        else if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); sel = { t: 'part', id: p.id }; deleteSel(); }
       });
       // labels stay upright
       var vertical = p.r % 180 !== 0, lx = p.x + (vertical ? 30 : 0), ly = p.y + (vertical ? -4 : -24);
@@ -208,7 +209,7 @@
           c.setAttribute('tabindex', 0); c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Pin ' + (i + 1) + ' of ' + (p.label || SYM[p.k].name));
           var act = function (e) { e.stopPropagation(); e.preventDefault(); pinClick(p.id, i); };
           c.addEventListener('pointerdown', act);
-          c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') act(e); });
+          c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { act(e); focusPin(p.id, i); } });
         }
       });
     });
@@ -228,6 +229,7 @@
       : (data.parts.length ? 'Drag parts to move them. Select a part to rotate it, delete it, or change its label and value.' : 'Add parts from the tray below, then switch to Draw wires to connect them.');
     check();
   }
+  function focusPin(id, i) { var n = 0; data.parts.some(function (p) { if (p.id === id) return true; n += SYM[p.k].pins.length; return false; }); var c = svg.querySelectorAll('.sp-pin')[n + i]; if (c) c.focus(); }
   function focusPart(id) { var i = data.parts.findIndex(function (p) { return p.id === id; }); var gs = svg.querySelectorAll('.sp-part'); if (gs[i]) gs[i].focus(); }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
@@ -264,7 +266,7 @@
     var s = toSvg(e), ox = p.x - s.x, oy = p.y - s.y, moved = false;
     function mv(ev) { var q = toSvg(ev); var nx = clamp(snap(q.x + ox), 0, W), ny = clamp(snap(q.y + oy), 0, H); if (nx !== p.x || ny !== p.y) { p.x = nx; p.y = ny; moved = true; data.wires.forEach(function (w) { if (w.via && (w.a[0] === p.id || w.b[0] === p.id)) w.via = []; }); render(); } }
     function up() { window.removeEventListener('pointermove', mv); if (moved) save(); }
-    window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up, { once: true });
+    window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up, { once: true }); window.addEventListener('pointercancel', up, { once: true });
   }
   function startPaletteDrag(e, k) {
     var x0 = e.clientX, y0 = e.clientY, ghost = null;
@@ -278,9 +280,10 @@
       if (!ghost) return;
       ghost.remove(); dragged = true; setTimeout(function () { dragged = false; }, 0);
       var r = svg.getBoundingClientRect();
-      if (ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom) { var q = toSvg(ev); addPart(k, clamp(snap(q.x), 0, W), clamp(snap(q.y), 0, H)); }
+      if (ev.type !== 'pointercancel' && ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom) { var q = toSvg(ev); addPart(k, clamp(snap(q.x), 0, W), clamp(snap(q.y), 0, H)); }
     }
-    window.addEventListener('pointermove', mv); window.addEventListener('pointerup', up, { once: true });
+    function end(ev) { window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end); up(ev); }
+    window.addEventListener('pointermove', mv); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
   }
 
   // ---- export ----

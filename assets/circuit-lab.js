@@ -221,14 +221,15 @@
     '<p class="cl-status" id="cl-status" aria-live="polite"></p>' +
     '<p class="cl-label"><strong>Parts</strong> (drag one onto an empty spot, or tap a part and then tap a spot; point at a symbol to see its name)</p>' +
     '<div class="cl-tray" id="cl-tray"></div>' +
-    '<p class="cl-help">Tap a switch to turn it on or off. Tap a battery or LED to flip it around. Drag a placed part back to the parts tray to remove it.</p>' +
-    '<p><button type="button" class="btn btn-outline btn-small" id="cl-reset">Start this challenge over</button></p>' +
+    '<p class="cl-help">Tap a switch to turn it on or off. Tap a battery or LED to flip it around. Drag a placed part back to the parts tray to remove it, or press Delete on a keyboard.</p>' +
+    '<p><button type="button" class="btn btn-small" id="cl-next" hidden>Next challenge</button> <button type="button" class="btn btn-outline btn-small" id="cl-reset">Start this challenge over</button></p>' +
     '<p class="cl-tip" id="cl-tip"></p>';
   var svg = root.querySelector('#cl-svg'), tray = root.querySelector('#cl-tray');
   var sel = root.querySelector('#cl-level');
   LEVELS.forEach(function (L, i) { var o = document.createElement('option'); o.value = i; o.textContent = (i + 1) + '. ' + L.title; sel.appendChild(o); });
   sel.addEventListener('change', function () { load(+sel.value); });
   root.querySelector('#cl-reset').addEventListener('click', function () { load(cur); });
+  root.querySelector('#cl-next').addEventListener('click', function () { load(cur + 1); root.querySelector('#cl-level').focus(); });
 
   function load(i) {
     cur = i; sel.value = i;
@@ -279,7 +280,7 @@
         grp.setAttribute('aria-label', 'Empty spot ' + (k + 1) + '. Activate to place the selected part.');
       }
       grp.addEventListener('click', function () { slotClick(k); });
-      grp.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); slotClick(k); } });
+      grp.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); slotClick(k); } if ((e.key === 'Delete' || e.key === 'Backspace') && placed[k]) { e.preventDefault(); unplace(k); refocus('slot', k); } });
       grp.addEventListener('pointerdown', function (e) { if (placed[k]) startDrag(e, { from: 'slot', k: k }); });
     });
     L.layout.nodes.forEach(function (nd) { el('circle', { cx: nd[0], cy: nd[1], r: 4, fill: '#1F4D3A' }, svg); });
@@ -293,7 +294,7 @@
       b.setAttribute('data-tip', PARTS[p.id].label);
       b.title = PARTS[p.id].label;
       b.setAttribute('aria-pressed', selected === j ? 'true' : 'false');
-      b.addEventListener('click', function () { if (justDragged) return; selected = selected === j ? null : j; render(); });
+      b.addEventListener('click', function () { if (justDragged) return; selected = selected === j ? null : j; render(); refocus('tray', j); });
       b.addEventListener('pointerdown', function (e) { startDrag(e, { from: 'tray', j: j }); });
       tray.appendChild(b);
     });
@@ -303,10 +304,12 @@
     var ma = s.batteryCurrent * 1000;
     meter.textContent = 'Current from the battery: ' + (ma < 0.01 ? '0' : ma >= 1000 ? (ma / 1000).toFixed(2) + ' A' : ma.toFixed(ma < 10 ? 2 : 1) + ' mA');
     var msg = '', cls = '';
+    root.querySelector('#cl-next').hidden = true;
     if (s.short) { msg = 'Short circuit! Current is rushing straight through the wires with nothing to limit it. A real battery would get hot. Add a bulb or resistor.'; cls = 'bad'; }
     else if (s.burned) { msg = 'Too much current: the LED burned out. Add a bigger resistor.'; cls = 'bad'; }
     else {
       var result = L.check(s);
+      root.querySelector('#cl-next').hidden = !(result === 'win' && cur < LEVELS.length - 1);
       if (result === 'win') { msg = 'You did it! Challenge complete.'; cls = 'good'; root.querySelector('#cl-tip').textContent = L.tip; }
       else if (placed.every(Boolean) && L.check !== LEVELS[LEVELS.length - 1].check) {
         var hasLed = s.has('led'), ledDark = hasLed && !s.lit('led') && s.batteryCurrent < 0.001;
@@ -323,10 +326,16 @@
       var kind = PARTS[p.id].kind;
       if (kind === 'switch') p.on = !p.on;
       else if (kind === 'battery' || kind === 'led') p.flip = !p.flip;
-      render(); return;
+      render(); refocus('slot', k); return;
     }
-    if (selected !== null) { placed[k] = pool.splice(selected, 1)[0]; selected = null; render(); }
+    if (selected !== null) { placed[k] = pool.splice(selected, 1)[0]; selected = null; render(); refocus('slot', k); }
   }
+  // render() rebuilds the board, so put the keyboard focus back where it was
+  function refocus(where, i) {
+    var t = where === 'slot' ? svg.querySelector('[data-slot="' + i + '"]') : tray.querySelectorAll('.cl-part')[i];
+    if (t && t.focus) t.focus({ preventScroll: true });
+  }
+  function unplace(k) { var part = placed[k]; placed[k] = null; part.flip = false; part.on = false; pool.push(part); render(); }
 
   // drag and drop with pointer events (mouse, touch and pen)
   var drag = null, justDragged = false;
@@ -335,6 +344,7 @@
     drag = { src: src, x: e.clientX, y: e.clientY, ghost: null, moved: false };
     window.addEventListener('pointermove', onMove);
     window.addEventListener('pointerup', onUp, { once: true });
+    window.addEventListener('pointercancel', onCancel, { once: true });
   }
   function onMove(e) {
     if (!drag) return;
@@ -348,8 +358,13 @@
     e.preventDefault();
     drag.ghost.style.left = e.clientX + 'px'; drag.ghost.style.top = e.clientY + 'px';
   }
+  function onCancel() {
+    window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp);
+    if (drag && drag.ghost) drag.ghost.remove();
+    drag = null;
+  }
   function onUp(e) {
-    window.removeEventListener('pointermove', onMove);
+    window.removeEventListener('pointermove', onMove); window.removeEventListener('pointercancel', onCancel);
     if (!drag) return;
     var d = drag; drag = null;
     if (!d.moved) return;
@@ -367,7 +382,7 @@
       else { placed[d.src.k] = existing || null; }
       placed[k] = part; selected = null; render();
     } else if (onTray && d.src.from === 'slot') {
-      placed[d.src.k] = null; part.flip = false; part.on = false; pool.push(part); render();
+      unplace(d.src.k);
     }
   }
 
