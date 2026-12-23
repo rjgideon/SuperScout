@@ -16,7 +16,10 @@ Find your home's breaker panel (or fuse box) with a parent. Each breaker is labe
 
 @item 1b | Rescue from a live wire
 @todo show how to rescue someone touching a live wire in the home.
-**Don't touch the person**, or the current can flow through you too. Shut off the power at the breaker or unplug the device first. If you can't, stand on something dry and push the wire or person away with a dry, non-metal object like a wooden broom handle. Then call 911 and give first aid.
+**Don't touch the person**, or the current can flow through you too. Shut off the power at the breaker or unplug the device first. If you can't, stand on something dry and push the wire or person away with something dry that doesn't conduct, like a wooden broom handle, plastic or thick cardboard. Then call 911 and give first aid.
+This is only for household current. For high-voltage lines outdoors, stay at least 35 feet back, touch nothing, and let the power company shut it off.
+!play fa-power
+@src Mayo Clinic: electrical shock first aid | https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695
 @q Your friend is frozen holding a frayed lamp cord. What's your first move?
 @a Unplug the lamp or shut off the breaker. Don't grab your friend.
 
@@ -24,6 +27,8 @@ Find your home's breaker panel (or fuse box) with a parent. Each breaker is labe
 @todo describe how to safely leave a car after an accident if a power line may be touching it.
 !html <figure class="fig"><img src="assets/fig/power-line-car.svg" alt="A power line lying across a car, with the advice to stay inside and call 911" loading="lazy"><figcaption>If a power line falls on your car, stay put.</figcaption></figure>
 **Stay inside** and call 911; the car's body can carry current to anyone touching it and the ground. Warn others to stay away. Leave only if the car is on fire: jump clear with feet together so you never touch the car and the ground at the same time, then shuffle or hop away with feet together for at least 35 feet.
+!play el-line
+@src Electrical Safety Foundation: downed power lines | https://www.esfi.org/downed-power-line-electrical-safety-downed-and-dangerous/
 
 @item 1d | Unconscious after a shock
 @todo show first aid for an unconscious person who appears to have been shocked.
@@ -46,6 +51,7 @@ Once the power is off, cool the burn with cool water and cover it loosely with a
 @item 2 | Home electrical inspection
 @todo complete an electrical home safety inspection with a checklist from the pamphlet or one your counselor approves, and discuss what you found.
 Look for frayed or pinched cords, cords under rugs, overloaded power strips or "daisy-chained" strips, missing outlet covers, warm outlets or switches, ground-fault (GFCI) outlets near water that don't trip when tested, and smoke alarms that need testing.
+!play el-home
 
 @section 3 | Electromagnet | Build one and show attraction and repulsion.
 
@@ -53,13 +59,16 @@ Look for frayed or pinched cords, cords under rugs, overloaded power strips or "
 @todo make a simple electromagnet and use it to show attraction and repulsion.
 !html <figure class="fig"><img src="assets/fig/electromagnet.svg" alt="Insulated wire coiled around an iron nail and connected to a D cell battery, picking up paper clips" loading="lazy"><figcaption>A homemade electromagnet.</figcaption></figure>
 Wrap about 50 turns of insulated wire around an iron nail, leaving the ends free, and connect them briefly to a D-cell battery. The nail picks up paper clips (attraction). To show repulsion, hold a bar magnet near the nail's end; flip the battery and the end that repelled the magnet now attracts it. Disconnect between tests, because the wire gets hot.
+!play el-magnet
 
 @section 4 | Kinds of current and how it's made | AC, DC and generation.
 
 @item 4a | AC and DC
 @todo explain the difference between direct current and alternating current, the pros and cons of each, and a practical use of each.
 !html <figure class="fig"><img src="assets/fig/ac-dc.svg" alt="Direct current drawn as a flat line and alternating current drawn as a wave" loading="lazy"><figcaption>DC stays steady; AC swings back and forth.</figcaption></figure>
-**Direct current (DC)** flows one way, like from a battery; it's steady and storable, and runs phones and flashlights, but it's harder to send long distances. **Alternating current (AC)** reverses direction many times a second (60 times in the U.S.); transformers can change its voltage easily, so it's used to send power across the country and into your outlets.
+**Direct current (DC)** flows one way, like from a battery; it's steady and storable, and runs phones and flashlights, but changing its voltage takes more complicated equipment. **Alternating current (AC)** reverses direction many times a second (60 times in the U.S.); transformers can change its voltage easily, so it's used for most power lines and for your outlets.
+> A common oversimplification says DC can't travel far. In fact, **high-voltage DC** lines lose less power than AC over very long distances and undersea. They cost more because each end needs a converter station.
+@src PJM: high-voltage direct current | https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/hvdc-fact-sheet.pdf
 
 @item 4b | Three ways to make electricity
 @todo explain three ways electricity is produced.
@@ -88,7 +97,10 @@ An overload happens when devices on one circuit draw more current than its wires
 | Toaster | 900 | 7.5 |
 | Coffee maker | 800 | 6.7 |
 | Total | 2,700 | 22.5 |
-A typical kitchen circuit is 20 amps, so this one is overloaded and the breaker should trip. Electricians also keep steady loads under 80% of the rating.
+A typical kitchen circuit is 20 amps, so this one is overloaded. Don't count on the breaker to catch it right away: a small overload can take minutes, or even over an hour, to trip a breaker, and the wires heat up the whole time. Electricians keep steady loads to 80% of the rating, which is 16 amps here.
+!play el-breaker
+@src Control.com: breaker curves | https://control.com/technical-articles/too-much-current-breaker-curves-and-overload-trip-classes/
+@src EC&M: sizing a circuit breaker | https://www.ecmweb.com/basics/sizing-circuit-breaker
 @q A 15-amp, 120-volt circuit: what's the most power it can carry?
 @a 15 × 120 = 1,800 watts.
 
@@ -111,6 +123,7 @@ Use standard symbols (a circle with two lines for an outlet, an "S" for a switch
 @item 8a | Read the meter and figure the cost
 @todo read your electric meter or bill, find how much energy has been used since the last bill, and figure the cost.
 Energy is measured in **kilowatt-hours (kWh)**. Subtract the last reading from today's. If you've used 400 kWh and the rate is 14 cents per kWh, the energy cost is 400 × $0.14 = $56.
+!play el-bill
 
 @item 8b | Taxes and fees
 @todo explain the other charges on the bill that are taxes or fees.
@@ -131,7 +144,8 @@ LED bulbs, turning off lights and devices, adjusting the thermostat, running ful
 | Power | Rate of using energy | Watts |
 | Energy | Power used over time | Watt-hours |
 **Conditions:** a generating source makes electricity (a power plant or battery); **ground** is a safe path to the earth; an **open circuit** has a break; **overvoltage** is more voltage than a device is built for; a **short circuit** lets current skip the load through a low-resistance path.
-**Equipment:** a **circuit** is a complete path; **conductors** (copper) carry current and **insulators** (rubber, plastic) block it; a **GFCI** shuts off power if current leaks, as through a person; an **inverter** turns DC into AC and a **rectifier** turns AC into DC; a **rheostat** is a variable resistor (a dimmer); a **transformer** changes voltage; a **substation** steps voltage down for neighborhoods; **surge protection** blocks voltage spikes; **solar panels** and **wind turbines** generate power; **transmission** lines carry high voltage long distances and **distribution** lines bring it to homes.
+**Equipment:** a **circuit** is a complete path; **conductors** (copper) carry current and **insulators** (rubber, plastic) block it; a **GFCI** shuts off power if current leaks, as through a person; an **inverter** turns DC into AC and a **rectifier** turns AC into DC; a **rheostat** is a variable resistor (old theater dimmers used them, but modern wall dimmers switch the power on and off very fast instead); a **transformer** changes voltage; a **substation** steps voltage down for neighborhoods; **surge protection** blocks voltage spikes; **solar panels** and **wind turbines** generate power; **transmission** lines carry high voltage long distances and **distribution** lines bring it to homes.
+!play el-terms
 
 @section 10 | Projects | Pick two.
 
@@ -141,6 +155,7 @@ LED bulbs, turning off lights and devices, adjusting the thermostat, running ful
 - **(c) Rheostat:** a pencil lead (graphite) and a sliding wire clip in series with a small bulb. Slide the clip to change brightness.
 !html <figure class="fig"><img src="assets/fig/three-way.svg" alt="Two three-way switches connected by two traveler wires to one light" loading="lazy"><figcaption>Three-way switches, for option (e).</figcaption></figure>
 - **(e) Three-way switches** let you control one light from two places, like the top and bottom of stairs. Each switch sends power down one of two "traveler" wires; the light is on when both switches pick the same traveler.
+!play el-three
 !html <figure class="fig"><img src="assets/fig/series-parallel.svg" alt="Two bulbs in series on one loop, and two bulbs in parallel on separate branches" loading="lazy"><figcaption>Series and parallel, for option (f). Try both in the Circuit Lab on the Electronics guide.</figcaption></figure>
 - **(f) Series vs. parallel:** in series, the bulbs share the voltage and both go out if one fails; in parallel, each bulb gets full voltage and stays on if the other fails.
 

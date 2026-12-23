@@ -20,18 +20,22 @@
 | Stove or fuel accidents | Use stoves outdoors only, let them cool before refueling | Move people away, shut off fuel if safe |
 | Carbon monoxide | Never use a stove or charcoal inside a tent or closed space | Get to fresh air, call 911 |
 | Food poisoning | Keep cold food cold, cook to safe temperatures, wash hands | Rest, fluids, seek care for severe symptoms |
+!play ck-fire
 @q A pan of oil catches fire. Why not throw water on it?
 @a Water sinks under the oil, flashes into steam and throws burning oil everywhere. Smother it with a lid and turn off the heat.
 
 @item 1b | First aid for kitchen injuries
 @todo show first aid for and prevention of burns and scalds, cuts, choking and allergic reactions.
 ## Quick reference
-- **Burns and scalds:** cool the area under cool running water for at least 10 minutes. Remove rings or tight items before swelling starts. Cover loosely with a clean dressing. No ice, butter or ointment on a fresh burn. Get medical help for large, deep or blistered burns, or burns on the face, hands or groin.
+- **Burns and scalds:** hold the burn under cool running water for at least 5 and up to 20 minutes. Remove rings or tight items before swelling starts. Cover loosely with a clean dressing. No ice, butter or petroleum jelly. Get medical help for large, deep or blistered burns, or burns on the face, hands or groin.
 - **Cuts:** apply direct pressure with a clean cloth, clean minor cuts with water, and bandage. Get help if bleeding won't stop or the cut is deep.
-- **Choking:** if the person can cough or talk, encourage coughing. If they can't, call for help and give abdominal thrusts (some courses teach back blows first). Use the method from your First Aid training.
-- **Allergic reaction:** watch for hives, swelling of lips or tongue, and trouble breathing. For a severe reaction (anaphylaxis), help the person use their prescribed epinephrine auto-injector and call 911.
+- **Choking:** if the person can cough or talk, encourage coughing. If they can't, have someone call 911, then give 5 back blows and 5 abdominal thrusts, and repeat until the object comes out. The Red Cross and, since 2025, the American Heart Association both teach it this way.
+- **Allergic reaction:** watch for hives, swelling of lips or tongue, and trouble breathing. For a severe reaction (anaphylaxis), call 911 and help the person use their prescribed epinephrine right away. Most is an auto-injector, and since 2024 there is a nasal spray too. A second dose may be needed if they aren't better in 5 to 10 minutes.
+!play fa-kitchen
+@src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
+@src FDA: first epinephrine nasal spray | https://www.fda.gov/news-events/press-announcements/fda-approves-first-nasal-spray-treatment-anaphylaxis
 @q Someone grabs a hot skillet handle. What's your first step?
-@a Cool the burn under cool running water right away, for at least 10 minutes.
+@a Cool the burn under cool running water right away, for at least 5 and up to 20 minutes.
 
 @item 1c | Storing and preparing food safely
 @todo describe how to store, transport and prepare meat, fish, chicken, eggs, dairy and fresh vegetables, and how to prevent cross-contamination.
@@ -39,9 +43,19 @@
 ## Key numbers
 - Keep the refrigerator or cooler at **40°F or below.** Bacteria grow fastest between 40°F and 140°F (the "danger zone").
 - Don't leave perishable food out more than **2 hours** (1 hour above 90°F).
-- Cook to safe internal temperatures, checked with a food thermometer: **poultry 165°F**, **ground meat 160°F**, **steaks, chops and fish 145°F**.
+- Cook to safe internal temperatures, checked with a food thermometer:
+| Food | Safe temperature |
+| Chicken, turkey and other poultry, ground or whole | 165°F |
+| Leftovers and casseroles | 165°F |
+| Ground beef and pork, and egg dishes | 160°F |
+| Steaks, chops and roasts | 145°F, then rest 3 minutes |
+| Fish | 145°F, or until it flakes easily with a fork |
+!play ck-temp
+!play ck-danger
 ## Cross-contamination
 Raw meat juices can carry germs onto foods that won't be cooked. Use separate cutting boards for raw meat and vegetables, store raw meat on the bottom of the cooler in sealed bags, wash hands and surfaces after handling raw meat, and never put cooked food back on a plate that held raw meat.
+!play r-cooler
+@src FoodSafety.gov: safe minimum internal temperatures | https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
 @q Your cooler has raw chicken, cheese and lettuce. How should you pack it?
 @a Chicken sealed in a bag on the bottom, near the ice, so its juices can't drip onto the cheese or lettuce.
 
@@ -53,21 +67,24 @@ An **allergy** is the immune system reacting to a food, and even a trace can cau
 @item 1e | Reading food labels
 @todo discuss why reading food labels matters and how to identify common allergens such as peanuts, tree nuts, milk, eggs, wheat, soy and shellfish.
 !html <figure class="fig"><img src="assets/fig/nutrition-label.svg" alt="A sample Nutrition Facts label with notes on serving size, calories, nutrients to limit and the percent daily value" loading="lazy"><figcaption>Start at the top: everything depends on the serving size.</figcaption></figure>
-U.S. labels must name major allergens, either in the ingredient list or in a "Contains:" line under it. Also look for "may contain" or "made in a facility with" warnings, which matter for severe allergies.
+U.S. labels must name nine major allergens: the seven in the requirement plus **fish** and **sesame** (added in 2023). They appear in the ingredient list or in a "Contains:" line under it. Also look for "may contain" or "made in a facility with" warnings, which matter for severe allergies.
+@src FDA: food allergies | https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
 
 @section 2 | Nutrition | MyPlate, label terms and your own eating plan.
 
 @item 2a | MyPlate food groups
 @todo using MyPlate or the current USDA model, give five examples for each food group (fruits, vegetables, grains, proteins, dairy), the recommended daily amounts and the serving size.
 !html <figure class="fig"><img src="assets/fig/myplate.svg" alt="A MyPlate diagram with fruits, vegetables, grains, protein and dairy, and tips for a balanced meal" loading="lazy"><figcaption>Half the plate is fruits and vegetables.</figcaption></figure>
-## Example amounts for a 2,000-calorie day
+> **What changed in 2026:** in January 2026 the USDA put out new Dietary Guidelines and a new food pyramid in place of the MyPlate picture. For 2,000 calories a day it suggests 3 servings of vegetables, 2 of fruit, 3 of dairy, 2 to 4 of whole grains, and more protein than before. The requirement says you may use MyPlate **or** the current USDA model, so ask your counselor which one to use, then stick with it.
+## MyPlate amounts for a 2,000-calorie day
 | Group | Daily amount | Examples |
 | Fruits | 2 cups | Apple, banana, berries, orange, raisins |
 | Vegetables | 2½ cups | Broccoli, carrots, spinach, peppers, sweet potato |
 | Grains | 6 ounce-equivalents | Whole-wheat bread, oatmeal, brown rice, tortilla, pasta |
 | Protein | 5½ ounce-equivalents | Chicken, fish, beans, eggs, peanut butter |
 | Dairy | 3 cups | Milk, yogurt, cheese, fortified soy milk |
-Your own amounts depend on age, size and activity. Get yours from the MyPlate Plan tool at myplate.gov. One slice of bread or ½ cup of cooked rice counts as one ounce-equivalent of grains.
+Your own amounts depend on age, size and activity. If the MyPlate Plan tool is still at myplate.gov when you look, it can work yours out. Your counselor can help if not. One slice of bread or ½ cup of cooked rice counts as one ounce-equivalent of grains.
+!play r-menu
 
 @item 2b | Limit oils and sugars
 @todo explain why you should limit oils and sugars.
@@ -84,6 +101,7 @@ Easy upgrades: make half your plate fruits and vegetables, choose water over sod
 @item 2e | Label terms
 @todo discuss the label terms calorie, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrate, dietary fiber, sugar and protein, and explain how to work out the carbohydrates and other values for two servings.
 Every number on a Nutrition Facts label is for **one serving**. If you eat two servings, double every number. If a serving of cereal has 24 grams of total carbohydrate, two servings have 48 grams.
+!play ck-math
 @q A bag of chips lists 150 calories per serving and 3 servings per bag. You eat the whole bag. How many calories?
 @a 450 calories.
 
@@ -93,7 +111,7 @@ Every number on a Nutrition Facts label is for **one serving**. If you eat two s
 @todo for baking, boiling, broiling, pan frying, simmering, microwaving, air frying, grilling, foil cooking and Dutch oven cooking, describe the equipment, how temperature is controlled, and one food cooked that way.
 | Method | Equipment | Temperature control | Example |
 | Baking | Oven, baking pans | Oven dial | Muffins |
-| Boiling | Pot, stove | High heat; water stops at 212°F | Pasta |
+| Boiling | Pot, stove | High heat; at sea level water stops at 212°F | Pasta |
 | Broiling | Oven broiler | Distance from the heat | Fish fillet |
 | Pan frying | Skillet, oil | Burner setting | Grilled cheese |
 | Simmering | Pot, stove | Low heat, small bubbles | Chili |
@@ -103,6 +121,12 @@ Every number on a Nutrition Facts label is for **one serving**. If you eat two s
 | Foil cooking | Heavy foil, coals | Coal placement, flipping | Foil-pack potatoes and sausage |
 | Dutch oven | Cast-iron Dutch oven, coals | Number of coals on lid and bottom | Cobbler |
 !html <figure class="fig"><img src="assets/fig/dutch-oven.svg" alt="A 12-inch Dutch oven with 15 charcoal briquettes on the lid and 9 underneath, and the rule of thumb for 350 degrees" loading="lazy"><figcaption>Count the briquettes so you can repeat a good result.</figcaption></figure>
+**Up high, water boils cooler:** about 203°F at 5,000 feet and 193°F at 10,000 feet. Pasta, rice and beans take longer at a mountain camp.
+!play ck-methods
+!play ck-coals
+@src Colorado State University Extension: high elevation cooking | https://extension.colostate.edu/resource/high-elevation-food-preparation/
+@src Lodge: coals for a camp Dutch oven | https://lodgecastiron.com/story/how-many-coals-use-when-cooking-with-a-camp-dutch-oven
+@src Scout Life: Dutch oven conversion chart | https://scoutlife.org/outdoors/outdoorarticles/177030/conversion-chart-for-dutch-oven-cooking-times-and-temperatures/
 @q For Dutch oven baking, where do most of the coals go?
 @a On the lid. Baking uses roughly two-thirds of the coals on top and one-third underneath.
 
@@ -113,6 +137,7 @@ Stoves light quickly, give steady and adjustable heat, work in rain, and leave n
 @item 3c | Timing a meal
 @todo describe how to manage your time so every part of a meal is ready when it should be.
 Work backward from serving time. Start with what takes longest (rice or a roast), then fit in quicker items. Write a simple timeline: "5:00 start rice, 5:15 start chicken, 5:25 heat vegetables, 5:30 serve."
+!play ck-time
 
 @item 3d | Taste, texture and smell
 @todo explain and give examples of how taste, texture and smell affect what we eat.
@@ -142,7 +167,8 @@ To scale a recipe, divide the number of people by the number the recipe serves a
 @item 5f-h | Evaluate, clean up and Leave No Trace
 @todo after each meal, collect feedback and evaluate it yourself; lead the cleanup of equipment, utensils and the site, and properly store or dispose of leftovers, dishwater and trash; and discuss how you followed Leave No Trace and the Outdoor Code.
 !html <figure class="fig"><img src="assets/fig/three-pot.svg" alt="Three pots for camp dishwashing: wash in soapy water, rinse in clean water, sanitize" loading="lazy"><figcaption>Set the pots up in order and work down the line.</figcaption></figure>
-A three-pot dishwashing setup works well: hot soapy wash water, hot rinse water, and a sanitizing rinse. Strain food bits out of dishwater and pack them out with the trash, then scatter the strained water away from camp and water sources as your camp's rules allow.
+A three-pot dishwashing setup works well: hot soapy wash water, hot rinse water, and a sanitizing rinse. Strain food bits out of dishwater and pack them out with the trash, then scatter the strained water at least 200 feet from water, or as your camp's rules say.
+!play r-dishes
 
 @section 6 | Trail and backpacking meals | Light food, no refrigeration.
 

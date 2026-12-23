@@ -19,16 +19,20 @@
 |Fumes and gases|Good ventilation, keep your head out of the smoke, never weld coated or galvanized metal without proper training and extraction|
 |Compressed gas cylinders|Chain upright, keep caps on when not in use, open valves slowly|
 |Noise and flying chips|Earplugs when grinding, safety glasses when chipping slag|
+@src OSHA: welding, cutting and brazing | https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252
 
 @item 1b | First aid
 @todo show you know first aid for and prevention of welding injuries and illnesses: electrical shock, eye injuries, burns, fume inhalation, dizziness, skin irritation, and exposure to hazardous chemicals, filler metals and welding gases.
 - **Electrical shock:** don't touch the person until the power is off. Call 911, check breathing, and start CPR if needed.
 - **Arc eye** (flash burn from looking at the arc): eyes feel gritty and painful hours later. Rest in a dark room, use cool compresses, and see a doctor. Never rub them.
 - **Metal in the eye:** don't rub; flush with clean water and get medical help.
-- **Burns:** cool with running water for at least 10 minutes, cover loosely, and get help for anything larger than your palm or blistered.
+- **Burns:** cool under running water for 5 to 20 minutes, cover loosely with a clean, dry dressing, and get help for anything blistered, larger than your palm, or on the face, hands or feet.
 - **Fumes, dizziness or headache:** get to fresh air right away; get medical care if it doesn't pass quickly. Metal fume fever feels like the flu.
 - **Skin irritation:** UV light can sunburn skin through thin shirts; cover all skin.
-- **Chemical exposure:** follow the safety data sheet's first aid section and wash skin with soap and water.
+- **Chemical exposure:** follow the safety data sheet's first aid section and rinse skin and eyes with running water for at least 15 minutes.
+!play fa-shop
+@src Cleveland Clinic: photokeratitis (arc eye) | https://my.clevelandclinic.org/health/articles/ultraviolet-keratitis
+@src Red Cross: burns | https://www.redcross.org/take-a-class/resources/learn-first-aid/burns
 
 @section 2 | Safety gear and safety data sheets | Gear up and know your materials.
 
@@ -39,6 +43,7 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 @item 2b | Dressed to weld
 @todo describe the safety gear and clothing required for welding, then present yourself properly dressed in protective equipment, clothing and footwear.
 !html <figure class="fig"><img src="assets/fig/welding-ppe.svg" alt="A welder in helmet, safety glasses, flame-resistant jacket, leather gloves, cuffless pants and leather boots" loading="lazy"><figcaption>Cover every bit of skin. Sparks find gaps.</figcaption></figure>
+!play wd-gear
 
 @item 2c | Caring for equipment
 @todo explain and demonstrate how to care for and store welding equipment, tools, protective clothing and footwear.
@@ -47,7 +52,8 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 - Keep stick electrodes dry in their container; moisture causes bad welds.
 - Clean the helmet lens and replace scratched cover lenses.
 - Store gloves and jackets away from oil and grease, which can catch fire.
-- Put tools back, sweep up, and check for smoldering sparks for 30 minutes after welding.
+- Put tools back, sweep up, and keep a fire watch for smoldering sparks. OSHA's rule is at least half an hour after welding. The newer NFPA 51B standard says a full hour, so ask your counselor which the shop follows.
+@src ANSI: NFPA 51B-2019 hot work changes | https://blog.ansi.org/ansi/nfpa-51b-2019-standard-fire-welding-hot-work/
 
 @section 3 | How welding works | Key terms and what happens at the arc.
 
@@ -91,6 +97,7 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 4. Clean a spot of bare metal and attach the work clamp there.
 5. Set voltage and wire speed from the chart inside the machine's door for your metal thickness.
 6. Ask your counselor to inspect everything before you weld.
+!play wd-setup
 
 @section 6 | Weld | After requirements 1 through 5 are finished.
 
@@ -98,6 +105,7 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 @todo sketch your initial on a metal plate with a scribe or soapstone, and weld a bead following it.
 !html <figure class="fig"><img src="assets/fig/weld-beads.svg" alt="A welded initial, a plate covered with overlapping beads, and the travel angle for holding the gun" loading="lazy"><figcaption>Your first beads won't be pretty. Everyone's first beads look like that.</figcaption></figure>
 Pick a letter with straight lines if you can. Steady hands help: brace your arm on the table and move your whole body, not just your wrist.
+!play wd-bead
 
 @item 6b | Pad a plate
 @todo cover a small plate, about 3 by 3 by 1/4 inch, with weld beads side by side.
@@ -105,6 +113,7 @@ Pick a letter with straight lines if you can. Steady hands help: brace your arm 
 @item 6c | Tack a butt joint
 @todo tack two plates together in a square-groove butt joint.
 !html <figure class="fig"><img src="assets/fig/weld-joints.svg" alt="End views of a square-groove butt joint, a T joint and a lap joint with weld shapes" loading="lazy"><figcaption>Tack, check, then weld.</figcaption></figure>
+!play wd-joints
 
 @item 6d | Weld the butt joint
 @todo weld the plates from 6c together on both sides.
@@ -116,8 +125,10 @@ Aim the wire or rod at about 45° into the corner so both plates melt evenly.
 @item 6f | Lap joint
 @todo tack two plates in a lap joint, have your counselor inspect it, then weld it with a fillet weld on both sides.
 Point a little more toward the bottom plate, because the top plate's thin edge melts faster.
+!play wd-read
+@src Miller: MIG welding parameters | https://www.millerwelds.com/resources/article-library/mig-welding-setting-the-correct-parameters
 @q Your bead is tall and narrow, and sits on top of the metal. What's likely wrong?
-@a Too little heat or moving too slowly with too much wire. Try a little more voltage, or a slightly faster travel speed, so the weld flows into the metal instead of piling on top.
+@a You moved too fast, or the voltage was too low for the wire speed. Slow your travel a little or turn up the voltage, so the puddle has time to widen and soak in. (A bead that is very wide and thick means you moved too slowly.)
 
 @section 7 | Careers | Welding jobs and the American Welding Society.
 

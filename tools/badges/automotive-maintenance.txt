@@ -47,7 +47,8 @@ Seat belts keep you from being thrown into the dashboard, through the windshield
 
 @item 1g | Inspections
 @todo find out your state's requirements for emissions and safety inspections, including how often a vehicle needs inspecting.
-Rules are different in every state, and some have changed recently. Texas, for example, ended the yearly safety inspection for most passenger cars in 2025 but still requires emissions testing in some counties. Look up your state's DMV or transportation website and write down what's required and how often.
+Rules are different in every state, and some have changed recently. Texas, for example, ended the yearly safety inspection for most passenger cars in 2025 but still requires emissions testing in 17 urban counties, including Dallas and Tarrant. Look up your state's DMV or transportation website and write down what's required and how often.
+@src Texas DPS: inspection changes | https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect
 
 @item 1h | Registration
 @todo explain why a vehicle must be registered and find out your family car's annual registration renewal fee.
@@ -62,9 +63,10 @@ Registration connects the car to its owner, pays for roads and lets police ident
 - **Coolant:** look at the see-through reservoir. The level should be between MIN and MAX when cold.
 - **Brake fluid:** check the reservoir near the driver's side firewall. Low fluid can mean worn pads or a leak.
 - **Power steering:** many newer cars use electric steering and have no fluid. If yours has a reservoir, read the cap's dipstick.
-- **Washer fluid:** fill the blue-capped tank with washer fluid, not plain water, which can freeze.
+- **Washer fluid:** find the cap with the windshield picture on it (the cap is often blue, but not always) and fill it with washer fluid, not plain water, which can freeze.
 - **Transmission:** some cars have a dipstick (checked with the engine running and warm); many newer cars are sealed and checked by a shop.
 - **Battery:** look for white or green crust on the terminals and loose clamps. Most batteries are sealed, so there's no fluid to check.
+!play au-fluids
 
 @item 2b | Fuses
 @todo locate the fuse boxes, find the type and size of the fuses, and demonstrate how to replace a burned-out fuse.
@@ -80,7 +82,7 @@ Turn the car off, pull the fuse with the plastic puller from the box, and look f
 
 @item 2c | Belts and hoses
 @todo demonstrate how to check the condition and tension of belts and hoses.
-With the engine **off and cool**, look at the serpentine belt for cracks, missing chunks, fraying or a shiny glazed surface. Press it midway between pulleys; it should feel tight (most move about half an inch). Squeeze the radiator and heater hoses: they should be firm, not mushy, cracked, bulging or leaking at the clamps.
+With the engine **off and cool**, look at the serpentine belt for cracks, missing chunks, fraying or a shiny glazed surface. Most serpentine belts have an automatic tensioner that sets the tension, so look for its wear mark if it has one. On older cars with V-belts, press midway between the pulleys: about half an inch of movement is normal. Squeeze the radiator and heater hoses: they should be firm, not mushy, cracked, bulging or leaking at the clamps.
 
 @item 2d | Lights
 @todo check all of the vehicle's lights, including interior lights, instrument lights, warning lights and exterior bulbs.
@@ -103,6 +105,8 @@ Unclip the air filter box (usually a big black plastic box connected to the engi
 @item 3b | Warning lights
 @todo explain the dashboard symbols and the difference between yellow and red ones, using the owner's manual if needed.
 !html <figure class="fig"><img src="assets/fig/dash-lights.svg" alt="Dashboard warning lights grouped by color: red means stop soon, yellow means check soon, green or blue means a system is on" loading="lazy"><figcaption>Red means a problem now. Yellow means get it checked soon.</figcaption></figure>
+A check engine light that is **flashing** is more urgent than a steady one. Slow down and stop as soon as it's safe.
+!play au-lights
 @q The red oil-can light comes on while you're driving. What should you do?
 @a Pull over safely as soon as you can and turn off the engine. Low oil pressure can wreck an engine in minutes. Check the oil level and call for help instead of driving on.
 
@@ -119,7 +123,10 @@ The **tire maker's** specs are on the sidewall: size, load, speed rating and the
 
 @item 4b | Check pressure and the spare
 @todo demonstrate how to check tire pressure and properly inflate a tire, and check the spare tire.
-Check when tires are **cold** (before driving or after sitting three hours). Unscrew the valve cap, press the gauge on firmly and read it. Add air in short bursts and check again until it matches the door sticker. Put the cap back. Don't forget the spare: many compact spares need 60 psi, and some cars have a repair kit instead of a spare.
+Check when tires are **cold** (before driving or after sitting three hours). Unscrew the valve cap, press the gauge on firmly and read it. Add air in short bursts and check again until it matches the door sticker. Put the cap back. Don't forget the spare: many compact spares need 60 psi, and some cars have a repair kit instead of a spare. Check once a month, because the dash light only comes on when a tire is already well below the right pressure.
+!play au-wear
+@src NHTSA: tires | https://www.nhtsa.gov/vehicle-safety/tires
+@src Firestone: tire wear patterns | https://www.firestonecompleteautocare.com/blog/tires/how-to-read-tire-wear-patterns
 
 @item 4c | Wheel alignment
 @todo explain why wheel alignment matters to tire life, and explain caster, camber and toe adjustments.
@@ -138,14 +145,16 @@ Most states ban tires from regular trash and landfills because they trap water (
 
 @item 5a | How an engine works
 @todo explain how an internal combustion engine works, the differences between gasoline and diesel engines, and how a gasoline-electric hybrid is powered.
-!html <figure class="fig"><img src="assets/fig/four-stroke.svg" alt="Intake, compression, power and exhaust strokes of a gasoline engine" loading="lazy"><figcaption>Suck, squeeze, bang, blow: four strokes for every power pulse.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/four-stroke.svg" alt="Intake, compression, power and exhaust strokes of a gasoline engine" loading="lazy"><figcaption>Intake, compression, power, exhaust: four strokes for every push of power.</figcaption></figure>
+!play au-stroke
 Pistons move up and down and turn a **crankshaft**, which turns the wheels through the transmission. **Diesels** have no spark plugs, use higher compression, and get more pulling power and better mileage. A **hybrid** uses an electric motor at low speeds and to help the gas engine accelerate. It recharges its battery from the engine and from **regenerative braking**, where the motor acts as a generator while slowing down.
 
 @item 5b | Engine oil
 @todo discuss the purpose of engine oil and explain the API service code, the SAE number and the viscosity rating.
 Oil keeps metal parts from grinding against each other, carries away heat and dirt, and helps seal the pistons.
 - **SAE viscosity number**, like **5W-30**: the first number (with W for winter) is how easily it flows cold; lower is thinner and better for cold starts. The second number is how thick it stays when the engine is hot.
-- **API service "donut"** on the bottle shows the viscosity and the service category. Gasoline categories start with S (newer is later in the alphabet, like SP), and diesel categories start with C.
+- **API service "donut"** on the bottle shows the viscosity and the service category. Gasoline categories start with S, and later letters are newer. **SQ** is the newest, first licensed in March 2025, and it replaced SP. Newer oils can generally be used where an older one was called for. Diesel categories start with C.
+@src The Shop: API's new gasoline oil standards | https://theshopmag.com/api-announces-improved-gasoline-engine-oil-standards/
 
 @item 5c | Which oil and how much
 @todo explain where to find the recommended oil type and amount for the vehicle.
@@ -189,16 +198,19 @@ The spark plug's gap is the tiny space between its two electrodes, often less th
 @item 8d | Jumper cables
 @todo demonstrate how to safely connect jumper cables to a car battery.
 !html <figure class="fig"><img src="assets/fig/jump-start.svg" alt="Jumper cable order: red to dead positive, red to good positive, black to good negative, black to bare metal on the dead car" loading="lazy"><figcaption>The last clamp goes on bare metal, away from the battery, because a battery can give off explosive gas.</figcaption></figure>
-Wear safety glasses, and check the manual first: some cars (especially hybrids and EVs) have special jump-start points. Never let the clamps touch each other.
+Wear safety glasses, and check the manual first: some cars (especially hybrids and EVs) have special jump-start points. Never let the clamps touch each other, and never jump a battery that is cracked, bulging or smells like rotten eggs.
+!play au-jump
+@src AAA: how to jump a battery | https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road
 
 @item 8e | EV range and charging
 @todo discuss what affects an electric vehicle's range, and explain how to recharge an electric or plug-in hybrid vehicle.
 Range drops in **cold weather** (the battery works less well and the heater uses power), at **high highway speeds**, with **heavy loads or towing**, on **hills**, and with **underinflated tires**.
 |Charger|Power|Roughly adds|
-|Level 1|Regular 120-volt outlet|3–5 miles of range per hour|
-|Level 2|240-volt outlet, like a dryer's|About 20–30 miles per hour|
+|Level 1|Regular 120-volt outlet|2 to 5 miles of range per hour|
+|Level 2|240-volt circuit, like a dryer's|10 to 20 miles per hour, and more with some home chargers|
 |DC fast|Public stations|Up to about 80% in 20–60 minutes|
 To charge, park, plug the connector into the charge port, and pay through the station's app or card reader if needed.
+@src U.S. Department of Transportation: charger speeds | https://www.transportation.gov/rural/ev/toolkit/ev-basics/charging-speeds
 
 @item 8f | Systems that need electricity
 @todo explain what other vehicle systems depend on a reliable electrical system.
@@ -256,34 +268,12 @@ Write down what you found and what you'd recommend.
 
 @item 11 | Two projects
 @todo do TWO: (a) compare three vehicles you'd like to buy (one new, one used), including insurance costs, complete the pamphlet's operation and maintenance chart, and work out the cost per mile; (b) clean a vehicle inside and out, wax it, and use a vinyl and rubber protectant, explaining clear-coat paint and why protectant matters; (c) find the manufacturer's jack, place it correctly and change a tire; or (d) change the oil and filter and explain how to dispose of the old oil and filter.
-## Try it: cost per mile
-!htmlblock
-<div class="lab" id="cpm-tool">
-<p class="muted">For option (a). Enter yearly numbers for one vehicle.</p>
-<div class="cpm-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px">
-<label>Miles per year<br><input type="number" id="cpm-miles" value="12000" min="1"></label>
-<label>Miles per gallon<br><input type="number" id="cpm-mpg" value="28" min="1"></label>
-<label>Fuel price per gallon ($)<br><input type="number" id="cpm-fuel" value="3.10" step="0.01" min="0"></label>
-<label>Insurance per year ($)<br><input type="number" id="cpm-ins" value="1800" min="0"></label>
-<label>Maintenance and tires per year ($)<br><input type="number" id="cpm-maint" value="700" min="0"></label>
-<label>Value lost per year ($)<br><input type="number" id="cpm-dep" value="2500" min="0"></label>
-<label>Registration and fees per year ($)<br><input type="number" id="cpm-reg" value="100" min="0"></label>
-</div>
-<p aria-live="polite" style="font-size:20px;margin:16px 0 0"><strong>Cost per mile: <span id="cpm-out"></span></strong></p>
-<p class="muted" id="cpm-detail"></p>
-</div>
-<style>#cpm-tool input{width:100%;font:inherit;min-height:44px;padding:0 10px;border:2px solid var(--green);border-radius:8px;box-sizing:border-box}</style>
-<script>
-(function(){var ids=['miles','mpg','fuel','ins','maint','dep','reg'];function v(k){return parseFloat(document.getElementById('cpm-'+k).value)||0;}
-function run(){var m=v('miles'),g=v('mpg'),fuel=g>0?m/g*v('fuel'):0,tot=fuel+v('ins')+v('maint')+v('dep')+v('reg');
-document.getElementById('cpm-out').textContent=m>0?('$'+(tot/m).toFixed(2)):'enter miles';
-document.getElementById('cpm-detail').textContent='Fuel $'+Math.round(fuel).toLocaleString()+' + other costs $'+Math.round(tot-fuel).toLocaleString()+' = $'+Math.round(tot).toLocaleString()+' a year.';}
-ids.forEach(function(k){document.getElementById('cpm-'+k).addEventListener('input',run);});run();})();
-</script>
-!endhtml
+!play au-mile
 - **(b)** Clear coat is a thin, see-through layer that protects the colored paint. Wash in the shade with car soap (not dish soap, which strips wax), use clean microfiber cloths, and wax to protect the clear coat from sun and bird droppings. Protectant keeps rubber seals and plastic from drying out and cracking.
 - **(c)** Park on flat ground, set the parking brake, chock a wheel, and loosen the lug nuts before jacking. Put the jack only at the lift point shown in the manual. Tighten lug nuts in a star pattern.
-- **(d)** Used oil can be recycled. Pour it into a sealed container and take it and the drained filter to an auto parts store or recycling center. A single oil change can pollute a huge amount of water if dumped.
+- **(d)** Used oil can be recycled. Pour it into a sealed container and take it and the drained filter to an auto parts store or recycling center. The EPA says the oil from one oil change can pollute up to a million gallons of fresh water.
+!play au-wheel
+@src EPA: used oil | https://www.epa.gov/recycle/managing-reusing-and-recycling-used-oil
 
 @section 12 | Careers | Explore the automotive industry.
 

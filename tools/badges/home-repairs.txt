@@ -19,7 +19,13 @@
 |Fumes and dust|Open windows, wear a dust mask, read paint and glue labels|
 |Burns and fire|Unplug heat tools, keep a fire extinguisher handy|
 |Strains|Lift with your legs and get help with heavy things|
+|Lead paint and asbestos|Before you sand, scrape or pull up old material, find out how old the house is|
 **Gear:** safety glasses, work gloves, closed-toe shoes, a dust mask, hearing protection for loud tools, and clothes without loose sleeves. Tie back long hair and remove jewelry.
+> **Older homes:** treat paint in a house built before 1978 as if it contains lead, unless a test says otherwise. Old floor tile, glue and pipe wrap can contain asbestos. Don't sand, scrape or pull up any of these. Tell an adult and have it checked.
+!play hr-ladder
+!play hr-hazard
+@src OSHA: extension ladders | https://www.osha.gov/sites/default/files/publications/OSHA3660.pdf
+@src EPA: indoor air quality when remodeling | https://www.epa.gov/indoor-air-quality-iaq/best-practices-indoor-air-quality-when-remodeling-your-home
 
 @item 1b | Ten safe practices
 @todo discuss general precautions for home repairs and name at least 10 safe practices.
@@ -41,11 +47,12 @@
 @todo under supervision, do THREE: (a) maintain or recondition a yard tool and clean and store it properly; (b) weatherstrip a window or door; (c) caulk cracks or joints open to the weather; (d) repair a break in concrete or asphalt; (e) repair or replace a window or door screen; or (f) replace a pane of glass.
 !html <figure class="fig"><img src="assets/fig/caulk-weatherstrip.svg" alt="Running a bead of caulk along a gap, and foam weatherstripping where a door closes against its frame" loading="lazy"><figcaption>Caulk seals gaps that don't move. Weatherstrip seals parts that open and close.</figcaption></figure>
 - **(a) Yard tool:** scrub off dirt, remove rust with a wire brush or steel wool, sharpen the blade with a file, wipe metal with a light coat of oil, and sand and oil a wooden handle. Hang tools up instead of leaving them on the ground.
-- **(b) Weatherstrip:** clean the surface, measure, cut self-stick foam or V-strip to length, and press it on where the door or window closes. Test with a dollar bill.
+- **(b) Weatherstrip:** clean the surface, measure, cut self-stick foam or V-strip to length, and press it on where the door or window closes. Test it by closing the door on a strip of paper: it should be snug when you pull.
 - **(c) Caulk:** use exterior caulk outside. Scrape out old caulk, clean and dry the joint, cut the tip at a 45° angle, push a steady bead, and smooth it.
 - **(d) Concrete or asphalt:** chisel out loose bits, brush and hose out the crack, let it dry, fill with crack filler or patch compound, and smooth it with a trowel.
 - **(e) Screen:** remove the old spline (the rubber cord), lay new screen over the frame, and roll the spline into the groove with a spline roller. Trim the extra with a utility knife.
 - **(f) Glass pane:** wear thick gloves and safety glasses. Remove broken glass and old glazing, set the new pane, push in glazier's points, and seal with glazing compound.
+!play hr-fix
 
 @section 3 | Wood and furniture | Do three.
 
@@ -70,7 +77,8 @@
 3. Unscrew the cover and device, and take a photo of the wiring.
 4. Move one wire at a time to the new device, bending each wire into a hook that wraps clockwise around its screw.
 5. Fold wires neatly back into the box, screw the device in, add the cover, then turn the breaker back on and test.
-Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** outlets, which cut power in a fraction of a second if they sense a shock.
+Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** outlets, which cut power in a fraction of a second if current leaks, as through a person.
+!play hr-outlet
 @q The breaker for the kitchen trips again as soon as you reset it. What should you do?
 @a Leave it off and have an adult call an electrician. A breaker that trips right away usually means a short circuit or a faulty appliance.
 
@@ -84,6 +92,7 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 - **(b) Leaky faucet:** shut off the valves under the sink, plug the drain so parts can't fall in, take the handle off, and replace the worn washer, O-ring or cartridge. Take the old part to the store to match it.
 - **(d) Leaky hose:** cut off the bad end and clamp on a hose repair coupling, or replace the rubber washer inside the hose connector.
 - **(e) Sprinkler head:** dig around it, unscrew it, rinse dirt from the filter and nozzle, and screw it back in level with the ground.
+!play hr-toilet
 
 @section 6 | Inside the house | Do three.
 
@@ -95,6 +104,7 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 - **(f) Picture frame:** glue and clamp loose corners, then add small corner braces or a staple across the back of each joint.
 - **(g) China or pottery:** clean and dry the edges and use a two-part epoxy or ceramic glue. Hold the pieces with tape while it sets.
 - **(h) Drawer slide or pulls:** tighten or replace the slide screws, make sure the slide is level, and measure the hole spacing before buying new pulls.
+!play hr-anchor
 
 @section 7 | Careers and hobbies | Pick one.
 
