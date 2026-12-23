@@ -113,6 +113,7 @@ Testing is not a written exam. You show what you can do or explain what you know
 
 @item 2c | The ranks and how you earn them
 @todo describe the Scouts BSA ranks and how each is earned.
+!html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>Where you are headed.</figcaption></figure>
 There are seven ranks: **Scout, Tenderfoot, Second Class, First Class, Star, Life and Eagle.**
 - **Scout to First Class:** outdoor and life skills. You can work on all four at once, but you earn them in order.
 - **Star, Life and Eagle:** time being active, merit badges, service hours and leadership.
@@ -150,6 +151,7 @@ A name, flag and yell give your patrol an identity. They help you feel like a te
 
 @item 4a | Square knot, two half-hitches and taut-line hitch
 @todo tie a square knot, two half-hitches and a taut-line hitch, and explain how each is used.
+!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Diagrams of a square knot, two half-hitches around a post and a taut-line hitch on a tent stake line" loading="lazy"><figcaption>Practice with two different colors of rope.</figcaption></figure>
 | Knot | What it does | Example |
 | Square knot | Joins two ropes of the same size | Tying a bandage or a bundle of firewood |
 | Two half-hitches | Ties a rope to a post or ring | Tying a dining fly line to a tree |
@@ -170,6 +172,7 @@ Fuse only with an adult nearby, away from your face. Melted plastic is very hot 
 
 @item 5 | Pocketknife safety
 @todo explain what you need to know about using a pocketknife safely and responsibly.
+!html <figure class="fig"><img src="assets/fig/knife-safety.svg" alt="A Scout using a knife inside an arm’s-length safety circle, with knife safety rules" loading="lazy"><figcaption>Check your circle before you open the blade.</figcaption></figure>
 - Keep the blade closed when you are not using it.
 - Cut **away** from your body and keep your fingers behind the edge.
 - Check your **blood circle**: hold the closed knife at arm's length and turn in a circle. Nobody should be inside it.

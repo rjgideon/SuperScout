@@ -56,6 +56,7 @@ Every Scout takes turns cooking and cleaning so the work is fair, everyone learn
 
 @item 2b | Clean up safely
 @todo on a campout, safely clean the pots, utensils and dishes used to prepare, serve and eat a meal.
+!html <figure class="fig"><img src="assets/fig/three-pot.svg" alt="Three pots for camp dishwashing: wash in soapy water, rinse in clean water, sanitize" loading="lazy"><figcaption>The three-pot method for camp dishes.</figcaption></figure>
 A common camp setup uses three pots or tubs:
 - **Wash:** hot water with a little biodegradable soap.
 - **Rinse:** hot, clean water.
@@ -73,6 +74,7 @@ Eating together builds teamwork and friendship. It is when the patrol talks over
 
 @item 3a | Use a square knot
 @todo show a practical use of the square knot.
+!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Diagrams of a square knot, two half-hitches around a post and a taut-line hitch on a tent stake line" loading="lazy"><figcaption>You need all three knots for Tenderfoot.</figcaption></figure>
 Good uses: tying a triangle bandage sling, closing a stuff sack, tying two equal-size ropes together for a light job. It is not safe for heavy loads or climbing, because it can slip.
 
 @item 3b | Use two half-hitches
@@ -119,6 +121,7 @@ Before helping anyone, check that the scene is safe, and put on gloves if blood 
 
 @item 4b | Poisonous and hazardous plants
 @todo describe common poisonous or hazardous plants, find any that grow where you live or camp, and explain how to treat exposure.
+!html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Poison ivy and poison oak with leaves of three, and poison sumac with many leaflets on red stems" loading="lazy"><figcaption>Learn which of these grow where you camp.</figcaption></figure>
 - **Poison ivy:** "leaves of three, let it be." Can be a vine or a bush.
 - **Poison oak:** three leaves shaped like oak leaves; common in the West and Southeast.
 - **Poison sumac:** 7 to 13 leaflets on a stem, grows in wet, swampy areas.
@@ -225,6 +228,7 @@ Ideas: a park cleanup, a food drive, helping at a charter organization event. Co
 
 @item 8 | Teach a square knot with EDGE
 @todo describe the steps of Scouting's Teaching EDGE method, then use it to teach someone to tie a square knot.
+!html <figure class="fig"><img src="assets/fig/edge-method.svg" alt="The EDGE teaching method: explain, demonstrate, guide, enable" loading="lazy"><figcaption>Use EDGE to teach the square knot.</figcaption></figure>
 - **E**xplain how to do it.
 - **D**emonstrate while they watch.
 - **G**uide them while they try it, giving tips.

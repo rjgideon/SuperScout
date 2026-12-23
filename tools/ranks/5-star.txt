@@ -6,6 +6,7 @@
 
 @item 1 | Four months active
 @todo be active in your troop for at least four months as a First Class Scout.
+!html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>Star is the first of the three leadership ranks.</figcaption></figure>
 "Active" usually means you're registered, in good standing, and taking part as your troop expects. If you have school sports or a job, talk with your Scoutmaster; active doesn't mean perfect attendance. Count from the date of your First Class board of review.
 @q You passed your First Class board of review on March 10. When is the earliest you could finish the four months?
 @a July 10.

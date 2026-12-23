@@ -6,6 +6,7 @@
 
 @item 1 | Six months active
 @todo be active in your troop for at least six months as a Star Scout.
+!html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>Life is the last stop before Eagle.</figcaption></figure>
 @q You earned Star on September 1. When is the earliest you could finish six months?
 @a March 1.
 

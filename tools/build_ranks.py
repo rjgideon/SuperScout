@@ -47,6 +47,8 @@ def body_html(lines):
             tbl.append([c.strip() for c in ln.strip().strip('|').split('|')])
         elif ln.startswith('> '):
             flush(); out.append('<p class="notice">%s</p>' % inline(ln[2:]))
+        elif ln.startswith('!html '):
+            flush(); out.append(ln[6:])
         else:
             flush(); out.append('<p>%s</p>' % inline(ln))
     flush()

@@ -30,6 +30,7 @@ Think through each recipe: pots and pans, spatula, ladle, cutting board, knife, 
 
 @item 2d | Food safety and waste
 @todo show how to safely handle and store fresh meat, dairy, eggs, vegetables and other perishables, and how to properly dispose of garbage, cans, plastic, wastewater and other trash.
+!html <figure class="fig"><img src="assets/fig/danger-zone.svg" alt="A thermometer showing the 40 to 140 degree danger zone, and safe cooking temperatures for meats" loading="lazy"><figcaption>Keep food cold or hot, and cook it through.</figcaption></figure>
 - Keep cold food at 40 degrees F or colder; pack raw meat sealed on the bottom of the cooler.
 - Use separate cutting boards for raw meat and vegetables.
 - Cook meat and eggs fully; refrigerate leftovers fast or toss them.
@@ -48,11 +49,13 @@ Lash when you need a sturdy temporary structure: a camp table, tripod or flagpol
 
 @item 3b | Timber hitch and clove hitch
 @todo show the timber hitch and the clove hitch.
+!html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>These two hitches start and finish lashings.</figcaption></figure>
 - **Timber hitch:** starts a diagonal lashing and drags logs; it tightens under pull and comes loose easily.
 - **Clove hitch:** starts and finishes most lashings; ties a line to a pole.
 
 @item 3c | Square, shear and diagonal lashings
 @todo show the square, shear and diagonal lashings by joining two or more poles.
+!html <figure class="fig"><img src="assets/fig/lashings.svg" alt="Square, shear and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Practice on small poles before building a gadget.</figcaption></figure>
 - **Square lashing:** joins poles that cross at right angles.
 - **Shear lashing:** joins two poles side by side, to make an A-frame or extend a pole.
 - **Diagonal lashing:** joins poles that cross at an angle and would spring apart, like the brace on a frame.
@@ -68,6 +71,7 @@ Ideas: a washstand, a pot rack, a tripod for a lantern, a camp table, a flagpole
 
 @item 4a | Orienteering course
 @todo using a map and compass, finish an orienteering course of at least one mile that requires measuring the height or width of things (like a tree, tower, canyon or ditch).
+!html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
 Measure height with the stick method: hold a stick at arm's length and line up the top and bottom of the tree, then turn the stick sideways and have a buddy walk to where the top of the stick lands; measure that distance. Know your **pace**: count your steps over 100 feet so you can measure distance by walking.
 
 @item 4b | GPS navigation
@@ -86,6 +90,7 @@ National Weather Service (weather.gov), a weather radio, a trusted weather app o
 
 @item 5c | Natural signs of bad weather
 @todo describe at least three natural signs that hazardous weather is coming, the dangers it could bring, and what to do.
+!html <figure class="fig"><img src="assets/fig/clouds.svg" alt="Cloud types and what they mean" loading="lazy"><figcaption>Watch the sky through the day.</figcaption></figure>
 - **Tall, dark, building clouds (cumulonimbus):** thunderstorms with lightning. Get off ridges and away from water and lone trees.
 - **Wind shifts and a sudden temperature drop:** a front is coming; secure camp, get rain gear out.
 - **A ring around the sun or moon, or thickening high clouds:** rain may arrive within a day.
@@ -137,6 +142,7 @@ Move someone only when staying would be more dangerous.
 
 @item 7c | Heart attack signs and CPR
 @todo name the five most common signs of a heart attack, and explain the steps of CPR.
+!html <figure class="fig"><img src="assets/fig/cpr.svg" alt="Hand position for chest compressions and the steps of hands-only CPR" loading="lazy"><figcaption>Take a CPR class to practice for real.</figcaption></figure>
 ## Warning signs
 - Pressure, squeezing or pain in the center of the chest
 - Pain spreading to the shoulders, arms, back, neck or jaw
@@ -158,6 +164,7 @@ Include two ways out of each room, a meeting place outside, where to shelter in 
 
 @item 7f | Safe drinking water in an emergency
 @todo explain how to get safe water to drink in an emergency.
+!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>The same methods work at home in an emergency.</figcaption></figure>
 Store a gallon per person per day. To treat water: boil it at a rolling boil for at least one minute, use a filter rated for the job, or use treatment tablets or chemicals as directed. Water heaters and ice cubes are emergency sources at home.
 
 @section 8 | Fitness | Staying active.

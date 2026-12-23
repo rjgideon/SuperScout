@@ -40,6 +40,7 @@ Use a fire only where it is allowed, in an existing fire ring, and when you real
 
 @item 2b | Prepare tinder, kindling and fuel
 @todo use a pocketknife, and a saw or ax if needed, to prepare tinder, kindling and fuel wood.
+!html <figure class="fig"><img src="assets/fig/fire-methods.svg" alt="A fire lay of tinder, kindling and fuel, and five ways to light a fire without matches" loading="lazy"><figcaption>Gather plenty of tinder and kindling before you light it.</figcaption></figure>
 - **Tinder:** catches a spark or match: dry grass, wood shavings, fuzz sticks, birch bark from dead trees.
 - **Kindling:** sticks from pencil-lead to thumb-thick.
 - **Fuel:** wrist-thick dead and down wood. Gather only what you need, and only dead and down wood.
@@ -71,6 +72,7 @@ Good nutrition keeps your energy up for hiking and helps you stay warm.
 
 @item 2f | Sheet bend
 @todo show the sheet bend and describe a time you would use it.
+!html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>Sheet bend for 2f, bowline for 2g.</figcaption></figure>
 The sheet bend joins two ropes, even of different sizes or materials. Example: tying a thin rope to a thicker one to make a longer clothesline.
 
 @item 2g | Bowline
@@ -81,6 +83,7 @@ The bowline makes a loop that won't slip or tighten. Example: tying a rope aroun
 
 @item 3a | Compass and map basics
 @todo show how a compass works and how to orient a map, then use a map to point out and explain five map symbols.
+!html <figure class="fig"><img src="assets/fig/compass-parts.svg" alt="A baseplate orienteering compass with its parts labeled" loading="lazy"><figcaption>The parts you’ll use on the map and in the field.</figcaption></figure>
 - A compass needle is magnetized and points to magnetic north.
 - To orient a map, line up its north with the compass's north so the map matches the land.
 - Common symbols: trail (dashed line), building, water (blue), contour lines (brown, showing elevation), campground, road types, and vegetation (green).
@@ -97,6 +100,7 @@ Blisters, dehydration, sunburn, heat or cold, getting lost, traffic on roads, fa
 
 @item 3d | Find direction without a compass
 @todo show how to find directions in the day and at night without a compass or electronic device.
+!html <figure class="fig"><img src="assets/fig/direction-no-compass.svg" alt="The shadow-stick method for finding east and west, and using the Big Dipper to find the North Star" loading="lazy"><figcaption>Two ways to find north without a compass.</figcaption></figure>
 - **Shadow-stick method:** push a stick into the ground and mark the shadow tip. Wait 15 minutes and mark again. A line from the first mark to the second points roughly east.
 - **Watch method (north of the equator):** point the hour hand at the sun. Halfway between it and 12 is about south (use 1 o'clock during daylight saving time).
 - **North Star:** find the Big Dipper; the two stars at the end of its cup point to Polaris, the North Star.
@@ -121,6 +125,7 @@ Practice at a pool with a lifeguard before the test. Any stroke works; what matt
 
 @item 5c | Reaching and throwing rescues
 @todo show water rescues by reaching with your arm or leg, reaching with an object, and throwing lines and objects.
+!html <figure class="fig"><img src="assets/fig/reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw first.</figcaption></figure>
 Remember: **Reach, throw, row, don't go.** Lie down on the dock to reach, or reach with a pole, paddle or towel. If they're too far, throw a ring buoy, throw bag or anything that floats.
 
 @item 5d | Why not swim out
