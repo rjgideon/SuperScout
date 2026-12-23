@@ -61,7 +61,7 @@
 
 @item 4 | Two electrical tasks
 @todo under supervision, do TWO: (a) locate the main electrical panel and know how to replace a fuse or reset a circuit breaker; (b) replace an electrical cord or repair a plug or lamp socket; (c) install a single-pole light switch; or (d) replace an electrical wall outlet.
-!html <figure class="fig"><img src="assets/fig/breaker-panel.svg" alt="A breaker panel with a main breaker and one tripped breaker in the middle position, with steps to reset it" loading="lazy"><figcaption>Know where your panel is before the lights go out.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/home-breaker-panel.svg" alt="A breaker panel with a main breaker and one tripped breaker in the middle position, with steps to reset it" loading="lazy"><figcaption>Know where your panel is before the lights go out.</figcaption></figure>
 !html <figure class="fig"><img src="assets/fig/outlet-switch.svg" alt="Wiring a wall outlet: black to brass, white to silver, ground to green; and a single-pole switch with both black wires on the brass screws" loading="lazy"><figcaption>Take a phone photo of how the old one was wired before you disconnect it.</figcaption></figure>
 1. Turn off the breaker for that circuit.
 2. Test the outlet or switch with a non-contact voltage tester, and test the tester on a live outlet first.

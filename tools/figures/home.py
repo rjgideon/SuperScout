@@ -62,7 +62,7 @@ for i, s in enumerate(steps):
 p.append(t(390, 120, 'The MAIN breaker shuts off power', 13, anchor='start', weight=700) + t(390, 138, 'to the whole house.', 13, anchor='start'))
 p.append(t(390, 180, 'Labels on the door tell you which', 13, anchor='start') + t(390, 198, 'room each breaker powers.', 13, anchor='start'))
 p.append(t(390, 410, 'Older homes may have screw-in fuses instead.', 12, anchor='start') + t(390, 428, 'Replace a blown fuse with the same amp rating.', 12, anchor='start'))
-write(P('breaker-panel.svg'), svg(800, 452, ''.join(p), 'A breaker panel with a main breaker and one tripped breaker in the middle position, with steps to reset it'))
+write(P('home-breaker-panel.svg'), svg(800, 452, ''.join(p), 'A breaker panel with a main breaker and one tripped breaker in the middle position, with steps to reset it'))
 
 # 4. Outlet and switch wiring
 def screw(x, y, col):
