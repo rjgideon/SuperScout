@@ -99,6 +99,8 @@ Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 
 | 42 = 101010 | 1 | 0 | 1 | 0 | 1 | 0 |
 **Decimal to binary:** find the biggest place value that fits, write 1, subtract, and keep going. 13 = 8 + 4 + 1, so 1101.
 **Binary to decimal:** add the place values under each 1. 10110 = 16 + 4 + 2 = 22.
+> There are 10 kinds of people in the world: those who understand binary and those who don't.
+Get it? In binary, 10 means 2. Try it on your counselor.
 @q What is 1111 in decimal, and what is 64 in binary?
 @a 1111 = 8 + 4 + 2 + 1 = 15. 64 = 1000000.
 
