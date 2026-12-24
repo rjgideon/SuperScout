@@ -194,7 +194,7 @@
           }))));
         });
       }
-      api._x = { set: set }; body.appendChild(tabs); body.appendChild(h("div.pl-panel", h("div", art, acts, stat, fb), ctl)); paint(); draw(); if (live) tick();
+      api._x = { set: set }; art.classList.add("pl-stick"); body.appendChild(tabs); body.appendChild(h("div.pl-panel", h("div.pl-loose", art, acts, stat, fb), ctl)); paint(); draw(); if (live) tick();
     },
     selftest: function (host, assert, api) {
       function q(s) { return host.querySelector(s); } function btn(t) { return [].filter.call(host.querySelectorAll("button"), function (b) { return b.textContent === t; })[0]; }
@@ -342,9 +342,9 @@
         fb.say(true, (r === "board" ? "The lifeguard reaches you on a board. <strong>Floating and signaling worked.</strong> " : "<strong>You’re on the sand</strong> after about " + w.t + " seconds. ") + (w.fought ? "Swimming against the current cost you a lot, though. An Olympic swimmer can’t outrun a fast one." : w.rock ? "Next time, look which side is safe before you pick one." : "You never fought the current."));
         SS.clear(act); act.appendChild(SS.btn(n < 2 ? "Next beach" : "See how you did", function () { n++; if (n < 3) begin(); else end(); })); act.firstChild.focus({ preventScroll: true });
       }
-      function end() { var g = got.filter(Boolean).length, s = Math.max(0, g / 3 - restarts * 0.15); SS.clear(body); api.finish(s >= 0.99 ? 1 : s >= 0.6 ? 0.7 : 0.3, 1, h("div", h("p", "Clean escapes: " + g + " of 3." + (restarts ? " Restarts: " + restarts + "." : "")), h("p", "A rip pulls you out, not under. Stay calm and float. If you can, swim along the shore until the pull lets go, then angle in with the waves. If you can’t, float, wave and yell.")), g === 3 && !restarts ? "Calm head, three clean escapes." : "You know what to do now. Try for three clean escapes."); }
+      function end() { var g = got.filter(Boolean).length, s = Math.max(0, g / 3 - restarts * 0.15); SS.clear(body); api.finish(s >= 0.99 ? 1 : s >= 0.5 ? 0.7 : 0.3, 1, h("div", h("p", "Clean escapes: " + g + " of 3." + (restarts ? " Restarts: " + restarts + "." : "")), h("p", "A rip pulls you out, not under. Stay calm and float. If you can, swim along the shore until the pull lets go, then angle in with the waves. If you can’t, float, wave and yell.")), g === 3 && !restarts ? "Calm head, three clean escapes." : "You know what to do now. Try for three clean escapes."); }
       RM.forEach(function (m) { pad.appendChild(h("button.pl-item", { type: "button", "data-m": m[0], style: { minHeight: "52px", justifyContent: "center" }, onclick: function () { move(m[0]); } }, h("strong", m[1]))); });
-      [d, head, tale].forEach(function (x) { body.appendChild(x); }); body.appendChild(h("div.pl-panel", h("div", art, bar), h("div", fb, pad, act))); begin();
+      [d, head, tale].forEach(function (x) { body.appendChild(x); }); body.appendChild(h("div.pl-panel", h("div", art, bar), h("div", pad, act, fb))); begin();
     },
     selftest: function (host, assert) {
       function go(m) { host.querySelector('[data-m="' + m + '"]').click(); } function next() { [].filter.call(host.querySelectorAll(".pl-actions button"), function (b) { return /Next beach|See how/.test(b.textContent); })[0].click(); }

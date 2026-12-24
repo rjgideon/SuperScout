@@ -143,7 +143,7 @@
       var who, w, C, fit, sore, fun, hurt, hurts, last, tests, F, plan, mix;
       function choose() {
         SS.clear(body); body.appendChild(h("p.pl-story", "Who will you coach?"));
-        body.appendChild(h("div.pl-choices", K.map(function (k) { return h("button.pl-choice", { type: "button", "data-k": k.id, onclick: function () { begin(k); } }, h("strong", k.name + " "), k.line); })));
+        body.appendChild(h("div.pl-choices", K.map(function (k) { return h("button.pl-choice", { type: "button", "data-k": k.id, onclick: function () { begin(k); } }, h("span", k.line)); })));
       }
       function begin(k) { who = k; w = 1; C = k.base; fit = 100; sore = 5; fun = 70; hurt = 0; hurts = 0; last = k.base; tests = [100]; F = [100]; plan = { d: 3, m: 20, e: 0 }; mix = 0; screen(); }
       function load(p) { return p.d * p.m * EF[p.e][1]; }
@@ -199,7 +199,7 @@
         stage.appendChild(h("div.pl-panel", h("div", SS.slider("Training days", 1, 7, 1, plan.d, function (x) { return x + (x === 1 ? " day" : " days"); }, function (x) { plan.d = x; upd(); }), SS.slider("Minutes each day", 10, 60, 5, plan.m, function (x) { return x + " min"; }, function (x) { plan.m = x; upd(); })), h("div", h("p.pl-slabel", "Effort"), ef, mx)));
         stage.appendChild(cmp); stage.appendChild(h("p.pl-actions", SS.btn("Live week " + w, function () { go(plan, m && w > 1 || m); }))); upd(); focus(stage, res);
       }
-      function focus(el, res) { if (res) el.focus({ preventScroll: true }); }
+      function focus(el, res) { if (res) { el.focus({ preventScroll: true }); SS.show(body); } }
       function go(p, m) { screen(live(p || plan, m)); }
       function grade() { var up = true; tests.forEach(function (t, k) { if (k && t <= tests[k - 1] + 1) up = false; }); var gain = fit - 100; return w <= 12 ? 1 : gain >= 20 && !hurts && fun >= 40 && up ? 3 : gain >= 10 && fun >= 25 ? 2 : 1; }
       function end() {
@@ -417,7 +417,7 @@
   };
   SS.add("pf-circuit", SS.place({
     title: "Seven stations, one small room", intro: "It’s raining. You have one small room, no equipment, a baby asleep next door, and two Scouts: Priya, who’s standing, and Leo, who uses a wheelchair. Build a circuit that both can do together.",
-    go: "Run the circuit",
+    go: "Run the circuit", full: true,
     slots: [{ id: "w", label: "Warm-up", hint: "Pick 1", cap: 1 }].concat([1, 2, 3, 4, 5].map(function (n) { return { id: "s" + n, label: "Station " + n, hint: "1 minute on, 1 minute off", cap: 1 }; })).concat([{ id: "c", label: "Cool-down", hint: "Pick 1", cap: 1 }]),
     cards: Object.keys(MOVES).map(function (k) { return { id: k, t: MOVES[k].t, hint: MOVES[k].hint }; }),
     sol: { march: "w", box: "s1", push: "s2", step: "s3", pull: "s4", core: "s5", slow: "c" },

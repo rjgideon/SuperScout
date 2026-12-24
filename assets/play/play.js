@@ -13,7 +13,7 @@
     var m = tag.split('.'), el = document.createElement(m[0] || 'div');
     if (m.length > 1) el.className = m.slice(1).join(' ');
     var kids = [].slice.call(arguments, 2);
-    if (attrs && (typeof attrs === 'string' || attrs.nodeType || Array.isArray(attrs))) { kids.unshift(attrs); attrs = null; }
+    if (attrs != null && (typeof attrs === 'string' || typeof attrs === 'number' || attrs.nodeType || Array.isArray(attrs))) { kids.unshift(attrs); attrs = null; }
     for (var k in (attrs || {})) {
       var v = attrs[k];
       if (v == null || v === false) continue;
@@ -38,6 +38,14 @@
     a = a.slice();
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
+  };
+  /* bring something new into view if the tap that made it left it off the screen */
+  SS.show = function (el) {
+    setTimeout(function () {
+      if (!el || !document.contains(el) || !el.scrollIntoView) return;
+      var r = el.getBoundingClientRect(), H = window.innerHeight || 800;
+      if (r.top < 0 || r.top > H * 0.72 || (r.bottom > H && r.top > H * 0.4)) el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+    }, 60);
   };
   SS.clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
   SS.btn = function (label, fn, cls) { return h('button.btn.btn-small' + (cls ? '.' + cls : ''), { type: 'button', onclick: fn }, label); };
@@ -172,6 +180,7 @@
           h('p.pl-actions', again));
         body.appendChild(box);
         again.focus({ preventScroll: true });
+        SS.show(box);
         return box;
       },
       star: function (n) { save(id, n); label(); document.dispatchEvent(new CustomEvent('ss-stars')); }

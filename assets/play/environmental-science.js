@@ -222,7 +222,7 @@
       var go = SS.btn("Let it rain", function () {
         tests++; last = WX.map(function (_, i) { return valley(on, i); }); var good = last.filter(vOK).length; for (var i = 0; i < 3; i++) if (!vOK(last[i])) { k = i; break; }
         if (good === 3) { done = true; draw(); api.finish(tests <= 3 ? 1 : 0.7, 1, h("div", h("p", "All three weather tests pass. You spent " + cost() + " coins, in " + tests + (tests === 1 ? " test." : " tests.")), h("p", "Here is what you asked of people. Would each of them call it fair?"), h("ul", FIX.filter(function (f) { return on[f.id]; }).map(function (f) { return h("li", f.who + "."); })), h("p", "There is more than one plan that works. Play again and try to spread the cost a different way.")), "The oysters are growing back."); }
-        else { draw(); wxs.querySelector("[aria-pressed=true]").focus({ preventScroll: true }); }
+        else { draw(); wxs.querySelector("[aria-pressed=true]").focus({ preventScroll: true }); SS.show(wxs); }
       });
       body.appendChild(art); body.appendChild(wxs); body.appendChild(rep); body.appendChild(h("p.pl-ask", "Choose your projects")); body.appendChild(money); body.appendChild(shelf); body.appendChild(h("p.pl-actions", go)); draw();
       api._x = { go: go };
@@ -366,10 +366,10 @@
         var fb = SS.feedback(), go = SS.btn("Bring on a year of rain", function () { tries++; if (hLoss(H, c) <= H.goal) res[cur] = Math.max(res[cur] || 0, tries <= 2 ? 1 : 0.7); draw(true); }); go.disabled = cost > H.pts;
         if (!wet) stage.appendChild(h("p.pl-actions", go)); stage.appendChild(fb);
         if (wet) {
-          var t = Math.round(loss * 10) / 10, weak = H.groups.slice().sort(function (a, b) { return b.o[c[b.id]][2] - a.o[c[a.id]][2]; })[0];
+          var gap = function (G) { return G.o[c[G.id]][2] / Math.min.apply(null, G.o.map(function (o) { return o[2]; })); }, t = Math.round(loss * 10) / 10, weak = H.groups.slice().sort(function (a, b) { return gap(b) - gap(a); })[0];
           fb.say(ok, ok ? "Only " + t + " tons an acre left the hill. The goal was " + H.goal + "." : t + " tons an acre went downhill. The goal is " + H.goal + ". Your weakest spot right now: <strong>" + weak.t.toLowerCase() + "</strong>." + (c.shape === 2 && cur === 1 ? " Those bales floated out of the way in the first real storm." : "") + (c.shape === 2 && cur === 2 ? " The ditch sped the water up and dug itself deeper." : ""));
           var a = h("p.pl-actions"); stage.appendChild(a); if (!ok) a.appendChild(SS.btn("Change the plan", function () { draw(false); stage.focus({ preventScroll: true }); }));
-          else if (Object.keys(res).length < 3) { for (var i = 1; i < 3; i++) { var j = (cur + i) % 3; if (!res[j]) { (function (j) { a.appendChild(SS.btn("Next hill: " + HILLS[j].name, function () { open(j); stage.focus({ preventScroll: true }); })); })(j); break; } } api.star(Object.keys(res).length); }
+          else if (Object.keys(res).length < 3) { for (var i = 1; i < 3; i++) { var j = (cur + i) % 3; if (!res[j]) { (function (j) { a.appendChild(SS.btn("Next hill: " + HILLS[j].name, function () { open(j); stage.focus({ preventScroll: true }); SS.show(stage); })); })(j); break; } } api.star(Object.keys(res).length); }
           else { var s = res[0] + res[1] + res[2]; api.finish(s, 3, h("p", "Cover the soil, slow the water, shorten its run. Those three ideas work on a farm, a building site and a trail."), s === 3 ? "Three hills, still where they belong." : "All three hills are holding.", true); }
           if (a.firstChild) a.firstChild.focus({ preventScroll: true });
         } else if (focus) { var b = stage.querySelector('[data-k="' + focus + '"]'); if (b) b.focus({ preventScroll: true }); }

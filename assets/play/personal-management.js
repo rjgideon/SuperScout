@@ -111,13 +111,13 @@
         if (fromGive && M.give > 0) { var g = Math.min(c, M.give); M.give -= g; c -= g; out.push(usd(g) + " from giving"); }
         var a = Math.min(c, M.cush); M.cush -= a; if (a) out.push(usd(a) + " from the cushion"); c -= a;
         if (c > 0) { raids++; var b = Math.min(c, M.goal); M.goal -= b; c -= b; out.push("<strong>" + usd(b) + " from the goal envelope</strong>"); if (c > 0) { M.cush -= c; out.push(usd(c) + " borrowed, to pay back"); } }
-        return out.length ? " It came " + (out.length > 1 ? "out as " : "") + out.join(", and ") + "." : "";
+        return out.length ? " It took " + out.join(", and ") + "." : "";
       }
       function live() {
         var e = order[wk]; wk++;
         M.goal += P.goal; M.cush += P.cush; M.give += P.give; act.inc += EXPECT; act.needs += NEEDS; act.fun += P.fun; act.give += P.give;
         M.fun = SS.clamp(M.fun + SS.clamp((P.fun - 4) * 2, -8, 6), 0, 100);
-        var extra = ""; if (bus) { extra = pay(bus); act.sur += bus; extra = "That choice from earlier costs another $" + bus + "." + extra; }
+        var extra = ""; if (bus) { extra = pay(bus); act.sur += bus; extra = "The bus fare you signed up for earlier costs another $" + bus + "." + extra; }
         if (M.fun < 25) { act.sur += 18; M.fun = 45; extra += " <strong>You’ve said no to everything for weeks, and you snap: $18 on snacks and an arcade.</strong>" + pay(18) + " A plan with no fun in it is hard to keep."; }
         SS.clear(stage); stage.appendChild(h("p.pl-nodeh", "Week " + wk + " of 13"));
         var box = h("div.pl-choices"), fb = SS.feedback(), top = h("div"); top.appendChild(meters()); stage.appendChild(top);

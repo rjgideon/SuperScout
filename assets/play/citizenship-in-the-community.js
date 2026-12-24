@@ -186,7 +186,7 @@
         if (votes >= 3) { panel.hidden = true; api.finish(.3, 1, h("p", "Three tries, and the council moves on to other business. Look at the reasons above. What someone asks for and why they want it are often two different things."), "The lot stays empty this year.", true); return; }
         talks += 2; log.appendChild(h("p", h("strong", "The council sends it back. "), "You have time for 2 more conversations. " + (3 - votes) + (votes === 2 ? " vote left." : " votes left."))); draw();
       }
-      var panel = h("div", line, folk, fb, h("div.pl-panel", h("div", PARTS.map(function (x) { return sl[x[0]] = SS.slider(x[1], 0, 40, 5, 0, function (v) { return "$" + v + ",000"; }, function (v) { p[x[0]] = v; draw(); }); })), h("div", h("p", h("strong", "Opening hours")), h("div.pl-tabs", H), tot, h("p.pl-actions", go))));
+      var panel = h("div", line, folk, fb, h("div.pl-panel", h("div", PARTS.map(function (x) { return sl[x[0]] = SS.slider(x[1], 0, 40, 5, 0, function (v) { return v ? "$" + v + ",000" : "$0"; }, function (v) { p[x[0]] = v; draw(); }); })), h("div", h("p", h("strong", "Opening hours")), h("div.pl-tabs", H), tot, h("p.pl-actions", go))));
       body.appendChild(pic); body.appendChild(panel); body.appendChild(log); draw();
       api._x = { p: p, sl: sl, go: go, set: function (a) { ["c", "t", "p", "l", "k", "u"].forEach(function (k, i) { set(sl[k], a[i]); }); H[a[6] ? 1 : 0].click(); } };
     },
@@ -222,14 +222,14 @@
     SERV.forEach(function (s) { var d = b[s[0]] - (s[2] + (s[2] > 15 ? st.y : 0)); st.c[s[0]] = SS.clamp(st.c[s[0]] + d * 4, 0, 100); });
     if (st.c.road < 45) { st.c.road = Math.max(0, st.c.road - 8); out.push("Small cracks have turned into deep holes. Streets that wait too long cost more to fix."); }
     st.save += b.save; if (st.save >= y.cost) { st.save -= y.cost; out.unshift("<strong>" + y.t + ".</strong> " + y.ok); } else { short = y.cost - st.save; st.save = 0; for (var k in y.hit) st.c[k] = SS.clamp(st.c[k] - short * y.hit[k], 0, 100); out.unshift("<strong>" + y.t + ".</strong> " + y.bad); }
-    st.y++; return out.join(" ");
+    st.y++; st.fine = !short; return out.join(" ");
   }
   function fresh() { return { y: 0, rate: 0, home: 72, save: 4, c: { fire: 60, cops: 60, road: 60, park: 60, lib: 60 } }; }
   SS.add("cc-budget", SS.custom({
     title: "Balance the town budget", kind: "Simulation", intro: "You’re on the council in Millbrook. For three years, you decide where every $100 of tax money goes. Then the year happens. Finish with every service at least fair, bills people can pay, and something left in savings.",
     note: "Millbrook and its numbers are made up, but the squeeze is real. You can win with taxes lower, the same or higher. Many cities pay for water and trash from the monthly bill instead of taxes, so they aren’t on this list.",
     mount: function (body, api) {
-      var st = fresh(), b = { fire: 20, cops: 20, road: 20, park: 20, lib: 20, save: 0, tax: 0 }, sl = {}, pic = SS.svg(townArt(st.c)), bars = h("div.pl-meters"), head = h("p.pl-nodeh"), left = h("p.pl-big", { "aria-live": "polite" }), log = h("ol.pl-log2"), go = SS.btn("Adopt the budget", adopt), mail = h("ul", { style: { margin: "0 0 12px", paddingLeft: "22px" } });
+      var st = fresh(), b = { fire: 20, cops: 20, road: 20, park: 20, lib: 20, save: 0, tax: 0 }, sl = {}, pic = SS.svg(townArt(st.c)), bars = h("div.pl-meters"), head = h("p.pl-nodeh"), left = h("p.pl-big", { "aria-live": "polite" }), log = h("ol.pl-log2"), news = h("ul.pl-log2", { "aria-live": "polite" }), go = SS.btn("Adopt the budget", adopt), mail = h("ul", { style: { margin: "0 0 12px", paddingLeft: "22px" } });
       function spent() { return SERV.reduce(function (a, s) { return a + b[s[0]]; }, 0) + b.save; }
       function rev() { return 100 + st.rate + b.tax; }
       function bar(t, v) { bars.appendChild(h("div.pl-meter", h("span", t), h("div.pl-mbar", { role: "img", "aria-label": t + " " + Math.round(v) + " out of 100" }, h("i", { style: { width: v + "%" }, "class": v < 45 ? "low" : "" })))); }
@@ -240,14 +240,14 @@
         money();
       }
       function adopt() {
-        var t = runYear(st, b), n = st.y; log.appendChild(h("li." + (st.save || YEARS[n - 1].cost === 0 ? "ok" : "no"), h("span", { html: "Year " + n + ". " + t }))); b.tax = 0; sl.tax.set(0);
-        if (n < 3) { draw(); return; }
+        var t = runYear(st, b), n = st.y; log.appendChild(h("li." + (st.fine ? "ok" : "no"), h("span", { html: "Year " + n + ". " + t }))); b.tax = 0; sl.tax.set(0);
+        if (n < 3) { draw(); SS.clear(news); news.appendChild(h("li." + (st.fine ? "ok" : "no"), h("span", { html: "Year " + n + ". " + t }))); SS.show(head); return; }
         SS.clear(body); body.appendChild(SS.svg(townArt(st.c))); body.appendChild(log);
         var bad = SERV.filter(function (s) { return st.c[s[0]] < 45; }), okS = !bad.length, okH = st.home >= 45, okV = st.save >= 3, k = okS + okH + okV; api._x.last = { bad: bad.length, home: st.home, save: st.save };
         api.finish(k === 3 ? 1 : k === 2 && bad.length < 2 ? .7 : .3, 1, h("ul.pl-checks", [[okS, okS ? "Every service is at least fair." : bad.map(function (s) { return s[1]; }).join(", ") + (bad.length > 1 ? " are" : " is") + " in poor shape."], [okH, okH ? "Households can manage the tax bill." : "The tax rise squeezed families who were already stretched."], [okV, okV ? "There’s $" + st.save + " in savings for whoever comes next." : "Savings are nearly empty. The next council starts with nothing."]].map(function (x) { return h("li." + (x[0] ? "ok" : "no"), x[1]); })),
           k === 3 ? "A budget that held up." : "Every choice cost something. What would you move?", true);
       }
-      [head, pic, bars, h("div.pl-panel", h("div", mail, SERV.concat([["save", "Savings for a bad year"]]).map(function (s) { return sl[s[0]] = SS.slider(s[1], 0, 40, 1, b[s[0]], function (v) { return "$" + v; }, function (v) { b[s[0]] = v; money(); }); })), h("div", sl.tax = SS.slider("Change the tax rate this year", -4, 6, 1, 0, function (v) { return v === 0 ? "No change" : (v > 0 ? "Up $" : "Down $") + Math.abs(v) + " per $100"; }, function (v) { b.tax = v; money(); }), h("p.pl-how", "A change stays in place in later years, and households feel it."), left, h("p.pl-actions", go))), log].forEach(function (x) { body.appendChild(x); }); draw();
+      [head, pic, news, bars, h("div.pl-panel", h("div", mail, SERV.concat([["save", "Savings for a bad year"]]).map(function (s) { return sl[s[0]] = SS.slider(s[1], 0, 40, 1, b[s[0]], function (v) { return "$" + v; }, function (v) { b[s[0]] = v; money(); }); })), h("div", sl.tax = SS.slider("Change the tax rate this year", -4, 6, 1, 0, function (v) { return v === 0 ? "No change" : (v > 0 ? "Up $" : "Down $") + Math.abs(v) + " per $100"; }, function (v) { b.tax = v; money(); }), h("p.pl-how", "A change stays in place in later years, and households feel it."), left, h("p.pl-actions", go)))].forEach(function (x) { body.appendChild(x); }); draw();
       api._x = { play: function (P) { api.restart(); P.forEach(function (a) { api._x.one(a); }); }, one: function (a) { ["fire", "cops", "road", "park", "lib", "save", "tax"].forEach(function (k, i) { set(sl[k], a[i]); }); go.click(); } };
     },
     selftest: function (host, assert, api) {

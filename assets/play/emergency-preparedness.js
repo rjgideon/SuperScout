@@ -171,20 +171,21 @@
           timer = setInterval(function () { if (!body.contains(art)) { clearInterval(timer); return; } v += 5; sl.set(v); at(v); if (v >= last) { stop(); play.textContent = "Watch again"; } }, 260);
         });
         function tell() {
-          var res = r.out.map(function (o) { return { ok: !!o.ok, t: "<strong>" + o.s.who + ":</strong> " + (o.ok ? "out in " + Math.round(o.out) + " seconds, " + (o.how === "front" ? "by the front door." : o.s.up ? "down the ladder, because the hall was full of smoke." : "by the second way, because the hall was full of smoke.") : "not out. " + o.why + (p.shut[o.s.id] ? " With the door shut and clothes stuffed along the bottom, there’s time to wave a light at the window until the fire crew comes." : " Now it’s down low, over to the window, and waving a light until the fire crew comes.")) }; });
+          var res = r.out.map(function (o) { return { ok: !!o.ok, t: "<strong>" + o.s.who + ":</strong> " + (o.ok ? "out in " + Math.round(o.out) + " seconds, " + (o.how === "front" ? "by the front door." : o.s.up ? "down the ladder, because the hall was full of smoke." : "by the second way, because the hall was full of smoke.") : "not out. " + o.why + (p.shut[o.s.id] ? " With the door shut and clothes stuffed along the bottom, there’s time to wave a light at the window until the fire crew comes." : " The only choice left is to stay low, get to the window and wave a light until the fire crew comes.")) }; });
           var m = { tree: "Everyone who’s out goes to the oak tree. One count, and the fire crew knows right away who’s missing.", deck: "The deck is attached to the house and out of sight of the fire trucks. Nobody can count heads.", car: "A garage is part of the house, and smoke gets in there too.", text: "Half the phones are still on nightstands. Alex starts back toward the door to look for Theo, who’s standing right behind the hedge." }[p.meet];
           res.push({ ok: r.meet, t: "<strong>Meeting place:</strong> " + m });
           all = all.concat(res); SS.clear(box); box.appendChild(results(res));
           var ring = r.ring < 1e6 ? "The first alarm sounded at " + Math.round(r.ring) + " seconds." : "No alarm ever sounded. People woke up to smoke."; box.insertBefore(h("p", ring + (p.alarm.K ? " The one beside the stove didn’t help: it kept going off during dinner, so someone took the battery out." : "")), box.firstChild);
           box.appendChild(h("p.pl-actions", SS.btn(n < 2 ? "Next night" : "How did the plan do?", function () { if (n < 2) run(n + 1, all); else end(all); })));
         }
-        body.appendChild(h("p.pl-nodeh", night.name)); body.appendChild(h("p", night.what)); body.appendChild(art); body.appendChild(sl); body.appendChild(h("p.pl-actions", play)); body.appendChild(box); at(0);
+        art.style.maxWidth = "400px"; art.style.margin = "0 auto"; body.appendChild(h("p.pl-nodeh", night.name)); body.appendChild(h("p", night.what)); body.appendChild(art); body.appendChild(sl); body.appendChild(h("p.pl-actions", play)); body.appendChild(box); at(0); SS.show(body);
         api._skip = function () { sl.set(last); at(last); };
       }
       function end(all) {
         SS.clear(body); var good = all.filter(function (x) { return x.ok; }).length, bad = all.length - good;
         api.finish(good === all.length ? 1 : good / all.length > 0.7 ? 0.7 : 0.3, 1, h("div",
-          h("p", bad ? good + " of " + all.length + " checks went right. Each miss above has a fix. Change the plan and try the same three nights again." : "All five people got out on all three nights and met in one place. Notice how little of it was luck: shut doors, alarms in the right spots, a second way out and one tree."),
+          h("p", bad ? good + " of " + all.length + " checks went right. Each miss has a fix. Change the plan and try the same three nights again." : "All five people got out on all three nights and met in one place. Notice how little of it was luck: shut doors, alarms in the right spots, a second way out and one tree."),
+          bad ? h("ul.pl-checks", all.filter(function (x) { return !x.ok; }).map(function (x) { return h("li.no", { html: x.t }); })) : null,
           h("p", "Now draw your own home. Which bedroom would have failed?"),
           h("p.pl-actions", SS.btn("Change the plan and try again", plan))), bad ? "The plan has " + bad + (bad === 1 ? " weak spot." : " weak spots.") : "Everybody’s out, every time.");
       }

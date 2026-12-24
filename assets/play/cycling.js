@@ -85,7 +85,7 @@
   // ---------- 1. ride the street ----------
   /* Seen from above, riding up the picture. Positions: 0 right-hand strip, 1 right third, 2 middle, 3 left third.
      Each stretch has a car behind: 1 close, 2 a few lengths back, 3 far back, 0 nobody. "fast" cars don't let you in. */
-  var PX = [312, 270, 243, 215], PN = ["Far right strip", "Right third of the lane", "Middle of the lane", "Left third of the lane"], PS = ["strip", "right third", "middle", "left third"];
+  var PX = [312, 270, 243, 215], PN = ["Bike lane or edge strip", "Right third of the lane", "Middle of the lane", "Left third of the lane"], PS = ["strip", "right third", "middle", "left third"];
   var RIDES = [
     { name: "Maple Street", goal: "the school, which is on a side street to the left", text: "A two-lane street with a 25 mph limit. One lane each way, 11 feet wide, so a car and a bike don’t fit side by side. You’re headed to the school with Priya.",
       st: [
@@ -110,7 +110,7 @@
         { see: "Far ahead, a delivery van is parked in the bike lane. You’ll have to leave the lane to get past it.", strip: "bike", behind: 1, fast: true, best: [0], bad: {}, ok: "You saw the van early, and you let the fast car go by before you moved." },
         { see: "The van is one stretch away. Its hazard lights are blinking.", strip: "bike", behind: 3, best: [2, 1, 3], bad: { 0: "You’re still in the bike lane, and now the van fills it. Your next move has to be a sudden one." }, soft: [0], ok: "You’ve moved over early, in one smooth move, with room behind you." },
         { see: "You’re beside the van. The driver’s door is on your side.", strip: "van", behind: 2, best: [2, 3], bad: { 0: "The van blocks the lane. You have to stop behind it and wait for a gap.", 1: "The van door slides open. You clip your handlebar on a box and wobble. Leave the width of a door." }, ok: "The van door slides open, and there’s nobody in its way." },
-        { see: "Past the van, there’s a pothole in the right third of the car lane. The bike lane is open again.", strip: "bike", behind: 2, hole: true, best: [0], bad: { 1: "Your front wheel drops into the pothole with a bang.", 2: "You’re past the van, but still holding up the car lane, and the pothole goes by under your elbow.", 3: "You’re past the van, but still holding up the car lane." }, soft: [2, 3], ok: "You check over your right shoulder and slide back into the bike lane." },
+        { see: "Past the van, there’s a pothole in the right third of the car lane. The bike lane is open again.", strip: "bike", behind: 2, hole: true, best: [0], bad: { 1: "Your front wheel drops into the pothole with a bang.", 2: "You’re past the van, but still holding up the car lane, and the pothole goes by under your elbow.", 3: "You’re past the van, but still holding up the car lane." }, soft: [2, 3], ok: "You’re in the bike lane again, clear of the pothole and out of the cars’ way." },
         { see: "A big truck is stopped at the next corner with its right blinker on. The bike lane runs up along its right side.", strip: "truck", behind: 1, truck: true, best: [0, 1, 2], needSlow: true, fastbad: "You roll up along the truck’s right side just as it starts to turn. The driver can’t see you there at all. You throw yourself onto the sidewalk.", ok: "You wait behind the truck where its mirrors can find you. It turns right, and the way is clear." },
         { see: "Railroad tracks ahead, and they cross the road on a slant. The lights are off, the gates are up, and you hear no train. The road behind you is getting quieter.", strip: "bike", behind: 3, best: [2, 1, 3, 0], ok: "You used the quiet stretch to think about your line across the tracks." },
         { see: "The tracks. The rails run from the far left to the near right, on a slant. The groove beside each rail is about as wide as a tire.", strip: "rail", behind: 0, rail: true },
@@ -229,7 +229,7 @@
         var R = RIDES[r], s = R.st[k], res = judge(s, pos, c), x0 = PX[pos], me = ++run;
         lost[r] += res.lost; last = { k: k, c: c }; var bad = res.L.some(function (z) { return z.lv === "bad"; });
         if (bad || res.lost > 5) tally.push(R.name + ": " + res.L.filter(function (z) { return z.lv !== "ok"; }).map(function (z) { return z.t; }).join(" "));
-        var end = { x: PX[c.pos], a: 0, bang: bad };
+        var end = { x: PX[c.pos], a: 0, bang: bad }; if (s.strip === "van" && !c.pos) end.y = 400;
         if (s.left) end = c.how === "lane" ? { x: 128, y: 268, a: -80, bang: bad } : { x: 318, y: 256, a: -60, bang: bad };
         if (s.rail) end = c.how === "square" ? { x: 292, y: 296, a: 26, bang: bad } : { x: PX[c.pos], bang: bad };
         ctl.hidden = true; go.hidden = true; see.textContent = "";
@@ -248,7 +248,7 @@
       });
       function turn() { var s = RIDES[r].st[k]; last = last && last.k === k - 1 ? last : null; ctl.hidden = false; go.hidden = false; SS.clear(fb); SS.clear(act); act.appendChild(go); see.textContent = "Ahead: " + s.see; controls(); draw(k - 1); }
       function start(n) { r = n; k = 0; pos = n ? 0 : 1; last = null; fresh(); paint(); head.textContent = RIDES[n].text; turn(); }
-      function paint() { SS.clear(tabs); RIDES.forEach(function (R, i) { tabs.appendChild(h("span.pl-chip" + (i === r ? "" : ".seen"), { "aria-current": i === r ? "true" : null }, (i + 1) + ". " + R.name)); }); }
+      function paint() { SS.clear(tabs); RIDES.forEach(function (R, i) { tabs.appendChild(h("span.pl-step" + (i === r ? ".on" : ""), { "aria-current": i === r ? "true" : null }, (i + 1) + ". " + R.name)); }); }
       function end2() {
         SS.clear(body); var sc = Math.max(0, 100 - lost[0] - lost[1]);
         api.finish(sc, 100, h("div", h("p", "Smooth-ride score: " + sc + " of 100."), tally.length ? h("details.pl-log", h("summary", "Moments to replay in your head"), h("ul", tally.map(function (t) { return h("li", t); }))) : null), sc >= 90 ? "Drivers always knew what you’d do next." : sc >= 65 ? "You got there, with a few surprises." : "Too many surprises. Look, signal, then move.", true);
@@ -666,15 +666,15 @@
   }
   var FIT = [
     { id: "bike", name: "Hana’s used bike", text: "Hana got a used bike for $40 and it rolls fine, but the last owner was a different size. Set it up so that Hana can ride all day.",
-      ctl: [["seat", "Saddle height", 58, 92, 1, 60, function (v) { return v < 66 ? "Low" : v < 74 ? "Medium" : v < 83 ? "High" : "Very high"; }], ["tilt", "Saddle tilt", -16, 16, 2, -10, function (v) { return v === 0 ? "Level" : (v < 0 ? "Nose down " : "Nose up ") + Math.abs(v) + "°"; }], ["bar", "Handlebar height", -24, 24, 2, 20, function (v) { return v < -4 ? "Higher" : v > 12 ? "Low" : "Middle"; }]],
+      ctl: [["seat", "Saddle height", 58, 92, 1, 60, function (v) { return v < 66 ? "Low" : v < 74 ? "Medium" : v < 83 ? "High" : "Very high"; }], ["tilt", "Saddle tilt", -16, 16, 2, -10, function (v) { return v === 0 ? "Level" : (v < 0 ? "Nose down " : "Nose up ") + Math.abs(v) + "°"; }], ["bar", "Handlebar height", -24, 24, 2, -20, function (v) { return v > 4 ? "Higher" : v < -12 ? "Low" : "Middle"; }]],
       test: function (v) {
         var b = kneeBend(v.seat), L = [];
         L.push(b > 35 ? { t: b > 52 ? "Hana’s knees come up almost to the elbows, and the front of each knee aches after a block. The leg never gets to straighten." : "Closer. Hana’s knees still stay quite bent at the bottom of the stroke, and hills hurt." } : b < 12 ? { t: "Hana’s foot can’t stay on the pedal at the bottom of the stroke." } : b < 25 ? { t: "Hana’s hips rock from side to side to reach the bottom of each stroke. That saddle rubs." } : { ok: 1, t: "At the bottom of the stroke the knee is just slightly bent, and the hips stay still." });
         L.push(Math.abs(v.tilt) <= 2 ? { ok: 1, t: "The saddle is level, so Hana’s weight rests on it." } : { t: v.tilt < 0 ? "Hana keeps sliding forward, and the arms do all the work." : "The raised nose digs in, and Hana slides backward." });
-        var top = saddle(v.seat)[1] - 3, bar = -62 + v.bar; L.push(bar - top > 14 ? { t: "The handlebar is far below the saddle. Hana’s neck and wrists complain after ten minutes." } : bar - top < -16 ? { t: "The handlebar is so high that steering feels light and wobbly." } : { ok: 1, t: "The handlebar is about level with the saddle, a good place to start." });
+        var top = saddle(v.seat)[1] - 3, bar = -62 - v.bar; L.push(bar - top > 14 ? { t: "The handlebar is far below the saddle. Hana’s neck and wrists complain after ten minutes." } : bar - top < -16 ? { t: "The handlebar is so high that steering feels light and wobbly." } : { ok: 1, t: "The handlebar is about level with the saddle, a good place to start." });
         return L;
       },
-      art: function (v, m) { var b = kneeBend(v.seat), up = m && b < 22 ? Math.abs(Math.sin(rad(m.crank))) * 3 : 0, cr = m ? m.crank : 90; return svg(400, 330, rect(0, 0, 400, 330, "#EAF3EE") + rect(0, 296, 400, 34, "#D9D4C7") + '<g transform="translate(122 246) scale(1.420)">' + rider({ i: 4, seat: v.seat, bar: v.bar, crank: cr, shirt: "#B4531A", hip: [saddle(v.seat)[0] + 3, saddle(v.seat)[1] - 7 - up] }).replace("%BIKE%", bike({ seat: v.seat, bar: v.bar, crank: cr, turn: m ? m.turn : 0 }).replace(/<path d="M[\d.-]+ [\d.-]+q12-4 24 1q-4 5-12 4z"[^>]*>/, function (z) { var s = saddle(v.seat); return '<g transform="rotate(' + -v.tilt + " " + n1(s[0]) + " " + n1(s[1]) + ')">' + z + "</g>"; })) + "</g>" + (m ? "" : tag(318, 320, "Knee bend " + Math.round(b) + "°", 16))); } },
+      art: function (v, m) { var b = kneeBend(v.seat), up = m && b < 22 ? Math.abs(Math.sin(rad(m.crank))) * 3 : 0, cr = m ? m.crank : 90; return svg(400, 330, rect(0, 0, 400, 330, "#EAF3EE") + rect(0, 296, 400, 34, "#D9D4C7") + '<g transform="translate(122 246) scale(1.420)">' + rider({ i: 4, seat: v.seat, bar: -v.bar, crank: cr, shirt: "#B4531A", hip: [saddle(v.seat)[0] + 3, saddle(v.seat)[1] - 7 - up] }).replace("%BIKE%", bike({ seat: v.seat, bar: -v.bar, crank: cr, turn: m ? m.turn : 0 }).replace(/<path d="M[\d.-]+ [\d.-]+q12-4 24 1q-4 5-12 4z"[^>]*>/, function (z) { var s = saddle(v.seat); return '<g transform="rotate(' + -v.tilt + " " + n1(s[0]) + " " + n1(s[1]) + ')">' + z + "</g>"; })) + "</g>" + (m ? "" : tag(318, 320, "Knee bend " + Math.round(b) + "°", 16))); } },
     { id: "helmet", name: "Hana’s helmet", text: "The helmet has a CPSC sticker inside, no cracks, and it’s the right size. It isn’t on right. Set the tilt first, then the straps, then the buckle.",
       ctl: [["tilt", "Helmet tilt", -16, 28, 2, 22, function (v) { return v > 4 ? "Tipped back" : v < -4 ? "Tipped down" : "Level"; }], ["vee", "Side strap slider", -14, 14, 2, 12, function (v) { return v > 3 ? "Below the jaw" : v < -3 ? "Above the ear" : "Just under the ear"; }], ["chin", "Chin strap", 0, 5, 1, 5, function (v) { return v === 0 ? "Tight, no fingers fit" : v === 1 ? "1 finger fits" : v + " fingers fit"; }]],
       test: function (v) {
@@ -690,7 +690,7 @@
         s += '<g transform="rotate(' + (-v.tilt + wob) + ' 196 130)"><path d="M100 128Q92 34 196 30t102 92q-6 8-20 4-80-22-160 6-14 4-18-4z" fill="#F2B632" stroke="' + INK + '" stroke-width="3"/><path d="M130 70q60-34 126 4M116 98q80-34 164 0" stroke="' + INK + '" stroke-width="5" fill="none" stroke-linecap="round"/></g>';
         return svg(400, 330, s + (m ? "" : line([[318, 104], [318, 132]], "#17406B", 3) + line([[310, 104], [326, 104]], "#17406B", 3) + line([[310, 132], [326, 132]], "#17406B", 3) + txt(330, 116, "two", 15, "start", "#17406B") + txt(330, 133, "fingers", 15, "start", "#17406B")));
       } },
-    { id: "trike", name: "Jomo’s trike", text: "Jomo rides an adult tricycle, which stays upright at any speed, even standing still. The fitting rule for the legs is the same. This trike has an upright seat, and the handlebar can swing closer.",
+    { id: "trike", name: "Jomo’s trike", text: "Jomo rides an adult tricycle. It stays up by itself, even standing still, but it can tip in a fast, tight turn. The fitting rule for the legs is the same. This trike has an upright seat, and the handlebar can swing closer.",
       ctl: [["seat", "Saddle height", 58, 92, 1, 88, function (v) { return v < 66 ? "Low" : v < 74 ? "Medium" : v < 83 ? "High" : "Very high"; }], ["reach", "Handlebar reach", 0, 30, 2, 30, function (v) { return v < 8 ? "Very close" : v < 20 ? "Close" : "Far"; }]],
       test: function (v) {
         var b = kneeBend(v.seat);

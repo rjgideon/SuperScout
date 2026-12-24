@@ -129,9 +129,12 @@
       function drop(c, s) {
         if (s) { var sl = o.slots.filter(function (x) { return x.id === s; })[0], n = o.cards.filter(function (x) { return at[x.id] === s && x !== c; }); if (n.length >= (sl.cap || 99)) at[n[0].id] = undefined; }
         at[c.id] = s || undefined; pick = null; draw(); var el = body.querySelector('[data-c="' + c.id + '"]'); if (el) el.focus({ preventScroll: true });
+        if (s && tray.querySelector('.pl-chip2') && tray.getBoundingClientRect().bottom < 60) SS.show(tray);
       }
+      /* on a phone the empty spots can be far below the cards */
+      function toBoard() { var s = [].filter.call(board.children, function (e) { return !e.querySelector('.pl-chip2'); })[0] || board.firstChild; if (s && s.getBoundingClientRect().top > (window.innerHeight || 800) - 90) SS.show(s); }
       function chip(c) {
-        var b = h('button.pl-chip2', { type: 'button', 'data-c': c.id, 'aria-pressed': pick === c ? 'true' : 'false', onclick: function (e) { e.stopPropagation(); if (pick && pick !== c && at[c.id]) { drop(pick, at[c.id]); return; } pick = pick === c ? null : c; draw(); var x = body.querySelector('[data-c="' + c.id + '"]'); if (x) x.focus({ preventScroll: true }); } }, h('strong', { html: c.t }), c.hint ? h('span', c.hint) : null);
+        var b = h('button.pl-chip2', { type: 'button', 'data-c': c.id, 'aria-pressed': pick === c ? 'true' : 'false', onclick: function (e) { e.stopPropagation(); if (pick && pick !== c && at[c.id]) { drop(pick, at[c.id]); return; } pick = pick === c ? null : c; draw(); var x = body.querySelector('[data-c="' + c.id + '"]'); if (x) x.focus({ preventScroll: true }); if (pick) toBoard(); } }, h('strong', { html: c.t }), c.hint ? h('span', c.hint) : null);
         SS.drag(b, { targets: function () { return [].slice.call(board.querySelectorAll('.pl-slot')).concat([tray]); }, drop: function (t) { drop(c, t.getAttribute('data-s')); } });
         return b;
       }
@@ -149,15 +152,18 @@
         });
       }
       function test() {
+        var empty = o.full ? o.slots.filter(function (s) { return !o.cards.some(function (c) { return at[c.id] === s.id; }); }) : [];
+        if (empty.length) { SS.clear(fb); fb.appendChild(h('p.pl-count', 'Still empty: ' + empty.map(function (s) { return s.label.replace(/<[^>]+>/g, ''); }).join(', ') + '. Fill ' + (empty.length === 1 ? 'it' : 'them') + ' first. This doesn\u2019t count as a try.')); return; }
         tries++;
         var r = check(at), good = r.filter(function (x) { return x.ok; }).length;
         if (first == null) first = good;
         SS.clear(fb);
-        fb.appendChild(h('ul.pl-checks', r.map(function (x) { return h('li.' + (x.ok ? 'ok' : 'no'), { html: x.t }); })));
+        if (good < r.length) fb.appendChild(h('p.pl-count', good + ' of ' + r.length + ' check out so far. Fix ' + (r.length - good === 1 ? 'this one' : 'these') + ':'));
+        fb.appendChild(h('ul.pl-checks', r.slice().sort(function (a, b) { return (a.ok ? 1 : 0) - (b.ok ? 1 : 0); }).map(function (x) { return h('li.' + (x.ok ? 'ok' : 'no'), { html: x.t }); })));
         if (good === r.length) {
           act.remove(); [].forEach.call(body.querySelectorAll('.pl-chip2'), function (b) { b.disabled = true; });
           api.finish(tries === 1 ? 1 : tries < 4 ? 0.7 : 0.3, 1, o.after || null, tries === 1 ? 'Your plan works the first time!' : 'Your plan works. It took ' + tries + ' tries.');
-        }
+        } else SS.show(fb);
       }
       var act = h('p.pl-actions', SS.btn(o.go || 'Test my plan', test));
       body.appendChild(h('p.pl-how', 'Tap a card, then tap where it goes. Or drag it.'));
@@ -213,7 +219,7 @@
             return b;
           }));
           var old = zone.querySelector('.pl-actions'); if (old) old.remove();
-          zone.appendChild(h('p.pl-q', { html: s.ask })); zone.appendChild(ch); zone.appendChild(fb);
+          var q = h('p.pl-q', { html: s.ask }); zone.appendChild(q); zone.appendChild(ch); zone.appendChild(fb); if (k) SS.show(q);
         }
       }
       function end() {
