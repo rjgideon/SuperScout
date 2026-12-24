@@ -1,0 +1,489 @@
+@badge swimming | Swimming | Safe swimming, five strokes, 150 yards without stopping, rescues from shore, floating, surface dives, headfirst entries and why swimming is good for you.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group outdoors life
+@card Fix five swimmers in the stroke lab, break out of a rip current and beat the cold water clock.
+@official https://www.scouting.org/merit-badges/swimming/
+@notice Checked December 24, 2026 against Scouting America's Swimming page. Swimming is Eagle-required as one of three choices: Swimming, Hiking or Cycling. You need one of the three. The Scouting America swimmer test (requirement 2) comes first, before any of the other water requirements.
+@notice This page can help you think. It can't teach you to swim. Learn and practice everything in the water in person, under Safe Swim Defense, with qualified supervision, trained rescuers, a lookout and a buddy. Never practice alone.
+@intro What takes longest is the strokes. Most Scouts can already do two or three of them, and nearly everybody has to learn a proper sidestroke, elementary backstroke or whip kick. Start those first, a little each week. Trying to learn all five in four days at camp is how Scouts go home with a partial.
+@intro Three traps. Elementary backstroke is **50 yards**, not 25, so the long swim is 150 yards. A frog kick with wide knees won't pass where the whip kick is called for. And "in a strong manner" means good form from the first yard to the last, with no stops and no gasping finish.
+@intro If you aren't a swimmer yet, that's fine. Work on the beginner and swimmer tests through [Second Class](rank-second-class.html) and [First Class](rank-first-class.html), take lessons, and come back. Plenty of strong swimmers started late. If a disability or a health condition affects how you swim, talk with your counselor before the first session about how you'll learn and show each skill.
+
+@section 1 | Safety and health | How Safe Swim Defense heads off drowning, and what to do about common health problems.
+
+@item 1a | Safe Swim Defense and how people drown
+@todo review with your counselor how Safe Swim Defense prepares for and handles common drowning situations: residential pools with no fence, nonswimmers getting into deep water, risky behavior, medical trouble in the water, drop-offs, cold water, murky water, river currents, rip currents and surf.
+Drowning is usually quick and quiet. There often isn't any shouting or waving. That's why Scouting's plan doesn't depend on somebody noticing by luck. **Safe Swim Defense** has eight points, and each one closes a door that a drowning could come through.
+| Point | What it looks like |
+| 1. Qualified supervision | An adult at least 21, trained within the last two years, who is in charge the whole time |
+| 2. Personal health review | A health history for everybody, so leaders know about asthma, seizures and heart trouble before the swim |
+| 3. Safe area | Depth, bottom, temperature, clearness and currents checked before each swim |
+| 4. Response personnel | Lifeguards, or at least two trained rescuers and one for every 10 people in the water |
+| 5. Lookout | One person who sees and hears everyone and does nothing else |
+| 6. Ability groups | Swimmer, beginner or nonswimmer, by a test that's renewed every year |
+| 7. Buddy system | Pairs stay together, with a check about every 10 minutes |
+| 8. Discipline | Rules explained before the trip and again at the water, then followed |
+!play r-swim
+!html <figure class="fig"><img src="assets/fig/sw-areas.svg" alt="Side view of a lake. Nonswimmers stand waist to chest deep near shore, beginners swim in water up to just over their heads, and swimmers use water up to 12 feet deep by a dock. Floats mark the boundaries" loading="lazy"><figcaption>Your test decides your area, not your age or your rank.</figcaption></figure>
+## Ten situations, and the point that stops each one
+| Situation | What goes wrong | What stops it |
+| Home pool with no fence | A small child slips out of the house. Most drownings at ages 1 to 4 happen in home pools | A fence on all four sides, at least 4 feet tall, with a gate that closes and latches itself. An adult watching. Nobody swims without supervision |
+| Nonswimmer in deep water | They follow a friend, or a float carries them out | Ability groups, a marked boundary, a lookout and a buddy |
+| Risky behavior | Dares, shoving, running, breath-holding contests, alcohol | Discipline. Everyone hears the rules, and anyone who breaks them gets out |
+| Medical trouble | A seizure, asthma attack or heart problem turns deadly in water | The health review, extra watching, a buddy who knows, rescuers ready |
+| Drop-off | One step and the bottom is gone | Check the bottom first. Keep nonswimmers where there's no sudden change in depth |
+| Cold water | Gasping, then weak arms and legs | Check the temperature. Limit time at 70°F or below, and avoid open water at 65°F or below |
+| Murky water | A person goes under and can't be seen | No diving or underwater swimming if you can't see your feet while treading water. No deeper than 8 feet |
+| River current | It carries you to rocks, logs or a dam | Don't swim in swift water. Look downstream before you ever get in |
+| Rip current | It pulls you away from shore, and you wear yourself out fighting it | A guarded beach, the surf forecast, and knowing how to get out |
+| Surf | Waves knock you down and carry you along the beach | Swim near a lifeguard, avoid large waves, and stay shallow if you're a beginner |
+**Numbers to know:** water for swimming is no deeper than 12 feet when it's clear and 8 feet when it's cloudy. About 80°F is comfortable. At the first thunder or lightning everybody gets out, and nobody goes back until 30 minutes after the last flash or rumble.
+!play sw-lake
+## If a river takes you
+Don't try to stand up in fast water, because a foot can get trapped between rocks. Float on your back with your feet pointing downstream and your toes up. Use your feet to push off rocks, and work toward calmer water. Stay away from **strainers**, which are fallen trees that let water through but trap people, and from low dams, where the water below can hold you.
+## If a rip current takes you
+A rip current is a narrow, fast stream of water heading out through the breaking waves. Many are slow, at 1 to 2 feet per second, but some reach 8 feet per second, faster than an Olympic swimmer. It pulls you **out**, not under.
+!html <figure class="fig"><img src="assets/fig/sw-rip-map.svg" alt="Top view of a beach. A dark channel carries water out through the breaking waves. A dashed line shows a swimmer floating, swimming along the shore out of the channel, then angling in with the waves" loading="lazy"><figcaption>If you can't swim out of it, floating and waving is a good plan, not giving up.</figcaption></figure>
+!play sw-rip
+If somebody else is caught, don't swim out after them. Get a lifeguard or call 911, throw something that floats, and shout directions. Many people who drown in rip currents were trying to rescue someone.
+@discuss Which of these situations is closest to where you really swim?
+@discuss Which of the eight points does your own family skip at the pool or the lake?
+@q Everyone in your group passed the swimmer test. Why keep the buddy system and the lookout?
+@a A test shows skill on one day in one place. It can't stop a cramp, a seizure, a cold lake or a blow to the head. Somebody still has to notice, and fast.
+@q The lake is 10 feet deep and so cloudy that you can't see your feet. The swimmers want in. What do you say?
+@a No. Cloudy water has an 8-foot limit, because someone who sinks can't be seen. Find a shallower or clearer spot. The rules allow a life jacket on everybody in deeper water, but only if the supervisor judges it safe.
+@src Scouting America: aquatics safety and Safe Swim Defense | https://www.scouting.org/health-and-safety/gss/gss02/
+@src CDC: risk factors for drowning | https://www.cdc.gov/drowning/risk-factors/index.html
+@src CDC: preventing drowning | https://www.cdc.gov/drowning/prevention/index.html
+@src National Hurricane Center: how to survive a rip current | https://www.nhc.noaa.gov/rip-currents/survive.html
+@src National Weather Service: rip current awareness | https://www.weather.gov/tae/ripcurrentawareness
+@src NOAA: how do I escape a rip current? | https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/how-do-i-escape-rip-currents
+@src Virginia Department of Health: river safety | https://www.vdh.virginia.gov/environmental-health/swim-healthy/river-safety/
+@src Yosemite National Park: water safety | https://www.nps.gov/yose/planyourvisit/watersafety.htm
+
+@item 1b | Health problems while swimming
+@todo discuss how to prevent and treat the health concerns that can come up while swimming: hypothermia, dehydration, sunburn, heat exhaustion, heatstroke, muscle cramps, hyperventilation, spinal injury, stings and bites, and cuts and scrapes.
+The first step is nearly always the same: **get the person out of the water**, or hold them up until trained help can. The one big exception is a spinal injury, covered below.
+| Problem | Prevent it | What to do |
+| Hypothermia | Get out before you're shivering hard. Limit time in cool water | Out of the wind, wet clothes off, dry layers on, a hat. Warm the middle of the body slowly. Warm, sweet drinks with no caffeine if they're alert. Confused, very sleepy, or no longer shivering while still cold: call 911 |
+| Dehydration | You sweat in the pool, too. Drink before you're thirsty | Shade, rest, small sips often |
+| Sunburn | Broad-spectrum sunscreen, a rash guard, shade. Put more on at least every 2 hours, and sooner if you're swimming | Cool wet towels for about 10 minutes, several times a day. Aloe, extra water, no more sun. Leave blisters alone |
+| Heat exhaustion | Breaks in the shade, water, no hard laps in a heat wave | Cool place, loosen clothes, wet the skin and fan, sips if they can swallow. Vomiting, fainting or no better: call 911 |
+| Heatstroke | Same, and watch your buddy | **Call 911.** Confused or passed out in the heat means cool them now. Cold water up to the neck is best, with someone holding them the whole time |
+| Muscle cramp | Warm up, drink, stop when you're worn out | Roll onto your back and float, call your buddy, then stretch and rub the muscle. Get out and rest |
+| Hyperventilation | Never breathe fast and deep before going under. See requirement 7 | A panicky swimmer comes out of the water. Sit with them and help them breathe slowly. Dizziness or fainting can follow |
+| Spinal injury | No diving in shallow, murky or unknown water | **Call 911** and get the lifeguard. Tell them not to move. Trained rescuers hold the head and body in line, in the water. If they aren't breathing, breathing and CPR come first |
+| Bee sting | Shoes on the grass, covered drinks | Get the stinger out fast, wash, cold pack. Trouble breathing, or a swollen face: use their epinephrine and call 911 |
+| Jellyfish sting | Check for warning flags, wear a rash guard | See below |
+| Cuts and scrapes | Water shoes, no running on the deck, check the bottom for glass | Get out. Press to stop bleeding, rinse with clean water, cover. Stay out of the water until it's covered well |
+!play fa-serious
+!play fa-everyday
+## Jellyfish advice has changed
+The Swimming pamphlet suggests vinegar, alcohol or baking soda paste. Newer advice from the Red Cross's science council and Mayo Clinic is different. Rinse with **sea water**, lift off tentacles with tweezers, then soak the skin in water that's hot but not scalding, about 106°F to 113°F, for 20 minutes or longer. Don't scrape, don't rub, and forget the old story about urine. Vinegar helps with some kinds and makes others worse, so on most U.S. beaches skip it and ask the lifeguard what's common there. Any trouble breathing: call 911.
+> **Two sunscreen numbers:** the FDA says SPF 15 or higher, and the Scouting pamphlet says at least 30. Go with 30. Neither one is waterproof.
+@discuss A buddy says, "My leg's cramping," in the middle of the deep end. What do you both do?
+@q Why is a possible neck injury the one time you don't hurry someone out of the water?
+@a Moving them can turn an injury into paralysis. Water supports the body, so trained rescuers can keep the head, neck and back in line right there. The exception is someone who isn't breathing. Then breathing comes first.
+@q It's 95°F, and a Scout on the swim deck is confused and staggering. Is a drink of water enough?
+@a No. Confusion in the heat means heatstroke. Call 911 and cool the whole body right away. Don't give a confused person anything to drink, because they could choke.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+@src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
+@src Red Cross: heat stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
+@src National Weather Service: heat illness | https://www.weather.gov/safety/heat-illness
+@src Red Cross: head, neck and spinal injuries | https://www.redcross.org/take-a-class/resources/learn-first-aid/head-neck-spinal-injury
+@src Mayo Clinic: spinal injury first aid | https://www.mayoclinic.org/first-aid/first-aid-spinal-injury/basics/art-20056677
+@src Mayo Clinic: treating jellyfish stings | https://www.mayoclinic.org/diseases-conditions/jellyfish-stings/diagnosis-treatment/drc-20353290
+@src Red Cross Scientific Advisory Council: jellyfish stings | https://www.redcross.org/content/dam/redcross/Health-Safety-Services/scientific-advisory-council/Scientific%20Advisory%20Council%20SCIENTIFIC%20REVIEW%20-%20Jellyfish%20Stings.pdf
+@src MedlinePlus: muscle cramps | https://medlineplus.gov/ency/article/003193.htm
+@src Mayo Clinic: sunburn first aid | https://www.mayoclinic.org/first-aid/first-aid-sunburn/basics/art-20056643
+@src FDA: sunscreen tips | https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses
+
+@section 2 | Swimmer test | Pass this before requirements 3 to 9.
+
+@item 2 | The Scouting America swimmer test
+@todo pass the complete Scouting America swimmer test before you start on the requirements that follow.
+The test has one job: to show that you can fall into deep water, get back to the surface, swim, and rest without holding on to anything.
+1. **Jump in feetfirst** where the water is over your head. No ladder, no diving, no walking in.
+2. **Level off and swim 75 yards** in a strong manner. You may use sidestroke, breaststroke, trudgen or crawl, or a mix.
+3. **Swim 25 yards on your back** with an easy, resting stroke.
+4. All **100 yards without stopping**, with at least one sharp turn along the way.
+5. **Rest by floating** when you finish.
+Dog paddling doesn't count as a strong stroke. Neither does treading water when you're supposed to be floating. The test is given fresh each year, so a pass from last summer may have run out.
+## How to get ready
+- Practice jumping in and coming up calmly before you worry about distance.
+- Swim 25 yards easily, then 50, then 75. Slow down before you add length.
+- Practice the float when you're already a little tired, because that's when you'll need it.
+- Tell the tester about asthma, a cold or a seizure history **before** you get in.
+@q Why does the test end with a float instead of another lap?
+@a In real trouble, a person who can rest can wait for help. Someone who can only swim has to stop sometime.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+@src Scouting America: aquatics safety and Safe Swim Defense | https://www.scouting.org/health-and-safety/gss/gss02/
+
+@section 3 | Five strokes | Good form in each one, before you worry about distance.
+
+@item 3a | Front crawl or trudgen
+@todo swim the front crawl or the trudgen correctly and with good form.
+!html <figure class="fig"><img src="assets/fig/sw-crawls.svg" alt="Four side views of front crawl: reach, catch with a high elbow, press back, and recover while breathing to the side. Below them, four side views of back crawl: little finger enters, elbow bends underwater, hand pushes toward the feet, straight arm lifts over" loading="lazy"><figcaption>Both crawls keep one arm working while the other comes back.</figcaption></figure>
+## Front crawl, piece by piece
+- **Body:** face down and level. Look down and slightly ahead, with the water line just above your eyebrows.
+- **Arms:** reach in line with your shoulder. Press your forearm back with the elbow higher than the hand, sweep under your chest, and finish near your hip. The elbow leads the arm out.
+- **Legs:** a flutter kick from the hips with loose ankles. Only your heels should break the surface.
+- **Breathing:** blow out slowly underwater. As one arm finishes, roll with your body and sip air, keeping one ear in the water.
+- **Timing:** the arms take turns without a pause. Six small kicks for each full arm cycle works well over short distances.
+## The trudgen
+The arms are the same as the front crawl, but you swap the flutter for a short **scissors kick**. Roll onto your side as you breathe, and snap your legs together as that arm finishes its pull. It suits people whose flutter kick wears them out.
+| Common mistake | What you feel | Fix |
+| Head up, looking at the wall | Legs sink and drag | Look down. Count tiles on the bottom |
+| Lifting the head to breathe | Hips drop on every breath | Roll your shoulders and keep one ear wet |
+| Dropped elbow | Your hand slips, with nothing to push on | Reach over a barrel, then pull it back with your whole forearm |
+| Kicking from the knees | Lots of splash, little speed | Longer legs, floppy ankles, small kicks |
+| Holding your breath | Gasping at the wall | Hum or blow bubbles the whole time your face is in |
+The first swimmer in the lab is doing front crawl. The other four strokes in this section are in there too.
+!play sw-stroke
+@q Your legs keep sinking in front crawl. Why might kicking harder be the wrong fix?
+@a Sinking legs usually start at the other end. A lifted head tips the body like a seesaw. Kicking harder burns air and leaves the cause alone. Lower your head first.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+@src U.S. Masters Swimming: freestyle guide | https://www.usms.org/fitness-and-training/guides/freestyle
+
+@item 3b | Back crawl
+@todo swim the back crawl correctly and with good form.
+- **Body:** flat on your back, hips up, ears in the water, eyes on the ceiling or the sky. Your head stays still while your shoulders roll.
+- **Arms:** one arm lifts out straight and comes over. The little finger goes in first, in line with your shoulder. Underwater, **bend the elbow** and push water toward your feet, then finish past your hip.
+- **Legs:** a steady flutter, a bit deeper than in front crawl. The upward kick does the work, like punting a ball with the top of your foot. Keep your knees under the surface.
+- **Breathing:** your face is out, so breathe on a beat. In as one arm comes over, out as the other does.
+- **Timing:** arms stay opposite each other, like a windmill.
+| Common mistake | Fix |
+| Sitting in the water with your chin on your chest | Lay your head back until your ears are wet, and lift your belly button |
+| Hand crosses over behind your head | Aim your hands at 10 o'clock and 2 o'clock |
+| Bending the elbow in the air | Straight arm over, bent arm under |
+| Knees poke out | Kick up from the hip and make the water boil with your toes |
+**Don't find the wall with your head.** Look for the backstroke flags, and count how many strokes it takes you from the flags to the wall.
+@q In back crawl, when is your arm straight and when is it bent?
+@a Straight in the air and as it goes in, bent in the middle of the underwater pull. A straight arm underwater pushes you up and down more than forward.
+@src U.S. Masters Swimming: three common backstroke mistakes | https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-fix-three-common-backstroke-mistakes
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+
+@item 3c | Sidestroke
+@todo swim the sidestroke correctly and with good form.
+!html <figure class="fig"><img src="assets/fig/sw-glides.svg" alt="Three rows seen from above. Sidestroke: glide, pull and tuck, scissors kick, glide. Breaststroke: glide, pull and breathe, reach and whip kick, glide. Elementary backstroke: glide, hands up the sides, sweep and whip kick, glide" loading="lazy"><figcaption>In all three, you do nothing at all for part of every stroke. That's the rest.</figcaption></figure>
+- **Body:** on your side in one long line, lower ear in the water, nose and mouth out. The top shoulder points at the sky.
+- **Arms:** the lower arm (the leading arm) starts stretched ahead of you, then pulls to your chest. Meanwhile the top arm slides up your side to meet it. Then they part: the top arm pushes down to your thigh while the lower arm reaches forward.
+- **Legs:** the scissors kick. Draw both knees up, step the **top leg forward and the lower leg back**, then snap them together straight.
+- **Timing:** pull, kick, glide. Hold the glide for 3 or 4 counts.
+- **Breathing:** in as the leading arm pulls, out as you kick.
+| Common mistake | Fix |
+| Rolling onto your stomach | Top shoulder up. If you still roll, turn your face a little toward the sky |
+| Lifting your head | Rest it on the water like a pillow, because a lifted head sinks your legs |
+| Legs held open too long | Open and snap in one move. Open legs are brakes |
+| No glide | Say the words out loud: "Pull, kick, glide, two, three" |
+A good trick is to picture picking an apple with the leading hand, passing it to the other hand at your chest, and putting it in your back pocket.
+@q Why is sidestroke useful when you're helping somebody or carrying something?
+@a Your face stays out of the water, so you can breathe and look around, and the strong kick can move you with one arm busy.
+@src Scouting America: basic swimming strokes | https://troopleader.scouting.org/basic-swimming-strokes
+@src Eastern Washington University: sidestroke | https://test-inside.ewu.edu/campusrec/wp-content/uploads/sites/324/2017/01/Article-7-Sidestroke.pdf
+
+@item 3d | Breaststroke
+@todo swim the breaststroke correctly and with good form.
+- **Body:** flat on your front. Between strokes your face is in, with the water just above your eyebrows.
+- **Arms:** from a full stretch, press out wider than your shoulders, bend your elbows, and bring your hands together under your chin. Then shoot them forward. Your hands never go back to your hips.
+- **Legs:** the **whip kick**. Heels come up toward your hips with your knees about hip-wide. Turn your toes out, then whip your feet out, back and together.
+- **Breathing:** lift your chin just enough for a quick breath as the pull ends. Blow out slowly with your face back in.
+- **Timing:** pull, breathe, kick, glide. Start the kick when your arms are partway forward, so arms and legs finish stretched at the same moment.
+| Common mistake | Fix |
+| Pulling and kicking together | Wait to kick until your hands are leaving your chin |
+| Scissors kick (one foot turned in) | Turn both feet out. Practice holding the wall and have a buddy watch your toes |
+| Knees thrown wide | Keep your knees about as far apart as your hips |
+| Bobbing up high | Keep it low and long. This badge wants the restful version, not a racer's lunge |
+**Watch your knees.** If the inside of a knee hurts, stop. Tell your counselor, and work on a gentler, smaller kick.
+Now take what you've learned about all five strokes and help some swimmers who are stuck.
+!play sw-coach
+@q Your breaststroke moves forward, stops, moves, stops. What should you check first?
+@a Timing. If you pull and kick together, one half brakes while the other half pushes. Kick into the stretch, then hold the glide.
+@src U.S. Masters Swimming: breaststroke guide | https://www.usms.org/fitness-and-training/guides/breaststroke
+@src U.S. Masters Swimming: breaststroke timing | https://www.usms.org/fitness-and-training/guides/breaststroke/timing
+@src Scouting America: basic swimming strokes | https://troopleader.scouting.org/basic-swimming-strokes
+
+@item 3e | Elementary backstroke
+@todo swim the elementary backstroke correctly and with good form.
+This is the stroke for when you're tired, and it costs far less energy than the front crawl.
+- **Body:** on your back, stretched out, forehead slightly higher than your chin so water runs off your face.
+- **Arms:** slide both hands up your sides to your shoulders, reach out with your palms facing your feet, and sweep them to your thighs together.
+- **Legs:** the whip kick, upside down from breaststroke. Drop your heels, turn your toes out, and draw ovals with your feet until your legs come together. Your knees stay under the surface and about hip-wide.
+- **Timing:** the hands start up a moment before the legs. The sweep and the kick finish together. Then glide for 3 or 4 counts.
+- **Breathing:** easy and regular. Breathe in as your hands come up, and out as you push.
+| Common mistake | Fix |
+| Frog kick with wide knees | Scouting's pamphlet says it won't pass. Practice sitting on the pool edge and watch your knees |
+| Reaching past your head | Stop your hands at your shoulders. Reaching higher slows you down |
+| Starting again right away | Glide until you feel yourself slowing, then go |
+| Water over your face | Tip your chin down a little, and don't shove your hands up fast |
+@q You're worn out in deep water, 40 yards from the dock. Why would this stroke beat front crawl?
+@a You can breathe the whole time, each stroke includes a rest, and it uses much less energy. Getting there slowly beats not getting there.
+@src Scouting America: basic swimming strokes | https://troopleader.scouting.org/basic-swimming-strokes
+@src Red Cross: Swimming and Water Safety manual, sample chapter | https://www.redcross.org/content/dam/redcross/atg/PDFs/Take_a_Class/SWS_Manual_sample_2.pdf
+
+@section 4 | The 150-yard swim | Five strokes in one go.
+
+@item 4 | Swim 150 yards without stopping
+@todo swim 150 yards continuously and in a strong manner, in any order: front crawl or trudgen for 25 yards, back crawl for 25, sidestroke for 25, breaststroke for 25, and elementary backstroke for 50.
+| Pool | One length | How many lengths |
+| 25 yards | 25 yards | 6 |
+| 25 meters | about 27 yards | 6 (a little extra) |
+| 50 meters | about 55 yards | 3, but you change strokes in the middle of a length |
+**Pace is the whole trick.** Scouts who fail this usually start with a fast front crawl because they're nervous, and then they have nothing left. Start slower than feels right. Put a resting stroke after a tiring one. Your counselor is watching for form, not speed.
+!play sw-pace
+## Get ready for it
+- Week 1: swim each stroke for 25 yards with a good rest between.
+- Week 2: join them in pairs, with a hard one and then an easy one.
+- Week 3: swim 100 yards without stopping, then add the last 50.
+- Tell a buddy your order and have them hold up a card at each turn. Forgetting which stroke comes next is common.
+@q Your plan is elementary backstroke first, to warm up. What's the catch?
+@a You use up your best rest before you need any. Most people are better off saving it for after the hard strokes, or for the end.
+@q What does "in a strong manner" rule out?
+@a Stopping, standing up, hanging on the wall, falling into a dog paddle, and finishing out of breath with your form in pieces.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+
+@section 5 | Water rescues | Help without becoming the second victim.
+
+@item 5a | Reach and throw
+@todo show how to do water rescues by reaching with an arm or leg, by reaching with a suitable object, and by throwing lines and objects. Explain why you shouldn't try a swimming rescue when reaching or throwing is possible, and explain why and how a rescue swimmer avoids contact with the victim.
+**First, make noise.** Shout for a lifeguard or an adult, and send someone to call 911. Then pick the safest thing that will work.
+## Reach
+- Lie on your stomach, or crouch low and brace your feet. Spread out so you can't be pulled in.
+- Reach with an arm. If the person is farther out, hold on to a ladder or a firm post and stretch out a **leg** instead.
+- Better still, reach with **something**: a pole, paddle, towel, shirt, branch or pool noodle. Sweep a pole in from the side. Don't poke it at them.
+- Say what you want: "Grab the pole! Hold on! I'm pulling you in."
+- If they start to pull you in, **let go** and find something longer.
+## Throw
+- Stand on the end of the line so it doesn't fly away with the ring.
+- Step back with the leg on your throwing side, swing the ring back, and toss it underhand.
+- Aim **past** the person, not at them. Then draw the line in so the ring slides to their hands.
+- Lean back, stay low, and pull hand over hand, slowly enough that they can hold on.
+- No rope? Throw anything that floats, like a cooler, a life jacket or an empty jug, and tell them to hold it and kick.
+!play sw-throw
+!play r-rescue
+## Why not just swim out?
+A drowning person isn't thinking. They'll climb on the nearest thing, and that's you. The water may be deeper, colder or faster than it looks, and a person in a panic can be much stronger than you expect. Trained lifeguards bring a float for exactly this reason.
+## Why and how a rescue swimmer stays clear
+A swimming rescue is the last choice, for somebody trained, when nothing else will work.
+- Bring something that floats, and push **that** to the person, so that it's between you.
+- Stop short, out of arm's reach, and talk to them: "Hold this. Kick. Follow me."
+- If they lunge, back away with your feet between you. If they do grab you, take a breath, tuck your chin, and go down. They want to stay up, so they usually let go.
+- If they won't settle down, back off and wait, close enough to help.
+Practice these with your counselor. The [Second Class](rank-second-class.html) page covers the same rescues for your rank.
+@q Why do you aim a ring buoy past the person instead of right at them?
+@a A ring in the face can hurt, and a ring that lands short is useless. From past them, you can pull the line until the ring touches their hands.
+@q Your friend is 10 feet from the dock, going under. You're a very good swimmer. Do you jump in?
+@a No. Ten feet is reach-and-throw distance. Yell for help, get flat, and use a pole, paddle, towel or float. Being a good swimmer doesn't protect you from being grabbed.
+@src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
+@src Red Cross: reach or throw, don't go | https://www.redcross.org/content/dam/redcross/training-services/whale-tales/pdfs/Lesson_8_LessonPlan_Final.pdf
+
+@item 5b | Line rescue
+@todo with a helper and a practice victim, show a line rescue twice, once as the tender and once as the rescuer. The practice victim should be about 30 feet from shore in deep water.
+!html <figure class="fig"><img src="assets/fig/sw-line.svg" alt="Top view. A tender kneels on shore feeding out rope. A rescuer swims the rope out toward a practice victim about 30 feet from shore" loading="lazy"><figcaption>You'll do both jobs, so learn both.</figcaption></figure>
+| Moment | Tender | Rescuer |
+| Get set | Coil the line so it runs out free. Plant your feet, stay low | Agree on signals: ready, pull, stop |
+| Going out | Feed the line. Never let it go tight or run out | Swim with your head up, eyes on the victim, bringing a float if there is one |
+| Reaching them | Watch both people | Swim the line past and around so it comes within their reach. Stay out of arm's reach |
+| Coming in | Pull hand over hand, steady and slow | Make sure the victim is holding on with their face up, then ride along or swim beside |
+| At shore | Keep the line snug until both are standing | Help them out, and watch how they're breathing |
+**Things that go wrong:** a knotted line, a tender who pulls before the victim has a grip, pulling so fast that water covers the victim's face, and a rescuer who swims right up to a grabbing victim. A line rescue is for calm water. It's never for rapids.
+This is a real skill in deep water, so do it only with trained rescuers standing by. Ask your counselor how your group fastens the line and which signals you use, because groups do this differently. Try all the motions on grass first.
+@q The victim has the line. The tender pulls as fast as possible. What's wrong with that?
+@a A fast pull drags water over the victim's face and can tear the line out of tired hands. Pull just fast enough to keep them at the surface.
+@src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
+
+@section 6 | Floating and cold water | Rest, wait and stay warm.
+
+@item 6a | Float faceup
+@todo float faceup in a resting position for at least 3 minutes with as little movement as you can.
+Take a normal full breath, lay your head back until your ears are in the water, and stretch your arms out and up like a Y. Bend your knees a little if your legs pull you down. Keep plenty of air in your lungs: breathe out and in quickly, then rest.
+**If you sink a bit, that's normal.** Lean, muscular people float low, and their feet drop until the body hangs at a slant. That still counts as floating, as long as your face stays out and you're resting. Don't kick to get higher, because it only upsets your balance.
+@q Your feet keep sinking during the back float. What two things could you try?
+@a Stretch your arms farther above your head, and bend your knees. Both move weight toward your head end, so you balance flatter. Or let your legs hang and float at a slant.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+
+@item 6b | Survival floating
+@todo show survival floating for at least 5 minutes.
+!html <figure class="fig"><img src="assets/fig/sw-survival.svg" alt="Four steps: hang face down with arms loose, breathe out while the arms come up and legs part, press down gently and lift the mouth for a breath, then hang again" loading="lazy"><figcaption>Slow is the whole point. It should feel lazy.</figcaption></figure>
+Survival floating, also called drown-proofing, is for **warm** water when you have no life jacket and can't float on your back, perhaps because of waves. You hang face down, loose, and lift your mouth only for a breath.
+- Keep each hang **short and comfortable**. Come up before you want air. This isn't a breath-holding test.
+- Breathe out underwater, so that you only have to breathe in at the top.
+- Press down gently. A big push shoots you up, and then you sink farther.
+- Practice in water you can stand in first, with your buddy counting.
+@q Which would you choose in a warm lake with no waves: the back float or the survival float?
+@a The back float, if you can do it. Your face stays out, you can breathe and see, and rescuers can see your face. Survival floating is for when the back float doesn't work.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+
+@item 6c | HELP and huddle positions
+@todo while wearing a properly fitted life jacket approved by the U.S. Coast Guard, show the HELP and huddle positions, and explain what they're for.
+!html <figure class="fig"><img src="assets/fig/sw-help.svg" alt="Left: one person in a life jacket with knees up and arms pressed in, the HELP position. Middle: three people huddled together. Right: a person treading water with arrows showing heat leaving" loading="lazy"><figcaption>All three wear life jackets. Without one, you can't hold still.</figcaption></figure>
+## First, the life jacket
+1. Read the label: Coast Guard approved, right weight and chest size, right kind of use.
+2. Check it for rips, fading and waterlogged foam.
+3. Put it on. Close every zipper and buckle, then snug the straps from the bottom up.
+4. Raise your arms and have a buddy pull up at the shoulders. If it rides over your chin or ears, tighten it or go down a size.
+## HELP
+HELP stands for **heat escape lessening posture**. Draw your knees to your chest, press your arms against your sides, keep your head out of the water, and stay still. It covers the places that lose heat fastest: armpits, sides and groin. Some life jackets tip you forward in this position. If yours does, keep your legs together, your arms at your sides, and your head back.
+## Huddle
+With two or more people, press close together, chests or sides touching, with small or weak people in the middle. A huddle saves heat, keeps everyone's spirits up, and is easier for a rescuer to see.
+@discuss What would you do in cold water if one friend has no life jacket?
+@q Why do both positions need a life jacket?
+@a They work because you hold still. Without a jacket you'd have to paddle to stay up, and moving is what loses the heat.
+@src U.S. Coast Guard: life jackets | https://www.uscg.mil/boating-safety/recreational-boaters/pfd
+@src Washington State Parks: how to fit a life jacket | https://parks.wa.gov/about/news-center/field-guide-blog/how-properly-fit-life-jacket
+@src Boat Ed: reducing heat loss in cold water | https://www.boat-ed.com/waterrescue/studyGuide/Reducing-Heat-Loss-in-Cold-Water/191099_55390/
+@src Florida Fish and Wildlife: hypothermia | https://myfwc.com/boating/safety-education/hypothermia/
+
+@item 6d | Why moving makes you colder
+@todo explain why swimming or survival floating brings on hypothermia faster in cold water.
+Your body keeps its middle warm by pulling blood away from your skin. When you swim, your muscles call for blood, and it flows out to your arms and legs, right next to the cold water. Moving also sweeps away the thin layer of water that your skin has warmed. You do make extra heat, but you lose more than you make.
+**Survival floating is worse in one way:** it puts your head and neck in the water over and over. It's a warm-water skill.
+## The 1-10-1 clock
+Cold water experts teach a rough rule for someone in a life jacket.
+- **1 minute:** cold shock. You gasp and can't stop. Hold on, float, and get your breathing under control. Nothing else matters yet.
+- **10 minutes:** the time your fingers, arms and legs still do what you tell them. Get out of the water, call for help, and get your jacket snug.
+- **1 hour:** about how long before cold knocks you out. It can be much longer or shorter, depending on the water and on you.
+Look at the order. Most people who die in cold water don't die of hypothermia. They drown early, from the gasp or because their arms and legs quit. That's why the life jacket goes on **before** you fall in. The National Weather Service says gasping can start in water as warm as 77°F, and that 50°F to 60°F water can hit you as hard as 35°F water.
+| Water | Holding still in a life jacket | Treading water | Swimming |
+| 70°F | 18 hours | 13 hours | 10 hours |
+| 55°F | 3½ hours | 3 hours | 2 hours |
+| 35°F | 1¾ hours | 1¼ hours | ¾ hour |
+Those are Florida's estimates of survival time. Other agencies give shorter ones (New York State says about 1 hour awake at 50°F), so don't treat any chart as a promise. The pattern is what counts: **holding still lasts longest.**
+## So should you ever swim for it?
+Yes, if safety is truly close, you have a life jacket on, and you go early, while your arms work. New York State warns that strong swimmers have died before going 100 yards in cold water. If your boat floats, stay with it and climb on top. Air takes your heat far more slowly than water does.
+!play sw-cold
+@q You're in a life jacket in 50°F water. A friend says, "Swim around, it'll keep you warm!" What do you tell them?
+@a It does the opposite. Swimming sends warm blood out to your arms and legs, where the water takes the heat. Get up on something if you can. If you can't, hold still in HELP or a huddle.
+@src National Weather Service: cold water safety | https://weather.gov/safety/coldwater
+@src Minnesota DNR: cold water dangers and 1-10-1 | https://www.dnr.state.mn.us/Safety/BoatWater/Cold-Water.html
+@src New York State Parks: cold water immersion | https://www.parks.ny.gov/documents/recreation/boating/ColdWaterImmersion.pdf
+@src Massachusetts: ice and cold water safety | https://www.mass.gov/doc/ice-and-cold-water-safety-english/download
+@src National Center for Cold Water Safety: the danger | https://coldwatersafety.org/the-danger
+@src Defense Department: cold water fatality myths | https://www.dvidshub.net/news/360086/cold-water-fatality-myths
+@src U.S. Army: tips to survive a fall into cold water | https://www.army.mil/article/212474/tips_to_survive_a_fall_into_cold_water
+
+@section 7 | Surface dives and underwater | In water over your head, but no more than 10 feet deep.
+
+@item 7a | Feetfirst surface dive
+@todo in water over your head but no deeper than 10 feet, do a feetfirst surface dive and bring an object up from the bottom.
+!html <figure class="fig"><img src="assets/fig/sw-surface-dives.svg" alt="Feetfirst: a swimmer rises, then sinks upright with arms pushing up. Pike: a swimmer bends at the waist, then goes straight down with legs up. Tuck: a swimmer rolls into a ball, then straightens and goes down" loading="lazy"><figcaption>If you don't know what's down there, let your feet find out.</figcaption></figure>
+Start upright. Kick once and press your hands down, so you rise to about your chest. Then let yourself drop, feet together and toes pointed. As your head goes under, turn your palms up and push **up** to sink faster. Near the bottom, tuck, tip forward, and look for the object.
+**Your ears.** Pressure builds quickly, even at 5 or 6 feet. Pinch your nose and blow gently, early and often, as you go down. If your ears hurt, stop and come up. Never push through ear pain, and skip this one when you have a cold. Leave earplugs out.
+@q When would you pick a feetfirst dive over a headfirst one?
+@a When the bottom is unknown, there may be weeds or junk, or you want to go straight down in a small space. Bumping your feet is a lot better than bumping your head.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+@src PADI: tips for equalizing your ears | https://www.padi.com/blog/10-tips-for-equalizing-ears
+@src MedlinePlus: ear barotrauma | https://medlineplus.gov/ency/article/001064.htm
+@src Divers Alert Network: middle-ear injuries | https://dan.org/?p=3556
+
+@item 7b | Headfirst surface dive
+@todo in the same depth of water, do a headfirst surface dive (pike or tuck) and bring an object up again.
+- **Pike:** swim forward with a breaststroke pull. Bend sharply at your waist with your arms reaching down, and lift your legs straight into the air. The weight of your legs drives you down.
+- **Tuck:** pull your knees to your chest, roll forward, then push your legs up straight. It's easier to learn, but it won't take you as deep or as fast.
+Either way, **don't kick until your feet are under the water.** Kicking in the air does nothing. On the way up, keep one arm over your head and look up, so you don't come up under someone.
+@q You keep getting stuck with your legs flopping around at the surface. What's missing?
+@a Your legs aren't high enough. They have to go up over your hips, straight and together, so their weight can push you down.
+@src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+
+@item 7c | Swim underwater, three times
+@todo in the same depth of water, do a headfirst surface dive to at least 5 feet and swim underwater for three strokes. Come up, take a breath, and repeat the sequence twice.
+Three strokes is short on purpose. Take **one ordinary breath**, dive, take three long breaststroke pulls with a glide after each, and come up. Rest at the surface until your breathing is easy. Then go again. There's no prize for going farther.
+## The rule that saves strong swimmers
+!html <figure class="fig"><img src="assets/fig/sw-blackout.svg" alt="Two charts. After one normal breath, carbon dioxide reaches the breathe-now level while there is still plenty of oxygen. After fast, deep breaths, carbon dioxide starts so low that oxygen falls to the pass-out level first" loading="lazy"><figcaption>The feeling of needing air comes from carbon dioxide, not from low oxygen.</figcaption></figure>
+> **Never take a string of fast, deep breaths before you go under, and never see how long or how far you can go.** Fast breathing doesn't store up useful extra oxygen. It washes out carbon dioxide, and carbon dioxide is what tells you to breathe. With the alarm switched off, your oxygen can run out while you still feel fine. You pass out with no warning, and you breathe in water. It's called **hypoxic blackout.**
+It kills good swimmers because good swimmers are the ones who push. The CDC looked at 16 cases in New York State. All but one happened at pools, often with other people right there. The four who died were 17 to 22 years old, and all were advanced or expert swimmers.
+- One normal breath each time. Rest until you're breathing easily between dives.
+- No breath-holding games or underwater distance contests. Scouting doesn't allow competitive underwater swimming.
+- One swims while a buddy watches from right there, every time.
+- Anyone lying still underwater needs help **now**. Don't wait to see if they're joking.
+@discuss How would you stop a breath-holding contest without starting a fight?
+@q Your friend says, "I take ten big breaths first so I have more oxygen." What's really going on?
+@a Their blood was already nearly full of oxygen. The big breaths mostly blow off carbon dioxide, so the warning to breathe comes too late or not at all. They can black out feeling fine.
+@src CDC: dangerous underwater breath-holding, New York State | https://www.cdc.gov/MMWr/preview/mmwrhtml/mm6419a3.htm
+@src Red Cross, YMCA and USA Swimming: statement on hypoxic blackout | https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf
+@src Divers Alert Network: hypoxia in breath-hold diving | https://dan.org/alert-diver/article/hypoxia-in-breath-hold-diving/
+@src USA Swimming: hypoxic blackout presentation | https://www.usaswimming.org/docs/default-source/risk-management/safety-and-operational-risk/hypoxic-blackout-presentation.pdf
+@src CDC: preventing drowning | https://www.cdc.gov/drowning/prevention/index.html
+
+@section 8 | Headfirst entries | Only in checked, clear, deep water.
+
+@item 8 | Standing dive and long shallow dive
+@todo following Safe Swim Defense, in water at least 7 feet deep, show a standing headfirst dive from a dock or pool deck, then a long shallow dive. If your state, city or community asks for more than 7 feet, you must follow that rule.
+!html <figure class="fig"><img src="assets/fig/sw-headfirst.svg" alt="Left: a diver tips from a pool deck with arms by their ears and curves back up well above the bottom. Right: a diver springs outward and enters nearly flat. Lines mark 7 feet, the Scouting minimum, and 9 feet, the Red Cross recommendation" loading="lazy"><figcaption>Same place, two paths. The long shallow dive goes out, not down.</figcaption></figure>
+> **Learn this from your counselor or an instructor, in person.** Never teach yourself to dive. A bad dive can break your neck, and about 9 in 10 diving injuries to the spine happen in water less than 6 feet deep.
+## Check five things every time
+1. **Depth:** at least 7 feet, measured, the whole way out and not only at the edge. Good sources don't agree on the number. Scouting says 7 feet, New York State's code says 8, and the Red Cross recommends 9. Use the strictest rule that covers your pool, and choose deeper when you can.
+2. **Clear water:** you can see the bottom or anything in the way.
+3. **Open bottom:** no slope, stump, rock, swimmer or lane rope in your path.
+4. **Height:** no more than 40 inches above the water under Safe Swim Defense. For learning, Scouting's pamphlet uses a platform 18 inches high or less.
+5. **Rules and permission:** no "No Diving" sign, and the adult in charge says yes.
+!play sw-dive
+## The standing dive
+Toes over the edge, knees a little bent, chin tucked. Stretch your arms over your head with your ears between them and one hand on top of the other. Tip, push with your legs, and follow your hands into the water in one straight line. Keep your arms locked in front of your head until you're gliding, then point your fingers up to rise.
+Most people build up to it: sitting on the edge first, then kneeling, then on one knee, then standing. Don't skip steps.
+## The long shallow dive
+Bend, swing your arms, and spring **out** more than down. Stretch flat in the air and go in at a low angle, hands first, arms still protecting your head. Glide just under the surface, then start to swim. It gets you moving fast and keeps you off the bottom, but it still isn't for shallow water.
+@discuss What are the diving rules at the pool where you'll do this? Who sets them?
+@q A dock has 8 feet of water right below it. Is that enough to say yes to a dive?
+@a Not yet. You need the depth all the way out to where you'd come up, plus clear water, an open bottom, a low enough dock, and a local rule that allows it. A dive carries you several feet forward.
+@q Why does the pool deck say "No Diving" at the 5-foot mark when you've seen people dive there?
+@a Because most diving injuries happen in 5 feet of water or less. The people who got away with it were lucky, and one steep dive is all it takes.
+@src Scouting America: aquatics safety and Safe Swim Defense | https://www.scouting.org/health-and-safety/gss/gss02/
+@src New York State Health Department: water depths for headfirst diving | https://healthweb-back.health.ny.gov/environmental/outdoors/camps/aquatics/minimum_water_depths_for_head_first_diving.htm
+@src Red Cross: Swimming and Water Safety manual, sample chapter | https://www.redcross.org/content/dam/redcross/atg/PDFs/Take_a_Class/SWS_Manual_sample_2.pdf
+@src U.S. Masters Swimming: learning to dive in | https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-learn-dive-starts
+@src American Academy of Orthopaedic Surgeons: diving safety | https://orthoinfo.aaos.org/divingsafety
+@src Canadian Red Cross: get set, ready, don't dive | https://redcross.ca/blog/2017/7/get-set-ready-don-t-dive
+
+@section 9 | Swimming and your health | What aerobic exercise does, and why water is special.
+
+@item 9 | Aerobic exercise, fitness and therapy
+@todo explain the health benefits of regular aerobic exercise, and discuss why swimming is favored both as fitness exercise and as therapeutic exercise.
+**Aerobic** exercise is anything that keeps you moving and breathing harder for a while: swimming laps, biking, running, dancing. The CDC says people ages 6 to 17 need at least **60 minutes** of activity every day. Most of it should be aerobic, and at least 3 days a week should be hard enough to make you puff.
+## What it does for you
+- **Heart and lungs:** a trained heart pumps more blood with fewer beats, and you tire less easily.
+- **Disease:** lower risk of heart disease, high blood pressure, stroke, type 2 diabetes and some cancers.
+- **Mind:** better mood and sleep, and less worry and sadness.
+- **Everyday life:** stronger muscles, more energy, and help keeping a healthy weight.
+## Why swimming is good fitness
+- It works your arms, legs, back and belly all at once.
+- Water pushes back in every direction. Push harder and it pushes harder, so it suits beginners and champions.
+- It's easy on your joints, so you can do it often and for your whole life.
+## Why therapists like water
+Water holds you up. Standing in water to your waist takes about half your weight off your legs, and up to your neck it takes about 90 percent. Someone who can't walk without pain on land can often walk, stretch and exercise in a pool. The CDC says people with arthritis can exercise longer in water without more pain. The pressure of the water can bring down swelling, and warm water relaxes tight muscles.
+!play sw-weight
+## Be fair about it
+Swimming isn't best at everything. Because water carries you, it doesn't load your bones the way running, jumping or walking does, and bones get stronger from that load. A mix is better than any one sport. Anybody with a health problem should ask their doctor before starting.
+@discuss Do you know someone who has used a pool to recover from an injury or surgery? What could they do in water that they couldn't do on land?
+@q A neighbor's knees hurt on every walk. Why might a pool help, and what would you want them to check first?
+@a Water carries most of their weight, so they can move and work their heart with less pain. They should ask their doctor or therapist first, and go when someone is there to watch.
+@src Mayo Clinic: benefits of aerobic exercise | https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/aerobic-exercise/art-20045541
+@src CDC: physical activity guidelines for children | https://www.cdc.gov/physical-activity-basics/guidelines/children.html
+@src CDC: swimming and your health | https://www.cdc.gov/healthy-swimming/about/index.html
+@src Medical review: water exercise and body weight | https://pmc.ncbi.nlm.nih.gov/articles/PMC7056478
+@src Mayo Clinic: aquatic exercise | https://newsnetwork.mayoclinic.org/discussion/aquatic-exercise-gentle-on-your-bones-joints-and-muscles/
+@src Harvard Health: why water workouts are worthwhile | https://www.harvardhealth.org/heart-health/what-makes-water-workouts-so-worthwhile
+
+@after
+## A six-week plan that works
+| Week | In the water | On land |
+| 1 | Pass the swimmer test. Have your counselor watch all five strokes and pick the weakest two | Read requirement 1 and play the lake and rip current activities |
+| 2 | Whip kick and scissors kick, holding the wall | Practice throwing a ring or a rope bag on the grass |
+| 3 | Weakest two strokes, 25 yards each | Talk through the ten drowning situations |
+| 4 | Floats, HELP and huddle, surface dives | Learn why hypoxic blackout happens well enough to explain it to a friend |
+| 5 | Reaching, throwing and line rescues. Headfirst entries with your counselor | Find out the diving rules for your pool and your state |
+| 6 | The 150-yard swim, then anything that's left | Requirement 9 discussion |
+## Copy this into your notebook
+| Stroke | My biggest mistake | The one cue that helps | Date it was right |
+| Front crawl or trudgen | | | |
+| Back crawl | | | |
+| Sidestroke | | | |
+| Breaststroke | | | |
+| Elementary backstroke | | | |
+## Keep going
+- The rank pages for [Second Class](rank-second-class.html) and [First Class](rank-first-class.html) cover swim tests, reaching rescues and a line rescue.
+- [Wilderness Survival](wilderness-survival.html) has more on cold, heat and staying calm.
+- Lifesaving is the natural next badge, and most of what you practiced in requirement 5 comes back there.
+- Still not comfortable in the water? Ask about lessons at a city pool, a YMCA or the Red Cross. Nobody is too old to learn.

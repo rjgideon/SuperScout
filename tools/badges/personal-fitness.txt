@@ -1,0 +1,472 @@
+@badge personal-fitness | Personal Fitness | Build a plan for your whole self, body, mind, friendships and spirit, then live it for 12 weeks and see what changes.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group life
+@card Coach a Scout through 12 weeks of training, find the right effort by listening to how a runner talks, and fix a tired teen's week in the sleep lab.
+@official https://www.scouting.org/merit-badges/personal-fitness/
+@notice Checked December 24, 2026 against Scouting America's Personal Fitness page and the 2026 pamphlet. This badge is required for Eagle.
+@notice **The physical exam comes first.** Requirement 1a must be done before requirements 2 to 9. If a requirement goes against your family's religious convictions, it can be skipped, but only with written statements from your parent or guardian and the proper religious advisors, and your parent or guardian accepts responsibility.
+@notice **Your body, your numbers.** This guide has no calorie counts, no target weights and no tables that rank you against other people. You don't need them for this badge. If thinking about food, weight or exercise ever feels stressful, tell a parent, a doctor or another adult you trust. That's a strong thing to do, and help works.
+@intro **What takes longest:** the calendar. The program in requirement 8 lasts 12 weeks, and before it starts you need the physical, your first tests, a three-day food and drink log, and two approvals. Plan on 14 to 20 weeks in all. You can't speed it up by working harder.
+@intro **What to do first:** ask your parent or guardian to book the physical exam and a dental exam this week. Appointments are often the slowest step. If cost is a worry, ask your school nurse, a community health center or your Scoutmaster what's free nearby.
+@intro **Traps that catch Scouts:** starting to train before the plan is approved, forgetting the tests at the end of weeks 4 and 8, and keeping the log in your head. Tell your counselor early if you have asthma, diabetes, a disability, an injury or anything else that changes how you move. You can agree on tests and activities that fit you.
+
+@section 1 | Check-ups first | See a health-care practitioner and a dentist, and learn what they're looking for.
+
+@item 1a | The physical exam
+@todo before you do any of requirements 2 to 9, have your health-care practitioner give you a physical exam, using the Scout medical exam form. Then explain five things. This item covers (1), why physical exams are important. The next four items cover the rest.
+The form is Scouting America's **Annual Health and Medical Record**. Parts A and B are filled in by you and your parent or guardian. Part C is the exam itself, done by a licensed health-care provider. It stays valid through the end of the 12th month after the exam, so one visit can also cover summer camp. Print it before the visit and bring a list of any medicines, allergies and old injuries.
+## Why have an exam when nothing hurts?
+- **Some problems are silent.** High blood pressure in young people almost never has symptoms. A cuff on your arm finds it in a minute.
+- **It makes training safer.** A practitioner can spot a heart, joint or breathing problem and tell you how to train with it.
+- **It sets a baseline.** Next year's numbers mean more when there's a "before."
+- **It's your time to ask.** Sleep, skin, mood, periods, growth, worries: they've heard it all. You can ask to talk alone for part of the visit.
+Now put the whole badge on a calendar. This is where most Scouts slip.
+!html <figure class="fig"><img src="assets/fig/pf-clock.svg" alt="The badge as a path. Step 1 is the physical exam and dental exam, step 2 is the first tests and three-day log, step 3 is writing the plan, step 4 is approval by the counselor and a parent or guardian. Then come 12 weeks, with tests again in weeks 4, 8 and 12, and a final talk with the counselor." loading="lazy"><figcaption>Four steps before week 1, three more test days inside the 12 weeks.</figcaption></figure>
+!play pf-clock
+@discuss what your practitioner checked, and one question you asked or wish you had asked.
+@q Your physical is booked for next month. Your friend says, "Start training now and get the form signed later. It's the same thing." What's wrong with that?
+@a Two things. The requirement says the exam comes before requirements 2 to 9, so the early weeks wouldn't count. And the exam is there to find out whether the training is safe for you, which only helps if it comes first.
+@src Scouting America: Annual Health and Medical Record | https://www.scouting.org/health-and-safety/ahmr/
+@src Scouting America: medical form questions and answers | https://www.scouting.org/health-and-safety/ahmr/medical-formfaqs
+@src American Academy of Pediatrics: high blood pressure in children | https://www.healthychildren.org/English/health-issues/conditions/heart/Pages/High-Blood-Pressure-in-Children.aspx
+
+@item 1a2 | Habits that protect you, and things that harm
+@todo explain (2): why preventive habits such as regular exercise matter for good health, and how tobacco products, alcohol and other harmful substances can hurt your personal fitness.
+A habit is powerful because it's small and it repeats. Moving your body most days helps your heart, bones, sleep and mood now, and it lowers the chance of heart disease and other illnesses later. Brushing, sleeping, buckling up and washing your hands work the same way: little effort, long payoff.
+|What|What it does to fitness|
+|Smoking|Damages lungs and blood vessels, so muscles get less oxygen|
+|Vapes and other nicotine|Nicotine is addictive and can harm the parts of a growing brain that handle attention, learning and mood|
+|Alcohol|Slows reactions and judgment, spoils sleep, and affects a brain that's still developing|
+|Other drugs, and medicine that isn't yours|Can upset heart rhythm, breathing and judgment, sometimes the first time|
+|Energy drinks|Children's doctors say teens should skip them. The caffeine can cause a racing heart and poor sleep|
+Choose a year's worth of habits for Sefa, then see what the year throws back.
+!play pf-shield
+@discuss a line you could really say if someone offered you a vape or a drink. Say it out loud.
+@q A friend says, "My vape is just flavored water vapor." What do you know about that?
+@a It isn't water vapor. It's an aerosol, tiny droplets that can carry nicotine, metals and other chemicals into the lungs. Most vapes contain nicotine.
+@src CDC: health effects of vaping | https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html
+@src CDC: e-cigarette use among youth | https://www.cdc.gov/tobacco/e-cigarettes/youth.html
+@src HHS: Physical Activity Guidelines, executive summary | https://odphp.health.gov/sites/default/files/2019-10/PAG_ExecutiveSummary.pdf
+@src Yale Medicine: how caffeine is reshaping teen sleep | https://www.yalemedicine.org/news/wired-and-tired-how-caffeine-is-reshaping-teen-sleep
+
+@item 1a3 | Diseases you can prevent
+@todo explain (3): diseases that can be prevented and how.
+Prevention comes in four kinds. Learn one example of each and you can explain any of them.
+|Kind|Examples|How|
+|Vaccines|Tetanus, whooping cough, meningitis, flu, cancers caused by HPV|A vaccine trains your immune system before you meet the germ|
+|Clean habits|Colds, flu, stomach bugs, strep|Wash hands with soap for 20 seconds, cover coughs, don't share bottles, stay home when sick|
+|Daily choices|Heart disease, type 2 diabetes, some cancers, tooth decay|Stay active, sleep, eat a variety of foods, brush, stay away from tobacco|
+|Protection|Skin cancer, hearing loss, head injury|Shade, long sleeves, hat, sunscreen every 2 hours; ear protection; helmet and seat belt|
+"Can be prevented" means the **odds go down**. Some people do everything right and still get sick, through genes or plain bad luck. Illness is never a punishment, and nobody should be blamed for it.
+@q Flu shots don't stop every case of flu. Why do doctors still call that prevention?
+@a Because it lowers your chance of getting it, and very strongly lowers the chance of a case bad enough for the hospital. It also means fewer people for you to pass it to.
+@src American Academy of Pediatrics: vaccines for teens | https://healthychildren.org/English/safety-prevention/immunizations/Pages/Immunizations-for-Teenagers-and-Young-Adults.aspx
+@src CDC: skin cancer awareness | https://www.cdc.gov/cancer/features/skin-cancer.html
+
+@item 1a4 | The seven warning signs of cancer
+@todo explain (4): the seven warning signs of cancer.
+Cancer is rare in teenagers. You're learning these signs because someone in your life may need you to say, "You should get that looked at." The first letters spell **CAUTION**.
+!html <figure class="fig"><img src="assets/fig/pf-caution.svg" alt="Seven signs whose first letters spell CAUTION. Change in bowel or bladder habits. A sore that does not heal. Unusual bleeding or discharge. Thickening or lump. Indigestion or trouble swallowing. Obvious change in a wart or mole. Nagging cough or hoarseness. A note says most of the time these come from something far less serious." loading="lazy"><figcaption>The classic list. Your pamphlet has the same seven, in slightly different words.</figcaption></figure>
+## What doctors say today
+The seven signs are a memory aid, not a test. The American Cancer Society now gives a longer list, which adds things like great tiredness that rest doesn't fix, fevers or night sweats, pain that doesn't go away, and other lasting changes nobody can explain. It also says that **most of these signs are more often caused by something else**. The rule is simple: if a change is new, has no clear cause, and lasts or gets worse, see a health-care practitioner. Tell a parent or guardian now, not after exams.
+@q An older relative has had a cough for six weeks and says, "It's nothing." Using CAUTION, what could you say without scaring anyone?
+@a Something like, "It's probably something small, but a cough that lasts this long should be checked. Can we call together?" You named the sign, you didn't guess the disease, and you made the next step easy.
+@src American Cancer Society: signs and symptoms of cancer | https://www.cancer.org/cancer/diagnosis-staging/signs-and-symptoms-of-cancer.html
+@src Baylor Scott & White Health: seven warning signs of cancer | https://bswhealth.com/blog/7-warning-signs-of-cancer-in-your-body-when-to-talk-to-your-doctor
+@src Merck Manual: warning signs of cancer | https://www.merckmanuals.com/home/cancer/overview-of-cancer/warning-signs-of-cancer
+
+@item 1a5 | Your heart, now and at 50
+@todo explain (5): the youth risk factors that affect cardiovascular health in adulthood.
+Cardiovascular means heart and blood vessels. Heart disease mostly shows up in adults, but the habits and conditions behind it can start in your teens.
+|You can work on|A practitioner helps you watch|You can't change|
+|Smoking, vaping and other tobacco|High blood pressure|Family history|
+|Too little movement|High cholesterol|Getting older|
+|Short sleep|High blood sugar (diabetes)||
+|Few fruits, vegetables and whole grains||
+The pamphlet's list also includes body weight. That's a private topic for you, your parent or guardian and your practitioner. It isn't something to measure, compare or work on for this badge.
+Family history isn't fate. It's a reason to ask, "What should we keep an eye on?" Not every family knows its history, and that's fine too. Just tell the practitioner so.
+@q Two relatives of yours had heart trouble young. You feel great. What's the smartest use of that information?
+@a Tell your practitioner, so they can check blood pressure and cholesterol at the right times. Then put your effort into the column you can work on. You can't change your genes, but you can change what they meet.
+@src American Heart Association: teen risk factors and adult heart health | https://www.heart.org/en/news/2025/03/26/addressing-risk-factors-during-teen-years-can-prevent-heart-related-issues-in-adulthood
+
+@item 1b | Your teeth
+@todo have a dental exam. Get a statement that your teeth have been checked and cared for. Tell how to care for your teeth.
+Ask for the statement at the front desk before you leave. A short signed note with the date is enough. If the dentist finds something that needs work, the care counts too, so book it.
+## How to care for your teeth
+- Brush twice a day for **two minutes** with fluoride toothpaste, using a soft brush.
+- Clean between your teeth once a day, with floss or another tool that suits your hands.
+- Get a new brush when the bristles splay.
+- Keep sweet and sour drinks to mealtimes, and finish with water. Teeth need breaks between sips.
+- Wear a mouthguard for contact sports, and for skating or biking stunts.
+- Stay away from all tobacco, including chew and pouches.
+- See a dentist on the schedule they give you.
+Braces? You need extra time and a small brush that fits around the wires. If gripping a brush is hard, a thicker handle or an electric brush can help.
+@q Two friends each drink one bottle of sweet tea. One has it with lunch. The other sips it from breakfast to dinner. Whose teeth have the harder day, and why?
+@a The sipper's. Mouth germs turn sugar into acid, and each sip starts that again. The same drink with a meal gives the teeth hours to recover.
+@src American Dental Association: home oral care | https://www.ada.org/resources/ada-library/oral-health-topics/home-oral-care
+@src American Dental Association, MouthHealthy: dental concerns for teens | https://www.mouthhealthy.org/life-stages/teens/dental-concerns-for-teens
+
+@section 2 | What fitness means to you | Four sides of one person.
+
+@item 2a | Fit in all four areas (2a and 2b)
+@todo explain to your counselor, out loud or in writing, what personal fitness means to you. Include (a) the reasons for being mentally, physically, socially and spiritually fit, which are the components of personal fitness, and (b) the reasons for being fit in all of them, not just one.
+!html <figure class="fig"><img src="assets/fig/pf-four.svg" alt="Four panels. Physical: move, sleep, eat regular and varied meals, check-ups, with the words physically strong. Mental: learn, solve problems, cope with stress, ask for help, with the words mentally awake. Social: make friends, listen, do your part, with the words help other people at all times. Spiritual: know what you believe and value, make quiet time, live by it, with the words duty to God and morally straight." loading="lazy"><figcaption>Each one has a line in the Scout Oath.</figcaption></figure>
+The four areas pull on each other. Lose sleep, and you snap at friends. Fall out with a friend, and it's hard to focus. A long walk clears your head. That's why one strong area can't carry the rest.
+**Spiritual** fitness is about what gives your life meaning: faith, values, gratitude, time in nature, service, quiet. It looks different in every family, and your counselor will want to hear yours, not the "right" one.
+## Finding your own words
+"It's good for you" won't get you far in this talk. Try this for each area: *When this area is going well, I can ... When it isn't, I notice ...* For example, someone writing about music, not fitness, might say, "When I practice daily, I can play with others. When I skip, I hide at the back."
+@q Think of the last really bad day you had. Which of the four areas started it, and which one did it spread to?
+@a There's no key for this one, but most bad days spread. Finding where yours started is the skill. It also shows you which area to look after first next time.
+@src CDC: health effects of social isolation and loneliness | https://www.cdc.gov/social-connectedness/risk-factors/index.html
+
+@item 2c | Physically healthy
+@todo explain (c): what it means to be physically healthy.
+Being physically healthy is about what your body lets you do, not how it looks. Signs worth naming: energy that lasts the day, getting over a cold, sleeping well, doing the activities you love, healing after a scrape, and knowing when something is off.
+People with asthma, diabetes, a chronic illness or a disability can be physically healthy too. It means the condition is looked after and they're as active as they're able to be.
+@q Two Scouts finish the same hike. One uses an inhaler before the climb, as their doctor planned. Is that Scout less physically healthy?
+@a No. Knowing your body, having a plan and using it is part of being healthy. The Scout who ignores a warning sign is taking the bigger risk.
+
+@item 2d | Socially healthy
+@todo explain (d): what it means to be socially healthy.
+Social health isn't about being popular or loud. It's having a few people you trust, being someone they can trust, and handling the bumps.
+- You can join a group, and you can also say no to it.
+- You listen, disagree without cruelty, and say sorry.
+- You notice who's left out.
+- You have at least one adult you could call on a bad day.
+- Online friends count, and so does time with people in the same room.
+This is a health topic, not only good manners. The CDC links long-lasting loneliness to a higher risk of heart disease, stroke, depression and anxiety. Quiet people can be very healthy socially. One or two close friends may be exactly right.
+@q Someone has 900 followers and nobody to sit with. Someone else has two friends and talks to both every day. Who's in better social health?
+@a Probably the second. What protects people is connection they can lean on. A big number isn't the same as someone who'd notice you're missing.
+@src CDC: health effects of social isolation and loneliness | https://www.cdc.gov/social-connectedness/risk-factors/index.html
+
+@section 3 | The honest interview | Nine questions about how you really live.
+
+@item 3a | Lowering your risk
+@todo answer and discuss with your counselor: are you living in a way that lowers your risk of preventable diseases?
+Section 3 is a talk, not an exam. "Not yet, but I'm working on it" is a fine answer to any of these nine questions. If one is private, tell your counselor so. Youth protection rules apply here as everywhere: bring a buddy or a parent, or meet where others can see you.
+For this one, go back to the table in 1a3 and pick **two things you already do** and **one you could add this month**. Specific beats grand: "I refill my bottle at lunch" says more than "I'll be healthier."
+
+@item 3b | Vaccines
+@todo answer and discuss: are you immunized and vaccinated according to the advice of your health-care provider and the direction of your parent or guardian?
+Bring a copy of your record, or ask your parent or guardian to look at it with you. The American Academy of Pediatrics lists these for ages 11 and up: a Tdap booster (tetanus, diphtheria, whooping cough), the meningococcal vaccines, HPV if it isn't finished, and flu every year. Schedules change and health conditions matter, so your own provider's advice comes first.
+@discuss any question your family has for the provider. Writing it down before the visit helps.
+@src American Academy of Pediatrics: vaccines for teens | https://healthychildren.org/English/safety-prevention/immunizations/Pages/Immunizations-for-Teenagers-and-Young-Adults.aspx
+
+@item 3c | Harmful practices
+@todo answer and discuss: are you free from poor nutrition habits, and from alcohol, tobacco, drugs and other harmful practices?
+Nutrition first: a "poor habit" here means something like skipping meals or hardly ever drinking water. It doesn't mean a food you like. No single food is the problem.
+Now the rest. If the honest answer is "no," or "someone at home isn't," you aren't in trouble for saying it. Tell an adult you trust. Quitting is easier with help, and nicotine is hard for anyone to quit alone. In the United States, smokefree.gov lists free quit lines and text programs for teens, and you can **call or text 988** at any hour if things feel too heavy.
+@q Your older cousin, whom you admire, vapes and wants to stop. What helps more: telling them the facts, or something else?
+@a They've heard the facts. Try, "Do you want help with it?" Then do something with them at the hour they usually vape, and help them find a quit line. Support works better than a lecture.
+@src CDC: e-cigarette use among youth | https://www.cdc.gov/tobacco/e-cigarettes/youth.html
+
+@item 3d | A full night's sleep
+@todo discuss the advantages of getting a full night's sleep.
+Teens 13 to 18 need **8 to 10 hours**. Ages 6 to 12 need 9 to 12. In 2025 only about 1 in 4 high school students got at least 8 hours on a school night, so if you're tired, you've got company.
+Full nights help you **focus, remember, handle feelings, react quickly and recover from training**. Short nights go with trouble concentrating, low mood, injuries, and dangerous mistakes such as drowsy driving.
+It isn't all your fault. In the teen years, the body clock shifts later, so your brain may not feel sleepy until late in the evening. Then these push it later still:
+- **Caffeine.** Half of it can still be in your body five or six hours after you drink it. Doctors suggest none after early afternoon.
+- **Screens in bed.** Bright light tells the brain it's daytime, and the next video tells you it's not bedtime. Charge the phone outside your room.
+- **Long weekend sleep-ins.** They feel great, and then Sunday night won't come.
+Some homes are loud, crowded or change from week to week. Earplugs, a sleep mask, or the same three steps before bed wherever you are can still help.
+!play pf-sleep
+@discuss which one change would give you the most sleep, and what you'd miss.
+@q Your test is tomorrow. You can study from 11 to 1, or sleep. What do you weigh?
+@a Those two hours come out of the sleep that helps you remember and think. If you truly know nothing, a short review helps. Usually, stop by bedtime, and get up a little early if you must.
+@src CDC researchers: short sleep in middle and high school students | https://pmc.ncbi.nlm.nih.gov/articles/PMC5812312
+@src CDC: sleep and high school students, 2025 | https://www.cdc.gov/yrbs/youth-health-in-focus/sleep.html
+@src American Academy of Pediatrics: teens who have trouble falling asleep | https://healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/My-teen-is-having-more-trouble-falling-asleep.aspx
+@src Yale Medicine: how caffeine is reshaping teen sleep | https://www.yalemedicine.org/news/wired-and-tired-how-caffeine-is-reshaping-teen-sleep
+
+@item 3e | A nutritious, balanced diet
+@todo define a nutritious, balanced diet, and discuss why it's important.
+**Nutritious** means the food gives your body things it needs. **Balanced** means that over a day or a week you get them all, from a variety of foods, in enough amount. "Diet" here simply means what you usually eat.
+|Your body needs|To do this|From foods like|
+|Carbohydrates|Fuel your brain and muscles|Rice, bread, tortillas, oats, fruit, beans|
+|Protein|Build and repair|Beans, eggs, fish, meat, tofu, yogurt, nuts|
+|Fats|Store energy, protect cells, carry vitamins|Olive oil, avocado, nuts, seeds, fish|
+|Vitamins and minerals|Run nearly everything, such as iron for blood and calcium for bones|Vegetables, fruit, dairy or fortified soy milk, whole grains|
+|Fiber|Keep digestion moving|Beans, vegetables, fruit, whole grains|
+|Water|Cool you and carry everything|Water, milk, soup, juicy fruit|
+Every culture has balanced meals: dal, rice and greens; tacos with beans and salsa; noodles with vegetables and egg. Vegetarian, halal, kosher and allergy-safe ways of eating can all be balanced.
+@q Your friend says, "I eat only chicken and rice. It's clean, so it's balanced." What's missing from that thinking?
+@a Variety. Chicken and rice are fine foods, but with nothing else they leave gaps in fiber, calcium and many vitamins. Balance is about the whole week, not about any one food being "clean."
+@src HHS and USDA: current Dietary Guidelines | https://odphp.health.gov/our-work/food-nutrition/current-dietary-guidelines
+
+@item 3f | Moving regularly
+@todo answer and discuss: do you take part in a regular exercise program or recreational activities?
+The federal guideline for ages 6 to 17 is **60 minutes or more a day** of moderate to vigorous activity. Inside that hour, on at least 3 days a week each:
+- **vigorous** activity, the kind where you can only say a few words
+- **muscle-strengthening**, like climbing, push-ups or carrying a pack
+- **bone-strengthening**, like jumping, running or other landing sports
+Short bouts add up. Walking or rolling to school, dancing in the kitchen, stacking firewood and playing tag all count. For Scouts with a disability or a chronic condition, the goal is to be as active as you're able, in ways you agree on with your practitioner. No gym, no gear and no team is needed.
+@src CDC: activity guidelines for ages 6 to 17 | https://www.cdc.gov/physical-activity-education/guidelines/
+@src HHS: Physical Activity Guidelines, executive summary | https://odphp.health.gov/sites/default/files/2019-10/PAG_ExecutiveSummary.pdf
+
+@item 3g | Duty to God
+@todo discuss what you are doing to demonstrate your duty to God.
+Your family and your religious leaders, if you have them, define this, not your counselor and not this page. Talk about what you do: worship, prayer, study, service, caring for nature, gratitude, keeping a promise when nobody's watching. Share as much as you want to. Many faiths also have their own religious emblem programs for Scouts.
+@discuss one thing you did this month that came from what you believe.
+
+@item 3h | Time with family and friends
+@todo answer and discuss: do you spend quality time with your family and friends in social and recreational activities?
+"Quality" means you're paying attention to each other. It can be ten minutes. Cooking, a card game, walking the dog, fixing a bike or a video call with someone far away all count. "Family" means the people who look after you and whom you look after, however that's set up.
+@discuss which activity you'd miss most if it stopped, and when you did it last.
+
+@item 3i | A good home life
+@todo answer and discuss: do you support family activities and the effort to keep a good home life?
+Bring one real example: a chore you do without being asked, a sibling you help, a meal you cook, a quarrel you cooled down. If home is hard right now, that's not yours to fix alone. Tell your counselor, a school counselor or another safe adult. The Family Life merit badge goes deeper into all of this.
+Now try a week that asks for all four sides at once. There isn't one right path.
+!play pf-week
+@q In the game, you can't do everything. In your own last week, which side went hungry?
+@a Look at your calendar, not your intentions. The side with no entry at all is the one to feed first this week.
+
+@section 4 | The parts of physical fitness | What there is to train, and why balance beats a single strong point.
+
+@item 4a | The areas of physical fitness
+@todo explain the areas of physical fitness.
+The pamphlet names four. Three of them have a test in requirement 6.
+|Area|What it means|How you'd notice it in camp|
+|Aerobic (heart and lungs)|Keeping up steady effort for a long time|Talking while you hike uphill|
+|Muscular strength and endurance|How much force you can make, and how many times|Lifting a pack, then paddling all afternoon|
+|Flexibility|How far your joints move with ease|Getting out of a small tent without groaning|
+|Body composition|What a body is made of: muscle, bone, fat, water|You wouldn't. It differs for everyone and changes as you grow|
+The last one has no test in the requirements. Leave it to your practitioner. For this badge, know that the term exists and put your effort into the other three.
+!play pf-talk
+@q A Scout can do many push-ups but has to stop on every hill. Which area is strong, which needs work, and what would you try?
+@a Strength is good. The aerobic area needs work. Three or four easy sessions a week at a pace where they can talk would help the hills more than extra push-ups.
+@src CDC: how to measure activity intensity | https://www.cdc.gov/physical-activity-basics/measuring/
+
+@item 4b | Your strongest and weakest areas
+@todo explain which area of physical fitness is your weakest and which is your strongest.
+Use evidence, not feelings. Your results from requirement 6 are the best evidence, so many Scouts finish this one after testing. Everyday clues help, too: what makes you stop first on a hike? What do you avoid in PE?
+"Weakest" isn't an insult. It's the area where the next twelve weeks will show the most change. Compare your areas with each other and with your own past, never with a friend's.
+
+@item 4c | Balance in all four areas
+@todo explain the need for a balance in the four areas of personal fitness.
+Physical, mental, social and spiritual again. Think of four tires on a car or wheels on a cart. One flat, and the other three can't save the ride. Balance doesn't mean equal hours. It means none of them stays empty for long.
+@q An athlete trains four hours a day, has stopped seeing friends and is failing math. Coaches love the results. What would you say?
+@a The physical side is being paid for by the others, and that bill comes due as burnout or injury. Doctors list feeling drained and being afraid to slow down as signs of burnout. Cutting back a little could save both the season and the friendships.
+@src American Academy of Pediatrics: preventing overuse injuries | https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx
+
+@item 4d | Programs that build habits
+@todo explain how a program like the President's Council on Sports, Fitness & Nutrition can lead to lifelong healthful habits.
+The **President's Council on Sports, Fitness & Nutrition** is a federal advisory committee. It promotes physical activity and healthy eating for people of every background and ability. An executive order on July 31, 2025 renewed it and called for bringing back the Presidential Fitness Test in schools. How that rolls out depends on states and schools, and it's still changing, so look at the Council's page when you do this requirement.
+How can a program turn into a habit?
+- It gives a **clear goal** and a way to see progress.
+- It gives **company**, such as a class, a team or a troop.
+- It keeps you going long enough for the activity to become **normal**.
+- It lets you **choose** something you enjoy, which is why people still do it at 60.
+Programs have limits, too. People disagree about fitness tests in schools. Some say a shared standard motivates students. Others say public testing puts off the very people it wants to help. What do you think makes the difference?
+@q You earn a badge for 60 active days, and then you stop. Did the program work?
+@a Partly. It got you moving, but the habit was tied to the reward. A stronger setup links the activity to a time, a place and a person: "Tuesdays, the park, with Nico."
+@src President's Council on Sports, Fitness & Nutrition | https://odphp.health.gov/PCSFN
+@src CDC, Preventing Chronic Disease: states and the Presidential Fitness Test, 2026 | https://www.cdc.gov/pcd/issues/2026/25_0456.htm
+
+@item 4e | The Scout Oath and Law
+@todo explain how the areas of personal fitness relate to the Scout Law and Scout Oath.
+The Oath names them almost in order: "duty to God," "help other people at all times," "physically strong, mentally awake, and morally straight." For the Law, choose three points and give a true example for each. A few that lead somewhere interesting:
+- **Trustworthy:** you write down the slow mile, too.
+- **Friendly and kind:** you train at the pace of the person beside you.
+- **Brave:** you tell someone you're hurt, or not coping.
+- **Clean:** what you put into your body and your mind.
+- **Cheerful:** the wet Thursday run in week 9.
+@discuss which point of the Law is hardest to keep when you're tired.
+
+@section 5 | Good nutrition | Fuel for all four sides, without rules or fear.
+
+@item 5a | Why good nutrition matters
+@todo explain the importance of good nutrition.
+Food is what your body builds with. During your teens you're growing bone, muscle, blood and brain at the same time, and you're moving and thinking on top of that. Good nutrition means **enough** food, **often enough**, with **variety**.
+- **Enough:** too little fuel leaves you tired and cranky, and makes it harder to focus, get stronger and heal.
+- **Often enough:** regular meals and snacks keep your energy steady. Children's doctors say that skipping meals makes it harder to concentrate, remember and solve problems.
+- **Variety:** different foods bring different things, so mix colors and kinds.
+@q You have practice at 4 pm. Lunch was at 11:15. What would you bring, and why?
+@a Something small with carbohydrates and a bit of protein, an hour or so before: a banana and peanut butter, a tortilla with beans, yogurt and cereal. Nearly five hours is a long gap before hard effort.
+@src American Academy of Pediatrics: teens and skipped meals | https://www.healthychildren.org/English/ages-stages/teen/nutrition/Pages/Food-Faux-Pas-of-Adolescence.aspx
+@src HHS and USDA: current Dietary Guidelines | https://odphp.health.gov/our-work/food-nutrition/current-dietary-guidelines
+
+@item 5b | What it means to you
+@todo explain what good nutrition means to you.
+This is personal, so start from your own life. What do you eat before something important? Which family dish makes a day better? What's hard to get where you live? Food is culture, comfort and company as well as fuel, and all of that belongs in your answer.
+If money is tight or the kitchen is shared, that belongs too. Beans, eggs, frozen vegetables, oats and canned fish are good food at low cost, and free school meals and food pantries are there to be used.
+
+@item 5c | Nutrition and the other areas
+@todo explain how good nutrition is related to the other components of personal fitness.
+|Area|One link you could explain|
+|Physical|Muscles rebuild after training from the food you eat|
+|Mental|A brain without fuel struggles to focus, so a skipped breakfast can show up in third period|
+|Social|Eating together is how most families, teams and patrols talk|
+|Spiritual|Many traditions have foods, fasts, feasts and words of thanks|
+Some faiths fast for part of the year. If yours does, plan training around it with your family and practitioner, and tell your counselor so the log makes sense.
+@q How could a patrol cook help all four areas with one supper?
+@a A filling meal feeds the physical side, a new recipe the mental, sitting down together the social, and a grace, a moment of silence or a thank-you to the cooks the spiritual.
+
+@item 5d | A healthy weight
+@todo explain how to maintain a healthy weight.
+Here's the honest answer: **there is no one number, and you can't see health by looking at someone.** Bodies come in many shapes. In your teens your weight is meant to go up, because you're growing, and growth comes at different ages and speeds.
+What helps your body find the place that's right for it:
+- Eat regular meals with variety, and enough of them. Notice when you're hungry and when you're full.
+- Move in ways you like, on most days.
+- Sleep 8 to 10 hours.
+- Drink water through the day.
+- Find ways other than food or exercise to handle stress, like talking, music or getting outside.
+The American Academy of Pediatrics advises **against** dieting for teens, and against teasing or commenting on anyone's weight, your own included. Eating together and being active for fun and fitness help far more. Leave out anything that promises fast change: skipping meals, cutting out whole food groups on your own, "cleanses," pills and powders. They can hurt a growing body.
+**Any worry about your weight or how you eat belongs with a parent or guardian and your health-care practitioner,** not an app or a friend. If food or exercise is taking up a lot of your thoughts, or a friend's, tell an adult soon. It's common, it isn't anyone's fault, and it gets better with help.
+@q A teammate says, "I'm skipping lunch until the meet." What could you do?
+@a Be a friend, not a judge. "I'm worried about you. Come and sit with me?" is a good start. Then tell a coach, parent or counselor, even if you were asked not to. A person who isn't eating enough needs an adult's help, and you'd want someone to do the same for you.
+@src Stanford Medicine: children's doctors advise against dieting and weight talk | https://med.stanford.edu/news/all-news/2016/08/new-guidelines-offer-one-approach-to-prevent-teen-obesity-eating-disorders.html
+
+@section 6 | Know your starting point | First tests and a three-day log, before requirements 7 and 8.
+
+@item 6a | The first tests
+@todo before requirements 7 and 8, complete the aerobic fitness, flexibility and muscular strength tests as described in the pamphlet. Record your results and identify the areas you need to improve.
+> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+!html <figure class="fig"><img src="assets/fig/pf-tests.svg" alt="Six panels. A Scout runs for the one-mile test. A Scout sits with straight legs and reaches along a box. A Scout does a curl-up with knees bent. A Scout does a push-up. A Scout does a pull-up. The last panel shows a Scout in a wheelchair with the words another way to test, agreed with doctor and counselor." loading="lazy"><figcaption>One aerobic test, one flexibility test and at least two strength tests.</figcaption></figure>
+|Test|What the 2026 pamphlet asks|What counts|
+|Aerobic|Run or walk one mile as fast as you can|Your time. Walking is allowed|
+|Flexibility|Sit-and-reach box. Shoes off, knees flat, reach four times|The fourth reach, held for one second|
+|Strength 1|Curl-ups for 60 seconds, a partner holding your feet, knees bent, arms crossed|Each clean one. No bouncing|
+|Strength 2|Push-ups or pull-ups for 60 seconds. You may do both|Push-ups to a 90-degree elbow with a straight body, or a pull-up from a full hang until the chin clears the bar|
+Your counselor has the official list, so check it together, as pamphlets change. Have someone show you good form before you're counted.
+## Make it a fair test
+Do it the same way each time: same course, same time of day, same warm-up, a normal night's sleep, and food a few hours earlier. Write those things beside the result.
+**Stop if you feel chest pain or tightness, dizziness, trouble breathing, or sharp pain. Slow to a walk or roll, sit down, and tell an adult.** If chest pain, fainting or trouble breathing doesn't pass quickly, call 911.
+## If a test doesn't fit your body
+Talk with your practitioner and your counselor **before** test day. Together you might choose a timed push on a flat path in a wheelchair, a swim, an arm-cycle test, wall push-ups, or a seated reach. If you have asthma, bring your inhaler and your action plan. Ask your counselor to check how Scouting America wants any change recorded, and use the same version every time.
+The pamphlet also has tables that compare you with other people your age. You don't need them. The requirement asks you to improve on **your own** first result.
+!play r-minute
+@q You run the first mile on a cool morning and the week 4 mile on a hot afternoon. It's slower. Did you lose fitness?
+@a You can't tell. Two things changed. Write down the heat, keep training, and set the next test up like the first one.
+@src Scouting America: Personal Fitness merit badge pamphlet, 2026 | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Fitness.pdf
+@src Nemours KidsHealth: exercise and asthma | https://www.nemours.org/kidshealth/parents/articles/exercise-asthma.html
+@src CDC: physical activity for people with disability | https://www.cdc.gov/disability-and-health/articles-documents/physical-activity-for-people-with-disability.html
+
+@item 6b | Three days of food and drink
+@todo keep track of what you eat and drink for three days, then identify three healthy eating goals to work on.
+> **Sheet to print or fill in:** [Three-day food and drink notes](sheets/eating-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+You're a detective looking for **patterns**, not a judge handing out marks. Write what and roughly when. No weighing, no counting. Choose two school days and one weekend day if you can, and don't change anything while you're watching.
+!html <figure class="fig"><img src="assets/fig/pf-log.svg" alt="A made-up log of three days. The mornings on Thursday and Friday say nothing, late for bus. Drinks on Thursday and Friday show only one water. Three goals follow: pack something the night before on 4 school days, fill a bottle at home and at lunch, and add a vegetable you like to dinner 5 nights a week." loading="lazy"><figcaption>A made-up Scout's log. Each goal adds something, and you can tell whether it happened.</figcaption></figure>
+## Turning a pattern into a goal
+Pick goals that **add**: more water, breakfast on school days, a fruit you like at lunch, a snack before practice, dinner with the family twice a week. A good goal says **what, when and how often**.
+|Too fuzzy|Better|
+|"Drink more"|"Fill my bottle before school and again at lunch, Monday to Friday"|
+|"Eat better breakfasts"|"Make overnight oats on Sunday and Wednesday nights"|
+Don't choose a goal that takes away whole foods or meals. If keeping a food log would be stressful for you, now or because of something in the past, **tell your parent or guardian and your counselor before you start**. Ask your practitioner how to handle this requirement safely.
+@q Why should you keep eating normally during the three days?
+@a Because you're trying to see your real patterns. A log of three perfect days would give you goals for somebody else's life.
+
+@section 7 | Write the plan | Twelve weeks that fit your results and your real life.
+
+@item 7 | Your 12-week program
+@todo use your results from requirement 6 to outline a comprehensive 12-week physical fitness program. Build in the endurance, intensity and warm-up guidelines from the pamphlet. Before you start, have the program approved by your counselor and your parents or guardian.
+> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+"Comprehensive" means all three areas: aerobic, strength and flexibility. Put in more for your weakest one.
+|Part|A sensible starting range|Where it comes from|
+|How often|3 to 5 aerobic days a week, strength on 3 days, at least one full rest day|Pamphlet; children's doctors|
+|How hard (intensity)|About 5 to 8 on a 0 to 10 scale. Mostly "can talk," with short parts at "a few words"|Pamphlet and CDC|
+|How long (endurance)|15 minutes at first is fine. Build toward 30 or more|Pamphlet|
+|Strength|2 or 3 sets with 1 to 2 minutes between. Start each set at a third to a half of your test number|Pamphlet; children's doctors|
+|Warm-up|5 to 10 minutes of easy movement, every time|Pamphlet and Mayo Clinic|
+|Cool-down|Slow movement, then stretches held 20 to 30 seconds, no bouncing|Pamphlet|
+The sources don't agree on everything. One part of the pamphlet suggests strength work 3 days a week and another part says 4 to 6. Children's doctors say 2 or 3 sessions a week is right for weight training, with a day off between sessions for the same muscles. Start at the low end and ask your counselor.
+!html <figure class="fig"><img src="assets/fig/pf-session.svg" alt="A graph of effort during one training day. It climbs slowly through a 5 to 10 minute warm-up, stays at moderate with one short push in the main part, and comes down slowly through a cool-down that ends with stretching." loading="lazy"><figcaption>Up slowly, steady in the middle, down slowly.</figcaption></figure>
+## How hard is hard enough?
+!html <figure class="fig"><img src="assets/fig/pf-zones.svg" alt="Four effort levels. Easy, 0 to 4 out of 10: you can sing. Moderate, 5 to 6: you can talk but not sing. Vigorous, 7 to 8: only a few words. All out, 9 to 10: no words at all, not needed on training days. Count your pulse for 15 seconds and multiply by 4." loading="lazy"><figcaption>The talk test works anywhere, with no gear.</figcaption></figure>
+The pamphlet gives an exercise heart rate of about **125 to 170 beats a minute**. Count about five minutes in: two fingers on the wrist below the thumb, 15 seconds, times four. Some conditions and medicines change heart rate, so if your practitioner gives you a different range or says to use the talk test, do that.
+## Growing the plan
+Training works because you do a bit more than you're used to, then rest while your body rebuilds.
+!html <figure class="fig"><img src="assets/fig/pf-build.svg" alt="Three small graphs of fitness over time. Too little: the line wobbles and stays flat. About right: small dips after training and bigger climbs after rest, so the line rises. Too much, too soon: dips with no recovery, then a long flat line below the start." loading="lazy"><figcaption>Rest is part of the training, not a break from it.</figcaption></figure>
+Children's doctors suggest adding no more than **10 to 20 percent a week**. If you did 60 minutes in total this week, that's 6 to 12 more minutes next week. Change one thing at a time: a day, a few minutes or the effort.
+Now coach someone else before you coach yourself. Try rushing it once, just to see.
+!play pf-coach
+## No gym? No problem
+!play pf-circuit
+@discuss what will most likely go wrong with your plan, and what you'll do on that day.
+@q Your plan says six hard days a week, because you want to improve fast. What will your counselor probably ask?
+@a "When do you rest?" Muscles, bones and tendons get stronger between sessions. Expect to trade two or three of those days for easy ones or days off, and you'll likely improve faster.
+@src Scouting America: Personal Fitness merit badge pamphlet, 2026 | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Fitness.pdf
+@src CDC: how to measure activity intensity | https://www.cdc.gov/physical-activity-basics/measuring/
+@src American Academy of Pediatrics: preventing overuse injuries | https://www.healthychildren.org/English/health-issues/injuries-emergencies/sports-injuries/Pages/Preventing-Overuse-Injuries.aspx
+@src American Academy of Pediatrics: strength training | https://www.healthychildren.org/english/healthy-living/sports/pages/strength-training.aspx
+@src Mayo Clinic: strength training for kids | https://www.mayoclinic.org/healthy-lifestyle/tween-and-teen-health/in-depth/art-20047758
+@src Mayo Clinic: weight training technique | https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/art-20045842
+
+@section 8 | Live it | Twelve weeks, a log, and tests along the way.
+
+@item 8 | Do the program and keep the log
+@todo complete the program from requirement 7. Keep a log of your activity (how long, how far, how many repetitions, your exercise heart rate and so on) and of your weekly healthy eating goals. Repeat the aerobic, muscular strength and flexibility tests every four weeks and record the results. After the 12th week, repeat all the tests, record them, and show improvement in each area. Then discuss with your counselor how well you met your eating goals, what the experience meant to you and how it helped, and your long-term plans for your fitness.
+> **Sheet to print or fill in:** [12-week fitness log](sheets/fitness-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+## A log that takes one minute
+Do it before you take your shoes off. Paper, a notes app or a voice memo all work. One line is enough:
+|Date|What|How long or far|Reps|Pulse|How it felt|Eating goals|
+|Tue|Jog and walk, park loop|22 min, 1.5 miles||36 x 4 = 144|Easy till the hill|Water yes, breakfast yes|
+|Wed|Push-ups, curl-ups, stretches|15 min|3 x 8, 3 x 12||Arms shaky|Water yes, breakfast no|
+|Thu|Rest||||Legs a bit sore|Water yes, breakfast yes|
+Log the rest days and the bad days, too. The log is about whether you did what you planned, not about how you look.
+## When life happens
+- **A missed day:** go on with the next one. Don't double up.
+- **Sick:** with a fever, chest cough, upset stomach or aches all over, rest. A few days off won't undo your fitness. With only a runny nose, a gentle walk may be fine. Come back easier than you left.
+- **Soreness** is spread through the muscle and fades in a few days. **Pain in one spot** that comes back or gets worse is different. Stop, tell a parent or guardian, and get it checked.
+- **Bad air, heat or lightning:** move indoors, go early, or rest. Drink water before you're thirsty.
+- **Lost a week or two?** Talk with your counselor about how to restart the clock fairly. Don't fill in the gap from memory.
+Here are four logs from made-up Scouts. What would you tell each of them?
+!play pf-log
+## Claims you'll hear along the way
+!play pf-myth
+## If a number doesn't improve
+Look at the log before you look at yourself. Was the test fair? Was that area in the plan? Did the plan grow? Talk with your counselor. The requirement asks for improvement in each area, even a small one, and there may be time for a few more weeks and another test.
+@discuss what you'll still be doing six months from now. Name the day, the place and the person.
+@q At week 8 your mile is better, your push-ups are better and your sit-and-reach hasn't moved. What do you change for the last four weeks?
+@a Keep what works, and add stretching while you're warm, on most training days. Hamstrings and lower back matter most for that test. Four weeks is enough to see a change if you're steady.
+@src American Heart Association: warm up, cool down | https://www.heart.org/healthy-living/fitness/fitness-basics/warm-up-cool-down
+@src Mayo Clinic: stretching | https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931
+@src Mayo Clinic: working out with a cold | https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/exercise/faq-20058494
+@src FDA: questions and answers on dietary supplements | https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements
+@src HHS: what changed in the Physical Activity Guidelines | https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know
+
+@section 9 | Careers | People who help other people move.
+
+@item 9 | Three careers, one close look
+@todo find three career opportunities in personal fitness. Pick one and find out the education, training and experience it takes. Discuss with your counselor what you learned and why this work might interest you.
+|Career|What they do|Typical way in|
+|Fitness trainer or instructor|Lead classes, coach people one to one|High school diploma, a certification, and CPR and first aid training|
+|Athletic trainer|Prevent, diagnose and treat injuries, often for teams|Master's degree and, in nearly every state, a license|
+|Exercise physiologist|Plan exercise for people with heart, lung and other conditions|At least a bachelor's degree|
+|Physical therapist|Help people move again after injury or illness|Doctor of Physical Therapy degree and a license|
+|Recreational therapist|Use games, arts and sport to help people with illness or disability|Usually a bachelor's degree|
+Also look at PE or adapted PE teacher, registered dietitian, sports coach, park and recreation planner, dance teacher or sports psychologist.
+## Make it real
+Ask one person who does the job three questions. What did you do yesterday? What did your training leave out? What would you tell someone who's 14? A school coach, a clinic or a recreation center is a good place to start, and a parent or guardian should know about the call or visit.
+@q An athletic trainer and a personal trainer sound the same. Why does the difference matter if you've just hurt your ankle?
+@a An athletic trainer is a health-care worker with a degree and usually a license, taught to judge and treat injuries. A personal trainer helps healthy people exercise. For a hurt ankle, you want the first one, or a doctor.
+@src Bureau of Labor Statistics: fitness trainers and instructors | https://www.bls.gov/ooh/personal-care-and-service/fitness-trainers-and-instructors.htm
+@src Bureau of Labor Statistics: athletic trainers | https://www.bls.gov/ooh/healthcare/athletic-trainers.htm
+@src Bureau of Labor Statistics: exercise physiologists | https://www.bls.gov/ooh/healthcare/exercise-physiologists.htm
+@src Bureau of Labor Statistics: physical therapists | https://www.bls.gov/ooh/healthcare/physical-therapists.htm
+@src Bureau of Labor Statistics: recreational therapists | https://www.bls.gov/ooh/healthcare/recreational-therapists.htm
+
+@after
+## A plan for finishing
+|When|What to do|
+|This week|Book the physical and dental exams. Print the medical form. Meet your counselor|
+|After the physical|First tests (6a) and the three-day log (6b). Read sections 2 to 5 as you go|
+|The next meeting|Bring your written program. Get both approvals before day 1|
+|Weeks 1 to 4|Start easier than you think you need to. Test at the end of week 4|
+|Weeks 5 to 8|Grow the plan a little. Test at the end of week 8|
+|Weeks 9 to 12|Hold on to your rest days. Last tests at the end|
+|After week 12|Bring the log and talk it all through with your counselor|
+## Good things to know
+- The Tenderfoot, Second Class and First Class ranks have fitness requirements of their own. The tests are close cousins of these. Ask your Scoutmaster and counselor what can count for both.
+- Buddies help. Train with a friend, but keep separate logs and separate goals.
+- Your log and medical form are private. Show your counselor what the requirement needs, and keep the rest.
+## If you need to talk
+- Call or text **988** for any kind of emotional crisis, day or night, in the United States.
+- A parent or guardian, school nurse, school counselor, doctor or Scoutmaster can help you find the next step for worries about food, weight, mood or substances.
+## Related guides
+- [Tenderfoot](rank-tenderfoot.html): the 30-day fitness challenge
+- [Cooking](cooking.html): food groups and planning meals
+- [First Aid](first-aid.html): sprains, heat illness and chest pain
+- [Swimming](swimming.html): a great way to train that's easy on joints

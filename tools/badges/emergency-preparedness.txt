@@ -1,0 +1,542 @@
+@badge emergency-preparedness | Emergency Preparedness | Plan for the bad day before it comes: fires, floods, storms, rescues, signals, and how a troop helps its town.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group life outdoors citizenship
+@card Beat the smoke in a two-story house, pick the road out before the river rises, and build a signal a pilot can read.
+@official https://www.scouting.org/merit-badges/emergency-preparedness/
+@notice Checked December 24, 2026 against Scouting America's Emergency Preparedness page (2025 requirements, Scouting America Requirements 33216). For Eagle you need Emergency Preparedness **or** Lifesaving. You need one of the two, and the other can count as an elective.
+@notice This page is for learning and planning. Practice rescues, stretchers and signals with your counselor or another trained adult. In a real emergency, get to a safe place and call 911.
+@intro **Start with First Aid.** Requirement 1 is the First Aid merit badge, and this badge can't be finished until that one is.
+@intro **What takes the longest:** the family parts of requirement 3 need everyone at home at the same time, and requirement 9d needs a real or practice emergency service project. Ask your Scoutmaster and your county's emergency management office about upcoming drills in your first week. Some offices plan only one or two a year.
+@intro **Traps that catch Scouts:** the chart in 2b needs all five aspects for all 10 situations, which makes 50 boxes. In 3c the kit has to work both for staying home and for leaving. And in requirement 5, a rescue that puts you in danger is the wrong answer, even if it would have worked.
+
+@section 1 | First Aid | The badge you need first.
+
+@item 1 | Earn the First Aid merit badge
+@todo earn the First Aid merit badge.
+Emergencies come with injuries, and help may be slow. That's why this badge builds on First Aid. If you already have it, bring your blue card or advancement record to your first meeting. If you don't, you can work on both at once, but First Aid has to be signed first.
+Before you start here, make sure you can still do the parts you'll use most: stop bleeding, treat for shock, cool a burn, splint a leg, and give CPR.
+
+@section 2 | Emergency situations | Five ways to think about any disaster, then 21 disasters to try them on.
+
+@item 2a | The five aspects
+@todo discuss emergency preparedness with your counselor, including the questions to ask yourself about each of the five aspects: prevention, protection, mitigation, response and recovery.
+!html <figure class="fig"><img src="assets/fig/ep-five-words.svg" alt="A time line for a camp stove fire: prevention, protection and mitigation come before it happens, response while it happens, and recovery after" loading="lazy"><figcaption>Three of the five happen before anything goes wrong.</figcaption></figure>
+| Aspect | What it means | A question to ask yourself |
+| Prevention | Keep it from happening at all | What could start this, and how do I remove that? |
+| Protection | Keep people safe from it | If it's coming, how will we know, and where will we go? |
+| Mitigation | Make the harm smaller | We can't stop it, so what would make it less bad? |
+| Response | Act during and right after | Who does what in the first ten minutes? |
+| Recovery | Get back to normal | Who and what will need help next week, and next month? |
+Some disasters can't be prevented. Nobody stops an earthquake. For those, put your prevention energy into the damage you can prevent, such as a bookcase falling because it was never strapped to the wall. Sources use these words a little differently, and the same action can fit two boxes. What matters is that you can say why you put it there.
+!play ep-five
+@src FEMA: National Incident Management System, third edition | https://training.fema.gov/emiweb/is/is700b/handouts/national_incident_management%20system_third%20edition_october_2017.pdf
+@q Is a smoke alarm prevention or mitigation?
+@a It doesn't stop a fire from starting, so it isn't preventing the fire. It protects people by waking them up, and it can make the harm smaller. Protection or mitigation both work if you explain your thinking.
+
+@item 2b | Your chart, and one example
+@todo make a chart, spreadsheet or something else your counselor approves that shows how you understand all five aspects for **10** of the 21 listed situations, then discuss it with your counselor.
+> **Sheet to print or fill in:** [Ten emergencies chart](sheets/emergency-chart.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Set it up as a table: 10 rows for the situations, five columns for the aspects. Pick a mix. Choose the ones most likely where you live, at least one from camping, and one that scares you a little, since a plan helps with that.
+## One example, worked all the way through
+This one isn't on the official list, so you can see how it's done without using up one of yours. **The situation: a windstorm drops a big branch on a campsite.**
+| Aspect | A thin answer | A strong answer |
+| Prevention | Be careful | We look up before we pitch tents, and we don't camp under dead trees or hanging branches. |
+| Protection | Watch the weather | One Scout checks the forecast at 7 AM and 7 PM. At the first strong gusts, everyone moves to the vans. |
+| Mitigation | Have a first aid kit | Tents are spread out, so one branch can't hit three. The kit and a phone hang at the dining fly where all of us can find them. |
+| Response | Call 911 | Look up for more loose branches first. Count heads. One leader gives first aid, one calls 911 with our site number, and two Scouts wait at the road to guide the crew. |
+| Recovery | Clean up | We tell the ranger, call families before rumors reach them, fix or replace gear, and talk about it at the next meeting. |
+See the difference? A strong answer says **who, what, where or how many**. Your counselor should be able to follow it like directions.
+## About the starting points below
+The next five parts cover all 21 situations. Each gives you two of the five aspects to get you going. The questions are for the three that are left, and those are yours to answer.
+@q Your chart says "Response: stay calm" for all 10 rows. What's missing?
+@a What you'd actually do. Staying calm helps everywhere, so it tells your counselor nothing about a gas leak or a tsunami. Add the first two or three actions, in order.
+
+@item 2b1 | Situations 1 to 4: at home
+@todo know what to do about (1) a stovetop or oven fire, (2) a flammable liquid fire at home, (3) a gas leak in or near a home or with outdoor cooking, and (4) food poisoning, if you choose them for your chart.
+| Situation | Two to start with | You work out the rest |
+| 1. Stovetop or oven fire | **Response:** small pan fire: slide a lid over it, turn off the burner, leave the lid on until it's cool. Oven fire: turn it off and keep the door shut. If flames get out of the oven, get out and call 911. **Prevention:** stay in the kitchen when you fry, boil, grill or broil. | What belongs in a 3-foot zone around the stove? What will be different in your kitchen after this? |
+| 2. Flammable liquid fire | **Prevention:** keep gasoline in a proper container, outside the living space, far from water heaters and sparks. **Response:** leave, close the door behind you, and call 911 from outside. Gasoline floats, so water can spread the fire. | Where are the gas can and paint thinner right now? Who could get to them? |
+| 3. Gas leak | **Response:** if you smell rotten eggs, leave at once. Don't touch light switches or use a phone until you're well away. Then call 911 and the gas company. **Protection:** everyone at home knows that smell. | How do you check a camp stove hose? Who's allowed to say it's safe to go back? |
+| 4. Food poisoning | **Prevention:** wash hands, keep raw meat apart, cook to safe temperatures and chill food quickly. **Response:** sip fluids. See a doctor for bloody diarrhea, a fever over 102°F, vomiting that won't let you keep liquids down, diarrhea for more than 3 days, or signs of dehydration. | What would your patrol do if four people got sick on the same campout? |
+**Never put water on burning oil.** It splashes the fire outward. The Fire Administration says to slide the lid on first and then turn off the burner, and the Red Cross says burner first. If you can reach the knob safely, do both within a couple of seconds. If the fire is bigger than a small wastebasket, don't fight it. Get out.
+**About gas leaks:** some safety offices say to open doors and windows on your way out. Do that only if it doesn't slow you down. Getting out comes first.
+!play r-gas
+@src U.S. Fire Administration: cooking fire safety | https://www.usfa.fema.gov/gallery/pictographs/cooking.html
+@src American Red Cross: stay safe in the kitchen | https://www.redcross.org/local/washington/about-us/news-and-events/news/stay-safe-in-the-kitchen-this-holiday-season.html
+@src Texas Department of Insurance: gasoline safety | https://www.tdi.texas.gov/pubs/videoresource/t5gasolinesafety.pdf
+@src National Park Service: gas can safety | https://www.nps.gov/articles/fire-p52-gas-cans.htm
+@src U.S. Department of Transportation: pipeline leaks | https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do
+@src Pennsylvania Public Utility Commission: gas emergencies | https://www.puc.pa.gov/pipeline-safety/gas-emergencies/
+@src CDC: food poisoning symptoms | https://www.cdc.gov/food-safety/signs-symptoms/index.html
+@q Why call the gas company from down the street and not from your front door?
+@a Anything electric can make a tiny spark, and gas collects near the building. Distance keeps you out of a fire or explosion, and it lets you make the call without rushing.
+
+@item 2b5 | Situations 5 to 7: on the road
+@todo know what to do about (5) a car crash, (6) a vehicle stalled in the desert, and (7) a vehicle trapped in a blizzard, if you choose them for your chart.
+!html <figure class="fig"><img src="assets/fig/ep-stranded-car.svg" alt="Side by side advice for a car stuck in a blizzard and a car broken down in the desert: stay with the car, make it easy to see, and use it for warmth or shade" loading="lazy"><figcaption>The heat and the cold need different tricks. The first rule is the same.</figcaption></figure>
+| Situation | Two to start with | You work out the rest |
+| 5. Car crash | **Protection:** everybody buckled, every ride, back seat included. **Response:** hazard lights on, check for injuries, call 911 if anyone is hurt. Move the car out of traffic only if it's safe and nobody is trapped. | If you have to get out, where do you stand? What information do drivers trade? |
+| 6. Stalled in the desert | **Response:** stay with the vehicle. Rangers can find a car on a road much more easily than a person walking. **Mitigation:** carry at least 1 gallon of water per person per day, plus extra. | Who knows your route and when you're due back? How do you make shade? |
+| 7. Trapped in a blizzard | **Response:** stay in the car. Clear snow from the exhaust pipe, run the engine about 10 minutes each hour, and crack a window while it runs. **Protection:** check the forecast and don't go. | What goes in a winter car kit? How will a plow driver see you? |
+**Why the exhaust pipe matters:** if snow blocks it, carbon monoxide can back up into the car. You can't see or smell it. Tie a bright cloth to the antenna or door, turn on the inside light while the engine runs, and raise the hood after the snow stops.
+@src National Weather Service: during a winter storm | https://www.weather.gov/safety/winter-during
+@src National Weather Service: winter weather safety flyer | https://www.weather.gov/media/owlie/FLYER-Safety-Tips-WINTER-WEATHER-11-06-25-WEB.pdf
+@src National Park Service: Big Bend safety | https://www.nps.gov/bibe/planyourvisit/safety.htm
+@src National Park Service: Death Valley in summer | https://www.nps.gov/deva/planyourvisit/summer.htm
+@src Michigan State Police: roadside emergencies | https://www.michigan.gov/en/msp/Divisions/ohsp/how-to-handle-a-roadside-emergency
+@src Nemours KidsHealth: after a car crash | https://www.nemours.org/kidshealth/teens/articles/post-crash.html
+@src National Highway Traffic Safety Administration: road trip tips | https://www.nhtsa.gov/summer-driving-tips
+@q You can see a gas station sign two miles off across the desert at noon. Why is walking there still a poor bet?
+@a Distances fool you in open country, and walking in that heat costs a lot of water. The car gives shade and is what searchers will look for.
+
+@item 2b8 | Situations 8 and 9: backcountry and water
+@todo know what to do about (8) an injury in the backcountry and (9) a boating or water accident, if you choose them for your chart.
+| Situation | Two to start with | You work out the rest |
+| 8. Backcountry injury | **Response:** make sure the spot is safe, give first aid, and keep a trained person with the patient. If you need to send for help, send at least two people with a note. **Mitigation:** leave a trip plan at home, and carry first aid gear for a wait of hours. | When is it right to walk out, and when should you wait? What goes in the note? |
+| 9. Boating or water accident | **Protection:** a life jacket that fits, on and buckled, for everyone. **Response:** count heads and stay with the boat, unless it's drifting toward danger. | Who has a whistle? How cold is the water, and how does that change your plan? |
+**Cold water is dangerous even on a warm day.** Falling in makes you gasp and breathe fast for the first few minutes. A life jacket keeps your mouth above the surface while that passes. Then pull your knees up and hug your arms in, or huddle with the others, to hold on to heat.
+@src National Weather Service: cold water hazards | https://www.weather.gov/safety/coldwater
+@src BoatUS Foundation: dealing with an accident | https://boatus.org/study-guide/emergency-preparation/dealing-with-an-accident/
+@src Princeton Outdoor Action: emergency procedures | https://www.princeton.edu/~oa/safety/emergency.shtml
+@q Your canoe flips 200 yards from shore, and you're a strong swimmer. Should you swim for it?
+@a Usually not. The boat floats, it's easier to see than a head, and swimming in cold water uses up heat and strength fast. Hold on, count heads and signal.
+
+@item 2b10 | Situations 10 to 13: hazards near people
+@todo know what to do about (10) a toxic chemical spill or release, (11) a nuclear power plant emergency, (12) a fire or explosion in a public place, and (13) violence in a public place, if you choose them for your chart.
+| Situation | Two to start with | You work out the rest |
+| 10. Chemical spill | **Response:** do what officials say, which may be to leave or to stay in. To shelter: windows and doors shut, fans and air conditioning off, into one room, gaps sealed with plastic and tape. **Mitigation:** plastic sheets already cut to size. | Which room in your home would work? Which way is the wind blowing? |
+| 11. Nuclear plant emergency | **Response:** get inside, stay inside, stay tuned. Leave if officials say to. **Protection:** if you live within about 10 miles of a plant, learn what the sirens mean and read the guide you're sent each year. | Is there a plant near you? Which radio station gives instructions? |
+| 12. Fire or explosion in public | **Protection:** each time you walk in, find a second way out. **Response:** leave right away by the nearest safe exit and stay out. | Where would your group meet? What would you do at a door that's blocked? |
+| 13. Violence in public | **Prevention:** if you see something that worries you, tell an adult you trust, the police or 911. **Response:** run, hide, fight (see below). | Which adults at your school or event would you tell? |
+**About number 13:** police and the FBI teach one plan. **Run** to safety if you can, **hide** out of sight behind a locked or blocked door with your phone silent if you can't, and **fight** back only as a last resort. These events are rare, and one calm talk with a parent or counselor is enough to be ready.
+**Potassium iodide** pills protect only one gland, the thyroid, from one kind of radiation. They don't replace leaving or sheltering, and you take them only when health officials say to.
+@src CDC: shelter in place for a chemical emergency | https://www.cdc.gov/chemical-emergencies/response/shelter-in-place.html
+@src Ready.gov: radiation emergencies | https://ready.gov/radiation
+@src Nuclear Regulatory Commission: in a nuclear emergency | https://www.nrc.gov/about-nrc/emerg-preparedness/in-radiological-emerg
+@src Nuclear Regulatory Commission: common questions | https://www.nrc.gov/about-nrc/emerg-preparedness/faq
+@src National Park Service: fire safety in large groups | https://www.nps.gov/articles/p52-group-fire-safety-great-white-concert.htm
+@src FBI: Run. Hide. Fight. | https://www.fbi.gov/video-repository/run-hide-fight-020824.mp4/view
+@src Homeland Security: If You See Something, Say Something | https://www.dhs.gov/see-something-say-something
+@q A tornado and a chemical cloud both mean "stay in." Why would you go to different rooms?
+@a For a tornado you want the lowest floor, in the middle, to get away from wind and flying things. The CDC suggests the highest floor you can for a chemical release, in a room you can seal.
+
+@item 2b14 | Situations 14 to 21: wild weather and moving earth
+@todo know what to do about (14) a wildland fire, (15) an avalanche, snowslide or rockslide, (16) an earthquake, (17) a tsunami, (18) a major or flash flood with a water outage, (19) a hurricane with a power outage, (20) a tornado, and (21) a lightning storm, if you choose them for your chart.
+!html <figure class="fig"><img src="assets/fig/ep-where-to-go.svg" alt="Four houses: for a tornado go low and inside, for a flood leave early or go to a higher floor, in an earthquake get under a table where you are, and for a chemical release go to a high sealed room" loading="lazy"><figcaption>Ask what the danger does, and the right spot makes sense.</figcaption></figure>
+| Situation | Two to start with | You work out the rest |
+| 14. Wildland fire | **Response:** leave the moment officials say to, or sooner. In a car: windows up, vents closed, headlights on. **Prevention:** drown your campfire, stir it, drown it again, and hold the back of your hand over it before you go. Too hot to touch is too hot to leave. | What could burn within 30 feet of your home? Which two roads lead out? |
+| 15. Avalanche or slide | **Protection:** most snow avalanches run on slopes of 30 to 45 degrees, so check the forecast and stay off them. Carry a beacon, probe and shovel, and train with them. **Response** (rock or mud): move uphill, out of its path, as fast as you can. | What sounds or signs warn you? Who's trained to search? |
+| 16. Earthquake | **Response:** drop, cover, and hold on. In bed, stay there with a pillow over your head and neck. Outdoors, stay out in the open. **Mitigation:** strap tall furniture to the wall. | What's heavy and hangs over your bed? What do you check after the shaking? |
+| 17. Tsunami | **Response:** strong shaking, a roar from the ocean, or water suddenly pulling back means go now. Aim for 100 feet above sea level or a mile inland. **Protection:** learn the evacuation route when you visit a beach. | Why shouldn't you wait for a siren? When is it safe to go back? |
+| 18. Flood, no water | **Response:** get to high ground, and never walk or drive into floodwater. **Mitigation:** store drinking water before the storm. | How will you clean water if the taps stop? Which roads near you flood first? |
+| 19. Hurricane, no power | **Response:** if you're told to evacuate, go. If you're staying, use a small inside room on the lowest floor that won't flood. **Protection:** know if you live in an evacuation zone. | What happens to food and medicine after 4 hours? Who near you needs power to stay well? |
+| 20. Tornado | **Response:** go to a basement, or an inside room on the lowest floor, away from windows, and cover your head. **Protection:** have a way to get warnings that will wake you up. | Where's the safe spot at school? At the library? At camp? |
+| 21. Lightning storm | **Response:** if you hear thunder, get into a real building or a hard-topped car, and wait 30 minutes after the last thunder. **Prevention:** plan to be off peaks and water before the storms arrive. | Why isn't a picnic shelter safe? Who watches the sky on your trips? |
+## Numbers worth knowing by heart
+- **6 inches** of fast-moving water can knock an adult down. About **12 inches** can carry away a small car, and about 2 feet can carry away most cars, SUVs and trucks.
+- **30 minutes** after the last thunder before you go back out.
+- **A watch** means it could happen, so get ready. **A warning** means it's happening or about to, so act now.
+- **48 and 36 hours:** hurricane watches come out about 48 hours before strong winds are expected, and warnings about 36.
+**Caught in a car by a tornado:** the best plan is to drive to a sturdy building before it gets close. If you can't, official pages agree on the last resort: get to low ground away from the car, lie flat and cover your head. Don't stay in a mobile home, either. Go to a stronger building.
+**If lightning strikes someone,** they don't hold an electric charge. It's safe to touch them. Call 911 and start CPR if they aren't breathing.
+!play r-watch
+!play r-storm
+@src Ready.gov: hazard information sheets | https://ready.gov/sites/default/files/2024-11/fema_full-suite_hazard-info-sheets.pdf
+@src National Weather Service: wildfire preparation | https://www.weather.gov/abq/EmergencyPrepWildfire
+@src Smokey Bear: putting out a campfire | https://smokeybear.com/campfire-safety
+@src National Weather Service: avalanche safety | https://www.weather.gov/bou/avalanchesafety
+@src Ready.gov: landslides and debris flow | https://ready.gov/landslides-debris-flow
+@src Ready.gov: earthquakes | https://www.ready.gov/earthquakes
+@src Great ShakeOut: drop, cover, and hold on | https://www.shakeout.org/dropcoverholdon/
+@src Earthquake Country Alliance: securing tall furniture | https://www.earthquakecountry.org/step1/bookcases/
+@src Ready.gov: tsunamis | https://ready.gov/tsunamis
+@src National Weather Service: flood depth and vehicles | https://www.weather.gov/jan/beprepared-flooding
+@src National Weather Service: Turn Around Don't Drown | https://www.weather.gov/tsa/hydro_tadd
+@src National Weather Service: hurricane safety | https://www.weather.gov/media/owlie/HurricaneSafety-OnePager-07-03-18.pdf
+@src National Weather Service: tornado safety rules | https://www.weather.gov/pub/pnstornadosafety
+@src National Weather Service: tornado tips | https://www.weather.gov/mqt/tornadotips
+@src National Weather Service: tornado watch or warning | https://www.weather.gov/safety/tornado-ww
+@src NOAA: lightning safety | https://www.noaa.gov/jetstream/lightning/lightning-safety
+@src National Weather Service: lightning rules | https://www.weather.gov/mlb/lightning_rules
+@q You're on a beach vacation, and the ground shakes hard for 20 seconds. No siren sounds. What do you do?
+@a Drop, cover and hold on until it stops. Then walk or run to high ground or inland right away. The shaking is your warning, and a siren may never come.
+
+@section 3 | Ready at home | A family meeting, a fire drill and a kit.
+
+@item 3a | Family meeting: stay in or get out
+@todo meet with your family about the situations on your 2b chart, plan for both sheltering in place and evacuating your home, and discuss the plan with your counselor.
+> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Keep it to 30 minutes, with snacks. Bring your chart, a map and paper. You're looking for decisions, not a lecture.
+| Decide together | If we stay | If we go |
+| When? | Who tells us it's safer to stay in? | What makes us leave without waiting to be told? |
+| Where? | Which room for wind, and which for a chemical cloud? | Two places to go, in two directions |
+| How? | Water, heat, light and news for several days | Two roads out, who rides with whom, and who needs a ride |
+| Who? | Who brings in the pets, and who checks next door? | Who grabs medicine, and who gets the dog? |
+| Contact | One relative far away whom everybody texts | The same person, plus a phone list on paper |
+**Text first.** After a disaster, phone networks clog up. The FCC suggests texting for anything that isn't an emergency, and waiting 10 seconds before you redial. Call 911 if you need help.
+**If your household has a car, keep it at half a tank or more.** Gas pumps need electricity. When a storm is on the way, fill it up. **No car?** Decide now how you'd leave. Ready.gov says to make arrangements with family, friends or your local government.
+**Shelters:** you can text SHELTER and your ZIP code to 43362 to find an open one. A Red Cross shelter gives you a place to sleep, meals and basic health help, and you don't need ID. Pets may stay in a separate area, so ask ahead.
+!play ep-ice
+!play ep-flood
+@src Ready.gov: evacuation guidelines | https://www.ready.gov/node/152
+@src Ready.gov: shelter | https://ready.gov/shelter
+@src FCC and FEMA: emergency communication tips | https://www.fcc.gov/emergency
+@src American Red Cross: shelters | https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-open-shelter.html
+@src CDC: during a power outage | https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html
+@src FDA: medical devices in a disaster | https://www.fda.gov/medical-devices/emergency-situations-medical-devices/fda-offers-tips-about-medical-devices-and-natural-disasters
+@discuss What would make your family leave even if nobody told you to? Who in your home would find leaving hardest, and how did your plan change because of that?
+@q Why pick a contact person who lives far away?
+@a A disaster near you can jam or knock out local phones, and local people have their own problems. Someone in another state can take a text from each of you and tell the others you're OK.
+
+@item 3b | Home fire escape plan
+@todo make a family fire escape plan and practice it with your family, with a floor plan that shows the ways out of your home and a map that shows a safe meeting place.
+> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Once the smoke alarm sounds, you may have **less than 2 minutes** to get out. There's no time to invent a plan.
+- **Two ways out of every room.** Usually that's the door and a window. Try the windows. Painted-shut ones don't count.
+- **Smoke alarms** in every bedroom, outside each sleeping area and on every level, basement included. Test them once a month, and replace each alarm when it's 10 years old.
+- **Sleep with the door shut.** In tests by the Fire Safety Research Institute, rooms with closed doors averaged below 100°F while rooms with open doors went over 1,000°F.
+- **One meeting place** outside, in front of the home, that everybody can name: a tree, a mailbox, a bus stop, a neighbor's steps.
+- **In an apartment building,** know where every exit door and stairway is on your floor. Always take the stairs in a fire, never the elevator.
+- **Get out and stay out.** Feel the door first. If it's warm, use your second way. Crawl low under smoke. Call 911 from the meeting place.
+- **Can't get out?** Keep the door shut and stuff cloth along the bottom. Wave a light at the window so firefighters know where you are.
+**Escape ladders** are for second- and third-floor bedrooms. The Electrical Safety Foundation says to practice setting one up from a **first-floor** window, and not to climb one during drills.
+Practice at least twice a year, once after dark. Time it. Then block one exit with a chair and try again.
+!play ep-escape
+@src U.S. Fire Administration: plan 2 ways out | https://www.usfa.fema.gov/downloads/pdf/publications/two_ways_out_infographic.pdf
+@src U.S. Fire Administration: apartment fire safety | https://www.usfa.fema.gov/downloads/fief/apartment_fire_safety.pdf
+@src U.S. Fire Administration: smoke alarms | https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+@src American Red Cross: home fire safety | https://www.redcross.org/content/dam/redcross/atg/PDF_s/Preparedness___Disaster_Recovery/Disaster_Preparedness/Home_Fire/FireSafety.pdf
+@src Fire Safety Research Institute: Close Before You Doze | https://fsri.org/programs/close-you-doze
+@src Electrical Safety Foundation: escape ladders | https://www.esfi.org/escape-ladder-safety-tips/
+@q Your younger cousin is missing from the meeting place. The front door is still open and you can't see flames. What do you do?
+@a Stay out. Tell 911 and the first firefighter exactly which room your cousin sleeps in. Smoke can drop you in a few breaths, and the crew has air tanks and practice. It's the hardest rule to follow and the most important one.
+
+@item 3c | Family disaster kit
+@todo using the checklist in the merit badge pamphlet or one your counselor approves, put together or inspect a family kit that works for sheltering in place and for evacuating, and go over the needs and uses of its items with your counselor.
+!html <figure class="fig"><img src="assets/fig/ep-two-kits.svg" alt="A big bin that stays home with water, food, a radio, tools and plastic sheeting, next to a backpack with medicine, documents, clothes, a charger and cash" loading="lazy"><figcaption>One bin that stays, and one bag each that goes.</figcaption></figure>
+**Do the water math first.** Ready.gov says **1 gallon per person per day for several days**, for drinking and washing. A gallon weighs a little over 8 pounds. For four people and three days, that's 12 gallons and about 100 pounds. That's why most of the water lives in the bin, and only some rides in the bag.
+- **You don't need to buy it all at once.** Shop at home first. Most families already own a lot of the list.
+- **Personal needs come first:** prescriptions, glasses, diapers, pet food, hearing aid batteries, a cane or a wheelchair charger.
+- **Ask "what's it for?"** about each item. Your counselor will. A wrench or pliers shuts off utilities. Plastic and tape seal a room. A whistle calls for help when your voice is gone.
+- **Check it at least once a year.** Trade out old food, dead batteries and shoes that don't fit anymore.
+!play ep-bag
+@src Ready.gov: build a kit | https://www.ready.gov/kit
+@src CDC: make water safe in an emergency | https://www.cdc.gov/water-emergency/about/index.html
+@q Your family has a great 90-pound kit in the basement. What's wrong with it as an evacuation kit?
+@a Nobody can carry it out in a hurry, and a flood would reach it first. Split out go bags, and keep them near the door.
+
+@section 4 | Find the hazards | Inspect a building, or plan ahead for five outings.
+
+@item 4 | Home safety inspection or five prevention plans
+@todo do ONE: (a) with an adult, inspect your home or a similar building for hazards with a home safety checklist, and show your counselor the checklist and what you found; or (b) for five family activities away from home, write emergency prevention plans that look at the possible hazards, propose what to do to prevent, protect, mitigate, respond and recover, and give your reasons.
+> **Sheet to print or fill in (choice b):** [Emergency prevention plan for an activity](sheets/activity-prevention-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+## Option A: inspect a home
+!html <figure class="fig"><img src="assets/fig/ep-generator.svg" alt="A cutaway house with a carbon monoxide alarm on each level and outside the bedrooms, and a generator 20 feet or more from the building with its exhaust pointing away" loading="lazy"><figcaption>Check where the alarms are, and where a generator would go.</figcaption></figure>
+Go room by room, low to high. Get down on your knees once in each room to see what a toddler sees. Write what you found, how serious it is, and who will fix it.
+| Look at | Ask | Common finds |
+| Outlets and cords | Is a cover warm? Are extension cords being used full time? | Two cords plugged end to end behind a couch |
+| Heaters | Is there 3 feet of empty space all around? | A heater on a power strip |
+| Alarms | Smoke and carbon monoxide, right places, tested? | An alarm more than 10 years old |
+| Kitchen | Lid near the stove? Pot handles turned in? | Paper towels beside the burner |
+| Garage and shed | Fuel, paint and pesticides locked up and labeled? | Gas can next to the water heater |
+| Stairs and halls | Could you walk out in the dark? | Shoes and boxes on the steps |
+| Shutoffs | Where do gas, water and power turn off? | Nobody knows, or the tool is missing |
+Look, don't repair. Tell the adult about anything electrical or gas. And don't shut off the gas just to practice. Ask the gas company to show your family how, and who has to turn it back on.
+## Option B: five activities away from home
+Choose five that are different from each other, such as a beach day, a ball game, a long drive, a hike and a night in a hotel. For each, list the two or three likeliest problems and the one worst problem. Then work through the five aspects. "Because" is the word to use most, since the requirement asks for your reasons.
+@src Electrical Safety Foundation: home safety | https://www.esfi.org/home-safety/
+@src U.S. Fire Administration: carbon monoxide | https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/
+@src Consumer Product Safety Commission: generators and carbon monoxide | https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Warns-of-Generator-Carbon-Monoxide-and-Fire-Hazards-Ahead-of-Hurricane-Season
+@src CDC: preventing carbon monoxide poisoning | https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-monoxide-poisoning.html
+@q You find a space heater plugged into a power strip. Why does it belong on the list if it's worked fine for years?
+@a Heaters pull a lot of current for hours, and a power strip can overheat and start a fire. It should plug straight into the wall. "Fine so far" isn't the same as safe.
+
+@section 5 | Rescue without becoming a victim | Four dangers where the brave move is often to stay out.
+
+@item 5a | Live electric wire
+@todo show how you could save someone from a live household electric wire without putting yourself in danger.
+!html <figure class="fig"><img src="assets/fig/ep-two-wires.svg" alt="On the left a rescuer turns off the breaker before touching a person shocked by a household cord. On the right a person keeps others at least 35 feet from a downed power line" loading="lazy"><figcaption>One you can switch off. The other belongs to the power company.</figcaption></figure>
+## A household wire
+- **Look, don't touch.** Someone still in contact with the wire can pass the shock to you.
+- **Cut the power:** pull the plug if you can reach it safely, flip the wall switch, or shut off the breaker. Turning off just the appliance may not be enough if the cord is damaged.
+- **If you truly can't,** stand somewhere dry and push the wire away with something dry that doesn't carry electricity: wood, plastic or cardboard.
+- **Never do it from a wet spot,** and don't wade through water to reach the breaker panel.
+- **Call 911.** Once the person is clear of the power, check breathing and start CPR if needed. They need a doctor even if they feel fine.
+## A downed power line
+**The right rescue is calling 911 and staying out.** Always treat the line as live. The ground around it can carry current 35 feet away, and farther when it's wet. No stick, rope or pole makes it safe. (Mayo Clinic says at least 20 feet. Use the bigger number.) If the line is on a car, tell the people to stay inside until the power company says it's off. If the car is on fire and they have to leave, they jump clear with both feet together, never touching the car and the ground at the same time, and shuffle away.
+!play fa-power
+@src Mayo Clinic: electrical shock first aid | https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695
+@src CDC: electrical hazards | https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html
+@src Electrical Safety Foundation: downed power lines | https://www.esfi.org/downed-power-line-safety-always-assume-downed-lines-are-live/
+@q A power line is down across a neighbor's lawn. It isn't sparking or humming. Is it dead?
+@a You can't tell by looking, and it can come back on without warning. Stay at least 35 feet back, keep others away and call 911.
+
+@item 5b | Building full of carbon monoxide
+@todo show how you could save someone from a structure filled with carbon monoxide without putting yourself in danger.
+**If you suspect carbon monoxide, the right rescue is to stay out, call 911 and tell them what you suspect.** This gas has no color, smell or taste. It can take away your strength and thinking before you notice, and holding your breath doesn't give you enough time to move a person. Firefighters bring their own air.
+What you **can** do from outside:
+- Pound on doors and windows and shout to anyone who can walk out on their own.
+- Tell the dispatcher the address, how many people are inside, where they are, and what you saw, such as a running generator or a beeping alarm.
+- Keep everyone who gets out in fresh air. Count heads. Don't let anybody go back, not even for a pet.
+- Watch them until medics arrive. If someone isn't breathing, start CPR.
+**If you're already inside** and an alarm sounds or people feel sick, go out at once and take others with you as you leave. Don't stop to hunt for the source.
+**Signs:** headache, dizziness, tiredness, upset stomach and shortness of breath, like the flu without a fever. Worse signs are confusion, vomiting and passing out.
+> **You may see different advice.** The merit badge pamphlet describes getting the person to fresh air by moving them out or opening windows. The Consumer Product Safety Commission says to leave, call for help and not go back in until responders say it's safe. Talk with your counselor about how you'd show this requirement. This page goes with the choice that keeps you alive.
+!play ep-co
+@src Consumer Product Safety Commission: carbon monoxide questions | https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers
+@src Mayo Clinic: carbon monoxide treatment | https://www.mayoclinic.org/diseases-conditions/carbon-monoxide/diagnosis-treatment/drc-20370646
+@q Your friend is passed out just inside an open garage door, with a car running. Why is that still a 911 call and not a quick grab?
+@a The gas is thickest near the car, and people faint in it with little warning. Dragging someone takes hard breathing and more time than you think. Call, stay in clean air, and tell the crew right where your friend is.
+
+@item 5c | Clothes on fire
+@todo show how you could save someone whose clothes are on fire without putting yourself in danger.
+- **Stop them from running.** Running feeds the flames.
+- **Stop, drop, cover, roll:** they drop to the ground, cover their face with their hands, and roll over and over until the fire is out.
+- **Help from the side:** smother the flames with a heavy blanket, coat or rug. Keep your own sleeves and hair clear, and don't hug the person with your body.
+- **Then cool the burn** with cool, not cold, running water for at least 10 minutes. Take off rings and tight things before swelling starts. Leave cloth that's stuck to the skin.
+- **Cover it loosely** with something clean and dry, and call 911 for a large or deep burn, or one on the face, hands, feet or a joint.
+Practice this one on grass. It feels silly, and that's a good reason to do it now.
+@src U.S. Fire Administration: stop, drop and roll | https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html
+@src Mayo Clinic: burn first aid | https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
+@q Why cover the face before rolling?
+@a Flames rise and roll upward as you move. Hands over the face help protect the eyes, nose and mouth from heat and smoke.
+
+@item 5d | Drowning and ice
+@todo show how you could save someone who is drowning, using nonswimming rescues and including accidents on ice, without putting yourself in danger.
+!html <figure class="fig"><img src="assets/fig/ep-reach-throw.svg" alt="Four panels: reach with a pole while lying on a dock, throw a float on a line, reach across ice with a ladder from shore, and never go in the water or out on the ice" loading="lazy"><figcaption>Start with the safest rescue that could work, and stop before the ones that could take you too.</figcaption></figure>
+**Drowning is quiet.** A drowning person usually can't wave or yell. Look for someone upright in the water with their head back and their arms pressing down, as if they're climbing a ladder that isn't there. They may have less than a minute.
+## From a dock or shore
+- **Send someone to call 911** and get a lifeguard. Keep your eyes on the person.
+- **Reach:** lie on your belly and hold out a pole, paddle, branch or towel. Pull slowly, and stay low so you don't get pulled in.
+- **Throw:** toss a ring or anything that floats, with a line if you have one, just past the person, then draw it to their hands.
+- **Row** only if you have a boat, a life jacket and practice. **Don't go in the water.** That's for trained rescuers with equipment.
+## Through the ice
+**Never go out on the ice after them. The ice that broke under them will break under you.** Call 911 first. Then:
+- **Preach:** shout to them. "Turn back the way you came. Put your arms on the ice and kick!" That ice held them before.
+- **Reach** from shore with a ladder, rope, branch or jumper cables.
+- **Throw** a rope or something that floats, and have them tie it on before their hands stop working.
+- Once they're out, they **lie flat and roll** away from the hole. Get them warm and dry, and get medical help.
+Minnesota's guide says to keep off ice thinner than 4 inches. Ask people who know the lake, and never go out alone.
+!play ep-rescue
+@src American Red Cross: reach or throw, don't go | https://www.redcross.org/content/dam/redcross/training-services/whale-tales/pdfs/Lesson_8_FINAL.pdf
+@src Virginia Department of Health: signs of drowning | https://www.vdh.virginia.gov/environmental-health/swim-healthy/drowning-prevention/
+@src Divers Alert Network: what drowning looks like | https://dan.org/alert-diver/article/what-drowning-really-looks-like/
+@src Minnesota DNR: if someone falls through the ice | https://dnr.state.mn.us/safety/ice/saving.html
+@src Minnesota DNR: ice thickness and self-rescue | https://files.dnr.state.mn.us/education_safety/safety/ice/enf-0017-2026-dangerthinice-english-a11ys.pdf
+@q You've thrown the ring and missed. The person is getting weaker, and you're on your school's swim team. What now?
+@a Pull the line back and throw again, or throw anything else that floats. A panicked person can hold you under, no matter how well you swim. Keep throwing, reaching and shouting for help.
+
+@section 6 | Signaling | From the air, on the ground and on the water.
+
+@item 6a | Aircraft and drones
+@todo show three ways to attract the attention of rescue aircraft or drones and communicate with them.
+!html <figure class="fig"><img src="assets/fig/ep-air-signals.svg" alt="Five ground signals: V need help, X medical help, N no, Y yes and an arrow for direction, with advice on size and contrast" loading="lazy"><figcaption>Bigger than your tent, and nothing like the ground around it.</figcaption></figure>
+- **Ground signals.** The FAA says to make letters at least **10 feet** high, with as much color contrast as you can find. An FAA survival booklet suggests 18 feet high with lines 3 feet wide, which is 6 to 1. In doubt, spell SOS. (That booklet also shows a longer, older code in which X means something else, one more reason to keep SOS in mind.)
+- **Signal mirror.** On a clear day a flash can be seen from miles away. Practice aiming before you need it.
+- **Fire and smoke.** Three fires in a triangle mean distress. Green leaves make white smoke that shows up against dark trees. Follow fire rules, and never signal with a fire that could get away from you.
+- **Body signals.** Stand in the open, away from a confusing background. Move slowly and repeat until the pilot shows they understand.
+**Drones** often carry a thermal camera that sees body heat, plus a zoom lens and a spotlight. Trees and brush can hide you from both, so move into the open, spread something bright, and shine a light at night. Then stay put. A drone may leave to guide the ground team to you.
+!play ep-signal
+!play ws-signals
+!play ws-mirror
+@src FAA: emergency services and visual signals | https://www.faa.gov/air_traffic/publications/aim_html/chap6_section_2.html
+@src Aeronautical Information Manual text: size and contrast of signals | https://faraim.org/faa/aim/500/aim-500.html
+@src FAA: basic survival skills booklet | https://www.faa.gov/pilots/training/airman_education/media/CAMISurvivalManual.pdf
+@src Outdoor Revival: ground-to-air signal meanings | https://www.outdoorrevival.com/well-being/rescue-signalling-ground-air-emergency-code.html
+@src Outside: how drones help search and rescue | https://www.outsideonline.com/outdoor-adventure/exploration-survival/drones-search-rescue/?scope=anon
+@src Purdue Extension: drones in search and rescue | https://www.extension.purdue.edu/uav/public-safety/search-and-rescue-or-manhunt-missions.html
+@q A pilot circles your V, and you have a second to answer. Your friend has chest pain. What do you change?
+@a Turn the V into an X, for medical help. If you can't, stand in the open, use slow body signals, and point to the person who needs care.
+
+@item 6b | Searchers on the ground
+@todo show ways to attract the attention of ground searchers if you're lost in the wilderness.
+**Stay in one place.** Every step makes the search area bigger. Then work on being heard and seen.
+- **Sound:** three whistle blasts, a pause, and again. Three of anything means help. Bang rocks or pots if you have no whistle.
+- **Sight:** hang bright clothes where they move in the wind, or lay them in the open. At night, flash a light three times.
+- **Clues:** leave a note or an arrow if you must move, with the time and your direction.
+- **Phone:** try 911 even with one bar. A text can sometimes get out when a call can't, but not every 911 center takes texts. Then save the battery.
+!play r-lost
+@discuss You hear searchers calling a different name. Would you answer? Why?
+@src FCC: text-to-911 | https://www.fcc.gov/what-you-need-know-about-text-911
+@q Why is a whistle better than yelling?
+@a It carries farther, sounds like nothing else in the woods, and you can keep it up for hours without losing your voice.
+
+@item 6c | Searchers on the water
+@todo show ways to attract searchers on the water if you're stranded with a capsized or disabled motorboat or sailboat.
+!html <figure class="fig"><img src="assets/fig/ep-water-signals.svg" alt="Two people in life jackets sit on an overturned boat, one raising both arms and one waving an orange flag, with orange smoke nearby, and lists of day, night and sound signals" loading="lazy"><figcaption>An overturned hull is much easier to see than a head in the waves.</figcaption></figure>
+- **Life jackets on, count heads, stay with the boat.** Climb on top if you can. Being out of the water saves heat.
+- **Raise and lower both arms** slowly, straight out to the sides. It's a recognized distress signal, and it doesn't look like a friendly wave.
+- **By day:** an orange flag or orange smoke, a mirror flash, or sea dye.
+- **By night:** red flares or a light that flashes SOS. Flares burn very hot, so an adult or a trained boater should use them, following the label.
+- **By sound:** a horn or whistle, again and again.
+- **By radio:** VHF channel 16. Say "Mayday" three times, then the boat's name, where you are, what's wrong and how many people are aboard. If the boat only has a dead engine and nobody is in danger, tell them that instead.
+Save flares and energy for when somebody could see or hear you. Take turns.
+@src Coast Guard Navigation Center: distress signals | https://www.navcen.uscg.gov/node/261
+@src Coast Guard Navigation Center: radio calls for boaters | https://navcen.uscg.gov/radio-information-for-boaters
+@src U.S. Coast Guard: federal boating requirements | https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf
+@src Oregon State Marine Board: visual distress signals | https://www.oregon.gov/osmb/boater-info/Pages/Visual-Distress-Signals.aspx
+@q You see a fishing boat half a mile away, moving off with its stern to you. You have three flares. Do you fire one?
+@a Probably not yet. Nobody aboard is looking your way. Blow the whistle, flash the mirror, and save the flares for when a boat or plane is facing you or getting closer.
+
+@section 7 | Moving an injured person | Two stretchers, fresh carriers and a calm patient.
+
+@item 7 | Improvised stretchers
+@todo with another person, show two good ways to carry an injured person out of a remote area on improvised stretchers, in a way that saves the rescuers' energy and protects the injured person.
+**Ask first: should they move at all?** Don't move someone who may have a head, neck or back injury unless they're in danger where they are, such as from rising water or falling rock. If the way is long or rough and help can reach you, shelter them, keep them warm and send for help.
+!html <figure class="fig"><img src="assets/fig/ep-stretchers.svg" alt="Four steps to fold a blanket around two poles, a stretcher made of three buttoned shirts on two poles, and a list of checks to make before use" loading="lazy"><figcaption>Friction and the person's own weight hold the blanket in place.</figcaption></figure>
+## Protect the patient
+- Test the stretcher near the ground with a healthy person first.
+- Pad under the head, knees and any splint. Tie the person in so they can't slide.
+- One leader at the head gives the calls, and everyone lifts and lowers together.
+- Someone watches the patient's face and breathing the whole way and talks to them.
+## Protect the carriers
+- Lift with your legs, and keep your back straight.
+- A wilderness medicine article for ambulance crews says **six** carriers for smooth ground and **eight** for rough, with 18 or more people to rotate, trading every 10 to 15 minutes. Princeton's outdoor program plans on three teams of six to eight.
+- That means a patrol of eight can carry someone a short way. It can't carry them out four miles.
+For your demonstration, two of you can build both stretchers. Get enough people, and an adult to spot, before you lift anybody. If lifting isn't something your body does, ask your counselor about leading the carry instead, since the caller at the head has a real job.
+!play r-carry
+!play ep-carry
+@src CERT Los Angeles: carries and stretchers | https://www.cert-la.com/?p=4844
+@src JEMS: wilderness medicine and litter carries | https://www.jems.com/ems-operations/ems-equipment-gear/wilderness-medicine-considerations-for-the-urban-medic/
+@src Colorado Mountain Club: moving a patient | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
+@src Princeton Outdoor Action: litter evacuation | https://www.princeton.edu/~oa/safety/emergency.shtml
+@q Your stretcher holds a 100-pound Scout just fine. Why test it again before a 190-pound adult gets on?
+@a Nearly twice the weight can pull buttons open, slide a fold or snap a pole that looked solid. It's better to find out six inches off the ground, with someone who isn't hurt.
+
+@section 8 | Who's in charge? | NIMS, ICS, your town and your troop.
+
+@item 8a | NIMS and incident command
+@todo describe the National Incident Management System (NIMS) and your local Incident Command System (ICS).
+**NIMS** is the whole country's playbook for handling incidents. It gives fire departments, police, hospitals, cities, states and volunteers the same words and the same way of working, so that strangers can team up fast. Its three big parts are managing **resources**, **command and coordination**, and **communications and information**.
+**ICS** is the piece of NIMS used at the scene. It fits a house fire with four firefighters or a hurricane with thousands of people.
+!html <figure class="fig"><img src="assets/fig/ep-ics.svg" alt="An organization chart with an incident commander at the top, a command staff for safety, public information and liaison, and four sections: operations, planning, logistics, and finance and administration" loading="lazy"><figcaption>Fill only the boxes you need. A small job may have only a commander and one team.</figcaption></figure>
+| Part | Easy way to remember it |
+| Command | Sets the goals and is responsible for all of it |
+| Operations | Does the work |
+| Planning | Knows what's happening and what's next |
+| Logistics | Gets what everybody needs |
+| Finance and administration | Tracks time and money, when that's needed |
+Three rules make it work. **One boss each.** **About five people per leader.** And **plain, shared words**, so "engine" means the same thing to everyone.
+Now find the local part. Ask your fire department or emergency management office: Who takes command first at a fire here? What happens when a bigger agency arrives? Where's the emergency operations center?
+@src FEMA: ICS review document | https://training.fema.gov/emiweb/is/icsresource/assets/ics%20review%20document.pdf
+@src FEMA: ICS in brief | https://emilms.fema.gov/_is0700b/groups/203.html
+@src FEMA: National Incident Management System | https://training.fema.gov/emiweb/is/is700b/handouts/national_incident_management%20system_third%20edition_october_2017.pdf
+@q A fire captain is in command, and then the mayor drives up. Does the mayor take over?
+@a Not just by showing up or having a bigger title. Command changes hands on purpose, with a briefing, and everyone is told. The mayor's job is usually policy, support and speaking for the city.
+
+@item 8b | How your community prepares
+@todo find out how your community and its leaders manage disasters and train for them, and discuss what you learned with your counselor.
+Search your county's name with "emergency management," then call or email with a parent or guardian's help. Good questions:
+- What are the three likeliest disasters here, and which one worries you most?
+- How do you warn people? How would someone who doesn't hear well, or doesn't speak English, get the message?
+- How often do you hold drills, and could our troop take part?
+- What did you change after the last real emergency?
+- What do you wish every family would do this week?
+**Look into CERT.** Community Emergency Response Team classes teach volunteers fire safety, light search and rescue, first aid for disasters, and teamwork. There are more than 3,200 local programs. Ready.gov also has **Teen CERT**, with about 20 hours of training. Ask your office whether one is near you and what ages it takes.
+@src FEMA: Community Emergency Response Team | https://www.fema.gov/CERT
+@src Ready.gov: Teen CERT brochure | https://www.ready.gov/sites/default/files/2022-05/teen_cert_brochure.pdf
+@src Ready.gov: teens | https://www.ready.gov/kids/teens
+@discuss What surprised you? If you were in charge, what would you spend the next $1,000 on?
+
+@item 8c | Your troop and ICS
+@todo discuss with your counselor how a Scout troop can use ICS to help in an emergency.
+A troop already works a lot like ICS. A senior patrol leader sets the goals, patrol leaders run teams of about the right size, and the quartermaster is logistics.
+**The most important rule: don't just show up.** FEMA calls people who do that spontaneous volunteers. They mean well, but somebody has to stop and check their skills, find them a job and keep them safe. A troop that has trained with a local agency, and waits to be asked, is worth much more.
+When you're called:
+- Check in, and learn who your one boss is.
+- Take jobs that fit your ages and training: handing out water, carrying messages, loading, setting up cots, entertaining small children.
+- Keep buddies together, keep adult leaders with every team, and follow Scouting America's youth protection rules.
+- Report back when a job is done, and check out before you leave.
+!play ep-icp
+@src FEMA: affiliated and spontaneous volunteers | https://emilms.fema.gov/is_0244b/groups/12.html
+@src FEMA: managing spontaneous volunteers | https://www.fema.gov/txt/donations/ManagingSpontaneousVolunteers.txt
+@q A stranger in a safety vest tells your loading team to go search a damaged house. What do you do?
+@a Say you need to check with your team leader, and do that. You report to one boss. And searching damaged buildings is never a job for Scouts.
+
+@section 9 | Emergency service | Train, plan, pack and serve.
+
+@item 9a | Four kinds of service
+@todo discuss what a troop should be ready to do, what training it needs, and what safety steps it should take for each: (1) crowd and traffic control, (2) messenger service during an incident, (3) collection and distribution services, and (4) group feeding, shelter and sanitation.
+| Service | Troop jobs | Training | Safety |
+| 1. Crowd and traffic | Point people to parking and lines, answer questions, mark off areas | A briefing from police or the event leader, and practice with hand signals | Reflective vests, never your back to traffic, never on a highway. Step back from an angry crowd and get help |
+| 2. Messengers | Carry written messages between posts when radios and phones are busy | Reading a map, writing down the message and reading it back, radio basics | Go in pairs, use a set route, check in and out, stay out of danger areas |
+| 3. Collection and distribution | Sort, count, load and hand out food, water and clothing | Lifting safely, keeping counts, checking dates on food | Gloves and closed shoes, lift with your legs, keep children away from moving cars |
+| 4. Feeding, shelter, sanitation | Serve meals, set up cots, stock restrooms, take out trash | Food safety, handwashing, cleaning and sanitizing | Clean hands first, no sick helpers, cots at least 3 feet apart, adults handle chemicals |
+**Who has the authority?** CERT training says its volunteers manage crowds and traffic but don't control them, and always follow the professionals. The same goes for a troop. Police direct traffic on busy roads. You help people walk to the right door.
+**Germs spread fast in a shelter.** Handwashing before eating and after using the restroom matters more than almost anything else you can do. Put hand gel at the food line and outside the restrooms for the times there's no running water.
+!play r-water
+@src Ready.gov: CERT traffic and crowd management | https://www.ready.gov/sites/default/files/2020-08/cert_trafficandcrowdmanagement.pdf
+@src CDC: infection control in evacuation centers | https://archive.cdc.gov/www_cdc_gov/disasters/commshelters.html
+@q A messenger is told, "Send 40 blankets to the gym by six." They deliver, "They need blankets soon." What went wrong, and how do you prevent it?
+@a The number, place and time got lost. Write messages down, add the time and who sent it, and have the messenger read it back before leaving.
+
+@item 9b | Troop mobilization plan
+@todo prepare a written plan for calling out your troop to do emergency service; or, if your troop already has one, present it to your counselor and explain your part in making it work.
+> **Sheet to print or fill in:** [Troop mobilization plan](sheets/mobilization-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Ask your Scoutmaster first. Many troops have a plan in a folder somewhere. If yours does, check whether the phone numbers still work. A plan should answer:
+- **Who can call us out,** and which adult decides whether we go?
+- **How does the word travel,** and what does a caller do when nobody answers?
+- **Who reports the head count** back up, and by when?
+- **Where do we meet,** and what's the second place if the first is flooded or closed?
+- **What do we wear and bring,** and how do we get there with enough adult leaders?
+- **How do families know** where their Scouts are and when they'll be back?
+- **When do we practice?** A plan nobody has tried is only a guess.
+Keep the call list private. It has families' phone numbers on it.
+!play ep-tree
+@src Troop Leader Resources: emergency preparedness | https://troopleader.scouting.org/program-features/emergency-preparedness/plans-ideas
+@discuss Which single person could break your troop's plan by being out of town? What's the fix?
+@q Your plan has 30 names in one long chain, each calling the next. Why is that risky?
+@a One missed call stops everything after it, and it takes 30 calls in a row. Short branches with a backup rule are faster, and one missed call loses little.
+
+@item 9c | Personal emergency service pack
+@todo using the checklist in the merit badge pamphlet or one your counselor approves, put together or inspect a personal emergency service pack for a mobilization call, and explain what the items are for.
+This pack isn't the family kit. It lets **you** work a shift for others without needing care yourself. Think of a day pack plus an overnight. Sort it into five questions:
+| Question | Examples | Why |
+| Will I stay healthy? | Water bottle, food for a day, your medicine, first aid kit, hand gel | You can't help if you're the next patient |
+| Am I dressed for the job? | Rain gear, extra layer, sturdy shoes, work gloves, hat | Service often means standing outside for hours |
+| Can I see and be seen? | Headlamp, spare batteries, reflective vest, whistle | Emergencies don't wait for daylight |
+| Can I do the work? | Notebook and pencil, watch, map, pocketknife if it's allowed there | Messages, counts and directions need writing down |
+| Do they know who I am? | ID, emergency contacts, permission and health forms | Leaders need them at check-in |
+Pack it, then carry it for a mile. Take out what you didn't need, and keep the bag by the door.
+@q You're inspecting a friend's pack. It has a hatchet, 100 feet of rope and no water. What would you say?
+@a It's packed for an adventure, not for service. Start with water, food, rain gear, gloves and a light. Tools come from the agency you're helping.
+@src Ready.gov: kit list and extra items | https://www.ready.gov/kit
+
+@item 9d | Take part in a service project
+@todo take part in an emergency service project, real or practice, with a Scouting troop, a community agency, a Scout camp or a school, then review with your counselor what you learned and practiced.
+Good ways in:
+- Play a "victim" in a county, airport or hospital disaster drill. They often need volunteers.
+- Run a practice troop mobilization on a meeting night, with a real call-out and a real job at the other end.
+- Help an agency hand out smoke alarms, sandbags or water.
+- Join a camp or school emergency drill and help plan it.
+Ask your counselor **before** the event whether it will count. While you're there, notice who was in charge, how the word got around, what ran short, and what you'd change. Write it down that night while it's fresh.
+@discuss What went wrong, and how did people adjust? A drill where everything goes right teaches the least.
+
+@section 10 | Careers and hobbies | Pick one of three.
+
+@item 10 | Interview, career or hobby
+@todo do ONE: (a) interview an emergency services coordinator or a civil servant about their work, and discuss what you learned; (b) identify three careers that use emergency preparedness skills, research one of them (training, education, certification, experience, expenses, job outlook, starting pay, advancement and goals), and discuss whether it interests you; or (c) find out how these skills could support a hobby or healthy lifestyle, research the training, costs and organizations, and share your short- and long-term goals.
+- **For (a):** ask for 20 minutes and send your questions ahead. "Tell me about a day when the plan didn't work" gets better stories than "What do you do?" Send a thank-you note.
+- **For (b):** firefighter, paramedic, 911 dispatcher, emergency management director, meteorologist, public health nurse. The Bureau of Labor Statistics lists emergency management directors at a median of $93,330 a year in May 2025, usually with a bachelor's degree, and with about 14,000 jobs in the country. That's the middle of the pay range, so look up starting pay separately.
+- **For (c):** amateur radio, search and rescue, storm spotting, ski patrol, CERT, Red Cross volunteering, or keeping fit for any of them.
+@src Bureau of Labor Statistics: emergency management directors | https://www.bls.gov/ooh/management/emergency-management-directors.htm
+@q A job site says "average pay $90,000." Why isn't that your answer for starting pay?
+@a An average or median mixes people with 30 years on the job and people in their first week. Look for entry-level listings, or the low end of the pay range.
+
+@after
+## A four-week path
+| Week | At home | With others |
+| 1 | Pick your 10 situations, start the chart | Call the emergency management office (8b, 9d, 10a) |
+| 2 | Family meeting, floor plan, first fire drill | Practice rescues and signals with your patrol (5, 6) |
+| 3 | Build or check the kit, inspect your home | Stretchers with enough helpers (7), troop plan (9b) |
+| 4 | Finish the chart, pack your service bag | Service project or drill, then meet your counselor |
+## A card for your wallet
+Copy this onto an index card, fill it in, and make one for each person at home: far-away contact, two meeting places, medicine and allergies, address of your home, and who's allowed to pick you up.
+## More on this site
+- [Wilderness Survival](wilderness-survival.html) for shelter, fire and staying found
+- [Home Repairs](home-repairs.html) for breaker panels and water shutoffs
+- [Cooking](cooking.html) for food safety and kitchen fires
+- [Second Class](rank-second-class.html) for the 911 call and water rescues
+- [Electricity](electricity.html) for how circuits and breakers work

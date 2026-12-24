@@ -1,0 +1,600 @@
+@badge personal-management | Personal Management | Plan your money and your time, live with the plan for thirteen weeks, and learn how saving, investing, insurance and borrowing really work.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group business life
+@card Live a thirteen-week budget, race compound interest, and test an investment plan in a hundred pretend futures.
+@official https://www.scouting.org/merit-badges/personal-management/
+@notice Checked December 24, 2026 against Scouting America's Personal Management page. This is one of the 13 Eagle-required badges, and everyone does it. There's no other badge you can choose in its place.
+@notice **This page is not financial advice.** It explains how things work and never recommends a product, a company or a stock. Every price, rate and market in the games is made up. Nothing you set in a game is stored or sent, except the stars you've earned, which stay in your own browser.
+@intro **Start the 13 weeks first.** Requirement 2 needs a written budget, and then a record of what really happened over the same 13 weeks in a row. That's a quarter of a year, and nothing can shorten it. Write the budget this week, show it to your counselor, and begin tracking. You can do every other requirement while the weeks go by.
+@intro **You don't need an allowance or a job.** Gifts, odd jobs, chores or a few dollars a month are enough. If you have no income of your own, talk with your counselor and a parent or guardian about a small budget you can plan and track, such as your share of the groceries, school lunch or troop costs. The skill is planning and comparing, not having a lot.
+@intro **Traps that catch Scouts.** The budget comes before the tracking, not after it. The 13 weeks are in a row. The family purchase in requirement 1 is a plan, and your family doesn't have to buy anything. The project in requirement 9 stays on paper. And money can be private: ask your family what they're comfortable having you share, and use made-up or rounded numbers with your counselor where they prefer.
+
+@section 1 | A major purchase | Pick one, plan how to pay for it, and shop like a detective.
+
+@item 1a | Choose the item
+@todo pick something your family might want to buy that would be a major expense for you.
+"Major" depends on the household. For one family it's a car. For another it's a mattress, a refrigerator, a used laptop or a set of winter tires. Choose something real that your family has talked about, because the rest of the requirement works better when people care about the answer.
+- **Good picks** have more than one brand, more than one seller, and a price you'd have to save for.
+- **Weak picks** are things you could buy this afternoon, or things nobody in your home wants.
+@q Your family rents, and the landlord replaces the refrigerator. What could you choose instead?
+@a Anything your household would pay for itself: a computer, a bed, a bike for getting to work, a trip to visit relatives, or a security deposit for a move. A service counts too.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 1b | Write the savings plan
+@todo write a plan for how your family would save the money. Discuss it with your counselor and with your family, and talk about how the family's other needs have to be considered.
+> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+A savings plan answers four questions: **how much, by when, from where, and what gives way?**
+|Step|An example on a smaller scale: a $360 tent for a family of four|
+|How much|$360, plus $30 tax, so $390|
+|By when|Late May, 20 weeks away|
+|How much a week|$390 ÷ 20 is $19.50|
+|From where|One less takeout meal a week ($14), returned bottles and odd jobs ($6)|
+|What gives way|If the car needs work in March, the tent waits a month|
+Then hold the family talk. Bring the page, not a speech. Ask, "What else do we need this money for in the next few months?" Rent, food, medicine, bills and a safety cushion come first. If the answer turns out to be "not this year," you've still done the requirement, because you've shown how you'd decide.
+Try your own numbers here.
+!play r-save
+@discuss which other family needs came up, and what your plan does if one of them arrives early.
+@q Your plan says $40 a week, and your family can spare $15. Name three honest ways to change the plan.
+@a Give it more time, choose something that costs less (used, smaller, borrowed or shared), or bring in more money. What doesn't work is writing $40 and hoping.
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@item 1c | Write the shopping strategy
+@todo write a shopping strategy. Use consumer publications or rating systems to judge the quality of the item or service. Then comparison shop for the best price with prices from at least two different sources. Call around, study ads, and look at sales, coupons, alternatives, buying used and waiting for a sale.
+> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Quality first, then price. A cheap thing that breaks twice isn't cheap.
+!html <figure class="fig"><img src="assets/fig/pm-true-cost.svg" alt="Bars comparing three printers. A new bargain printer costs 59 dollars plus 330 of ink over three years, 389 in all. A new tank printer costs 189 plus 90, or 279. A refurbished one costs 95 plus 150, or 245." loading="lazy"><figcaption>Made-up prices. The lowest tag ended up as the highest cost.</figcaption></figure>
+## Judge the quality
+- **Independent tests.** Many public libraries carry consumer testing magazines, on paper or online, for free.
+- **Reviews, read carefully.** The FTC says to compare several sources, look at when reviews were posted, and be wary of a burst of them in a short time.
+- **People who own one.** Ask what broke, and whether they'd buy it again.
+- **The warranty.** How long, who pays for shipping, and who does the repair?
+## Compare the price
+Write down the **total** for each seller, not the tag: price, tax, delivery, setup, supplies, running costs and what a return would cost you. Get at least two sources, better three, and make one of them used or refurbished. Then ask, "Does this go on sale, and can we wait?"
+## Shop safely
+Buying from a stranger? Go with an adult, meet where there are people, and test it before you pay. Walk away from anyone who wants a gift card, a wire transfer or cryptocurrency. The FTC warns that those work like cash, and you usually can't get them back.
+!play pm-buy
+@q Store A sells it for $300 with free returns for 60 days. Store B sells it for $279, with no returns. What are you really paying $21 for?
+@a You're paying for a way out if it's the wrong size, broken or not as described. For something you've already tried, the $21 may be wasted. For something you've never seen, it may be a bargain.
+@src FTC: How To Evaluate Online Reviews | https://consumer.ftc.gov/articles/how-evaluate-online-reviews
+@src FTC: Buying From an Online Marketplace | https://consumer.ftc.gov/articles/buying-online-marketplace
+
+@section 2 | Thirteen weeks of money | Plan it, balance it, track it, compare it.
+
+@item 2a | Prepare the budget
+@todo write a budget of your expected income (allowance, gifts, wages), expenses and savings for 13 weeks in a row.
+> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Do this **before** you start tracking. A budget is a guess about the future, and the point is to find out how good your guesses are.
+!html <figure class="fig"><img src="assets/fig/pm-budget.svg" alt="A sample week. Thirty dollars of expected income is split into five jobs: needs 8 dollars, goal 10, cushion 5, fun 6 and giving 1. The five add up to 30. If out is less than in, decide where the extra goes. If out is more than in, trim or earn more." loading="lazy"><figcaption>A sample week. Yours will have different amounts, and that's fine.</figcaption></figure>
+## How to build it
+1. Draw 13 rows, one for each week, with real dates. Add columns for income, expenses and savings, each with a **planned** half and an **actual** half.
+2. Look at a calendar. Birthdays, a campout fee, a holiday gift you expect: put each one in its own week.
+3. For uncertain income, use a low guess. It's easier to find a use for extra money than to find missing money.
+4. Fill in the needs first, then savings, then everything else.
+5. Add up all 13 weeks. This total matters more than any single week.
+## If you have no money of your own
+Plan with a parent or guardian. You could be in charge of part of a real household budget, such as snacks, or the cost of getting to school. Or plan the income you could earn from a few small jobs. Settle it with your counselor before week 1.
+!play su-needs
+@discuss how you decided which numbers were sure things and which were guesses.
+@q You get about $100 in birthday money in one week and nothing in the others. How would you show that in a 13-week budget?
+@a Put $100 of income in that week, not $7.70 in every week. Then show the plan for it: how much goes to savings that week, and how much is spread over the weeks that follow.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 2b | Balance it
+@todo compare expected income with expected expenses. If expenses are more than income, work out steps to balance your budget. If income is more than expenses, say how you would use the extra money.
+Take the 13-week total of what comes in, and subtract the total of what goes out.
+|If you're short|If you have extra|
+|Cut a want, or make it smaller|Add to a goal|
+|Move a cost to a later week|Build a cushion for surprises|
+|Find a cheaper way: borrow, share, buy used|Give some away|
+|Earn a little more|Plan something fun, on purpose|
+Savings counts as a job for your money, not as what's left over at the end. If you wait to see what's left, there usually isn't any.
+@q Your budget balances to exactly $0 left, with nothing set aside for surprises. Is that a good budget?
+@a It balances, but it's fragile. One flat tire breaks it. Moving even $2 a week into a cushion makes it much stronger.
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@item 2c | Track what really happens
+@todo track and record your actual income, expenses and savings for 13 weeks in a row, the same 13 weeks you budgeted. Show your records to your counselor.
+> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Write it down the day it happens.** By Sunday you'll have forgotten the vending machine. A pocket notebook, an index card or a spreadsheet all work. Pick the one you'll have with you.
+- Keep receipts in one envelope until you've written them down.
+- Record the zero weeks too. "Nothing in, nothing out" is a real record.
+- Don't change the planned numbers to match what happened. The differences are what you'll talk about.
+- Missed a few days? Rebuild them as well as you can, and mark them as estimates. Be honest with your counselor.
+Here are thirteen weeks in ten minutes. Set the plan first, then see what life does to it.
+!play pm-weeks
+@q In week 4 you notice you've spent twice your snack budget every week. Should you change the budget?
+@a Leave the original plan as it is, so you can compare later. But act on what you've learned: decide now whether to cut the snacks, or to spend less somewhere else for the last 9 weeks, and write that decision down.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 2d | Compare and learn
+@todo compare your budget with your actual income and expenses. Discuss with your counselor when the budget worked and when it didn't, and what you would do differently next time.
+Add a last column: actual minus planned. Then look for patterns, because one odd week is luck, and five odd weeks are a habit.
+- **Which line was off the most?** Was it a bad guess or a surprise?
+- **Which week was hardest?** What happened that week that you could see coming next time?
+- **Where did the plan help?** Maybe you said no to something, and you're glad.
+Your counselor isn't looking for a perfect budget. A budget that was wrong in interesting ways, with records to show it, makes a better talk than one where every number matches.
+@discuss one thing you'd plan differently, and the records that make you think so.
+@q You came out $30 ahead, but only because a relative sent an unexpected $50. Did your budget work?
+@a Not by itself. Without the gift you'd be $20 short. Take out the surprise and look again, and then give the $50 a job.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@section 3 | Money and feelings | Discuss five of these eight. There are no right answers, only honest ones.
+
+@item 3a | How it feels to receive money
+@todo if this is one of your FIVE: discuss the emotions you feel when you receive money.
+Excited? Relieved? Guilty? Already spending it in your head? Think of two times you received money: one time you earned it, and one time it was given to you. Did you treat them the same way? Many people spend a gift faster than a paycheck, though a dollar is a dollar.
+**A way in:** what did you do in the first hour after you got it?
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@item 3b | The money you carry
+@todo if this is one of your FIVE: discuss how the amount of money you have with you affects your spending habits.
+A review of 71 research papers from 17 countries found that people tend to spend **more** when they pay without cash. The effect was strongest for things people buy to show off, and it didn't appear for tips or donations. One idea is that handing over a bill feels like losing something, and a tap doesn't.
+**Try it:** for a week, carry only the cash you planned to spend. For the next week, carry what you normally do. Compare.
+@q If tapping makes spending easier, why might a savings app that moves money automatically be a good idea?
+@a It uses the same effect on your side. Moving the money takes no effort and doesn't hurt, so it happens every time.
+@src Cashless payments review, University of Adelaide, 2024 | https://www.eurekalert.org/news-releases/1047827
+
+@item 3c | New today, three months later
+@todo if this is one of your FIVE: discuss your thoughts when you buy something new, and your thoughts about the same item three months later. Explain the idea of buyer's remorse.
+**Buyer's remorse** is the regret that shows up after you've paid. It's often strongest when you bought in a hurry, spent more than you planned, or paid for a feeling and got an object.
+Pick a real thing you bought about three months ago. How often did you use it this month? Divide the price by the number of times you've used it. A $30 ball used 60 times cost you 50 cents a game. A $30 gadget used twice cost $15 a turn.
+**The best defense is time.** For any want over an amount you choose, wait a week. If you forget about it, you have your answer.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 3d | Shopping hungry
+@todo if this is one of your FIVE: discuss how being hungry affects you when you shop for food (snacks and groceries).
+In a 2015 study in the Proceedings of the National Academy of Sciences, hungrier mall shoppers spent **64% more** than less hungry ones, after counting how long they'd shopped. In a lab, hungry people even took more **binder clips**. Hunger seems to turn up "I want" for everything, not only food.
+**Try it:** go to the store with a list twice, once hungry and once after a meal. Don't buy, just write down everything you want to add. Compare the lists.
+@src Hunger and shopping study, PNAS, 2015 | https://www.eurekalert.org/news-releases/508057
+
+@item 3e | The ad and the item
+@todo if this is one of your FIVE: discuss an item you bought after seeing or hearing advertisements for it. Did it work as well as advertised?
+Look up the ad again, and split it into two lists: things you could **test** ("runs 10 hours on a charge") and things you could only **feel** ("be unstoppable"). Now test the first list. The second list is what you were really sold.
+Ads today don't always look like ads. A person you follow online may be paid to love something.
+@q An ad says "up to 50% off" and "9 out of 10 users agree." What two questions would you ask?
+@a Up to 50% off what, and how many items really get the 50%? And which users, how many, and what did they agree to?
+@src FTC: How To Evaluate Online Reviews | https://consumer.ftc.gov/articles/how-evaluate-online-reviews
+
+@item 3f | Money in a savings account
+@todo if this is one of your FIVE: explain what happens when you put money into a savings account.
+1. The bank or credit union records it as yours, and you can take it back out.
+2. It lends much of the money out to other people and businesses, and charges them interest.
+3. It pays you a smaller amount of interest for the use of your money.
+4. The government insures it. At an FDIC bank or a federally insured credit union, you're covered up to **$250,000** for each depositor, at each institution, in each ownership category. If the bank fails, you get your money.
+You don't have to have much. Many banks and credit unions offer youth accounts with no monthly fee. Ask first, because a fee can be bigger than the interest.
+@src FDIC: Deposit Insurance at a Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
+@src NCUA: Share Insurance Coverage | https://ncua.gov/consumers/share-insurance-coverage
+
+@item 3g | Giving
+@todo if this is one of your FIVE: discuss charitable giving. Explain its purpose and your own thoughts about it.
+People give for many reasons: faith, gratitude, a cause that touched their family, or simply because someone needs help now. You can give money, time, blood when you're old enough, or things in good condition. Whether you give, and to what, is your own choice.
+**Give so that it works.** Search the name with the words "complaint" and "review." Look it up in the IRS Tax Exempt Organization Search. Ask how much of a gift goes to the program you care about. Be careful with anyone who rushes you, or wants gift cards, cash by wire or cryptocurrency.
+@q A caller says a flood relief fund needs your answer in the next ten minutes. What do you do?
+@a Hang up kindly. A real charity will still need help tomorrow. Look it up yourself, and give through its own site if it checks out.
+@src FTC: Before Giving to a Charity | https://consumer.ftc.gov/articles/giving-charity
+
+@item 3h | Managing money better
+@todo if this is one of your FIVE: explain what you can do to manage your money better.
+Skip "spend less, save more." Choose one habit so small and so clear that you could check it off.
+- "On the day I get money, a quarter of it goes in the envelope before anything else."
+- "I check my balance every Sunday evening."
+- "Anything over $20 waits a week."
+Try one during your 13 weeks. Then you'll have evidence, not only an opinion.
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@section 4 | Saving and investing | Five ideas that explain most of it.
+
+@item 4a | Saving or investing?
+@todo explain the differences between saving and investing, and give reasons for using one over the other.
+|Saving|Investing|
+|Keeps money safe and close|Buys something that might grow|
+|Insured up to the limit|Not insured. You can lose some or all of it|
+|Grows slowly|Can grow more over many years, with drops along the way|
+|For emergencies, and for goals within a few years|For goals many years away|
+**The question that decides it is "When will I need this money?"** The SEC's booklet warns against risky investments for goals less than about five years away, because you might be forced to sell in a bad year. It also says to have savings for emergencies, and to pay off high-interest debt, before you invest.
+@q Someone saving for a car in one year says a savings account is "too slow." What would you tell them?
+@a With one year to go, being safe matters more than being fast. If investments fall 20% that spring, there's no time to recover, and there's no car.
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+@src Investor.gov: Saving and Investing for Students | https://www.investor.gov/sites/investorgov/files/2023-09/Pub%20075%20-%20Saving%20and%20Investing%20for%20Students%20-%20R1_0.pdf
+
+@item 4b | Return and risk
+@todo explain return on investment and risk, and how they're related.
+**Return** is what you gain or lose, compared with what you put in. Put in $200, end with $230, and you gained $30. That's $30 ÷ $200, a 15% return. End with $180 and it's a loss of 10%.
+**Risk** is the chance that it turns out worse than you expected, including losing everything.
+**How they're related:** nobody takes extra risk for nothing, so investments that could pay more also have more ways to go wrong. More risk makes a bigger return *possible*, and never certain. So if somebody offers you a high return with no risk, one of those two things isn't true.
+!html <figure class="fig"><img src="assets/fig/pm-risk.svg" alt="Five steps rising from left to right: insured savings, a CD or savings bond, a mix of bonds, a stock fund, and one stock. The line above each step gets rougher as the steps get higher." loading="lazy"><figcaption>From steady to rough. Even the first step has a risk: prices may rise faster than your savings.</figcaption></figure>
+Now test it. This market is pretend, and the lesson about time is real.
+!play pm-market
+@discuss why a 25-year-old and a 64-year-old might make different choices with the same $1,000.
+@q Your cousin put $100 into one stock and doubled it in a month. Was it a good decision?
+@a It was a good result. To judge the decision, ask what else could easily have happened. If half the possible futures were bad, your cousin was lucky, and luck doesn't repeat on request.
+@src Investor.gov: risk and return | https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/risk-and-return
+
+@item 4c | Simple and compound interest
+@todo explain simple interest and compound interest.
+**Simple interest** is paid only on the money you put in. **Compound interest** is paid on the money you put in *and* on the interest it has already earned.
+|$100 at 5% a year|Simple|Compound|
+|After 1 year|$105|$105|
+|After 2 years|$110|$110.25|
+|After 10 years|$150|$162.89|
+|After 30 years|$250|$432.19|
+!html <figure class="fig"><img src="assets/fig/pm-compound.svg" alt="A graph of 100 dollars at 5 percent over 30 years. The simple interest line is straight and reaches 250 dollars. The compound line curves up and reaches 432 dollars. For the first ten years they're close together." loading="lazy"><figcaption>That extra 25 cents in year 2 doesn't look like much. Give it time.</figcaption></figure>
+## A shortcut worth knowing
+The **rule of 72**: divide 72 by the yearly rate, and you get roughly how many years money takes to double. At 6%, that's about 12 years. It works on debt too. A card at 24% can double what you owe in about 3 years, if you never pay.
+!play pm-race
+@q Why does starting at 15 beat starting at 35, even if the later saver puts in much more?
+@a The early money has more years to earn interest on its interest. The biggest growth comes at the end, and you only reach the end by starting early.
+@src Investor.gov: What is compound interest? | https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest
+
+@item 4d | Diversification
+@todo explain what diversification is.
+**Diversification** means spreading your money so that one piece of bad news can't sink you. Imagine a town with an umbrella stand and a sunscreen stand. Own one, and the weather decides your year. Own half of each, and you'll do all right either way.
+You can spread money three ways: across many companies, across different kinds of businesses, and across different kinds of investments, such as stocks, bonds and cash.
+**What it can't do:** it can't protect you from everything. When the whole market drops, a diversified fund drops too. It lowers the chance of losing everything.
+@q Someone owns stock in five different airlines. Are they diversified?
+@a Not very. One storm season, fuel spike or strike can hurt all five at once. Real spreading means owning things that don't all have a bad day for the same reason.
+@src Investor.gov: Saving and Investing for Students | https://www.investor.gov/sites/investorgov/files/2023-09/Pub%20075%20-%20Saving%20and%20Investing%20for%20Students%20-%20R1_0.pdf
+
+@item 4e | Why save for retirement now?
+@todo explain why it's important to save and invest for retirement.
+Someday you may not want to work, or may not be able to. You could live 20 or 30 years after that, and the bills keep coming.
+- **Social Security helps, but it isn't meant to be everything.** On average it replaces about **40%** of what a person earned. The full retirement age is 67 for people your age. You can start at 62 and get less, or wait until 70 and get more.
+- **Prices rise.** Money has to grow just to keep buying the same groceries.
+- **Time is the biggest helper.** You saw it in the race above.
+- **Some jobs add money when you do.** It's called a match. If you ever have a job that offers one, ask how to get all of it.
+Saving for retirement at 16 doesn't have to mean opening an account. It can mean learning how it works, so that you say yes on the first day of your first full-time job.
+@q If you could tell your 25-year-old self one thing about this, what would it be?
+@a There's no single answer. A strong one names an action and a date, such as "sign up for the plan in your first week, before you get used to the bigger paycheck."
+@src Social Security Administration: Retirement Ready, ages 18 to 48 | https://www.ssa.gov/myaccount/assets/materials/workers-18-48.pdf
+@src Investor.gov: What is compound interest? | https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest
+
+@section 5 | Six places money can go | Explain what each one is, and how it works.
+
+@item 5a | Common stocks
+@todo explain what common stocks are and how they work.
+**A share of common stock is a small piece of a company.** You're a part owner, and you usually get a vote on some big decisions.
+- **You can gain two ways:** the price rises and you sell for more, or the company shares some profit with you, called a **dividend**.
+- **You can lose:** the price can fall below what you paid. If the company fails, lenders and bondholders are paid before stockholders, and there may be nothing left.
+Stocks as a group have grown more than savings or bonds over many decades. Any single one can go to zero.
+@src Investor.gov: risk and return | https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/risk-and-return
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@item 5b | Mutual funds
+@todo explain what mutual funds are and how they work.
+**A mutual fund pools money from many people**, and professionals use it to buy a whole basket of stocks, bonds or both. You own shares of the basket. With one small purchase you own a sliver of dozens or hundreds of things, so it's an easy way to diversify.
+- **You gain or lose** as the value of the basket goes up or down. A fund isn't insured.
+- **You pay fees** every year. They look small and they add up. An **index fund** copies a list, such as 500 large companies, and usually charges less than a fund where managers pick.
+@q Two funds hold nearly the same basket. One charges 1.0% a year and the other 0.1%. Why does it matter?
+@a The fee comes out every year, in good years and bad ones, and it also takes away the growth that money would have earned. The SEC's booklet says that when two funds are alike, the one with lower costs will generally leave you with more.
+@src Investor.gov: Saving and Investing for Students | https://www.investor.gov/sites/investorgov/files/2023-09/Pub%20075%20-%20Saving%20and%20Investing%20for%20Students%20-%20R1_0.pdf
+
+@item 5c | Life insurance
+@todo explain what life insurance is and how it works.
+**It's a contract.** The owner pays the insurance company a regular amount, the **premium**. When the insured person dies while the policy is active, the company pays a set amount, the **death benefit**, to the people the owner named, the **beneficiaries**.
+It's here, among the savings and investments, because some kinds also build up a **cash value** over time. The main job is still protection: replacing an income that other people depend on. See 6d for the two main kinds.
+@src NAIC: Life Insurance Buyer's Guide | https://content.naic.org/sites/default/files/publication-lig-lp-consumer-life.pdf
+
+@item 5d | Certificate of deposit
+@todo explain what a certificate of deposit (CD) is and how it works.
+**You promise to leave your money alone for a set time**, from a few months to about five years. In return, the bank or credit union promises a set interest rate, usually higher than a savings account pays. When the time is up, the CD **matures**, and you get your money plus the interest.
+Take it out early and you pay a penalty, often some of the interest. A CD is insured the same way a savings account is.
+**Good for:** money you'll need on a date you know, and not before.
+@src Investor.gov: Saving and Investing for Students | https://www.investor.gov/sites/investorgov/files/2023-09/Pub%20075%20-%20Saving%20and%20Investing%20for%20Students%20-%20R1_0.pdf
+@src FDIC: Deposit Insurance at a Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
+
+@item 5e | Savings account
+@todo explain what a savings account is and how it works.
+**It's a safe place that pays you a little, and gives your money back when you ask.** You can add or take out money at any time, the interest is usually compounded, and it's insured up to $250,000. The rate can change whenever the bank decides.
+**Good for:** a cushion for emergencies, and goals within the next few years. Look for no monthly fee and no minimum balance.
+At a credit union, you're a member and a part owner, so your deposit is called a share, and your interest is called a dividend. It works the same way for you.
+@q If savings accounts pay so little, why does nearly everyone need one?
+@a Because its job isn't growth. Its job is to be there on the day the car breaks, so that you don't have to borrow or sell something in a bad year.
+@src FDIC: Deposit Insurance at a Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
+@src NCUA: Share Insurance Coverage | https://ncua.gov/consumers/share-insurance-coverage
+
+@item 5f | U.S. savings bond
+@todo explain what a U.S. savings bond is and how it works.
+**You lend money to the U.S. government, and it pays you back with interest.** Savings bonds are sold today as electronic records on the government's own site, TreasuryDirect.gov. You can own one as a minor.
+|Kind|How it grows|
+|Series EE|Earns a set rate, and the Treasury guarantees it will double if you keep it 20 years|
+|Series I|Earns a fixed rate plus a part that changes with inflation, twice a year|
+- You can buy up to **$10,000** of each kind in a calendar year, and as little as $25.
+- They're meant for years, not months. You can't cash one in the first **12 months**. If you cash one before **five years**, you give up the last three months of interest.
+- You pay no state or local tax on the interest, and federal tax can wait until you cash it.
+**Found an old paper bond in a drawer?** It may still be good. Paper bonds were a common gift, and the Treasury's site can tell you what one is worth.
+@src Investor.gov: Savings bonds | https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/savings
+@src NerdWallet: What is a savings bond? | https://www.nerdwallet.com/banking/learn/savings-bond
+
+@section 6 | Insurance | Pay a little on purpose, so one bad day can't take everything.
+
+@item 6a | Automobile insurance
+@todo explain why people might buy automobile insurance, and how it works.
+**Why:** a crash can cost far more than the car, especially if someone is hurt. Most states also require liability coverage by law.
+**How insurance works, in general:** many people each pay a **premium**. The company uses that pool to pay the few who have a loss. A **deductible** is the part you pay first. A higher deductible usually means a lower premium.
+|Coverage|What it pays for|
+|Liability|Injuries and damage you cause to others|
+|Collision|Your own car, after a crash|
+|Comprehensive|Your own car, after theft, hail, fire or a deer|
+|Uninsured or underinsured motorist|Your losses, when the driver at fault has little or no insurance|
+|Medical payments or PIP|Treatment for you and your passengers|
+If you borrow money to buy a car, the lender will usually require collision and comprehensive.
+@src NAIC: What Does Auto Insurance Cover? | https://content.naic.org/article/what-does-auto-insurance-cover
+
+@item 6b | Health insurance
+@todo explain why people might buy health insurance, and how it works.
+**Why:** one broken leg or one night in a hospital can cost thousands of dollars. Insurance also makes it easier to get checkups, which catch problems while they're small.
+!html <figure class="fig"><img src="assets/fig/pm-health.svg" alt="A bar showing a 9,000 dollar bill. You pay the first 1,500 as the deductible, then 20 percent of the rest, which is another 1,500. The plan pays 6,000. Your share is 3,000 dollars. The premium, deductible, coinsurance and out-of-pocket limit are explained below the bar." loading="lazy"><figcaption>One sample plan: $1,500 deductible, 20% coinsurance, $5,000 yearly limit.</figcaption></figure>
+A **copay** is a flat amount for a visit, such as $20. Preventive care, such as many vaccines and yearly checkups, is usually free on most plans.
+**Where people get it:** from an employer, through HealthCare.gov or a state marketplace, or from a public program. Medicaid is free or low-cost coverage for many people with low incomes. CHIP covers children in families that earn too much for Medicaid, and never costs a family more than 5% of its income. You can apply for either one at any time of year.
+@q Plan A costs $100 a month more than Plan B, and its deductible is $2,500 lower. Who might choose each?
+@a A costs $1,200 more a year for sure. Someone who expects a lot of care may come out ahead with A. Someone healthy, with $2,500 or more in savings, might take B. Someone healthy with no savings is taking a real chance with B.
+@src HealthCare.gov: Your total costs for health care | https://www.healthcare.gov/choose-a-plan/your-total-costs/
+@src HealthCare.gov: Children's Health Insurance Program | https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/
+
+@item 6c | Homeowner's or renter's insurance
+@todo explain why people might buy homeowner's or renter's insurance, and how it works.
+**Why:** a fire or a burst pipe can take everything you own in an hour. If someone is hurt in your home, you may have to pay.
+|Part|Homeowner's|Renter's|
+|The building|Yes|No. That's the landlord's policy|
+|Your belongings|Yes|Yes|
+|If someone is hurt, or you damage something of theirs|Yes|Yes|
+|A place to stay while repairs are done|Usually|Usually|
+**Floods and earthquakes usually aren't covered.** They need separate insurance, and that surprises people every year.
+**Two ways to pay you back:** *replacement cost* pays for a new one. *Actual cash value* pays what your used one was worth. A five-year-old laptop shows the difference.
+**Free and useful:** walk through your home and list or photograph what you own. Keep a copy somewhere else.
+@src NAIC: Understanding Your Homeowners or Renter's Policy | https://content.naic.org/article/consumer-insight-understanding-your-homeowners-or-renters-policy
+
+@item 6d | Whole life and term life insurance
+@todo explain why people might buy whole life insurance and term life insurance, and how each works.
+**Why:** somebody depends on their income or their care. The death benefit can pay for housing, child care, school, debts or a funeral.
+||Term life|Whole life|
+|How long|A set number of years, such as 20|Your whole life, as long as you pay|
+|Price for the same payout|Lower|Much higher|
+|Cash value|Usually none|Builds slowly, and you can borrow against it|
+|If you outlive it|It ends and pays nothing|It doesn't end|
+|Often chosen by|Families with children at home or a mortgage|People who want lifetime coverage or who like the cash value|
+Neither one is "the smart one." It depends on how long someone will need the protection, and what the family can pay every month without fail.
+Now protect a household for a year, on a budget that can't cover everything.
+!play pm-year
+@q Does a single 19-year-old with no children need life insurance?
+@a Usually not much, because nobody depends on that income. It changes if they help pay their family's rent, or if someone signed a loan with them. "Who would be in trouble without this paycheck?" is the question to ask.
+@src NAIC: Life Insurance Buyer's Guide | https://content.naic.org/sites/default/files/publication-lig-lp-consumer-life.pdf
+
+@section 7 | Borrowing | Loans, cards, credit reports, and the way out of debt.
+
+@item 7a | Loans, interest and APR
+@todo explain what a loan is, what interest is, and how the annual percentage rate (APR) measures the true cost of a loan.
+**A loan** is money you use now and promise to pay back. **Interest** is the price of using it. The amount you borrowed is the **principal**.
+**APR**, the annual percentage rate, puts the interest **and** the lender's fees into one yearly number. The law makes lenders tell you the APR before you sign, so you can compare loans fairly.
+!html <figure class="fig"><img src="assets/fig/pm-apr.svg" alt="Two 1,000 dollar loans paid back over one year. Loan A charges 12 percent interest and no fee, costs 66 dollars and has a 12 percent APR. Loan B charges 8 percent interest and a 60 dollar fee, costs 104 dollars and has a 20 percent APR." loading="lazy"><figcaption>The lower interest rate was the more expensive loan.</figcaption></figure>
+Three things set the total cost: the APR, how much you borrow, and **how long you take**. A longer loan has a smaller payment and a bigger total.
+@q Loan 1 is 7% for 3 years. Loan 2 is 7% for 6 years. The monthly payment on Loan 2 is lower. Which costs more?
+@a Loan 2. The rate is the same, but you pay it for twice as long. Ask for the "total of payments" on both.
+@src CFPB: interest rate and APR | https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/
+
+@item 7b | Ways to borrow
+@todo explain the different ways to borrow money.
+|Way|How it works|Watch for|
+|Bank or credit union loan|A set amount, a set payment and an end date|Fees, and whether the rate can change|
+|Car loan or mortgage|The car or house backs the loan|Miss enough payments and you can lose it|
+|Student loan|Pays for school, usually repaid after you leave|How much you'll owe for each year of school|
+|Credit card|Borrow and repay again and again, up to a limit|High interest if you don't pay in full|
+|Pay-later plan at checkout|The price is split into a few payments|Several at once are easy to lose track of|
+|Family or friend|Whatever you agree on|Put it in writing. The friendship is at stake|
+|Payday loan|A small loan, due on your next payday|A $15 fee per $100 for two weeks is an APR of almost **400%**|
+**Before you borrow, ask:** Can I wait and save? Is there a cheaper way? What will I pay in total? What happens if I miss a payment?
+!play pm-borrow
+@q A payday loan's fee is "only $15 on $100." Why does the CFPB call that expensive?
+@a You're paying 15% for two weeks. If you borrowed that way all year, it would be 26 fees. The APR makes that visible, and nearly 400% is far above most credit cards.
+@src CFPB: What is a payday loan? | https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/
+
+@item 7c | Charge, debit and credit cards
+@todo explain the differences between a charge card, a debit card and a credit card. What are the costs and pitfalls of using these tools? Explain why it's unwise to make only the minimum payment on a credit card.
+!html <figure class="fig"><img src="assets/fig/pm-cards.svg" alt="Three cards. A debit card uses your own money straight from your bank account. A credit card uses borrowed money, and you may pay some or all of the bill. A charge card uses borrowed money, and the whole bill is due, usually every month." loading="lazy"><figcaption>Same plastic, three different promises.</figcaption></figure>
+|Card|Costs|Pitfalls|
+|Debit|Overdraft fees if you spend more than you have|A thief spends your own money, so report a lost card at once. It usually doesn't build credit|
+|Credit|Interest on what you don't pay, late fees, sometimes a yearly fee|Easy to spend money you don't have yet|
+|Charge|Late fees, and often a high yearly fee|The whole bill is due at once|
+## If a card is lost or stolen
+|You report it|Credit card: the most you can owe|Debit card: the most you can lose|
+|Before anyone uses it|$0|$0|
+|Within 2 business days|$50|$50|
+|Later, but within 60 days of your statement|$50|$500|
+|More than 60 days after your statement|$50|All the money taken, and maybe more|
+That's the law's limit. Either way, call the moment you notice.
+## Why the minimum is a trap
+The minimum payment mostly covers this month's interest. Very little touches what you owe. Take **$1,000 at 24% APR**, with a minimum of 1% of the balance plus interest, or $25 if that's more:
+|You pay|Time to zero|Interest|
+|Only the minimum|6 years and 2 months|$887|
+|$50 a month|2 years and 2 months|$290|
+|$100 a month|1 year|$127|
+Look at your family's card statement, if they're willing. By law, it has to show a warning with how long the minimum would take.
+!play pm-min
+@discuss how you'd use a card so that you never pay interest on what you buy.
+@q If you pay your credit card bill in full by the due date every month, what does the borrowing usually cost?
+@a Usually nothing in interest on purchases. Cash advances are different: interest often starts the same day, with a fee on top.
+@src FTC: Comparing Credit, Charge, Secured Credit, Debit, or Prepaid Cards | https://consumer.ftc.gov/articles/comparing-credit-charge-secured-credit-debit-or-prepaid-cards
+@src FTC: Lost or Stolen Credit, ATM, and Debit Cards | https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards
+@src CFPB: Understanding minimum payments | https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_understanding-minimum-payments_guide.pdf
+
+@item 7d | Credit reports
+@todo explain credit reports, and how personal responsibility can affect your credit report.
+**A credit report is a record of how you've handled borrowed money.** Three large companies, Equifax, Experian and TransUnion, each keep their own. It lists your accounts, how much you owe, and whether you've paid on time. Lenders, landlords, insurers and some employers may look at it.
+**A credit score** is a number made from the report, usually from 300 to 850. Higher is better, and there are several kinds.
+!html <figure class="fig"><img src="assets/fig/pm-score.svg" alt="The five parts of a FICO score: payment history 35 percent, amounts owed 30 percent, length of history 15 percent, new credit 10 percent and credit mix 10 percent. Income, savings, race, religion, age, where you live and checking your own report are not in the score." loading="lazy"><figcaption>The first two bars are about two-thirds of the score, and both are habits.</figcaption></figure>
+## Where responsibility shows up
+- Pay on time, every time. Set a reminder or an automatic payment.
+- Use only a small part of your limit, and pay it all. You don't need to carry a balance to build credit. That's a myth, and an expensive one.
+- Apply for new credit only when you need it.
+- **Check your own report.** It's free every week from each company at **AnnualCreditReport.com**, and looking never lowers your score. Mistakes happen, and you have the right to dispute them.
+Not everything in a report is about being responsible. Illness, job loss and identity theft hurt people who did nothing wrong. That's one reason to check it.
+!play pm-credit
+@q You've never borrowed money. Do you have bad credit?
+@a No. You have no credit history, which is different. There's nothing to judge yet, so a lender may want other proof, such as steady rent payments or a job.
+@src FTC: Understanding Your Credit | https://consumer.ftc.gov/articles/understanding-your-credit
+@src myFICO: What's in your credit score? | https://www.myfico.com/credit-education/whats-in-your-credit-score
+@src myFICO: the balance myth | https://www.myfico.com/credit-education/blog/carry-credit-card-balance-myth
+@src FTC: Credit Scores | https://consumer.ftc.gov/articles/credit-scores
+@src myFICO: Understanding FICO Scores | https://www.myfico.com/credit-education-static/doc/education/myFICO_UYFS_Booklet.pdf
+
+@item 7e | Getting out of debt
+@todo explain ways to reduce or eliminate debt.
+1. **Stop adding to it.** Put the card away while you dig out.
+2. **List every debt:** who, how much, the APR and the minimum.
+3. **Pay every minimum**, so nothing is late.
+4. **Put every extra dollar on one debt.** Two good ways to choose which:
+|Method|How|Why people choose it|
+|Highest interest rate first|Attack the most expensive debt|Costs the least in total|
+|Smallest debt first|Clear a whole bill quickly|An early win keeps you going|
+5. When one is gone, roll its payment onto the next.
+**Other ways to help:** sell something, earn extra, cut a bill, or call the lender early and ask for a payment plan you can manage. Get the answer in writing. A **nonprofit credit counselor** can help build a plan. Walk away from any company that wants its fee before it has done the work, or promises to make all your debt vanish.
+Bankruptcy is a legal way out when nothing else can work. It can stay on a credit report for 10 years, but it exists because people sometimes need a new start.
+@q You have $300 in savings and $300 on a card at 25%. Should you pay it all off today?
+@a Paying it saves about $6 a month in interest. But then a flat tire goes right back on the card. Many people would pay most of it, keep a small cushion, and clear the rest next month.
+@src CFPB: Reducing Debt worksheet | https://files.consumerfinance.gov/f/documents/cfpb_ymyg-toolkit_reducing-debt-worksheet.pdf
+@src FTC: How To Get Out of Debt | https://consumer.ftc.gov/articles/how-get-out-debt
+@src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
+
+@section 8 | Your time | A list, a calendar, a week of real life and an honest look back.
+
+@item 8a | The prioritized to-do list
+@todo write a "to do" list of tasks or activities for the coming week, such as homework, chores and personal projects. List them in order of importance to you.
+> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+First empty your head onto paper. Then sort. **Important** and **due soon** are two different things.
+!html <figure class="fig"><img src="assets/fig/pm-matrix.svg" alt="A grid with four boxes. Matters and due soon: do it first, like a project due Friday. Matters but not due soon: give it a day, like emailing your counselor. Matters less but due soon: keep it small, like group messages. Neither: let it go, or save it for fun." loading="lazy"><figcaption>The top right box is where good weeks are won. Nothing reminds you to do those things.</figcaption></figure>
+- **Make each one doable.** "Science project" is a cloud. "Find three facts about bridges" is a task.
+- **Guess how long each one takes.** Then write down how long it really took. Most people guess short.
+- **Number them.** "They're all important" isn't an order. The requirement says important **to you**, so be ready to say why.
+@q "Email my counselor" takes five minutes and has no due date. Why might it belong near the top?
+@a Someone else needs time to answer, and other steps wait on the answer. Small tasks that start another person's clock are worth doing early.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 8b | The seven-day calendar
+@todo make a seven-day calendar or schedule. Put in your set activities first (school, sports practice, jobs, chores, Scout or place of worship or club meetings, and so on). Then plan when you'll do each task on your to-do list.
+1. Block out sleep, school and everything with a fixed time. Include travel and getting ready.
+2. Look at what's left. It's usually less than you thought.
+3. Put the hard, important tasks where you have the most energy, not only where there's a gap.
+4. Leave some space empty. Something will come up, and that's what the space is for.
+5. Put in rest and fun on purpose.
+If your days change a lot, or you live in two homes, or you care for someone, make the calendar show your real week. That's the skill.
+!play pm-week
+@q Your list needs 9 hours, and your calendar has 6 free. What are your choices?
+@a Do fewer things, do some of them smaller, ask for help, or move something to next week on purpose. Squeezing 9 hours into 6 only means that the week chooses for you.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 8c | Live it, with a diary
+@todo follow the schedule for one week. Keep a daily diary or journal of when you completed each task on your list, compared with when you'd scheduled it.
+> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Two minutes each evening is enough. Here's a pattern to copy, with your own days and tasks:
+|Task|Planned|Done|What happened|
+|Return library book|Mon 4:00|Mon 4:10|Fine|
+|Math study, part 1|Tue 7:00|Wed 8:30|Practice ran late|
+|Clean room|Sun 2:00|Not done|Chose a family dinner, no regrets|
+Write down the misses too. They're the useful part.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 8d | Review it
+@todo review your to-do list, your seven-day schedule and your diary with your counselor. Discuss when the schedule worked and when it didn't, and what you'd change if you did the same things again.
+Look for the reasons behind the misses:
+- **The guess was wrong.** The task took twice as long. Fix: use your real times next week.
+- **The spot was wrong.** You planned essay writing for 9 PM. Fix: match the task to your energy.
+- **Life happened.** Fix: leave more space.
+- **You didn't want to do it.** Fix: make the first step tiny, or ask whether it belongs on the list.
+@discuss one change you'd make, and the line in your diary that shows why.
+@q Your friend finished everything on their list, and you finished 7 of 10. Who managed their time better?
+@a You can't tell yet. Were your 7 the ones that mattered most? Did their list have anything hard on it? Finishing the right things counts for more than finishing all things.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@section 9 | A project on paper | Plan it as if it's real. You don't have to carry it out.
+
+@item 9a | Goal, timeline and description (9a to 9c)
+@todo write a project plan that shows these steps, including the result you want. This project stays on paper. You could use a camping trip, a community service project, a school or religious event, or an annual patrol plan. (9a) Define the project: what is your goal? (9b) Make a timeline that shows the steps you need to take from beginning to completion. (9c) Describe your project.
+> **Sheet to print or fill in:** [Project plan on paper](sheets/project-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Goal.** Write it so that you could prove you reached it. "Have a good campout" can't be checked. "Take 8 Scouts to a state park for one night, for under $20 each, and cook three meals" can.
+**Timeline.** Start at the date that can't move and work backward.
+!html <figure class="fig"><img src="assets/fig/pm-timeline.svg" alt="A bar chart for a family game day, planned over six weeks. Asking to use the field and listing gear come first, then the budget, invitations, supplies, jobs, reminders and a weather check, the day itself, and thank-you notes and final costs afterward." loading="lazy"><figcaption>A sample: a family game day. Some steps overlap, and some have to wait for others.</figcaption></figure>
+**Description.** Who, what, where, when, why and how, in a paragraph or two. A stranger should be able to read it and picture the day.
+!play pm-plan
+@discuss the result you want, and how you'd know that you reached it.
+@q Which step on your timeline would delay everything if it slipped by a week?
+@a Usually it's a yes from someone else: permission, a reservation or a key helper. Those go first, because you can work faster but you can't make another person answer faster.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@item 9d | Resources and budget (9d and 9e)
+@todo finish the plan: (9d) list your resources, and say how each one will help you reach your goal. (9e) Make a budget for your project.
+**Resources** are people, places, tools, information and money. Don't stop at the name. Say what each one does for the goal.
+|Resource|How it helps|
+|Mx. Okoro, school custodian|Knows where the tables are, and unlocks the gym|
+|Troop trailer|Carries tents, so we don't need a third car|
+|Park website|Fees, fire rules and a map|
+**Budget.** List every cost and every source of money. Get real prices for the two or three biggest items. Add about 10% for surprises. Then divide by the number of people, and ask whether everyone could pay it. If not, what would you cut, borrow or raise money for?
+**Which project?** Choose one you'd like to do someday. If you're near Life rank, this is good practice for planning an Eagle project, but the real Eagle proposal has its own workbook and its own approvals.
+@q Your budget says $25 each, and you know that's hard for two Scouts in your patrol. What can a good plan do?
+@a Lower the price for everyone: a simpler menu, borrowed gear, a closer park. Or build in help that nobody has to ask for in public, such as troop funds or a fundraiser that covers part of every Scout's cost.
+@src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
+
+@section 10 | A career you might want | What it takes, what it costs, and how you'd pay for it.
+
+@item 10a | Choose a career and explore it
+@todo choose a career you might want to enter after high school or college, and discuss it with your counselor: the qualifications, education, skills and experience it needs.
+Start with the **Occupational Outlook Handbook** from the Bureau of Labor Statistics. It's free, and it covers hundreds of jobs: what people do, how they get in, what they earn and whether the field is growing.
+|What to find|An example: electrician|
+|Education|High school diploma or the equivalent|
+|Training|A 4- or 5-year apprenticeship, about 2,000 paid hours a year plus classes|
+|License|Required in most states|
+|Skills|Troubleshooting, critical thinking, working with customers, stamina|
+|Middle pay|$63,190 a year in May 2025|
+|Outlook|Expected to grow 9% from 2025 to 2035, much faster than average|
+Then talk with someone who does the job. Ask what surprised them, what they'd do differently, and what a dull Tuesday looks like.
+Pay isn't the only reason to choose, but it's worth knowing. In 2025, full-time workers age 25 and older had these middle weekly earnings: high school diploma $966, associate's degree $1,135, bachelor's degree $1,578. Those are middles, so many people earn more or less, and some trades pay more than many jobs that need a degree.
+@q Two people both say they want to "work with animals." One will need about 8 years of college, and the other could start this summer. What does that tell you?
+@a "Working with animals" is an interest, not a career. Veterinarian, groomer, zookeeper and farm worker have very different paths. Pick one job title, so that you can look up real requirements.
+@src BLS: Occupational Outlook Handbook, electricians | https://www.bls.gov/ooh/construction-and-extraction/electricians.htm
+@src BLS: Education pays, 2025 | https://www.bls.gov/careeroutlook/2026/data-on-display/education-pays.htm
+
+@item 10b | What it costs, and how you'd pay
+@todo explain the costs that come with that career, such as tuition, school or training supplies, and room and board. Explain how you could prepare for those costs, and how you might make up for any shortfall.
+**First, the costs.** Average published tuition and fees for one school year, 2026 to 2027:
+|Kind of school|Published price|Average after grants, first-year students|
+|Public two-year college, local|$4,210|Grants cover it, on average|
+|Public four-year, in your state|$12,290|About $1,920|
+|Public four-year, out of state|$32,730|Not listed|
+|Private nonprofit four-year|$46,350|About $17,280|
+The last column is an average, and your own number could be higher or lower. Then add what it leaves out: books, tools, travel, and a place to live and eat. An **apprenticeship** turns it around: you're paid while you learn.
+**Then, the ways to pay, in the order to try them:**
+1. **Make it cost less.** Live at home, start at a community college, earn college credit in high school, or choose a program with paid training.
+2. **Money you don't pay back.** Grants and scholarships. Fill out the FAFSA form, because it opens the door to federal, state and school aid. It becomes available each October 1, it's free, and you should never have to pay for help with it.
+3. **Money you earn.** Savings, a summer job, work-study, an employer that helps with tuition, or military service.
+4. **Money you borrow.** Federal student loans usually come before private ones. Borrow what you need, not what you're offered.
+A **shortfall** is what's left after all of that. Name yours, in dollars, and say what you'd do about it.
+!play pm-gap
+@discuss what you could do this year that would make the cost smaller.
+@q A school with a $46,000 price offers you a $30,000 grant. Another costs $13,000 and offers nothing. Which is cheaper?
+@a The $13,000 school, by $3,000 a year, before you add living costs. A large grant feels like winning, so compare what you'd really pay, for every year, side by side.
+@src College Board: Trends in College Pricing | https://research.collegeboard.org/trends/college-pricing/highlights
+@src Federal Student Aid: Do You Need Money for College or Career/Trade School? | https://studentaid.gov/sites/default/files/do-you-need-money.pdf
+
+@after
+## A plan for finishing
+|When|What|
+|This week|Requirement 2a and 2b: write the budget and balance it. Show your counselor, then start tracking|
+|Weeks 1 to 3|Requirement 1: choose the purchase, hold the family talk, gather prices|
+|Weeks 3 to 5|Requirements 4 and 5: explain each idea out loud to someone at home|
+|Weeks 5 to 7|Requirements 6 and 7|
+|Week 8|Requirement 8: one full week of list, calendar and diary|
+|Weeks 9 to 11|Requirements 9 and 10|
+|Week 12|Requirement 3: choose your five|
+|Week 13 and after|Requirement 2c and 2d: finish the record, compare, and meet your counselor|
+## A tracking page to copy
+|Week of|Income, planned|Income, actual|Spent, planned|Spent, actual|Saved, planned|Saved, actual|Notes|
+|March 2|$20|$14|$12|$15|$8|$0|Rain, no yard work|
+|March 9||||||||
+## Words worth knowing
+- **Premium:** what you pay to keep insurance going.
+- **Principal:** the money you borrowed or put in, before interest.
+- **Inflation:** prices rising over time, so each dollar buys less.
+- **Asset and debt:** what you own, and what you owe.
+## Related guides
+[American Business](american-business.html) covers stocks, loans and insurance from a company's side. [Communication](communication.html) helps with the family talk and the counselor meetings. [Cooking](cooking.html) has the menu and grocery budget. For protecting your accounts, see [Cybersecurity](cybersecurity.html).

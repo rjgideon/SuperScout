@@ -33,7 +33,7 @@ Body lines: '## h3', '- bullet', '1. step', '| a | b |' table rows (first row = 
   '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
 Inline: **bold**, [text](url)
 """
-import hashlib, html, os, re, sys
+import hashlib, html, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
@@ -267,6 +267,7 @@ def stamp(page):
 def head(title, desc, guide='', here='', home=False):
     b = '' if home else 'index.html'
     nav = [('ranks', b + '#ranks', 'Ranks'), ('badges', b + '#badges', 'Merit badges'), ('activities', 'activities.html', 'Activities'),
+           ('sheets', 'sheets/index.html', 'Sheets'),
            ('counselors', b + '#counselors', 'For counselors'), ('about', b + '#about', 'About')]
     links = '\n'.join('<a href="%s"%s>%s</a>' % (u, ' aria-current="true"' if k == here else '', t) for k, u, t in nav)
     return '''<!doctype html>
@@ -306,7 +307,7 @@ def foot(js='', home=False):
 <footer class="site-footer">
 <div class="wrap">
 <p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout, rjgideon.github.io/SuperScout. <a href="%s#sharing">Free to share, not for sale</a>.</p>
-<nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="activities.html">Activities</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
+<nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="activities.html">Activities</a><a href="sheets/index.html">Sheets</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
 </div>
 </footer>
 <script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
@@ -484,6 +485,8 @@ def main():
     unused = set(GAMES) - {g for r in ranks + badges for g in r['used']}
     if unused: print('NOT PLACED:', ', '.join(sorted(unused)))
     print('total activities', total)
+    sys.stdout.flush()
+    subprocess.run([sys.executable, os.path.join(TOOLS, 'sheets.py')], check=True)  # sheets last, so their links to guides match
 
 
 if __name__ == '__main__':

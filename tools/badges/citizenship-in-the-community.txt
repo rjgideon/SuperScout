@@ -1,0 +1,332 @@
+@badge citizenship-in-the-community | Citizenship in the Community | How your town really works, who decides what, and how one Scout with a good question can make it better.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group citizenship
+@card Move the money until a divided neighborhood can agree, balance a town budget for three years, and find out who really fixes that pothole.
+@official https://www.scouting.org/merit-badges/citizenship-in-the-community/
+@notice Checked December 24, 2026 against Scouting America's Citizenship in the Community page. This badge is required for Eagle, with no "or" choice.
+@notice Several parts need a yes **before** you act. You need your counselor's and your parent or guardian's approval for the interview (4b), the movie (5) and contacting the charity (7c). A meeting that isn't on the list in 3a must also be approved in advance.
+@intro **Start three things this week.** Look up when your city council, school board or county commissioners meet. Email your counselor about the interview. List three charities. Those three have waiting time built in, and everything else can fit around them.
+@intro **What takes longest:** the eight volunteer hours in requirement 7. They must happen while you're working on the badge, with the one charity you picked. Hours from last summer don't count. Many groups also have age limits or an orientation, so call early.
+@intro **Traps that catch Scouts:** a map with driving times but no walking or biking times; a government chart that doesn't say who is elected and who is appointed; an interview with no question about how young people can help; and a charity that turns out not to take volunteers your age.
+
+@section 1 | What a good citizen does | Rights you have, duties you owe, and what you choose to give.
+
+@item 1 | Citizenship in your community
+@todo discuss with your counselor what citizenship in the community means and what it takes to be a good citizen there. Cover the rights, duties and obligations of citizenship, and explain how you can show good citizenship in your community, your Scouting unit, your place of worship (if you have one) or your school.
+In this badge, being a citizen of a community means being a **member who takes part**. You belong because you live, learn, play or worship there. You use the sidewalks, the library and the 911 system, and you have a share in looking after them.
+The word also has a legal meaning: being a citizen of a country. Some rights are tied to that. Many are not. Both meanings come up in this requirement, so keep them separate when you talk.
+!html <figure class="fig"><img src="assets/fig/cc-rights.svg" alt="Four columns. Rights everyone has: speak your mind, follow any faith or none, gather peacefully, ask officials for change, a fair process in court. Tied to citizenship: vote in federal and state elections at 18, serve on a jury at 18, hold many elected offices. Required by law: obey the laws, pay taxes you owe, go to school, answer a jury summons, tell the truth in court. Up to you: vote and know why, volunteer, look out for neighbors, speak up and listen, leave places better." loading="lazy"><figcaption>The first two columns are what you receive. The last two are what you give back.</figcaption></figure>
+## Rights
+A right is something the government must respect. The First Amendment protects speech, religion, the press, peaceful gatherings and asking the government to fix a problem. The Constitution also promises "any person" a fair legal process. It says person, not citizen, and the Supreme Court has read it that way since the 1880s.
+Voting is different. For federal and state elections you must be a U.S. citizen, 18 by Election Day, a resident, and registered (North Dakota has no registration). A few towns let noncitizens vote in local elections.
+## Duties and obligations
+People use these two words in different ways. A handy way to sort them is to ask, **"What happens if I don't?"**
+|If you skip it|Then|Examples|
+|The law can step in|It's required|Obeying laws, paying taxes you owe, going to school, answering a jury summons|
+|Nothing legal happens, but the community gets weaker|It's a responsibility|Voting, volunteering, staying informed, helping a neighbor|
+- **Voting isn't required.** No law makes anyone vote in any U.S. election.
+- **Jury duty is.** If a court sends you a summons, you must answer. For a federal jury you must be a U.S. citizen, at least 18, and have lived in the district for a year. State courts set their own rules.
+- **School is required too.** Depending on the state, you must start between ages 5 and 8 and stay until somewhere from 16 to 19. School attendance may be the first legal duty you ever had.
+- **Taxes start sooner than you think.** In a place with a sales tax, you pay it on a pair of socks. A paycheck from a summer job can be taxed, too.
+- **Selective Service** is the list the country would use if Congress ever brought back a military draft. There's no draft now. The law covers most men ages 18 through 25, citizens and most immigrants. Until December 18, 2026, they had to sign themselves up. On that date, a new law made registration **automatic**, using records the government already has. Women aren't registered. The change is brand new, so check [sss.gov](https://www.sss.gov/) for what to do when your time comes.
+## Showing it where you are
+- **Community:** report a broken streetlight, learn your neighbors' names, go to one meeting.
+- **Scouting unit:** do your job on the duty roster before someone asks, and welcome the new Scout.
+- **Place of worship:** help with a meal, a cleanup or a class, if your family has one.
+- **School:** speak up when someone is left out, and vote in student elections.
+Now try being the person who starts something. Notice what happens when you do all the work yourself.
+!play cc-block
+@discuss one right you used this week without thinking about it, and one duty that somebody else did so that you could.
+@q Your friend says, "I pay no taxes and I can't vote, so I'm not really a citizen of this town yet." What would you say?
+@a They probably do pay tax, every time they buy something in a place with a sales tax. They use public services, and they must go to school. They can speak at a meeting, volunteer and ask officials for change right now. Voting is one tool out of many, and most of the others have no age limit.
+@src USAGov: who can and cannot vote | https://www.usa.gov/who-can-vote
+@src USAGov: is voting mandatory? | https://www.usa.gov/is-voting-required
+@src U.S. Courts: juror qualifications | https://www.uscourts.gov/court-programs/jury-service/juror-qualifications-exemptions-and-excuses
+@src Cornell Law School: who the Due Process Clause protects | https://www.law.cornell.edu/constitution-conan/amendment-5/persons-protected-by-the-due-process-clause-persons
+@src National Center for Education Statistics: school attendance laws | https://nces.ed.gov/programs/statereform/tab1_2-2023.asp
+@src Selective Service System: who needs to register | https://www.sss.gov/wp-content/uploads/2026/07/WhoNeedstoRegister.Final.pdf
+@src Spectrum News: registration became automatic on December 18, 2026 | https://spectrumlocalnews.com/us/snplus/politics/2026/12/18/men-military-draft-register-automatically
+@src Military Times: what is still unclear about automatic registration | https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/
+
+@section 2 | Map it and chart it | Where things are, and who is in charge of them.
+
+@item 2a | Map your community
+@todo use an electronic mapping tool or a paper map of your community to find and mark all four groups: (1) chief government buildings, such as city hall, the county courthouse and public works or services; (2) the fire station, police station and hospital nearest your home; (3) parks, playgrounds, recreation areas and trails; (4) historical or other points of interest. Record how far each one is from your home, with the driving time **and** the walking or biking time.
+> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+You need a map with marks on it and a list to go with it. Make the list first, so nothing gets missed.
+|Place|Group|Distance by road|Driving|Walking or biking|
+|City hall (these numbers are made up)|Government|1.8 miles|6 minutes|36 minutes walking|
+|Station 4|Safety|0.9 miles|3 minutes|5 minutes biking|
+|Mill Pond Trail|Recreation|2.4 miles|7 minutes|14 minutes biking|
+## With an app
+Type your starting point and the place, then switch between the car, walking and bike symbols and write down each number. If you'd rather not save your home address in an app, start from the nearest corner. Traffic changes driving times, so write down the time of day too.
+## With a paper map
+A road bends, so don't measure in a straight line. Use the edge of a piece of paper, one straight bit at a time.
+!html <figure class="fig"><img src="assets/fig/cc-scale.svg" alt="Two steps. First, mark a paper strip along each straight section of a winding road from home to city hall. A dashed straight line between them is too short. Second, lay the strip on the map scale. It reads about 1.5 miles, or about 30 minutes of walking at 3 miles an hour." loading="lazy"><figcaption>Mark each bend on the paper, then read the total from the scale.</figcaption></figure>
+Then work out the time: **miles divided by speed, times 60**. A common estimate for walking is 3 miles an hour, so a mile takes 20 minutes. For easy riding in town, try 10 miles an hour, so a mile takes 6. If you use a wheelchair or walk at a different pace, time yourself on one known mile and use that.
+## Finding the less obvious places
+- **Public works** may be nowhere near city hall. Look on the city's website for "public works," "utilities" or "service center."
+- **The nearest hospital** and the nearest one with an emergency room can be different. Check.
+- **Historic places:** ask a librarian, look for markers, or search the National Register of Historic Places, which has listed more than 95,000 properties.
+- **Other points of interest** can be a mural, a market, a cemetery, a factory or the oldest tree in town.
+Practice on a made-up town first. Is the fastest way always by car?
+!play cc-map
+@q City hall is 2 miles away. The app says 6 minutes to drive, and you know you bike 10 miles an hour. Which one gets you to the front door first?
+@a Biking takes about 12 minutes, so the car looks twice as fast. Add 5 minutes to find a space and walk in, and it's nearly a tie. For short trips, the time at each end matters as much as the speed.
+@src National Park Service: National Register database | https://www.nps.gov/subjects/nationalregister/database-research.htm
+
+@item 2b | Chart your government
+@todo draw a chart of how your local **or** state government is organized. Show the top offices, and mark which ones are elected and which are appointed.
+> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Pick one: your city or town, your county, or your state. Local is usually easier, because you can check it with one phone call.
+## Who does what
+!html <figure class="fig"><img src="assets/fig/cc-levels.svg" alt="Nested boxes. The state runs state highways and parks, driver licenses, state police and public universities. Inside it, the county runs the sheriff and jail, courts, public health, elections, property records and rural roads. Inside that are the city or town, with police, fire, streets, trash, parks, library and zoning; the school district, with its own elected board in most places; and special districts with one job. A separate box shows tribal nations with their own governments." loading="lazy"><figcaption>A typical setup. Yours may split the jobs differently.</figcaption></figure>
+The United States had **91,438 local governments** in 2025. Counties alone number 3,031 or 3,069, depending on who counts: the Census Bureau leaves out places where the county has no government of its own. Names change, too. Louisiana has parishes, and some cities and counties have merged. There are also 575 federally recognized tribes, each with its own government. If a tribal nation is the government closest to you, ask your counselor about charting that one.
+## Two ways to run a city
+!html <figure class="fig"><img src="assets/fig/cc-forms.svg" alt="Two charts side by side. Council-manager: voters elect the council, the council hires a city manager, and the manager runs police, fire, parks and library. Mayor-council: voters elect both the mayor and the council, the mayor runs the departments, and the council often approves top picks." loading="lazy"><figcaption>Same services, different chain. The arrows show who chooses whom.</figcaption></figure>
+- **Council-manager** is the most common form. In a survey from 2006, 55 percent of cities used it. Phoenix and San Antonio do.
+- **Mayor-council** comes second. It's common in older, larger cities, and in very small ones. New York and Houston use it.
+- **Town meeting:** in parts of New England, voters gather and decide things themselves. About 5 percent of municipalities do this.
+Many places mix these, so check the city's charter or website.
+## County and state surprises
+In many states, voters elect more people than you'd expect. Texas counties elect a county judge, four commissioners, a sheriff, a clerk, a tax assessor-collector and more, while the county auditor is **appointed** by judges. At the state level, all 50 governors are elected. The attorney general is elected in 43 states. The secretary of state is elected in 35, and appointed or chosen another way in the rest.
+!play cc-chart
+## Make your chart
+1. Put the voters at the top.
+2. Draw lines to every office they elect. Add names if you can find them.
+3. Draw lines from each office to the people it appoints or hires.
+4. Mark each box E or A. Don't rely on color alone.
+5. Check it against the official website, and write the date on it.
+@q The city library cuts its hours. In a council-manager city, why is it more useful to talk to the council than to the library director?
+@a The director works for the manager and spends what the budget allows. The council votes on that budget. The director can explain the problem, but the council can change the money.
+@src National League of Cities: forms of local government | https://www.nlc.org/resource/cities-101-forms-of-local-government/
+@src National Association of Counties: county roles | https://www.naco.org/page/county-roles-responsibilities
+@src U.S. Census Bureau: number of local governments, 2025 | https://www.census.gov/library/publications/2026/econ/govtorg2225.html
+@src Texas Association of Counties: what county officials do | https://www.county.org/resources/resource-library/education-and-training/duties-texas-county-officials
+@src Council of State Governments: how state officials are chosen | https://bookofthestates.org/tables/2023-4-10/
+@src Bureau of Indian Affairs: tribal governments | https://www.bia.gov/frequently-asked-questions
+
+@section 3 | Sit in on government | Watch a real decision being made.
+
+@item 3a | Go to a meeting
+@todo attend, in person, a meeting of your city, town or county council or your school board, **or** a local court session, **or** another state or local government meeting that your counselor approved in advance.
+Watching a video doesn't meet this one. The words are "attend an in-person meeting." If getting there or sitting through it is hard for you, talk with your counselor and call the clerk. Public buildings can often arrange a ramp, a seat up front, an interpreter or captions.
+## Before you go
+- Find the **agenda** on the city, county or district website. In Texas, for example, notice of a city's regular meeting has to be posted at least three business days ahead. Pick a night with a topic people disagree about, because you'll need it for 3b.
+- Tell the clerk that you're a Scout working on a badge. Some councils like to welcome visitors by name, so say so if you'd rather not be named.
+- Go with a parent, guardian or your unit. Wear your uniform if your counselor suggests it.
+- Eat first. Meetings can run for hours.
+!html <figure class="fig"><img src="assets/fig/cc-agenda.svg" alt="A sample city council agenda with eight items. Notes explain that roll call checks for a quorum, consent items pass in one vote, anyone signed up can speak during public comment, a hearing lets people for and against speak, members give reasons before a vote, and the public steps out for a closed session on certain topics." loading="lazy"><figcaption>The hearing and the vote are where you'll hear people disagree.</figcaption></figure>
+## In a courtroom
+Traffic court or small claims is a good place to start. Turn your phone off, stand when you're told to, and stay quiet. Ask the clerk which cases are open to visitors.
+## Could you speak?
+Yes, at many meetings, and you don't have to be 18. Usually you sign up first, wait for your item and get a short time. Fairfax, Virginia, gives three minutes. San José, California, tells speakers to plan for one. Some places ask for your home address out loud. Talk about that with your parent or guardian before you go, and ask the clerk what's really needed. Speaking isn't required for the badge, but this shows you how a good comment is built.
+!play cc-comment
+@discuss who spoke, who was missing from the room, and whether the meeting changed anybody's mind.
+@q Eight items pass in ten seconds with no discussion. Did you just see something sneaky?
+@a Probably not. That's the consent agenda: routine items grouped into one vote, printed ahead of time. A member can usually pull one out to discuss it. If something in there matters to you, read the agenda before the meeting.
+@src City of Fairfax, Virginia: commenting at a public meeting | https://www.fairfaxva.gov/Government/Public-Meetings/Comment-at-a-Public-Meeting
+@src City of San José: public comments in person | https://www.sanjoseca.gov/your-government/appointees/city-clerk/your-city-your-voice/how-to-give-public-comments-in-person
+@src Texas Municipal League: open meetings made easy | https://www.tml.org/DocumentCenter/View/5936/2025-Texas-Open-Meetings-Act-Made-Easy-FINAL
+
+@item 3b | Two sides of one issue
+@todo choose one issue from the meeting where people disagreed. Explain to your counselor why you agree with one opinion more than another.
+Your counselor isn't grading which side you pick. They want to hear that you understood **both**. A good test: could you explain the other side so well that a person who holds it would say, "Yes, that's exactly it"?
+!html <figure class="fig"><img src="assets/fig/cc-interest.svg" alt="Two neighbors. One says no skate park here, and when asked what worries them most, explains that they work nights and noise would wake them at noon. The other says build it right here, because it is the only empty lot near a bus stop. Once both reasons are known, a plan appears: same lot, opens at 1 p.m., concrete instead of wood, and a row of trees." loading="lazy"><figcaption>The shout is the position. The reason is the interest.</figcaption></figure>
+## Take notes in four boxes
+|What they want|Why they want it|Their best evidence|What it would cost, and who pays|
+|A stoplight at the school|Two near misses this fall|A traffic count from the city|About $300,000, from the street budget (made-up number)|
+|A crossing guard instead|It could start on Monday|Two other schools use one|A salary, every year|
+Now you can say something better than "I agree with the first person." Try this shape: "I agree more with ... because ... The strongest point on the other side is ... It didn't change my mind because ..."
+It's your turn. Six neighbors, one lot, and no perfect answer. Watch how the reasons matter more than the slogans.
+!play cc-lot
+When you write your notes, watch your own words as well. "Residents worried about noise" is fair. "Complainers" isn't.
+!play cm-fair
+@q You agree with a speaker who was rude, and you disagree with one who was kind and well prepared. How do you explain that to your counselor?
+@a Say both things. How someone speaks and whether they're right are different questions. You can admire the preparation, disagree with the conclusion, and still give the reasons that persuaded you.
+@src National League of Cities: forms of local government | https://www.nlc.org/resource/cities-101-forms-of-local-government/
+
+@section 4 | One issue, up close | Find who is responsible, ask them, and share it.
+
+@item 4a | Which branch handles it?
+@todo pick an issue that matters to people in your community, and find out which branch of local government is responsible for it.
+Pick something you can see: flooding on one street, a park with no shade, a bus that stops too early, a shortage of homes people can afford. "Crime" or "the environment" is too big. "Dumping behind the grocery store" is about right.
+Local government has the same three branches as the country, just smaller. Some towns don't have a court of their own, so a county court does that job.
+!html <figure class="fig"><img src="assets/fig/cc-branches.svg" alt="One problem, loud music at midnight, handled by three branches. Legislative: the city council passes the noise ordinance, sets the hours and votes the money. Executive: the mayor or manager, whose police or code officers answer the call and write the ticket. Judicial: a municipal or county court, where a judge hears both sides and decides whether the rule was broken." loading="lazy"><figcaption>Ask yourself: does this need a new rule, some action or a ruling?</figcaption></figure>
+- **It needs a new rule or more money?** Legislative: the council, commissioners or school board.
+- **The rule exists, but nobody is carrying it out?** Executive: a department such as public works, parks, health or police.
+- **People disagree about whether a rule was broken?** Judicial: the court.
+Then check the **level**. The street in front of city hall may belong to the state, and your school probably doesn't belong to the city at all: about 12,500 school districts are governments of their own, while about 1,300 school systems are run by a city, county or state. Even streetlights vary. In Lakeville, Minnesota, you call the electric company. In Kansas City, Missouri, you call the city's 311 line. Counties own about 45 percent of the country's public road miles.
+!play cc-who
+@q A stop sign has been knocked down. Another neighbor wants a stop sign where there has never been one. Same branch?
+@a No. Putting back a fallen sign is a job for the executive side, today, by phone. A new sign usually needs a traffic study and may need a vote, so that request often ends up with the council. (If the missing sign makes a crossing dangerous right now, have an adult call the police.)
+@src National Association of Counties: county roles | https://www.naco.org/page/county-roles-responsibilities
+@src EPA: how to report spills and violations | https://www.epa.gov/pesticide-incidents/how-report-spills-and-environmental-violations
+@src Kansas City, Missouri: street light tips | https://kcmo.gov/city-hall/departments/public-works/traffic-signs-signals-and-street-lights/street-light-tips
+@src Michigan Department of Transportation: which potholes are the state's | https://www.michigan.gov/mdot/travel/commuters/potholes
+@src EPA: stormwater and where it goes | https://www.epa.gov/nutrientpollution/sources-and-solutions-stormwater
+@src City of Lakeville, Minnesota: streetlight outages | https://lakevillemn.gov/683/3679/Streetlight-Outages
+@src U.S. Census Bureau: government organization report, 2022 and 2025 | https://www.census.gov/content/dam/Census/library/publications/2025/econ/govtorg2225.pdf
+
+@item 4b | Interview someone from that branch
+@todo with your counselor's and your parent or guardian's approval, interview one person from the branch you named in 4a. Find out what is being done about the issue and how young people can help.
+## Getting a yes
+Email or call the office. In four sentences, say who you are, that it's for a Scouting merit badge, what the issue is, and that you'd like 15 to 20 minutes. Offer two times, in person or by video. Copy your parent or guardian on every message. If nobody answers in a week, try once more, then ask the front desk who else could help. A deputy may have more time than the director.
+**Stay safe:** bring a parent, guardian or other approved adult, meet in a public place such as the office or library, and keep the adult on any call or video. Scouting America doesn't allow one adult to be alone with a Scout, online included.
+## Questions that open people up
+- Start with "how" or "what," not "do you." "What happens after someone reports it?"
+- Ask for one example. "Can you tell me about a time it worked?"
+- When you don't understand, say so. "What does that word mean?"
+- Ask who sees it differently. "What would someone who disagrees with you say?"
+Two questions are **required**: What is being done? How can young people help? Mark them with a star, and ask them in the first half.
+Try a practice interview. Everything you do costs time.
+!play cc-interview
+@q The person gives you a long, friendly answer that doesn't answer the question. What can you do without being rude?
+@a Take the blame yourself: "Sorry, let me ask that a better way." Then ask for something small and exact, such as a date, a number or the next step. If they still can't say, that's worth writing down too.
+@src Scouting America: Scouting's Barriers to Abuse | https://www.scouting.org/health-and-safety/safety-moments/scoutings-barriers-to-abuse/
+
+@item 4c | Share what you learned
+@todo tell your counselor what you learned from 4a and 4b.
+Bring one page: the issue, the branch, who you talked to and when, what's being done, what young people can do, and one thing that surprised you. Then add a sentence of your own: what do **you** think should happen next?
+Be careful to separate three things: what the person said, what you checked somewhere else, and what you think. "The director said the pipe is from 1960" is different from "The pipe is from 1960."
+Send a thank-you note within two days. If there is something young people can do, do it once, and tell them about it.
+@q You find out later that one number from the interview was wrong. What do you do?
+@a Fix it in your notes, say where the right number came from, and let the person know politely. People mix up numbers. Checking is part of the job, and it isn't an insult.
+
+@section 5 | A movie about making a difference | Watch it like a detective.
+
+@item 5 | One person or group, one community
+@todo with your counselor's and your parent or guardian's approval, watch a movie that shows how the actions of one person or one group can have a positive effect on a community. Then discuss what it taught you about being a valuable and concerned member of the community.
+Get the yes first. Ratings and themes differ, and your parent or guardian knows what's right for you. Your library may lend movies for free, often online too.
+## Kinds of movies that fit
+- **A teacher, coach or student** who changes what a school or a neighborhood believes about itself
+- **A true story** about neighbors who take on pollution, unfair rules or a lost job
+- **A documentary** about a garden, a clinic, a river or a town rebuilding after a disaster
+- **An animated movie** where a small character changes how a whole place treats strangers
+Ask your counselor for ideas, or bring two titles and let them choose. Look for one where a whole community changes, not only the hero.
+## Watch with four questions
+|Question|What to write down|
+|Who saw the problem first?|What did everybody else tell themselves about it?|
+|Who joined in, and why?|The moment when one person became a group|
+|What did it cost them?|Time, friends, money, sleep|
+|Who disagreed, and did they have a point?|Movies often skip this one|
+@discuss which character you'd most like as a neighbor, and what the movie made look easier than it really is.
+@q The hero gives a great speech, and the town changes overnight. What's the movie leaving out?
+@a The slow part: phone calls, meetings, the ten people who made the signs, and the ones who still disagreed the next morning. Most real change looks like that. Ask yourself who did the work that didn't make it onto the screen.
+
+@section 6 | What taxes pay for | The services you'd miss by breakfast.
+
+@item 6 | Services funded by taxpayers
+@todo list some services in your community that taxpayers pay for, such as a library, a recreation center, public transportation and public safety, and tell your counselor why they're important.
+Walk through one ordinary morning. The clean water in the glass, the sidewalk, the crosswalk, the bus, the school, the traffic light, the health inspector who checked the cafeteria: public money helps pay for nearly all of it.
+|Service|Who uses it|What happens without it|
+|Fire, ambulance, 911|Everyone, on their worst day|Small fires become big ones|
+|Library|Students, job seekers, people without internet at home|A quiet, free, warm place disappears|
+|Public transportation|Workers, students, older people, many people with disabilities|Some people can't get to work or the doctor|
+|Parks and recreation centers|Teams, families, summer camps|Only people who can pay get to play|
+|Public health|Everyone, mostly without noticing|Outbreaks spread before anyone sees the pattern|
+|Streets and storm drains|Every delivery you've ever received|Floods, flat tires, slow ambulances|
+Counties alone support more than 900 hospitals and more than 1,900 local health departments, and are involved in 40 percent of public transit systems.
+## Where the money comes from
+!html <figure class="fig"><img src="assets/fig/cc-money.svg" alt="A bar showing each dollar that local governments received in 2021. 37 cents came from the state and federal governments, 30 cents from property taxes, 16 cents from fees and charges, 5 cents from sales taxes and 12 cents from other sources." loading="lazy"><figcaption>Cities, counties, school districts and towns, all together.</figcaption></figure>
+Owners pay property tax directly. Renters often help pay it too, because landlords can count it when they set the rent. Some services, like water and trash pickup, are often paid for by a monthly bill instead.
+People really do disagree about taxes. Some want more services and accept paying more. Others want lower taxes and a smaller list. Both groups live in your town, and both can be good citizens. The hard part is that the numbers have to add up. Try it.
+!play cc-budget
+@discuss which service your family uses most, and which one you hope you never need.
+@q Someone says, "I never use the library, so I shouldn't pay for it." Give the best answer you can, and then the best reply to your answer.
+@a One answer: you pay for some things that others need, and they pay for the fire truck you might need. A good reply: that's true for emergencies, but a town still has to choose, and not everything can be on the list. A real discussion starts there.
+@src Tax Policy Center: where state and local money comes from | https://taxpolicycenter.org/briefing-book/what-are-sources-revenue-state-and-local-governments
+@src National Association of Counties: county roles | https://www.naco.org/page/county-roles-responsibilities
+
+@section 7 | Help a charity | Find three, choose one, give eight hours.
+
+@item 7a | Three groups that bring people together
+@todo name three charitable organizations **outside of Scouting** that interest you and that bring people in your community together to work for the good of your community.
+A charitable organization works for the public good and doesn't make a profit for owners. In the U.S., most are listed with the IRS as **501(c)(3)** groups.
+Choose three that are different from each other, so you have real choices. For example: one that feeds people, one that cares for a place, and one that keeps people company. Look for local ones, where neighbors work side by side.
+- Food pantries, shelters, home-repair crews
+- Trail, river and garden groups
+- Animal shelters and rescue groups
+- Senior centers, hospitals, groups that serve people with disabilities
+- Museums, theaters, history societies
+- Faith-based service groups, if that fits your family
+Your library, your school counselor or a place of worship can suggest some. In 7b you'll go deeper on just one.
+@q Why pick three when you'll only work with one?
+@a Because the first may not take volunteers your age, or may not need anyone until spring. Comparing them also shows you what matters to you.
+@src IRS: what a 501(c)(3) organization is | https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations
+
+@item 7b | Investigate one of them
+@todo pick **one** of your three. Use a variety of resources, such as newspapers, fliers and other literature, the internet, volunteers and employees of the group, to find out more about it.
+"A variety" means more than its website. The website shows how the group sees itself. You want at least one outside view.
+!html <figure class="fig"><img src="assets/fig/cc-check.svg" alt="Five questions in a row. Is it real? Look it up in the IRS search tool. Is it honest? Clear website, real numbers, no rush. Does it work? How much money reaches the job? Does it fit? Your age, your dates, a ride there. Is it approved? Your parent and counselor said yes." loading="lazy"><figcaption>These five questions work for giving money, too.</figcaption></figure>
+- **IRS Tax Exempt Organization Search** shows whether it's a recognized charity.
+- **Its yearly report** shows how much goes to the work.
+- **Rating groups**, such as the BBB Wise Giving Alliance and CharityWatch, cover big charities. No rating isn't a bad sign for a small one.
+- **A local newspaper, a flyer and one volunteer** tell you things no website will.
+## Signs of a scam
+Be suspicious when someone rushes you, thanks you for a gift you never made, uses a name that sounds a lot like a famous charity, won't say how the money is used, or wants to be paid by **gift card, wire transfer or cryptocurrency**. Report it at ReportFraud.ftc.gov.
+!play cc-charity
+@q A charity's flyer says, "100% of your gift goes to help animals." What would you ask?
+@a Who pays for the rent, the lights and the phone? Maybe a donor covers those costs, which is fine if they say so. Maybe the claim is just loose. Ask to see the yearly report.
+@src FTC: before giving to a charity | https://consumer.ftc.gov/articles/giving-charity
+@src IRS: Tax Exempt Organization Search | https://www.irs.gov/charities-non-profits/tax-exempt-organization-search
+
+@item 7c | Volunteer eight hours
+@todo with your counselor's and your parent or guardian's approval, contact the organization you chose and find out what young people can do to help. While you work on this badge, volunteer at least **eight hours** of your time for it. Then discuss what you learned.
+## Plan the hours
+Four Saturdays of two hours usually teach you more than one long day, because people learn your name and trust you with better jobs. Ask on the first call:
+- What's the youngest age for volunteers, and does an adult need to stay?
+- What do you really need right now?
+- Is there a form or an orientation? What should I wear and bring?
+- I need a schedule or a setup that works for me. Is that possible?
+**Stay safe:** a parent, guardian or approved adult should know where you are and who's in charge. Don't drive with someone you don't know, and don't be alone with one adult. Leave ladders, chemicals and power tools to people who are trained and old enough.
+## Keep a log
+|Date|Hours|What I did|Who I met|What I noticed|
+|March 6|2.0|Sorted cans by date|The shift leader, three regulars|The baby food shelf was empty|
+The last column is the one your counselor will ask about. Have the volunteer leader sign your log.
+Before you start, ask your counselor whether the same hours can count anywhere else, such as rank service hours. Don't assume they do.
+@discuss who else was volunteering, why they keep coming back, and what the group would do with ten more people like you.
+@q They ask you to spend your first two hours wiping shelves. You'd hoped to meet people. Is this a waste?
+@a No. Somebody has to, and it's how a busy group finds out whether you're reliable. Do it well, look at how the place works, and ask questions. Next week, ask whether you can try the front table.
+@src Scouting America: Scouting's Barriers to Abuse | https://www.scouting.org/health-and-safety/safety-moments/scoutings-barriers-to-abuse/
+
+@section 8 | Tell your community's story | A presentation that would make a stranger want to visit.
+
+@item 8 | Your public presentation
+@todo create a public presentation about the important and unique parts of your community. It can be a video, slide show, speech, digital presentation or photo exhibit. Include (1) the history, cultures and ethnic groups of your community, (2) its best features and the popular places where people gather, and (3) the challenges it faces. Show it to your counselor or to a group, such as your patrol or a class at school.
+All three parts must be in it. Don't skip the challenges, even if you love the place.
+!html <figure class="fig"><img src="assets/fig/cc-story.svg" alt="A six-frame storyboard. 1 hook, a question or a surprise. 2 beginnings, who lived here first and since. 3 people, cultures in their own words. 4 places, where people gather and why. 5 a challenge, and who is working on it. 6 your turn, sources and then a question." loading="lazy"><figcaption>Six frames on six sticky notes. Move them around until the story flows.</figcaption></figure>
+## History and people
+- Start before the town did. Which Native nation or nations lived here, and where are their people and governments today? Use the nation's own website where you can.
+- Who came later, and why? Some came for work, some for safety, some because they had no choice. Tell it honestly.
+- For numbers, try QuickFacts on census.gov. It covers every county, and cities and towns of 5,000 people or more. Then let real people speak for themselves.
+- **Ask before you quote or photograph anyone**, and show them how you'll use it. For anybody under 18, ask their parent or guardian.
+Avoid turning a culture into a list of foods and flags. One neighbor's story, told in their own words, does more. And don't speak for a group that you aren't part of. Quote someone who is.
+## Challenges
+Choose one or two. Explain who it affects, what causes it, and who's working on it. That shows respect. A list of complaints doesn't.
+## Make it work for everyone in the room
+Use big text and few words. Describe your pictures out loud, and add captions to a video. Test the sound. Bring a backup on paper.
+!play cc-show
+Then practice out loud. This one gives you random topics, so you get used to talking without notes.
+!play ps-topic
+@discuss the first thing you'd show a new family on your block, and what you'd be honest with them about.
+@q A classmate says your town "doesn't have any culture." How would you answer in one slide?
+@a Show what people here do together without noticing: what they eat on a cold day, how they celebrate, what they call things, where they go when someone dies or gets married. Every place has a culture. It's hardest to see from the inside.
+@src Census Bureau: QuickFacts help | https://www.census.gov/quickfacts/faq
+
+@after
+A plan that fits in about six weeks. Move things around to match the meeting dates in your town.
+|Week|Do this|
+|1|Make the calls: meeting date, interview, three charities. Read the notices at the top about approvals|
+|2|Map your places (2a) and draw your government chart (2b)|
+|3|Attend the meeting (3a), and write your four boxes the same night (3b). Start volunteering|
+|4|Do the interview (4b). Send the thank-you note. Volunteer again|
+|5|Watch the movie (5). List tax-funded services (6). Volunteer again|
+|6|Finish your eight hours (7c). Give your presentation (8)|
+- Good partners for this badge: [Communication](communication.html) and [Public Speaking](public-speaking.html) for the interview and the presentation, and [Sustainability](sustainability.html) for local issues.
+- For reading maps and scales, see [Orienteering](orienteering.html).
+- Your work here can lead to an Eagle project. A problem somebody told you about in an interview is a better start than a blank page. See the [Eagle rank guide](rank-eagle.html).
+- To find your own officials, start at [USAGov](https://www.usa.gov/state-local-governments).
+- Bring to your counselor: your marked map with times, your chart, your meeting notes, your interview page, your signed volunteer log and your presentation.

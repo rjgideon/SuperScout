@@ -1,0 +1,554 @@
+@badge camping | Camping | Twenty nights outdoors, and the skills to enjoy them: planning, packing, staying warm and dry, cooking, and leaving the place as good as you found it.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group outdoors
+@card Pitch camp at Kettle Creek and let the night test it, count your 20 nights, and pick a route on a contour map.
+@official https://www.scouting.org/merit-badges/camping/
+@notice Checked December 24, 2026 against Scouting America's Camping page. Camping is required for Eagle. There is no "or" choice for this one.
+@notice **What reading can't do for you.** The nights, the tent, the pack inspection, the cooking and the conservation project all happen outdoors, with your troop and your counselor. Always follow your adult leaders, the camp's rules and the current Guide to Safe Scouting.
+@intro **What takes longest: the 20 nights in 9a.** One week of summer camp gives you 6 at most. The rest usually come from weekend campouts, so 14 more nights means about seven weekends. Write down every night from your first campout on: date, place, and where you slept.
+@intro **Start with a counselor, before your next trip.** Several requirements have to happen on or before a real campout, such as the duty roster, the pack inspection, the meals and the conservation project. If you talk first, one good weekend can cover a lot of them.
+@intro **Traps that catch Scouts:** counting cabin nights, counting all 10 nights of a long trek, forgetting to get the conservation project approved first, and cooking three meals without a trail meal on a lightweight stove. **Gear doesn't have to cost much.** Ask your troop first, then borrow, then try a thrift store. Need to do a skill differently because of a disability or a health condition? Talk with your counselor early.
+
+@section 1 | Safety and first aid | See trouble early, and know what to do.
+
+@item 1a | Camping hazards
+@todo explain to your counselor the hazards you're most likely to meet while camping, and what you'd do to anticipate, help prevent, mitigate (lessen) and respond to each one.
+Think of those four words as a timeline. You **anticipate** at home, **prevent** when you set up, **mitigate** so that a problem stays small, and **respond** when it happens anyway.
+|Hazard|Anticipate|Prevent|Mitigate|Respond|
+|Lightning|Check the forecast and plan to be off high ground by noon|Camp low, away from lone trees and ridges|Know how far the vehicles are|Go to a building or hard-topped vehicle. Wait 30 minutes after the last thunder|
+|Falling limbs|Ask rangers about dead trees|Look up before you pitch|Stay out of the woods in strong wind|Move to a clearing|
+|Fire and stoves|Check fire rules|No flames in or near tents|Water and a shovel close by|Cool a burn, and get help for a big one|
+|Bad water|Find out where water comes from|Treat it, every time|Carry a backup method|Rest, small sips, tell an adult|
+|Animals|Ask what lives there|No food or smells in tents|Store food 100 yards away in bear country|Back away slowly, and report it|
+|Knives and axes|Earn your Totin' Chip|Safety circle, sharp tools|First aid kit in reach|Press on the cut|
+|Getting lost|Map, compass, a plan left at home|Buddies, and count heads|Whistle in your pocket|Stop, stay put, signal|
+Scouting America's **SAFE** checklist helps you spot them: Supervision, Assessment, Fitness and skill, Equipment and environment.
+**Dead trees:** Scouting America's advice is to stay outside 1 to 1.5 times the height of a tree that could fall. For a 40-foot tree on flat ground, that's 40 to 60 feet.
+@discuss which two hazards are most likely at the place where your troop is camping next, and how you'd handle each.
+@src Scouting America: hammock safety and hazard trees | https://www.scouting.org/health-and-safety/incident-report/incident-reviews/hammock/
+@src U.S. Forest Service: hazard trees | https://www.fs.usda.gov/visit/know-before-you-go/hazard-trees
+@src National Weather Service: lightning safety outdoors | https://www.weather.gov/safety/lightning-outdoors
+@src Scouting America: the SAFE checklist | https://www.scouting.org/cub-scout-activities/scouting-america-safe-checklist/
+
+@item 1b | Watching the weather
+@todo discuss with your counselor why you need to know the weather conditions before and during a campout, and how you can prepare in case the weather turns bad.
+Weather decides what you pack, where you pitch, and whether you go at all.
+## Before you go
+- Look up the forecast for the campsite itself, not your home. A mountain can be much colder and wetter than your street.
+- Ask what the **low** will be, not only the high. You sleep through the low.
+- Decide as a group: what would make us change the plan, and what would make us stay home?
+## While you're there
+- In many mountains, thunderstorms build in the early afternoon. Hike early, and be heading down by about noon.
+- White puffs growing into tall towers with dark, flat bottoms, plus a sudden cool wind, mean a storm is near.
+- **A tent gives no protection from lightning.** Neither does a tarp or an open picnic shelter. Go to a building or a hard-topped vehicle, even if it's a quarter mile away.
+- **Watch** means that it could happen, so get ready. **Warning** means that it's happening or about to, so act now.
+- Never camp in a dry streambed or a low gully. Water can come from rain that fell miles away.
+!play ca-weather
+@q It's pouring, but there hasn't been any thunder for 15 minutes. Can the patrol go back to the campsite?
+@a Not yet. The rule is 30 minutes after the last thunder. If you hear it again at minute 29, the clock starts over.
+@src National Weather Service: lightning safety outdoors | https://www.weather.gov/safety/lightning-outdoors
+@src National Park Service: when thunder roars, go indoors | https://www.nps.gov/articles/lightning-safety.htm
+@src National Weather Service: watch or warning | https://www.weather.gov/safety/tornado-ww
+
+@item 1c | First aid for camp injuries and illnesses
+@todo show the first aid for these, and how to prevent them: hypothermia, frostbite, heat reactions, dehydration, altitude sickness, insect stings, tick bites, snakebite, blisters and hyperventilation.
+"Show" means that you act it out with a partner and real supplies, so practice with your hands.
+|Problem|What you might see|What to do|How to prevent it|
+|Hypothermia|Shivering, clumsy hands, getting quiet. **Confusion, or shivering that stops, is an emergency**|Out of wind and wet, dry clothes, hat, sleeping bag. Warm slowly. Sips of a warm, caffeine-free drink if wide awake. **Call 911** for confusion, a glassy stare or no more shivering|Stay dry, eat, wear a hat, change wet clothes|
+|Frostbite|Numb, waxy skin that's white, yellow, blue or red|Take off wet things and rings. Warm it in lukewarm water, about 99 to 104°F. Don't rub it, and don't warm it if it might freeze again|Dry socks and mittens, loose boots, buddy checks of ears and noses|
+|Heat exhaustion|Cool, damp, pale or flushed skin, headache, dizziness, nausea|Cool place, loosen clothes, wet skin and fan, sips of a sports drink or water. Call 911 if they faint, vomit or get worse|Water, shade, slow days when it's hot|
+|Heatstroke|**Confusion**, passing out, a seizure|**Call 911.** Cool them fast. Cold water up to the neck is best, with people holding them. If you can't, use ice, wet towels and fanning|The same, and buddies who speak up|
+|Dehydration|Dark urine, dry mouth, tired, cranky|Rest, with small, frequent drinks|Drink before you're thirsty|
+|Altitude sickness|Headache, nausea, tiredness after going up high|Stop climbing, rest. Go down at least 1,000 feet if it gets worse. **Confused, stumbling or breathless at rest: go down now and get help**|Go up slowly, and spend a night or two partway|
+|Insect sting|Pain, redness, swelling|Pull the stinger out fast with a fingernail or tweezers, wash, wrapped cold pack. **Trouble breathing or swelling of the face: help them use their epinephrine, and call 911**|Shoes on, cover food and drinks, know who has allergies|
+|Tick bite|A tick, attached|Fine-tipped tweezers close to the skin, straight up, no twisting. Wash. Watch for a rash or fever|Long pants, repellent, tick checks every day|
+|Snakebite|Fang marks, pain, swelling|**Call 911.** Keep them still, take off rings, wash and cover. No ice, no cutting, no sucking, no tourniquet|Look before you reach or step. Leave snakes alone|
+|Blister|A hot spot, then a bubble|Moleskin with a hole cut in it, like a doughnut. Keep it clean|Boots that fit, socks that aren't cotton, stop at the first hot spot|
+|Hyperventilation|Breathing fast, tingling fingers, dizzy, scared|Sit them down, stay calm, breathe out slowly together through pursed lips. **First time, or with pain or fever: get medical help**|Calm words, breaks, don't push scared people|
+**Where good sources differ:** for a snakebite on an arm or leg, the Red Cross says to keep it lower than the heart, and Mayo Clinic says at about heart level. Both agree on keeping it still. For frostbite, the Red Cross gives 99 to 104°F in one place and 100 to 105°F in another. Warm, not hot, is the point.
+**Altitude** usually starts to matter when you sleep above about 8,000 feet. If your troop travels from low country, plan an easy first day.
+Now treat eight hikers yourself. Then practice each skill for real with a buddy.
+!play fa-trail
+@discuss how the care changes when help is two hours away instead of ten minutes.
+@q Your friend's hands are white and numb, and you still have an hour of snow to walk through. Why might you wait to thaw them?
+@a Skin that thaws and then freezes again is hurt much worse. Keep the hands dry and covered, get to shelter, and warm them once they can stay warm.
+@src Mayo Clinic: blisters | https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691
+@src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
+@src Red Cross: heat exhaustion | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
+@src Red Cross: heat stroke | https://redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
+@src Red Cross: insect bites and stings | https://www.redcross.org/take-a-class/resources/learn-first-aid/insect-bites-and-stings
+@src Red Cross: frostbite | https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite
+@src Red Cross: dehydration | https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration
+@src Red Cross: tick bites | https://www.redcross.org/take-a-class/resources/learn-first-aid/tick-bites
+@src Red Cross: venomous snakebites | https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites
+@src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
+@src CDC Yellow Book: high-altitude illness | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+@src MedlinePlus: hyperventilation | https://medlineplus.gov/ency/article/003071.htm
+
+@section 2 | Outdoor ethics | Leave No Trace and the Outdoor Code, turned into a plan.
+
+@item 2 | The Seven Principles, the Outdoor Code and your plan
+@todo learn the Leave No Trace Seven Principles and the Outdoor Code, and explain what they mean. Then write a plan, one for you and one for your group, for putting them into practice on your next outing.
+> **Sheet to print or fill in:** [Leave No Trace and Outdoor Code plan](sheets/leave-no-trace-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+The **Outdoor Code** is a promise about how you'll think and act: be clean in your outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded. The **Seven Principles** are the skills that keep the promise.
+|Principle|What it means at camp|
+|Plan ahead and prepare|Know the rules, the weather and the busy times. Go in small groups|
+|Travel and camp on durable surfaces|Walk single file through the mud. Camp on used sites, rock, gravel, dry grass or snow, 200 feet from water|
+|Dispose of waste properly|Pack out all trash and leftovers. Dig catholes 6 to 8 inches deep|
+|Leave what you find|No picking, no carving, no trenches around tents. Leave artifacts where they are, because they belong to living cultures and to science|
+|Minimize campfire impacts|Check for fire bans. Cook on a stove. Burn wood to ash, and leave it cold|
+|Respect wildlife|Watch from far away. Never feed animals, even small ones|
+|Be considerate of others|Quiet voices, speakers low, and let uphill hikers and horses go first|
+!html <figure class="fig"><img src="assets/fig/ca-distance.svg" alt="A stream on the right. Tents, a place for washing dishes and a cathole area are all at least 200 feet from it, about 70 to 80 adult steps. Below, a cathole cut in half is 6 to 8 inches deep and 4 to 6 inches wide. After using it, fill it with the same soil, cover it, pack out wipes, and clean your hands." loading="lazy"><figcaption>Count your own steps for 200 feet once, on a football field or a sidewalk. Then you'll always know.</figcaption></figure>
+## Writing a plan that works
+A good plan names a person, a place and a thing you'll do. "We'll be careful with trash" isn't a plan. Look at the difference:
+|Too vague|A real plan|
+|Respect wildlife|All seven of us empty our pockets of snacks at 8:30. Two people hang the food bag before the campfire|
+|Be careful with fire|We'll cook on two stoves. If there's no fire ban, one fire in the ring that's already there, out by 9:30|
+Write one page. On the left, seven lines for **you**. On the right, seven lines for **the group**. Fit them to your real place, and look up its rules.
+!play r-lnt2
+@discuss which principle your troop is best at, and which one needs work.
+@src Leave No Trace: the 7 Principles | https://lnt.org/why/7-principles/
+@src Leave No Trace: dispose of waste properly | https://lnt.org/why/7-principles/dispose-of-waste-properly/
+@src Scouting America: the Outdoor Code | https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/
+
+@section 3 | Plan a trek | A topographic map, and a way to follow it.
+
+@item 3 | A written plan and a map route
+@todo make a written plan for an overnight trek. Show how to get to your camping spot with a topographic map and **one** of these: (a) a compass, (b) a GPS receiver, or (c) a smartphone with a GPS app.
+> **Sheet to print or fill in:** [Overnight trek plan](sheets/trek-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+A topographic map shows height with brown **contour lines**. Every point on one line is at the same height. Lines close together mean steep, and lines far apart mean gentle.
+!html <figure class="fig"><img src="assets/fig/ca-contour.svg" alt="On the left, a hill drawn as rings on a map, with the rings crowded together on the side near A and spread out on the side near B. On the right, the same hill from the side, steep near A and gentle near B. The planning rule is 30 minutes for each mile with a pack plus 30 minutes for each 1,000 feet of climbing, so 2 miles with 500 feet of climbing takes 75 minutes." loading="lazy"><figcaption>This planning rule is our own rule of thumb, not an official one. Time your patrol on a short hike and adjust it.</figcaption></figure>
+## What goes in the plan
+- **Who, where, when:** names, adult leaders, the route, the campsite, and permits if you need them
+- **Miles, climbing and time** for each part, plus when the sun sets. Try to reach camp two hours before dark
+- **Water:** where it is, and how you'll treat it
+- **Weather and hazards:** and where you'd turn around or get out early
+- **Meals and gear,** with who carries what
+- **Emergency:** contacts, the nearest hospital, where a phone works
+- **A copy at home** with an adult, with the time to start worrying
+Three trips, one map. The best way changes with the day.
+!play ca-trek
+## Following the route
+|Tool|Good at|Watch out for|
+|Compass|No battery, works anywhere|Set it for declination, and keep it away from metal|
+|GPS receiver|Shows where you are, tough, waterproof|Batteries, and time to get a fix under thick trees|
+|Phone with a GPS app|Easy to read. You may already have one, or can borrow one|Download the map first, and use airplane mode. Cold drains batteries|
+You only have to show one, so pick a tool that you or your troop can get. Whichever you choose, carry the paper map as well.
+!play or-compass
+@q Route A is 3 miles with 2,000 feet of climbing. Route B is 5 miles and flat. Using the planning rule, which one is faster?
+@a They tie. A takes 90 minutes plus 60 for the climb. B takes 150 minutes. With heavy packs or tired legs, the flat route probably wins.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src National Weather Service: lightning safety outdoors | https://www.weather.gov/safety/lightning-outdoors
+
+@section 4 | Organize the patrol | Jobs for everyone, then help another group.
+
+@item 4a | Duty roster
+@todo make a duty roster that shows how your patrol is organized for a real overnight campout, and list what each person is assigned to do.
+> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+A roster is fair when everyone can see it, everyone has a part, and nobody is stuck with the same job. Make it with your patrol, not for them.
+1. **List the jobs** for each meal: cook, helper, cleanup. Add water, stove or fire, and food hang.
+2. **List the people,** and ask four questions. What can you do? What do you want to learn? What can't you be near or do? When will you be gone?
+3. **Pair up.** Put someone new beside someone who knows how.
+4. **Rotate,** so that whoever scrubs pots tonight cooks tomorrow.
+5. **Post it** where people eat, and keep a dry copy.
+!play ca-roster
+@q The patrol leader makes a roster and leaves their own name off, "because I'm in charge." What's wrong with that?
+@a Leaders who do dishes earn trust. It also leaves more work for six people, and tells them that some people are above the job.
+
+@item 4b | Help another group get ready
+@todo help a Scout patrol or a Webelos Scout unit in your area get ready for a real campout. Include the duty roster, menu planning, equipment needs, general planning and setting up camp.
+> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+"Help" means that they do the campout and you coach. Ask your Scoutmaster to connect you with a Webelos den or a newer patrol, and plan it with their leader. Adult leaders set the rules on who may camp and for how long, so let them handle that part.
+|Meeting|What you could do|
+|First visit|Ask what they've done before and what worries them. Agree on the date and place with their leader|
+|Second visit|Plan the menu and the roster together. Let them choose, and ask questions such as "Who can't eat that?"|
+|Third visit|Lay out one packed bag as an example. Practice pitching a tent on grass or a gym floor|
+|Campout day|Help them pick the tent spot. Hands in your pockets as much as you can|
+Take notes on all five parts, because your counselor may ask about each one.
+@discuss one thing the group did without your help, and how you got them there.
+
+@section 5 | Clothing and personal gear | Layers, footwear, care, essentials and inspection.
+
+@item 5a | Clothing for warm and cold weather
+@todo prepare a list of clothing you'd need for overnight campouts in warm weather and in cold weather. Explain what "layering" means.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Layering** means wearing several thinner pieces that each do one job, so you can add or remove them as the weather and your work change.
+|Layer|Its job|Examples|
+|Base, next to skin|Move sweat away|Wool or synthetic top and long underwear|
+|Middle|Trap warm air|Fleece, wool sweater, puffy jacket|
+|Outer|Stop wind and rain|Rain jacket and rain pants|
+**Why not cotton?** It soaks up sweat and rain and dries slowly, so in cool weather it chills you. On a hot, dry day, that same cooling can feel good.
+## A place to start your two lists
+- **Warm:** wicking T-shirts, shorts, long pants for brush and ticks, a light long-sleeved shirt for sun and bugs, underwear and socks for each day, a sun hat, rain jacket, **and** a fleece. Nights surprise people.
+- **Cold:** two sets of long underwear (one stays dry for sleeping), fleece or wool sweater, insulated jacket, wool or synthetic pants, rain or wind shell, warm hat, two pairs of mittens or gloves, wool socks with spares, boots with room to wiggle toes.
+**On a small budget:** wool sweaters and fleece are common at thrift stores, and any label with polyester or wool will do. Many troops keep a bin of loaner jackets, so just ask.
+Now spend a day in the mountains and change your mind seven times.
+!play ca-layers
+@q You're about to start a steep climb, and you feel perfectly warm standing still. What should you do?
+@a Take a layer off. In ten minutes you'll be making far more heat. If you start warm, you'll be soaked with sweat at the top, right where it's windy.
+@src Red Cross: hypothermia, and dressing in layers | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 5b | Footwear
+@todo discuss footwear for different kinds of weather, and why the right footwear matters.
+One bad blister can end a trip.
+|Conditions|What works|
+|Dry, easy trail, light pack|Sturdy trail shoes or sneakers with good tread|
+|Rocky ground, heavy pack|Boots with stiff soles that support your feet|
+|Wet and muddy|Boots that keep water out, with wool or synthetic socks|
+|Snow and deep cold|Insulated, waterproof boots, big enough for thick socks|
+|Water crossings and paddling|Closed-toe shoes that can get wet|
+|Around camp|A second, dry pair with closed toes|
+**Does it fit?** Try boots with your hiking socks, late in the day when feet are bigger. Your heel shouldn't lift, and your toes need room to wiggle. Break new boots in at home, a little longer each day. Tight boots make cold feet colder. If they get soaked, take out the insoles and dry them at room temperature, never beside the campfire.
+Growing fast? Try a boot swap in your troop, or a used-gear shop.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src Mayo Clinic: blisters | https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691
+
+@item 5c | Care and storage of gear
+@todo explain the proper care and storage of camping equipment: clothing, footwear and bedding.
+Three words cover most of it: **clean, dry, loose.** Dirt wears things out, damp grows mildew, and squashing ruins the fluff that keeps you warm.
+|Gear|After the trip|Storage|
+|Clothing|Shake out, check for ticks, wash by the label|Dry, on a hanger or a shelf|
+|Footwear|Brush off mud, dry at room temperature. Treat leather the way its maker says|Dry and cool, away from heaters|
+|Sleeping bag|Unzip and air it out, spot clean the neck|**Loose,** in a big cotton bag or on a hanger, never in its small sack|
+|Sleeping pad|Wipe it off and let it dry|Foam rolled loosely. Inflatable pads open and flat|
+@q Two of the same sleeping bag are five years old. One is still thick, and one is thin and cold. What probably happened?
+@a One was stored loose, and the other spent years squashed in its stuff sack. Crushed insulation slowly loses its ability to spring back and hold air.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 5d | The Scout Basic Essentials
+@todo list the outdoor essentials you need for any campout (the Scout Basic Essentials), and explain why you need each one.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+These come along every time, even on a day hike, because they cover the things that go wrong most often.
+|Essential|Why|
+|Pocketknife|Repairs, food, cutting tape or cord|
+|First aid kit|Small problems stay small|
+|Extra clothing|Weather changes, and people fall in creeks|
+|Rain gear|Keeps you dry, and blocks wind too|
+|Water bottle, filled|Thirst ruins judgment before you notice it|
+|Flashlight or headlamp|Trips run late. Check the batteries|
+|Trail food|Energy, warmth and better moods|
+|Matches and a fire starter|Heat and a signal. Keep them dry|
+|Sun protection|Sunscreen of SPF 30 or more, a hat, sunglasses|
+|Map and compass|A phone can die, and paper can't|
+Can you tell a short true story for each one? That proves you know why it's on the list.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 5e | Pack inspection
+@todo come to your Scoutmaster with your pack for inspection. Be correctly clothed and equipped for an overnight campout.
+Treat it like a dress rehearsal. Do it a few days before you leave, so there's time to fix things.
+1. Lay everything out on the floor, in groups: sleep, clothes, rain, eating, essentials.
+2. Check it off against your list for **this** trip's weather.
+3. Take out what you won't use. Two flashlights, no. Two pairs of dry socks, yes.
+4. Pack it, put it on, and walk for ten minutes. Fix what pokes, sways or rattles.
+5. Dress in what you'd really wear to camp, boots included.
+Expect questions such as "Can you get your rain jacket in one minute?" Ask for one thing to improve.
+
+@section 6 | Tents, sites, packs and sleep | Your house, your street and your bed.
+
+@item 6a | Four types of tents
+@todo describe the features of four types of tents, when and where each could be used, and how to care for tents. Then, working with another Scout, pitch a tent.
+!html <figure class="fig"><img src="assets/fig/ca-tents.svg" alt="Four tents. A tarp is lightest and cheapest but has no floor or netting. An A-frame sheds rain well but needs stakes and has slanted walls. A dome stands on its own poles and is steady in wind but can be heavy. A wall tent has room to stand and room for cots, but it is far too heavy to carry." loading="lazy"><figcaption>Weight, weather, bugs and ground. Those four things choose the tent.</figcaption></figure>
+You'll also hear **three-season** and **four-season**. A three-season tent has lots of mesh and a rainfly, for spring to fall. A four-season tent has stronger poles and more solid walls, for snow and hard wind.
+!play ca-tent
+## Take care of it
+- Pick up sticks and stones before you put it down. Take boots off at the door.
+- Keep it in shade when you can, because sunlight slowly weakens the fabric.
+- **No flames of any kind in or near a tent.** No stoves, candles or heaters.
+- Don't dig a ditch around it. Pick a better spot instead.
+- Dry it fully at home before you store it, even if it didn't rain.
+- Stake it every time, even a dome that stands alone. An empty tent is a kite.
+## Pitch it with a buddy
+Practice in daylight first. Lay the ground cloth, spread out the tent with the door away from the wind, stake the corners, raise the poles together, then put on the fly and pull it snug. Fold the ground cloth so that no edge sticks out to catch rain.
+@discuss who may share a tent. Your troop follows Scouting America's current rules on ages, buddies and adults, so ask a leader to walk you through them.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src Scouting America: chemical fuels and equipment | https://www.scouting.org/health-and-safety/gss/gss06/
+
+@item 6b | Camp sanitation and safe water
+@todo discuss why camp sanitation matters and why water treatment is essential. Then demonstrate two ways to treat water.
+Most stomach trouble at camp comes from hands, dishes and water. One sick Scout can become ten by Sunday.
+## Keep camp clean
+- Use a restroom or outhouse if there is one. If not, dig catholes at least 200 feet from water, trails and camp.
+- Wash hands with soap after the bathroom and before touching food. Hand sanitizer helps, but it doesn't remove dirt.
+- Wash dishes 200 feet from streams and lakes. Strain the water, pack out the bits, and scatter the rest.
+!play r-dishes
+## Treat the water
+A clear, cold stream can still carry germs from animals or from people upstream. Moving water isn't clean water.
+|Method|Good for|Limits|
+|Boil: a rolling boil for **1 minute**, or **3 minutes** above 6,500 feet|Kills viruses, bacteria and parasites. The CDC's top choice|Takes fuel and time to cool|
+|Filter rated 0.3 micron or smaller|Bacteria and parasites|Not viruses|
+|Chlorine dioxide tablets|Bacteria, viruses and Giardia. Some effect on Cryptosporidium (both are parasites)|Wait the full time on the label|
+|Iodine or bleach|Bacteria and viruses|Weak on parasites. Iodine isn't safe for everyone|
+|UV light pen|All three, in small amounts of **clear** water|Batteries. Cloudy water blocks the light|
+If you'll use a chemical or UV light, **filter first, then disinfect.** Common camp methods don't remove chemicals or poisons made by algae. If water is green, scummy or near a mine, find another source.
+For your demonstration, pick two that work in different ways, such as boiling and a filter. Ask your counselor whether to drink it.
+!play ws-water
+@q You have a filter that stops bacteria and parasites. What's still missing, and how could you cover it?
+@a Viruses, which are too small for most filters. After filtering, add chlorine dioxide or use UV light. Or just boil the water.
+@src CDC: water treatment when hiking, camping or traveling | https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
+@src Leave No Trace: dispose of waste properly | https://lnt.org/why/7-principles/dispose-of-waste-properly/
+
+@item 6c | Where to pitch your tent
+@todo describe the factors you'd consider when you decide where to pitch your tent.
+Walk around for ten minutes before anyone drops a pack.
+- **Look up:** dead trees, broken tops, hanging limbs
+- **Look down:** level, durable ground, with no roots, ant hills or bowls that hold water
+- **Look around:** 200 feet from water and trails, not on a ridge, not in a gully, not under the tallest tree
+- **Feel the wind:** put the door on the side away from it. Smoke and food smells should blow away from the tents
+- **Think about sun:** morning sun from the east dries the tent and warms you up. Summer afternoons need shade
+- **Think about people:** a flat path matters if someone in your group uses a wheelchair, crutches or a cane. Ask what they need before you choose
+Used campsites are usually best, because the ground is already hard. Park rules always come first.
+!play ca-camp
+@discuss a campsite you've used that had one problem, and how you'd set it up now.
+@q A grassy hollow is out of the wind, flat and soft. What would you look for before you say yes?
+@a Signs of water: grass lying flat, a ring of dried mud, cracked soil, or a low spot with hills on every side. Cold air also sinks into hollows at night.
+@src U.S. Forest Service: hazard trees | https://www.fs.usda.gov/visit/know-before-you-go/hazard-trees
+@src Leave No Trace: the 7 Principles | https://lnt.org/why/7-principles/
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 6d | Internal-frame and external-frame packs
+@todo explain the difference between internal-frame and external-frame packs, with the advantages and disadvantages of each.
+!html <figure class="fig"><img src="assets/fig/ca-packs.svg" alt="An internal-frame pack hides its stays inside and hugs your back, which helps balance but gets sweaty. An external-frame pack hangs on a frame you can see, which lets air flow and makes big loads easy to tie on, but it sways more. A third drawing shows trail items on top and in pockets, heavy items against the back, and the sleeping bag at the bottom." loading="lazy"><figcaption>Fit beats brand. The hip belt, not your shoulders, should carry most of the load.</figcaption></figure>
+| |Internal frame|External frame|
+|Frame|Hidden inside the bag|A rigid frame on the outside|
+|Best on|Rough or steep trails, scrambling, skiing, canoes|Open, easy trails and big, bulky loads|
+|Good|Moves with you, slim, good balance|Air behind your back, easy to organize and tie things on|
+|Not so good|Hot back, one big space to dig through|Sways, squeaks, catches on branches, awkward in a van or canoe|
+Older external-frame packs often turn up in troop closets and at thrift stores for very little money, and they work well. Load any pack with 20 pounds or so and walk around before you decide.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src Appalachian Mountain Club: how to pack a backpack | https://www.outdoors.org/resources/amc-outdoors/gear/how-to-pack-a-backpack/
+
+@item 6e | Sleeping bags and a comfortable ground bed
+@todo discuss types of sleeping bags and what kind suits different conditions. Explain how to care for your bag and keep it dry. Then make a comfortable ground bed.
+!html <figure class="fig"><img src="assets/fig/ca-sleep.svg" alt="A Scout sleeps on a pad and a ground cloth in a fluffy bag, wearing a hat. Labels say to wear a hat, keep the bag dry and fluffy, and never forget the pad. Below, a mummy bag is warmest for its weight, a semi-rectangular bag has more room, and a rectangular bag is roomy and cheap but bulky." loading="lazy"><figcaption>A bag doesn't make heat. It only holds on to yours.</figcaption></figure>
+|Fill|Good|Not so good|
+|Down|Lightest and smallest for its warmth|Costs more, and loses warmth when wet|
+|Synthetic|Costs less, and still works when damp|Heavier and bulkier|
+**The number on the tag** is an estimate, not a promise. Pick a bag rated 5 to 10 degrees colder than the coldest night you expect. If you often sleep cold, add more. Warm nights near the car? A blanket and a sheet can be plenty.
+**Keep it dry:** pack it inside a dry bag or a trash bag. Don't breathe into it. Air it out every morning, and stuff it last.
+## Build a ground bed
+1. Clear sticks and stones, and lie down to test the spot. Put your head at the higher end.
+2. Ground cloth under the tent, with its edges tucked in.
+3. **A pad.** Your weight squashes the bottom of the bag flat, so the ground pulls heat right out of you. Closed-cell foam is cheap and never leaks. Pads have an **R-value**, and higher is warmer. Two pads add together.
+4. Shake the bag out early, so it has time to fluff up.
+5. Dry clothes and a hat for sleeping, and a stuff sack of soft clothes for a pillow.
+Four Scouts slept badly. Can you work out why?
+!play ca-sleep
+@src Harvard First-Year Outdoor Program: sleeping bags | https://fop.fas.harvard.edu/sleeping-bags
+@src The Mountaineers: how to pick a sleeping bag | https://mountaineers.org/blog/how-to-pick-a-sleeping-bag
+@src REI: sleeping pads and R-value | https://www.rei.com/learn/expert-advice/sleeping-pads.html
+
+@section 7 | Pack for a patrol campout | Lists first, then loading.
+
+@item 7a | Checklist of personal and patrol gear
+@todo for an overnight campout with your patrol, make a checklist of the personal gear and the patrol gear that you'll need.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Make two lists. **Personal gear** is what only you use. **Patrol gear** is shared, so it gets a second column: who carries it.
+|Personal|Patrol|
+|Clothing and rain gear for this forecast|Tents, stakes, ground cloths|
+|Sleeping bag, pad, sleeping clothes|Stove, fuel, lighter|
+|The Scout Basic Essentials|Pots, big spoon, cutting board, hot-pot grips|
+|Bowl, cup, spoon|Wash bins, soap, strainer, trash bags|
+|Toothbrush, medicine, any personal medical items|Water treatment and a big water jug|
+|Pack cover or a trash bag for a liner|First aid kit, rope for the food hang, trowel, repair tape|
+A list without names is only a wish: "I thought you had the lighter." After the trip, mark what you used and what you wished for.
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 7b | Load it right
+@todo pack your own gear and your share of the patrol's equipment and food so that it carries properly. Show that you can quickly get what you'll need first, and that the pack is put together well for comfort, weight, balance, size and neatness.
+- **Bottom:** sleeping bag and soft things you won't need until camp
+- **Middle, against your back:** heavy things, such as food, pots and water
+- **Middle, away from your back:** medium things, such as the tent
+- **Top and pockets:** rain jacket, water, first aid kit, map, snacks, headlamp
+- **Fuel:** upright, below or well apart from the food, and never touching it
+## How heavy?
+One outdoor store's guideline for backpackers is no more than a quarter to a third of body weight. Aim lower if you're young, small or new to it, and ask your leader. If it's too heavy, trade gear around the patrol. Nobody has to prove anything with a pack.
+Load this one, and then find out what happens on the trail.
+!play ca-pack
+@q Your pack feels fine at home, but on the trail it pulls you backward. What do you move first?
+@a The heaviest thing, usually food or water. Bring it in tight against your back, about the height of your shoulder blades. Then snug the straps so that nothing shifts.
+@src Appalachian Mountain Club: how to pack a backpack | https://www.outdoors.org/resources/amc-outdoors/gear/how-to-pack-a-backpack/
+@src MEC: how to pack a backpack | https://www.mec.ca/en/explore/how-to-pack-a-backpack
+
+@section 8 | Stoves and food | Cook it safely, and keep the raccoons out of it.
+
+@item 8a | Stove and fuel safety
+@todo explain the safety procedures for (1) a propane or butane/propane stove, (2) a liquid fuel stove, and (3) the proper storage of extra fuel.
+## Every stove, every time
+- A knowledgeable adult supervises. Use only stoves that were made by a company, in good shape, the way the instructions say. Homemade stoves aren't allowed in Scouting.
+- Outdoors, on level, bare ground, away from anything that burns. **Never in or near a tent,** not even in the rain.
+- Hair tied back, sleeves up, and nobody reaching over it. Never leave it alone.
+- A flame in a closed space makes carbon monoxide, which has no smell. If people near a stove get a headache or feel dizzy or sick, get everyone into fresh air and call 911.
+|(1) Propane or butane/propane|(2) Liquid fuel|(3) Extra fuel|
+|Check the seal and threads before you connect|Fill it with a funnel, away from flames|Original container, or a bottle made for that fuel, clearly marked|
+|Connect it outdoors, and keep it upright|Wipe up spills, and let them dry before you light it|Upright and secured, on the road and in camp|
+|Listen, sniff, and test with soapy water. Bubbles mean a leak|Pump, prime and light it the way its maker says. Flames can jump, so keep your face back|Away from tents, buildings, sunshine, campfires and food|
+|Light the match first, then turn on the gas slowly|**Never refill a hot stove.** Shut it off and let it cool all the way|Never use liquid fuel to start any fire|
+|Close the valve, let it cool, then take it apart|Use only the fuel that its maker names|Pack out empties. Never put them in a fire|
+!play r-stove
+@q Why light the match first and then turn on the gas, instead of the other way around?
+@a Gas that flows with no flame collects around the stove. When the match finally lights, the whole cloud burns at once.
+@src Scouting America: chemical fuels and equipment | https://www.scouting.org/health-and-safety/gss/gss06/
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src Consumer Product Safety Commission: camp stoves and carbon monoxide | https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment
+@src CDC: carbon monoxide basics | https://www.cdc.gov/carbon-monoxide/about/index.html
+@src Girl Guides of Canada, British Columbia: lighting camp stoves | https://girlguides.ca/web/Documents/BC/camping/LIGHTINGSTOVESANDLANTERNS.pdf
+
+@item 8b | Comparing lightweight stoves
+@todo discuss the advantages and disadvantages of different types of lightweight cooking stoves.
+!html <figure class="fig"><img src="assets/fig/ca-stoves.svg" alt="Three stoves. A canister stove is light, small and quick, but weak below freezing, and empties must be packed out. A liquid fuel stove works in deep cold and has a refillable bottle, but it is heavier and needs pumping and practice. A two-burner propane stove is steady and big enough for griddles, but far too heavy to carry." loading="lazy"><figcaption>The two-burner isn't a lightweight stove. It's here so that you can see what you give up, and what you gain.</figcaption></figure>
+Why does cold matter so much? A canister stove runs on the pressure inside the can, and cold gas has less pressure. With a liquid fuel stove, you make the pressure yourself with a pump. That's why winter campers and high mountain climbers often choose liquid fuel.
+Cost counts, too. A canister stove costs less to buy, but its fuel costs more. One stove maker figures about $6 for an hour of cooking on canisters and $1.50 on white gas. For two or three trips a year, that hardly matters. Try your troop's stoves before you buy anything.
+!play ca-stove
+@q Your group's trip is in July, but at 11,000 feet. What would you ask before you pick a stove?
+@a How cold does it get at night and in the morning, when you cook? Even in July, mornings up there can be near freezing. Then ask how many people, how many days, and who knows how to use each stove.
+@src MSR (Cascade Designs): canister stoves and liquid fuel | https://www.cascadedesigns.com/blog/canister-stoves-vs-liquid-fuel
+
+@item 8c | Menu, recipes, food list and protection
+@todo prepare a camp menu for your patrol with recipes and a food list. It needs two breakfasts, three lunches and two suppers. Explain how the menu would differ from one for a backpacking or float trip. Discuss how to protect your food against bad weather, animals and contamination.
+> **Sheets to print or fill in:** [Camping merit badge menu and food list](sheets/camping-menu.html) and [Recipe card](sheets/recipe-card.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+|Kind of trip|What changes|
+|Camping near the van|A cooler, fresh food, cans, a griddle and a Dutch oven are all fine|
+|Backpacking|Light, dry, quick to cook, little trash. No cooler, no cans, no glass. Repack at home into bags|
+|Float trip|You can bring more weight, but everything needs a waterproof container that's tied in|
+## From menu to shopping list
+1. Ask about allergies, health needs, and food people don't eat for their faith or by choice. Plan meals that **everyone** can share.
+2. Write the seven meals. Then write a recipe for each, with the amount for one person.
+3. Multiply by the number of people. If one person eats half a cup of dry oats, eight people need four cups.
+4. Add it all up into one list, and check what the troop already has.
+5. Price it. Beans, rice, oats, pasta and store brands stretch the money.
+!play ca-menu
+## Three things attack your food
+- **Weather.** Rain, heat and sun. Use bins with lids, double bags, and keep the cooler in shade.
+- **Animals.** Never keep food or anything that smells in a tent. In bear country, sleep 100 yards from where you cook and store food. For a hang, Yellowstone's rule is **10 feet up and 4 feet out** from the trunk. The Camping pamphlet is stricter on the hang (12 feet up, 8 feet out) and looser on the distance (200 feet). Follow the rules of the place where you're camping, and use a bear locker or bear-resistant can if you're told to.
+- **Contamination.** Clean hands, clean boards, raw meat sealed at the bottom of the cooler. Keep cold food at 40°F or below. Perishable food that's been warmer than that for two hours goes in the trash, or after one hour if it's hotter than 90°F.
+!html <figure class="fig"><img src="assets/fig/ca-bear.svg" alt="A triangle with tents at the top and the kitchen and food hang at the other two corners, each 100 yards from the tents. The wind blows from the tents toward the food. Below, a food bag hangs 10 feet above the ground and 4 feet out from the trunk. Everything with a smell goes in it." loading="lazy"><figcaption>Bears that get human food come back for more, and some have to be killed.</figcaption></figure>
+!play r-cooler
+@q A Scout keeps one granola bar in the tent, "sealed, just for the night." Why is that everyone's problem?
+@a A wrapper doesn't stop a smell. Mice chew holes in the tent, and a bear doesn't know that it's only one bar. Everyone who sleeps nearby shares the risk.
+@src Yellowstone National Park: backcountry regulations and food storage | https://nps.gov/yell/planyourvisit/upload/beyondroadsend.pdf
+@src Yellowstone National Park: a food-conditioned bear | https://www.nps.gov/yell/learn/news/25012.htm
+@src FDA: handling food safely outdoors | https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors
+@src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+
+@item 8d | Cook for your patrol
+@todo while camping outdoors, cook at least one breakfast, one lunch and one dinner for your patrol from the meals you planned in 8c. At least one of those has to be a trail meal that requires a lightweight stove.
+**Read that last part twice.** A trail meal is something you'd really carry on a hike. If it could be eaten without a stove, or needs a big griddle, it doesn't fit.
+- Practice each dish once at home or at a meeting. Camp is a hard place to learn that rice takes 20 minutes.
+- Get your roster helpers started early, and give each one a clear job.
+- Start water first. In cold, wind or high places, it takes longer than you think.
+- Use a thermometer for meat, and wash your hands more than you want to.
+- Have a backup meal that needs no cooking.
+- Write down what ran out, what was left over, and what you'd change. Your counselor will want to hear it.
+These meals might also help with rank or the [Cooking](cooking.html) badge. Ask both counselors before you count one meal twice.
+@q Your trail lunch is tuna and crackers. It's light and it's good. Does it meet the lightweight stove part?
+@a No, because it doesn't need a stove. Turn it into a hot dish, such as tuna with noodles you boil on the trail, or cook a different meal.
+
+@section 9 | Your camping record | Twenty nights, two adventures and a conservation project.
+
+@item 9a | Twenty nights
+@todo camp at least 20 nights at designated Scouting activities or events. **One** long-term camping experience can count for up to six nights in a row. Each **additional** long-term trip can count for two nights. For every night, sleep outdoors under the sky, in a tent you pitched (or one that was provided and already set up), in a hammock strung safely outdoors, or in a lean-to or other three-sided shelter with an open front. Indoor lock-ins, cabins, hotels and other covered buildings don't count.
+> **Sheet to print or fill in:** [Camping nights log](sheets/camping-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+!html <figure class="fig"><img src="assets/fig/ca-nights.svg" alt="Three made-up Scouts. The first has 6 nights from summer camp and 14 from seven weekends, for 20. The second has 6 from the first camp, 2 from the second camp and 12 from six weekends, for 20. The third has 6 from a 10-night trek and 6 from three weekends, for 12, with 8 to go." loading="lazy"><figcaption>Long trips help, but weekends do most of the work.</figcaption></figure>
+## How to count
+|Trip|Nights that count|
+|Your one long-term trip|Up to **6**, even if you were gone 10 nights|
+|Every other long-term trip|**2** each, even if it lasted all week|
+|A Friday to Sunday campout|2|
+|One night with your patrol|1|
+|A night in a cabin, lodge, gym or hotel|0|
+|Family camping, or the backyard|0|
+## Worked examples
+- **One camp:** 6 nights at summer camp and seven weekends. 6 + 14 = **20.**
+- **Three summers:** camp for 6 nights, three years in a row. 6 + 2 + 2 = **10,** not 18.
+- **A big trek:** 10 nights in the mountains, plus four weekends. 6 + 8 = **14,** not 18.
+- **A mixed weekend:** Friday in a tent, then Saturday in the lodge because of a storm. **1.**
+## The fine print
+- **Whose event?** A troop, patrol, district or council activity counts. A trip with only your family or friends doesn't, even in uniform.
+- **Whose tent?** Pitch it yourself, or with the buddy who shares it. If camp has tents already standing, that's fine. A tent that a parent or leader put up for you isn't.
+- **What's long-term?** Scouting magazine's experts have described it as at least five nights in a row. The requirement itself doesn't give a number. For a four-night trip, or a camp you left early, ask your counselor.
+- **Hammocks:** hang them no higher than 3 feet at the ends, from strong, live trees, with nothing hard underneath. Never one above another, and never over water.
+Now try it on four Scouts' logs. Then use the counter on your own.
+!play ca-nights
+@discuss your own record with your counselor early on, before you think you're done.
+@q You've done summer camp four times, 6 nights each, and five troop weekends in tents. Are you done?
+@a 6 + 2 + 2 + 2 = 12 from camp, and 10 from weekends. That's 22, so yes. Without the weekends, 24 nights of summer camp would be worth only 12.
+@src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
+@src On Scouting: interpreting requirement 9a (2012, older wording) | https://onscouting.org/2012/06/07/ask-the-expert-interpreting-camping-merit-badge-requirement-9a/
+@src On Scouting: what is and isn't a camping night (2015) | https://onscouting.org/2015/06/24/ask-expert-isnt-camping-night-camping-mb/
+@src Scouting America: hammock safety | https://www.scouting.org/health-and-safety/incident-report/incident-reviews/hammock/
+
+@item 9b | Two adventures
+@todo on any of the camping trips you count for 9a, do **two** of these, with proper preparation and qualified supervision: (1) hike up a mountain and gain at least 1,000 vertical feet; (2) backpack, snowshoe or cross-country ski for at least 4 miles; (3) take a bike trip of at least 15 miles or at least 4 hours; (4) take a nonmotorized trip on the water of at least 4 hours or 5 miles; (5) plan and carry out an overnight snow camping experience; (6) rappel down a route of 30 feet or more.
+The two don't have to happen on the same trip, but each has to be part of a camping trip that counts. A bike ride on a free Saturday at home doesn't.
+|Choice|Get ready by|Safety to settle first|
+|Mountain, 1,000 feet up|Hiking hills with a pack|Weather, turnaround time, water|
+|4 miles on foot, snowshoes or skis|Building up from 2 miles|Footwear, layers, daylight|
+|Bike, 15 miles or 4 hours|Several shorter rides|Helmets, brakes, a route with little traffic|
+|Water, 4 hours or 5 miles|Swim test, paddling practice|Life jackets on, and Safety Afloat rules|
+|Snow camping|A cold night near home first|Dry sleeping clothes, extra food, a warm place to retreat to|
+|Rappel, 30 feet|Ground school|A qualified instructor, helmets, inspected ropes|
+**1,000 vertical feet** means height gained, not trail length. Check it on the map: count contour lines from the lowest point to the top.
+If your body works differently, talk with your counselor about which two fit you best. Handcycles, sit-skis and adaptive paddling gear exist, and some programs lend them.
+@q You backpack 2 miles in on Saturday and 2 miles out on Sunday. Does that make 4 miles?
+@a It adds up to 4, but the requirement doesn't say whether it can be split over two days. Don't guess. Ask your counselor first, or plan a route with 4 miles in one stretch.
+@src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
+@src On Scouting: interpreting requirement 9a (2012, older wording) | https://onscouting.org/2012/06/07/ask-the-expert-interpreting-camping-merit-badge-requirement-9a/
+
+@item 9c | A conservation project
+@todo on any of your camping trips, do a conservation project that the landowner or land managing agency has approved. You can do it alone or with others.
+**Approval comes first.** Good ideas can do harm. Planting the wrong tree, moving rocks in a stream or clearing brush that birds nest in all sound helpful.
+1. Weeks ahead, call or write to the ranger, park office, camp director or owner. Ask, "What needs doing that a group of Scouts could finish in two hours?"
+2. Get a clear yes, with the place, the date and the tools. A short email is easy to show your counselor.
+3. Ask what to leave alone, and what to do with what you remove.
+4. Bring gloves, eye protection, water and enough adults.
+5. Take a photo before and after, and write down who, where, how long, and what changed.
+If you spot a problem while you're camping, report it and offer to help. Don't start fixing it on your own.
+Projects that land managers often need: pulling invasive plants, fixing trail drainage, closing a shortcut with brush, cleaning up a shoreline, or taking out extra fire rings.
+@src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
+
+@section 10 | Look back | What the nights taught you.
+
+@item 10 | What camping taught you
+@todo discuss how the things you did for this badge have taught you about personal health and safety, survival, public health, conservation and good citizenship. In your discussion, tell how Scout spirit and the Scout Oath and Law apply to camping and outdoor ethics.
+Your counselor wants **your** stories. Before you meet, write one moment next to each topic.
+|Topic|A question to get you started|
+|Personal health and safety|When did you notice a problem early, in yourself or a buddy?|
+|Survival|What did you carry that you were really glad to have?|
+|Public health|How did hand washing, dishes and clean water protect everybody?|
+|Conservation|What does your project site look like now?|
+|Good citizenship|Whose land did you use, who takes care of it, and what do you owe them?|
+|Scout spirit, Oath and Law|When was it hard to be cheerful, thrifty, clean or kind, and what did you do?|
+**Here's how a story works,** using sports instead of camping: "I say I'm loyal, but in the third game I blamed our goalie. The next day I apologized and stayed late to practice with them. That's what loyal means to me now."
+@discuss one thing you'd teach a brand-new Scout before their first night out.
+@q Nobody will ever know if you bury your trash instead of carrying it out. Which points of the Scout Law still apply?
+@a Trustworthy, because you said you'd leave no trace. Clean, courteous and thrifty also fit. Outdoor ethics is mostly what you do when nobody's watching.
+@src Scouting America: the Outdoor Code | https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/
+
+@after
+## A plan for finishing
+|When|What to do|
+|Now|Find a counselor. Write down every night you've already camped|
+|Before the next campout|Duty roster (4a), checklist (7a), menu (8c), outdoor ethics plan (2), pack inspection (5e and 7b)|
+|On that campout|Pitch a tent with a buddy (6a), treat water two ways (6b), make a ground bed (6e), cook (8d)|
+|Over the next months|More weekends, two adventures (9b), a project with approval (9c)|
+|Any time|Discussions for 1, 5, 6 and 8, first aid practice, and helping a den or patrol (4b)|
+|Last|Look back together (10)|
+## A camping log to copy
+|Date|Place and event|Whose event|Nights|Slept in|Long-term?|Counts for 9a|Also did|
+|Oct 9 to 11|Lakeside campout|Troop|2|Tent I pitched|No|2|Menu, trail meal|
+## Camping on a small budget
+- Ask your quartermaster what the troop lends. Tents, stoves and pots are usually shared.
+- Borrow a pack and a sleeping bag for your first few trips. You'll learn what you like.
+- A trash bag is a fine pack liner. A clean soda bottle holds water as well as an expensive one.
+- Buy in this order when you can: boots or shoes that fit, a rain jacket, a pad, then a bag.
+- Ask your unit leader privately if camp fees are a problem. Many councils and troops have funds for this.
+## Related guides
+- [Cooking](cooking.html): menus, food safety and trail meals
+- [First Aid](first-aid.html): the care in 1c, in more depth
+- [Wilderness Survival](wilderness-survival.html): shelter, signals and staying put
+- [Orienteering](orienteering.html): map and compass skills for requirement 3
+- [Tenderfoot](rank-tenderfoot.html), [Second Class](rank-second-class.html) and [First Class](rank-first-class.html): the camping skills behind this badge

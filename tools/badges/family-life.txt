@@ -1,0 +1,394 @@
+@badge family-life | Family Life | What families do for each other, 90 days of chores, two home projects, and family meetings that people don't dread. It works for every kind of family.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group life
+@card Chair a family meeting before anyone's patience runs out, watch a mood ripple through a house, and get five people to sign a phone treaty.
+@official https://www.scouting.org/merit-badges/family-life/
+@notice Checked December 24, 2026 against Scouting America's Family Life page. This badge is required for Eagle, and there is no "or" choice.
+@notice **Every kind of family belongs here:** one parent or two, grandparents, foster or adoptive parents, a guardian, a stepfamily, two homes, a family that is far apart, a family that is grieving. If a part is hard to do where you live, tell your counselor early. A counselor can't change a requirement, but you can agree on who counts as family for you, and which trusted adult can stand beside you.
+@notice **You choose what to share.** Some of these topics are private. You never need to give details that would embarrass you or someone else. If you are not safe, or someone you know isn't, that is different: tell a trusted adult now. In danger, call 911. In a mental health crisis, call or text 988. If a young person is being hurt, call or text Childhelp at 1-800-422-4453.
+@intro **Start the chores today.** Requirement 3 takes 90 days, almost 13 weeks, and nothing can shorten it. Write a list of at least five duties, show it to your parent or guardian and your counselor, and put the first check mark on the page. Everything else fits inside those 90 days.
+@intro **Get two approvals before you begin a project.** Requirement 4 needs a yes from your parent or guardian **and** your counselor before you start. Requirements 4 and 5 are two different projects: the first is yours alone, and the second belongs to the whole family.
+@intro **Traps that catch Scouts:** filling in the chore record from memory the night before the meeting, doing the project first and asking later, trying to cover all seven meeting topics in one evening, and leaving the private talk in 6b(3) until last.
+
+@section 1 | What a family is | An outline, and how one person changes everyone's day.
+
+@item 1 | Your outline
+@todo prepare an outline on what a family is, and discuss it with your counselor. Tell why families are important to the people in them and to society. Discuss how what one member does can affect the other members.
+There is no single right answer here. A government survey looks at who lives in a home and how they're related. That's useful for counting. Many people use a wider meaning: the people who take care of you, and whom you take care of, whether or not they share your name or your address. **Your outline should explain your own meaning.**
+!html <figure class="fig"><img src="assets/fig/fl-shapes.svg" alt="Eight households: two parents, one parent, grandparent-led, two homes, foster or adoptive, blended, relatives together, and with a guardian. Below them, one bar lists what families do: food and shelter, safety, love and comfort, teaching, belonging." loading="lazy"><figcaption>The people differ. The jobs stay much the same.</figcaption></figure>
+## Families in numbers
+- In 2025, about **65%** of children in the United States lived with both of their biological or adoptive parents, **21%** with one parent, and **10%** in a stepfamily.
+- About 1 child in 28 lived with neither parent in 2022. Half of those children lived with a grandparent, and about 293,000 lived with foster parents.
+- Homes keep changing. In 1975, one person living alone made up 20% of households. In 2025, it was 29%.
+None of these is the "real" kind. A common family is not a better one.
+## What families do
+|For the people in it|For society|
+|Food, a home, and care when you're sick|Healthy people who can learn and work|
+|Someone who notices how you are|People who notice their neighbors, too|
+|Your first lessons in sharing, arguing and saying sorry|Citizens who can settle things without a fight|
+|Stories, language, faith, food and customs|A community with many cultures in it|
+|A place to go back to|Fewer people facing trouble alone|
+## How to build the outline
+Three or four main points, with two or three short notes under each. Here is the pattern, on a **different** subject:
+1. **What a team is.** A group with a shared goal. More than people in the same shirts.
+2. **Why it matters to a player.** Someone covers for you. You learn to lose.
+3. **Why it matters to a town.** Friday nights. Strangers sit together.
+4. **How one player changes it.** One skips practice, and four others have to cover.
+Now do yours. Use your own examples, and choose ones your family wouldn't mind you sharing.
+## One small thing
+!html <figure class="fig"><img src="assets/fig/fl-chain.svg" alt="Two rows of four steps. In the first, a Scout forgets to pass on a message and says nothing. Wren waits alone, Kai leaves class, and supper is silent. In the second, the Scout owns up at 3:20, a neighbor goes, Wren gets home, and it becomes a funny story." loading="lazy"><figcaption>The mistake is the same in both rows. What happened next is not.</figcaption></figure>
+Good things spread the same way. Can you find the two moments that turn an evening around?
+!play fl-ripple
+@discuss a time when something small that you did, good or bad, changed someone else's day at home.
+@q A friend says, "It's my room, so if it's a mess, that's nobody else's business." How might it affect somebody else after all?
+@a Think about who has to walk through it, clean it, share it, look for the missing charger, or pay for the bugs. Some things really are only your business. Part of living with people is telling the two apart.
+@src U.S. Census Bureau: families and living arrangements, 2025 | https://www.census.gov/newsroom/press-releases/2025/families-and-living-arrangements.html
+@src National Center for Family and Marriage Research: children's family structure, 2025 | https://www.bgsu.edu/ncfmr/resources/data/family-profiles/childrens-family-structure-2025-fp-26-06.html
+@src ChildStats.gov: living arrangements of children, 2022 | https://www.childstats.gov/americaschildren23/tables/fam1b.asp
+
+@section 2 | Why you matter | Say it, and hear it back.
+
+@item 2 | Reasons you're important
+@todo list several reasons why you are important to your family. Discuss the list with your parent or guardian, and with your merit badge counselor.
+Most people find this strangely hard. It's easy to list your chores and forget the rest. Try these four questions, and write one honest answer to each:
+- **What do you do** that somebody would have to do if you weren't there?
+- **How do you make people feel?** Who laughs at your jokes? Who sleeps better when you're home?
+- **What do you know or carry on?** A language, a recipe, how to fix the Wi-Fi, a name.
+- **What will you be able to do later** that they're helping you get ready for?
+"I make my cousin laugh when practice went badly" is a better reason than "I'm nice," because you can picture it.
+## The talk
+Ask your parent or guardian to write a list as well, without looking at yours. Then swap. They nearly always include something that you left out. If talking face to face is awkward, do it on a walk, over the dishes, or by letter.
+**If this one hurts:** some Scouts are in a new home, or in a home where nobody says these things aloud. You matter there too. Tell your counselor that you'd like to do the talk with another adult who knows you well.
+@q Your list has nine things on it, and all nine are jobs you do. What's missing?
+@a You. If you broke a leg and couldn't do any of the nine, would you stop being important? Add two reasons that have nothing to do with work.
+@src CDC: positive parenting for teens, building the relationship | https://www.cdc.gov/healthy-youth-parent-resources/positive-parental-practices/parental-monitoring.html
+
+@section 3 | Chores for 90 days | The one that takes longest. Start now.
+
+@item 3 | Five chores and a true record
+@todo prepare a list of your regular home duties or chores, **at least five**, and do them for **90 days**. Keep a record of how often you do each one. Discuss with your counselor the effect that your chores had on your family.
+> **Sheet to print or fill in:** [90-day chore record](sheets/chore-record.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+## Start in ten minutes
+1. **List what you already do.** Then add until you have at least five, and maybe six, in case one falls through.
+2. **Agree on them.** Ask your parent or guardian which ones would really help. Show the list to your counselor, because what counts is your counselor's call.
+3. **Give each one its days.** "Dishes on Monday, Wednesday and Friday" can be kept. "Help more" can't.
+4. **Pick a place for the record** that you'll see every day.
+5. **Mark day 1 tonight.** Day 90 comes 89 days later. If you start on January 1, that's March 31 in most years.
+## What makes a good list
+|Works well|Think twice|
+|Comes around regularly: trash, dishes, setting the table|Happens once: cleaning out the garage. That's more like a project|
+|Helps other people too, not only you|All five are about your own room|
+|You can do it safely by yourself|Needs a tool or a job your family hasn't cleared you for|
+|Travels with you, if you live in two homes|Exists in only one of them|
+Doing chores in a way that fits your body is still doing chores. Folding laundry sitting down, running the shopping list, or feeding a pet all count as work somebody else doesn't have to do.
+## Keep it honest
+!html <figure class="fig"><img src="assets/fig/fl-record.svg" alt="A chore table for one week. Check marks show chores done, dashed boxes show chores planned but missed, and empty squares show days with no chore. The last column counts them, such as 5 of 7. A note explains a campout and late practice." loading="lazy"><figcaption>The gaps are part of a good record. They show that the check marks are true.</figcaption></figure>
+- **Mark it the same day.** Nobody remembers last Tuesday.
+- **Missed a day? Leave it empty and write why.** The requirement asks how *often* you did each chore. It doesn't say you must be perfect.
+- **Missed a lot?** Tell your counselor now, not on day 90. They may ask for extra days at the end. Researchers in London found that a new habit took 66 days on average, and that missing one chance didn't spoil it. Being on and off all the time did.
+- **Never fill it in from memory.** If a week is lost, write "record lost" and carry on.
+Two homes, a hospital stay, a move, or a parent on deployment can all break up 90 days. Work out with your counselor how you'll handle it. A record card that lives in your backpack goes wherever you do.
+!play fl-chores
+## The effect on your family
+Before you begin, write down one thing that chores cause trouble about at home. Look again on day 45 and day 90. Is there less nagging? Who sat down for ten minutes who didn't before? What did you find out about how much work a home takes?
+Studies link chores to better working memory, self-control and getting along with others. They show a link, not proof that chores were the cause.
+@discuss which chore had the biggest effect on someone else, and how you know.
+@q On day 88 you see that you never marked the last two weeks of dishes. You're sure you did "most of them." What do you do?
+@a Write exactly that: "Days 75 to 88 not marked. I think I did most of them." Then show your counselor. It may cost you a few more days. A record made up at the end would cost you more, even if nobody ever noticed.
+@src Scouting America: Family Life requirement 3 resources | https://www.scouting.org/skills/merit-badges/digital-resource-guides/family-life/req3/
+@src American Academy of Pediatrics: household chores for adolescents | https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Household-Chores-for-Adolescents.aspx
+@src Cornell University: research on chores | https://evidencebasedliving.human.cornell.edu/blog/research-confirms-that-chores-are-good-for-kids
+@src University College London: how long it takes to form a habit | https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit
+
+@section 4 | A project of your own | You do the work, and your family gets the good of it.
+
+@item 4 | Your individual project
+@todo get the approval of your parent or guardian **and** your counselor. Then choose and carry out an **individual** project around the home that benefits your family. When it's done, discuss the objective and the results with your family, and then with your counselor.
+!html <figure class="fig"><img src="assets/fig/fl-two-projects.svg" alt="Two columns. Requirement 4, yours alone: parent or guardian says yes, counselor says yes, set a goal, do it yourself, talk with family and then counselor. Requirement 5, everybody's: plan it with family ideas, each person gets a part, do it together, write down who did what, talk about goal, parts and results." loading="lazy"><figcaption>Two separate projects. One project can't count for both.</figcaption></figure>
+**A project isn't a chore.** A chore comes back next week. A project has a start, a finish, and something that's different afterward.
+## Find one that helps
+For a few days, listen for the sentence "I wish somebody would..." Then pick something that you can finish with the time, money and skills you have.
+|It bugs people that...|Project|Cost|
+|Nobody can find a flashlight|A labeled "lights out" box, and everyone shown where it is|Free or low|
+|Numbers are only in one phone|A printed card with emergency numbers for the fridge and each bag|Free|
+|The hallway jams every morning|Hooks, a boot tray and a bowl for keys|Low|
+|Photos are stuck on an old phone|A shared album, sorted and backed up, with everyone's OK|Free|
+|A relative finds the bathroom hard at night|Night-lights and a clear path, planned with them|Low|
+Renting, or staying with someone? Ask before you drill, paint or plant. The [Home Repairs](home-repairs.html) guide shows safe ways to do small jobs, and says when to stop and get an adult.
+## Goal first, then results
+Your **objective** is what will be different. Make it something you can check, and check it **before** you start.
+- Weak: "Organize the closet."
+- Better: "Anyone can find a clean towel in 10 seconds. Now it takes about a minute. I timed three people."
+Test your plan here, before you spend a real Saturday.
+!play fl-solo
+@discuss what you'd do differently, and whether the project still works two weeks later.
+@q You built a shelf that looks great, but nobody uses it. Did the project fail?
+@a The shelf is a success, and the objective may not be. Ask people why. Perhaps it's too high, or it's in the wrong room. If you then move it and they use it, you'll have the best story that your counselor hears all month.
+
+@section 5 | A project with everyone | A real part for every person.
+
+@item 5 | Plan it and do it
+@todo plan and carry out a project that involves the participation of your family.
+Your counselor will want to hear what each person did, so **watching doesn't count as a part**. Neither does giving orders while everyone else works.
+## Ways that work in real homes
+- **Hardly ever home together?** Pick something people add to at different times: a recipe book, a memory jar, a wall calendar, a jigsaw on a tray.
+- **Living apart?** Cook the same meal on a video call. Record family stories by phone, one person at a time.
+- **No money to spare?** Swap toys and clothes with neighbors, plan a free day out, clear a shared yard or stairwell.
+- **A small family?** Two people are enough. If you need more hands, ask your counselor about including a relative, a neighbor or a close family friend.
+- **In foster care?** The people you live with now can be your family for this. Ask the adults who care for you what's allowed, especially about photos and trips.
+## Fit the job to the person
+Ask each person, "What would you like to do?" before you hand anything out. Then look for the real job inside what they can do. A three-year-old can water seeds. Someone who gets tired quickly can be the one who knows how. Someone who's never home can do the shopping on the way.
+!play fl-project
+@q Your sibling, 6, wants to help paint, and you're sure it will slow you down. What do you weigh?
+@a It will slow you down. But this requirement is about taking part, not about a perfect fence. Give them a real piece with an edge that doesn't matter, an old shirt, and someone beside them. Then finish the edge yourself later.
+@src University of Delaware Extension: matching roles to abilities in family meetings | https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/the-tale-of-family-meetings
+
+@item 5a | Talk it over with your counselor (5a to 5c)
+@todo after the family project, discuss three things with your counselor: **(a)** the objective or goal, **(b)** how individual members of your family participated, and **(c)** the results of the project.
+Take notes on the day. A line for each person is enough:
+|Person|Part they had|What I noticed|
+|(who)|(what they did)|(what went well, or was a surprise)|
+For the **goal**, say why your family chose it, and who decided. For the **parts**, tell about one person in some detail. For the **results**, give what you finished, what didn't work, and what changed between people. Sometimes the salsa was bad and the afternoon was great. That's a result.
+Ask before you show photos of your family to anyone. Some people don't want to be in them, and some, such as children in foster care, may not be allowed to be.
+@q Your counselor asks, "Did everyone enjoy it?" One person clearly didn't. What do you say?
+@a The truth, kindly: "My cousin got bored after an hour. Next time I'd ask what they wanted to do first." It shows that you noticed, and that's what the question is for.
+
+@section 6 | Family meetings | Plan them, run them, and take on hard topics.
+
+@item 6a | How to plan and run one
+@todo discuss with your counselor how to plan and carry out a family meeting.
+A family meeting is a set time when everyone gets heard about things that affect everyone. Expect to talk about this requirement with your counselor **more than once**. Some topics are personal, so use your judgment about what you share.
+!html <figure class="fig"><img src="assets/fig/fl-meeting-clock.svg" alt="A 25-minute meeting: 3 minutes of good news, 2 minutes on last time, 14 minutes on one topic, 3 minutes to say it back, 3 minutes of something fun. Four roles: leader, timekeeper, note-taker and rule-keeper." loading="lazy"><figcaption>One main topic is plenty. In a small family, one person can hold two roles.</figcaption></figure>
+## Plan it
+- **Ask first.** "I need to run some family meetings for my badge. When's a good time?" Extension experts suggest a regular, pleasant time, such as after supper.
+- **Keep it short.** Aim for 20 to 30 minutes. Start and stop on time, even if you haven't finished.
+- **Share the agenda ahead of time**, so nobody feels ambushed. Let others add to it.
+- **Share the jobs.** Rotate them next time. Even a small child can ring the bell.
+## Ground rules to agree on
+- One person speaks at a time. Phones away, unless someone needs one for work, health or hearing.
+- Listen to understand. No blaming, and no digging up old mistakes.
+- Anyone can call a short break. Anyone can say, "I'd like to pass."
+- What's private stays in the family. **Someone being unsafe is never something to keep secret.**
+## Raise a hard topic
+Say what you want before you say what's wrong: "I'd like us to stop fighting about the bathroom. Can we work it out?" Then use an "I" message.
+!html <figure class="fig"><img src="assets/fig/fl-i-message.svg" alt="You never do the dishes, you're so lazy: starts a fight. Below, the same problem in four parts: I feel worn out, when the sink is full at 8:00, because I start work at 9:00, can we pick nights?" loading="lazy"><figcaption>Feeling, fact, reason, request. You don't have to use all four every time.</figcaption></figure>
+## Decide so that it lasts
+Try for an answer that **everyone can live with**, rather than a vote that somebody loses. Parents and guardians still have the final say on big things. That's part of their job. Write down who will do what, and check at the next meeting.
+Now try it, with a family that has one tablet, one chair-climber and a topic nobody wants to bring up.
+!play fl-meeting
+!play cm-listen
+## When a normal meeting won't work
+|Your situation|One way to do it|
+|Two homes|A short meeting in each, or a call with everyone on it|
+|Everyone works odd hours|Ten minutes in the car, on the bus or on a walk. Leave a sheet on the fridge for others to add to|
+|A foster or group home|Ask the adults who care for you. A caseworker may be glad to help|
+|Someone gets angry, or it doesn't feel safe|Don't force it. Tell your counselor, and ask to do it with another trusted adult|
+|Grief, illness or a crisis right now|Wait. Your counselor can move other parts first|
+@q Halfway through, two people are shouting and one has gone silent. You're the chair. What do you do first?
+@a Stop the topic, not the people. "Let's take three minutes." When you come back, say what you heard from each side, and ask the quiet person if they'd like to add anything. If it's still hot, give the topic its own evening.
+@src NC State Extension: family meetings build healthy families | https://content.ces.ncsu.edu/family-meetings-build-healthy-families
+@src University of Delaware Extension: the tale of family meetings | https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/the-tale-of-family-meetings
+
+@item 6b | Your agenda and your meetings
+@todo prepare a meeting agenda that includes the **seven topics** in 6b(1) to 6b(7). Review it with your parent or guardian. Then carry out **one or more** family meetings.
+> **Sheet to print or fill in:** [Family meeting agenda](sheets/family-meeting.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Do several short ones.** Seven serious topics in one night is a lecture, and nobody will come to the next one. Here's one way to split them.
+!html <figure class="fig"><img src="assets/fig/fl-topics.svg" alt="Meeting 1: Scout Oath and Law, etiquette and manners. Meeting 2: money and technology. Meeting 3: dangers and addictions, and a family crisis. A separate private talk: growing up and choices." loading="lazy"><figcaption>Start with the easy ones. Topic 3 belongs in a private talk.</figcaption></figure>
+## Before you begin
+- Go through the whole list with your parent or guardian **first**. They may know something that you don't: a worry about money, a relative who's ill, a topic that isn't right for the youngest person in the room.
+- Agree on what little ones will be there for, and what they won't.
+- Bring **one good question** for each topic, not a speech. The items below have some.
+- After each meeting, write three lines: the date and who came, what you talked about, and what you decided.
+@q You're about to start on money when your guardian says, "Not with your friend from next door sitting here." What do you change?
+@a The time, not the topic. Sharing the agenda early is what let them tell you. Move money to a meeting with only the family there.
+@src NC State Extension: family meetings build healthy families | https://content.ces.ncsu.edu/family-meetings-build-healthy-families
+
+@item 6b1 | Topic 1: living the Scout Oath and Law
+@todo at a family meeting, discuss how living the principles of the Scout Oath and Scout Law contributes to your family life.
+Pick two points of the Law, not all twelve, and ask the others what they'd look like at home. It's a good first topic, because it's friendly and everyone can join in.
+|Point|On an ordinary Tuesday|
+|Trustworthy|You're home at the time you said|
+|Courteous|You knock|
+|Cheerful|You don't sigh at the trash|
+|Thrifty|Leftovers become lunch|
+|Reverent|You respect how each person at home believes, or doesn't|
+**Questions to ask:** "Which point do I live up to best at home? Which one do you wish I'd work on?" Be ready for a real answer, and say thank you for it.
+!play r-law
+@q "Obedient" and "brave" can pull in different directions. When might that happen at home?
+@a When you think that a rule is unfair, or when someone asks you to keep a secret about somebody being hurt. The Law doesn't ask you to stay silent. You can follow a rule and still ask, politely, to change it. And you should always tell when someone isn't safe.
+
+@item 6b2 | Topic 2: dangers and addictions
+@todo at a family meeting, discuss the greatest dangers and addictions that young people face today, for example mental health challenges, tobacco, alcohol, drugs, and other things such as debts and social media.
+## Start with the good news
+Most young people **aren't** using. In a national survey in 2026, 91% of 8th graders, 83% of 10th graders and 70% of 12th graders had used no alcohol, cannabis or nicotine in the last 30 days. "Everybody does it" isn't true.
+## Why your age matters
+The parts of the brain that handle judgment keep developing into your twenties. The National Institute on Drug Abuse says that the earlier people start using drugs, the more likely they are to have a serious problem later. Waiting really does protect you. With nicotine, the CDC says that young people can show signs of addiction before they're even using it every day.
+Addiction is a health condition, not a weakness or a bad character. People recover, usually with help. If somebody in your family lives with one, you didn't cause it, and it isn't your job to fix it.
+**Sad, tired or not enjoying anything for a few weeks?** That's worth telling an adult. Depression is an illness, and it can be treated.
+|Danger|What pulls you in|A question for your family|
+|Mental health challenges|"I'm fine" is easier to say|How would we know if one of us wasn't OK?|
+|Nicotine: vapes, pouches, cigarettes|Sweet flavors, and friends|What could I say if someone offered me one?|
+|Alcohol, cannabis and other drugs|Fitting in, or feeling less|If I needed a ride home, whom could I call with no lecture that night?|
+|Debt|Payments that look tiny|Has anyone here ever regretted owing money?|
+|Social media|No stopping point, and always one more|Which app is hardest for each of us to put down? Adults go first|
+The U.S. Surgeon General reported that teens who spend more than 3 hours a day on social media face **double the risk** of poor mental health. That's a link, and it doesn't prove the cause. Social media also helps many people find friends and support.
+!play fl-hooks
+@discuss which danger you think is greatest for people your age in your own school or town, and why.
+@q Why does "What would make it hard to say no?" work better at a family meeting than "Drugs are bad"?
+@a Everyone already agrees with the second one, so there's nothing left to talk about. The first gets people thinking about real moments, and you can plan for those.
+@src National Institutes of Health: 2026 teen drug survey | https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds
+@src National Institute on Drug Abuse: preventing drug misuse and addiction | https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/preventing-drug-misuse-addiction-best-strategy
+@src U.S. Surgeon General: social media and youth mental health | https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-summary.pdf
+@src CDC: health effects of vaping | https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html
+@src National Institute of Mental Health: teen depression | https://www.nimh.nih.gov/health/publications/teen-depression
+@src Consumer Financial Protection Bureau: fees on buy now, pay later loans | https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/
+
+@item 6b3 | Topic 3: growing up and choices (a private talk)
+@todo with a **parent or guardian**, discuss how bodily changes can affect the choices you make as you mature physically and mentally.
+**This one is private.** The requirement names your parent or guardian, so it doesn't need to be part of a full family meeting. You won't be asked to repeat the details. Your counselor only needs to know that the talk took place.
+## Ways to start
+- "I have to do this one for Family Life. It might be awkward for both of us. Can we just get started?"
+- "What do you wish somebody had told you at my age?"
+- "My moods change faster than they used to. Is that normal?"
+- "How do I know when I'm tired, and when something's really wrong?"
+- "What should I do if someone pushes me to do something I don't want to do?"
+- "Whom can I ask, if I have a question I don't want to ask you?"
+Bodies change on many different timetables, and the part of the brain that weighs up consequences is the last to finish, well into the twenties. So in a heated moment, a plan you made earlier beats a decision on the spot. Side by side is easier than face to face, so try a walk, a drive or the dishes. A doctor or a school nurse can answer questions too, and they've heard every one of them before.
+**If your parent or guardian isn't the right person**, or you don't feel comfortable with them, tell your counselor that you'd like to choose another trusted adult. You don't have to explain why.
+**Nobody has the right to touch you, or to ask for pictures of you, in a way that feels wrong.** If that happens, it isn't your fault. Tell an adult you trust.
+@src American Academy of Pediatrics: stages of adolescence | https://www.healthychildren.org/English/ages-stages/teen/Pages/Stages-of-Adolescence.aspx
+
+@item 6b4 | Topic 4: personal and family finances
+@todo at a family meeting, discuss personal and family finances.
+You're not asking to see anyone's pay. You're learning how the people you live with make choices about money. The Consumer Financial Protection Bureau says that young people pick up money habits by watching, so it helps to talk about what they've seen.
+## Questions that work
+- "What's one thing we spend money on that I probably don't notice?"
+- "How do we decide between things that we need and things that we want?"
+- "What was the best money choice you ever made? What was the worst?"
+- "What should I be paying for myself, or saving for?"
+- "If something big broke, what would we do?"
+## Try a pretend budget
+If real numbers are too private, make some up together. A pretend home brings in $3,200 a month after taxes. Rent, food, power, phones and getting to work take $2,750. What happens to the other $450? What if a $300 repair comes along?
+**Falling behind happens to a lot of families.** The CFPB's advice is to list every bill, pay first for the things you can't lose, such as your home and your power, and **call before** you miss a payment.
+!play fl-money
+Your counselor may also like to hear about the lemonade stand in [American Business](american-business.html), or about wants and needs in [Sustainability](sustainability.html).
+@q A shop offers a $600 phone for "just $30 a month." What two questions do you ask before anything else?
+@a "For how many months?" and "What happens if I'm late?" Thirty dollars for 24 months is $720, and that's before any late fees.
+@src Consumer Financial Protection Bureau: teens and money | https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/teen-young-adult/
+@src Consumer Financial Protection Bureau: choices in tight months | https://www.consumerfinance.gov/archive/blog/behind-bills-three-steps-help-you-make-tough-choices-tight-moments/
+
+@item 6b5 | Topic 5: a family crisis, and who can help
+@todo at a family meeting, discuss a crisis situation within your family, and whom you can turn to for support during such times.
+It can be something that happened, or something that could: a fire, a serious illness, a lost job, a death, a move, a separation, a deployment. You choose. **If your family is in a crisis now, you don't have to describe it.** Talk with your parent or guardian about a "what if" instead, and tell your counselor only what you're comfortable with.
+!html <figure class="fig"><img src="assets/fig/fl-who-helps.svg" alt="Right now, someone is in danger or can't be woken: 911. Tonight, someone can't cope or talks about not wanting to live: stay with them, get an adult, call or text 988. Today, someone is hurting a young person: a trusted adult and Childhelp, 1-800-422-4453. This week, money, food, housing, grief: parent or guardian, school counselor, faith leader, 211." loading="lazy"><figcaption>Not sure? Choose the faster one.</figcaption></figure>
+## Make your list
+Write down **three adults** you could call, at least one of them outside your home. Put their numbers on paper as well as in your phone.
+|Kind of help|Who that could be|
+|Someone to listen|A relative, a coach, a faith leader, a friend's guardian|
+|Someone who can act today|A parent or guardian, a school counselor, a Scout leader, a neighbor|
+|Someone trained|A doctor or nurse, a counselor, 988, Childhelp, 911|
+|Practical help|211, free and private, for local help with food, housing and bills|
+## Three things to remember
+- **It isn't your fault, and it isn't yours to fix alone.** Adults have the main job here.
+- **Some secrets have to be told.** If somebody may be hurt, tell, even if you promised not to.
+- **Keep telling.** If the first adult doesn't help, go to a second, and a third.
+988 is free, open day and night, and offers support for mental health, substance use and more. At Childhelp you'll reach a trained counselor at any hour, and they won't ask your name. To text them, send GO to 1-800-422-4453. Scouting's own helpline for reporting abuse is 1-844-726-8871.
+The next activity has some serious situations in it. It's fine to do it with an adult, or to skip it.
+!play fl-help
+!play r-rrr
+[Emergency Preparedness](emergency-preparedness.html) can help you with fires, storms and power cuts. Its family plan fits this topic well.
+@q A friend tells you something frightening, and then says, "You promised you wouldn't tell." What can you say?
+@a "I care about you too much to keep this one. I'm not going to tell everybody. I'm going to tell one person who can help, and I'll go with you."
+@src SAMHSA: 988 Suicide and Crisis Lifeline | https://www.samhsa.gov/mental-health/988
+@src Childhelp hotline: how it works | https://www.childhelphotline.org/how-it-works/
+@src 211: about us | https://211.org/about-us
+@src StopBullying.gov: what kids can do | https://www.stopbullying.gov/kids/what-you-can-do
+@src Scouting America: youth safety | https://www.scouting.org/about/youth-safety
+@src Federal Trade Commission: finding real help with sextortion | https://consumer.ftc.gov/consumer-alerts/2026/10/how-avoid-deceptive-sextortion-assistance-services-and-find-real-help
+@src National Center for Missing and Exploited Children: sextortion | https://www.missingkids.org/NetSmartz/Sextortion
+
+@item 6b6 | Topic 6: technology and your family
+@todo at a family meeting, discuss the effect of technology on your family.
+Talk about both sides. Technology keeps a parent at sea in touch. It reads aloud for someone who can't see the page. It also turns up at supper, uninvited.
+**A quick way in:** each person names one screen habit of their own that they like, and one that they'd change. Adults too. Nobody gets to name somebody else's.
+## Write a small agreement
+The American Academy of Pediatrics suggests a family media plan that covers **everyone, including the adults**. Useful things to decide:
+- **Places and times without screens**, such as the table, homework time and before bed
+- **Where devices sleep.** The CDC says to turn them off at least 30 minutes before bed. Teens need 8 to 10 hours of sleep
+- **One screen at a time**, with autoplay and alerts turned off
+- **What's always allowed**, such as work calls, and devices for health, hearing, seeing or speaking
+- **When you'll look at it again.** The start of the school year and long breaks are good times
+!play fl-tech
+[Digital Technology](digital-technology.html) and [Cybersecurity](cybersecurity.html) have more on passwords, privacy and photos.
+@q Your family's rule is "no phones at supper," but one person checks theirs every night. How could you bring it up without a fight?
+@a Ask about the reason before you point at the rule: "Is something urgent, or is it habit? What would make it easier?" Maybe the rule needs an exception, or a basket by the door.
+@src American Academy of Pediatrics: how to make a family media use plan | https://www.healthychildren.org/English/family-life/media/Pages/how-to-make-a-family-media-use-plan.aspx
+@src CDC: about sleep | https://www.cdc.gov/sleep/about/
+
+@item 6b7 | Topic 7: etiquette and manners
+@todo at a family meeting, discuss good etiquette and manners.
+**Etiquette** is the set of customs: which fork, who goes first, shoes on or off. **Manners** are how you treat people. Customs change from home to home. Making people feel respected doesn't.
+|Situation|What helps almost anywhere|
+|You arrive|Greet the people who live there, not only your friend|
+|You don't know the custom|Watch for a moment, or ask: "How do you do this here?"|
+|You're offered food you can't eat|Thank them, and say it plainly|
+|You got it wrong|"I'm sorry, I didn't know." Then do it the new way|
+|You leave|Thank the person who did the work, and name one thing you liked|
+**Questions to ask:** "What were you taught that you still do? What did you drop, and why? Which of our customs would surprise a guest?" Older relatives often have the best stories.
+The same act can mean different things. Looking someone in the eye is friendly in some homes, and in others, looking down is the way to show respect. Some people disagree by going quiet, rather than by saying no. So don't guess. Notice it, and ask gently.
+!play fl-manners
+@q You hold a door, and the person behind you says, sharply, "I can get it myself." Was holding it wrong?
+@a No, and neither was the person. Some people get helped so often, without being asked, that it wears them out. "Sure thing," and a smile, is good manners. Next time you could ask first.
+@src University of Florida IFAS Extension: communicating across cultures | https://ask.ifas.ufl.edu/publication/WC475
+@src Maricopa Community Colleges: nonverbal communication and culture | https://open.maricopa.edu/com110/chapter/4-4-nonverbal-communication-in-context/
+
+@section 7 | Raising people | What makes an effective parent or guardian.
+
+@item 7 | Effective parents and guardians
+@todo discuss with your counselor your understanding of what makes an effective parent or guardian and why, and your thoughts on the parent's or guardian's role and responsibilities to the family.
+"Parent" here means anyone who does the job: a parent, a stepparent, a foster parent, a grandparent, a guardian, an older sibling who's been put in charge.
+## What the research points to
+The CDC looked at about ten years of studies when it made its advice for parents of teens. A few things come up again and again.
+|What they do|Why it works|
+|Listen, and show they care|Teens who feel close to the adults at home tell them more|
+|Make clear rules, and explain them|You know where the line is, and why it's there|
+|Know where you are, and with whom|Teens whose parents keep track smoke, drink, fight and skip school less|
+|Stay fair and steady|The same thing happens each time, so nobody has to guess|
+|Loosen the rope bit by bit|You learn to choose while there's still someone to catch you|
+|Notice what goes right|People do more of what gets noticed|
+None of that needs money, a certain kind of family, or being perfect. Good parents and guardians lose their temper, and then they come back and say sorry.
+## Role and responsibilities
+Keeping people fed, housed, safe, healthy and in school. Teaching. Making hard decisions. Asking for help when they need it. Which of these does somebody do for you that you hardly ever see?
+Now try being the one in charge, for a single evening.
+!play fl-chair
+## Talking about it
+You can speak in general, or about people you know, or about the kind of parent or guardian you might be one day, if you choose to be one. You don't have to grade your own. If thinking about this brings up something painful, or something that isn't right at home, your counselor is a good person to tell.
+@discuss what's harder: being warm, being clear, or being both on a bad day.
+@q One guardian never says no. Another never explains why. Which one is more effective?
+@a Neither, on its own. The first gives warmth with no edges, and the second gives edges with no warmth. The CDC's advice mixes the two: clear rules and follow-through, along with listening and trust.
+@src CDC: Essentials for Parenting Teens | https://www.cdc.gov/parenting-teens/
+@src CDC: parental monitoring | https://www.cdc.gov/healthy-youth-parent-resources/positive-parental-practices/parental-monitoring.html
+
+@after
+## A plan for the whole badge
+|When|Do this|
+|Today|List five or more chores, agree on them, and mark day 1|
+|Week 1|Meet your counselor. Get requirement 4 approved. Share your outline (1) and your list (2)|
+|Weeks 2 to 4|Do your own project (4). Hold meeting 1: Oath and Law, and manners|
+|Weeks 5 to 8|Do the family project (5). Hold meeting 2: money and technology. Check your chore record on day 45|
+|Weeks 9 to 12|Have the private talk (6b3). Hold meeting 3: dangers, and a crisis. Think about requirement 7|
+|Day 90|Finish the record, talk with your family about its effect, and meet your counselor|
+## A chore table to copy
+Draw this in a notebook, one page for each week, 13 pages in all.
+|Week __ : dates|Mon|Tue|Wed|Thu|Fri|Sat|Sun|Done of planned|
+|1. ______| | | | | | | | __ of __|
+|2. ______| | | | | | | | __ of __|
+|3. ______| | | | | | | | __ of __|
+|4. ______| | | | | | | | __ of __|
+|5. ______| | | | | | | | __ of __|
+|Notes: why I missed, what I changed| | | | | | | | |
+Use a check mark for done, a circle for planned but missed, and a dash for a day with no chore. An adult's initials once a week make it stronger.
+## Good company for this badge
+[Communication](communication.html) covers listening. [Cooking](cooking.html) has a whole menu your family can eat, and [Home Repairs](home-repairs.html) has ideas for requirement 4. Ask your counselor before you count one piece of work for two badges.

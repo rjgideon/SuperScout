@@ -1,0 +1,395 @@
+@badge citizenship-in-the-world | Citizenship in the World | What it means to be a citizen of one country and a good neighbor to all the others: law, trade, governments, diplomacy and the people behind them.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group citizenship
+@card Talk three countries into a river treaty, run a passport desk, and try a tariff on two islands to see who wins and who pays.
+@official https://www.scouting.org/merit-badges/citizenship-in-the-world/
+@notice Checked December 24, 2026 against Scouting America's Citizenship in the World page. This badge is required for Eagle.
+@notice **You choose parts of it.** Do two of the three parts of 4, two of the nine organizations if you pick 4c, and two of the five parts of 7. Requirement 7 needs your parent's or guardian's permission first.
+@notice **Some names in the requirements have changed.** The Bureau of International Information Programs and the Agency for International Development no longer work the way the requirement describes, and the United States has left some international organizations. Each one is explained below with dates. Governments change fast, so check again before you meet your counselor.
+@intro **Start with 7.** You need time to find an international event, meet a student from another country, or follow a story in the news. Pick your two parts in the first week. The rest is reading, thinking and good conversation.
+@intro **Pick one news story that can work twice.** A story about trade, fishing, a border or a disease can serve 3a, and it may also fit 4b, 7a or 7b. Keep a page of notes with the date and the source for each fact.
+@intro **Traps that catch Scouts:** using a list of governments that is years old, mixing up a passport and a visa, and explaining a country as if everyone in it were the same. This badge has many questions with no single right answer. Your counselor wants to hear your reasons, not your politics.
+
+@section 1 | World citizenship | What it means to you.
+
+@item 1 | A good world citizen
+@todo explain what citizenship in the world means to you, and what you think it takes to be a good world citizen.
+There is no passport for the world and no world government. So this isn't a legal question. It's about how you act, knowing that your choices reach people you'll never meet, and that theirs reach you.
+!html <figure class="fig"><img src="assets/fig/cw-circles.svg" alt="Four circles, one inside another. A Scout stands in the center circle, home. Around it are community, nation and world. A list gives one or two ways to act at each level." loading="lazy"><figcaption>Being a good world citizen doesn't replace being a good citizen at home. The circles sit inside each other.</figcaption></figure>
+## Ideas to test
+- **Know.** Learn where a story comes from before you have an opinion about it.
+- **Respect.** Someone can disagree with you, pray differently or not at all, and eat dinner at 10 p.m., without either of you being wrong.
+- **Take care.** Air, oceans, fish and germs don't stop at borders.
+- **Act.** Small counts: welcoming a new classmate, wasting less, giving an hour.
+## Build your own answer
+Finish these three sentences in your notebook, with a real example for each. "Something that happens far away and reaches my home is..." "Something I do that reaches other places is..." "A good world citizen would never..."
+@discuss a time when being a good citizen of your country and a good neighbor to other countries seemed to pull in different directions.
+@q A friend says, "Caring about the world means caring less about your own country." What could you answer?
+@a You might agree in part: time and money are limited, so people do have to choose. You might also point out that clean oceans, stopped diseases and steady trade help your own country too. A good answer shows you see both sides.
+
+@section 2 | U.S. citizenship | How you get it, what it gives you and what it asks.
+
+@item 2 | Becoming a citizen, and being one
+@todo explain how a person becomes a United States citizen, and explain the rights, duties and obligations of U.S. citizenship. Then discuss how these are like, and unlike, the rights, duties and obligations of citizens of two other countries.
+!html <figure class="fig"><img src="assets/fig/cw-roads.svg" alt="Three columns lead to the box U.S. citizen, the same rights and duties. Column one: born a citizen. Column two: through a parent before age 18. Column three: naturalization at 18 or older, finished by the oath." loading="lazy"><figcaption>Three main roads, one citizenship. There are special rules for the military and other cases.</figcaption></figure>
+## Three main roads
+- **Birth.** The 14th Amendment makes nearly everyone born in the United States a citizen. Children of foreign diplomats are an exception. In 2025 an executive order tried to exclude some babies whose parents were here for a short time or without permission. The Supreme Court ruled against the order on June 30, 2026, in a case called Trump v. Barbara. A child born abroad can also be a citizen at birth, if a citizen parent meets the rules in the law.
+- **Through a parent, later.** A permanent resident under 18 who lives here with a citizen parent who has custody becomes a citizen automatically. No test, no oath.
+- **Naturalization.** This is the road for adults who were citizens of another country, or of none.
+## The steps of naturalization
+1. Become a **lawful permanent resident** (hold a "green card").
+2. Wait. Most people need 5 years. It's 3 years for someone who has been married to, and living with, a U.S. citizen that whole time. Be 18 or older, have lived here for at least half of that time, and show good moral character.
+3. File **Form N-400**, the application for naturalization.
+4. Go to an **interview**. Show that you can read, write and speak basic English, and pass a **civics test**. A newer version of the test began for people who applied on or after October 20, 2025. Some older applicants and people with certain disabilities are excused from parts of this.
+5. Take the **Oath of Allegiance**. You're a citizen at that moment, and not before.
+Four people think they might be citizens. Two are right.
+!play cw-path
+## Rights, duties and obligations
+|Belongs to|Examples|
+|Nearly everyone in the country|Freedom of speech and religion, a fair trial, protection by the law|
+|Citizens only|Voting in federal elections, running for federal office, a U.S. passport, most federal jobs|
+|Duty of everyone here|Obey the law, pay the taxes you owe|
+|Duty of citizens|Serve on a jury when called, support and defend the Constitution|
+|What good citizens choose to do|Stay informed, vote, help the community, respect other people's beliefs and opinions|
+A **duty** or **obligation** is something the law can require. A **responsibility** is something a good citizen does without being made to. Voting is a right here, and most people would call it a responsibility too, but no U.S. law makes you do it.
+## Comparing with two other countries
+Choose two countries, and use their own government websites. Here's how a comparison row can look, with Australia and Canada, so pick at least one that isn't on this list.
+|Question|United States|Australia|Canada|
+|Do citizens have to vote?|No|Yes, from 18, in federal elections. You can be fined for skipping it|No|
+|Jury duty?|Yes, when called|Yes, when called|Yes, when called|
+|Military service?|No draft now. The law still has nearly all male citizens and residents ages 18 to 25 on a list, the Selective Service|Look it up|None required|
+Good questions for your own table: How do people become citizens there? Can they be citizens of two countries? Is there a year of service? What can citizens say in public about their leaders?
+@discuss which duty in another country you'd like to see here, and which one you wouldn't.
+@q In Australia, skipping a federal election without a good reason can bring a $20 penalty. Some people say this protects democracy, and some say it takes away a freedom. What is the best argument on each side?
+@a For: when nearly everybody votes, leaders have to listen to everybody, not only to the keenest voters. Against: the right to vote should include the right to stay home, and forced voters may not care or know much. Both sides want a healthy democracy.
+@src USCIS: should I consider U.S. citizenship? Rights and responsibilities | https://uscis.gov/citizenship/learners/should-i-consider-us-citizenship
+@src USCIS: naturalization after 5 years as a permanent resident | https://uscis.gov/us-citizenship/citizenship-through-naturalization/path-us-citizenship
+@src USA.gov: become a U.S. citizen through naturalization | https://www.usa.gov/naturalization
+@src USCIS Policy Manual: children of U.S. citizens | https://uscis.gov/policy-manual/volume-12-part-h-chapter-1
+@src Congressional Research Service: Trump v. Barbara (June 30, 2026) | https://www.everycrsreport.com/reports/LSB11468.html
+@src Australian Electoral Commission: compulsory voting | https://aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm
+@src USA.gov: who can and can't vote | https://www.usa.gov/who-can-vote
+@src USA.gov: requirements for presidential candidates | https://www.usa.gov/requirements-for-presidential-candidates
+@src USA.gov: Selective Service | https://usa.gov/register-selective-service
+@src Federal Court of Australia: jury service | https://fedcourt.gov.au/going-to-court/jury
+@src Government of Canada: rights and responsibilities of citizenship | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/rights-resonsibilities-citizenship.html
+
+@section 3 | Countries and their interests | Why countries do what they do.
+
+@item 3a | A world event and a country's interests
+@todo pick a current world event. Discuss with your counselor how a country's **national interest** and its **relationships with other countries** might affect areas such as its security, its economy, its values and the health of its citizens.
+**National interest** means what a country's leaders believe the country needs: safety, jobs, energy, food, respect. Two leaders of the same country can disagree about it. **Relationships** are the other half: allies, customers, neighbors, rivals, old promises and old quarrels.
+## A way to take a story apart
+1. **What happened?** Two sentences, with a date. Use two news sources that aren't copies of each other.
+2. **Pick one country in it.** What does it want? What is it afraid of?
+3. **Who are its friends, customers and rivals?** How does that limit what it can do?
+4. **Fill in the four boxes.** Add "not much" where that's true.
+|Area|Ask|Made-up example: a volcano closes a shipping lane|
+|Security|Is anyone in danger? Are borders or supplies at risk?|The navy is busy with rescue, and fuel comes in late|
+|Economy|Prices, jobs, trade?|Fruit rots at the port, and prices rise|
+|Values|What does the country say it believes in? Does it act that way?|It opens its harbor to people who lost their homes|
+|Health|Medicine, food, clean water, disease?|Ash fills the clinics, and masks run short|
+Feel what it's like when the four boxes fight with each other. You're in charge, and nobody will be entirely happy.
+!play cw-cabinet
+@discuss how the same event looks from a second country, one with a different interest.
+@q A country says it is sending help to a neighbor "because it's the right thing to do." A newspaper says it's doing it to win a trade deal. Can both be true?
+@a Yes, and often both are. Countries usually have more than one reason. Look at what they do when helping costs them something and gains them nothing.
+@src Council on Foreign Relations: trade and the national interest, a 2026 example | https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts
+
+@item 3b | How a place shapes a living
+@todo choose a foreign country. Discuss how its **geography**, **natural resources** and **climate** influence its economy and its **global partnerships**.
+!html <figure class="fig"><img src="assets/fig/cw-rain.svg" alt="A cross-section of land. Wet wind from the sea drops rain on one side of a mountain, where forests and farms grow. The far side is dry, with solar panels. A mine sits high up, and a ship waits at the coast." loading="lazy"><figcaption>One mountain range can give a country four different ways of making a living.</figcaption></figure>
+## Three layers
+- **Geography:** coast or landlocked, mountains or plains, on a busy trade route or far from one. A landlocked country needs a deal with a neighbor to reach the sea.
+- **Resources:** soil, water, fish, forests, metals, oil, wind and sun. What the ground holds matters less than what it costs to get it out and ship it.
+- **Climate:** rain and temperature decide crops, tourism and energy use. A country with one rainy season plans its whole year around it.
+Then ask who buys, who sells and who lends: neighbors, trade groups, companies, countries across the ocean. Those are its **partnerships**.
+Geography isn't destiny. Some countries with few resources became wealthy through schools, trade and trust in the law, and some with great resources stayed poor. People's choices count.
+Now try it. You get a map, 11 coins and ten years of weather.
+!play cw-land
+## Good sources now
+For decades, Scouts used the CIA's World Factbook. The CIA ended it on February 4, 2026, so old copies on the web are out of date and get older every day. Use the country's own statistics office or tourism ministry, the World Bank's country pages, an encyclopedia from your library with a recent date, or the country guides at trade.gov.
+@q Two countries both have copper. One is on the coast, and one is behind mountains with no railway. World prices drop by half. Which one is hurt more, and why?
+@a Probably the one behind the mountains. Its transport costs stay the same while its income falls, so mining there may lose money first. The coastal country earns less, but it can still ship cheaply. It would be worse for either one if copper were nearly all it sold.
+@src CIA: farewell to the World Factbook | https://www.cia.gov/stories/story/spotlighting-the-world-factbook-as-we-bid-a-fond-farewell/
+
+@section 4 | Law, trade and organizations | Do two of the three.
+
+@item 4a | International law (one choice)
+@todo explain international law and how it differs from national law. Explain the role of international law, and how it can be used as a tool for conflict resolution.
+**International law** is the set of rules that countries agree to follow with each other: treaties they sign, and customs that they've all come to accept. It covers borders, oceans, trade, war, refugees, human rights, mail and airplanes. That's why a letter or a plane can cross the world without a fight at every border.
+!html <figure class="fig"><img src="assets/fig/cw-law.svg" alt="On the left, a government building stands above people, with arrows pointing down. On the right, five people sit around a table with a treaty on it. Below are three differences: who makes the law, who enforces it, and what happens when it is broken." loading="lazy"><figcaption>One comes from above. The other is agreed around a table.</figcaption></figure>
+## Its role
+- **Predictable rules**, so that ships, planes, money and letters can move.
+- **Protection** for people, even from their own government or in a war.
+- **A shared yardstick.** Even a country that breaks a rule usually claims that it didn't, which shows that the rule has weight.
+## How it helps settle conflicts
+Countries climb this ladder, and they can stop at any step:
+1. **Talk** directly (negotiation).
+2. Bring in a **helper** who carries messages or suggests ideas (mediation).
+3. Let a panel decide, by agreement (arbitration).
+4. Go to a **court**, such as the International Court of Justice, if both countries accept it.
+5. Take it to the **United Nations**, which can call for talks, send observers or vote for sanctions.
+The weak spot is enforcement. There's no world police. Countries follow the rules because they want others to do so too, and because breaking them costs trust, trade and friends. A powerful country can sometimes ignore a ruling, and that is a fair criticism to raise.
+You have eight days and two neighbors who don't trust you. Write a treaty.
+!play cw-river
+@discuss a rule that every country gains from, even though each one would like an exception for itself.
+@q In the river game, why does a treaty with public water gauges last longer than one that says "we trust each other"?
+@a Because a gauge ends arguments about facts. When the river runs low, everybody can see whether someone cheated or whether it just didn't rain. Real treaties often include inspections, shared data or a court for the same reason.
+@src United Nations: uphold international law | https://un.org/en/our-work/uphold-international-law
+@src International Court of Justice: frequently asked questions | https://icj-cij.org/frequently-asked-questions
+
+@item 4b | Trade and money (one choice)
+@todo use major daily newspapers, the internet (with your parent's or guardian's permission) and news magazines to follow a current issue that involves international trade, foreign exchange, balance of payments, tariffs and free trade. Explain what you learned. Include why countries must cooperate in order for world trade and global competition to thrive.
+## Five terms you'll meet
+|Term|In plain words|
+|International trade|Buying and selling across borders. Exports go out, imports come in|
+|Foreign exchange|Swapping one country's money for another's. The rate changes all the time|
+|Balance of payments|A record of all money moving between one country and the rest of the world|
+|Tariff|A tax on imported goods, paid when they enter the country|
+|Free trade|Trade with few tariffs or limits. Countries often agree to it by treaty|
+!html <figure class="fig"><img src="assets/fig/cw-trade-words.svg" alt="A crate of fish costs 5 dollars without a tariff and 6 dollars with a 20 percent tariff, 1 dollar of it for the government. Below, arrows show money coming into a country from exports, tourists and investors, and going out for imports, trips and investments." loading="lazy"><figcaption>The tax is collected from the importer. Who really ends up paying is what people argue about.</figcaption></figure>
+## Why trade at all?
+!play cw-islands
+## Who wins, who loses?
+Supporters of tariffs say they protect jobs and industries that a country needs in an emergency, and give it something to bargain with. Critics say that they raise prices for families and for companies that buy parts, and that other countries answer with tariffs of their own. Both effects are real. How big they are depends on the case.
+!play cw-tariff
+## Finding your story
+This has been a busy subject. On February 20, 2026, the Supreme Court ruled that an emergency powers law (IEEPA) doesn't let a president set tariffs, and new tariffs under other laws came within days. Rates have changed more than once, so look at the date on every article. Compare one paper that is mostly for business readers with one from another country.
+Answer these in your notes: What is being bought or sold? Who wants the rule changed, and why? Who gains, who pays? What does the exchange rate do to it?
+## Why cooperation matters
+Competition needs rules, just as a game does. Most of the world's trading countries belong to the **World Trade Organization** (WTO). Two of its main rules: treat all member countries alike, and treat foreign goods like your own once they're inside the country. Predictable rules let a small company plan a year ahead. Without cooperation, ships wait, paperwork multiplies and each country answers the last one's tariff with a higher one.
+@discuss a product in your home that has parts from more than one country. Who would notice first if trade stopped?
+@q Your country's money suddenly becomes stronger. You want to visit another country, and your neighbor sells tractors abroad. Who's happier?
+@a You are. Your money buys more there. Your neighbor's tractors now cost foreign buyers more, so sales may fall. The same exchange rate is good news and bad news on one street.
+@src World Trade Organization: principles of the trading system | https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact2_e.htm
+@src Federal Reserve Bank of St. Louis: what is the balance of payments? | https://www.stlouisfed.org/publications/page-one-economics/2025/oct/what-is-the-balance-of-payments
+@src Council on Foreign Relations: the Supreme Court's tariff decision (February 2026) | https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts
+
+@item 4c | Two world organizations (one choice)
+@todo choose TWO of these nine and describe their role in the world: (1) the United Nations and UNICEF, (2) the International Court of Justice, (3) Interpol, (4) the World Organization of the Scout Movement, (5) the World Health Organization, (6) Amnesty International, (7) the International Federation of Red Cross and Red Crescent Societies, (8) CARE, (9) the European Union.
+|Organization|What it does|What it can't do|
+|United Nations and UNICEF|193 countries meet, talk, send peacekeepers and run agencies. UNICEF, founded in 1946, works for children in more than 190 countries and territories|Make a powerful country obey. UNICEF lives entirely on voluntary gifts|
+|International Court of Justice|15 judges settle disputes between countries and give legal opinions|Hear cases from people or companies, or take a case unless the countries accept the court|
+|Interpol|Helps police in 196 countries share information. A Red Notice asks them to find a wanted person|Arrest anyone. It has no police force of its own, and must stay out of politics|
+|World Organization of the Scout Movement|Links 176 national Scout organizations with more than 60 million members and volunteers|Run your unit. Each national organization runs its own program|
+|World Health Organization|Tracks diseases, shares research and sets health guidance|Force a country to follow its advice|
+|Amnesty International|A movement of more than 10 million people that researches human rights abuses and puts pressure on governments|Pass laws or free prisoners itself|
+|IFRC|Backs up 191 national Red Cross and Red Crescent societies in disasters and health emergencies|Take sides. Being neutral is what gets it through the door|
+|CARE|Relief after disasters, and long projects that help families earn a living, such as savings groups. It works in more than 100 countries, and began in 1945 by sending food packages to Europe|Go where a government won't let it in|
+|European Union|27 countries share one market, many laws and a parliament. 21 of them use the euro|Decide everything. Each member still has its own government|
+## Is the United States a member?
+It belongs to the UN, the International Court of Justice (as a UN member) and Interpol. Scouting America belongs to the World Organization of the Scout Movement, and the American Red Cross belongs to the IFRC. The European Union is only for European countries. On January 22, 2026, the United States announced that it had completed its withdrawal from the World Health Organization. In July 2025 it gave notice that it would leave UNESCO, the UN's education and culture agency, at the end of December 2026. On January 7, 2026, the president ordered withdrawal from 66 more bodies, 31 of them part of the UN system. Supporters say these bodies cost too much or work against U.S. interests. Critics say that leaving gives up influence and information. Check for changes before you talk with your counselor.
+Ten calls, eight groups, and not enough room for everyone's first choice.
+!play cw-help
+!play su-goals
+@discuss who pays for each of your two organizations, and what would happen in one real place if it closed tomorrow.
+@q Interpol issues a Red Notice for someone. Can Interpol officers come and arrest that person?
+@a No. A Red Notice is a request, not an arrest warrant, and Interpol has no officers who make arrests. Each country's own police decide what to do under that country's laws.
+@src UNICEF: frequently asked questions | https://www.unicef.org/about-unicef/frequently-asked-questions
+@src International Court of Justice: frequently asked questions | https://icj-cij.org/frequently-asked-questions
+@src CARE: 80 years of CARE | https://www.care.org/media-and-press/80-years-of-care/
+@src Interpol: stolen works of art database | https://www.interpol.int/en/Crimes/Cultural-heritage-crime/Stolen-Works-of-Art-Database
+@src Interpol: Red Notices | https://www.interpol.int/en/How-we-work/Notices/Red-notices
+@src Congressional Research Service: Interpol | https://www.congress.gov/crs_external_products/IF/PDF/IF10766/IF10766.6.pdf
+@src World Scouting | https://www.scout.org/
+@src Amnesty International: who we are | https://www.amnesty.org/en/who-we-are/
+@src IFRC: about the IFRC | https://www.ifrc.org/who-we-are/about-ifrc
+@src European Union: facts and figures | https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_en
+@src World Health Organization: about WHO | https://www.who.int/en/about
+@src CDC: United States completes WHO withdrawal | https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html
+@src WHO statement on the withdrawal of the United States | https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states
+@src UN News: United States to leave UNESCO | https://news.un.org/en/story/2025/07/1165466
+@src Congressional Research Service: the United States and UN reform (September 2026) | https://www.everycrsreport.com/files/2026-09-08_R49339_f58262c0af443754c967c35319eeb72e0dc25782.html
+@src White House fact sheet, January 7, 2026 (American Presidency Project) | https://www.presidency.ucsb.edu/documents/white-house-fact-sheet-president-donald-j-trump-withdraws-the-united-states-from
+
+@section 5 | Kinds of government | Who holds power, and who can say no.
+
+@item 5a | Constitutional and nonconstitutional
+@todo discuss the differences between constitutional and nonconstitutional governments.
+The question isn't "Is there a constitution?" Almost every country has one. The question is, **"Does it really limit the people in power?"**
+|Constitutional government|Nonconstitutional government|
+|Rules stand above the leaders|Leaders stand above the rules|
+|Courts, lawmakers, voters or the press can stop a leader|Nobody can safely say no|
+|Leaders change by known rules|Leaders stay, or fall by force|
+|People have rights that the government must respect|Rights can be taken away by an order|
+Two surprises. A country can have a long written constitution and still be nonconstitutional, if nobody can enforce it. And the United Kingdom has no single document called a constitution, yet its laws, courts and customs limit the government. Real countries sit on a scale between the two, and they move.
+!play cw-paper
+@q A country has elections every four years, a fine constitution, and one leader for 30 years. What three things would you check before deciding?
+@a Good checks: who was allowed to run, whether a court or lawmakers ever ruled against the leader and were obeyed, and what happens to reporters and critics. You might also ask what happened the last time the leader lost a vote, if there was one.
+@src University College London, Constitution Unit: what is the UK constitution? | https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-explainers/what-uk-constitution
+
+@item 5b | Five types in power now
+@todo name at least five different types of governments that are in power in the world today.
+|Type|Who holds power|Example|
+|Constitutional monarchy|A monarch is head of state, within limits. An elected parliament and prime minister govern|Japan, Norway, Canada|
+|Presidential republic|Voters choose a president, who leads the government. Lawmakers are separate|United States, Brazil|
+|Parliamentary republic|Lawmakers choose the head of government. A president has mostly ceremonial duties|Germany, India|
+|Absolute monarchy|A monarch holds the real power|Saudi Arabia, Brunei|
+|One-party communist state|One communist party controls the government, and no other may compete for power|China, Vietnam|
+|Military rule|Armed forces hold power, usually after a coup|Burkina Faso, Niger|
+|Theocracy|Religious leaders govern, or religious law comes first|Vatican City, led by the pope|
+**One country can wear two labels.** The United States is a presidential republic, a constitutional republic, a democracy, and a **federal** country, where states share power with the national government. Germany, India, Brazil and Canada are federal too. Vatican City is both a theocracy and an absolute monarchy.
+**Labels go out of date.** A coup, an election or a new constitution can change one in a day. This table was checked in December 2026. Check the countries you choose again, with a source that has a date on it, in the week you see your counselor.
+And remember that a government isn't its people. People under every kind of system disagree, joke, help each other and want good things for their families.
+@q Which two labels from the table could both be true of the same country, and which two never could?
+@a A theocracy can also be an absolute monarchy, as Vatican City shows. A republic and a monarchy can't go together, because a republic has no monarch. A federal country can be nearly any type.
+@src Government of Canada: how Canadians govern themselves | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/how-canadians-govern-themselves.html
+@src German Bundestag: the Federal Chancellor | https://www.bundestag.de/en/parliament/function/chancellor
+@src Government of India: the Union | https://knowindia.india.gov.in/profile/the-union.php
+@src Vatican City State: bodies of the state | https://vaticanstate.va/en/state-and-government/government-bodies/bodies-of-the-state.html
+@src Congressional Research Service: China's political system (November 2026) | https://www.everycrsreport.com/files/2026-11-27_IF12505_d669ebf8592d3b5786fbc3ef973c55ddd04c0b32.html
+@src Freedom House: Saudi Arabia, 2026 | https://freedomhouse.org/country/saudi-arabia/freedom-world/2026
+@src Freedom House: Brunei, 2026 | https://freedomhouse.org/country/brunei/freedom-world/2026
+@src Germany's development ministry: political situation in Vietnam | https://bmz.de/en/countries/viet-nam/political-situation-119756
+@src Africa Defense Forum: coup leaders' promises fall short (November 2026) | https://adf-magazine.com/2026/11/coup-leaders-promises-fall-short/
+
+@item 5c | Show them on a map
+@todo show on a world map countries that use each of your five types of government.
+!html <figure class="fig"><img src="assets/fig/cw-map.svg" alt="A simplified world map with lettered dots. A, constitutional monarchy: Canada, Norway, Japan. B, presidential republic: United States, Brazil. C, parliamentary republic: Germany, India. D, absolute monarchy: Saudi Arabia, Brunei. E, one-party communist state: China, Vietnam. F, military rule: Burkina Faso, Niger." loading="lazy"><figcaption>An example of how a finished map can look. Make yours with your own choice of countries.</figcaption></figure>
+Use a printed outline map, a tracing or a globe with sticky dots. Pick at least one country for each type, and try to use every continent that you can. Use a pattern or a letter as well as a color, so that everybody can read it. Write the date and your source in the corner.
+Some borders are disputed, and maps from different countries draw them differently. If your map shows one, that's worth a sentence.
+@discuss one country on your map that has changed its type of government in the last 50 years, and how it happened.
+
+@section 6 | Diplomacy | Who speaks for a country abroad.
+
+@item 6a | Representing a government
+@todo explain how a government is represented abroad, and how the United States government is accredited to international organizations.
+## Country to country
+Two countries that recognize each other can open **embassies** in each other's capitals. The head of the embassy is the **ambassador**. Bigger countries may also have **consulates** in other large cities. Before starting work, a new ambassador hands the host country's head of state a letter from home, called **credentials**. To be **accredited** means that your papers have been accepted, so you officially speak for your country.
+## Country to organization
+International organizations aren't countries, so there is no embassy. Instead, the United States sends a **mission** led by a **permanent representative**, who often has the rank of ambassador. That person hands credentials to the head of the organization. The U.S. Mission to the United Nations is in New York, and others work with the UN offices in Geneva and Vienna, with NATO, with the European Union and with the Organization of American States. The president chooses ambassadors, and the Senate must approve them.
+@q Why would a country want its own ambassador at the UN, when it already has an embassy in almost every country?
+@a At the UN, one team can talk with nearly every country in the same building on the same day, including countries it has no embassy with. It can also vote, and help to write the text.
+@src National Museum of American Diplomacy: what is a U.S. consulate? | https://diplomacy.state.gov/what-is-a-u-s-consulate
+@src United Nations: permanent missions and credentials | https://www.un.org/dgacm/en/content/protocol/permanent-missions
+@src State Department Office of the Historian: U.S. representatives to international organizations | https://history.state.gov/departmenthistory/people/chiefsofmission/by-organization
+
+@item 6b | Who does what
+@todo describe the roles in the conduct of foreign relations of the ambassador, the consul, the Bureau of International Information Programs, the Agency for International Development, and the United States and Foreign Commercial Service.
+!html <figure class="fig"><img src="assets/fig/cw-embassy.svg" alt="A building with six rooms: ambassador, consular section, public affairs, Commercial Service, political and economic section, and foreign aid. Each room has a person at a desk and two lines about the work." loading="lazy"><figcaption>Smaller embassies may have one person doing three of these jobs.</figcaption></figure>
+|Role|What they do|Today|
+|Ambassador|Represents the president, leads the whole embassy team and talks with the host government|Same|
+|Consul|Helps U.S. citizens abroad with passports, emergencies, births and arrests, and decides on visas|Same|
+|Bureau of International Information Programs|Explained the United States to people abroad: websites, speakers, publications and support for U.S. libraries and centers|Merged with the Bureau of Public Affairs on May 28, 2019. The new **Bureau of Global Public Affairs** in the State Department does this work|
+|Agency for International Development (USAID)|From 1961, the main U.S. agency for foreign aid: health, food, disaster relief and development|Stopped running foreign aid on July 1, 2025. The State Department took over the programs that remained|
+|U.S. and Foreign Commercial Service|Helps U.S. companies, mostly small and medium-sized ones, to sell abroad: market advice, partners, trade shows|Part of the Department of Commerce, with staff in about 80 countries and about 100 U.S. offices|
+**What to tell your counselor.** The requirement still names all five, so explain what each one did and who does the job now. People disagree about the end of USAID. Supporters of the change said that much of the money was wasted or didn't serve U.S. interests. Critics said that the cuts cost lives and goodwill. You can describe both views without taking a side.
+Spend a night at the embassy desk.
+!play cw-embassy
+@discuss which of these five jobs you'd like to try, and what you'd need to learn first.
+@q A U.S. citizen is arrested abroad for something that's legal at home. What can the consul do, and what can't they do?
+@a They can visit, contact family, give a list of local lawyers and ask for proper medical care. They can't get the person out, act as their lawyer or pay their bills. In another country, that country's laws apply.
+@src State Department Office of the Historian: timeline, May 28, 2019 | https://history.state.gov/departmenthistory/timeline/2010-2019
+@src Congressional Research Service: USAID overview | https://www.congress.gov/crs_external_products/IF/PDF/IF10261/IF10261.20.pdf
+@src Government Accountability Office: USAID awards and staff (2026) | https://www.gao.gov/products/gao-26-108607
+@src trade.gov: U.S. Commercial Service | https://trade.gov/about-us/us-commercial-service
+@src Congressional Research Service: the U.S. and Foreign Commercial Service (April 2026) | https://www.everycrsreport.com/files/2026-04-15_R48908_793f951ea3b75a9a03e023beeb0b3d621d46c5e9.html
+@src Travel.State.Gov: lost or stolen passport abroad | https://travel.state.gov/en/international-travel/help-abroad/lost-stolen-passport.html
+@src Travel.State.Gov: arrest or detention abroad | https://travel.state.gov/en/international-travel/help-abroad/arrest-detention.html
+
+@item 6c | Passport and visa
+@todo explain the purpose of a passport and of a visa for international travel.
+!html <figure class="fig"><img src="assets/fig/cw-passport-visa.svg" alt="Left, a passport from your own country that proves who you are. Right, a visa from the country you want to visit, for one purpose. The border officer still makes the final choice." loading="lazy"><figcaption>One says who you are. The other says you may ask to come in.</figcaption></figure>
+- A **passport** comes from your own government. It proves who you are and which country you're a citizen of, and it lets you come home.
+- A **visa** comes from the country you want to visit. It says that you've been checked and may travel there for one purpose, such as tourism, school or work. It isn't a promise. For the United States, an officer at the airport or border still makes the final decision.
+## If you're under 16
+A U.S. passport for someone under 16 lasts **5 years**. Both parents or guardians normally go with you to apply in person, or send a signed, notarized form if they can't come. In December 2026 the book cost $100 plus a $35 fee. You can explain this requirement perfectly well without owning one.
+Today you're the one with the stamp.
+!play cw-desk
+@q A traveler has a valid visitor visa and is still turned away at the border. How can that be fair?
+@a A visa lets you travel to the border and ask. The officer there may learn something new: the trip is really for work, the passport is about to run out, or the plans don't add up. The rules should be the same for every traveler, whatever they look like or sound like.
+@src Travel.State.Gov: what is a U.S. visa? | https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/frequently-asked-questions/what-is-us-visa.html
+@src Travel.State.Gov: passports for children under 16 | https://travel.state.gov/en/passports/apply/child/under-16.html
+
+@section 7 | Meet the world | Do two of the five, with a parent's or guardian's permission.
+
+@item 7a | The State Department website (one choice)
+@todo with your parent's or guardian's permission, visit the website of the U.S. State Department (state.gov). Learn more about an issue you find interesting that is discussed there. Share what you learn with your counselor.
+A government website tells you what the government is doing **and** how it wants to be seen. That's useful, if you read it that way.
+## Try this
+1. Look at the menus for policy issues, countries and areas, or press releases.
+2. Pick one issue you can explain to a friend in a minute.
+3. Write down: what is happening, what the United States wants, who agrees and who doesn't.
+4. Find one other source, such as a news agency or another government. What does it add, or see differently?
+The site changes when an administration changes. Older pages are kept in archives, with the years in the address.
+@q You read about a new agreement on the State Department's site. What could you learn from the other country's website that you can't learn here?
+@a What they think they promised, what they had to give up, and how they explain it to their own people. Two honest governments can describe one agreement in quite different ways.
+
+@item 7b | A human right in the news (one choice)
+@todo with your parent's or guardian's permission, visit the website of an international news organization or a foreign government, OR look at a foreign newspaper at your library, bookstore or newsstand. Find a news story about a human right that is realized in the United States and isn't recognized in another country. Share it with your counselor.
+## What counts as a human right?
+Two lists are a good start. The **Bill of Rights** limits the U.S. government. The **Universal Declaration of Human Rights** was adopted by the UN in 1948 as a common standard for all countries.
+|Right|Bill of Rights|Universal Declaration|
+|Speech and press|1st Amendment|Article 19|
+|Religion or belief, or none|1st Amendment|Article 18|
+|Peaceful assembly|1st Amendment|Article 20|
+|A fair and public trial|6th Amendment|Article 10|
+|No cruel punishment|8th Amendment|Article 5|
+## How to search fairly
+- **Start with the right, not with a country.** Search for "newspaper closed" or "right to assemble" with this year's date, and see where it leads. Every region of the world has stories like this.
+- **Check two things.** Is the right really protected in the United States, and where is that written? Is it really not recognized there, by law or in practice?
+- **Use two sources,** and look for people from that country speaking for themselves.
+- **Talk about the law or the government, not "those people."** Many of them may be working to change it.
+- **Be ready for the question back.** The United States has fallen short of its own promises, in the past and in the present. A counselor may ask about that, and saying so is honest, not disloyal.
+Good places to begin are the BBC World Service, Reuters, the Associated Press, Al Jazeera, Deutsche Welle and France 24. Your library may offer foreign newspapers for free.
+@q You find a story about a reporter arrested in another country. The government there says that the arrest was for unpaid taxes. How would you find out whether it's really about the press?
+@a Look for what the reporter had just published, whether other critics were charged in the same way, whether the trial is open, and what a press freedom group and a local paper say. You may not be able to prove it, so say what you know and what you don't.
+@src National Archives: what the Bill of Rights says | https://www.archives.gov/founding-docs/bill-of-rights/what-does-it-say
+@src United Nations: Universal Declaration of Human Rights | https://www.un.org/en/about-us/universal-declaration-of-human-rights
+
+@item 7c | Talk with someone from another country (one choice)
+@todo visit with a student or a Scout from another country and discuss the typical values, holidays, ethnic foods and traditions practiced or enjoyed there. Share what you learned with your counselor, with your parent's or guardian's permission for the visit.
+This is a conversation, not an interview for a report. You could meet at school, through your council's international committee, or by video with a troop abroad. Scouting's Jamboree-on-the-Internet, on the third weekend of October, is made for this. Follow Scouting America's youth protection rules, online too: two registered adults who are 21 or older, and no private one-on-one messages with adults.
+## Questions that open doors
+- What does a normal Saturday look like for you?
+- Which holiday do you look forward to, and what does your family do?
+- What food makes you think of home?
+- What do people get wrong about your country?
+- What surprised you here?
+## Questions to skip
+Don't guess where someone is from by their name, looks or accent, and don't ask anyone to speak for a whole country. Leave alone why their family moved, their immigration papers, money and what they believe, unless they bring it up. "I'd rather not say" is a fine answer to anything.
+Then trade. Tell them something about your own family's food and customs. Families in the United States have thousands of versions of both, so notice how you'd feel if one of them were called typical.
+!play cm-listen
+@discuss one thing you expected to hear and didn't.
+@q Your new friend says, "In my family we don't celebrate that holiday, but most of my neighbors do." How would you report this to your counselor?
+@a Say exactly that. "Many people there celebrate it, and my friend's family doesn't." It's more accurate than "In that country, they celebrate it," and it shows that you listened.
+@src Scouting America: Jamboree-on-the-Internet | https://scouting.org/joti
+@src Scouting America: Scouting's barriers to abuse | https://www.scouting.org/health-and-safety/safety-moments/scoutings-barriers-to-abuse/
+
+@item 7d | A world Scout jamboree (one choice)
+@todo attend a world Scout jamboree.
+World Scouting holds one every four years, for Scouts ages 14 to 17. The next is the **26th World Scout Jamboree**, July 30 to August 8, 2027, on Sobieszewo Island in Gdansk, Poland, with room for up to 50,000 people. The trip costs a lot and places are limited, so ask your council early, and ask about scholarships and fund-raising. If you're too young or it doesn't fit your family's budget, one of the other parts of 7 counts exactly the same.
+Take small things to trade, learn ten words in five languages, and write down three names each evening.
+@src World Scouting: World Scout Jamboree | https://www.scout.org/node/4861
+@src 26th World Scout Jamboree: Jamboree 101 | https://www.jamboree2027.org/jamboree101/
+
+@item 7e | An international event near you (one choice)
+@todo take part in or attend an international event in your area, such as an ethnic festival, a concert or a play.
+Many are free. Look at your library, city parks department, colleges, museums, community centers, and places of worship that invite the public. Ask before you take photos of people, and ask what's all right to touch, eat or join.
+Go as a guest, not a spectator. Try one thing, ask one person how they learned to do it, and find out **why** it's done and not only what it is. Then you'll have something to tell your counselor besides "The food was good."
+@discuss how the event kept a tradition alive, and what had changed because it was happening here.
+@q A dance at a festival looks strange to you. What's a better first thought than "That's weird"?
+@a "What does this mean to the people doing it?" Then ask someone. Many of your own customs would need explaining to a visitor too: think of a pinata, a football mascot, or blowing out candles on a cake.
+
+@after
+## A plan for finishing
+|When|What to do|
+|Week 1|Choose your two parts of 7 and ask for permission. Start a news page in your notebook|
+|Week 2|Requirement 2, with your comparison table. Write your three sentences for 1|
+|Week 3|3a and 3b, and pick your two parts of 4|
+|Week 4|Work on 4, and draw your map for 5|
+|Week 5|Requirement 6, then check every date and country on your notes again|
+|Any time|The event, the visit or the news story for 7|
+## Your news page
+Copy this table and fill in a row each time.
+|Date|Story in one sentence|Source|Which country's interest?|Fits requirement|
+|||||3a, 4b, 7a or 7b|
+## Related guides
+- [American Business](american-business.html): how companies, prices and trade work
+- [Communication](communication.html): interviews, and listening well
+- [Sustainability](sustainability.html): how your choices reach other places
+- [Public Speaking](public-speaking.html): sharing what you found
+- [Eagle Scout](rank-eagle.html): where this badge fits

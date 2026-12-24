@@ -1,0 +1,504 @@
+@badge environmental-science | Environmental Science | How living things, land, water and air fit together, what people change, and how to work out what helps.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group stem outdoors
+@card Rescue three ponds from one small change, clean up a whole river valley on a budget, and solve three fish kills.
+@official https://www.scouting.org/merit-badges/environmental-science/
+@notice Checked December 24, 2026 against Scouting America's Environmental Science page. For Eagle, you need Environmental Science **or** [Sustainability](sustainability.html), one of the two. You may earn both, and the second one counts as an elective.
+@notice **The requirements have changed.** This is the newer set with 11 numbered requirements. Many worksheets and guides online still follow the old one, so check that yours has a requirement 11 before you start.
+@notice **Safety first.** Get your counselor's approval for your study area, and go with a buddy and an adult. Look at wildlife, and don't touch or feed it. Never mix household chemicals. Never open or move old containers you find outdoors.
+@intro **What takes longest:** the two days of watching in 2, the week of practice in 7(a) if you pick it, and the reports in 6. Flowers only bloom part of the year, so if you want 8(b), check the calendar first.
+@intro **Start here:** ask your counselor to approve one good place, such as a creek, a park corner or a camp trail. A smart choice can serve requirements 2, 5(b), 8(b) and 9 all at once.
+@intro **Traps that catch Scouts:** doing all the choices when you need only one from each of 3 to 8, picking an area without approval, and forgetting that 6 has you present to your patrol or troop. Laws and species lists also changed in 2026, so put a date next to every fact you write down.
+
+@section 1 | What environmental science is | Your own words, and your own opinion.
+
+@item 1 | Say what it means
+@todo describe in your own words what environmental science means. Then explain how you think people can use science to understand the environment, to conserve it and to improve it.
+Environmental science asks how the living and nonliving parts of the world affect each other, and what people change. It isn't one science. It borrows from many.
+|If you ask|You need some|
+|Why is the creek brown?|Geology and chemistry|
+|Why are there no frogs this year?|Biology|
+|How fast will smoke reach town?|Physics and weather|
+|Will people really use the new bus?|Social science and economics|
+## Three jobs for science
+- **Understand:** measure, compare and look for causes. Is the lake warmer than it was 20 years ago, or does it only feel that way?
+- **Conserve:** use what you learned to keep something working, such as setting a fishing limit from a real count of fish.
+- **Improve:** try a fix, then check. Plant the stream bank, and test the water again next year.
+Science can tell you what is likely to happen. It can't tell you what matters most to you. People can agree on the numbers and still choose differently, and that's worth talking about with your counselor.
+@discuss something near you that got better or worse, and how you'd find out why instead of guessing.
+@q A friend says, "It was freezing yesterday, so the planet can't be getting warmer." What would a scientist ask for?
+@a More days, more places and more years. One day in one town is weather. A pattern needs many measurements taken the same way.
+
+@section 2 | Ecology | Two days in one place, with your eyes, ears and nose.
+
+@item 2a | Watch one place for two days
+@todo choose a place to observe, get your counselor's approval, and study its ecosystem over a two-day period using sight, sound and smell.
+> **Sheet to print or fill in:** [Two-day ecosystem notes](sheets/ecosystem-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Pick a spot small enough to know well: 30 steps across is plenty. A pond edge, a vacant lot, a street tree and the ground under it, or a camp fire lane all work. Then go more than once. Dawn, noon and dusk are three different places.
+|Each visit|Write down|
+|The basics|Date, start and end time, temperature, wind, sky|
+|Sight|Tracks, droppings, chewed leaves, who eats, who hides|
+|Sound|Count different calls for five minutes without moving|
+|Smell|Wet soil, flowers, rot, smoke, exhaust, fuel|
+|A sketch map|Water, sun and shade, paths, trash, and where you sat|
+Sit still for ten minutes before you write anything. Animals come back when you stop moving. If you use a wheelchair or don't see or hear well, talk with your counselor about which senses and which spot will work for you.
+**Stay safe:** tell an adult where you'll be, bring water, know the local ticks, snakes and [poison plants](first-aid.html), and leave nests, dens and young animals alone.
+@q You saw 12 kinds of birds on Saturday morning and 3 on Sunday afternoon. Can you say that birds are leaving?
+@a No. You changed the time of day, so that could be the reason. Go back at the same hour before you say anything about the birds.
+
+@item 2b | Sort out how it works
+@todo write notes on the living parts, the nonliving parts (such as rocks) and the formerly living parts. Include how they interact: food chain, predators, native species, invasive species, and how people's activities have affected the place.
+!html <figure class="fig"><img src="assets/fig/es-ecosystem.svg" alt="A forest edge beside a pond with numbered parts. Number 1, living: a tree, a bird, a worm and a fish. Number 2, nonliving: the sun, a rock and the water. Number 3, formerly living: a fallen log and the leaf litter." loading="lazy"><figcaption>The log was alive once, and now mushrooms live on it. Formerly living things keep feeding the rest.</figcaption></figure>
+## From list to web
+A list isn't an ecosystem. The links are. For each thing you found, ask **what does it eat, what eats it, and where does it go when it dies?**
+- **Producers** make food from sunlight: plants and algae.
+- **Consumers** eat other living things. **Predators** hunt them.
+- **Decomposers** such as fungi and bacteria turn dead things back into soil.
+- **Native** species belong to the place. **Nonnative** ones were brought there. Only the ones that cause harm are called **invasive**. An apple tree is nonnative, but it isn't taking over the woods.
+Now break something on purpose. In each pond, one small change is already moving through the web.
+!play es-web
+## People are in the web, too
+Look for changes in both directions: a trail, a drain pipe, mowing, night lights and trash, but also a nest box, a cleaned-up bank or a planted meadow.
+@discuss one thing you'd remove from your place, what would happen next, and what would happen after that.
+@q In a lake, someone catches most of the big fish that eat minnows. A year later the water is green. How could those two things be connected?
+@a Fewer hunters means more minnows. They eat more water fleas, and water fleas are what kept the algae down. This is called a trophic cascade: a change at the top that runs down through the web.
+@src University of Wisconsin: small changes in lake life have big effects | https://news.wisc.edu/subtle-biotic-changes-have-big-environmental-impacts
+@src USGS: dissolved oxygen and water | https://www.usgs.gov/water-science-school/science/dissolved-oxygen-and-water
+@src Department of the Interior: invasive species early detection framework | https://www.doi.gov/sites/default/files/National%20EDRR%20Framework.pdf
+
+@section 3 | Air pollution | Do ONE of the three choices.
+
+@item 3a | Choice (a): particulates
+@todo if you pick 3(a): find out what particulate matter (PM) is, how it gets into the air, the harm it can do and what is being done about it. Then run an experiment that tests for particulates in the air, and be ready to go over the results with your counselor.
+**Particulate matter** is tiny bits of solid and droplets of liquid floating in the air: dust, soot, smoke, pollen and more.
+!html <figure class="fig"><img src="assets/fig/es-pm-size.svg" alt="Drawn to one scale: a human hair cut across, about 70 micrometers wide, beside a PM10 speck one seventh as wide and a PM2.5 speck about one thirtieth as wide." loading="lazy"><figcaption>The specks that worry doctors most are the ones you can't see.</figcaption></figure>
+- **How it gets there:** straight from fires, unpaved roads, fields, building sites and smokestacks. Much of the fine kind forms in the air itself, when gases from power plants, factories and vehicles react.
+- **What it does:** particles smaller than 10 micrometers can get deep into the lungs, and some reach the blood. PM2.5 carries the most risk, above all for people with heart or lung disease, children and older adults. Fine particles also cause the haze that hides views in national parks.
+- **What's being done:** the EPA sets limits, and states write plans to meet them. The yearly limit for PM2.5 was cut from 12 to **9 micrograms in a cubic meter of air** in 2024. Some states, industries and later the EPA itself asked a court to undo that. On June 26, 2026, the court kept the 9.
+## Your experiment
+!html <figure class="fig"><img src="assets/fig/es-sticky-card.svg" alt="Four steps. Make: draw a 5 by 5 grid on a white card and smear on petroleum jelly. Set out: same height, hours and day at each spot, two or more cards each. Collect: bring them in with a sealed blank card. Count: use a magnifier, average each spot and subtract the blank." loading="lazy"><figcaption>A few cents of supplies, and a real result.</figcaption></figure>
+Sticky cards catch the big particles that fall. They can't show PM2.5, so compare your counts with the day's air report on AirNow, or ask your counselor about borrowing a low-cost sensor. Test your plan here first. It's harder to be fair than it looks.
+!play es-dust
+@q Your card by the road has 60 specks and the one in the yard has 20. What else would you want to know before you blame the road?
+@a Whether they were out for the same hours, at the same height, on the same day, and how many specks a card gets just from being handled. You'd also want more than one card in each place.
+@src EPA: particulate matter basics | https://www.epa.gov/pm-pollution/particulate-matter-pm-basics
+@src EPA: wildfire smoke guide (who is most at risk) | https://www.epa.gov/system/files/documents/2026-06/wildfire-guide-for-public-health-officials-2026.pdf
+@src North Carolina DEQ: sampling particulate matter | https://deq.nc.gov/about/divisions/air-quality/air-quality-outreach/air-quality-public-involvement/air-awareness/its-our-air/1-7-sampling-particulate-matter
+@src ALL4: court upholds the 9.0 PM2.5 standard (June 26, 2026) | https://www.all4inc.com/4-the-record-articles/d-c-circuit-upholds-annual-pm2-5-naaqs-revision-to-9-0-%C2%B5g-m%C2%B3/
+
+@item 3b | Choice (b): air and transportation
+@todo if you pick 3(b): discuss how air pollution and transportation affect each other, with at least three examples, and compare the effects of two kinds of transportation.
+The arrow points both ways. That's the part Scouts forget.
+|Transportation changes the air|The air changes transportation|
+|Engines burn fuel and give off gases that help form smog and fine particles|Smoke and haze cut how far drivers and pilots can see|
+|Tires and brakes shed fine dust, even on electric cars, though their brakes wear less|Bad-air alerts ask people to drive less or skip idling|
+|Long lines of idling cars put exhaust right where people wait|Clean-air rules changed engines and fuels. Lead was phased out of gasoline|
+New cars and trucks are about **99% cleaner** for common pollutants than 1970 models. But people drive far more miles than they did, so traffic still matters.
+## Compare two, fairly
+Use the same trip and count **per person**. An average gasoline car gives off about 400 grams of carbon dioxide a mile. Say the trip is 5 miles each way.
+|Trip|The math|Grams for each person|
+|Car, one person|10 miles x 400|4,000|
+|Same car, four people|4,000 divided by 4|1,000|
+|Walking or biking|No tailpipe|0 from fuel|
+Look past the tailpipe, too: noise, cost, time, safety, who can use it, how it's built and where its energy comes from. An electric car has no tailpipe, but its power may come from coal, sun, or anything between. A bus is only a good deal if people ride it. And not every place has a bus, or a sidewalk.
+@discuss a trip your family or troop makes often. Which change would people really stick with?
+@q Is a bus always better for the air than a car?
+@a No. It depends on how many are riding, what fuels each one and how old the engine is. A nearly empty old bus can be worse per person than a full small car. That's why you count per person.
+@src EPA: greenhouse gas emissions from a typical passenger vehicle | https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle
+@src EPA: brake and tire wear | https://www.epa.gov/system/files/documents/2026-07/420r24012.pdf
+@src EPA: progress cleaning the air | https://www.epa.gov/clean-air-act-overview/progress-cleaning-air-and-improving-peoples-health
+
+@item 3c | Choice (c): the Clean Air Act
+@todo if you pick 3(c): learn about the Clean Air Act and discuss when it was passed, its goals, the progress so far, what's left to do, its impact, its benefits and costs, and what it takes to put it in place and enforce it.
+|Year|What happened|
+|1963|The first federal law with this name, mostly for research|
+|1970|The big one. National limits for common pollutants, state plans to meet them, and limits on vehicles. The EPA was created the same year|
+|1977|Protected clean places from getting dirtier, and set new dates for places that missed the first deadline|
+|1990|Took on acid rain, a long list of toxic pollutants, and the chemicals that thin the ozone layer|
+- **Goal:** air clean enough to protect health everywhere. The first target date was 1975, and many places missed it.
+- **Progress:** from 1970 to 2020, the combined total of six common pollutants fell **78%**, while the economy and driving grew.
+- **How it works:** the EPA sets the limits. States write the plans, give out permits, inspect and measure. Courts settle arguments. If no one measures, a limit is only a wish.
+## Benefits and costs
+A 2011 EPA study put the benefits for 2020 at about $2 trillion, more than 30 times the cost. Its low estimate was about 3 to 1, and its high one 90 to 1. Benefits are mostly longer, healthier lives, which are hard to price. Costs are easier to see: scrubbers, cleaner fuel, permits, higher prices for some goods, and jobs lost in some towns while others gained.
+## What people disagree on
+How strict is strict enough? Who pays? Should the law cover gases that warm the climate? In February 2026 the EPA withdrew its 2009 finding that those gases from vehicles endanger people, and ended the limits based on it. Supporters say Congress never gave the EPA that power, and that the rules cost too much. Opponents say the science and the law both require action, and they went to court. Check what has happened since.
+@q A factory says a new filter costs $1 million a year. What would you want to know before you call that too much?
+@a What it prevents, who is breathing the air now, who would pay, whether something cheaper does the same job, and what happened in places that already did it.
+@src EPA: evolution of the Clean Air Act | https://www.epa.gov/clean-air-act-overview/evolution-clean-air-act
+@src EPA: summary of the Clean Air Act | https://www.epa.gov/laws-regulations/summary-clean-air-act
+@src EPA: progress cleaning the air | https://www.epa.gov/clean-air-act-overview/progress-cleaning-air-and-improving-peoples-health
+@src Kirkland & Ellis: EPA rescinds the endangerment finding (March 2026) | https://www.kirkland.com/publications/kirkland-alert/2026/03/us-environmental-protection-agency-issues-final-rule
+
+@section 4 | Water pollution | Do ONE of the three choices.
+
+@item 4a | Choice (a): your own water
+@todo if you pick 4(a): find out where your community gets its water, how it's treated and how it's disposed of after use. Get a water quality report, review it, and discuss it with your counselor.
+!html <figure class="fig"><img src="assets/fig/es-water-loop.svg" alt="Water from a lake or a well goes to a treatment plant, then storage, then homes, schools and shops. Used water goes to a wastewater plant and, once cleaned, back to a river." loading="lazy"><figcaption>Somebody lives upstream of you, and somebody lives downstream.</figcaption></figure>
+## Get the report
+Every community water system must send out a yearly report by **July 1**. It's often called a Consumer Confidence Report. Look on your water bill or the utility's website, use the EPA's search tool, or call and ask. It's free. If your home has a private well, no one sends you a report. Ask your health department how wells are tested, and use a nearby town's report for this requirement if your counselor agrees.
+|In the report|What to ask|
+|Source|Lake, river or underground? What could get into it?|
+|MCL|The most of something the law allows|
+|MCLG|The goal, with no known or expected risk. It can be lower than the limit|
+|Level found|How close to the limit is it? Is there a range?|
+|Violations|What happened, and what did they do about it?|
+A substance on the list doesn't mean the water is unsafe. Tests can find tiny amounts. Compare the level with the limit.
+Then follow the water after the drain: a sewer and a treatment plant, or a septic tank in the yard. Many plants give tours, and the operators like good questions.
+@q Your report lists lead as "detected." What two numbers do you look at next?
+@a The amount found and the **action level**, which makes a utility do something when too many taps go over it. For lead that's 0.015 milligrams per liter, dropping to 0.010 in November 2027. The goal is zero. Lead mostly comes from old pipes and faucets, not from the lake, so ask about your own building, too.
+@src EPA: water quality reports for consumers | https://www.epa.gov/ccr/ccr-information-consumers
+@src EPA: drinking water regulations | https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations
+@src EPA: lead in drinking water | https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water
+
+@item 4b | Choice (b): too much water, or too little
+@todo if you pick 4(b): identify a place in your community or region that has floods, droughts or both from time to time. Collect facts about past events, look into the effects on the environment, and discuss what you find.
+Use numbers with dates, not only stories. Good places to look are the drought history for your county on drought.gov, river levels from the USGS, your county emergency office, the library's newspaper files, and people who were there.
+|Look for|After a flood|During a drought|
+|Water quality|Sewage, fuel and soil in the river|Warmer, saltier water, and pollution that isn't diluted|
+|Fish and wildlife|Nests and dens washed out|Pools dry up, animals crowd together, and a local population can vanish|
+|Land|Banks cut away, new soil dropped on fields|Cracked soil, dying trees, bigger fires|
+|People|Homes, roads, wells and jobs|Water limits, crops and wells|
+## It isn't all damage
+In the great Midwest flood of 1993, wetlands soaked up part of the water, and many fish fed and spawned on the flooded land. The same flood buried mussel beds under a foot or two of sand, killed trees and carried purple loosestrife, an invader, to new places. Ask who gains and who loses, and how paving, dams or drained wetlands changed the pattern.
+@discuss one event in your area: what it did right away, and what was still different a year later.
+@q Two towns get the same four inches of rain. One floods and the other doesn't. What might be different about the land?
+@a How much is paved, how steep it is, whether wetlands and floodplains are still open, how wet the soil already was, and the size of the pipes and creeks.
+@src Drought.gov: historical data and conditions | https://www.drought.gov/historical-information
+@src Drought.gov: drought and ecosystems | https://www.drought.gov/sectors/ecosystems
+@src USGS: the 1993 flood and wetlands | https://water.usgs.gov/nwsum/WSP2425/flood.html
+
+@item 4c | Choice (c): the Clean Water Act
+@todo if you pick 4(c): learn about the Clean Water Act and discuss when it was passed, its goals, the progress so far, what's left to do, its impact, its benefits and costs, and what it takes to put it in place and enforce it.
+Congress passed a first water pollution law in 1948. In **1972** it was rebuilt into what we call the Clean Water Act. The goals were bold: water fit for fishing and swimming by 1983, and no pollution going into navigable waters by 1985. Neither date was met everywhere, but the law still aims there.
+!html <figure class="fig"><img src="assets/fig/es-point-nonpoint.svg" alt="Two panels. A point source is a factory pipe emptying into a river: one pipe, one permit. A nonpoint source is rain washing fertilizer, oil, soil and pet waste off a farm, a yard and a road, with no pipe to shut off." loading="lazy"><figcaption>The law is strongest on the left side of this picture.</figcaption></figure>
+- **How it works:** nobody may send pollution from a pipe or ditch (a **point source**) into protected waters without a permit. The permit sets limits, the owner has to test, and there are penalties for breaking it. States can run the permits themselves, with the EPA watching.
+- **Impact:** sewage and factory pipes had to be treated, and federal grants helped towns build treatment plants. After 1987, loan funds run with the states replaced the grants.
+- **What's left:** runoff from farms, lawns and streets (**nonpoint sources**), where there's no pipe to permit.
+- **Benefits and costs:** safer swimming, fishing and drinking water, tourism and healthier wildlife, against the price of plants, permits, higher sewer bills and limits on using some land.
+## What people disagree on
+Which waters should the law cover? In 2023 the Supreme Court decided, in Sackett v. EPA, that a wetland counts only if it connects at the surface with a protected water. The EPA and the Army proposed a new definition in November 2025 and added to it in September 2026. As of December 2026, different rules apply in different states. Some people want clear limits and more room for owners. Others say small streams and wetlands protect everyone downstream.
+Now you hold the budget for a whole valley.
+!play es-watershed
+@q A river fails its water test only on days after it rains. Which kind of source do you look for first?
+@a Nonpoint sources: fields, yards, streets, or a sewer that overflows in storms. A steady pipe would show up on dry days as well, and often even more, since there's less water to dilute it.
+@src EPA: history of the Clean Water Act | https://www.epa.gov/laws-regulations/history-clean-water-act
+@src EPA: overview of the Clean Water Act and permits | https://www.epa.gov/sites/default/files/2021-01/documents/overview_of_the_clean_water_act_and_the_npdes_program.pdf
+@src EPA: status of "waters of the United States" | https://www.epa.gov/wotus/definition-waters-united-states-rule-status-and-litigation-update
+
+@section 5 | Land pollution | Do ONE of the three choices.
+
+@item 5a | Choice (a): chemicals on the land
+@todo if you pick 5(a): in an area your counselor approves, list the pesticides, herbicides and fertilizers used and how often. Look into their benefits and their impact, including effects on species they weren't meant for (people too), soaking into groundwater, and runoff. Discuss it.
+Ask the people who care for the place: a parks crew, a golf course superintendent, a farmer, the school groundskeeper, or whoever does the yard at home. Most are glad to explain. Don't open or handle any product. Read labels with an adult, or ask for photos of them.
+|Write down|Example|
+|Product and what's in it|Lawn food, 24-0-6|
+|What it's for|Greener grass|
+|How much and how often|One bag, April and September|
+|Weather and nearby water|Drain at the bottom of the slope|
+## Both sides of the ledger
+- **Benefits:** control of pests that threaten homes, health, crops and gardens, and thicker grass that holds soil.
+- **Costs:** a spray for one insect can also kill bees, ladybugs and earthworms. Pests can grow resistant. Rain can carry what's left into a creek, or it can soak down to **groundwater**, fastest where the soil is sandy.
+- **The label is the law.** It says who may use a product, where, how much and how often. More than the label allows doesn't work better, and it's illegal.
+The numbers on a fertilizer bag are nitrogen, phosphorus and potassium, in percent. A soil test tells you which of them you even need.
+!play es-fish
+@q Why might a lawn that gets half as much fertilizer look just as green?
+@a Grass can use only so much. Once it has enough, the extra feeds whatever is downhill. A soil test shows where "enough" is.
+@src EPA: introduction to pesticide labels | https://www.epa.gov/pesticide-labels/introduction-pesticide-labels
+@src EPA: citizen's guide to pest control | https://www.epa.gov/sites/default/files/2017-08/documents/citizens_guide_to_pest_control_and_pesticide_safety.pdf
+@src EPA: nutrient pollution and your yard | https://www.epa.gov/nutrientpollution/what-you-can-do-your-yard
+@src USGS: what causes fish kills? | https://www.usgs.gov/water-science-school/science/water-qa-what-causes-fish-kills
+@src Texas Parks and Wildlife: common causes of fish kills | https://tpwd.texas.gov/landwater/water/environconcerns/kills_and_spills/common_causes.phtml
+@src Missouri Department of Conservation: fish kills in ponds | https://mdc.mo.gov/sites/default/files/2025-05/Fish%20Kills%20in%20Ponds%202025.pdf
+
+@item 5b | Choice (b): erosion
+@todo if you pick 5(b): learn how erosion works, find an example of it, work out where the eroded material ends up, and explain how to keep it to a minimum. Discuss it.
+!html <figure class="fig"><img src="assets/fig/es-erosion.svg" alt="Three steps. Detach: a raindrop hits bare soil and knocks grains loose. Carry: water running down a slope takes the grains along. Drop: grains settle as sediment where the water slows." loading="lazy"><figcaption>Break any one of the three steps and the soil stays home.</figcaption></figure>
+Erosion is natural. It carved canyons and built beaches. The trouble starts when people speed it up. A raindrop can hit at about 30 feet a second and splash soil 5 feet away, while an inch of new topsoil may take about **300 years** to form.
+## Find one, and read it
+- **Sheet:** a thin layer washes off a whole surface. Look for soil splashed on leaves, or stones standing on little pillars of dirt.
+- **Rill:** small channels you could rake smooth.
+- **Gully:** too deep to rake.
+- **Bank:** a stream cuts under its own edge, and trees lean in.
+Then walk downhill, and keep off unstable banks. Look for the fan of mud at the bottom, in the ditch, in the creek, or behind a dam. Take the same photo before and after a rain, with something in it for scale.
+## Slow it down
+Cover the soil, slow the water, and shorten its run. Try it on three hills.
+!play es-hill
+@q Why do trail crews ask you to walk straight through a muddy spot, not around it?
+@a Walking around kills the plants at the edge, so the bare strip gets wider each time. Bare ground is what washes away. A durable, narrow trail loses less soil.
+@src Oklahoma State University Extension: soil erosion | https://pods.okstate.edu/fact-sheets/PSS-2252pod2010.pdf
+
+@item 5c | Choice (c): a Superfund site
+@todo if you pick 5(c): learn about an incident that put a site on the EPA's Superfund National Priorities List. Discuss the cause, the effects, what was done to clean it up, and its condition today.
+**Superfund** is the program that cleans up the country's worst hazardous waste sites, and makes those who caused the mess pay when they can be found. The **National Priorities List** holds the most serious ones. On October 1, 2026, it had 1,337 sites, with 37 more proposed, and 466 had been cleaned up enough to come off.
+## Pick a site near you
+Use "Search for Superfund sites where you live" on epa.gov. Each site has its own page with a history, photos and a five-year review. Read about it from home. **Never enter a site or cross a fence.**
+|The path|What happens|
+|1. Look|Records, a visit, and samples|
+|2. List|A score and public comments decide|
+|3. Study|How far has it spread, and what could work?|
+|4. Choose|A plan goes out for comment, then becomes final|
+|5. Clean|Dig, cap, pump and treat, or treat in place|
+|6. Watch|Reviews go on for years|
+|7. Reuse|Some become parks, solar fields or ball fields|
+@discuss whether the people who live near the site think it's finished, and why their answer might differ from the official one.
+@q A cleanup leaves the waste in the ground under a thick clay cap. Is that a cleanup?
+@a It can be. Digging it up might spread it, and a cap keeps people and rain away from it. But it only works while someone checks it, so the watching never quite ends.
+@src EPA: National Priorities List | https://www.epa.gov/superfund/superfund-national-priorities-list-npl
+@src EPA: search for Superfund sites where you live | https://www.epa.gov/superfund/search-superfund-sites-where-you-live
+@src EPA: Superfund cleanup process | https://www.epa.gov/superfund/superfund-cleanup-process
+
+@section 6 | Species at risk | Do ONE of the three choices, and share it with your patrol or troop.
+
+@item 6a | Choice (a): an endangered species in your state
+@todo if you pick 6(a): research one endangered species found in your state. Find out about its habitat, why it's endangered, what is being done and how many are left in the wild. Write a 100-word report with a drawing or photo, and present it to your patrol or troop.
+## Know the words
+- **Endangered:** in danger of dying out in all or a big part of its range.
+- **Threatened:** likely to become endangered.
+- **Recovered:** doing well enough to come off the federal list.
+Many states keep their own lists, and so does the IUCN, a worldwide group. The same animal can have a different label on each. Say which list you mean and the date you looked.
+## One example, so you see the pattern
+|Whooping crane|What to look for|
+|Habitat|Marsh in Canada in summer, the Texas coast in winter, 2,500 miles apart|
+|Why so few|By 1967, when it was listed, only about 50 were left|
+|What's being done|Protected refuges, and care along the whole flyway|
+|How many|About 540 in the main wild flock, winter 2025 to 2026, still listed as endangered|
+Choose a different species from your own state. Plants, mussels and insects count too, and few people have heard their stories. Your state wildlife department and the U.S. Fish and Wildlife Service have lists by state.
+**Law check, December 2026:** in September 2026 the federal agencies stopped defining "harm" to include damage to habitat. They say the law never covered it. Critics say it leaves nests and homes open to loss. Being on the list, and the duty of federal agencies not to put a species in danger, didn't change.
+## 100 words is short
+Give each of the four facts one or two sentences, and end with one thing your listeners can do. Read it aloud. If you stumble, cut a word.
+@q Your source says "2,000 remain" but has no date. What's wrong with using it?
+@a It could be 20 years old. Look for a count with a year and the name of who counted. If you can't find one, say that in your report.
+@src U.S. Fish and Wildlife Service: 2025-2026 whooping crane survey | https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026
+@src International Crane Foundation: still endangered (2026) | https://savingcranes.org/news/resources/whooping-crane-population-holds-steady-at-540-but-work-remains-to-secure-species-future/
+@src U.S. Fish and Wildlife Service: Endangered Species Act basics | https://www.fws.gov/sites/default/files/documents/endangered-species-act-basics-february-2023.pdf
+@src Federal Register: the "harm" definition (July 14, 2026) | https://www.federalregister.gov/documents/2026/07/14/2026-14195/rescinding-the-definition-of-harm-under-the-endangered-species-act
+
+@item 6b | Choice (b): a comeback story
+@todo if you pick 6(b): research a species that used to be endangered or threatened and has recovered. Find out how it recovered and its new status. Write a 100-word report, and present it to your patrol or troop.
+A comeback happens when someone finds the one thing holding a species back and fixes that. Be the biologist.
+!play es-recover
+|Species|What helped|Status, December 2026|
+|Bald eagle|DDT banned in 1972, nests protected|Off the federal list since 2007. About 316,700 in the lower 48 in a 2018 to 2019 count. Two other laws still protect it|
+|Peregrine falcon|DDT ban, and thousands released from captivity|Off the list since August 1999. Still protected as a migratory bird|
+|Red-cockaded woodpecker|Planned fires, nest boxes set into pines, and landowners who joined in|**Better, but not recovered.** Moved from endangered to threatened in October 2024|
+|Black-footed ferret|Raised in captivity, released, and guarded from plague|**Still endangered.** About 300 in the wild|
+Only a species that has come **off** the list, or been recorded as recovered, fits this choice. The last two rows don't, yet.
+@q After the DDT ban, why did people still raise falcons in captivity?
+@a The East had no nesting falcons left, so none could spread back on their own for a long time. Fixing the cause made recovery possible, and releasing birds made it faster.
+@src U.S. Fish and Wildlife Service: bald eagle | https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus
+@src U.S. Fish and Wildlife Service: the peregrine falcon is back | https://www.fws.gov/press-release/1999-08/peregrine-falcon-back-babbit-announces-removal-worlds-fastest-bird-endangered
+@src U.S. Fish and Wildlife Service: red-cockaded woodpecker | https://www.fws.gov/press-release/2024-10/downlisting-red-cockaded-woodpecker-endangered-threatened
+@src U.S. Fish and Wildlife Service: red-cockaded woodpecker facts | https://www.fws.gov/sites/default/files/documents/2024-04/957.pdf
+@src USGS: plague, prairie dogs and ferrets | https://pubs.usgs.gov/fs/2008/3087/pdf/SylvaticPlagueFactsheet_BrHeadings.pdf
+@src U.S. Fish and Wildlife Service: ferret recovery in northern Arizona | https://www.fws.gov/story/black-footed-ferret-recovery-efforts-northern-arizona
+
+@item 6c | Choice (c): visit a habitat project
+@todo if you pick 6(c): with your counselor's approval, work with a natural resource professional to identify a finished project that improved habitat for a threatened or endangered species in your area. Visit the site, and report on what you saw to your patrol or troop.
+You need a person before you need a place. Good people to ask are a state wildlife biologist, a U.S. Fish and Wildlife Service private lands biologist, a local NRCS or soil and water conservation office, a wildlife refuge, a land trust, a Native nation's natural resources department or a state park. Go through an adult, and follow Scouting America's youth protection rules: no one-on-one contact, and keep an adult on every message and visit.
+## Ask on site
+- What was here before, and what did the species need that was missing?
+- What did you change, what did it cost, and who paid?
+- How do you know it worked? What would you do differently?
+Some sites are kept private to protect the species. Don't post the exact location of nests or rare plants. Ask before you take pictures.
+@discuss the difference between "we built it" and "it worked," and what they measured.
+@src U.S. Fish and Wildlife Service: habitat restoration in Vermont, an example | https://www.fws.gov/project/habitat-restoration
+@src Scouting America: merit badge counselors and youth protection | https://www.scouting.org/merit-badge-tips-guide/merit-badge-counselor/
+
+@section 7 | Prevent, recover, conserve | Do ONE of the three choices.
+
+@item 7a | Choice (a): five ways to use less
+@todo if you pick 7(a): identify five ways to conserve resources, or to use them more efficiently, in your home, school or camp. Practice at least two of them for at least a week, and discuss what you learned.
+Measure first, or you won't know if it worked. Read the water meter or a bill, count trash bags, or time the showers.
+|Way|How to measure it|
+|Shorter showers|Minutes, by a timer|
+|Lights and chargers off|A tally by the door each night|
+|Plan meals and eat leftovers|Weigh or count what gets scraped into the trash|
+|Cold-water laundry, full loads|Loads in a week|
+|Walk, share a ride or combine trips|Miles or trips|
+Pick two that you control. You don't need to buy anything. If your household already uses very little, look at your school or camp, where one change can reach hundreds of people.
+!play su-water
+@q You cut your showers from 12 minutes to 6 for a week, but the water bill didn't budge. Did you fail?
+@a Not at all. One person's week is a small part of a month's bill, and a leak or someone else's laundry can hide it. That's why you also measure the thing you changed.
+@src EPA WaterSense: statistics and facts | https://www.epa.gov/watersense/statistics-and-facts
+
+@item 7b | Choice (b): resource recovery
+@todo if you pick 7(b): explain what resource recovery is. Collect samples or photos of 10 items that show Reduce, Reuse and Recycle. Discuss how each is handled now and how that could be better.
+**Resource recovery** means getting something useful out of what would have been waste: metal, paper, compost or energy.
+!html <figure class="fig"><img src="assets/fig/es-recovery.svg" alt="Five bars from widest to narrowest. Best first: reduce, reuse, recycle and compost, recover energy, and last, throw it away." loading="lazy"><figcaption>Work from the top down.</figcaption></figure>
+Spread your 10 items across all three R's. Recycling is easy to photograph. Reducing is the hard one, because it's a picture of something that isn't there, like a refilled bottle beside an empty bin.
+|Item|Now|Better|
+|Yogurt tubs|Trash, since our city doesn't take them|Buy one large tub, and use it for seedlings|
+Your own list should say what your town really does. Rules differ from one city to the next.
+!play su-bin
+@q A cup says "recyclable" on the bottom. Is it?
+@a Only if your local program takes it, it's clean and dry, and someone buys the material. The label tells you it could be. Your town's list tells you if it is.
+@src EPA: waste management hierarchy | https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy
+
+@item 7c | Choice (c): hazardous things at home
+@todo if you pick 7(c): identify five items in your household that will become hazardous waste. For each, discuss how to store it, what special care it needs, and the ways to dispose of it in your area.
+A product becomes **household hazardous waste** when you're done with it and it can still catch fire, react, explode, burn skin or poison. Paint, cleaners, oil, batteries and pesticides are the usual ones. **Do this with a parent or guardian. Look and list. Don't open, sniff, pour or mix.**
+!play es-closet
+|Always|Never|
+|Keep it in its own container, with the label|Pour it down a drain, on the ground or into a storm sewer|
+|Up high or locked, away from children and pets|Put it in a food or drink container|
+|Tape the ends of batteries. Lithium and button ones never go in the trash|Mix leftovers, not even two of the same kind of cleaner|
+|Buy only what you'll use|Burn it|
+## Where it goes
+Call your county or city waste office, or search its site for "household hazardous waste." Many places have a drop-off site or a collection day. Some auto parts stores and garages take used oil. If a container is leaking or rusting through, leave it alone and call the fire department for advice.
+**Poison Help: 1-800-222-1222**, free, day or night. For someone who collapses, has a seizure, or can't breathe, call **911**.
+@q Two half-empty bottles of bathroom cleaner would save space as one. Why not combine them?
+@a Two cleaners can hold chemicals that react and give off poisonous gas, even if both say "bathroom cleaner." And then nobody knows what's in the bottle, so the drop-off may not take it.
+@src EPA: household hazardous waste | https://www.epa.gov/hw/household-hazardous-waste-hhw
+@src EPA: used household batteries | https://www.epa.gov/recycle/used-household-batteries
+@src Washington State Department of Health: dangers of mixing bleach | https://doh.wa.gov/community-and-environment/contaminants/bleach-mixing-dangers
+@src Montgomery County Fire and Rescue: oily rags and gasoline | https://montgomerycountymd.gov/mcfrs-info/Resources/Files/TipSheets_New/OILY%20RAGS%20SAFETY%2C%20English_2024.pdf
+
+@section 8 | Pollination | Do ONE of the three choices.
+
+@item 8a | Choice (a): pollinators in your region
+@todo if you pick 8(a): investigate pollination and why it matters. List five pollinators in your region and the plants that attract each one. Explain their importance, and what Scouts can do to support them.
+!html <figure class="fig"><img src="assets/fig/es-pollination.svg" alt="Two flowers of the same kind. A bee picks up pollen from the anthers of flower A, carries it to flower B, and leaves it on the stigma. Seeds then form in the ovary, which may swell into a fruit." loading="lazy"><figcaption>The visitor comes for lunch. The flower gets a delivery service.</figcaption></figure>
+Pollination moves pollen from the part that makes it to the part that turns it into seeds. Wind does it for corn and oaks. For many other plants, an animal has to. Roughly three quarters of the world's major food crops depend on pollination.
+|Visitor|Often likes|One plant that feeds it|
+|Native bees|White, yellow or blue, with a place to land|Beardtongue, asters|
+|Butterflies|Bright reds and purples, with a broad place to stand|Milkweed, coneflower|
+|Hummingbirds|Red or orange funnels, no scent needed|Cardinal flower, columbine|
+|Moths|Pale flowers with a sweet smell at night|Evening primrose|
+|Beetles and flies|Wide open flowers that are easy to reach into|Golden alexander, goldenrod|
+Those plants are for the eastern United States. Use a list for your own region.
+!play es-garden
+## What Scouts can do
+Plant native flowers that bloom one after another, even in pots. Leave some bare soil, dead stems and leaves, since many native bees nest in the ground or in stems. Skip the bug spray, above all on open flowers. Milkweed feeds monarch caterpillars, which can't eat anything else.
+**Date check:** the monarch butterfly was proposed as a threatened species in December 2024. As of December 2026 it isn't listed. The Fish and Wildlife Service has agreed to decide by 2030.
+@q A garden is full of flowers in July. Why might the bees still go hungry?
+@a They need food from spring to fall. If nothing blooms in April or October, the early queens or the last bees of the year have nothing to eat.
+@src Penn State Extension: who are our pollinators? | https://extension.psu.edu/who-are-our-pollinators
+@src U.S. Forest Service: which flowers suit which pollinators | https://www.fs.usda.gov/managing-land/wildflowers/pollinators/syndromes
+@src U.S. Fish and Wildlife Service: monarch status | https://www.fws.gov/our-work/pollinators/save-monarch
+@src Center for Biological Diversity: monarch decision due by 2030 | https://biologicaldiversity.org/w/news/press-releases/endangered-species-act-protection-for-monarch-butterfly-delayed-until-2030-2026-09-30/
+@src Penn State: pollinator plants by bloom time | https://cdn.craft.cloud/e4a9a4fc-44e9-42c4-b2f9-46a7e976c393/assets/programs/Pollinator-plants-arranged-by-bloom-time-pdf.pdf
+
+@item 8b | Choice (b): an hour among the flowers
+@todo if you pick 8(b): during pollination season, visit an area with flowering plants for one hour. Record which pollinators visit and which plants each one visits. Explain their importance, and what Scouts can do to support them.
+> **Sheet to print or fill in:** [One-hour pollinator watch](sheets/pollinator-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Pick a warm, sunny, calm day. Late morning is a good bet. Choose three or four kinds of flowers you can see from one place.
+|Time|Visitor (or a description)|Plant|Visits|What it did|
+|10:05|Small, green, shiny bee|Black-eyed Susan|3|Walked all over the middle|
+You don't need the exact species. "Fuzzy, size of a grape, orange belt" is good data. Photos help later. Put a tally mark for each flower visited, not each animal seen.
+**Be calm around bees.** Move slowly, don't swat, wear closed shoes, and don't block a nest. If you or a buddy is allergic to stings, bring the epinephrine and tell your adult, or choose 8(a) or 8(c).
+@q In your hour, 40 of 50 visits were by one kind of bee. Does that make it the most important pollinator there?
+@a For that hour, on those flowers, it was the busiest. Another day, a moth at night or a bee in early spring may matter more. One hour shows you a slice.
+
+@item 8c | Choice (c): pollination and farming
+@todo if you pick 8(c): find out why pollination matters to agriculture, and the economic benefits and costs. List four agricultural crops and the pollinator for each, and discuss how the plant and the pollinator depend on each other.
+Farmers don't leave this to luck. They rent bees. In 2016, U.S. beekeepers earned about **$354 million** for pollination, almost four-fifths of it from almonds. The USDA counted 1.68 million hives in the almond groves that year, at an average of $167 each.
+- **Benefits:** more fruit, bigger fruit and better-shaped fruit. A common estimate for insect pollination in the U.S. is $15 billion a year, but published numbers run from $150 million to $19 billion, depending on what gets counted.
+- **Costs:** hive rent, trucking bees across the country, losses to mites and disease, and land set aside for flowers.
+|Crop|Pollinator|Why the pair works|
+|Almonds|Honey bees|Whole orchards bloom at once and need millions of workers|
+|Tomatoes|Bumble bees|The flower holds its pollen tight, and a bumble bee buzzes it loose|
+|Squash and pumpkins|Squash bees|They're out at dawn, when the flowers open|
+|Alfalfa grown for seed|Leafcutter bees|The flower smacks each visitor on the head with pollen. Leafcutters don't mind. Honey bees go elsewhere if they can|
+Find four pairs from your own state, and say what each side gets. **Honey bees aren't native** to North America. They came with European settlers, and they work beside about 4,000 kinds of native bees.
+@q Corn is a huge crop. Why isn't it on a beekeeper's schedule?
+@a Wind carries its pollen, so it doesn't need an animal. Always check how a crop is pollinated before you list it.
+@src USDA Economic Research Service: pollination services | https://www.ers.usda.gov/media/8821/err-232.pdf?v=92775
+@src Penn State Extension: who are our pollinators? | https://extension.psu.edu/who-are-our-pollinators
+@src NC State Extension: squash bees | https://content.ces.ncsu.edu/squash-bees-in-the-home-garden
+@src Michigan State University: alfalfa and bees | https://bees.msu.edu/alfalfa
+@src USDA: honey bees | https://www.usda.gov/about-usda/general-information/initiatives-and-highlighted-programs/peoples-garden/importance-pollinators/honey-bees
+
+@section 9 | Invasive species | Two species from your community or camp.
+
+@item 9 | Two invaders near you
+@todo investigate two invasive plant or animal species in your community or camp. For each, find out where it came from, how it got here, its life history, how it spreads, the impact it has, and the recommended way to control it. Discuss what you learn.
+An invasive species isn't from here **and** causes harm, or is likely to, to nature, money or health. Being new, ugly or a nuisance isn't enough.
+!html <figure class="fig"><img src="assets/fig/es-invasion-curve.svg" alt="A curve of area covered over time. It stays low through prevention, starts to climb in early detection, shoots up in the containment stage, and levels off at the top, where only long-term control is left." loading="lazy"><figcaption>The best time to act is while the line still looks boring.</figcaption></figure>
+!play es-invader
+## Copy this table twice
+|Ask|One worked example: emerald ash borer|
+|Origin|China, Korea, Japan and eastern Russia|
+|How it got here|By accident, in cargo. It was first found in Michigan in 2002|
+|Life history|Eggs go in bark cracks. Larvae tunnel under the bark, then come out as green beetles that live about three weeks|
+|How it spreads|It flies well, but the long jumps are in people's firewood. By late 2026 it was in 38 states|
+|Impact|Tens of millions of ash trees dead, often 3 to 4 years after it arrives|
+|Control|Use local or heat-treated firewood, report it, and release tiny stingless wasps that attack it|
+Choose two others. Your state's invasive species council, parks department or extension office will have a list, and your camp ranger will have opinions.
+**Don't pull, trap or spray on your own.** Some invaders look like native plants, some cause rashes, and some spread when you break them. Offer to help with an organized work day.
+@discuss which stage of the curve each of your two species has reached, and how that changes what's worth doing.
+@q Camp has $1,000. One option is to attack a vine that has covered a hillside for 20 years. The other is to build boot-cleaning stations and train spotters. What would you want to know first?
+@a What else is likely to arrive, what's still healthy on that hillside, and whether someone will come back every year. Fighting an old invasion takes years of money. Prevention is cheaper, but you'll never get a photo of what didn't happen.
+@src National Invasive Species Information Center: early detection and rapid response | https://www.invasivespeciesinfo.gov/subject/early-detection-and-rapid-response
+@src Department of the Interior: invasive species early detection framework | https://www.doi.gov/sites/default/files/National%20EDRR%20Framework.pdf
+@src National Invasive Species Information Center: emerald ash borer | https://www.invasivespeciesinfo.gov/terrestrial/invertebrates/emerald-ash-borer
+@src USDA APHIS: emerald ash borer | https://www.aphis.usda.gov/print/pdf/node/3285
+@src National Invasive Species Information Center: purple loosestrife | https://www.invasivespeciesinfo.gov/aquatic/plants/purple-loosestrife
+
+@section 10 | Environmental impact | Think a building project all the way through.
+
+@item 10 | Review a project before it's built
+@todo identify the environmental topics that matter for a construction project: a house, a new building at camp, or one you make up with your counselor's approval. Evaluate its purpose and benefits, the alternatives (including doing nothing), and the environmental consequences. Discuss it.
+A federal law from 1970, the National Environmental Policy Act (NEPA), asks federal agencies to look before they leap. The first idea is simple: **find out what a project would do while you can still change your mind.** Your counselor isn't asking for a legal document. You're borrowing the way of thinking.
+!html <figure class="fig"><img src="assets/fig/es-review.svg" alt="Five steps from top to bottom: purpose, topics, alternatives, consequences, and decide. Beside all five, a group of neighbors asks questions such as My well?" loading="lazy"><figcaption>Purpose first. If you start with the answer, you only end up defending it.</figcaption></figure>
+## A table to fill in
+|Topic|Hilltop|By the lake|No action|
+|Soil and erosion| | | |
+|Water and sewage| | | |
+|Trees and wildlife| | | |
+|Air, noise and light| | | |
+|History and neighbors| | | |
+|Cost, energy and upkeep| | | |
+Fill every box, even with "none" or "don't know yet." Don't skip the last column. Doing nothing has consequences, too: an old roof still leaks. For each harm, try these in order: **avoid it, make it smaller, then make up for it.**
+Now run a review of your own. The three-star endings don't all make the same choice.
+!play es-hall
+**Law check, December 2026:** the shared federal rules for these reviews were withdrawn, for good as of January 8, 2026. The law is still there, and each agency now follows its own steps. Supporters want faster permits. Critics worry about thinner reviews and less public say.
+@discuss who should get a say in your project, and what you'd tell the ones who don't get their way.
+@q A report compares a big parking lot, a medium one and a small one. What's missing?
+@a A truly different answer, such as a shuttle, sharing a lot next door, or no lot at all. Three sizes of one idea is one alternative.
+@src Federal Register: NEPA rules removed (January 8, 2026) | https://www.govinfo.gov/content/pkg/FR-2026-01-08/html/2026-00178.htm
+
+@section 11 | Careers | Three to find, one to dig into.
+
+@item 11 | Three careers, one in depth
+@todo identify three career opportunities in environmental science. Pick one and research the training, education, certification and experience you'd need, the expenses to get in, the job prospects, the starting salary, the chances to move up, and the goals a person in that job might have. Discuss it with your counselor, including whether it interests you.
+Not all of these jobs mean a lab coat, and not all need a four-year degree: water plant operator, wildlife biologist, hydrologist, park ranger, environmental lawyer, air quality technician, soil scientist, recycling manager, environmental engineer, teacher.
+|Career|Usual start|Middle pay, May 2025|
+|Environmental technician|Two-year degree|$55,090|
+|Forester or conservation scientist|Bachelor's degree|$73,920|
+|Wildlife biologist|Bachelor's degree|$76,780|
+|Hydrologist (water)|Bachelor's degree|$96,600|
+## What to dig up
+|Question|One example: environmental scientist|
+|Education|Usually a bachelor's degree in environmental or another natural science|
+|Certification|Some employers want one for special work|
+|Pay|Half earned more than $82,220 a year in May 2025. The lowest tenth earned under $52,520, which is closer to a starting wage|
+|Prospects|Jobs expected to grow 6% from 2025 to 2035, with about 7,300 openings a year|
+|Moving up|Project leader, program manager|
+Do yours on a different career. For expenses, add up school, fees, tools and tests, and then look for what lowers them: community college, apprenticeships, scholarships and paid internships.
+Talk to a real person if you can, with an adult in on the conversation. Ask what they did last Tuesday. It tells you more than "What do you like about your job?"
+@q Why is the middle salary for a job a poor guess at your first paycheck?
+@a Half the people in that number have more experience than most, and pay changes with the state and the employer. Look at the lowest tenth, and at real entry-level ads near you.
+@src Bureau of Labor Statistics: science careers compared | https://www.bls.gov/ooh/life-physical-and-social-science/
+@src Bureau of Labor Statistics: environmental scientists and specialists | https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm
+
+@after
+## A plan that saves trips
+|When|Do this|
+|First meeting|Get approval for your study area (2, 5, 8 or 9) and your choices. Talk through 1|
+|Weekend one|Two days of observing (2). Note invaders (9), erosion (5b) and flowers (8) while you're there|
+|Week two|Water report (4a) or law reading. Set out sticky cards (3a)|
+|Weeks three and four|A week of saving (7a). Write the 100-word report (6)|
+|A troop meeting|Present 6|
+|Last meeting|Your project review (10) and career (11)|
+## A page for your notebook
+- **Claim:** what you think is true
+- **Evidence:** the measurement, with a date and place
+- **Source:** who counted, and what they gain if you believe them
+- **Doubt:** what would change your mind
+## More on this site
+- [Sustainability](sustainability.html): the other Eagle choice, with [Power the town](sustainability.html#play-su-grid)
+- [Wilderness Survival](wilderness-survival.html) and [First Aid](first-aid.html): for field days
+- [Public Speaking](public-speaking.html): for the report in 6
+- [American Business](american-business.html): costs, permits and careers

@@ -213,7 +213,7 @@ S('hike-report', 'Hike report', 'A short report for each of your five hikes, whi
   copies=HIKES, second='Date written')
 
 S('ride-log-road', 'Road ride log', 'Dates, routes and sights for your six road rides, and the plan for 50 miles.',
-  [('cycling', '6, Option A', '6a')],
+  [('cycling', '6, Option A', '6A2')],
   'on roads away from main highways, take two rides of 10 miles, two of 15 miles and two of 25 miles, and make a report with dates, routes and interesting things you saw. Then do one: lay out a 50-mile trip on a road map and ride it in eight hours or less, or ride an organized tour of at least 50 miles in eight hours or less and use the cue sheet to make a map.',
   [H('Six rides'), T('r', [('Date', 'd', 12), ('Route', 'r', 30), ('Miles ridden', 'm', 10, 'num'), ('Riding buddy', 'b', 12), ('Interesting things I saw', 's', 24)], ['10 miles', '10 miles ', '15 miles', '15 miles ', '25 miles', '25 miles '], first='Ride', h='.95in'),
    BRK(), H('50 miles in eight hours or less'), TICKS('opt', ['My own route, laid out on a road map', 'An organized bike tour with a cue sheet'], 2),
@@ -223,7 +223,7 @@ S('ride-log-road', 'Road ride log', 'Dates, routes and sights for your six road 
   tips=['The badge needs a cycle you power yourself. Electric bikes don\'t count.', 'Use the buddy system on every ride.'])
 
 S('ride-log-trail', 'Trail ride log', 'Dates, trails and sights for your six trail rides, and the plan for 22 miles.',
-  [('cycling', '6, Option B', '6b')],
+  [('cycling', '6, Option B', '6B4')],
   'on approved trails, take two rides of 2 miles, two of 5 miles and two of 8 miles, and make a report with dates, routes and interesting things you saw. Then lay out a 22-mile trip on a trail map, away from main highways, and complete it in one day. You can use more than one trail system.',
   [H('Six rides'), T('r', [('Date', 'd', 12), ('Trail and route', 'r', 30), ('Miles ridden', 'm', 10, 'num'), ('Riding buddy', 'b', 12), ('Interesting things I saw', 's', 24)], ['2 miles', '2 miles ', '5 miles', '5 miles ', '8 miles', '8 miles '], first='Ride', h='.95in'),
    BRK(), H('22 miles in one day'),

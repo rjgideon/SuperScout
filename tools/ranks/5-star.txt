@@ -26,20 +26,20 @@
 @item 3 | Six merit badges
 @todo earn six merit badges, including at least four from the list of Eagle-required badges, and write down their names and dates.
 ## Eagle-required badges (pick at least four for Star)
-- First Aid
-- Citizenship in the Community
-- Citizenship in the Nation
-- Citizenship in the World
-- Communication
-- Cooking
-- Personal Fitness
-- Emergency Preparedness **or** Lifesaving
-- Environmental Science **or** Sustainability
-- Personal Management
-- Swimming **or** Hiking **or** Cycling
-- Camping
-- Family Life
-Citizenship in Society was removed from this list on February 27, 2026, when Scouting America discontinued it. Study guides for these badges are being added to [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
+- [First Aid](first-aid.html)
+- [Citizenship in the Community](citizenship-in-the-community.html)
+- [Citizenship in the Nation](citizenship-in-the-nation.html)
+- [Citizenship in the World](citizenship-in-the-world.html)
+- [Communication](communication.html)
+- [Cooking](cooking.html)
+- [Personal Fitness](personal-fitness.html)
+- [Emergency Preparedness](emergency-preparedness.html) **or** [Lifesaving](lifesaving.html)
+- [Environmental Science](environmental-science.html) **or** [Sustainability](sustainability.html)
+- [Personal Management](personal-management.html)
+- [Swimming](swimming.html) **or** [Hiking](hiking.html) **or** [Cycling](cycling.html)
+- [Camping](camping.html)
+- [Family Life](family-life.html)
+Citizenship in Society was removed from this list on February 27, 2026, when Scouting America discontinued it. Every one of them has a study guide in [the merit badge list](index.html#badges). Many Scouts start with First Aid, Camping or Swimming because rank skills overlap. Some badges take months (Personal Fitness and Personal Management each have a long tracking requirement), so start them early.
 @src Scouting America: Citizenship in Society discontinuance | https://www.scouting.org/program-updates/citizenship-in-society-merit-badge-discontinuance/
 !play r-badges
 @q You've earned Swimming and Hiking. How many Eagle-required badges is that for Star?

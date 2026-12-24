@@ -1,0 +1,530 @@
+@badge cycling | Cycling | How to fit, fix and ride a bike, share the road or the trail, and build up to your longest ride yet.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group outdoors
+@card Ride a street where the drivers react to you, find what's flattening the same tire over and over, and plan a 50-mile day.
+@official https://www.scouting.org/merit-badges/cycling/
+@notice Checked December 24, 2026 against Scouting America's Cycling page. For Eagle, you need **one of three: Swimming, Hiking or Cycling**. You may earn more than one, and the extras count as electives.
+@notice In requirement 6 you choose **Option A, road biking, or Option B, trail or mixed surface biking**, and finish everything in that option. Use a cycle you power yourself. Electric and hybrid-electric bikes are not allowed for this badge.
+@intro **What takes longest: the miles.** Option A adds up to 150 miles over seven rides. Option B adds up to 52 miles over seven rides. Put the rides on a calendar first, about one a week, and let the reading fill the gaps. The first six rides have to come before the long one.
+@intro **What to start first:** your bike and your helmet. A used, borrowed or fixed-up bike is fine if it fits and passes the safety check. Many towns have a community bike shop where you can fix one up cheaply, and learn requirement 4 while you do it. If you ride a trike, handcycle, recumbent or tandem, Option B welcomes it. Talk with your counselor early about how you'll show each skill.
+@intro **Traps that catch Scouts:** riding the long rides before the short ones, not writing down dates and routes on the day, choosing a route with a main highway in it, and showing up for the inspection without having fixed a flat at home. Meet your counselor before your first counted ride, to agree on what you'll record.
+
+@section 1 | Hazards and first aid | See trouble early, and know what to do if it finds you.
+
+@item 1a | Hazards, and the four habits
+@todo explain to your counselor the most likely hazards while cycling, and what you do to anticipate them, help prevent them, reduce the harm, and respond. Then explain how to ride predictably, be conspicuous, think ahead, and ride ready.
+Most bike crashes are simple falls. The worst ones involve cars. In 2024, 1,103 bicyclists died in traffic crashes in the United States. In those crashes, the two factors that come up most are a rider failing to yield and a rider who wasn't seen. You can do something about both.
+|Hazard|Anticipate|Prevent|If it happens|
+|Pothole, gravel, wet leaves, grate|Look well ahead, not at your front wheel|Slow down early and ride straight over what you can't avoid|Hands off the brakes on slippery stuff, and roll through|
+|Car turning across you|Watch front wheels and blinkers at every corner and driveway|Ride where drivers look, and cover your brakes|Brake hard, or turn right along with the car|
+|Car door|Look for heads and brake lights in parked cars|Ride a door's width away|Brake. Don't swerve into traffic|
+|Dog or animal|Listen, look at open yards|Slow down, use a calm voice|Get off and keep the bike between you|
+|Weather, heat, dark|Check the forecast and sunset|Water, layers, lights, a turn-back time|Stop, shelter, call for a ride|
+## Four habits
+- **Ride predictably.** Go straight, go with traffic, obey signs, and signal. Nobody should be surprised by you.
+- **Be conspicuous.** That means easy to see. Bright colors by day. At dusk and at night, a white light in front, a red light behind, and reflectors. Then ride where people are looking.
+- **Think ahead.** Ask "what if?" all the time. What if that door opens? What if that driver doesn't stop?
+- **Ride ready.** A bike that passed its check, a helmet that fits, tools, water, and a buddy.
+Try them on two streets where the drivers react to you.
+!play bk-street
+@discuss the two worst spots on a ride you know well, and what you'd change about how you ride through them.
+@q You're riding past a line of parked cars, and one empty space is coming up. A driver behind you seems to be waiting. Why not duck into the space to let them by?
+@a You'd vanish from view, and then have to swing back out in front of the next car. Hold your line, and let them pass when it's safe.
+@src NHTSA: bicycle safety | https://nhtsa.gov/bicycle-safety
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 1b | First aid on a ride
+@todo show your counselor first aid for cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites and snakebite.
+First, get off the road or trail, and send someone each way to warn other riders.
+|Problem|What to do|
+|Cuts and scratches|Press with a clean cloth until the bleeding stops. Rinse with clean water, wash around it with soap, cover it. Grit that won't rinse out needs a clinic|
+|Blister|Stop and cover it with a soft pad. Leave it whole if you can. Check your gloves and shoes|
+|Sunburn|Shade, cool damp cloths, aloe, extra water. Leave blisters alone|
+|Dehydration|Thirst, headache, dark urine. Rest in the shade and sip water often|
+|Heat exhaustion|Heavy sweat, weak, dizzy, sick to the stomach. Cool place, loosen clothes, wet the skin and fan, sip a sports drink or water. No more riding today. Fainting, vomiting, can't stand, or not improving? 911|
+|Heatstroke|**Confused**, or passing out, on a hot day, sweaty or not. **Call 911.** Cool them fast, best in cold water up to the neck, or with cold wet towels|
+|Hypothermia|Shivering, clumsy, mumbling. Warm **slowly**: dry clothes, hat, blankets, sips of a warm drink without caffeine if fully alert. Confused, or no longer shivering? 911|
+|Frostbite|Numb, pale or waxy skin. Get indoors. Warm it gently in water at about 99 to 104°F, only if it can't freeze again. Never rub it|
+|Insect sting|Get the stinger out right away, with a fingernail or tweezers. Wash, then a wrapped cold pack. Trouble breathing, or swelling in the face or mouth, means epinephrine and 911|
+|Tick|Fine tweezers, close to the skin, pull straight up. Wash. Write down the date and watch for a rash or fever|
+|Snakebite|Move away, call 911, keep still, take off rings and watches. No cutting, sucking, ice or tourniquet. Sources differ on position: the Red Cross says lower than the heart, and a CDC page says whatever is neutral and comfortable|
+## Concussion: the one that hides
+A concussion is a brain injury from a bump, a blow or a jolt. You can have one without passing out, and it can take hours or days to show.
+**Signs:** dazed or slow to answer, forgetful, clumsy, headache, throwing up, bothered by light or noise, dizzy, "just not right."
+**What you do:** the ride is over for that person. Tell an adult, keep watching them, and have a health care provider check them before they ride again.
+**Call 911** for a headache that gets worse, throwing up again and again, a seizure, slurred speech, one pupil bigger than the other, strange behavior, or trouble staying awake. While you wait, keep them lying still, don't move the neck, and **leave the helmet on**.
+!play bk-head
+Practice the rest on these patients. Pick the cases that match the list above.
+!play fa-everyday
+!play fa-serious
+@q Your friend hit their head an hour ago and says they feel fine. What are you still watching for, and for how long?
+@a Headache, confusion, throwing up, sleepiness, or any change in how they act. It can take hours or days to show, so an adult at home needs to know too.
+@src CDC HEADS UP: signs and symptoms of concussion | https://www.cdc.gov/heads-up/signs-symptoms/
+@src CDC HEADS UP: responding to a concussion | https://www.cdc.gov/heads-up/response/index.html
+@src Mayo Clinic: head trauma first aid | https://mayoclinic.org/first-aid/first-aid-head-trauma/basics/art-20056626
+@src Red Cross: heat exhaustion | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
+@src Red Cross: heat stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
+@src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
+@src Red Cross: frostbite | https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite
+@src Red Cross: insect bites and stings | https://www.redcross.org/take-a-class/resources/learn-first-aid/insect-bites-and-stings
+@src Red Cross: tick bites | https://www.redcross.org/take-a-class/resources/learn-first-aid/tick-bites
+@src Red Cross: venomous snakebites | https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites
+@src Red Cross: dehydration | https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration
+@src Mayo Clinic: blisters | https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691
+@src Mayo Clinic: sunburn | https://www.mayoclinic.org/first-aid/first-aid-sunburn/basics/art-20056643
+@src Mayo Clinic: cuts and scrapes | https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711
+
+@item 1b2 | Plants and animals in your area
+@todo explain why you should be able to identify the poisonous plants and animals in your area.
+You brush past plants, stop in the weeds to fix flats, and are often far from help. Knowing what lives there does three things: you **avoid** it, you **recognize** trouble early, and you can **tell** a nurse or 911 what it was.
+- **Plants:** poison ivy, oak and sumac. Their oil causes the rash. It stays active on gloves, handlebars and tires for years. Wash your skin right away with dish soap and lots of water, then clean the bike, wearing gloves.
+- **Snakes:** find out which venomous kinds live near you. In most of the United States they are rattlesnakes, copperheads, cottonmouths and coral snakes. Don't step off the trail into tall grass, and look before you reach for a dropped tool.
+- **Small biters:** ticks, wasps, fire ants, scorpions, and black widow or brown recluse spiders, depending on where you live.
+Ask a ranger, a nature center or your state's extension office for a local list with pictures. Learn five.
+@q Why not just stay away from all plants and all snakes, and skip the names?
+@a You can't fix a flat without touching something. And if someone is hurt, the kind matters: it tells the hospital how to treat it, and tells you how urgent it is.
+@src CDC NIOSH: poisonous plants | https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html
+@src CDC NIOSH: venomous snakes | https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html
+
+@section 2 | Laws and riding on the road | A bicycle is a vehicle, and you are its driver.
+
+@item 2-1 | Bicycle law where you live
+@todo describe your state's and your community's laws about bicycles. Explain what is the same as the laws for motor vehicles, and what is different.
+In most places, a person on a bike has the same rights and the same duties as a driver, plus a few rules just for bikes.
+|Usually the same|Usually different|
+|Ride on the right, with traffic|Keep toward the right when you're slower, with exceptions|
+|Stop at red lights and stop signs|Some states let cyclists treat a stop sign as a yield sign|
+|Yield to people in crosswalks|No license, plates or insurance|
+|Signal your turns|Hand signals instead of blinkers|
+|Lights at night|Helmet laws, sidewalk rules, bike lanes|
+## A worked example: Texas
+This is chapter 551 of the Texas Transportation Code. Use it as a model for reading your own.
+- You have the same rights and duties as a driver, unless the chapter says otherwise.
+- If you're slower than traffic, you ride as near as practicable to the right edge. **Not** when you're passing, getting ready to turn left, avoiding something unsafe, or in an outside lane less than 14 feet wide with no bike lane next to it.
+- Two may ride side by side, in one lane, if they don't hold up traffic unreasonably. No more than two.
+- You sit on a regular seat, carry only as many people as the bike is made for, and keep at least one hand on the bar.
+- The brake must be able to skid a wheel on dry, level, clean pavement.
+- At night: a white front light seen from 500 feet, and behind you a red reflector seen from 300 feet or a red light seen from 500.
+- No state helmet law and no state ban on sidewalk riding. **Cities can add their own rules**, and many do.
+## States really do differ
+- **Helmets:** 21 states and the District of Columbia have a law for younger riders. The age runs from 11 and under in Louisiana to 17 and under in California. The other 29 states have none. Scouting always requires one.
+- **Stop signs:** at least nine states let a cyclist yield instead of stopping when the way is clear: Idaho, Delaware, Arkansas, Oregon, Washington, North Dakota, Oklahoma, Utah and Colorado. The list keeps growing, so check. Everywhere else, stop means stop.
+- **Keeping right:** 42 states and D.C. have a rule like the Texas one, each with its own list of exceptions.
+- **Sidewalks:** at least seven states ban bikes from them. Others leave it to cities, and many make you yield and give a warning before you pass.
+- **Side by side, bells, right-hand signals:** these vary too.
+## Find your own
+1. Start with the League of American Bicyclists' Bike Law University (a source below), which compares the states. Then search for your state's name with "vehicle code bicycle", and read the real law on the legislature's own page.
+2. Read the chapter's list of sections, then the ones about where to ride, signals, lights and sidewalks.
+3. Search your city's code for "bicycle", or ask the city's traffic or community office.
+4. Your state's driver handbook usually has a plain-words page on bikes.
+@discuss one rule in your state that surprised you, and why you think it's there.
+@q In Texas, a rider is in the middle of an 11-foot lane, and a driver yells, "Get over!" Who is right?
+@a The rider may be there. The lane is under 14 feet, so a car and a bike can't share it safely, and the keep-right rule has an exception for that. In another state, the wording could be different.
+@src Texas Legislature: Transportation Code chapter 551 | https://tcss.legis.texas.gov/resources/TN/pdf/TN.551.pdf
+@src Texas Department of Transportation: bicycle laws FAQ | https://www.txdot.gov/safety/bicycle-pedestrian-safety/laws-regulations-faq.html
+@src Insurance Institute for Highway Safety: bicycle helmet laws by state | https://www.iihs.org/topics/pedestrians-and-bicyclists/bicycle-helmet-use-laws-table
+@src NHTSA: bicyclist stop-as-yield laws | https://nhtsa.gov/document/bicyclist-stop-yield-laws-and-safety-fact-sheet
+@src League of American Bicyclists: Bike Law University | https://bikeleague.org/?p=142
+
+@item 2-2 | Where and how to ride
+@todo explain where and how to ride on roads, including lane position, changing lanes, making left and right turns, and riding through intersections.
+**Your place in the lane talks for you.** It tells drivers what you'll do next, and it decides whether they can see you.
+!html <figure class="fig"><img src="assets/fig/bk-lane.svg" alt="Three views from above. Beside parked cars, the rider stays at least 3 feet from the doors. In a narrow lane, the rider is in the middle and a car waits behind. In a wide lane, a trike rider keeps right but out of the gutter." loading="lazy"><figcaption>Not always at the edge. Ride where you're safe, seen and out of the broken glass.</figcaption></figure>
+## Changing lanes
+1. Look back over your left shoulder, early.
+2. Signal, if you can keep the bike steady with one hand.
+3. Look again. Is there a gap, or has a driver slowed for you?
+4. Move over smoothly, one lane at a time. No gap? Hold your line and wait.
+## Intersections and turns
+- **Use the lane that goes where you're going.** Never go straight from a right-turn-only lane.
+- **In a single lane:** right third to turn right, middle to go straight, left third to turn left.
+- **Right turn:** look, signal, stay to the right, and watch for people crossing.
+- **Left turn:** two ways. Choose by the traffic, not by your pride.
+!html <figure class="fig"><img src="assets/fig/bk-left.svg" alt="Two ways to turn left. In light traffic, look back, signal, move to the left side of the lane, wait for oncoming cars, then turn. In heavy traffic, ride straight across, stop at the far corner, turn the bike, and cross with that street's green light or walk." loading="lazy"><figcaption>The corner-to-corner turn is slower by one traffic light, and it always works.</figcaption></figure>
+Slide the rider across the road and see who can see you.
+!play bk-cross
+@q You're going straight, and the lane ahead becomes right-turn-only. You're near the curb. What do you do, and when do you begin?
+@a Begin well before the lane splits. Look back, signal left, and move into the lane that goes straight. If traffic won't let you over, stop at the corner and cross as a walker.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src NHTSA: bicycle safety for riders and families | https://www.nhtsa.gov/staticfiles/nti/pdf/811557.pdf
+@src Wisconsin Department of Transportation: riding on the road | https://wisconsindot.gov/pages/safety/education/bike/rules.aspx
+@src Bicycling Street Smarts: turns and intersections | https://bikexprt.com/streetsmarts/usa/chapter3a.htm
+
+@section 3 | Clothing, helmet and guidelines | What you wear, and the rules every Scout ride follows.
+
+@item 3 | Helmet, clothes and the Bike Safety Guidelines
+@todo explain the importance of wearing the right clothing and gear, including a helmet that is the right size and fits properly. Know Scouting America's Bike Safety Guidelines.
+## The helmet
+Look for the **CPSC sticker** inside. It means the helmet meets the federal standard for bicycle helmets. Then fit it with Eyes, Ears, Mouth:
+- **Eyes:** level on your head, with the rim about two finger widths above your eyebrows.
+- **Ears:** the side straps meet in a V right under each earlobe.
+- **Mouth:** buckled, with room for no more than two fingers under the strap. Open wide, and you should feel the helmet pull down.
+!html <figure class="fig"><img src="assets/fig/bk-helmet.svg" alt="Three helmets. A level helmet sits two fingers above the eyebrows with the straps in a V under the ear. A helmet tipped back leaves the forehead bare. Loose straps hang below the chin." loading="lazy"><figcaption>Shake your head with it unbuckled. If it slides, tighten it or go down a size.</figcaption></figure>
+**After one crash, replace it.** The foam works by crushing, and it can only do that once. Advice on age differs: the federal safety agency says to follow the maker's date, or think about a new one after 5 to 10 years, and the merit badge pamphlet says 3 years. Cracks, crushed foam or frayed straps mean now. A new helmet that passes the standard doesn't have to cost much. Ask a fire department, hospital or bike shop about low-cost or free ones.
+Long hair, braids, a head covering or a hearing aid? Try the helmet on the way you'll really wear it, and keep anything under it thin and flat. If you can't get a snug, level fit, ask a bike shop for other shapes, and talk with your counselor early.
+## Clothes and gear
+- **Bright top** by day, plus reflective bits, because moving feet and ankles catch a driver's eye.
+- **Pant legs and laces tucked in**, away from the chain. Closed-toe shoes with firm soles.
+- **Layers** for the weather: something that wicks sweat, something warm, something for wind and rain. Not cotton on a long, cold ride.
+- **Gloves** save your palms in a fall. **Glasses** keep out bugs and grit.
+- Padded shorts are nice on long rides, but neither they nor a special jersey are required.
+- **Carry:** water, snack, tube, patch kit, tire levers, pump, multi-tool, first aid kit, ID, map, and a way to call.
+## The Bike Safety Guidelines, in short
+Scouting America's Guide to Safe Scouting has a bicycle section. In plain words:
+|Point|What it means on your ride|
+|Supervision and planning|All of Scouting's general safety rules apply, with trained adults and the buddy system|
+|Helmet|Fitted right, worn on every ride|
+|Fit|You can stand over the top tube of your bike|
+|Bike check|Parts tight, tires pumped, brakes working|
+|Be seen|Bright and reflective. Avoid riding at night|
+|Watch the road|Potholes, glass, gravel, puddles, leaves, animals. The leader points and calls them out|
+|Follow the law|Right side, same direction as traffic, yield, look out for parked cars|
+Read the official section yourself too.
+@discuss what you'd do if a friend turned up for a troop ride with a cracked helmet.
+@q Your cousin offers you a used helmet that "was only dropped once, in a crash, and looks perfect." What do you say?
+@a Thanks, but no. Crushed foam can hide under a perfect shell. You also can't know its age or its story.
+@src Scouting America: Guide to Safe Scouting, sports and activities | https://www.scouting.org/health-and-safety/gss/gss08/
+@src NHTSA: wear a helmet | https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/8010-wear_a_helmet.pdf
+@src U.S. Consumer Product Safety Commission: which helmet for which activity | https://www.cpsc.gov/s3fs-public/349-WhichHelmetBrochure_5-13-22_WEB_508.pdf
+
+@section 4 | Clean, adjust, repair | Get your bike ready for inspection.
+
+@item 4a | Points to check often
+@todo use a bicycle safety checklist to clean and adjust a bicycle, and present it to your counselor for inspection. For this part, show the points that should be checked regularly to be sure the bike is safe to ride.
+Fill in Scouting America's own checklist (the first source under this item) as you work. Before **every** ride, do the one-minute version, the **ABC Quick Check**:
+- **A is for air.** Tires firm, to the number on the side of the tire. No cuts, no bald spots.
+- **B is for brakes.** Pads hit the rim squarely, and the levers don't reach the bar. Spin each wheel and stop it. For a coaster brake, spin the back wheel and brake it.
+- **C is for cranks, chain and cogs.** Wiggle the crank arms sideways: no play. The chain is clean and runs smoothly.
+- **Quick** is for quick releases: closed and tight.
+- **Check** is a short, slow ride. Listen.
+!html <figure class="fig"><img src="assets/fig/bk-parts.svg" alt="A bike from the side with labels. Check the tires, brakes, axles, pedals and cranks, headset, rims and spokes. Check and lubricate the chain, derailleur pivots, seat post, lever pivots and wheel bearings." loading="lazy"><figcaption>White dots: check. Gold dots: check, and lubricate sometimes. Keep oil off the rims and pads.</figcaption></figure>
+**Clean it first.** A bucket of soapy water, a rag and an old brush are enough. Work from top to bottom, and don't blast water at the bearings. Cleaning is also how you find cracks.
+A noise is a clue. Four riders brought in theirs.
+!play bk-shop
+@q You borrow a bike and have one minute. Which three checks would you never skip?
+@a Air, brakes, and axles closed tight. A problem with any of them can throw you off. A squeaky chain can't.
+@src Scouting America: bicycle safety checklist | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cycling/Bicycle%20Safety%20Checklist.pdf
+@src NHTSA and League of American Bicyclists: ABC Quick Check | https://www.nhtsa.gov/sites/nhtsa.gov/files/7505-06-abcquickcheck.pdf
+@src Park Tool: headset check and adjustment | https://www.parktool.com/en-int/blog/repair-help/threadless-headset-service
+@src Park Tool: when to replace a worn chain | https://www.parktool.com/en-us/blog/repair-help/when-to-replace-a-chain-on-a-bicycle
+
+@item 4b | Saddle and handlebar fit
+@todo show how to adjust the saddle and the handlebars so that they fit you properly.
+1. **Stand over it.** Leave an inch or two between you and the top tube on a road bike, and 3 or 4 inches on a mountain bike. Too tight means the frame is too big, and no adjustment fixes that.
+2. **Saddle height.** Put a pedal at the bottom, with the ball of your foot on it. Your knee should be **slightly bent**. Bike fitters often look for about 25 to 35 degrees. If your hips rock as you pedal, it's too high.
+3. **Saddle level**, and in line with the frame.
+4. **Handlebar** about level with the saddle to start with. Straight, tight, and it doesn't slip when you lean on it.
+Look for the **minimum insertion line** on the seat post and the stem. If you can see it, the post is up too far and could snap or pull out.
+!play bk-fit
+@q After ten miles, the fronts of your knees ache, and a friend says to lower the saddle. Good advice?
+@a Probably the wrong way around. A low saddle keeps your knees very bent, which makes them work harder. Check the bend at the bottom of the stroke, and try raising it a little at a time.
+@src NHTSA: bicycle safety for riders and families | https://www.nhtsa.gov/staticfiles/nti/pdf/811557.pdf
+@src National Library of Medicine: saddle height and knee angle study | https://pmc.ncbi.nlm.nih.gov/articles/PMC9219349
+
+@item 4c | Brakes and shifting
+@todo show how to adjust the brakes and the gear shifting (the derailleurs).
+## Rim brakes
+- Pads should land flat on the metal rim, not on the tire, and not hang below it.
+- Both pads should touch at the same moment, and the wheel should spin without rubbing.
+- If the lever pulls too far, turn the **barrel adjuster** out a little to tighten the cable. If that runs out, pull more cable through at the brake.
+- Grooves gone from the pads? New pads.
+Disc, drum and coaster brakes are adjusted differently. Keep your fingers and any oil off a disc, and get someone who knows that kind to show you.
+## Derailleurs
+A derailleur pushes the chain sideways from cog to cog. When it hesitates or clatters, the cable is usually a little loose.
+1. Put the bike on a stand, or have a friend lift the back wheel. Turn the pedals by hand.
+2. Shift one click at a time. Does the chain move exactly one cog, right away?
+3. **Slow to climb to a bigger cog?** Turn the barrel adjuster out (counterclockwise) a quarter turn, and try again. **Slow to drop to a smaller one?** Turn it in.
+4. Leave the two **limit screws** alone unless you have help. They stop the chain from falling off the end, into the spokes or the frame.
+One gear, or a hub gear? Ask your counselor how to show shifting. You may be able to use a friend's bike.
+@q Your shifting was perfect last month, and now every shift comes late. Why start with a quarter turn of the barrel adjuster, and not with the limit screws?
+@a Cables settle and loosen a little with use, and that's the usual cause. The limit screws don't move by themselves. Change the small, likely thing first, and only one thing at a time.
+@src Park Tool: rear derailleur adjustment | https://www.parktool.com/en-us/blog/repair-help/rear-derailleur-adjustment
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 4d | What to lubricate
+@todo show all the points that need oil or grease regularly.
+|Point|What to use|How often|
+|Chain|Chain lube, one drop on each roller. Wait, then **wipe off the outside**|About once a week if you ride a lot, and after any wet ride|
+|Derailleur pivots and little wheels|A drop of light oil|When you do the chain|
+|Brake and shift lever pivots, brake arm pivots|A drop of light oil, wiped, well away from pads and rims|When they feel stiff or squeak|
+|Seat post and stem|A thin coat of grease on metal parts. Carbon parts use a special paste|About once a year|
+|Wheel, crank and headset bearings|Bearing grease, by someone who knows how|About once a year. Sealed ones may not need it|
+**Clean, then oil.** Oil on top of grit makes grinding paste. **Never** on rims, discs, brake pads or tires. Lay down cardboard first.
+@q Why wipe the chain after you've just oiled it?
+@a The oil works inside the rollers. What's left on the outside only collects dirt, and the dirt wears out the chain.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 4e | Fix a flat
+@todo show how to repair a flat: take the tire off, replace the tube or patch it, and put the tire back on.
+Do it at least twice at home before you show your counselor.
+1. Open the brake, take the wheel out, and let out the rest of the air. For a back wheel, shift to the smallest cog first.
+2. Hook one tire lever under the edge of the tire, and the second one an inch or two away. Work around. Never use a screwdriver.
+3. Pull out the tube. Pump it up to twice its size, and find the hole by sound, by feel or in water.
+4. **Find out why.** Look at the picture, then check that spot on the tire and the rim.
+5. Use a new tube, or patch it: sand lightly, thin coat of glue, wait several minutes until it's dry, press hard for a minute. A glueless patch is quick, but it's only a get-you-home fix.
+6. Puff a little air into the tube, put the valve in straight, and tuck the tube in.
+7. Push the tire on with your thumbs, starting opposite the valve. Look for pinched tube on both sides.
+8. Pump a little, check that the line on the tire is even all around, then pump to the number on the side of the tire.
+9. Wheel in, axle tight, **brake closed**, spin, squeeze.
+!html <figure class="fig"><img src="assets/fig/bk-flat.svg" alt="Four cutaway tires. In the first, the tube sits in the tire and the rim strip covers the spoke holes. A hole on the outside comes from glass, a thorn or wire. Two slits mean the tube was pinched on the rim. A hole on the inside comes from a spoke or a slipped rim strip." loading="lazy"><figcaption>The hole tells you where to look. Skip this and you'll be back at step 1.</figcaption></figure>
+!play bk-flat
+@q You find two tiny slits, side by side. What happened, and what will you do besides patching?
+@a The tire was soft enough to squash flat on a bump, and the rim pinched the tube. Patch both holes, then keep the tire pumped up.
+@src Park Tool: tire and tube removal and installation | https://www.parktool.com/en-us/blog/repair-help/tire-and-tube-removal-and-installation
+@src Park Tool: how to patch a tire and tube | https://www.parktool.com/en-us/blog/repair-help/inner-tube-repair
+
+@item 4f | Does it meet the law?
+@todo show that the bicycle meets local laws.
+Go back to what you found for 2-1, and hold the bike up against it, line by line. Here's the example for Texas. Make your own table.
+|The law asks for|Show it on the bike|
+|A brake that can skid a wheel on dry pavement|Do it, at walking speed, in an empty lot|
+|A white front light at night|Turn it on. A friend 500 feet away can see it|
+|A red reflector or light behind|Clean, straight, and not hidden by a bag|
+|A regular seat for each rider|Point to it|
+Some towns also ask for a bell or a registration sticker. Write down your serial number anyway. It's usually stamped under the cranks, and it helps you get a stolen bike back.
+@src Texas Legislature: Transportation Code chapter 551 | https://tcss.legis.texas.gov/resources/TN/pdf/TN.551.pdf
+
+@section 5 | Basic handling | Smooth and in control, with your eyes up.
+
+@item 5 | Handling skills for your counselor
+@todo show your counselor how to mount properly, start and stop (including emergency stops), ride in a straight line, turn, shift gears, scan and signal.
+Practice in an empty lot or on a quiet path. Use chalk or halves of old tennis balls for lines and corners.
+|Skill|What good looks like|A drill|
+|Mount and start|Straddle the frame, not the saddle. One pedal at about 10 o'clock. Look back, press down, and sit as you roll|Ten starts, no wobble|
+|Stop|Both brakes, squeezed smoothly. Step off the saddle, one foot down|Stop with your front wheel on a line|
+|Emergency stop|Squeeze both hard but not locked, and slide your hips **back** as the bike slows. Bike straight up|Begin slowly. Shorten the distance bit by bit|
+|Straight line|Loose arms, eyes far ahead|Ride between two chalk lines a foot apart|
+|Turn|Slow down before the turn, look where you want to go, outside pedal down|Big figure eights, then smaller ones|
+|Scan|Look back over your shoulder without drifting|A friend holds up fingers. Say how many|
+|Signal|Clear arm, then both hands back on for the turn|Look, signal, look, turn|
+!html <figure class="fig"><img src="assets/fig/bk-signals.svg" alt="Four riders seen from behind. Left turn: left arm straight out. Right turn: left arm out and bent up at the elbow. Right turn, too: right arm straight out. Slowing or stopping: left arm out and bent down." loading="lazy"><figcaption>Either right-turn signal is common. Check which one your state's law lists.</figcaption></figure>
+**Can't let go of the bar yet**, or you steer with one hand, or your trike needs both? Safety comes first. Look back, slow down, and tell your counselor how you'll show drivers what you're doing. Turn-signal lights are one way.
+## Shifting, and why it matters
+Small chainring in front and big cog in back is easy: many quick turns for a slow, strong climb. The other way around is hard and fast. The number that counts is the **gear ratio**: teeth on the chainring divided by teeth on the cog.
+> 46 ÷ 23 = 2. One turn of the pedals turns the back wheel twice.
+- Shift **before** the hill or the stop, not on it.
+- Keep pedaling, but ease off the pressure as you shift.
+- Most riders do best at about 75 to 95 pedal turns a minute. Slow grinding tires your legs.
+!play bk-gears
+@discuss which skill is hardest for you, and the drill that helped.
+@q In an emergency stop, why slide back on the bike, when you want to stop going forward?
+@a Braking throws your weight onto the front wheel. If the back wheel gets light, it skids or lifts. Moving back keeps both tires pressed on the road, so you can brake harder.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src NHTSA: bicycle safety for riders and families | https://www.nhtsa.gov/staticfiles/nti/pdf/811557.pdf
+
+@section 6A | Option A: road biking | Do all of this option, or all of Option B, with the buddy system.
+
+@item 6A1a | Left turns
+@todo take a road safety test with your counselor. On an urban street with light traffic, make a proper left turn from the center of the street. Also show another left-turn technique, the kind used in heavy traffic.
+Walk or ride the street with your counselor first, and talk it through. Both turns are drawn in 2-2.
+**From the center of the street:** look back early, signal, move over in steps, wait at the center line, yield to everyone coming at you, and finish on the right side of the new street.
+**The heavy-traffic way:** ride across on the right, stop at the far corner, and cross the second street from there. The merit badge pamphlet has you get off, look all four ways and walk the bike. Some cities mark a box at that corner where you wait on the bike instead. Ask your counselor which one they want to see.
+@q You've signaled, but the third car in a row still hasn't left a gap, and the corner is close. What now?
+@a Give up the left from the lane. Go straight across and use the corner. Changing your mind early is a skill, not a failure.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 6A1b | Right turns, and right-turn-only lanes
+@todo in the same test, make a proper right turn (part b). Also show the right things to do at a right-turn-only lane when you're going straight (part c).
+**Right turn:** look, signal, keep to the right part of the lane, slow down before the corner, and stop or yield if the sign says so. Look left for cars, and right for people about to cross. Don't swing wide.
+**Going straight past a right-turn-only lane:** move over into the lane that goes straight **before** the turn lane begins, with a look and a signal. Cars turning right cross behind you into their lane. If there's a bike lane between the two, that's your spot.
+**Watch for the right hook.** That's a driver who passes you and turns right across your path. Never ride up along the right side of a truck or bus at a corner. If you can't see its mirrors, the driver can't see you.
+@q The right-turn lane is empty, and it would let you get to the front of the line. Why not use it and then go straight?
+@a Because it tells every driver you're turning. The next car turning right, or the driver waiting to turn left across from you, will act on that.
+@src Bicycling Street Smarts: turns and intersections | https://bikexprt.com/streetsmarts/usa/chapter3a.htm
+@src NHTSA: bicycle safety for riders and families | https://www.nhtsa.gov/staticfiles/nti/pdf/811557.pdf
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 6A1d | Road edges and parked cars
+@todo in the same test, show proper curbside and road-edge riding, and how to ride safely along a row of parked cars.
+**At the edge:** ride in a straight line, about 3 feet out from the curb or the edge of the pavement. The gutter has grates, glass and a seam that can catch a wheel. If the pavement drops off at the edge, don't jerk back up over the lip. Slow down, get clear, and come back on where it's level.
+**By parked cars:** stay a full door's width away. Wisconsin's road department says at least 3 feet. Take more when there's room. Look through the back windows for heads. Watch for brake lights, exhaust, and wheels turned out. Don't weave in and out of the empty spaces.
+**When the lane is narrow,** use the middle of it, if your state's law allows that. Pull over when you can to let a line of cars go by. It's polite, and some states require it.
+@discuss a street near you where the edge is the wrong place to ride, and where you'd ride instead.
+@src Wisconsin Department of Transportation: riding on the road | https://wisconsindot.gov/pages/safety/education/bike/rules.aspx
+@src Bicycling Street Smarts: where to ride on the road | https://bikexprt.com/streetsmarts/usa/chapter2a.htm
+@src Texas Department of Transportation: bicycle laws FAQ | https://www.txdot.gov/safety/bicycle-pedestrian-safety/laws-regulations-faq.html
+@src NHTSA: bicycle safety | https://nhtsa.gov/bicycle-safety
+
+@item 6A1e | Railroad tracks
+@todo in the same test, cross railroad tracks properly.
+The groove beside a rail can swallow a bike tire, and wet steel is very slippery. So cross **as close to square as you can**, 90 degrees to the rails.
+!html <figure class="fig"><img src="assets/fig/bk-tracks.svg" alt="Slanted railroad tracks from above. On the left, a rider goes straight on and the front wheel skids along the rail. On the right, a rider looks back, moves over, and swings so that the wheels meet the rails square." loading="lazy"><figcaption>When the tracks slant, change your angle, not the rules. Look behind you before you swing out.</figcaption></figure>
+1. **Before you get there:** slow down, take out any earbuds, look and listen both ways.
+2. **Lights flashing or a gate moving?** Stop well back. Never go around a gate. Wait until the gates are up and the lights are off.
+3. **After a train passes, wait** until you can see both ways. A second train may be coming on the other track.
+4. **Look over your shoulder,** move out, and cross square. Stay loose, stand on level pedals, and don't brake or turn on the rails.
+5. **Wet, rough, or no room to swing? Get off and walk,** stepping over the rails, not on them.
+Cross only at a marked crossing. Anywhere else is trespassing, and trains can't stop for you.
+@q The tracks cross the road on a slant, it's raining, and there are cars behind you. What's your plan?
+@a Signal that you're stopping, pull off to the right, let the cars go, and walk across. Swinging out on wet rails with cars behind stacks up three risks at once.
+@src Operation Lifesaver: bicycle safety tips | https://oli.org/education-resources/safety-tips/bicycle-safety-tips
+
+@item 6A2 | Six road rides
+@todo stay off main highways, and take two rides of 10 miles each, two of 15 miles each, and two of 25 miles each. Then write a report with the dates, the routes, and interesting things you saw.
+> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+That's 100 miles. Each step is only a little more than the last one.
+|Week|Ride|What to learn from it|
+|1|10 miles|Your real speed, with stops|
+|2|10 miles|How much you drink in an hour|
+|3|15 miles|What you didn't need to carry|
+|4|15 miles|Hills or wind: try the harder one|
+|5|25 miles|Eating as you go, every 20 to 30 minutes|
+|6|25 miles|A practice for the 50: same bike, same clothes, same start time|
+**The night before:** check the bike, charge the lights, fill the bottles, tell a parent or guardian your route and your return time. Pick a **turn-back time**, and keep it.
+**Along the way:** about one bottle of water an hour, more in the heat. Short stops, 10 minutes or less, or your legs get stiff. Pull completely off the road.
+**Write it down the same day.** Date, distance, route, weather, buddy, and two things worth remembering. For example, "Turned off Pecan Street because of roadwork, and found a creek with herons." An app can record the distance, but so can a map and a ruler.
+@q You're 14 miles into a 25-mile out-and-back ride, and it's hot. You have one mouthful of water left. What went wrong, and what do you do now?
+@a The time to decide was before the halfway point, not after it. Now find water: a store, a park, a fire station, a house where you can ask from the porch with your buddy. Or stop in the shade and call for a ride. Don't try to tough it out.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src Troop Leader Resources: cycling program feature | https://troopleader.scouting.org/program-features/cycling/information/
+
+@item 6A3 | The 50-mile day
+@todo after the six rides in 6A2, do ONE of these. **(a)** Lay out a 50-mile trip on a road map, staying away from main highways, and make the ride in eight hours or less. **(b)** Take part in an organized bike tour of at least 50 miles and finish it in eight hours or less. Afterward, use the tour's cue sheet to make a map of the ride.
+> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Do the math first.** Fifty miles in eight hours is about 6¼ miles an hour, with stops included. If your group rides at 10 miles an hour, that's five hours of riding, and three left for food, flats and shade. Time is not the problem for most Scouts. Heat, water, wind and a sore seat are.
+|Choice|Good for|Watch out for|
+|(a) Your own route|You choose the day, the roads and the pace. It's free|You plan the water, the food and the way out|
+|(b) Organized tour|Marked route, food stops, repair help|Entry fee (ask about youth or volunteer rates), crowds, a fixed date|
+A **cue sheet** is a list of turns, with the distance to each one: "Mile 12.4, left on Old Mill Road." For (a), making one is smart, because you can read it without unfolding a map. For (b), you do it backward: follow the cues with a pencil on a road map, and draw the route.
+## Planning tips
+- Drive or ride the tricky parts ahead of time, or ask someone who has.
+- Ride **into** the wind first, so it pushes you home.
+- Save the flat, easy part for the end.
+- Water every 10 to 15 miles. Call ahead, because taps get shut off.
+- Mark two places where an adult could pick you up.
+!play bk-fifty
+@q Your group is at mile 30, right on time, but the wind has turned and the last 20 miles are straight into it. What can you change?
+@a Pace, shelter and breaks. Slow down now, choose roads with trees, take turns in front, and eat and drink before you need to. If the numbers don't fit in eight hours, or a storm is coming, use the pickup spot. The badge has no limit on tries.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src Troop Leader Resources: cycling program feature | https://troopleader.scouting.org/program-features/cycling/information/
+
+@section 6B | Option B: trail or mixed surface | Do all of this option, or all of Option A, with the buddy system.
+
+@item 6B1a | Body position
+@todo on a mountain bike or another properly equipped, human-powered cycle, show your counselor: neutral position, ready position, bike and body separation (side to side, and forward and back), and how you position your body for cornering.
+**Which cycles count?** Mountain bikes, gravel bikes, tandems if you pedal too, hand-powered cycles, recumbents, adult tricycles and other adaptive cycles. If yours doesn't let you stand or lean, talk with your counselor about how you'll show the same idea: keeping your weight where the tires grip.
+!html <figure class="fig"><img src="assets/fig/bk-cycles.svg" alt="Six cycles: a mountain bike, a gravel bike, a tandem, an adult tricycle with a basket, a handcycle with a rider pedaling by hand, and a recumbent with a seat back and pedals in front." loading="lazy"><figcaption>All of these are human-powered. Check that the trail is wide enough before you go.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/bk-body.svg" alt="Six positions. Neutral: standing on level pedals. Ready: elbows out, hips back and low. Corner: the bike leans while the rider stays more upright. Climb seated: chest low. Short steep climb: standing. Downhill: crouched with hips back." loading="lazy"><figcaption>The bike moves. You stay loose on top of it.</figcaption></figure>
+- **Neutral:** standing on level pedals, knees and elbows a little bent, weight on your feet. For easy ground. It lets the bike bounce without bouncing you.
+- **Ready:** the same, but lower. Elbows out, hips back, chest down, a finger on each brake, eyes well ahead. For rocks, roots and speed.
+- **Bike and body separation, side to side:** lean the bike under you, left and right, while your body stays up. Practice standing, coasting on grass.
+- **Forward and back:** push the bike ahead of you and pull it back, like rowing. This gets each wheel over a bump.
+- **Cornering:** slow down before the turn. Look through to the exit. Lean the bike more than your body, and press on the outside foot.
+On a **trike or handcycle**, the cycle won't lean, so *you* do: slow down, then shift your body toward the inside of the turn to keep the inside wheel down.
+@q Why is "heavy feet, light hands" good trail advice?
+@a With your weight on the pedals, the front wheel can bounce and find its own way over rocks. If you lean on the bars, every bump twists the steering and hits your arms.
+@src REI: basic mountain biking techniques | https://www.rei.com/learn/expert-advice/mountain-biking-techniques.html
+@src Cycling UK: a guide to handcycles | https://www.cyclinguk.org/article/handcycles-inclusive-cycling-guide-disabled-riders
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+
+@item 6B1b | Shifting, climbing and descending
+@todo show proper shifting for climbs and obstacles (part b). Show proper technique for riding up and down hills, including when to ride seated, crouched or standing (part c).
+**Shift early.** One or two gears easier before the climb starts, while the pedals still turn fast. If you grind to a stop in a high gear, you're walking. For a log or a rock step, pick a gear you can push with one firm stroke.
+|Where|Position|Why|
+|Long climb|Seated, sliding toward the front of the saddle, chest low|Keeps weight on the back wheel so it grips, and saves energy|
+|Short, steep push|Standing for a few strokes|More power, but the back wheel can slip on loose dirt|
+|Gentle downhill|Neutral, pedals level|Loose and ready|
+|Steep or rough downhill|Crouched, hips back and low, not sitting|Keeps you from going over the bar, and lets the bike move|
+**Braking downhill:** slow down before the steep part, use both brakes gently, and don't lock a wheel. A sliding wheel can't steer, and it digs a rut in the trail. **Too steep for you today? Walk it.** Every good rider does.
+Gear practice is in the Gear Lab, under requirement 5.
+@discuss a hill you walked, and what you'd need before you rode it.
+@q Halfway up a loose climb, your back wheel starts to spin. What do you change first?
+@a Your weight. Sit down or slide back a little, keep your chest low, and push smoothly instead of stomping. Standing up and stomping harder makes it worse.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src REI: basic mountain biking techniques | https://www.rei.com/learn/expert-advice/mountain-biking-techniques.html
+
+@item 6B2a | Trail manners and who yields
+@todo take a trail safety test with your counselor. Show proper trail etiquette to hikers and other cyclists, including when to yield the right-of-way.
+!html <figure class="fig"><img src="assets/fig/bk-yield.svg" alt="Who goes first on a shared trail, from left to right: 1 horses, 2 people on foot, 3 riders going up, 4 riders going down." loading="lazy"><figcaption>Cyclists yield to horses and to people on foot. Riders going down yield to riders coming up.</figcaption></figure>
+**To yield** means that you slow down, let them know you're there, and stop if you need to. It doesn't mean ringing a bell and squeezing by.
+- **People on foot:** slow to a walk, call out early, and wait until they've stepped aside.
+- **Horses:** stop and talk to the rider. Ask, "Where do you want me?" No sudden moves.
+- **Riders climbing:** pull off and let them through. Starting again uphill is hard.
+- **Passing:** ask first. "Can I pass on your left when it's good for you?" Say how many are behind you.
+- **Stopping for a rest:** move completely off the trail.
+Some trails have their own rules, such as one-way days or bikes only. The sign wins.
+!play bk-trail
+@q You're climbing, and a hiker coming down waves you on. Who has the right-of-way, and what do you do?
+@a The hiker does, but they can give it away. Say thanks, keep it slow, and ride through. Manners are about talking, not only about rules.
+@src International Mountain Bicycling Association: rules of the trail | https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+@src National Park Service: rules of the trail | https://home.nps.gov/chat/planyourvisit/rules-of-the-trail.htm
+
+@item 6B2b | Obstacles, rocks, gravel and roots
+@todo in the same test, cross an obstacle properly, either by riding over it or by getting off (part b). Cross rocks, gravel and roots properly (part c).
+**Look, decide, then commit.** Stop and look at anything new. Ask: Can I see the other side? What happens if I don't make it? A drop, a road or a tree right behind it means walk.
+- **Riding over a log or a rock:** straight at it, never at an angle. Level pedals. Lift or push the front wheel up, shift your weight forward as it lands, and let the back wheel roll over. Start with a stick and work up to ankle height.
+- **Getting off:** nobody loses points for it. Lift the bike over, and stay on the trail.
+- **Rocks:** ready position, a bit of speed, eyes on the smooth line and not on the rock you're afraid of.
+- **Gravel and sand:** loose hands, light brakes, no sharp turns. Let the bike wander a little.
+- **Roots:** cross them square. Wet roots are as slick as wet rails, so slow down first. Don't brake or turn on top of one.
+Cycles with three or four wheels, or a low seat, may catch on things a bike clears. Look for the wide, smooth way, and let your buddies spot or lift. Ask the rider first how they want help.
+@q Why does slowing down too much make a patch of roots harder?
+@a Wheels need some speed to roll over bumps and stay balanced. At a crawl, each root stops you. Go at a pace where you could still stop before the next surprise.
+@src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
+@src REI: basic mountain biking techniques | https://www.rei.com/learn/expert-advice/mountain-biking-techniques.html
+
+@item 6B3 | Rules of the trail, and unsuitable trails
+@todo describe the rules of trail riding, including how to know when a trail isn't suitable for riding.
+Mountain bikers' own organization, IMBA, puts it in six ideas: **respect the landscape, share the trail, ride open and legal trails, ride in control, plan ahead, and mind the animals.** Say what each one means on a trail you know.
+## When a trail is not suitable
+|Look for|What it tells you|
+|A closed sign, a gate, or no sign at all|Not open to you. If you aren't sure, ask the park or the land manager|
+|Your shoes leave deep prints, or mud packs your tires|Too wet. Ruts dry hard and last for months|
+|Frozen in the morning, sunny by noon|It will turn to mud while you're out. Go early, or go elsewhere|
+|Storm damage, fallen trees, fire, high water|Unsafe, and maybe closed online but not at the trailhead|
+|Steeper, narrower or rougher than your group can handle|Not suitable for *you today*. Look at the difficulty mark on the map|
+|Too narrow for a trike or handcycle|Check the width before you go. Many parks list accessible trails|
+**One puddle on a firm trail** is different: ride or walk straight through it. Going around makes the trail wider and kills the plants beside it.
+@discuss who takes care of the trails near you, and how you could help. Many trail groups welcome Scouts.
+@q The trail is officially open, but your tires sink an inch. A friend says, "If it's open, we can ride." What do you say?
+@a Open means allowed, not suitable. Someone has to rake out our ruts, and rangers close trails that get wrecked. Let's ride the gravel path today.
+@src International Mountain Bicycling Association: rules of the trail | https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+@src Salt Lake City Public Lands: muddy trails | https://www.slc.gov/parks/muddy-conditions/
+
+@item 6B4 | Six trail rides
+@todo on trails approved by your counselor, take two rides of 2 miles each, two of 5 miles each, and two of 8 miles each. Then prepare a report with the dates, the routes, and interesting things you saw.
+> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+**Get the trails approved first.** Bring your counselor a list with the name, the length, the difficulty and who manages it.
+|Ride|Miles|Try|
+|1 and 2|2 each|The same easy loop twice. Work on neutral and ready|
+|3 and 4|5 each|Some climbing. Practice shifting early|
+|5 and 6|8 each|New trails. Pack as if it were the 22-mile day|
+That's 30 miles. Trail miles take much longer than road miles, so plan by **time**. Tell someone your trail and your return time, carry a paper map, and know how you'd call for help. Many trails have no phone signal.
+**In your report,** write the date, trail, distance, weather and buddy on the day, plus something you noticed: a bird, a bridge, a repair, a line you finally cleaned.
+@src International Mountain Bicycling Association: rules of the trail | https://www.imba.com/sites/default/files/content/resources/2020-09/IMBA_Posters_RulesoftheTrail_final.pdf
+
+@item 6B5 | The 22-mile day
+@todo after the rides in 6B4, lay out a 22-mile trip on a trail map. You may include more than one trail system if you need to. Stay away from main highways. Then ride it in one day.
+> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+Loops are your friend. A 7-mile loop, ridden once each way, plus another loop of 8, comes to 22, and you pass your water and your ride home three times.
+- **Add up the miles from the map**, then check them against the signs. Write the running total at each junction.
+- **Guess your speed from your 8-mile rides.** At 5 miles an hour, 22 miles is almost four and a half hours of riding. Add an hour or more for food and fixes.
+- **Put the hard part early,** when you're fresh, and the easy part last.
+- **Set a turn-back time.** If you aren't at the halfway point by then, take the short way home.
+- **Check the day before:** trail status, weather, sunset, and permits or fees.
+- **Going between two trail systems?** Use quiet streets and paths, and follow every road rule in this guide.
+New to map work? See [Orienteering](orienteering.html).
+@q Your map shows 22 miles, but the biggest climb is at mile 19. How would you change the plan?
+@a Ride the loop the other way, or start at a different trailhead, so the climb comes early. Tired legs make mistakes on rough ground.
+@src National Park Service: rules of the trail | https://home.nps.gov/chat/planyourvisit/rules-of-the-trail.htm
+
+@after
+## A plan for finishing
+|When|Do|
+|Week 1|Meet your counselor. Choose Option A or B. Fit your helmet and bike (3, 4b)|
+|Week 2|Clean and check the bike, fix a flat twice (4). Practice handling (5)|
+|Week 3|Look up your laws (2). Show first aid (1b)|
+|Weeks 4 to 9|Your six rides, one a week. Take the safety test in the middle (6A1 or 6B1 and 6B2)|
+|Week 10|The long ride. Then your report, and the last talk|
+## Copy this into your notebook
+|Date|Miles|Route or trail|Buddy|Weather|Worth remembering|
+|Mar 7|10|Library, river path, Elm St, back|Tavi|58°F, windy|The headwind home doubled the work|
+## No bike, or no money for one?
+Ask your troop, a community bike shop, a school program, a library that lends bikes, or an adaptive cycling program. Do that before you buy anything. For Option A, most riders like a lighter bike, but a tuned-up old one will do the job.
+## Related guides
+- [First Aid](first-aid.html): much more practice on wounds, heat, cold and bites
+- [Orienteering](orienteering.html): maps for your long ride
+- [Wilderness Survival](wilderness-survival.html): if a trail day goes wrong
+- [Emergency Preparedness](emergency-preparedness.html): getting help fast

@@ -1,0 +1,428 @@
+@badge citizenship-in-the-nation | Citizenship in the Nation | How the country's rules work, where they came from, who was left out, and how one person, including you, can push on the machine.
+@version Follows the requirements on scouting.org (checked Dec 24, 2026)
+@checked December 24, 2026
+@eagle yes
+@group citizenship
+@card Shepherd a bill past two chambers, a President and a judge, decide which rights are really protected, and ride a time machine to see who gets a ballot.
+@official https://www.scouting.org/merit-badges/citizenship-in-the-nation/
+@notice Checked December 24, 2026 against Scouting America's Citizenship in the Nation page. This badge is required for Eagle. For requirement 7, you choose **two of four** options. Requirement 6 needs your counselor's approval of the speech before you start.
+@notice This guide takes no side on today's politics and names no current officeholders, because they change. Where people disagree, it tries to give each side fairly. If you think it misses, tell your counselor.
+@intro **Three parts of this badge run on somebody else's clock, so start them first.** Requirement 8: mail your letter early, because an answer can take weeks. Requirement 7: tours need booking, and government buildings close on weekends and holidays. Requirement 5: five days **in a row** means that if you miss Thursday, you start again.
+@intro **Then talk with your counselor about the speech** (requirement 6). Bring two or three choices, not one. Reading and thinking about it takes longer than most Scouts expect.
+@intro **Traps that catch Scouts:** counting a city hall as a federal facility, reading opinion columns for five days and calling it news, choosing a speech after doing the work instead of before, and memorizing answers. This is a badge of "explain" and "discuss." Your counselor wants to hear you think.
+
+@section 1 | The Constitution | A rule book that rules the people in charge.
+
+@item 1 | What it is, what it does and why it matters
+@todo explain to your counselor what the U.S. Constitution is, what it does, what principles it reflects, and why it's important to have a constitution.
+## What it is
+The Constitution is the highest law in the country. It was written in Philadelphia in the summer of 1787, signed on September 17, ratified in 1788, and put to work in 1789. It has a one-sentence introduction (the Preamble), seven articles, and 27 amendments. You can read the whole thing in about half an hour.
+Article VI says that it's "the supreme Law of the Land." A state law, an order from the President or a vote in Congress has to give way if it breaks the Constitution.
+## What it does
+- **It builds the machine.** Articles I, II and III set up Congress, the President and the courts, and say how people get those jobs.
+- **It hands out power, in writing.** Congress may coin money, raise armies and regulate trade between states. It may not do whatever it likes.
+- **It sets limits.** The amendments list things that government may not do to you.
+- **It can be repaired.** Article V tells how to change it. Two-thirds of both houses of Congress propose an amendment (or two-thirds of the states ask for a convention), and three-fourths of the states must agree. That's 38 of 50.
+## The principles behind it
+|Principle|In plain words|Where you can see it|
+|Popular sovereignty|The people are the boss|"We the People," elections|
+|Limited government|Officials have only the powers they're given|The list in Article I, Section 8|
+|Separation of powers|Three branches, three jobs|Articles I, II and III|
+|Checks and balances|Each branch can stop the others|Vetoes, court rulings, impeachment|
+|Federalism|Power is shared by the nation and the states|The 10th Amendment, your state's laws|
+|Republican government|You choose people to decide for you|Voting for a representative|
+|Individual rights|Some things aren't up for a vote|The Bill of Rights|
+!html <figure class="fig"><img src="assets/fig/cn-principles.svg" alt="At the bottom, a row of people labeled We the People. Arrows lead up from them to two boxes. The national government has only listed powers and three branches: makes laws, carries them out, judges them. The state governments have the rest, such as schools, roads, police and elections. Above both is a fence, with the rights that government may not take away." loading="lazy"><figcaption>Read it from the bottom up. The people lend the power.</figcaption></figure>
+## Why have one at all?
+In a game with no written rules, the strongest player decides what's fair. A constitution writes the rules down **before** the argument starts, and it binds the people in charge as well as everybody else.
+The first try didn't work. Under the Articles of Confederation, Congress could ask the states for money but couldn't make them pay. It couldn't regulate trade, and changing anything took every state. So the delegates in Philadelphia started over, and it nearly failed. The plan for Congress, with a House based on population and a Senate with equal votes, passed on July 16, 1787, by 5 states to 4, with one state split.
+Can you do better? Build your own plan, and see who will sign it.
+!play cn-philly
+## An honest look at 1787
+The Constitution said "We the People," but it didn't treat everyone as part of the people. In the 1790 census, nearly 700,000 people, more than one in six, were enslaved. Three clauses protected slavery without ever using the word. Women had almost no say in public life, and Native nations were treated as outsiders on land they had always lived on. People who were left out have been using the document's own words ever since to get in. You'll see how in 4b.
+@discuss which principle you'd miss most if it disappeared tomorrow, and what would change in your own week.
+@q A new club has a leader everyone likes. Someone says, "We trust them, so why write rules?" What would you answer?
+@a Rules aren't an insult to today's leader. They're for the day when the leader is wrong, or is replaced by someone you don't trust. It's much easier to agree on fair rules before anybody knows who will be on the losing side.
+@src National Archives: the Constitution, a transcription | https://www.archives.gov/founding-docs/constitution-transcript
+@src National Archives: the Constitution, what does it say? | https://www.archives.gov/founding-docs/constitution/what-does-it-say
+@src National Archives: teaching six big ideas in the Constitution | https://www.archives.gov/legislative/resources/education/constitution
+@src Constitution Annotated: basic principles underlying the Constitution | https://constitution.congress.gov/browse/essay/intro.7-1/ALDE_00000028/
+@src National Park Service: July 16, 1787, the Great Compromise passes | https://www.nps.gov/articles/000/constitutionalconvention-july16.htm
+@src U.S. Census Bureau: the first census | https://www.census.gov/library/stories/2026/06/america-counts-250-years.html
+
+@section 2 | The Preamble | Six purposes, and where they turn up in your week.
+
+@item 2 | Six purposes in your own life
+@todo list the six purposes for creating the United States that are named in the Preamble, and explain how those purposes affect your family and your community.
+Here is the whole Preamble. It's one sentence, 52 words long:
+> We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.
+("Defence" is how they spelled it.)
+!html <figure class="fig"><img src="assets/fig/cn-six.svg" alt="Six panels, one for each purpose. Union: states joined like a team. Justice: a pair of scales. Domestic Tranquility: neighbors shaking hands. Common defence: a shield. General Welfare: a bus and a tree. Blessings of Liberty: three people of different ages holding up a light." loading="lazy"><figcaption>Learn the six as pictures first, then the words.</figcaption></figure>
+## Old words, plain meaning
+- **"More perfect Union"** doesn't mean perfect. It means better than the loose group of states they had before.
+- **"Domestic Tranquility"** has nothing to do with your house being quiet. Domestic means "inside the country."
+- **"General Welfare"** means the well-being of everyone. It isn't the name of a program.
+- **"Posterity"** is the people who come after. In 1787, that was you.
+Now try them on real life. Many of these fit in more than one place, and the arguing is the point.
+!play cn-preamble
+## Make it your own
+Draw a table with six rows and three columns: purpose, my family, my community. For each box, write something you could point at. "Highways" is a start. "The highway my grandparent takes to work at the hospital" is an answer. Every kind of family can fill it in: think of mail, clean water, a library card, a bus route, a relative in uniform, a house of worship or the right not to have one.
+@discuss a time when two of the purposes pull against each other, such as safety (Tranquility) and freedom (Liberty).
+@q A town turns on street cameras to cut crime. Which purposes would supporters name, and which would opponents name?
+@a Supporters would point to domestic Tranquility and the general Welfare. Opponents would point to the Blessings of Liberty, and maybe Justice, if the cameras watch some neighborhoods more than others. Both sides are using the Preamble, which is why it doesn't settle arguments. It tells you what to argue about.
+@src National Archives: the Constitution, a transcription | https://www.archives.gov/founding-docs/constitution-transcript
+
+@section 3 | Three branches | Who does what, why it's split up, how they stop each other, and where you come in.
+
+@item 3a | What each branch does
+@todo list the three branches of the U.S. government and explain the function of each one.
+|Branch|Who|Main job|How they get there|
+|Legislative (Article I)|Congress: 435 representatives and 100 senators|Makes laws, sets taxes and spending, declares war|Elected. Two years for the House, six for the Senate|
+|Executive (Article II)|The President, the Vice President, the Cabinet and the departments and agencies|Carries out the laws, commands the armed forces, makes treaties with the Senate's consent|The President is elected every four years, by way of the Electoral College|
+|Judicial (Article III)|The Supreme Court and the other federal courts|Decides cases, and says what the law and the Constitution mean|Nominated by the President, confirmed by the Senate, and in office "during good Behaviour," which usually means for life|
+Here's one way to remember it: **one branch writes the rule, one carries it out, and one decides the arguments about it.**
+The numbers matter. The House goes by population, so a state may have one representative or more than 50. The Senate gives every state two. The Supreme Court has nine justices. It's asked to hear more than 7,000 cases a year, and takes 100 to 150.
+@q A park ranger writes you a ticket for flying a drone in a national park. Which branch does the ranger work for, and where do the other two come in?
+@a The executive branch, which carries out the law. Congress passed the law that lets the Park Service make rules. If you fight the ticket, a federal court decides.
+@src National Archives: the Constitution, what does it say? | https://www.archives.gov/founding-docs/constitution/what-does-it-say
+@src House of Representatives: the House explained | https://www.house.gov/the-house-explained
+@src U.S. Courts: Supreme Court procedures | https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/supreme-court-procedures
+
+@item 3b | Why divide it up?
+@todo explain why it's important to divide powers among different branches.
+Imagine a referee who also owns a team and writes the rule book. Dividing the jobs does three things:
+- **It protects people.** To lock you up unfairly, you'd need a lawmaker, a prosecutor and a judge to go wrong at the same time.
+- **It slows things down on purpose.** More people have to agree, so more problems get noticed.
+- **It gives you more doors to knock on.** If Congress won't listen, a court might, and the other way around.
+One of the Federalist essays, No. 51, usually credited to James Madison, put it this way: "Ambition must be made to counteract ambition." The plan doesn't count on leaders being good. It counts on them guarding their own turf.
+**The cost is speed.** Laws that most people want can get stuck for years. Some people say that's a flaw that needs fixing. Others say it's the whole idea. Both have thought about it, and you'll be asked what you think.
+See for yourself. Take one bill through the whole system, with votes to win and only so much persuasion to spend.
+!play cn-bill
+@discuss whether you'd rather have a government that acts fast or one that's hard to move. Does your answer change in an emergency?
+@q In the game, you could win votes by adding a line you knew was wrong. Real lawmakers face that, too. What would you want yours to do?
+@a There's no one answer, but think it through: is a good law with a bad line still worth having? Who gets hurt by the line? Can a court remove it later, and who pays while everyone waits?
+@src Yale Law School, Avalon Project: Federalist No. 51 | https://avalon.law.yale.edu/18th_century/fed51.asp
+@src House of Representatives: the legislative process | https://www.house.gov/the-house-explained/the-legislative-process
+@src U.S. Senate: filibusters and cloture | https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm
+
+@item 3c | Checks and balances
+@todo explain how each branch checks and balances the others.
+A check is a power to stop or slow another branch. Learn one in each direction, and you'll have six.
+!html <figure class="fig"><img src="assets/fig/cn-branches.svg" alt="A triangle of Congress, the President and the courts. Congress controls the money, overrides vetoes, can impeach, writes new laws, and the Senate confirms judges. The President vetoes bills and nominates judges. The courts strike down laws and rule orders unlawful. You are in the middle." loading="lazy"><figcaption>Six arrows, two for each branch.</figcaption></figure>
+|Who checks|Whom|How|
+|Congress|President|Controls the money, overrides a veto with two-thirds of both houses, says yes or no to nominees and treaties (the Senate), impeaches and removes|
+|Congress|Courts|Confirms judges (the Senate), can impeach a judge, sets up the lower courts, rewrites a law, proposes an amendment|
+|President|Congress|Vetoes bills, can call Congress into special session|
+|President|Courts|Nominates judges, can grant pardons for federal crimes|
+|Courts|Congress|Can strike down a law that breaks the Constitution|
+|Courts|President|Can rule that an order or action is unlawful|
+The power of courts to strike down laws, called **judicial review**, isn't spelled out in the text. The Supreme Court explained it in 1803, in Marbury v. Madison.
+**Do checks get used?** The Senate counts 2,600 presidential vetoes up to December 18, 2026. Congress overrode 113 of them, about 1 in 23.
+!play cn-balance
+@q Why is it useful that judges aren't elected, and what's the drawback?
+@a They can rule for an unpopular person without worrying about the next election. The drawback is that voters can't remove a judge whose rulings they dislike. The checks are at the front door (nomination and confirmation) and, for real misconduct, impeachment.
+@src National Archives: the Constitution, a transcription | https://www.archives.gov/founding-docs/constitution-transcript
+@src U.S. Senate: vetoes, 1789 to present | https://www.senate.gov/legislative/vetoes/vetoCounts.htm
+@src National Archives: Marbury v. Madison (1803) | https://www.archives.gov/milestone-documents/marbury-v-madison
+@src National Constitution Center: Youngstown Sheet and Tube Co. v. Sawyer | https://constitutioncenter.org/the-constitution/supreme-court-case-library/youngstown-sheet-tube-co-v-sawyer-steel-seizure-case
+@src National Archives: Alien and Sedition Acts (1798) | https://www.archives.gov/milestone-documents/alien-and-sedition-acts
+
+@item 3d | Where citizens come in
+@todo explain how citizens can be involved in each branch of government.
+You don't have to be 18 for most of this, and for much of it you don't even have to be a citizen. The First Amendment protects the right "to petition the Government for a redress of grievances," and it says "the people."
+|Branch|Right now|At 18 and after|
+|Legislative|Write, call or visit your members' offices. Read a bill on congress.gov. Watch a hearing online|Vote, help with a campaign, run for office (25 for the House, 30 for the Senate)|
+|Executive|Send a comment on a proposed rule at regulations.gov. Volunteer at a national park. Report a problem to an agency|Vote for President, work for an agency, join the armed forces, run for President at 35|
+|Judicial|Sit in on a trial: with few exceptions, courtrooms are open to the public. Try mock trial at school|Serve on a jury, which only citizens can do in federal court|
+Many states let teenagers help at the polls or sign up to vote before they turn 18. Your county election office can tell you, and it costs nothing to ask.
+@discuss which of these you'd really do this year, and what would stop you.
+@q Someone says, "One vote doesn't matter, so why bother?" You can answer with more than elections. How?
+@a One person can also sit on a jury, speak at a hearing, comment on a rule, bring a lawsuit or write a letter that gets read aloud. Clarence Gideon sent one handwritten petition to the Supreme Court from a prison cell, and it changed trials in every state.
+@src National Archives: the Bill of Rights, a transcription | https://www.archives.gov/founding-docs/bill-of-rights-transcript
+@src U.S. Courts: Gideon v. Wainwright | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright
+@src U.S. Courts: access to court proceedings | https://www.uscourts.gov/court-records/access-court-proceedings
+@src U.S. Courts: jury service | https://www.uscourts.gov/court-programs/jury-service
+
+@section 4 | Words that made the country | The Declaration, your rights, and a three-word motto.
+
+@item 4a | The Declaration of Independence
+@todo discuss with your counselor the importance of the Declaration of Independence.
+On July 4, 1776, Congress approved a letter to the world. The war had already been going on for more than a year. The Declaration explained **why**.
+It has four parts: an introduction, a statement of beliefs, a list of 27 complaints against King George III, and the announcement that the colonies "are, and of Right ought to be Free and Independent States."
+The second part is the one that people still quote:
+> We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.
+The next line may be the boldest: governments get "their just powers from the consent of the governed." In other words, a ruler's power isn't a gift from above or a prize for winning. It's a loan from the people, and the people can call it in.
+## The Declaration isn't law, and it isn't the Constitution
+|Declaration (1776)|Constitution (1787)|
+|Says why we're leaving, and what we believe|Says how the government will work|
+|A promise|A set of rules|
+|No court enforces it|The highest law in the country|
+## A promise that people have been collecting on
+Thomas Jefferson wrote "all men are created equal" and enslaved more than 600 people over a lifetime. That's a hard fact, and you should be able to talk about it. But the sentence turned out to be bigger than its author. In 1848, the women's rights convention at Seneca Falls rewrote it as "all men and women are created equal." Frederick Douglass, Abraham Lincoln and Martin Luther King Jr. all built great speeches on it. Each said to the country: you promised.
+@discuss how a document can be important even if its author didn't live up to it.
+@q Which document would you use to argue in court, and which one to argue about what's right?
+@a In court, the Constitution, because it's law. About what's right, the Declaration is hard to beat. The strongest arguments in American history have often used both: this is what we promised, and this is the rule that should make it true.
+@src National Archives: the Declaration, what does it say? | https://www.archives.gov/founding-docs/declaration/what-does-it-say
+@src National Archives: Declaration of Independence, a transcription | https://www.archives.gov/founding-docs/declaration-transcript
+@src National Park Service: the Declaration of Sentiments, 1848 | https://www.nps.gov/articles/declaration-of-sentiments-the-first-women-s-rights-convention.htm
+@src Monticello: slavery at Monticello | https://www.monticello.org/slavery/
+
+@item 4b | The Bill of Rights and the 14th Amendment
+@todo discuss with your counselor the importance of the Bill of Rights (the first ten amendments) and the 14th Amendment.
+The first ten amendments were ratified by December 15, 1791. Many people had refused to support the Constitution until somebody promised to write their rights down.
+|Amendment|What it protects, in short|
+|1st|Religion, speech, press, peaceful assembly, petition|
+|2nd|Keeping and bearing arms|
+|3rd|No soldiers housed in your home in peacetime without your consent|
+|4th|No unreasonable searches and seizures|
+|5th|Due process, no double jeopardy, no being forced to testify against yourself, fair pay if your property is taken|
+|6th|A speedy public trial, a jury, a lawyer in criminal cases|
+|7th|A jury in many civil cases|
+|8th|No excessive bail or fines, no cruel and unusual punishments|
+|9th|You have other rights, even if they aren't listed|
+|10th|Powers not given to the nation belong to the states or the people|
+## Why the 14th belongs on this list
+At first, the Bill of Rights limited **only the national government**. A state could still silence a newspaper. The 14th Amendment, ratified in 1868 after the Civil War, opened the way to change that. It did three big things:
+- **Citizenship:** "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside."
+- **Due process:** no state may take away "life, liberty, or property, without due process of law."
+- **Equal protection:** no state may deny to any person "the equal protection of the laws."
+Case by case, the Supreme Court has used it to apply most of the Bill of Rights to the states. Equal protection was the reason for Brown v. Board of Education in 1954, which said that public schools may not be separated by race. People still argue in court about exactly how far these words reach. That's normal. It's how the words stay alive.
+## Rights have edges
+Hardly any right is unlimited, and the edges are where it gets interesting. Six people below say that their rights were broken. Some are right, and some aren't.
+!play cn-rights
+## How "the People" grew
+!html <figure class="fig"><img src="assets/fig/cn-widen.svg" alt="Bars that get longer from 1789 to 1971. 1789: mostly white men who owned property. 1870: the 15th Amendment. 1920: the 19th Amendment. 1924: citizenship for all Native people born here. 1964: the 24th Amendment. 1965: the Voting Rights Act. 1971: the 26th Amendment." loading="lazy"><figcaption>Every step was asked for, for years, by people who couldn't vote yet.</figcaption></figure>
+- **13th (1865)** ended slavery, "except as a punishment for crime."
+- **14th (1868)** wrote citizenship by birth into the Constitution, in the words above, and promised equal protection. Even so, most Native people weren't counted as citizens until a law in 1924.
+- **15th (1870)** said the vote can't be denied because of race.
+- **19th (1920)** said the vote can't be denied because of sex.
+- **24th (1964)** banned poll taxes in federal elections.
+- **26th (1971)** set the voting age at 18.
+!play cn-vote
+@discuss a right that you used this week without thinking about it.
+@q The 15th Amendment was ratified in 1870. Why did the country need the Voting Rights Act in 1965?
+@a For most of that time, some states used poll taxes, unfair tests, trick rules and violence to keep Black citizens, and others, from voting. The words were there, but nobody enforced them. The 1965 law banned the tests and sent federal officials to the places with the worst records.
+@src National Archives: the Bill of Rights, a transcription | https://www.archives.gov/founding-docs/bill-of-rights-transcript
+@src National Archives: the Bill of Rights, how did it happen? | https://www.archives.gov/founding-docs/bill-of-rights/how-did-it-happen
+@src National Archives: 14th Amendment (1868) | https://www.archives.gov/milestone-documents/14th-amendment
+@src National Archives: Voting Rights Act (1965) | https://www.archives.gov/milestone-documents/voting-rights-act
+@src National Archives: the fight for the Native vote after World War II | https://text-message.blogs.archives.gov/2019/11/12/the-war-after-the-war-the-american-indian-fight-for-the-vote-after-wwii/
+@src National Park Service: woman suffrage timeline | https://www.nps.gov/articles/us-suffrage-timeline-1648-to-2016.htm
+@src U.S. Courts: Tinker v. Des Moines | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/first-amendment-activities/tinker-v-des-moines/facts-and-case-summary-tinker-v-des-moines
+@src U.S. Courts: New Jersey v. T.L.O. | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/fourth-amendment-activities/new-jersey-v-tlo/facts-and-case-summary-new-jersey-v-tlo
+@src U.S. Courts: Miranda v. Arizona | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/fifth-amendment-activities/miranda-v-arizona/facts-and-case-summary-miranda-v-arizona
+@src National Constitution Center: West Virginia v. Barnette | https://constitutioncenter.org/the-constitution/supreme-court-case-library/west-virginia-board-of-education-v-barnette
+@src Supreme Court: Lindke v. Freed (2024), when an official's page counts as government | https://www.supremecourt.gov/opinions/23pdf/22-611_ap6c.pdf
+@src National Archives: Brown v. Board of Education (1954) | https://www.archives.gov/milestone-documents/brown-v-board-of-education
+@src Constitution Annotated: early voter qualifications | https://constitution.congress.gov/browse/essay/amdt26-2-1/ALDE_00013938/
+@src Nixon Library: the 26th Amendment | https://www.nixonlibrary.gov/news/26th-amendment
+
+@item 4c | E pluribus unum
+@todo discuss with your counselor the importance of the traditional U.S. motto, E Pluribus Unum.
+It's Latin for **"out of many, one."** A committee of Benjamin Franklin, John Adams and Thomas Jefferson suggested it for a national seal in 1776, and it became part of the Great Seal in 1782. It happens to have 13 letters, the same number as the first states. Look for it on the back of a one-dollar bill and on every coin.
+!html <figure class="fig"><img src="assets/fig/cn-motto.svg" alt="Thirteen thin blue streams flow together into one wide river. Below: in 1782 the motto meant thirteen states becoming one nation. Today many people also hear people with roots all over the world, and in Native nations that were here first, sharing one country." loading="lazy"><figcaption>The streams don't disappear. They make the river.</figcaption></figure>
+## Why the requirement says "traditional"
+E Pluribus Unum was used as the country's motto for more than 170 years, but it was never named the official motto by law. In 1956, Congress passed a law that made **"In God We Trust"** the official national motto. That phrase had first appeared on a coin in 1864. Both are on U.S. money today, and the requirement asks about the older one. If your counselor asks, you'll know the difference.
+## What to talk about
+In 1782, "many" meant states with their own money, their own churches and their own grudges. Today, most people hear more in it: languages, faiths and no faith, families from everywhere, and hundreds of Native nations with governments of their own. The motto doesn't say "out of many, the same."
+@q Does being "one" mean that everybody has to agree?
+@a No. The Constitution was written by people who argued for four months in a closed room. Being one means keeping the same rules for how you argue, and staying one country afterward.
+@src U.S. Department of State: the Great Seal of the United States | https://diplomacy.state.gov/wp-content/uploads/2022/10/Great-Seal-PDF.pdf
+@src Library of Congress: In God We Trust | https://blogs.loc.gov/law/2013/04/in-god-we-trust/
+
+@section 5 | Five days of news | Watch the country for a week, then pick one thing.
+
+@item 5 | Follow the news, then make it personal
+@todo for five days in a row, watch the national evening news or read the main stories of a national news organization. Discuss with your counselor the national issues you learned about. Then choose one of them, and explain how it affects you, your family and your community.
+## Set it up
+- **Choose your source with your parent or guardian and your counselor.** The evening news on broadcast TV needs only an antenna. Public libraries have newspapers, and most have free online access. Public radio and TV are free.
+- **Choose your five days.** They have to be in a row. Weekends count, if your source publishes then.
+- **Choose a time**, such as right after dinner. Fifteen minutes is enough to read the main stories.
+- News can be heavy. If a story upsets you, stop and talk with someone you trust. Your counselor will understand if you skip a story.
+!html <figure class="fig"><img src="assets/fig/cn-page.svg" alt="A made-up news page with six numbered things to check. One, who runs it. Two, who wrote it and when. Three, real people with names. Four, a box labeled opinion. Five, a box that says presented by, which is an ad. Six, a correction, which shows that they fix mistakes." loading="lazy"><figcaption>Six things to look at before the first paragraph.</figcaption></figure>
+## A log that makes the discussion easy
+|Column|What to write|
+|Day, source|Name, date and time|
+|Main stories|Two or three headlines, in your own words|
+|National issue|What is the country trying to decide? (prices, health, safety, energy, schools)|
+|Who disagrees?|At least two sides, each put fairly enough that its supporters would nod|
+|One question|Something the story didn't answer|
+Local fires and celebrity weddings are news, but they aren't national issues. A national issue is one where the whole country has something to decide.
+## News, opinion or ad?
+All three can be on the same page. **News** reports what happened and says how the reporter knows. **Opinion** argues for a side. **Ads** want your money, and some are dressed as articles. When you're not sure about a source, don't stare harder at the page. Open a new tab, and see what others say about it. Fact-checkers call it **lateral reading**.
+!play cn-news
+!play cm-fair
+## The last step is the hard one
+"Explain how it affects you" is where the thinking is. Use three circles: **me, my family, my community**. Here's one worked through on a small subject, so you can see the shape.
+> **Issue:** should the country stop changing its clocks twice a year? **Me:** I leave for school in the dark for part of the year. **My family:** a relative on the night shift loses an hour of sleep each spring. **My community:** the soccer league likes light evenings, and the dairy farmers next door like light mornings.
+You don't have to say which side is right. You do have to show that you can see who feels it.
+@discuss how your view of the issue changed between day one and day five.
+@q Two newsrooms cover the same vote. One leads with who won, and the other with who gets hurt. Is one of them lying?
+@a Probably not. Both can be accurate and still choose a different part of the story to put first. That's why it helps to compare two sources at least once during your five days.
+@src News Literacy Project: expand your view with lateral reading | https://newslit.org/get-smart/expand-your-view-with-lateral-reading/
+
+@section 6 | A speech that mattered | Get it approved, then get inside the moment.
+
+@item 6a | Choose a speech, and meet its author
+@todo with your counselor's approval, choose a speech of national historical importance. Then explain who the author was.
+**Approval comes first.** Bring two or three choices. "Of national historical importance" means that it changed something, or still gets used to argue about what the country should be.
+|Speech|What to look for|
+|George Washington, Farewell Address, 1796|Warnings about parties, debt and foreign quarrels. It was printed in a newspaper, not spoken, so ask your counselor whether it counts|
+|Frederick Douglass, "What to the Slave Is the Fourth of July?", 1852|The turn from praise to anger, and the turn back to hope|
+|Abraham Lincoln, Gettysburg Address, 1863|About 270 words. Which ones could you cut?|
+|Susan B. Anthony, "Is It a Crime for a U.S. Citizen to Vote?", 1873|How someone facing trial builds an argument from the Constitution|
+|Chief Standing Bear, a Ponca leader, in a Nebraska courtroom, 1879|The question of who counts as a person under the law. It reached us through an interpreter, so ask how sure we are of the exact words|
+|Franklin D. Roosevelt, the Four Freedoms, 1941|Preparing a divided country for a war that it wasn't in yet|
+|Margaret Chase Smith, Declaration of Conscience, 1950|Criticizing your own side|
+|Martin Luther King Jr., "I Have a Dream," 1963|How it uses the Declaration and the idea of a promise not kept. Dr. King's text is under copyright, so this page doesn't quote it. Listen to a recording through your library or school|
+|Lyndon B. Johnson, "The American Promise," 1965|A President asking Congress for a voting rights law, one week after marchers were beaten in Selma|
+|Ronald Reagan, at the Brandenburg Gate in Berlin, 1987|A challenge aimed at one leader, and heard by the whole world|
+There are hundreds more. Is there one that connects to your own family's story? Ask.
+**About the author,** find out more than dates. What job did they have at the time? What had they lived through? What did they risk by saying it?
+@q Why does it matter whether the author wrote the words alone?
+@a Many leaders work with speechwriters. Knowing who helped tells you how the ideas were shaped, but the speaker still chose to stand up and own them. Say so if you find out.
+@src National Constitution Center: Douglass, "What to the Slave Is the Fourth of July?" | https://constitutioncenter.org/the-constitution/historic-document-library/detail/frederick-douglass-what-to-the-slave-is-the-fourth-of-july-1852
+@src Library of Congress: Gettysburg Address | https://www.loc.gov/exhibits/gettysburg-address/
+@src Library of Congress: Washington's Farewell Address | https://guides.loc.gov/washington-farewell-address
+@src Library of Congress: Chief Standing Bear's landmark case | https://blogs.loc.gov/law/2019/11/chief-standing-bear-and-his-landmark-civil-rights-case/
+@src National Archives: Roosevelt's annual message, the Four Freedoms | https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress
+@src U.S. Senate: Smith's Declaration of Conscience | https://www.senate.gov/artandhistory/history/common/generic/Speeches_Smith_Declaration.htm
+@src Federal Judicial Center: the trial of Susan B. Anthony | https://www.fjc.gov/sites/default/files/trials/susanbanthony.pdf
+@src National Archives: "Tear Down This Wall" | https://www.archives.gov/publications/prologue/2007/summer/berlin.html
+@src LBJ Library: The American Promise | https://www.lbjlibrary.org/object/text/special-message-congress-american-promise-03-15-1965
+@src National Archives: the March on Washington | https://www.archives.gov/milestone-documents/official-program-for-the-march-on-washington
+
+@item 6b | The moment and the problem (6b and 6c)
+@todo explain the historical background of the speech (6b), and what difficulties the nation faced that the author wanted to discuss (6c).
+A speech is one half of a conversation. To understand it, you need to know what the other half was shouting.
+!html <figure class="fig"><img src="assets/fig/cn-context.svg" alt="A speaker in the middle with four boxes around them. Who said it: their life, job and party. Who was listening: friends, opponents, voters. What had just happened: the week, the year, the law, the war, the vote. What did it change: a vote, a law, a mind." loading="lazy"><figcaption>Four questions to answer before you read the speech a second time.</figcaption></figure>
+Do two timelines, one short and one long. **Short:** the month before the speech. **Long:** the ten years before it. Then finish this sentence: "People were worried about ___, and they couldn't agree on ___."
+Practice on these four. In each one, a famous line means something different once you know the room.
+!play cn-speech
+@q Why would a speaker talk about the past, as Lincoln did with "four score and seven years ago," when the crisis is happening now?
+@a To give people something they already share. If listeners agree about where the country started, it's easier to ask them to agree about where it should go next.
+@src National Park Service: Gettysburg press kit | https://www.nps.gov/gett/learn/news/presskit.htm
+@src National Park Service: Eleanor Roosevelt and the Universal Declaration | https://www.nps.gov/wori/learn/historyculture/eleanor-roosevelt.htm
+
+@item 6d | What it said, and why it lasted (6d and 6e)
+@todo explain what the author said in the speech (6d), and why it's important to our nation's history (6e).
+## What the author said
+Read it three times, a little differently each time.
+1. **Out loud**, without stopping. Which part made you slow down?
+2. **With a pencil.** Beside each paragraph, write what it **does**: thanks, warns, tells a story, gives a reason, asks for something.
+3. **For the ask.** Every important speech wants something from its listeners. Finish this: "After hearing this, the author wanted people to ___."
+Then close the text and explain it in one minute, in your own words, to somebody who has never heard of it. If they can tell you the main point back, you're ready.
+## Why it's important
+Look for evidence, not praise. Three kinds are strong:
+- **Something changed soon after:** a law passed, an election turned, a war was joined.
+- **Other people used it later.** Who quoted it, and to argue for what?
+- **It named an idea** that the country still uses.
+"It's famous" and "it's inspiring" are how people feel about it. Say what it **did**.
+@q A speech was ignored when it was given, and it became famous 50 years later. Is it important?
+@a It can be. Ask what changed: the speech, or the country? Often people go looking for old words when they finally need them.
+
+@item 6f | The line that's yours
+@todo choose a sentence or two from the speech that have special meaning to you, and tell your counselor why.
+Nobody can do this one for you, and there's no wrong line. A few ways in:
+- the sentence you'd put on your wall
+- the one you argue with
+- the one that sounds like someone in your family
+- the one that explains something you've seen
+Then connect it to something real. "It's about courage" is a start. "It made me think of the day I had to tell my patrol that I'd made a mistake" is an answer. You can keep private things private. Choose a story you don't mind telling.
+@discuss whether your line would have meant the same to someone who heard it on the day.
+
+@section 7 | See it for yourself | Do two of these four.
+
+@item 7a | Visit a landmark or a Register site
+@todo (one choice of four; do two) visit a place that's listed as a National Historic Landmark or is on the National Register of Historic Places. Tell your counselor what you learned about the site and what you found interesting about it.
+!html <figure class="fig"><img src="assets/fig/cn-lists.svg" alt="A large oval for the National Register of Historic Places, with more than 90,000 listings. Inside it, a smaller oval for National Historic Landmarks, about 2,600 places that matter to the whole nation. Beside them, a national monument is a site set aside by a President or by Congress, and a federal facility is a place where a federal agency does its work." loading="lazy"><figcaption>Four different things with similar names.</figcaption></figure>
+There's probably one near you. The Register has more than 90,000 listings: bridges, farmhouses, theaters, schools, ships, whole streets. Landmarks are the 2,600 or so that matter to the entire country. All landmarks are also on the Register.
+**To find one:** search the National Park Service's lists by state, or ask your library or your State Historic Preservation Office. **Before you go:** many are private homes or businesses. Being on the list doesn't mean that the door is open. Looking from the sidewalk is free, and is sometimes enough. If you can't get to a place or into one, talk with your counselor about how you'll do this.
+**Bring back:** what happened here, to whom, why it made the list, and one thing that surprised you. Ask whose story isn't on the sign.
+!play cn-trip
+@q Your town has an old mill with a plaque that says "Historic." How do you find out if it counts?
+@a Look it up in the National Park Service's list, or ask the state preservation office. A plaque can come from a town, a club or the owner. Only the list tells you.
+@src National Park Service: the National Register and the landmarks program | https://www.nps.gov/subjects/nationalhistoriclandmarks/nr-and-nhl.htm
+
+@item 7b | Tour a capitol
+@todo (one choice of four; do two) tour your state capitol building or the U.S. Capitol. Tell your counselor what you learned about the building, its function and its history.
+**Three things to bring back: the building, its function, its history.** Write three questions, one for each, before you go in.
+- **Building:** What's it made of? What does the art say, and who is missing from it?
+- **Function:** Which rooms do the work? Can you watch a session or a committee from the gallery?
+- **History:** What was the worst day here? What was the best?
+Many state capitols offer free tours, and want groups to book ahead. Tours of the U.S. Capitol are free, too. You book through the Capitol Visitor Center, or through the office of your representative or a senator.
+@q Why go while the legislature is in session, if you can?
+@a You see the function, not only the furniture. You may even see your own state legislator at work, and hear people argue about something that will reach your town.
+@src U.S. Capitol Visitor Center: book a tour | https://www.visitthecapitol.gov/visit/book-a-tour
+
+@item 7c | Tour a federal facility
+@todo (one choice of four; do two) tour a federal facility. Explain to your counselor what you saw there, what its function is in the local community, and how it serves this nation.
+**The word to check is "federal."** It has to belong to the national government. City hall, a county courthouse, a state park and the state police don't count.
+|Try|Local job|National job|
+|National Weather Service office|Storm warnings for your counties|One forecast system for the whole country|
+|Federal courthouse|Trials and new-citizen ceremonies|The same federal law everywhere|
+|VA medical center or national cemetery|Care and respect for local veterans|A promise to everyone who served|
+|National fish hatchery or wildlife refuge|Fish, birds, jobs, visitors|Species that don't stop at state lines|
+|National park visitor center or offices|Trails and jobs|Places kept for everybody|
+|Post office, on a behind-the-counter tour|Your mail|The same stamp price to every address|
+**Call first.** Many of these are secure buildings. Ask for the public affairs or outreach office, say how many are coming, and ask about ID, bags and photos. Some offer online tours, so ask your counselor whether that would count for you.
+@q The guide spends the whole hour on the machines. What do you still need to ask before you leave?
+@a What this place does for people nearby, and how it serves the whole country. The requirement asks for all three: what you saw, the local function and the national service.
+@src National Weather Service, Flagstaff: office tour information | https://www.weather.gov/fgz/tours
+
+@item 7d | Research a national monument
+@todo (one choice of four; do two) choose a national monument that interests you. Using books, brochures, the internet (with your parent or guardian's permission) and other resources, find out more about it. Tell your counselor what you learned, and explain why the monument is important to this country's citizens.
+This is the one you can do from home or the library, with no travel at all.
+**What counts?** A national monument is land, a building or an object that's protected by the federal government. A President can create one with a proclamation under the **Antiquities Act of 1906**, and Congress can create one by law. The first was Devils Tower in Wyoming, in 1906. Some are huge, like a stretch of desert or ocean. Others are smaller than a city lot. The National Park Service runs many of them, and other agencies run the rest.
+**Choose one that you have a question about.** Ask these three:
+- What's being protected here, and from what?
+- Who asked for it, and who was against it? People do disagree about some monuments, including how big they should be and who should decide. Give both sides.
+- Whose land was it before? Many monuments hold places that are sacred to Native nations today, and some are now cared for together with those nations.
+**"Why is it important to citizens?"** Think past the scenery. What would we forget, or lose, without it?
+@q A monument protects a place that almost nobody visits. Can it still matter to people who live 2,000 miles away?
+@a Yes, and it's worth being able to say how. It might hold science, history, clean water, a home for wildlife, or a story that belongs to all of us. You could also argue that the land should have another use. Citizens are allowed to weigh that, too.
+@src National Park Service: the proclamation of national monuments, 1906 to 1970 | https://www.nps.gov/articles/lee-story-proclamation.htm
+
+@section 8 | Speak up | Find your three people in Congress, and write to one of them.
+
+@item 8 | Your members of Congress, and your letter
+@todo name your representative and your senators in the U.S. Congress. Write a letter to one of them that gives your views on a national issue. Show the letter to your counselor, along with any response you receive.
+## Who are they?
+You have **three**: one representative, for your district, and two senators, for your whole state. Look them up today at [house.gov](https://www.house.gov/representatives/find-your-representative) and [senate.gov](https://www.senate.gov/senators/), because names change after elections. (Between a November election and early January, the House page shows who holds the seat now, not who just won it.) Check that you have the U.S. Congress, and not your state legislature, which also has senators and representatives.
+If you live in Washington, D.C., or a U.S. territory, you have a delegate or a resident commissioner in the House. They can speak and work in committees, but they can't vote on final passage of a bill, and there are no voting senators. That's a national issue in itself. If you live overseas or move a lot, ask your counselor which address to use.
+You can write whether or not you or your family are citizens. Members of Congress represent everybody who lives in their district.
+## Choose the issue
+- It must be **national**: something Congress can act on. A school bell, a pothole or a city bus route belongs to someone else.
+- It should be something **you** care about. Look back at your five days of news.
+- It should fit in **one request**. "Do something about the oceans" is hard to answer. "Please vote for" a certain bill is easy to answer. Look up the bill's name or number on congress.gov.
+!html <figure class="fig"><img src="assets/fig/cn-bones.svg" alt="A sample letter to a city parks director about a broken water fountain, with seven numbered parts: name and address, the request, what the writer saw, a fact and how they know it, the other side treated fairly, a question that needs an answer, and thanks." loading="lazy"><figcaption>The same seven parts work for any letter. Your words, your issue.</figcaption></figure>
+## Now practice
+Try it on a subject that isn't yours, and see how a letter travels through an office.
+!play cn-letter
+## Write and send it
+1. **Write it yourself.** Your counselor wants **your** views, so no copied form letters and no letter written by an AI tool. Read it aloud. If it doesn't sound like you, change it.
+2. **Greet them properly:** "Dear Representative" or "Dear Senator," and the last name. On the envelope to a senator, the Senate suggests "The Honorable" and the full name, United States Senate, Washington, DC 20510.
+3. **Be firm and kind.** You can disagree strongly with someone and still be courteous.
+4. **Send it by mail, or through the form on the member's website.** If you use the form, save or print a copy first, because it may vanish when you press Send. Include your mailing address, because offices answer people from their own state or district. Leave out everything else that's private. Ask a parent or guardian to look it over.
+5. **Keep a copy, with the date.** An answer isn't required for the badge, but if one comes, show it, even if it's a form letter.
+If writing by hand or typing is hard for you, dictating your own words is still writing. Work it out with your counselor.
+@discuss what you'd say to a friend who holds the opposite view. Could you put their side in a way that they'd accept?
+@q You get a reply that thanks you, and never says how the member will vote. What do you do next?
+@a Read it closely for what it does say. Then write or call again, politely, with one short question: "Will you vote for it?" You can also look up how they've voted on similar bills. Following up is what good citizens, and good reporters, do.
+@src House of Representatives: find your representative | https://www.house.gov/representatives/find-your-representative
+@src House of Representatives: the House explained | https://www.house.gov/the-house-explained
+@src U.S. Senate: how to contact U.S. senators | https://www.senate.gov/senators/How_to_correspond_senators.htm
+
+@after
+## A six-week plan
+|Week|Do|Start waiting for|
+|1|Requirements 1 and 2. Look up your three members of Congress. Give your counselor two or three speech ideas|Approval of the speech|
+|2|Requirement 3. Choose your two options for requirement 7 and make the phone calls|A tour date|
+|3|Five days of news (requirement 5)|Nothing. Just don't miss a day|
+|4|Write and send the letter (requirement 8). Start the speech|A reply|
+|5|Requirement 4. Finish the speech. Take a tour|Nothing|
+|6|Second option for requirement 7. Practice explaining. Meet your counselor|A reply. If none comes, that's fine|
+## Keep going
+- [Citizenship in the Nation at Scouting America](https://www.scouting.org/merit-badges/citizenship-in-the-nation/): the official requirements.
+- [Communication](communication.html) and [Public Speaking](public-speaking.html) help with requirements 6 and 8. The news log helps with the "fair report" work in Communication.
+- [Life rank](rank-life.html) and [Eagle rank](rank-eagle.html): see where this badge fits.
