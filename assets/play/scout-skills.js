@@ -322,9 +322,9 @@
       return '<g transform="translate(' + x + " " + y + ") rotate(" + a + ')"><path d="' + p + '" fill="' + g + '" stroke="' + d + '" stroke-width="2" stroke-linejoin="round"/><path d="M0 0V' + -L * .9 + '" stroke="' + d + '" stroke-width="1.5"/></g>';
     }
     if (kind === "ivy" || kind === "oak" || kind === "straw") {
-      s += '<path d="M110 172V118" stroke="' + (kind === "ivy" ? "#A6553A" : d) + '" stroke-width="4"/>' + (kind === "ivy" ? '<path d="M110 118V96" stroke="#A6553A" stroke-width="3"/>' : "");
+      s += '<path d="M110 172V118" stroke="' + (kind === "ivy" ? "#A6553A" : d) + '" stroke-width="4"/>' + (kind === "ivy" ? '<path d="M110 118V84" stroke="#A6553A" stroke-width="3"/>' : "");
       var lob = kind === "oak" ? "oak" : kind === "straw" ? "saw" : "";
-      s += blade(108, 118, -78, 78, kind === "straw" ? 36 : 26, lob) + blade(112, 118, 78, 78, kind === "straw" ? 36 : 26, lob) + blade(110, kind === "ivy" ? 98 : 118, 0, 84, kind === "straw" ? 38 : 28, lob);
+      s += blade(108, 118, -78, 78, kind === "straw" ? 36 : 26, lob) + blade(112, 118, 78, 78, kind === "straw" ? 36 : 26, lob) + blade(110, kind === "ivy" ? 86 : 118, 0, kind === "ivy" ? 74 : 84, kind === "straw" ? 38 : 28, lob);
     } else if (kind === "creeper") { s += '<path d="M110 172V108" stroke="' + d + '" stroke-width="4"/>'; [-100, -52, 0, 52, 100].forEach(function (a) { s += blade(110, 108, a, 82, 22, "saw"); }); }
     else { s += '<path d="M110 176V40" stroke="' + (kind === "sumac" ? "#C0392B" : "#8A6A4A") + '" stroke-width="4"/>'; var k = kind === "sumac" ? 5 : 7; for (var i = 0; i < k; i++) { var y = 160 - i * (118 / (k - 1)); s += blade(109, y, -66, 62, kind === "sumac" ? 12 : 8, kind === "stag" ? "saw" : "") + blade(111, y, 66, 62, kind === "sumac" ? 12 : 8, kind === "stag" ? "saw" : ""); } s += blade(110, 42, 0, 36, 11, kind === "stag" ? "saw" : ""); }
     return '<svg viewBox="0 0 220 180" style="max-width:300px;margin:0 auto"><rect width="220" height="180" fill="#F2F7EA"/>' + s + "</svg>";

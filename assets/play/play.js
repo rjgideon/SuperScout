@@ -188,7 +188,24 @@
     g.api = api;
     g.mount(body, api);
   }
-  SS.mountAll = function (root) { [].forEach.call((root || document).querySelectorAll('[data-play]'), mount); };
+  /* Painted backdrops: the flat skies, water, ground and walls in the activity pictures become soft gradients, chosen by their fill color.
+     The drawings themselves stay plain, and a browser that can't do it shows the flat color. */
+  function paint() {
+    if (document.getElementById('pl-paint')) return;
+    var defs = '', css = '', n = 0;
+    function mix(c, d, t) { return '#' + [1, 3, 5].map(function (i) { var v = Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - t) + parseInt(d.slice(i, i + 2), 16) * t); return (v < 16 ? '0' : '') + v.toString(16); }).join(''); }
+    function add(list, stops) { list.split(' ').forEach(function (c) {
+      var id = 'pl-bg' + n++, st = stops(c); defs += '<linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1">' + st.map(function (x, i) { return '<stop offset="' + (i / (st.length - 1)) + '" stop-color="' + x + '"/>'; }).join('') + '</linearGradient>';
+      css += '.pl-body svg rect[fill="' + c + '" i],.pl-body svg path[fill="' + c + '" i]{fill:url(#' + id + ') ' + c + '}'; }); }
+    add('#DCEBF5 #CDE7F5 #CFE6F2 #BFE0F5 #E4F1F9', function () { return ['#B4D8EC', '#E3EFEC', '#FBEFD2']; });
+    add('#5B9BC8 #8CC3E2 #6DB3D3', function (c) { return [mix(c, '#FFFFFF', .16), mix(c, '#1F5A86', .2)]; });
+    add('#E9E3D3 #EFE8DA #FFF7E3 #F4EFE0', function (c) { return [mix(c, '#FFF6DF', .6), mix(c, '#D9BE86', .4)]; });
+    add('#8FBB74 #BFD8B8 #B9CF9A #8DBB6C #CFE0A0 #8FAE74 #8DB08A #A9C79C #6D8F68 #8FB86F #6F9A55 #B9D3BE #6E9E63 #7F9A92 #C9B48A #D9C7A3 #C9B99A #D9BE8E #6B5A41 #A88A5E #EBD6A4', function (c) { return [mix(c, '#FFF0C0', .22), mix(c, '#3F4A20', .16)]; });
+    var box = document.createElement('div'); box.id = 'pl-paint'; box.setAttribute('aria-hidden', 'true'); box.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
+    box.innerHTML = '<svg width="0" height="0" focusable="false"><defs>' + defs + '</defs></svg>'; document.body.appendChild(box);
+    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  }
+  SS.mountAll = function (root) { if (document.body) paint(); [].forEach.call((root || document).querySelectorAll('[data-play]'), mount); };
   function start() { started = true; SS.mountAll(); }
   if (document.readyState === 'complete') setTimeout(start, 0);
   else {
