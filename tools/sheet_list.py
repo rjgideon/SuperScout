@@ -95,7 +95,7 @@ S('home-emergency-plan', 'Home emergency plan', 'What everyone at home does in a
    DRAW('Map to our safe meeting place outside', '1.7in'),
    H('Practice'), T('drill', [('Date', 'd', 20), ('Time it took', 't', 20), ('What we\'ll fix next time', 'f', 60)], 2, more=True),
    H('Contacts', 'Write these by hand after you print, so they\'re never stored on a device. For fire or danger to life, get out and call 911.'),
-   HAND('Out-of-area person we all check in with', 'Neighbor or nearby adult', 'Utility companies', 'Poison Control: 1-800-222-1222')],
+   HAND('Out-of-area person we all check in with', 'Neighbor or nearby adult', 'Utility companies, or your landlord or building manager', 'Poison Control: 1-800-222-1222')],
   tips=['Any home works: a house, an apartment, a mobile home, a shelter or two homes. If you live in two places, make a plan for each.', 'Keep the finished plan where everyone at home can see it. Don\'t post it online.'])
 
 S('trash-notes', 'Outing trash notes', 'Write down the trash from one outing, plan to cut it, and compare the next one.',
@@ -109,7 +109,7 @@ S('trash-notes', 'Outing trash notes', 'Write down the trash from one outing, pl
 # =============== camping ===============
 S('duty-roster', 'Patrol duty roster', 'Who cooks, who cleans up, who handles water and fire, for every meal of a campout.',
   [(CAMP, '4a and 4b', '4a')],
-  'make a duty roster that shows how your patrol is organized for an actual overnight campout, with everyone\'s assignments. For 4b, you help a patrol or a Webelos unit get ready, and a duty roster is part of that.',
+  'make a duty roster that shows how your patrol is organized for an actual overnight campout, with everyone\'s assignments. For 4b, you help a patrol or a Webelos unit get ready for a campout: the duty roster, menu, equipment, general planning and setting up camp.',
   [R(F('Patrol or unit', 'patrol', 4), F('Campout', 'camp', 5), F('Campout dates', 'dates', 3)),
    H('Meals'), T('m', [('Day and meal', 'meal', 16), ('Cooks', 'cook', 17), ('Helpers', 'help', 17), ('Fire or stove', 'fire', 16), ('Water', 'water', 16), ('Cleanup', 'clean', 18)], 6, more=True, h='.3in'),
    H('Other jobs', 'Setting up, checking gear, food storage, trash, the morning campsite check, and anything else your patrol needs.'),
@@ -175,7 +175,7 @@ S('trek-plan', 'Overnight trek plan', 'Route, bearings, water, weather and emerg
 S('camping-log', 'Camping nights log', 'A running count of your 20 nights, plus the two adventures and the conservation project.',
   [(CAMP, '9a, 9b and 9c', '9a')],
   'camp at least 20 nights at designated Scouting activities or events, do two of the six listed adventures, and do a conservation project approved by the landowner or land manager. The requirement doesn\'t ask for a written log, but you\'ll need to show your counselor your count.',
-  [H('Nights', 'One long trip of up to six nights in a row can count in full. For each long trip after that, you can count two nights. Sleep in a tent you pitched, a hammock, under the sky or in a shelter with an open front. Cabins and indoor lock-ins don\'t count.'),
+  [H('Nights', 'One long trip of up to six nights in a row can count in full. For each long trip after that, you can count two nights. Sleep under the sky, in a tent you pitched (or one that was already set up for you), in a hammock hung safely outdoors, or in a three-sided shelter with an open front. Cabins, hotels, indoor lock-ins and other covered places don\'t count.'),
    T('n', [('Dates', 'd', 16), ('Event and place', 'e', 34), ('Slept in', 's', 20), ('Long trip', 'l', 10, 'check'), ('Nights that count', 'c', 14, 'num')], 17, num=True, more=True, foot=['Total nights that count', OUTPUT('n.*.c')], h='.29in'),
    BRK(),
    H('Two adventures (9b)', 'Hike up at least 1,000 vertical feet; backpack, snowshoe or cross-country ski at least 4 miles; bike at least 15 miles or 4 hours; a nonmotorized water trip of at least 4 hours or 5 miles; an overnight snow camp; or rappel 30 feet or more. All need preparation and qualified supervision.'),
@@ -417,7 +417,7 @@ S('listening-journal', 'Three-day listening journal', 'What you listened to over
 S('teaching-plan', 'Teaching plan', 'Plan a lesson with Teaching EDGE, get your teaching aids ready, and check what the learner learned.',
   [('communication', '6', '6'), ('first-aid', '14', '14'), ('artificial-intelligence', '7, lesson option', '7')],
   'plan how you\'ll teach a skill or topic, prepare teaching aids, teach it, and find out whether the person learned it. First Aid asks you to use EDGE. The Artificial Intelligence option is a short lesson on AI for your patrol or a group of Scouts.',
-  [R(F('What I\'ll teach', 'what', 7), F('To whom, and how many', 'who', 5), F('When and where', 'when2', 6), F('Approved by my counselor on', 'ok', 6), F('By the end, the learner will be able to', 'goal', 12, 1)),
+  [R(F('What I\'ll teach', 'what', 7), F('To whom, and how many', 'who', 5), F('When and where', 'when2', 6), F('Discussed with or approved by my counselor on', 'ok', 6), F('By the end, the learner will be able to', 'goal', 12, 1)),
    H('The lesson'), T('e', [('What I\'ll say and do', 's', 46), ('Teaching aid', 'a', 20), ('Minutes', 'm', 10, 'num')], ['Explain|how it\'s done and why', 'Demonstrate|show the steps', 'Guide|let them practice with help', 'Enable|let them do it alone'], first='EDGE', h='.62in', foot=['Total minutes', '', OUTPUT('e.*.m')]),
    R(F('Teaching aids to make or gather', 'aids', 6, 2), F('How I\'ll make it work for everyone who\'s learning', 'all', 6, 2)),
    BOX('How I\'ll check that they learned it', 'chk', 1), BOX('Afterward: what they learned, and what I\'d change', 'after', 2)],
@@ -467,7 +467,7 @@ S('mobilization-plan', 'Troop mobilization plan', 'How your troop would gather a
 CC, ES, SU = 'citizenship-in-the-community', 'environmental-science', 'sustainability'
 S('community-distances', 'Community places and government chart', 'Distances and travel times to key places, and who runs your local or state government.',
   [(CC, '2a and 2b', '2a')],
-  'find these places on a map and record how far each is from home, with the driving time and the walking or biking time: chief government buildings, the nearest fire station, police station and hospital, parks and recreation areas, and historical or other points of interest. Then chart how your local or state government is organized, showing the top offices and whether each is elected or appointed.',
+  'find these places on a map and record how far each is from home, with the driving time and the walking or biking time: chief government buildings, the nearest fire station, police station and hospital, parks, playgrounds, recreation areas and trails, and historical or other points of interest. Then chart how your local or state government is organized, showing the top offices and whether each is elected or appointed.',
   [H('Places (2a)'), T('p', [('Name of the place', 'n', 34), ('Distance', 'd', 13), ('Driving time', 'v', 13), ('Walking or biking time', 'w', 15)],
      ['City or town hall', 'County courthouse', 'Public works or services', 'Nearest fire station', 'Nearest police station', 'Nearest hospital', 'Park or playground', 'Recreation area or trail', 'Another park or trail', 'Historical place', 'Point of interest', 'Point of interest '], first='Kind'),
    R(F('Map or mapping tool I used', 'map', 12)),
@@ -532,7 +532,7 @@ S('room-wiring-plan', 'Room wiring plan', 'Squared paper for one room\'s lights,
    DRAW('Floor plan. Mark each light, switch and outlet with a number.', '3.5in'),
    T('d', [('Light, switch or outlet', 'k', 24), ('Where it is', 'w', 34), ('Breaker or fuse number', 'b', 16), ('Breaker or fuse amps', 'a', 18)], 8, num=True, more=True, h='.29in'),
    BOX('My symbols and what they mean', 'sym', 1)],
-  tips=['Draw on the printed sheet, then type the table if you like.', 'You don\'t need to open anything or touch any wiring. Have an adult with you to find which breaker controls what.'], second='Date')
+  tips=['Draw on the printed sheet, then type the table if you like.', 'You don\'t need to open anything or touch any wiring. Have an adult with you to find which breaker controls what.', 'If you rent, ask the landlord or building manager before anyone switches off a breaker, or draw a room at your meeting place.'], second='Date')
 
 S('ai-project-plan', 'AI project plan', 'Objectives, data and ethical questions for an AI project.',
   [('artificial-intelligence', '7, project option', '7')],
@@ -548,6 +548,8 @@ OFFICIAL = [
     '**Eagle Scout service project:** you must use the [Eagle Scout Service Project Workbook](https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/eagle-scout-workbook/). Your references, positions and life purpose statement go with the Eagle Scout Rank Application.',
     '**Medical forms:** use the [Annual Health and Medical Record](https://www.scouting.org/health-and-safety/ahmr/) for First Aid 2a and the exam form Personal Fitness 1a names. Never put medical details on a sheet from this site.',
     '**Emergency Preparedness 3c, 4a and 9c, First Aid 2b, and Electricity 2:** use the kit and safety checklists in the merit badge pamphlet, or one your counselor approves.',
+    '**Cycling 4:** use a bicycle safety checklist. Scouting America has [one you can print](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cycling/Bicycle%20Safety%20Checklist.pdf).',
+    '**Camping 9c:** Scouting America has a [conservation project planning checklist](https://www.scouting.org/wp-content/uploads/2019/01/Conservation-Project-Planning-Checklist.pdf) that can help you set up the project.',
     '**Automotive Maintenance 11a:** use the operation and maintenance chart in the merit badge pamphlet.',
     '**Merit badge pamphlets** are free to download from each badge\'s page on [scouting.org](https://www.scouting.org/skills/merit-badges/all/).',
 ]
