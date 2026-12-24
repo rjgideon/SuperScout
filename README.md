@@ -11,6 +11,8 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 - `assets/play/think.js` - four more activity kinds, for choices with trade-offs: `SS.pack` (choose what to bring within limits, then live with it), `SS.decide` (a story where each choice moves meters), `SS.place` (put things where they fit, by rules), `SS.detect` (gather clues, then judge). Start an activity file that uses them with `// needs: think.js`. Notes on each are in the file
 - `assets/play/<guide>.js` - the activities themselves
 - `assets/fig/*.svg` - the pictures. The builder copies each one into its page, so they use the site font and can be swiped on a phone. `tools/figures/*.py` drew the first versions, and some have been corrected by hand since, so edit the SVG and rebuild.
+- People: every person on the site comes from `assets/play/art.js`, in one simple storybook style. `A.who(i, {...})` picks one of ten people (hair, head covering, skin tone, glasses, hearing aid), and `A.doll`, `A.mug` (head and shoulders), `A.seated` (wheelchair), `A.sitting`, `A.kneeling`, `A.down` and others draw them. Someone wearing a hijab always gets long sleeves and long pants. Where a grip matters, use the realistic hands (`A.hand`, `A.handAt`, `A.reach`) in a close-up.
+- Backdrops: `tools/figures/scene.js` has the painted sky, hills, trees, water and boards used to draw the still pictures. No page loads it. In the activities, `paint()` in `play.js` turns the flat sky, water, ground and wall colors into soft gradients.
 
 ## Editing a guide
 Markup notes are at the top of `tools/build.py`. The builder keeps page order and headings the same everywhere: ranks come before merit badges, and every guide runs requirements, More help, Sources, Progress tracker.
