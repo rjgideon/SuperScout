@@ -19,7 +19,7 @@
       function run(i) {
         clearInterval(timer); paint(i); clear(stage);
         var s = o.parts[i], at = 0, pic = 0, slips = 0;
-        var art = h("div.pl-patient", { "aria-hidden": "true" }), ask = h("p.pl-ask", { tabindex: "-1" }), fb = SS.feedback(), box = h("div.pl-choices"), list = h("ol.pl-steps", { "aria-label": "Steps done" });
+        var art = h("div.pl-patient", { "aria-hidden": "true" }), ask = h("p.pl-ask", { tabindex: "-1", style: { marginTop: "16px", outline: "none" } }), fb = SS.feedback(), box = h("div.pl-choices"), list = h("ol.pl-steps", { "aria-label": "Steps done" });
         art.innerHTML = s.art(0);
         function show(to) {
           clearInterval(timer);
@@ -35,7 +35,7 @@
           SS.shuffle([[st.right]].concat(st.wrong)).forEach(function (c) {
             var b = h("button.pl-choice", { type: "button", onclick: function () {
               if (c[1]) { if (!slip) { slip = true; slips++; } b.disabled = true; b.classList.add("no"); fb.say(false, c[1]); return; }
-              list.appendChild(h("li", { html: "<strong>" + st.right + ".</strong> " + st.say }));
+              list.appendChild(h("li", h("strong", st.right)));
               fb.say(true, st.say); show(st.to == null ? pic + 1 : st.to); at++; next();
               if (at < s.steps.length) ask.focus({ preventScroll: true });
             } }, c[0]);
@@ -116,7 +116,7 @@
     taut: { solid: [[0, wood(404, 10, 30, 250)]], pts: [[-20, 90], [200, 90], [396, 90], [434, 94], [452, 120], [434, 148], [396, 152], [260, 152], [230, 138], [220, 90], [230, 56], [248, 58], [255, 90], [260, 114], [274, 116], [283, 90], [293, 56], [311, 58], [318, 90], [320, 122], [314, 156], [290, 190], [205, 198], [170, 178], [152, 90], [162, 56], [182, 58], [190, 90], [192, 130], [190, 198], [184, 248]],
       parts: [[0, 4, 1, 0], [4, 5, -1, 0], [5, 7, 1, 0], [7, 11, 3, 1], [11, 13, 0, 1], [13, 17, 3, 2], [17, 19, 0, 2], [19, 22, 4, 3], [22, 26, 3, 4], [26, 28, 0, 4], [28, 30, 4, 5]],
       say: ["Around the stake and back", "First wrap, inside the loop", "Second wrap, inside the loop", "Bring the end out of the loop", "One more wrap, outside the loop", "Out through its own gap: taut-line hitch"] },
-    bowline: { pts: [[212, -20], [212, 50], [212, 110], [220, 160], [254, 182], [290, 162], [294, 126], [262, 106], [212, 108], [160, 130], [124, 195], [150, 254], [220, 266], [266, 240], [268, 184], [262, 146], [256, 106], [244, 58], [212, 34], [180, 46], [184, 72], [214, 80], [236, 106], [242, 142], [238, 180], [232, 228]],
+    bowline: { pts: [[212, -20], [212, 34], [212, 94], [220, 144], [254, 166], [290, 146], [294, 110], [262, 90], [212, 92], [160, 114], [124, 179], [150, 238], [220, 250], [266, 224], [268, 168], [262, 130], [256, 90], [244, 42], [212, 18], [180, 30], [184, 56], [214, 64], [236, 90], [242, 126], [238, 164], [232, 212]],
       parts: [[0, 6, 1, 0], [6, 9, 2, 0], [9, 13, 1, 0], [13, 15, 0, 1], [15, 17, 3, 1], [17, 20, 0, 2], [20, 23, 4, 3], [23, 25, 0, 3]],
       say: ["A small loop: the hole", "The rabbit comes up out of the hole", "Around behind the tree", "And back down the hole: bowline"] },
     sheet: { wide: 11, solid: [[1, cord("M70 80H270C352 80 352 190 270 190H-20", "#5B8FB8", 24)]], pts: [[500, 136], [400, 136], [340, 136], [292, 132], [252, 116], [230, 80], [216, 44], [190, 42], [176, 80], [173, 135], [176, 190], [192, 228], [222, 228], [238, 190], [250, 150], [262, 114], [278, 78], [290, 34]],
