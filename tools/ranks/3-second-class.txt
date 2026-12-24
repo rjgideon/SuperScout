@@ -85,6 +85,7 @@ Safety: use stoves only with adult supervision, on a stable surface, outdoors (n
 
 @item 2e | Plan and cook a hot breakfast or lunch
 @todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and demonstrate how to transport, store and prepare the food.
+> **Sheet to print or fill in:** [Hot breakfast or lunch plan](sheets/hot-meal-plan.html)
 - Balance your plate: protein, vegetables, fruits, whole grains, and dairy or another calcium source.
 - In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid. The requirement lets you use MyPlate or the current USDA model, so ask your leader which one they'd like you to show.
 @src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
@@ -254,6 +255,7 @@ Stay safe first: stay off the road and away from traffic, fire or leaking fuel. 
 
 @item 7a | Four weeks of activity
 @todo after finishing Tenderfoot 6c, be physically active at least 30 minutes a day, five days a week, for four weeks, and keep track.
+> **Sheet to print or fill in:** [Four-week activity log](sheets/activity-4-weeks.html)
 Anything that gets you moving counts: sports practice, biking, swimming, running, hiking. Track it on a calendar.
 
 @item 7b | Share and set a goal
@@ -276,11 +278,13 @@ Never let it touch the ground; fly it from sunrise to sunset unless it is lit; s
 
 @item 8c | Earn money for a goal
 @todo with your parent or guardian, decide on an amount to earn based on the cost of a specific item. Make a written plan, follow it (changes are allowed), and discuss what changed and whether you reached your goal.
+> **Sheet to print or fill in:** [Earning plan and price check](sheets/earning-plan.html)
 Example: earn $60 for a sleeping pad by doing yard work for two neighbors. Write down how much, by when, and how.
 !play r-save
 
 @item 8d | Compare prices
 @todo compare the cost of your item at three or more places and decide where to buy it. After 8c, decide whether to spend the money as planned, save some or all of it, or use it for something else.
+> **Sheet to print or fill in:** [Earning plan and price check](sheets/earning-plan.html)
 
 @item 8e | Two hours of service
 @todo do at least two hours of service in projects your Scoutmaster approves, and explain how your service relates to the Scout Oath.

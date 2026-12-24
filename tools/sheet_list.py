@@ -41,12 +41,12 @@ S('fitness-30-day', '30-day fitness plan and log', 'Your starting scores, a plan
 S('activity-4-weeks', 'Four-week activity log', 'Four weeks of being active at least 30 minutes a day, five days a week.',
   [(SEC, '7a and 7b', '7a'), (FIR, '8a and 8b', '8a')],
   'be physically active at least 30 minutes a day, five days a week, for four weeks, and keep track. Then share your challenges and successes and set a goal to keep activity in your life. Second Class also asks for a plan to reach that goal.',
-  [HALF([H('Week 1'), T('w1', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.22in', foot=['Days with 30 minutes or more', OUTPUT('min30 w1.*.m')])],
-        [H('Week 2'), T('w2', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.22in', foot=['Days with 30 minutes or more', OUTPUT('min30 w2.*.m')])]),
-   HALF([H('Week 3'), T('w3', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.22in', foot=['Days with 30 minutes or more', OUTPUT('min30 w3.*.m')])],
-        [H('Week 4'), T('w4', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.22in', foot=['Days with 30 minutes or more', OUTPUT('min30 w4.*.m')])]),
-   H('Look back and plan ahead'),
-   R(F('Successes I can share', 'good', 12), F('Challenges, and what I did about them', 'hard', 12), F('My goal for staying active', 'goal', 6, 2), F('My plan: what, when, where and with whom', 'plan', 6, 2))],
+  [HALF([H('Week 1'), T('w1', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.36in', foot=['Days with 30 minutes or more', OUTPUT('min30 w1.*.m')])],
+        [H('Week 2'), T('w2', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.36in', foot=['Days with 30 minutes or more', OUTPUT('min30 w2.*.m')])]),
+   HALF([H('Week 3'), T('w3', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.36in', foot=['Days with 30 minutes or more', OUTPUT('min30 w3.*.m')])],
+        [H('Week 4'), T('w4', [('Date', 'd', 22), ('What I did', 'a', 46), ('Minutes', 'm', 20, 'num')], 7, num=True, first='Day', h='.36in', foot=['Days with 30 minutes or more', OUTPUT('min30 w4.*.m')])]),
+   BRK(), H('Look back and plan ahead'),
+   R(F('Successes I can share', 'good', 12, 5), F('Challenges, and what I did about them', 'hard', 12, 5), F('My goal for staying active', 'goal', 12, 3), F('My plan: what, when, where and with whom', 'plan', 12, 6))],
   copies=['Second Class 7a', 'First Class 8a'],
   tips=['Any activity counts that gets you moving: walking a dog, wheelchair basketball, dance, swimming, chores that make you breathe harder.', 'First Class 8a needs its own four weeks, after Second Class 7a is finished. Pick the right one in the list above.'])
 
@@ -115,10 +115,10 @@ S('duty-roster', 'Patrol duty roster', 'Who cooks, who cleans up, who handles wa
    H('Other jobs', 'Setting up, checking gear, food storage, trash, the morning campsite check, and anything else your patrol needs.'),
    HALF([T('j', [('Job', 'j', 36), ('Who', 'w', 36), ('When', 't', 28)], 3, more=True)], [T('k', [('Job', 'j', 36), ('Who', 'w', 36), ('When', 't', 28)], 3, more=True)])],
   land=True, copies=['Campout 1', 'Campout 2', 'Campout 3', 'Campout for 4b'], second='Date made',
-  tips=['First names or nicknames are enough.', 'Give everyone a turn at every kind of job over the weekend. Pair a Scout who knows the job with one who\'s learning it.', 'Ask before you assign. Someone may need a different job because of an injury, an allergy, a disability or their faith.'])
+  tips=['First names or nicknames are enough.', 'Helping another patrol or Webelos unit for 4b? Choose "Campout for 4b" in the list above, and share the [gear checklists](gear-checklist.html) too.', 'Give everyone a turn at every kind of job over the weekend. Pair a Scout who knows the job with one who\'s learning it.', 'Ask before you assign. Someone may need a different job because of an injury, an allergy, a disability or their faith.'])
 
 S('camping-menu', 'Camping merit badge menu and food list', 'Two breakfasts, three lunches and two suppers for your patrol, with a food list and a way to protect the food.',
-  [(CAMP, '8c', '8c'), (CAMP, '4b', '4b')],
+  [(CAMP, '8c', '8c')],
   'prepare a camp menu of two breakfasts, three lunches and two suppers. Explain how it would differ from a backpacking or float trip menu, give recipes, make a food list for your patrol, and discuss how to protect food from bad weather, animals and contamination.',
   [R(F('Campout', 'camp', 6), F('How many people', 'people', 2, kind='num'), F('Allergies and other food needs', 'needs', 4)),
    H('Menu', 'Requirement 8d has you cook at least one breakfast, one lunch and one dinner from this menu. One of them must be a trail meal on a lightweight stove, so tick the one you choose.'),

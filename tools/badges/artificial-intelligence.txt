@@ -145,6 +145,7 @@ Examples: "Quiz me with 10 multiple-choice questions on the water cycle for 7th 
 
 @item 7 | AI project or lesson
 @todo do ONE with your counselor's approval: (a) plan and build an AI project based on your interests or a community need, including its goals, the data it needs and ethical concerns, then share how you made it; or (b) design and teach a short AI lesson to your patrol or a group of Scouts, with an AI-generated, age-appropriate explanation of AI, everyday and workplace examples, and an interactive demo of using AI for school, Scouting or advancement.
+> **Sheets to print or fill in:** [Teaching plan](sheets/teaching-plan.html), [AI project plan](sheets/ai-project-plan.html)
 Project ideas for (a): train an image classifier with Google's free Teachable Machine to sort recyclables, or build a simple chatbot that answers troop FAQs. For (b), the "AI or Not?" practice game above makes a good opener.
 
 @section 8 | Careers | Pick one.

@@ -96,6 +96,7 @@ Oils and added sugars pack a lot of calories with few other nutrients. Too much 
 
 @item 2c | Five days of activity and calories
 @todo track your daily activity and calorie needs for five days, then discuss an appropriate one-day meal plan for yourself with your counselor, based on MyPlate.
+> **Sheet to print or fill in:** [Five days of activity and energy](sheets/activity-energy.html)
 Write down each day's activity (school, sports, Scouting, screen time) and use the MyPlate Plan tool to see how calorie needs change with activity. Then build a one-day plan that fits.
 
 @item 2d | Your eating habits
@@ -151,10 +152,12 @@ Most of what we call flavor is smell, which is why food tastes bland when you ha
 
 @item 4a-c | Plan, shop and discuss home meals
 @todo plan three days of meals (three breakfasts, three lunches, three dinners) plus one dessert for yourself and at least one adult using MyPlate, with special needs and food safety in mind; list equipment; find recipes, make a shopping list and figure the cost of each meal; and discuss it all with your counselor.
+> **Sheets to print or fill in:** [Recipe card](sheets/recipe-card.html), [Three days of home menus](sheets/home-menu.html)
 A spreadsheet works well: one row per meal, with the recipe, ingredients, amounts and cost. Check your pantry before you shop. Choose meals your family likes from any kitchen in the world: MyPlate works for tacos, dal and rice, stir-fry or spaghetti.
 
 @item 4d-f | Cook, time and evaluate home meals
 @todo using at least five of the ten cooking methods from requirement 3, cook and serve one breakfast, one lunch, one dinner and one dessert from your plan to yourself and at least one adult; time each meal to be ready on schedule and have an adult verify it to your counselor; and after each meal, get feedback on presentation and taste, evaluate it yourself and discuss what you learned.
+> **Sheet to print or fill in:** [Meal review](sheets/meal-review.html)
 The meals can be on different days, and the adult doesn't have to be the same each time. Count your methods before you cook to be sure you'll reach five.
 @show
 - Cook the real meals at home and serve them, with an adult nearby.
@@ -164,6 +167,7 @@ The meals can be on different days, and the adult doesn't have to be the same ea
 
 @item 5a-c | Plan, shop and discuss camp menu
 @todo plan two breakfasts, one lunch, one dinner, one snack and one dessert for your patrol or a group of up to eight youth (including you), with special needs and food safety in mind; list equipment; find or create recipes and scale them to the group; make a shopping list and budget with the per-person cost; and discuss it with your counselor.
+> **Sheet to print or fill in:** [Camp cooking menu](sheets/camp-menu.html)
 To scale a recipe, divide the number of people by the number the recipe serves and multiply each ingredient. A recipe for 4 scaled for 8 means doubling everything.
 Before you settle the menu, ask each person about allergies, foods they avoid for health or faith, and whether they eat meat. If the needs are very different, build a meal with choices, like a rice bowl or taco bar, and keep meat and allergens in their own pots with their own spoons.
 @q The total food cost is $96 for 8 Scouts. What's the per-person cost?
@@ -177,6 +181,7 @@ Before you settle the menu, ask each person about allergies, foods they avoid fo
 
 @item 5f-h | Evaluate, clean up and Leave No Trace
 @todo after each meal, collect feedback and evaluate it yourself; lead the cleanup of equipment, utensils and the site, and properly store or dispose of leftovers, dishwater and trash; and discuss how you followed Leave No Trace and the Outdoor Code.
+> **Sheet to print or fill in:** [Meal review](sheets/meal-review.html)
 !html <figure class="fig"><img src="assets/fig/three-pot.svg" alt="Three pots for camp dishwashing: wash in soapy water, rinse in clean water, sanitize" loading="lazy"><figcaption>Set the pots up in order and work down the line.</figcaption></figure>
 A three-pot dishwashing setup works well: hot soapy wash water, hot rinse water, and a sanitizing rinse. Strain food bits out of dishwater and pack them out with the trash, then scatter the strained water at least 200 feet from water, or as your camp's rules say.
 !play r-dishes
@@ -185,10 +190,12 @@ A three-pot dishwashing setup works well: hot soapy wash water, hot rinse water,
 
 @item 6a-c | Plan trail meals
 @todo plan one day of trail meals (breakfast, lunch, dinner and a snack) for three to five people, light and needing no refrigeration; list equipment; make a shopping list with amounts and cost; and discuss it with your counselor, including how you'll repackage food to cut bulk, weight and trash.
+> **Sheet to print or fill in:** [Trail and backpacking menu](sheets/trail-menu.html)
 Good trail foods: oatmeal packets, tortillas, peanut butter, foil-pouch tuna or chicken, instant rice or couscous, dried fruit, trail mix. Repackage into zip bags, label them, and leave cardboard boxes at home.
 
 @item 6d-e | Cook on the trail and evaluate
 @todo on a trail hike or backpacking trip, prepare and serve two meals and a snack from your plan, with at least one meal cooked over a fire or an approved trail stove with supervision; then collect feedback, evaluate and discuss.
+> **Sheet to print or fill in:** [Meal review](sheets/meal-review.html)
 @show
 - Cook and serve the real trail meals on a hike or backpacking trip, with supervision.
 - Test one meal in the backyard with only the gear you would carry.

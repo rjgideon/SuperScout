@@ -133,6 +133,7 @@ A blown fuse has a broken strip or a darkened window. A tripped breaker sits in 
 
 @item 7 | Floor plan wiring diagram
 @todo draw a floor plan of one room showing its lights, switches and outlets, and which fuse or breaker protects each.
+> **Sheet to print or fill in:** [Room wiring plan](sheets/room-wiring-plan.html)
 Use standard symbols (a circle with two lines for an outlet, an "S" for a switch, a circle with an X or a labeled circle for a light). With a parent or guardian, switch off one breaker at a time and use a plug-in night light or lamp to see which outlets go dark.
 
 @section 8 | Your electric bill | Read the meter and save energy.
