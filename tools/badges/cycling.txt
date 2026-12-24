@@ -39,7 +39,7 @@ Try them on two streets where the drivers react to you.
 @item 1b | First aid on a ride
 @todo show your counselor that you know first aid for cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites and snakebite.
 First, get off the road or trail, and send someone each way to warn other riders.
-Go by what the person **feels and tells you** before you go by color. Redness or paleness can be hard to see, above all on brown or black skin. Check the inside of the lower lip, the gums, the palms and the nail beds.
+Go by what the person **feels and tells you** before you go by color. Redness or paleness can be hard to see, above all on darker skin. Check the inside of the lower lip, the gums, the palms and the nail beds.
 |Problem|What to do|
 |Cuts and scratches|Gloves on. Press with a clean cloth until the bleeding stops. Rinse with clean water, wash around it with soap, cover it. Grit that won't rinse out needs a clinic|
 |Blister|Stop and cover it with a soft pad. Leave it whole if you can. Check your gloves and shoes|

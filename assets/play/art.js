@@ -84,6 +84,17 @@
     { skin: '#E0AC7E', hair: '#1E1510', style: 'short', glasses: true }, { skin: '#6B4329', hair: '#1E1510', style: 'braids', cloth: '#F2B632' }, { skin: '#A9714B', hair: '#1E1510', style: 'patka', cloth: '#B4531A' },
     { skin: '#F2C9A5', hair: '#5A3A1E', style: 'curls', aid: true }, { skin: '#8A5A3B', hair: '#1E1510', style: 'locs' }, { skin: '#C98F62', hair: '#3A2A20', style: 'fade' }, { skin: '#6B4329', hair: '#1E1510', style: 'puffs', glasses: true }
   ];
+  /* The same hair on a small round head: cx, cy is the middle of the face and r its radius.
+     Put .b before the body and .f right after the plain face. A.styleFor picks a style, so one person always looks the same. */
+  A.hairOn = function (cx, cy, r, style, c, cloth) {
+    var H = A.hair(style, c, cloth), k = Math.round(r / 63 * 1000) / 1000;
+    function put(x) { return x ? '<g transform="translate(' + Math.round((cx - 180 * k) * 100) / 100 + ' ' + Math.round((cy - 119 * k) * 100) / 100 + ') scale(' + k + ')">' + x + '</g>' : ''; }
+    return { b: put(H.b), f: put(H.f) };
+  };
+  A.styleFor = function (skin, n, hair) {
+    var L = hair && lum(hair) > 0.52 && lum(hair) < 0.8 && !/^#(B5702A|B98A4A)$/i.test(hair) ? ['bun', 'short', 'curls'] : lum(skin) > 0.72 ? ['long', 'short', 'bun', 'curls'] : lum(skin) > 0.52 ? ['hijab', 'short', 'long', 'curls', 'bun', 'patka'] : ['coils', 'braids', 'fade', 'locs', 'puffs', 'short'];
+    return L[n % L.length];
+  };
   A.who = function (i, o) { return Object.assign({}, A.people[i % A.people.length], o); };
   /* A whole small person for cards, 150 x 170: standing, or seated in a wheelchair.
      o: {who (someone from A.people), shirt, pants, sleeves, arms, legs (paths), head (transform), chair, x (anything drawn in front)} */

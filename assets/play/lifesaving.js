@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: art.js think.js
 /* Activities for Lifesaving. Nothing here teaches an in-water rescue: that is learned in person, from a trained counselor. */
 (function () {
   "use strict";
@@ -17,7 +17,8 @@
     var s = '<g transform="translate(' + n1(cx) + " " + n1(cy) + ')">', e = '<circle cx="-4" cy="-1" r="1.7" fill="' + INK + '"/><circle cx="5" cy="-1" r="1.7" fill="' + INK + '"/>';
     if (mood === "gasp") return s + '<circle r="12" fill="' + o.h + '"/><path d="M-10 6A12 12 0 0 0 10 6Q12-3 5-6Q0-8-5-6Q-12-3-10 6z" fill="' + o.s + '"/><path d="M-6-3h4M3-3h4" stroke="' + INK + '" stroke-width="1.8"/><ellipse cx="0.500" cy="5" rx="3.400" ry="3" fill="#5A1F18"/><path d="M-8-9q3 6 1 9" stroke="' + o.h + '" stroke-width="2.500" fill="none"/></g>';
     if (mood === "back") return s + '<circle r="12" fill="' + o.h + '"/></g>';
-    s += '<circle r="12" fill="' + o.s + '"/><path d="M-12 0A12 12 0 0 1 12 0Q9-7 0-6Q-8-6-12 0z" fill="' + o.h + '"/>' + e;
+    var H = SS.art.hairOn(0, 0, 12, o.t || SS.art.styleFor(o.s, SUIT.indexOf(o.c) + 1, o.h), o.h, o.c);
+    s += H.b + '<circle r="12" fill="' + o.s + '"/>' + H.f + e;
     if (mood === "yell") return s + '<ellipse cx="0.500" cy="6" rx="4" ry="4" fill="#5A1F18"/></g>';
     if (mood === "tired") return s + '<path d="M-3 6h7" stroke="' + INK + '" stroke-width="1.800"/></g>';
     return s + '<path d="M-4 4q4.500 5 9 0" stroke="' + INK + '" stroke-width="1.800" fill="none"/></g>';

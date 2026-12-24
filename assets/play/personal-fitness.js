@@ -5,10 +5,10 @@
   var h = SS.h, INK = "#1B1F1D";
   var P = {
     kofi: { s: "#6B4226", h: "#15100E", c: "#1F6B45", l: "#17406B" },
-    lin: { s: "#F0C8A0", h: "#1E1712", c: "#B4531A", l: "#3A4A5C" },
-    ana: { s: "#B87B50", h: "#3A2417", c: "#5B3A8E", l: "#1F4D3A" },
-    idris: { s: "#8A5A3B", h: "#1B1210", c: "#A6321C", l: "#17406B" },
-    marisol: { s: "#D9A273", h: "#5B3A1E", c: "#17406B", l: "#3A4A5C" },
+    lin: { s: "#F0C8A0", h: "#1E1712", c: "#B4531A", l: "#3A4A5C", t: "bun" },
+    ana: { s: "#B87B50", h: "#3A2417", c: "#5B3A8E", l: "#1F4D3A", t: "cover", k: "#17406B" },
+    idris: { s: "#8A5A3B", h: "#1B1210", c: "#A6321C", l: "#17406B", t: "locs" },
+    marisol: { s: "#D9A273", h: "#5B3A1E", c: "#17406B", l: "#3A4A5C", t: "tail" },
     tuan: { s: "#E3B98C", h: "#201813", c: "#2F6B50", l: "#17406B" }
   };
   function n1(x) { return Math.round(x * 10) / 10; }
@@ -19,7 +19,10 @@
   function head(x, y, o, mood) {
     var m = { calm: '<path d="M5 5q3 2 5.500 0" stroke="#1B1F1D" stroke-width="1.700" fill="none" stroke-linecap="round"/>', talk: '<ellipse cx="8" cy="5.500" rx="2.600" ry="2.200" fill="#5A1F18"/>', sing: '<ellipse cx="8" cy="5.500" rx="3" ry="3.600" fill="#5A1F18"/>', puff: '<ellipse cx="8.500" cy="5.500" rx="2.800" ry="3" fill="#5A1F18"/><path d="M2 -7l5 1.500" stroke="#1B1F1D" stroke-width="1.500"/>', gasp: '<ellipse cx="8" cy="6" rx="3.600" ry="4.200" fill="#5A1F18"/><path d="M2 -8l6 3" stroke="#1B1F1D" stroke-width="1.600"/>', sore: '<path d="M5 7q3-3 5.500 0" stroke="#1B1F1D" stroke-width="1.700" fill="none" stroke-linecap="round"/><path d="M2 -7l6 2" stroke="#1B1F1D" stroke-width="1.500"/>', sleepy: '<ellipse cx="8" cy="6" rx="2.400" ry="3" fill="#5A1F18"/>' }[mood || "calm"];
     var eye = mood === "sleepy" ? '<path d="M3 -1.500h5" stroke="#1B1F1D" stroke-width="1.800" stroke-linecap="round"/>' : '<circle cx="6" cy="-2" r="1.700" fill="#1B1F1D"/>';
-    return '<g transform="translate(' + n1(x) + " " + n1(y) + ')"><circle r="12.500" fill="' + o.s + '"/><path d="M11 -5.500A12.500 12.500 0 1 0 -8 9.500Q-9 2-4 -3Q4 -4 11 -5.500z" fill="' + o.h + '"/><circle cx="-3.500" cy="1.500" r="2.800" fill="' + o.s + '"/>' + eye + m + "</g>";
+    /* the back of the hair: a tail, a bun, locs, or a head covering. No t means short hair */
+    var bk = { tail: '<path d="M-10 0Q-18 5-16 20" stroke="' + o.h + '" stroke-width="7" fill="none" stroke-linecap="round"/>', bun: '<circle cx="-12" cy="-9" r="6" fill="' + o.h + '"/>', locs: '<path d="M-10 2L-13 18M-6 4L-8 19M-2 6L-3 18" stroke="' + o.h + '" stroke-width="3.600" fill="none" stroke-linecap="round"/>' }[o.t] || "";
+    var hr = o.t === "cover" ? '<path d="M10 -10Q0 -18-10 -12Q-17 -4-14 9L-17 18L6 17Q4 12 1 10Q-3 2 1 -5Q4 -9 10 -10z" fill="' + o.k + '"/>' : '<path d="M11 -5.500A12.500 12.500 0 1 0 -8 9.500Q-9 2-4 -3Q4 -4 11 -5.500z" fill="' + o.h + '"/><circle cx="-3.500" cy="1.500" r="2.800" fill="' + o.s + '"/>';
+    return '<g transform="translate(' + n1(x) + " " + n1(y) + ')">' + bk + '<circle r="12.500" fill="' + o.s + '"/>' + hr + eye + m + "</g>";
   }
   /* runner in side view, feet near y = 0. t is the moment in the stride, big is 0 (standing) to 1 (fast) */
   function runner(o, t, big, mood) {

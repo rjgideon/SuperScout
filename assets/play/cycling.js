@@ -40,7 +40,8 @@
   /* head facing right with a helmet; tilt in degrees, + tips it back */
   function headSide(x, y, i, o) {
     o = o || {}; var t = -(o.tilt || 0);
-    return g(x, y, o.s || 1, '<path d="M-4 6L-3 16L6 16L6 8z" fill="' + SKIN[i] + '"/>' + circ(0, 0, 12, SKIN[i]) + '<path d="M11.500 0q4 2 1 4z" fill="' + SKIN[i] + '"/>' + '<path d="M-12 1A12 12 0 0 1 2-12L0-3L-5 0L-6 8Q-12 7-12 1z" fill="' + HAIR[i] + '"/>' + circ(-2, 2, 2.6, SKIN[i], ' stroke="#00000033"') + circ(7, -1, 1.600, INK) + '<path d="M6 6q3 1.500 5-.5" stroke="' + INK + '" stroke-width="1.500" fill="none"/>' +
+    var tail = i === 1 ? '<path d="M-9 4L-13 19M-6 6L-8 20" stroke="' + HAIR[i] + '" stroke-width="3.600" fill="none" stroke-linecap="round"/>' : i === 4 ? '<path d="M-10 3Q-17 8-15 22" stroke="' + HAIR[i] + '" stroke-width="6" fill="none" stroke-linecap="round"/>' : "";
+    return g(x, y, o.s || 1, tail + '<path d="M-4 6L-3 16L6 16L6 8z" fill="' + SKIN[i] + '"/>' + circ(0, 0, 12, SKIN[i]) + '<path d="M11.500 0q4 2 1 4z" fill="' + SKIN[i] + '"/>' + '<path d="M-12 1A12 12 0 0 1 2-12L0-3L-5 0L-6 8Q-12 7-12 1z" fill="' + HAIR[i] + '"/>' + circ(-2, 2, 2.6, SKIN[i], ' stroke="#00000033"') + circ(7, -1, 1.600, INK) + '<path d="M6 6q3 1.500 5-.5" stroke="' + INK + '" stroke-width="1.500" fill="none"/>' +
       (o.bare ? "" : '<g transform="rotate(' + t + ')"><path d="M-14-3Q-15-18 1-18Q13-17 14.500-5Q0-8-14-3z" fill="' + (o.hel || "#F2B632") + '" stroke="' + INK + '" stroke-width="1.600"/><path d="M-6-15q8-2 13 4M-10-10q6-3 12-2" stroke="' + INK + '" stroke-width="1.400" fill="none"/></g>' + '<path d="M7-7L0 5L-8-4M0 5L3 12" stroke="' + INK + '" stroke-width="1.500" fill="none"/>')) ;
   }
   /* rider on that bike */

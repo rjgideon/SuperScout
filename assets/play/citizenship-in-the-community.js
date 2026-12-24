@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: art.js think.js
 /* Citizenship in the Community activities. Towns, people, prices and scores in these games are made up. */
 (function () {
   "use strict";
@@ -14,6 +14,7 @@
     else if (o.t === "cap") s += '<path d="M-14-3A14 14 0 0 1 14-3q-14-5-28 0z" fill="' + o.h + '"/><path d="M8-6q12 0 15 5l-14-1z" fill="' + o.h + '"/>';
     else if (o.t === "hat") s += '<path d="M-10-6q1-13 10-13T10-6z" fill="' + o.h + '"/><path d="M-20-5q20-6 40 0-20 5-40 0z" fill="' + o.h + '"/>';
     else if (o.t === "short") s += '<path d="M-14-1A14 14 0 0 1 14-1Q9-8 2-8-8-8-14-1z" fill="' + o.h + '"/>';
+    else if (o.t !== "gray") { var H = SS.art.hairOn(0, 0, 14, o.t, o.h, o.k); s = H.b + s + H.f; }
     else s += '<path d="M-14 0q-1-6 2-9M14 0q1-6-2-9" stroke="' + (o.h || "#8A96A0") + '" stroke-width="3.500" fill="none" stroke-linecap="round"/>';
     s += '<circle cx="-5" cy="0" r="1.900" fill="' + INK + '"/><circle cx="5" cy="0" r="1.900" fill="' + INK + '"/>';
     if (o.g) s += '<circle cx="-5" cy="0" r="4.500" fill="none" stroke="' + INK + '" stroke-width="1.500"/><circle cx="5" cy="0" r="4.500" fill="none" stroke="' + INK + '" stroke-width="1.500"/>';
@@ -136,9 +137,9 @@
       f: function (p) { return 78 - Math.max(0, p.c - 10) * 1.4 - (p.late ? 35 : 0) + Math.min(p.t, 30) * .8 - Math.max(0, p.l - 15); }, no: function (p) { return p.late ? "Ten at night is when I’m trying to sleep." : "All that noise, and hardly a tree between it and my window."; } },
     { id: "fern", n: "Fern", who: "Runs the corner store", o: { s: SKIN[5], h: "#5A6B78", t: "gray", c: "#1F4D3A", g: 1 }, say: "“Give me twenty parking spaces.”", why: "“My customers circle the block and give up.” Then a pause: “Honestly, people walking past my door would be just as good.” A few spaces, plus things that draw people in, could work.",
       f: function (p) { return 28 + Math.min(p.k, 20) * 2 + Math.min(p.p + p.c, 50) * .5; }, no: function () { return "I don’t see how this brings one more person to my door."; } },
-    { id: "dayo", n: "Dayo", who: "Civil engineer, uses a wheelchair", o: { s: SKIN[3], h: "#1B1F1D", t: "short", c: "#7B5EA7" }, say: "“Paths first. Everything else second.”", why: "“Grass and gravel stop wheels cold: my chair, strollers, delivery carts, little kids on bikes. Build it so everybody can get in, or don’t call it public.” Good paths come first. Some light and shade help too.",
+    { id: "dayo", n: "Dayo", who: "Civil engineer, uses a wheelchair", o: { s: SKIN[3], h: "#1B1F1D", t: "locs", c: "#7B5EA7" }, say: "“Paths first. Everything else second.”", why: "“Grass and gravel stop wheels cold: my chair, strollers, delivery carts, little kids on bikes. Build it so everybody can get in, or don’t call it public.” Good paths come first. Some light and shade help too.",
       f: function (p) { return p.p * 2.4 + (p.l >= 10 ? 15 : 0) + Math.min(p.t, 20) * .4; }, no: function () { return "Half the block still can’t get past the sidewalk."; } },
-    { id: "rosa", n: "Rosa", who: "Retired city bus mechanic", o: { s: SKIN[1], h: "#8A96A0", t: "curl", c: "#A6321C" }, say: "“Spend as little as you can.”", why: "“The city built a fountain in 1998. It was beautiful. Nobody paid to fix the pump, and it’s been a planter ever since.” Rosa isn’t against building. They want money set aside to look after it, and a smaller bill.",
+    { id: "rosa", n: "Rosa", who: "Retired city bus mechanic", o: { s: SKIN[1], h: "#8A96A0", t: "bun", c: "#A6321C" }, say: "“Spend as little as you can.”", why: "“The city built a fountain in 1998. It was beautiful. Nobody paid to fix the pump, and it’s been a planter ever since.” Rosa isn’t against building. They want money set aside to look after it, and a smaller bill.",
       f: function (p) { return 90 - Math.max(0, sum(p) - 50) * 1.1 + Math.min(p.u, 20) * 1.5 - (p.u < 10 ? 25 : 0); }, no: function (p) { return p.u < 10 ? "And who pays to fix it when it breaks?" : "That’s every dollar we have. What if a storm hits?"; } },
     { id: "bash", n: "Bashir", who: "Grows vegetables on a fire escape", o: { s: SKIN[2], h: "#1B1F1D", t: "curl", c: "#2F6B50", g: 1 }, say: "“Please, no more pavement.”", why: "“That corner was hot enough last August to wilt lettuce in an hour.” Trees and beds, someone to water them, and as little parking as possible.",
       f: function (p) { return 22 + Math.min(p.t, 30) * 1.8 + (p.u >= 10 ? 10 : 0) - Math.max(0, p.k - 10) * 1.5; }, no: function (p) { return p.t < 20 ? "Where’s the shade?" : "You’ve planted trees and then paved around them."; } }];
@@ -448,7 +449,7 @@
   function office(o) {
     var s = '<svg viewBox="0 0 480 190" aria-hidden="true"><rect width="480" height="190" fill="#F3EDDD"/><rect y="150" width="480" height="40" fill="#C9B99A"/><rect x="28" y="20" width="150" height="86" fill="#fff" stroke="#1B1F1D" stroke-width="3"/><path d="M36 60Q70 40 100 66T170 54" stroke="#7FB3D6" stroke-width="10" fill="none"/><path d="M36 88h136M70 26v74M130 26v74" stroke="#8A96A0" stroke-width="3"/><circle cx="130" cy="60" r="8" fill="#A6321C"/>';
     s += '<circle cx="424" cy="42" r="24" fill="#fff" stroke="#1B1F1D" stroke-width="3"/><path d="M424 42V' + (o.late ? 58 : 26) + 'M424 42l12 6" stroke="#1B1F1D" stroke-width="4" stroke-linecap="round"/>';
-    s += person(340, 158, .95, { s: SKIN[2], h: "#8A96A0", t: "short", c: "#17406B", m: o.m, g: 1 }, o.m > 0 ? "wave" : "") + person(196, 164, .85, { s: SKIN[1], h: "#1B1F1D", t: "curl", c: "#2F6B50", m: 1 }, "carry") + person(136, 164, .95, { s: SKIN[1], h: "#5E3F28", t: "short", c: "#B4531A", m: 1 });
+    s += person(340, 158, .95, { s: SKIN[2], h: "#8A96A0", t: "short", c: "#17406B", m: o.m, g: 1 }, o.m > 0 ? "wave" : "") + person(196, 164, .85, { s: SKIN[1], h: "#1B1F1D", t: "hijab", k: "#17406B", c: "#2F6B50", m: 1 }, "carry") + person(136, 164, .95, { s: SKIN[1], h: "#5E3F28", t: "long", c: "#B4531A", m: 1 });
     s += '<rect x="262" y="126" width="180" height="12" rx="3" fill="#7A5530" stroke="#1B1F1D" stroke-width="2"/><path d="M276 138v34M430 138v34" stroke="#7A5530" stroke-width="8"/>';
     if (o.pipe) s += '<rect x="384" y="108" width="44" height="18" rx="3" fill="#8A96A0" stroke="#1B1F1D" stroke-width="2"/><ellipse cx="428" cy="117" rx="5" ry="9" fill="#1B1F1D"/>';
     return s + "</svg>";

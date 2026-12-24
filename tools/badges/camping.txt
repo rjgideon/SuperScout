@@ -54,7 +54,7 @@ Weather decides what you pack, where you pitch, and whether you go at all.
 
 @item 1c | First aid for camp injuries and illnesses
 @todo show that you know the first aid for these, and how to prevent them: hypothermia, frostbite, heat reactions, dehydration, altitude sickness, insect stings, tick bites, snakebite, blisters and hyperventilation.
-Go by what the person **feels and tells you** first. Color changes are easy to miss, above all on brown or black skin and by headlamp. When color matters, look where skin is lighter: inside the lower lip, the gums, the palms and the nail beds.
+Go by what the person **feels and tells you** first. Color changes are easy to miss, above all on darker skin and by headlamp. When color matters, look where skin is lighter: inside the lower lip, the gums, the palms and the nail beds.
 |Problem|What you might see|What to do|How to prevent it|
 |Hypothermia|Shivering, clumsy hands, getting quiet. **Confusion, or shivering that stops, is an emergency**|Out of wind and wet, dry clothes, hat, sleeping bag. Warm slowly. Sips of a warm, caffeine-free drink if wide awake. **Call 911** for confusion, a glassy stare or no more shivering|Stay dry, eat, wear a hat, change wet clothes|
 |Frostbite|Cold, numb skin that feels firm or waxy. The patch may turn white, gray, yellow, blue, purple, red or brown, and a change can be hard to see on darker skin|Take off wet things and rings. Warm it in lukewarm water, about 99 to 104°F. Don't rub it, and don't warm it if it might freeze again|Dry socks and mittens, loose boots, buddy checks of ears and noses|

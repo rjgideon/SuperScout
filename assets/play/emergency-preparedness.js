@@ -9,8 +9,8 @@
   function svg(w, ht, inner) { return '<svg viewBox="0 0 ' + w + ' ' + ht + '" font-family="Arial, sans-serif">' + inner + '</svg>'; }
   /* a small round person seen from the front: x,y is the feet */
   function person(x, y, skin, shirt, k, extra) {
-    k = k || 1;
-    return '<g transform="translate(' + N(x) + ' ' + N(y) + ') scale(' + k + ')" stroke-linecap="round"><path d="M-3.5 -9V-1M3.5 -9V-1" stroke="#33404A" stroke-width="5"/><path d="M-5 -20l-4 8M5 -20l4 8" stroke="' + skin + '" stroke-width="3.6"/><rect x="-7" y="-24" width="14" height="17" rx="6" fill="' + shirt + '"/><circle cx="0" cy="-31" r="7.2" fill="' + skin + '" stroke="#4A3324" stroke-width="1"/><path d="M-7 -32q0-8 7-8t7 8q-3-4-7-4t-7 4z" fill="#2E211A"/>' + (extra || '') + '</g>';
+    k = k || 1; var H = SS.art.hairOn(0, -31, 7.2, SS.art.styleFor(skin, parseInt(shirt.slice(1), 16) % 7), "#2E211A", shirt === "#17406B" ? "#B4531A" : "#17406B");
+    return '<g transform="translate(' + N(x) + ' ' + N(y) + ') scale(' + k + ')" stroke-linecap="round">' + H.b + '<path d="M-3.5 -9V-1M3.5 -9V-1" stroke="#33404A" stroke-width="5"/><path d="M-5 -20l-4 8M5 -20l4 8" stroke="' + skin + '" stroke-width="3.6"/><rect x="-7" y="-24" width="14" height="17" rx="6" fill="' + shirt + '"/><circle cx="0" cy="-31" r="7.2" fill="' + skin + '" stroke="#4A3324" stroke-width="1"/>' + H.f + (extra || '') + '</g>';
   }
   /* a row of toggle or pick-one chips. opts: [{id,t}], get(id)->bool, tap(id) */
   function chips(label, opts, get, tap) {

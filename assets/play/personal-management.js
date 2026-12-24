@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: art.js think.js
 /* Activities for Personal Management. Every price, rate and market in here is made up for the game, and the pages say so.
    Nothing a player sets is stored or sent, apart from the star count that play.js keeps in the browser. */
 (function () {
@@ -21,7 +21,8 @@
   function face(x, y, s, i, mood) {
     var sk = SKIN[i % 5], hr = HAIR[(i * 2 + 1) % 5], sh = SHIRT[(i * 3 + 1) % 5];
     var m = mood === "sad" ? '<path d="M-7 12q7-6 14 0" stroke="' + INK + '" stroke-width="2.200" fill="none" stroke-linecap="round"/>' : mood === "wow" ? '<ellipse cy="11" rx="4" ry="5" fill="#5A1F18"/>' : mood === "flat" ? '<path d="M-6 11h12" stroke="' + INK + '" stroke-width="2.200" stroke-linecap="round"/>' : '<path d="M-8 8q8 9 16 0" stroke="' + INK + '" stroke-width="2.200" fill="none" stroke-linecap="round"/>';
-    return '<g transform="translate(' + x + " " + y + ") scale(" + s + ')"><path d="M-38 62Q-36 32-10 30H10Q36 32 38 62z" fill="' + sh + '"/><rect x="-8" y="16" width="16" height="20" rx="7" fill="' + sk + '"/><circle cy="1" r="23" fill="' + sk + '"/><path d="M-24 2Q-26-26 0-26T24 2Q17-10 4-11Q-14-12-24 2z" fill="' + hr + '"/><circle cx="-8" cy="1" r="2.400" fill="' + INK + '"/><circle cx="8" cy="1" r="2.400" fill="' + INK + '"/>' + m + "</g>";
+    var H = SS.art.hairOn(0, 1, 23, SS.art.styleFor(sk, i, hr), hr, SHIRT[(i * 3 + 3) % 5]);
+    return '<g transform="translate(' + x + " " + y + ") scale(" + s + ')">' + H.b + '<path d="M-38 62Q-36 32-10 30H10Q36 32 38 62z" fill="' + sh + '"/><rect x="-8" y="16" width="16" height="20" rx="7" fill="' + sk + '"/><circle cy="1" r="23" fill="' + sk + '"/>' + H.f + '<circle cx="-8" cy="1" r="2.400" fill="' + INK + '"/><circle cx="8" cy="1" r="2.400" fill="' + INK + '"/>' + m + "</g>";
   }
   function find(host, re) { return [].filter.call(host.querySelectorAll("button"), function (x) { return re.test(x.textContent) && !x.disabled; })[0]; }
   function press(host, re, assert) { var b = find(host, re); if (!b) { assert(false, "no button " + re); return false; } b.click(); return true; }

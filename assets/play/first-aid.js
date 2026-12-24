@@ -15,8 +15,9 @@
   function limb(parts) { return parts.map(function (p) { return P(p[0], A.dark(p[2]), p[1] + 5); }).join("") + parts.map(function (p) { return P(p[0], p[2], p[1]); }).join(""); }
   function face(x, y, r, skin, hair, o) {
     o = o || {}; var d = A.dark(skin), e = o.eyes === "shut" ? P("M-12 2q4 3 8 0M4 2q4 3 8 0", "#1B1F1D", 2.4) : C(-8, 1, 2.6, "#1B1F1D") + C(8, 1, 2.6, "#1B1F1D");
-    return '<g transform="translate(' + x + " " + y + ") rotate(" + (o.rot || 0) + ") scale(" + r / 22 + ')">' + C(-22, 2, 4, skin, d) + C(22, 2, 4, skin, d) + C(0, 0, 22, skin, d, 2.5) +
-      '<path d="M-21-3C-24-26-8-29 2-27 18-26 25-14 21-3 14-13 2-15-6-13-14-11-18-8-21-3z" fill="' + hair + '"/>' + e +
+    var H = A.hairOn(0, 0, 22, o.t || A.styleFor(skin, K.indexOf(skin) + hair.charCodeAt(1), hair), hair, "#2F6FA8");
+    return '<g transform="translate(' + x + " " + y + ") rotate(" + (o.rot || 0) + ") scale(" + r / 22 + ')">' + H.b + C(-22, 2, 4, skin, d) + C(22, 2, 4, skin, d) + C(0, 0, 22, skin, d, 2.5) +
+      H.f + e +
       P({ ok: "M-7 10q7 6 14 0", sad: "M-6 13q6-5 12 0", open: "M-5 10q5 7 10 0z", flat: "M-5 12h10" }[o.mouth || "flat"], "#7A2E22", 2.6, o.mouth === "open" ? "#7A2E22" : "none") + "</g>";
   }
   function done(body, api, stars, head, html, again) {
@@ -28,7 +29,7 @@
   SS.add("fam-alike", SS.detect({
     title: "Look-alikes", intro: "Six people whose trouble looks like something else. You only have time for a few checks. Pick the ones that would tell the two apart, then decide.",
     cases: [
-      { name: "Noon on the switchbacks", checks: 4, art: bust({ skin: K[2], hair: "#1E1510", shirt: "#2F6B50", mood: "worry" }, "#FBE6AE"),
+      { name: "Noon on the switchbacks", checks: 4, art: bust({ skin: K[2], hair: "#1E1510", style: "hijab", cloth: "#5B3A8E", shirt: "#2F6B50", mood: "worry" }, "#FBE6AE"),
         story: "It’s 88°F. Nadia has a headache and feels sick to the stomach. Everyone says, “Heat! Drink more water!” What else could it be?",
         clues: [
           { t: "How much has Nadia had to drink?", say: "Six big bottles since breakfast. “I’m not even thirsty. I just kept sipping.”", key: true },
@@ -48,7 +49,7 @@
             { t: "Send Nadia back to the tent for a nap until the headache fades", why: "Never leave Nadia alone. If confusion starts, someone has to see it." }] }],
         after: "Call 911 for confusion, throwing up again and again, a collapse or a seizure. To prevent it, drink when you’re thirsty and eat salty food on long, hot days.",
         src: a("AAFP: exercise-associated hyponatremia", "https://www.aafp.org/pubs/afp/issues/2021/0215/p252.html") + "; Red Cross wilderness first aid guide" },
-      { name: "The long flag ceremony", checks: 3, art: bust({ skin: K[0], hair: "#6B4423", shirt: "#B4531A", mood: "faint", pale: true }),
+      { name: "The long flag ceremony", checks: 3, art: bust({ skin: K[0], hair: "#6B4423", style: "long", shirt: "#B4531A", mood: "faint", pale: true }),
         story: "It’s hot, and everyone has been standing still for 20 minutes. Marcus folds up and lands on the grass.",
         clues: [
           { t: "What happened just before?", say: "The Scout in the next spot says, “Marcus got sweaty, looked washed out and said everything was turning gray.”", key: true },
@@ -130,7 +131,7 @@
             { t: "Rub in some muscle cream and see how it feels tomorrow", why: "Tingling means a nerve or blood supply may be in trouble. That won’t wait for tomorrow." }] }],
         after: "A strain is a pulled muscle, and it usually gets better with rest, wrapped ice, a snug wrap and raising it. If a growing Scout can’t use the arm or leg, get it X-rayed.",
         src: rc("fractures", "fractures") + "; " + a("Mayo Clinic: fractures", "https://www.mayoclinic.org/first-aid/first-aid-fractures/basics/art-20056641") },
-      { name: "Backstage, two minutes to go", checks: 4, art: bust({ skin: K[4], hair: "#1E1510", shirt: "#5B3A8E", mood: "panic" }, "#E9E2F2"),
+      { name: "Backstage, two minutes to go", checks: 4, art: bust({ skin: K[4], hair: "#1E1510", style: "locs", shirt: "#5B3A8E", mood: "panic" }, "#E9E2F2"),
         story: "Owen is about to speak to 300 people. Owen is breathing fast, with a tight chest. Jay holds out an inhaler: “Here, use mine!”",
         clues: [
           { t: "Listen to the breathing", say: "Fast, but quiet. No whistling sound on the way out.", key: true },
