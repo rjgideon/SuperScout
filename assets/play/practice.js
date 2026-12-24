@@ -38,6 +38,11 @@
               list.appendChild(h("li", h("strong", st.right)));
               fb.say(true, st.say); show(st.to == null ? pic + 1 : st.to); at++; next();
               if (at < s.steps.length) ask.focus({ preventScroll: true });
+              // on a phone the picture stays at the top, so bring the answer and the next question in under it
+              setTimeout(function () {
+                var pin = art.parentNode, cover = pin && window.getComputedStyle(pin).position === "sticky" ? pin.offsetHeight + 8 : 0, r = fb.getBoundingClientRect();
+                if (r.top < cover || ask.getBoundingClientRect().bottom > window.innerHeight - 60) window.scrollBy(0, r.top - cover);
+              }, 60);
             } }, c[0]);
             if (!c[1]) b.setAttribute("data-ok", "1");
             box.appendChild(b);
