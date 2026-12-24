@@ -376,9 +376,11 @@ Now protect a household for a year, on a budget that can't cover everything.
 **APR**, the annual percentage rate, puts the interest **and** the lender's fees into one yearly number. The law makes lenders tell you the APR before you sign, so you can compare loans fairly.
 !html <figure class="fig"><img src="assets/fig/pm-apr.svg" alt="Two 1,000 dollar loans paid back over one year. Loan A charges 12 percent interest and no fee, costs 66 dollars and has a 12 percent APR. Loan B charges 8 percent interest and a 60 dollar fee, costs 104 dollars and has a 20 percent APR." loading="lazy"><figcaption>The lower interest rate was the more expensive loan.</figcaption></figure>
 Three things set the total cost: the APR, how much you borrow, and **how long you take**. A longer loan has a smaller payment and a bigger total.
+**Some families avoid interest because of their faith.** Some lenders offer other ways to buy a home, such as leasing it until you own it. You still need to be able to explain interest for this requirement.
 @q Loan 1 is 7% for 3 years. Loan 2 is 7% for 6 years. The monthly payment on Loan 2 is lower. Which costs more?
 @a Loan 2. The rate is the same, but you pay it for twice as long. Ask for the "total of payments" on both.
 @src CFPB: interest rate and APR | https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/
+@src Federal Reserve Bank of Richmond: Islamic Banking, American Regulation | https://www.richmondfed.org/publications/research/econ_focus/2014/q2/feature1
 
 @item 7b | Ways to borrow
 @todo explain the different ways to borrow money.
@@ -577,7 +579,7 @@ Pay isn't the only reason to choose, but it's worth knowing. In 2025, full-time 
 The last column is an average, and your own number could be higher or lower. Then add what it leaves out: books, tools, travel, and a place to live and eat. An **apprenticeship** turns it around: you're paid while you learn.
 **Then, the ways to pay, in the order to try them:**
 1. **Make it cost less.** Live at home, start at a community college, earn college credit in high school, or choose a program with paid training.
-2. **Money you don't pay back.** Grants and scholarships. Fill out the FAFSA form, because it opens the door to federal, state and school aid. It becomes available each October 1, it's free, and you should never have to pay for help with it.
+2. **Money you don't pay back.** Grants and scholarships. Fill out the FAFSA form. It's how students apply for federal aid, and many states and schools use it too. Federal aid is for U.S. citizens and eligible noncitizens, such as permanent residents. Other students may still qualify for state or college aid, so ask the school's financial aid office which form to use. The FAFSA becomes available each October 1, it's free, and you should never have to pay for help with it.
 3. **Money you earn.** Savings, a summer job, work-study, an employer that helps with tuition, or military service.
 4. **Money you borrow.** Federal student loans usually come before private ones. Borrow what you need, not what you're offered.
 A **shortfall** is what's left after all of that. Name yours, in dollars, and say what you'd do about it.
@@ -588,6 +590,7 @@ A **shortfall** is what's left after all of that. Name yours, in dollars, and sa
 @src College Board: Trends in College Pricing | https://research.collegeboard.org/trends/college-pricing/highlights
 @src National Association of Student Financial Aid Administrators: what students paid in 2026 to 2027 | https://www.nasfaa.org/news-item/40313/What_Students_Actually_Paid_to_Attend_College_in_2026-27
 @src Federal Student Aid: Do You Need Money for College or Career/Trade School? | https://studentaid.gov/sites/default/files/do-you-need-money.pdf
+@src Federal Student Aid: 2027-28 FAFSA form, question 13 and its notes | https://studentaid.gov/sites/default/files/2027-28-fafsa-form.pdf
 
 @after
 ## A plan for finishing
