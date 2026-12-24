@@ -73,6 +73,8 @@ Treat everyone's blood and body fluids as if they could carry a disease. You can
 |Awake but struggling|Let them sit however breathing is easiest, loosen tight clothes, call 911.|
 To open an airway, put one hand on the forehead, lift the bony part of the chin with two fingers, and tip the head back. That lifts the tongue off the back of the throat. If the neck may be hurt, tip the head as little as you can. Trained rescuers push the jaw forward instead.
 !html <figure class="fig"><img src="assets/fig/fam-recovery.svg" alt="A person lying on their side in the recovery position: lower arm stretched out with the head resting on it, the back of the other hand under the cheek, the top knee bent so they cannot roll, and the mouth tipped down so fluid can drain" loading="lazy"><figcaption>Rolling someone onto their side can keep them from choking on vomit.</figcaption></figure>
+Practice the order here, then do it on a real partner.
+!play fm-air
 @q Someone is breathing normally but won't wake up. Why not just leave them flat on their back?
 @a A relaxed tongue can slide back, and vomit can run into the lungs. On their side, both fall away from the airway. The exception is a possible neck, back, hip or pelvis injury: then leave them where they are unless they're vomiting or in danger.
 @src Red Cross: unresponsive and breathing | https://www.redcross.org/take-a-class/resources/learn-first-aid/unresponsive-and-breathing-person
@@ -199,6 +201,7 @@ A **bruise** is blood leaking under unbroken skin. A new one often looks red or 
 - **First aid:** rest it, raise it, and use a cold pack wrapped in a thin towel for up to 20 minutes, several times a day for the first day or two. A snug elastic wrap helps with swelling.
 - **Get help if** it's very swollen or painful, still hurts after three days, a lump forms, or bruises show up for no reason. A big, hard, painful area, or a bruise on the belly or head with other signs, can mean serious bleeding inside: call 911.
 - **Prevention:** pads and helmets that fit, clear tent lines and trails, closed shoes, no horseplay on rocks.
+**Rehearse it:** the **Bruise** patient in [Bumps, rubs and holes](#play-fm-skin).
 @src Mayo Clinic: bruise first aid | https://mayoclinic.org/first-aid/first-aid-bruise/basics/art-20056663
 @src Cleveland Clinic: bruises | https://my.clevelandclinic.org/health/diseases/15235-bruises
 @src Red Cross: wounds | https://www.redcross.org/take-a-class/resources/learn-first-aid/wounds
@@ -220,7 +223,8 @@ No ice, butter, toothpaste or petroleum jelly on a fresh burn. Don't pop blister
 |Chemical (3c)|Pain or stinging, blisters, or a patch that looks or feels different from the skin around it (red on lighter skin, darker on darker skin). It can keep getting worse for hours|Gloves on. Brush off dry powder first, then take off wet clothes and flush with lots of cool running water. The Red Cross says at least 15 minutes, and Mayo Clinic says at least 20. In an eye, keep flushing until help takes over. Call 911 for a large or deep one. Poison Help is 1-800-222-1222|Read labels, wear gloves and goggles, never mix cleaners|
 |Electrical (3d)|A small mark on the skin with bigger damage inside; there may be two marks, a stopped heart or broken bones|**Turn off the power before you touch them.** Call 911. Check breathing and be ready for CPR. Cool the burn at least 15 minutes. Everyone who gets a shock should be checked by a doctor|Dry hands, whole cords, covered outlets, distance from power lines, indoors at the first thunder|
 |Sunburn (3e)|Hot, tight, tender skin a few hours later; later, peeling or blisters. Lighter skin turns pink or red. Darker skin burns too, but you may not see it until it peels or blisters|Get out of the sun, cool cloths or a cool shower, aloe or plain lotion, extra water. Get care for big blisters, fever, chills or confusion|Shade from 10 a.m. to 2 p.m., when the sun is strongest, hat, long sleeves, broad-spectrum sunscreen SPF 30 or higher every two hours and after swimming|
-!play fa-everyday
+Practice the order here, then do it on a real partner.
+!play fm-burns
 @q A camp cook puts butter on a burned palm "to soothe it." What do you tell them, kindly?
 @a Grease holds the heat in. Wipe it off gently, then get the hand under cool running water for at least 5 minutes, and as long as 20.
 @src Red Cross: burns | https://www.redcross.org/take-a-class/resources/learn-first-aid/burns
@@ -243,6 +247,8 @@ No ice, butter, toothpaste or petroleum jelly on a fresh burn. Don't pop blister
 |Frostbite|Cold, numb, waxy or hard. Patches may look white, gray, yellow or bluish, or just lighter or darker than the skin around them|Get somewhere warm, take off wet things and rings, soak in **warm, not hot** water (about 99°F to 104°F) until color and feeling return. Dry gauze between fingers. Get medical care; call 911 for blisters or skin that turns black and hard|Mittens, dry layers, no tight boots, turn back in time|
 |Ice burn|After a cold pack or cold metal on bare skin: stinging, then numb, stiff or waxy, maybe a lighter or darker patch|Take the cold away, warm slowly with lukewarm water, cover loosely|Always wrap cold packs, 20 minutes at most|
 **Never** rub cold skin, use snow on it, or warm it by a fire or heater, because numb skin can't feel a burn. If it might freeze again, don't thaw it yet. Freezing twice does far more damage. Try not to walk on frostbitten feet.
+Practice the order here, then do it on a real partner.
+!play fm-cold
 @q You're an hour from the cabin, and your friend's toes are numb, stiff and waxy. Why might you wait to thaw them?
 @a They'd have to walk on thawed toes, and the toes could freeze again. Refreezing kills tissue. Keep them covered, get to the cabin, then warm them once and keep them warm.
 @src Cleveland Clinic: ultraviolet keratitis | https://my.clevelandclinic.org/health/articles/ultraviolet-keratitis
@@ -265,6 +271,8 @@ No ice, butter, toothpaste or petroleum jelly on a fresh burn. Don't pop blister
 |Nail or other deep puncture (3j)|A small, deep hole that hardly bleeds|If it's out: let it rinse well, cover it, and get care. If it's stuck deep: leave it in, pad around it, get help|Shoes at camp, boards with nails turned over or removed|
 |Fish hook (3j)|Hook in the skin, barb hidden|Barb not in: back it out the way it went in. Barb in: a trained adult can remove a shallow one. Deep, or near an eye, joint or artery: leave it and get medical care|Look behind you before casting, wear glasses and a hat, pinch the barbs down|
 Puncture wounds can trap germs, and **tetanus** can get in that way. Know the date of your last tetanus shot. A deep or dirty wound may need a booster if it's been more than five years.
+Practice the order here, then do it on a real partner.
+!play fm-skin
 @q A Scout steps on a nail at a worksite. It came out, barely bled and feels fine. Why isn't that the end of it?
 @a A deep, narrow hole traps dirt that you can't rinse out, and shutting it off from air helps tetanus germs. They need it cleaned well, a doctor's look and a check on their tetanus shot.
 @src Cleveland Clinic: chafing | https://my.clevelandclinic.org/health/diseases/23517-chafing
@@ -288,6 +296,8 @@ Puncture wounds can trap germs, and **tetanus** can get in that way. Know the da
 |Scorpion (3o)|Burning pain, numbness, tingling. Danger signs: twitching, roving eyes, drooling, trouble breathing|Wash, wrapped cold pack, stay calm, get medical care or call Poison Help. Call 911 for danger signs|Shake out shoes and sleeping bags, no bare feet at night, gloves for rocks|
 **Sources differ on the stinger.** The Red Cross says a fingernail or tweezers. A CDC worker page says to scrape and never use tweezers. The American Heart Association says plucking or scraping are both fine, and that speed is what helps.
 No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with blood and you live where Lyme disease is common, call a doctor within 72 hours.
+Practice the order here, then do it on a real partner.
+!play fm-bugs
 @discuss Why might you wash your dog, your pack and your hiking poles after a day near poison ivy?
 @q Your friend was stung on the hand. The spot is sore, and now there are hives (raised, itchy welts) on their belly. Does that change anything?
 @a Yes. Swelling right around a sting is normal. Hives somewhere else mean that the whole body is reacting. Watch their breathing, get their epinephrine if they have it, and call 911 if there's any swelling of the face, trouble breathing, throwing up or dizziness.
@@ -321,7 +331,8 @@ No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with
 - **Don't** cut it, suck it, ice it, use a tourniquet, give pain pills or alcohol, or go after the snake. Even a dead one can bite.
 - **Prevention:** boots and long pants, step onto logs and not over them, look before you reach or sit, use a light at night, and leave every snake alone.
 **Sources differ on position.** The Red Cross says to keep the bite lower than the heart. The CDC's worker safety page says a neutral, comfortable position. Both agree: keep it still, and get to a hospital.
-!play fa-serious
+Practice the order here, then do it on a real partner.
+!play fm-bites
 @q A copperhead bit your friend a mile from the road. They feel fine and want to walk out. What's your plan?
 @a Call 911 from right there and do what they say. Feeling fine now doesn't mean no venom. If help can't reach you, carry them if you can. If walking is the only choice, go slowly, with rests, and with someone at their side.
 @src CDC: rabies prevention | https://www.cdc.gov/rabies/prevention/index.html
@@ -344,6 +355,8 @@ No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with
 4. Afterward, no blowing, picking, heavy lifting or bending down for several hours.
 Call 911 if it's gushing, still bleeding after 15 minutes, or came with a head, neck or back injury.
 **Prevention:** a thin layer of petroleum jelly or saline gel inside a dry nose, moist air in the room, hands off, and a face guard for contact sports.
+Practice the order here, then do it on a real partner.
+!play fm-blood
 @q A neighbor always said to tilt your head back. What's wrong with that?
 @a The blood goes down the throat, where it can choke you or make you throw up. It also hides how much you're bleeding.
 @src Red Cross: nosebleeds | https://www.redcross.org/take-a-class/resources/learn-first-aid/nosebleeds
@@ -360,6 +373,7 @@ Call 911 if it's gushing, still bleeding after 15 minutes, or came with a head, 
 - **Get care for** a cut that gapes, is deep, won't stop, has dirt you can't rinse out, or is on the face or over a joint.
 - **Watch for infection:** more pain, warmth or swelling, pus, a fever, or streaks spreading from it (red on lighter skin, darker or purplish on darker skin).
 - **Prevention:** cut away from yourself, sharp knives, closed shoes, gloves for work.
+**Rehearse it:** the **Skinned knee** patient in [Stop the bleeding](#play-fm-blood).
 @q You're on a trail with one liter of drinking water and a gritty knee. Would you use some of it on the knee?
 @a Yes, if you can refill. Water that's safe to drink is safe for a wound, and rinsing is the best way to prevent infection. Poke a pinhole in a clean plastic bag to make a stream.
 @src Red Cross: wounds | https://www.redcross.org/take-a-class/resources/learn-first-aid/wounds
@@ -379,6 +393,7 @@ Call 911 if it's gushing, still bleeding after 15 minutes, or came with a head, 
 6. Lay them down, keep them warm, and watch for shock.
 If something is stuck in the wound, leave it in and press on both sides of it. If an arm or leg won't stop bleeding, see 4d.
 **Prevention:** the blood circle around knives, saws and axes; sheath tools; carry glass and lids with care; wear a helmet and pads.
+**Rehearse it:** the **Severe bleeding** patient in [Stop the bleeding](#play-fm-blood).
 @q You've pressed for two minutes, and the shirt you're using is soaked. Your friend says to pull it off and start fresh. What do you do?
 @a Leave it. Pulling it off can break up the clot that's forming. Add another pad on top, press harder, and make sure that you're right over the source.
 @src Red Cross: life-threatening external bleeding | https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
@@ -429,6 +444,8 @@ Once it's on, only medical staff take it off or loosen it. Write the time where 
 - **You're alone:** call 911, then thrust with your own fist or lean hard over a chair back or railing.
 Anyone who has choked should be checked by a doctor afterward, because the blockage or the thrusts can cause injuries.
 **Prevention:** small bites, chew, don't talk or run with food in your mouth, cut up grapes and hot dogs for small children.
+Practice the order here, then do it on a real partner.
+!play fm-breath
 @q Your friend is coughing hard, with tears in their eyes. Do you start back blows?
 @a No. A strong cough moves more air than you can. Stay right there and tell them to keep coughing. Start when the cough gets weak or silent.
 @src Red Cross: adult and child choking | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking
@@ -444,6 +461,7 @@ Anyone who has choked should be checked by a doctor afterward, because the block
 - **First aid:** sit them upright. Stay calm. Help them use **their own** quick-relief inhaler: shake it, breathe all the way out, seal the lips, press while breathing in slowly, hold it 5 to 10 seconds. Use a spacer if they have one. Follow their action plan.
 - **Call 911 if** the inhaler doesn't help, they have no inhaler, they can hardly speak, their lips turn blue or gray, or they get sleepy. The Red Cross says that a second dose can be given after 10 to 15 minutes if help isn't there yet. Their own plan may say sooner.
 - **Prevention:** know the triggers (smoke, cold air, pollen, hard exercise, colds, strong smells), take daily medicine as prescribed, keep the inhaler in a pocket and not in the tent.
+**Rehearse it:** the **Asthma attack** patient in [Short of breath](#play-fm-breath).
 @q The inhaler is back at camp, and another Scout offers theirs. Why is the answer not simply yes?
 @a Medicine is prescribed for one person. Sit them up, keep them calm, send two people for their own inhaler, and call 911. The operator can tell you whether to use another person's.
 @src Red Cross: asthma attack | https://www.redcross.org/take-a-class/resources/learn-first-aid/asthma-attack
@@ -463,6 +481,7 @@ Anaphylaxis is a whole-body allergic reaction that can kill within half an hour.
 4. They must go to the hospital even if they feel fine. It can come back.
 An allergy pill takes an hour or two to work and can't open a swelling airway. It never replaces epinephrine.
 **Prevention:** know who's allergic to what, read labels every time, use separate utensils, wear a medical ID, and keep the epinephrine with the person, in date, and never back at camp. Ask the doctor about carrying a second dose.
+**Rehearse it:** the **Allergic reaction** patient in [Short of breath](#play-fm-breath).
 @q Someone with a peanut allergy ate a cookie. They have hives and a scratchy throat but say, "Let's wait and see." What do you say?
 @a "Let's not." Two parts of the body are reacting. Epinephrine early works best, and waiting is the mistake people regret. Help them use it, and call 911.
 @src Red Cross: allergic reaction and anaphylaxis | https://www.redcross.org/take-a-class/resources/learn-first-aid/allergic-reaction-anaphylaxis
@@ -480,6 +499,7 @@ These come from breathing smoke, hot gas, chemical fumes or **carbon monoxide**,
 - **Signs:** coughing, hoarse voice, soot around the nose or mouth, short of breath, burning throat. Carbon monoxide: headache, dizziness, sick to the stomach, confusion, sleepiness. If several people, or the dog too, feel sick at once, think of carbon monoxide.
 - **First aid:** don't go into smoke or fumes yourself. If it's safe, get them out to fresh air. Call 911. Start CPR if they stop breathing. Poison Help, 1-800-222-1222, can advise you when someone is awake and has no symptoms.
 - **Prevention:** no stove, lantern, heater or grill in a tent, trailer or garage, **ever**. Smoke and carbon monoxide alarms at home. Never mix bleach with other cleaners.
+**Rehearse it:** the **Carbon monoxide** patients in [Short of breath](#play-fm-breath).
 @q It's sleeting, and someone wants to run the camp stove in the tent "just for five minutes, with the flap open." What do you say?
 @a No. Carbon monoxide builds up fast and makes you sleepy before you notice. An open flap isn't enough, and tents burn in seconds. Cook under a high tarp with open sides, and warm up with dry clothes and hot food.
 @src MedlinePlus: carbon monoxide poisoning | https://medlineplus.gov/ency/article/002804.htm
@@ -497,6 +517,7 @@ Sleeping at 8,000 feet or higher, and for some people lower, can make you sick u
 |Swelling of the brain (HACE)|Confusion, stumbling as if drunk, very sleepy|**Emergency. Go down now,** with help, day or night. Call for rescue. Oxygen if you have it|
 |Fluid in the lungs (HAPE)|Short of breath even at rest, a cough, sometimes pink spit, blue or gray lips|**Emergency. Go down now,** with as little effort as possible. Oxygen if you have it|
 **Prevention:** climb slowly. The CDC says that above about 9,800 feet you should sleep no more than 1,650 feet higher each night, with a rest day for every 3,300 feet gained. Spend a night or two around 8,000 to 9,000 feet first. Never go higher to sleep while you have symptoms.
+**Rehearse it:** the **Mountain sickness** and **High camp emergency** patients in [Short of breath](#play-fm-breath).
 @q On day two at 10,000 feet, a Scout has a headache and can't walk heel to toe in a straight line. Is that still a "rest and see" problem?
 @a No. Losing balance is a warning sign of swelling in the brain. Start down right away with two people helping, and call for rescue.
 @src CDC Yellow Book: high-altitude travel | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
@@ -515,6 +536,7 @@ Fainting is a short blackout when too little blood reaches the brain.
 - **Call 911 if** they don't wake up within a minute, are hurt, or faint again. If you aren't sure why it happened, get them checked.
 - **Prevention:** water, breakfast, shade, and bending your knees or shifting your weight in a long line-up.
 !play fam-alike
+**Rehearse it:** the **Fainting** patient in [They won't answer](#play-fm-out).
 @src Mayo Clinic: fainting | https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606
 @src Red Cross: fainting | https://www.redcross.org/take-a-class/resources/learn-first-aid/fainting
 @show
@@ -528,6 +550,8 @@ It mostly happens to people with diabetes who took their medicine but ate too li
 - **First aid, only if they're awake and can swallow:** fast sugar. The CDC says about 15 grams: 4 ounces of juice or regular soda, 3 to 4 glucose tablets, or a tablespoon of sugar or honey. The Red Cross says 20 grams. **Not diet soda.** Check again after about 10 to 15 minutes and repeat if they're still low. Then a snack.
 - **Call 911 if** they can't swallow, pass out, have a seizure, or aren't better about 10 minutes after sugar. Then nothing by mouth, and use the recovery position. If they have emergency glucagon, a trained person can give it.
 - **Prevention:** meals on time, extra snacks on hikes, sugar in a pocket, a buddy who knows the signs.
+Practice the order here, then do it on a real partner.
+!play fm-out
 @q You can't tell if a friend with diabetes has high or low blood sugar. They're awake. Should you give sugar?
 @a Yes. If it's low, sugar can save them. If it's high, that small amount won't do serious harm while you get help.
 @src CDC: treating low blood sugar | https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
@@ -544,6 +568,7 @@ It mostly happens to people with diabetes who took their medicine but ate too li
 - **Afterward:** check breathing, keep them on their side, and stay. Being sleepy and confused for up to 20 minutes is normal.
 - **Call 911 if** it lasts more than 5 minutes, another one starts, it's their first or you don't know, it happens in water, they're hurt, pregnant, or have trouble breathing.
 - **Prevention:** people with epilepsy take their medicine on time, sleep enough and avoid their triggers. In the water they always need a watchful buddy.
+**Rehearse it:** the **Seizure** patient in [They won't answer](#play-fm-out).
 @q What two facts will the 911 operator want most?
 @a How long it's been going on, and whether they've had seizures before. That's why you look at your watch first and for a medical ID second.
 @src Red Cross: seizures | https://www.redcross.org/take-a-class/resources/learn-first-aid/seizures
@@ -563,6 +588,7 @@ Too much alcohol, and many drugs, slow breathing until it stops. **You don't hav
 4. Breathing? Put them on their side, stay with them and watch every breath.
 - **Never** leave them to "sleep it off." No food, coffee, cold shower or walking them around. Only time and a hospital help.
 - **Prevention:** only take medicine that's yours, the way the label says. Lock up medicines and return leftovers. A pill that didn't come from a pharmacy can be a fake with a deadly drug in it, and you can't tell by looking. Have a no-questions-asked ride-home deal with an adult you trust.
+**Rehearse it:** the **Overdose** patient in [They won't answer](#play-fm-out).
 @q At a party someone can't be woken up, and the others say, "Don't call, we'll all get in trouble." What do you do?
 @a Call 911. Trouble fades, and death doesn't. Put them on their side, stay, and tell the medics everything you know.
 @src DEA: facts about fentanyl | https://www.dea.gov/resources/facts-about-fentanyl
@@ -581,6 +607,7 @@ Your urge to breathe comes from carbon dioxide building up, not from running out
 - **Signs:** a swimmer who stops moving, sinks or floats face down, or doesn't come up. There may be no struggle.
 - **First aid:** get trained rescuers and get them out fast. Call 911. If they aren't breathing, give CPR **with rescue breaths**, starting with 2 breaths if you're trained.
 - **Prevention:** never breathe hard and fast before a dive. One breath, one trip, then rest. No contests for time or distance underwater. Always swim with a buddy who's watching you.
+**Rehearse it:** the **Underwater blackout** patient in [They won't answer](#play-fm-out).
 @q Two good swimmers want to see who can swim the farthest underwater. A lifeguard is on duty. Is that safe enough?
 @a No. The blackout comes without a warning, and it looks like someone still swimming or resting. A lifeguard has only a very short time to notice. Race on the surface.
 @src CDC: dangerous underwater breath-holding | https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm
@@ -597,6 +624,7 @@ Your urge to breathe comes from carbon dioxide building up, not from running out
 - Take off wet clothes, warm them slowly, and send anyone who needed any rescue care to the hospital.
 - **Prevention:** life jacket on, buddy system, a guarded area, check the water temperature and not just the air, no alcohol.
 See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survival.html) for planning trips near water.
+**Rehearse it:** the **Cold water shock** patient in [They won't answer](#play-fm-out).
 @q It's a sunny 80°F day in April, and the lake is 52°F. Which number do you dress for?
 @a The water. At 52°F, cold shock hits right away and can take your breath before you can swim a stroke. Wear the life jacket.
 @src National Weather Service: cold water | https://weather.gov/safety/coldwater
@@ -618,7 +646,7 @@ See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survi
 - **First aid:** call 911, start CPR and use an AED if they aren't breathing. When lightning hits a group, go to the ones who **look** dead first, because CPR can bring them back. Treat burns and shock. Everybody gets checked at a hospital.
 - **Preventing lightning injuries:** when thunder roars, go indoors or into a hard-topped car. Tents, tarps and picnic shelters don't protect you. Wait 30 minutes after the last thunder. Caught out? Get off ridges, away from water, lone trees and metal, and spread out.
 - **Preventing shocks:** no cords near water, no worn wires, look up for lines before you raise a ladder, mast or tent pole, call before you dig.
-!play fa-power
+!play fm-zap
 !play r-storm
 @q Lightning hits near your group. One Scout is crying and holding their ears. Another lies still and isn't breathing. Who first?
 @a The one who isn't breathing. The usual triage rule turns around for lightning: a stopped heart may start again with quick CPR.
@@ -878,6 +906,8 @@ A **concussion** is a brain injury from a bump, blow or jolt that makes the brai
 - Clear fluid or blood from the ear or nose? Let it drain, and call 911.
 - Tie the triangle snugly, never around the throat, and check on them often.
 A roller bandage wrapped around the head like a sweatband works too.
+Practice the order here, then do it on a real partner.
+!play fm-head
 @src MedlinePlus: head injury first aid | https://medlineplus.gov/ency/article/000028.htm
 @src HealthLink BC: stopping bleeding from a head wound | https://healthlinkbc.ca/healthwise/how-stop-bleeding-head-wound
 @src Navy corpsman manual: triangular bandage for the head | https://medical.tpub.com/14295/css/Figure-312-Triangular-Bandage-For-The-Head-121.htm
@@ -893,6 +923,7 @@ A roller bandage wrapped around the head like a sweatband works too.
 4. Leave a helmet on, unless you can't get to the airway for CPR.
 5. Check breathing, treat for shock, and keep them warm where they lie.
 **Move them only if** there's danger such as fire or rising water, they need CPR, or they're vomiting and need to be on their side. For a roll you want two or more people. The person at the head gives the count, and head, neck and back turn together like a log.
+**Rehearse it:** the **Neck or back injury** patient in [Head, skull and neck](#play-fm-head).
 @q The person you're holding still isn't breathing. Does CPR come before protecting the neck?
 @a Yes. Without oxygen they'll die in minutes. Tip the head as little as you can, or lift the jaw forward if you're trained, and do CPR on their back.
 @src Mayo Clinic: spinal injury | https://www.mayoclinic.org/first-aid/first-aid-spinal-injury/basics/art-20056677
@@ -1001,6 +1032,8 @@ You're the leader here, so your voice is the most important tool.
 |First aid|Shade, rest, small sips often of water, a sports drink or oral rehydration mix|Shade, rest, **stop the water**, salty snacks|
 |Call 911|Signs of shock, confused, no urine, can't keep fluids down|Confused, collapses, seizure, keeps throwing up|
 |Prevention|Carry enough, start the day hydrated, drink when you're thirsty, check your urine: light yellow is good|Don't force water. Eat salty food on long, hot days|
+Practice the order here, then do it on a real partner.
+!play fm-heat
 @q Two hikers have headaches and feel sick. How would you tell which one needs water?
 @a Ask how much they drank, what they ate, and whether they're thirsty. Little water, thirsty, dark urine: they need fluids. Bottle after bottle, not thirsty, bloated: stop the water, give salty food and watch them closely. If you can't tell, or either one is confused, get medical help.
 @src Red Cross: dehydration | https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration
@@ -1017,6 +1050,7 @@ You're the leader here, so your voice is the most important tool.
 - **For soreness:** easy movement, sleep and time.
 - **A warning sign:** very bad muscle pain with weakness and dark, cola-colored urine can mean muscle is breaking down (rhabdo). That needs a doctor right away.
 - **Prevention:** build up slowly over days, drink and eat something salty, rest in the shade, warm up.
+**Rehearse it:** the **Heat cramps** patient in [Too hot, too cold](#play-fm-heat).
 @src Red Cross: heat exhaustion and heat cramps | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
 @src CDC NIOSH: heat-related illnesses | https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
 @show
@@ -1030,6 +1064,7 @@ You're the leader here, so your voice is the most important tool.
 - **Call 911 if** they get confused, faint, throw up, can't drink, or aren't better soon. Stop the drinks, keep cooling.
 - **After:** no hard activity for at least several hours, and better not until the next day.
 - **Prevention:** hike early, take breaks in the shade, wear light clothes, and give your body 7 to 14 days to get used to heat.
+**Rehearse it:** the **Heat exhaustion** patient in [Too hot, too cold](#play-fm-heat).
 @src Red Cross: heat exhaustion and heat cramps | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
 @src CDC NIOSH: heat-related illnesses | https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
 @src CDC NIOSH: getting used to heat | https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html
@@ -1047,6 +1082,7 @@ Heatstroke is the most dangerous heat illness. The body can't cool itself, and t
 3. No water that deep? Soak them with cold water without stopping, use ice packs, wet sheets and hard fanning. Keep it up for at least 20 minutes, or until help takes over.
 4. Nothing to eat or drink if they aren't thinking clearly.
 - **Prevention:** everything that prevents heat exhaustion, a buddy who watches for odd behavior, extra care in the first hot days of summer, and never staying in a parked car.
+**Rehearse it:** the **Heatstroke** patient in [Too hot, too cold](#play-fm-heat).
 @q Heat exhaustion or heatstroke: what one question do you ask yourself?
 @a "Is their brain working normally?" Ask their name, the place and the day. Wrong or strange answers in the heat mean heatstroke: call 911, and start cooling right now.
 @src Red Cross: heat stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
@@ -1061,6 +1097,7 @@ Cold makes blood vessels tighten, so the heart works harder. Add shoveling, or t
 - **Signs:** pressure, tightness or an ache in the chest while working in the cold, maybe into the arm, neck or jaw; short of breath; cold sweat. Asthma brings coughing and wheezing.
 - **First aid:** stop right away. Sit down out of the wind and get warm. Help them take their own prescribed medicine. **Treat it as a heart attack and call 911,** because you can't tell the difference from outside. Send for an AED.
 - **Prevention:** layers, hat and a scarf over the mouth; warm up slowly; small shovel loads and lots of breaks; no alcohol; adults with heart trouble ask their doctor first.
+**Rehearse it:** the **Chest pain in the cold** patient in [Too hot, too cold](#play-fm-heat).
 @q Your neighbor stops shoveling, rubs their chest and says, "It'll pass, it always does." What do you do?
 @a Get them to sit down inside, and call 911. Pain that comes with effort in the cold is the heart asking for help, and this time it may not pass.
 @src American Heart Association: cold weather and your heart | https://heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease/cold-weather-and-cardiovascular-disease
@@ -1080,6 +1117,7 @@ Hypothermia means the body is losing heat faster than it makes it, and the core 
 4. If they're wide awake and can swallow, small sips of something warm, such as broth. No alcohol, no caffeine.
 5. Call 911 if they're confused, not shivering, or won't wake up. If they aren't breathing, start CPR, and keep going until help takes over.
 - **Prevention:** stay dry, layers without cotton, snacks and water, rain gear on **before** you're wet, and turn back early.
+**Rehearse it:** the **Hypothermia** patient in [Too hot, too cold](#play-fm-heat).
 @q A cold, wet hiker who was shivering hard has stopped. They say they feel fine and want to sit down for a while. Good news?
 @a No. Shivering stops when the body runs out of fuel to do it, and "I feel fine" is the cold brain talking. Treat it as severe: handle gently, insulate, warm the middle, and get help.
 @src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
@@ -1150,6 +1188,8 @@ If this is about you, the same steps work. Please tell someone today. You matter
 - **Chemical:** rinse **right away** for at least 15 minutes, holding the lids open, and call 911. Don't wait to look for the bottle.
 - See a doctor if it still hurts or looks blurry after rinsing.
 - **Prevention:** safety glasses for chopping, hammering, drilling and mowing; cap on when casting; look before you push through branches.
+Practice the order here, then do it on a real partner.
+!play fm-odds
 @src MedlinePlus: eye emergencies | https://medlineplus.gov/ency/article/000054.htm
 @src Red Cross: eye injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/eye-injury
 @show
@@ -1170,6 +1210,7 @@ If this is about you, the same steps work. Please tell someone today. You matter
 |Loose|Don't wiggle it. Bite gently on gauze to hold it. See a dentist today|
 |Can't close the teeth together|The jaw may be broken. Go to the ER|
 **Prevention:** a mouthguard for contact sports, bikes and boards; a seat belt; no chewing ice or opening things with your teeth.
+**Rehearse it:** the **Knocked-out tooth** and **Baby tooth** patients in [Eyes, teeth and trouble inside](#play-fm-odds).
 @q A teammate's front tooth is lying in the grass. Someone runs up with a cup of water to put it in. Why do you stop them?
 @a Water damages the living cells on the root, the ones that help it reattach. Milk keeps them alive much longer. Best of all is back in the socket.
 @src Mayo Clinic: tooth loss | https://www.mayoclinic.org/first-aid/first-aid-tooth-loss/basics/art-20056635
@@ -1185,6 +1226,7 @@ If this is about you, the same steps work. Please tell someone today. You matter
 - **First aid:** rest. **Small sips, often,** of water, a sports drink or oral rehydration mix. Plain food when they want it. Wash hands well, and keep anyone who's sick out of the kitchen. Don't give medicine to stop the diarrhea without asking a doctor.
 - **Get medical help for** blood, a fever of 101°F or higher, vomiting for more than two days, diarrhea for more than several days, signs of dehydration, or a very young or old person. **Call 911 for** blurred sight, weak muscles, trouble breathing, or confusion.
 - **Prevention:** clean, separate, cook, chill. Wash hands for 20 seconds, keep raw meat away from everything else, use a thermometer, and put food on ice within 2 hours, or 1 hour when it's above 90°F. See the [Cooking](cooking.html) guide.
+**Rehearse it:** the **Food poisoning** patient in [Eyes, teeth and trouble inside](#play-fm-odds).
 @q Six Scouts are throwing up after lunch. Besides caring for them, what should your troop do?
 @a Save the leftovers and packages in the cooler, write down who ate what and when, tell the camp's health officer, and keep others from eating it. That helps doctors find the cause.
 @src Mayo Clinic: foodborne illness | https://www.mayoclinic.org/first-aid/first-aid-food-borne-illness/basics/art-20056689
@@ -1201,6 +1243,7 @@ Most stomachaches pass by themselves. Your job is to spot the ones that won't.
 - **Call 911 for** sudden, sharp pain; a hard or swollen belly; vomiting blood; black or bloody stool; pain after a hit to the belly; trouble breathing; or signs of shock. Let them lie with knees bent, and keep them warm.
 - Don't give pain medicine or laxatives without asking a doctor.
 - **Prevention:** clean hands and treated water, normal meals, plenty of fiber and water at camp, and going when you need to go.
+**Rehearse it:** the **Belly pain** patient in [Eyes, teeth and trouble inside](#play-fm-odds).
 @q A Scout's stomachache started in the middle last night. This morning it's on the lower right, and every bump in the road makes them wince. What do you do?
 @a Think of appendicitis. No food or drink, no pain pills, tell an adult, and go to the ER today. If it bursts, it can spread infection through the belly.
 @src MedlinePlus: appendicitis | https://medlineplus.gov/ency/article/000256.htm
@@ -1222,7 +1265,7 @@ A stroke is a blocked or broken blood vessel in the brain. Nearly 2 million brai
 A sudden, terrible headache or confusion counts too.
 **First aid:** call 911 and **note the time they were last well**, because the treatment depends on it. Lay them on their side with the head raised a little and supported. **Nothing to eat or drink, and no aspirin,** because swallowing may not work and some strokes are bleeds. Talk slowly. They may understand you even if they can't answer.
 **Prevention:** about 8 in 10 strokes can be prevented by treating high blood pressure, not smoking, being active and eating well. Teens can start now.
-!play fa-hurry
+**Rehearse it:** the **Stroke** patient in [Eyes, teeth and trouble inside](#play-fm-odds).
 @q Your grandparent's smile went crooked and their words slurred, and ten minutes later they're fine. They say to forget it. Do you?
 @a No. Call 911. That can be a "warning stroke," and a big one can follow within a day or two. Tell them exactly when it began and ended.
 @src American Heart Association: stroke signs | https://newsroom.heart.org/news/knowing-stroke-signs-can-save-a-life-when-every-minute-counts

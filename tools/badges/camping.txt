@@ -69,8 +69,8 @@ Go by what the person **feels and tells you** first. Color changes are easy to m
 |Hyperventilation|Breathing fast, tingling fingers, dizzy, scared|Sit them down, stay calm, breathe out slowly together through pursed lips. **First time, or with pain or fever: get medical help**|Calm words, rest breaks, and nobody pushed into something that scares them|
 **Where good sources differ:** for a snakebite on an arm or leg, the Red Cross says to keep it lower than the heart, and Mayo Clinic says at about heart level. Both agree on keeping it still. For frostbite, the Red Cross gives 99 to 104°F in one place and 100 to 105°F in another. Cleveland Clinic says about 99 to 102°F. Warm, not hot, is the point.
 **Altitude** usually starts to matter when you sleep above about 8,000 feet. If your troop travels from low country, plan an easy first day.
-Now treat eight hikers yourself. Then practice each skill for real with a buddy.
-!play fa-trail
+Now treat every problem on the list yourself. Then practice each skill for real with a buddy.
+!play fm-camp
 @show
 - Ask before you touch your practice partner, then treat all ten problems with a real first aid kit, saying each step out loud.
 - Act out what you must never do for real: hold up the epinephrine trainer without using it, and pretend the "lukewarm" water and the warm drink.

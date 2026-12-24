@@ -58,9 +58,8 @@ A concussion is a brain injury from a bump, a blow or a jolt. You can have one w
 **What you do:** the ride is over for that person. Tell an adult, keep watching them, and have a health care provider check them before they ride again.
 **Call 911** if the person passed out, or for a headache that gets worse, throwing up again and again, a seizure, slurred speech, one pupil bigger than the other, strange behavior, or trouble staying awake. While you wait, keep them lying still, don't move the neck, and **leave the helmet on**.
 !play bk-head
-Practice the rest on these patients. Pick the cases that match the list above.
-!play fa-everyday
-!play fa-serious
+Practice the rest on these patients.
+!play fm-ride
 @show
 - Ask before you touch your practice partner. Then treat each problem on the list with the kit you really carry on rides.
 - For the concussion, act out the whole scene: stop the ride, ask the questions, check for danger signs, call an adult or 911.
