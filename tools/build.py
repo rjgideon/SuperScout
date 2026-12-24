@@ -23,6 +23,9 @@ Markup
   @section id | Heading | short description
   @item key | Title        @todo what to do
   @discuss text            @q question      @a answer (may repeat)
+  @show                    then '- ' lines, or '1. ' lines when order matters: the "Do it for real" box, for every item
+                           that says show, demonstrate, tie, build or the like. Say what the Scout physically does and
+                           how to rehearse it. The builder adds the rule line (activities are practice, never a stand-in)
   @src Title | url         a source for this item; it is listed under the item and again under Sources
   @source Title | url | what it was used for     a source for the whole guide
   @after                   the lines that follow go under More help
@@ -36,6 +39,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
 PLAY = os.path.join(ROOT, 'assets', 'play')
 SITE = 'Super Scout'
+# "Demonstrate" is defined in the Guide to Advancement, topic 5.0.8.0, for ranks and merit badges. Topic 4.2.0.0 (ranks)
+# and 7.0.3.2 (merit badges) say a Scout must do what "show" and "demonstrate" ask.
+GTA = 'https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf'
 KINDS = {'sort': 'Sort it', 'sequence': 'Put it in order', 'match': 'Match it', 'words': 'Fill the gaps', 'spot': 'Spot it',
          'story': 'Choose your path', 'sim': 'Simulation', 'quiz': 'Quick quiz', 'custom': 'Try it'}
 
@@ -200,13 +206,17 @@ def parse(path):
                 r['sections'].append({'id': sid, 'head': head, 'short': short, 'items': []}); mode = None
             elif tag == '@item':
                 k, t = [x.strip() for x in val.split('|', 1)]
-                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'discuss': '', 'q': '', 'a': [], 'src': []}
+                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'discuss': '', 'show': [], 'q': '', 'a': [], 'src': []}
                 r['sections'][-1]['items'].append(cur); mode = 'body'
             elif tag in ('@todo', '@discuss', '@q'): cur[tag[1:]] = val
+            elif tag == '@show': mode = 'show'
             elif tag == '@a': cur['a'].append(val)
             elif tag == '@src': cur['src'].append([x.strip() for x in val.split('|')])
             elif tag == '@after': mode = 'after'
             else: sys.exit('unknown tag %s in %s' % (tag, path))
+        elif mode == 'show' and re.match(r'(- |\d+\. )', ln): cur['show'].append(ln)
+        elif mode == 'show' and ln.strip(): sys.exit('only list lines can follow @show in %s: %r' % (path, ln))
+        elif mode == 'show': pass
         elif mode == 'body': cur['body'].append(ln)
         elif mode == 'after': r['after'].append(ln)
         elif ln.strip(): sys.exit('stray line in %s: %r' % (path, ln))
@@ -298,6 +308,14 @@ def src_links(lst):
     return '; '.join('<a href="%s">%s</a>' % (html.escape(x[1]), inline(x[0])) for x in lst)
 
 
+def do_real(it, rank, plays):
+    """The "Do it for real" box: what the Scout physically does for this item."""
+    first = 'The activit%s here %s practice, not a stand-in.' % (('y', 'is') if plays == 1 else ('ies', 'are')) if plays else 'Reading about it is only the start.'
+    ask = 'Ask your leader who can test you and how they want to see it.' if rank else 'Ask your counselor how they want to see it. In person is best.'
+    return ('<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s <a href="%s">Scouting America\'s rules</a> say you have to physically do this one yourself. %s</p>\n%s\n</div>'
+            % (first, GTA, ask, body(it['show'], [])))
+
+
 def guide(r, prev, nxt, num=None):
     rank = r['kind'] == 'rank'
     used = []
@@ -312,10 +330,14 @@ def guide(r, prev, nxt, num=None):
             k, before = it['key'], len(used)
             inner = body(it['body'], used)
             mark = '<span class="play-mark">%s</span>' % ('Activity' if len(used) - before == 1 else '%d activities' % (len(used) - before)) if len(used) > before else ''
+            if it['show']:
+                mark = '<span class="real-mark">Hands-on</span> ' + mark
             o.append('\n<details class="part" id="part-%s">\n<summary><span class="itemno">%s</span> <span>%s</span> %s<span class="done-mark">Done</span></summary>\n<div class="part-body">' % (k, k, inline(it['title']), mark))
             if it['todo']:
                 o.append('<p class="todo">What you need to do: %s</p>' % inline(it['todo']))
             o.append(inner)
+            if it['show']:
+                o.append(do_real(it, rank, len(used) - before))
             if it['discuss']:
                 o.append('<p class="discuss"><strong>Be ready to discuss</strong> %s</p>' % inline(it['discuss']))
             if it['q']:
