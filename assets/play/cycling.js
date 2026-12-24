@@ -80,6 +80,7 @@
     if (o.door) s += '<path d="M' + (-w / 2) + " " + (t + 30) + "L" + (-w / 2 - 25) + " " + (t + 46) + '" stroke="' + INK + '" stroke-width="7" stroke-linecap="round"/><path d="M' + (-w / 2) + " " + (t + 30) + "L" + (-w / 2 - 25) + " " + (t + 46) + '" stroke="' + col + '" stroke-width="4" stroke-linecap="round"/>';
     return g(x, y, o.s || 1, s, deg);
   }
+  SS.bikeArt = { ink: INK, skin: SKIN, txt: txt, tag: tag, g: g, line: line, rect: rect, circ: circ, bike: bike, headSide: headSide, ride: ride, riderTop: riderTop, car: car }; // shared with practice-rides.js
   function bang(x, y) { return '<path d="M' + x + " " + (y - 17) + 'l16 28h-32z" fill="#F2B632" stroke="' + INK + '" stroke-width="2.500" stroke-linejoin="round"/>' + txt(x, y + 7, "!", 19); }
   // ---------- 1. ride the street ----------
   /* Seen from above, riding up the picture. Positions: 0 right-hand strip, 1 right third, 2 middle, 3 left third.

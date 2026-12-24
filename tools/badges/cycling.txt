@@ -269,6 +269,7 @@ A derailleur pushes the chain sideways from cog to cog. When it hesitates or cla
 3. **Slow to climb to a bigger cog?** Turn the barrel adjuster out (counterclockwise) a quarter turn, and try again. **Slow to drop to a smaller one?** Turn it in.
 4. Leave the two **limit screws** alone unless you have help. They stop the chain from falling off the end, into the spokes or the frame.
 One gear, or a hub gear? Ask your counselor how to show shifting. You may be able to use a friend's bike.
+!play bk-wrench
 @show
 - On a real bike, make the brakes and the shifting a little worse, then bring them back.
 - Say each change before you make it: which part, which way, how much.
@@ -287,6 +288,7 @@ One gear, or a hub gear? Ask your counselor how to show shifting. You may be abl
 |Seat post and stem|A thin coat of grease on metal parts. Carbon parts use a special paste|About once a year|
 |Wheel, crank and headset bearings|Bearing grease, by someone who knows how|About once a year. Sealed ones may not need it|
 **Clean, then oil.** Oil on top of grit makes grinding paste. **Never** on rims, discs, brake pads or tires. Lay down cardboard first.
+**Rehearse it:** **Oil and grease** in [At the work stand](#play-bk-wrench).
 @show
 - Point to every spot that needs oil or grease, and put the right one on the chain and the pivots.
 - Rehearse with a dry rag first: touch each point, name it, say what goes there and how often.
@@ -354,6 +356,7 @@ Small chainring in front and big cog in back is easy: many quick turns for a slo
 - Keep pedaling, but ease off the pressure as you shift.
 - Most riders do best at about 75 to 95 pedal turns a minute. Slow grinding tires your legs.
 !play bk-gears
+!play bk-drill
 @show
 - In an empty lot, ride all the skills in the table while your counselor watches, helmet on.
 - Rehearse each drill at walking speed first, then add speed. Do the emergency stops last, when you're warmed up.
@@ -372,6 +375,8 @@ The official note about adaptive cycles is under Option B, not here. If you ride
 Walk or ride the street with your counselor first, and talk it through. Both turns are drawn in 2-2.
 **From the center of the street:** look back early, signal, move over in steps, wait at the center line, yield to everyone coming at you, and finish on the right side of the new street.
 **The heavy-traffic way:** ride across on the right, stop at the far corner, and cross the second street from there. The merit badge pamphlet has you get off, look all four ways and walk the bike. Some cities mark a box at that corner where you wait on the bike instead. Ask your counselor which one they want to see.
+All six parts of the road test are in here. Start with the two left turns.
+!play bk-road
 @show
 - On a real street with light traffic, with your counselor there, make both kinds of left turn.
 - Rehearse in an empty lot with chalk lanes and a buddy walking the part of the oncoming car.
@@ -385,6 +390,7 @@ Walk or ride the street with your counselor first, and talk it through. Both tur
 **Right turn:** look, signal, keep to the right part of the lane, slow down before the corner, and stop or yield if the sign says so. Look left for cars, and right for people about to cross. Don't swing wide.
 **Going straight past a right-turn-only lane:** move over into the lane that goes straight **before** the turn lane begins, with a look and a signal. Cars turning right cross behind you into their lane. If there's a bike lane between the two, that's your spot.
 **Watch for the right hook.** That's a driver who passes you and turns right across your path. Never ride up along the right side of a truck or bus at a corner. If you can't see its mirrors, the driver can't see you.
+**Rehearse it:** **Right turn** and **Right-turn-only lane** in [Road test rehearsal](#play-bk-road).
 @show
 - With your counselor watching, ride a right turn, then go straight past a real right-turn-only lane from the correct lane.
 - Rehearse with chalk arrows in a lot, so that moving over early feels normal.
@@ -400,6 +406,7 @@ Walk or ride the street with your counselor first, and talk it through. Both tur
 **At the edge:** ride in a straight line, about 3 feet out from the curb or the edge of the pavement. The gutter has grates, glass and a seam that can catch a wheel. If the pavement drops off at the edge, don't jerk back up over the lip. Slow down, get clear, and come back on where it's level.
 **By parked cars:** stay a full door's width away. Wisconsin's road department says at least 3 feet. Take more when there's room. Look through the back windows for heads. Watch for brake lights, exhaust, and wheels turned out. Don't weave in and out of the empty spaces.
 **When the lane is narrow,** use the middle of it, if your state's law allows that. Pull over when you can to let a line of cars go by. It's polite, and some states require it.
+**Rehearse it:** **Along parked cars** in [Road test rehearsal](#play-bk-road).
 @show
 - Ride a real road edge and a real row of parked cars with your counselor, holding a straight line a door width out.
 - Rehearse on a line of cones or chalk marks 3 feet or more from a curb.
@@ -420,6 +427,7 @@ The groove beside a rail can swallow a bike tire, and wet steel is very slippery
 4. **Look over your shoulder,** move out, and cross square. Stay loose, stand on level pedals, and don't brake or turn on the rails.
 5. **Wet, rough, or no room to swing? Get off and walk,** stepping over the rails, not on them.
 Cross only at a marked crossing. Anywhere else is trespassing, and trains can't stop for you.
+**Rehearse it:** **Railroad tracks** in [Road test rehearsal](#play-bk-road).
 @show
 - Cross real tracks at a marked crossing, with your counselor there, after you stop, look and listen both ways.
 - Rehearse with two chalk lines drawn at a slant in an empty lot: look back, swing out, cross square.
@@ -488,6 +496,7 @@ A **cue sheet** is a list of turns, with the distance to each one: "Mile 12.4, l
 - **Forward and back:** push the bike ahead of you and pull it back, like rowing. This gets each wheel over a bump.
 - **Cornering:** slow down before the turn. Look through to the exit. Lean the bike more than your body, and press on the outside foot.
 On a **trike or handcycle**, the cycle doesn't lean the way a bike does. The one thing every source agrees on is to **slow down before the turn**, because a wheel can lift if you take it fast. They don't agree on your body. One trike shop says to shift toward the inside of the turn, and two makers say to sit upright and just steer. So follow your maker's directions, learn from someone who knows your kind of cycle, and try gentle turns at walking speed first.
+!play bk-dirt
 @show
 - Show each position as you ride past your counselor: neutral, ready, lean side to side, push and pull, then a corner.
 - Rehearse on grass with a buddy calling out the positions in random order.
@@ -512,6 +521,7 @@ On a **trike or handcycle**, the cycle doesn't lean the way a bike does. The one
 |Steep or rough downhill|Crouched, hips back and low, not sitting|Keeps you from going over the bar, and lets the bike move|
 **Braking downhill:** slow down before the steep part, use both brakes gently, and don't lock a wheel. A sliding wheel can't steer, and it digs a rut in the trail. **Too steep for you today? Walk it.** Every good rider does.
 Gear practice is in the Gear Lab, under requirement 5.
+**Rehearse it:** **Up and down** in [Trail skills rehearsal](#play-bk-dirt).
 @show
 - On a real hill, show an early shift, a seated climb, a short standing push and a crouched descent.
 - Rehearse on a small, smooth slope with room to stop at the bottom, and look at the whole hill before you ride it.
@@ -550,6 +560,7 @@ Some trails have their own rules, such as one-way days or bikes only. The sign w
 - **Gravel and sand:** loose hands, light brakes, no sharp turns. Let the bike wander a little.
 - **Roots:** cross them square. Wet roots are as slick as wet rails, so slow down first. Don't brake or turn on top of one.
 Cycles with three or four wheels, or a low seat, may catch on things a bike clears. Look for the wide, smooth way, and let your buddies spot or lift. Ask the rider first how they want help.
+**Rehearse it:** **Over a log** and **Rocks, gravel, roots** in [Trail skills rehearsal](#play-bk-dirt).
 @show
 - Cross a real obstacle by riding or by getting off, then ride rocks, gravel and roots with your counselor watching.
 - Rehearse on a stick on grass, then a bigger one. Have a buddy stand clear of your line.

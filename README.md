@@ -26,6 +26,8 @@ Markup notes are at the top of `tools/build.py`. The builder keeps page order an
 Scouting America's Guide to Advancement (topic 5.0.8.0, for ranks and merit badges) says demonstrate means to physically do the activity. An activity on a screen can prepare a Scout but never stands in for that. So every item that asks a Scout to show, demonstrate, tie, build or otherwise do something gets:
 1. `@todo` with the official verb kept (show, demonstrate, explain, discuss).
 2. Where it helps, an activity that rehearses the real steps in order.
+   Rehearsals live in `practice*.js` (`SS.rehearse`) and first aid patients in `firstaid.js` and `firstaid-more.js` (`SS.cases`, played by `SS.sim`). One activity can cover several items: put `!play` in the first and a line like `**Rehearse it:** the **Seizure** patient in [They won't answer](#play-fm-out).` in the others.
+   In-water rescue holds, escapes and dives are left to the counselor on purpose. `practice-water.js` covers only order, words, distance and decisions.
 3. An `@show` block: a line `@show`, then `- ` lines (or `1. ` lines) saying what the Scout physically does and how to rehearse it. The builder adds the "Do it for real" box, the rule line and a "Hands-on" tag. `@showrule text` replaces the rule line for a requirement that says "demonstrate or simulate" (First Aid 7f).
 
 ## Facts and sources
