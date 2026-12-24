@@ -57,7 +57,7 @@ The Constitution said "We the People," but it didn't treat everyone as part of t
 Here is the whole Preamble. It's one sentence, 52 words long:
 > We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.
 ("Defence" is how they spelled it.)
-!html <figure class="fig"><img src="assets/fig/cn-six.svg" alt="Six panels, one for each purpose. Union: states joined like a team. Justice: a pair of scales. Domestic Tranquility: neighbors shaking hands. Common defence: a shield. General Welfare: a bus and a tree. Blessings of Liberty: three people of different ages holding up a light." loading="lazy"><figcaption>Learn the six as pictures first, then the words.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/cn-six.svg" alt="Six panels, one for each purpose. Union: states joined like a team. Justice: a pair of scales. Domestic Tranquility: neighbors talking beside a house. Common defence: a shield. General Welfare: a bus and a tree. Blessings of Liberty: three people of different ages, two of them waving, under a bright sun." loading="lazy"><figcaption>Learn the six as pictures first, then the words.</figcaption></figure>
 ## Old words, plain meaning
 - **"More perfect Union"** doesn't mean perfect. It means better than the loose group of states they had before.
 - **"Domestic Tranquility"** has nothing to do with your house being quiet. Domestic means "inside the country."
