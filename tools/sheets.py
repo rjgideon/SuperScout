@@ -251,7 +251,7 @@ def page(s):
              '<button class="btn btn-outline" type="button" id="sheet-backup">Save a backup file</button> <button class="btn btn-outline" type="button" id="sheet-restore">Open a backup</button> '
              '<button class="btn btn-outline" type="button" id="sheet-clear">Clear this sheet</button><input type="file" id="sheet-file" accept=".json,application/json" hidden></div>')
     o.append('<p class="saved" id="sheet-status" role="status"></p><noscript><p class="notice">Turn on JavaScript to save what you type. The sheet still prints blank without it.</p></noscript></div></div>')
-    tips = list(s.get('tips', [])) + [
+    tips = list(s.get('tips', [])) + (['This sheet prints sideways. If the preview shows it upright, choose landscape.'] if land else []) + [
         'What you type stays in this browser on this device. Nothing is sent to us or anyone else. On a shared computer, print your sheet and then press **Clear this sheet**.',
         'Browsers can erase saved entries, so for anything that takes weeks, press **Save a backup file** now and then.']
     o.append('<aside class="sheet-tips no-print"><div class="box"><h2>Before you start</h2><ul>%s</ul></div></aside>' % ''.join('<li>%s</li>' % rich(t) for t in tips))
@@ -273,7 +273,7 @@ def listing(sheets):
     for s in sheets:
         for g, req, item in s['uses']:
             by.setdefault(g, []).append((req, item, s))
-    order = lambda r: [int(x) if x.isdigit() else x for x in re.findall(r'\d+|[a-z]+', r[1])]
+    order = lambda r: [int(x) if x.isdigit() else x for x in re.findall(r'\d+|[a-z]+', r[1] + ' ' + r[0])]
     o = [head('Sheets to print or fill in | ' + build.SITE, 'Logs, duty rosters, menus, budgets and plans for Scouts BSA ranks and merit badges, to print blank or fill in on screen.')]
     o.append('<main id="main">\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">›</span> Sheets</p>')
     o.append('<div class="guide-title"><div><p class="eyebrow">Logs, rosters, menus and plans</p>\n<h1>Sheets to print or fill in</h1></div></div>')
@@ -289,9 +289,9 @@ def listing(sheets):
         for g in gs:
             if g not in by: continue
             f = os.path.exists(os.path.join(ROOT, g + '.html'))
-            o.append('<div class="act"><div class="card-top"><h3>%s</h3></div><ul>%s</ul></div>' % (
+            o.append('<div class="act"><h3>%s</h3><ul>%s</ul></div>' % (
                 '<a href="../%s.html">%s</a>' % (g, NAMES[g]) if f else NAMES[g],
-                ''.join('<li><a href="%s.html">%s</a><span class="act-kind">%s</span><span class="tag" data-sheet="%s" hidden>Started</span></li>' % (s['id'], rich(s['title']), req, s['id']) for req, _, s in sorted(by[g], key=order))))
+                ''.join('<li><a href="%s.html">%s</a><span class="act-kind">%s</span><span class="tag tag-eagle" data-sheet="%s" hidden>Started</span></li>' % (s['id'], rich(s['title']), req, s['id']) for req, _, s in sorted(by[g], key=order))))
         o.append('</div></div></section>')
     from sheet_list import OFFICIAL
     o.append('<section class="section band"><div class="wrap"><h2>Where to use the official form instead</h2><p class="sub">Some requirements name a form or a checklist. We don\'t copy those. Get the current one from Scouting America.</p><ul class="official">%s</ul></div></section>' % ''.join('<li>%s</li>' % rich(x) for x in OFFICIAL))
