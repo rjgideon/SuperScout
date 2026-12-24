@@ -227,7 +227,7 @@ Move someone only when staying would be more dangerous.
 
 @item 7c | Heart attack signs and CPR
 @todo name the five most common signs of a heart attack, and explain the steps of CPR.
-!html <figure class="fig"><img src="assets/fig/cpr.svg" alt="Hand position for chest compressions and the steps of hands-only CPR" loading="lazy"><figcaption>Take a CPR class to practice for real.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/cpr.svg" alt="Hands-only CPR: a rescuer kneels beside a person lying on their back, shoulders over their hands, arms straight, heel of one hand on the center of the chest and the other hand on top. A close look at the hands, and six steps from tap and shout to keep going until help takes over" loading="lazy"><figcaption>Take a CPR class to practice for real.</figcaption></figure>
 ## Warning signs
 The CDC lists five main symptoms:
 - Chest pain or discomfort: pressure, squeezing or fullness
