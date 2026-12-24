@@ -28,8 +28,8 @@
 ## What to look for
 Whatever you choose, look for patterns. Do you text more than you talk? Do you interrupt? Which method do people answer fastest? Then pick one or two ways to improve, like putting the phone away during dinner conversations.
 @discuss What surprised you about your own habits, and what one change will you try this week?
-@q Your grandmother lost her hearing aid, and you need to tell her the troop dinner moved to 6 p.m. Which methods would be poor choices, and why?
-@a A phone call would be a poor choice because she may not hear it clearly. A written note, a text or showing her the new time on paper would work better. That's the kind of thinking option (d) asks for.
+@q A friend's hearing aid is being repaired, and you need to tell them the troop dinner moved to 6 p.m. Which methods would be poor choices, and why?
+@a A phone call would be a poor choice because they may not hear it clearly. A written note, a text or showing them the new time on paper would work better. That's the kind of thinking option (d) asks for.
 !play cm-channel
 
 @section 2 | Present yourself or persuade | Pick one: show who you are, or sell an idea.
@@ -67,7 +67,8 @@ A group meeting can be your troop or patrol meeting, a class or a club, as long 
 - Practice out loud at least three times, and time yourself.
 - Use note cards with key words, not a full script, so you look at the audience.
 - Slow down. Nervous speakers rush. Pause after important points.
-- Pick three friendly faces in different parts of the room and talk to them.
+- Help everyone feel you're talking to them. Look at friendly faces in different parts of the room, look just above people's heads, or turn toward each side as you talk.
+- Sit or stand, whichever helps you speak well. Use a microphone if the room is big.
 !play ps-structure
 @src University of Minnesota: vocal delivery | https://open.lib.umn.edu/commpractice/chapter/vocal-delivery/
 @q You practiced and your speech runs 7 minutes. What should you cut first?
@@ -88,7 +89,7 @@ Prepare 8 to 10 open questions (ones that can't be answered yes or no). "What wa
 ## The invitation call
 Practice the call with your counselor playing the guest. Say who you are and what group you represent, the date, time and place, the topic and how long they'd speak, and why you chose them. Then give a way to reach you and thank them.
 @q Why save the speaker's name for the end of the introduction as well as the start?
-@a The audience hears it last right before the speaker stands, so they remember it, and it signals clearly that it's time to welcome them.
+@a The audience hears it last right before the speaker begins, so they remember it, and it signals clearly that it's time to welcome them.
 
 @section 5 | Report on a public meeting | Listen to several sides and report them fairly.
 

@@ -2,6 +2,7 @@
 @tags 11 requirements ; Second of seven ranks
 @card First campout, patrol cooking, first aid for everyday injuries, fitness and the flag.
 @intro Tenderfoot is where you start doing Scouting outdoors. Most of it happens on your first campout or two, so bring this guide along in your head and your handbook in your pack.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> If a permanent or long-lasting disability keeps you from doing a requirement as it's written, you may be able to do an alternative one. These are possible for the first four ranks, Scout through First Class. Give the requirement a good try, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | Camping | Getting ready for an overnight, sleeping in a tent you pitched, and living the Outdoor Code.
 
@@ -29,6 +30,7 @@ Add a sleeping bag rated for the weather, a sleeping pad, mess kit and utensils,
 !play r-pack
 @q Why should heavy items be packed close to your back?
 @a It keeps the weight centered over your hips, so you stay balanced and the pack feels lighter.
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @item 1b | Spend a night in a tent you helped pitch
 @todo spend at least one night on a patrol or troop campout, sleeping in a tent you helped pitch.
@@ -218,7 +220,7 @@ Ask a leader to show good form before you test. Write your scores in your handbo
 
 @item 6b | Make a 30-day plan
 @todo make a plan to improve in each of the four activities and track your activity for at least 30 days.
-A simple plan: practice three to five days a week, a few more reps each week, stretch daily and walk or run a little farther over time. Track it on a calendar or in a notes app. Ask a parent if you have any health concerns.
+A simple plan: practice three to five days a week, a few more reps each week, stretch daily and walk or run a little farther over time. Track it on a calendar or in a notes app. Ask a parent or guardian if you have any health concerns.
 
 @item 6c | Show improvement
 @todo after 30 days, retest and show any improvement in each activity.

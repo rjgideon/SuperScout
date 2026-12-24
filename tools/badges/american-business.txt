@@ -79,12 +79,22 @@ Pick three, and try to include at least one from a different era than the others
 - **Thomas Edison:** turned invention into a business with his research lab and helped build the electric power industry.
 - **Henry Ford:** the moving assembly line and the $5 workday, which helped create a middle class that could buy what it made.
 - **Madam C.J. Walker:** built a hair care company in the early 1900s, trained thousands of Black women as sales agents, and is often described as one of the first American women to become a self-made millionaire.
+- **An Wang:** came to the United States from China in 1945 and founded Wang Laboratories in 1951. The company became known for calculators and office computers, and Wang held more than 35 patents.
+- **Romana Acosta Bañuelos:** used about $500 in savings to open a tortilla factory in Los Angeles in 1949 and built it into Ramona's Mexican Food Products. She helped found a bank in East Los Angeles and became the first Latina Treasurer of the United States.
+- **Phillip Martin:** as chief of the Mississippi Band of Choctaw Indians, led the tribe in starting its own companies. By 2002 the tribe ran 19 businesses with more than 7,800 employees.
+- **Reginald F. Lewis:** a lawyer who bought Beatrice International Foods in 1987 for $985 million and built the first Black-owned company to pass $1 billion in yearly sales.
+- **Indra Nooyi:** born in India, led PepsiCo for 12 years starting in 2006, and was the first woman of color and first immigrant to run a Fortune 50 company.
 - **More recent leaders:** Sam Walton (Walmart and retail logistics), Bill Gates (PC software), Steve Jobs (Apple), Oprah Winfrey (media).
 @discuss Did the Industrial Revolution make life better, worse, or both for workers? Many of these leaders were praised and criticized. What do you think of how they treated workers and competitors?
 @q Why did interchangeable parts matter so much?
 @a If every part is made to the same exact size, any part fits any product. Workers don't need to hand-fit each piece, broken items can be fixed with spare parts, and factories can make goods faster and cheaper. It is the foundation of mass production.
 @src ASME, Eli Whitney | https://www.asme.org/engineering-topics/articles/manufacturing-processing/eli-whitney
 @src Guinness World Records, first self-made millionairess | https://www.guinnessworldrecords.com/world-records/first-self-made-millionairess
+@src National Inventors Hall of Fame: An Wang | https://www.invent.org/inductees/wang
+@src Encyclopedia.com: Romana Acosta Bañuelos | https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/banuelos-romana-acosta
+@src Mississippi History Now: Choctaw Indians in the 21st century | https://mshistorynow.mdah.ms.gov/issue/choctaw-indians-in-the-21st-century
+@src Black Enterprise: first Black-owned business to exceed $1 billion | https://blackenterprise.com/45-great-moments-in-black-business-no-2-first-black-owned-business-exceeds-1b-revenue/
+@src National Women's History Museum: Indra Nooyi | https://www.womenshistory.org/education-resources/biographies/indra-nooyi
 
 @item 1c | The five primary areas of business
 @todo name and describe the five primary areas of business: accounting, finance, economics, marketing and management. You will use all five again in Requirement 5.
@@ -302,7 +312,7 @@ ERISA doesn't require employers to offer retirement or health plans, but if they
 ## Step 1: Pick your business
 - **A local business** (a family restaurant, bike shop or landscaping company) is great if you can talk to the owner. Ask a parent or guardian before contacting anyone.
 - **A large public company** must publish an annual report with its financial statements, usually on its "Investor Relations" web page.
-- Pick something you care about: outdoor gear, a video game company, a sports team, the place a parent works.
+- Pick something you care about: outdoor gear, a video game company, a sports team, the place someone in your family works.
 ## Step 2: Research worksheet
 | Area | Questions to answer |
 | Accounting | How does it track money? Who keeps the records? Is it profitable? What are its biggest costs? |
@@ -330,7 +340,7 @@ Ask your counselor what format works: a one-page summary, a short slide deck or 
 **Questions to answer:** What does a typical day look like? What degree or certification is needed, and how long does it take? What experience helps? Which high school classes would help now? Which Scouting skills carry over?
 ## Option B: Interview a business leader
 Interview a business leader about the company and their career path, discuss the role of ethics in business decisions, and share what you learned.
-- Get a parent's or guardian's permission and follow Scouting America's Youth Protection guidelines. Bring a parent or buddy, or meet by video call with a parent present.
+- Get a parent's or guardian's permission and follow Scouting America's Youth Protection guidelines. Bring a parent, guardian or buddy, or meet by video call with a parent or guardian present.
 - Ask politely by email or phone, explain it's for a merit badge, and suggest 20 to 30 minutes.
 - Look up the company first so your questions show you did your homework.
 **Questions you could ask:**

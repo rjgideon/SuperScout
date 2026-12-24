@@ -2,6 +2,7 @@
 @tags 8 requirements ; Fifth of seven ranks
 @card Merit badges, service hours and your first position of responsibility.
 @intro Star is the first rank built on time, merit badges, service and leadership instead of outdoor skills. Everything for Star must be done after you earn First Class, except merit badges, which can be earned any time after you join.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> Star, Life and Eagle requirements stay the same for everyone, but if a disability keeps you from earning an Eagle-required merit badge, you may be able to earn a different badge in its place. Do as much of the required badge as you can, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | Being active | Time in your troop as a First Class Scout.
 
@@ -12,6 +13,7 @@
 !play r-dates
 @q You passed your First Class board of review on March 10. When is the earliest you could finish the four months?
 @a July 10.
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @section 2 | Scout spirit | Living the Oath and Law.
 

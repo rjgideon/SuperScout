@@ -5,7 +5,7 @@
 @card Set a ladder at the right angle, fix a running toilet and find the hazards before they find you.
 @official https://www.scouting.org/merit-badges/home-repairs/
 @notice Checked December 23, 2026 against Scouting America's Home Repairs page, which lists the 2025 version (Scouting America Requirements 33216). A parent, guardian or your counselor must supervise every repair.
-@intro Knowing how to fix things saves your family money and makes you the person people call when something breaks. Every repair in this badge is done with an adult watching. Plan before you start: read the steps, gather the tools, protect the floor, and know how to shut off the power or water before you touch anything.
+@intro Knowing how to fix things saves your family money and makes you the person people call when something breaks. Every repair in this badge is done with an adult watching. Plan before you start: read the steps, gather the tools, protect the floor, and know how to shut off the power or water before you touch anything. If you rent, ask the landlord first, or do the repairs somewhere else your counselor approves, such as your meeting place.
 
 @section 1 | Safety | Hazards, gear and safe habits.
 
@@ -110,4 +110,4 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 
 @item 7 | Career or hobby
 @todo do ONE: (a) research a career related to this badge, including training, costs, job outlook, pay, duties and advancement, and discuss it with your counselor; or (b) explore how these skills could become a hobby or part of a healthy lifestyle, including training, costs and organizations, and discuss your short- and long-term goals.
-Careers: carpenter, electrician, plumber, HVAC technician, handyman, building maintenance worker, home inspector, general contractor. Many trades train through paid apprenticeships. Hobbies: woodworking, furniture restoration, volunteering with groups that repair homes for neighbors in need.
+Careers: carpenter, electrician, plumber, HVAC technician, repair technician, building maintenance worker, home inspector, general contractor. Many trades train through paid apprenticeships. Hobbies: woodworking, furniture restoration, volunteering with groups that repair homes for neighbors in need.

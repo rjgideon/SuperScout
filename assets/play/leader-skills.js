@@ -20,7 +20,7 @@
         var at = sel.selectedIndex, plan = [["Star", 4], ["Life", 6], ["Eagle", 6]].slice(at), lim = b18.value ? parse(b18.value) : null, cur = d, li = [];
         plan.forEach(function (p) { cur = addMonths(cur, p[1]); li.push(h("li", h("strong", p[0] + ": "), show(cur) + " (" + p[1] + " months later)")); });
         out.appendChild(h("p.pl-ask", "Earliest possible dates")); out.appendChild(h("ol.pl-recap", li));
-        if (lim) { var spare = (lim.getFullYear() - cur.getFullYear()) * 12 + lim.getMonth() - cur.getMonth() - (lim.getDate() < cur.getDate() ? 1 : 0); out.appendChild(h("p", { html: spare >= 0 ? "<strong>You have about " + spare + " month" + (spare === 1 ? "" : "s") + " to spare</strong> before you turn 18. Every requirement except the board of review has to be done by then." : "<strong>That runs past your 18th birthday.</strong> Talk with your Scoutmaster right away about what’s possible." })); }
+        if (lim) { var spare = (lim.getFullYear() - cur.getFullYear()) * 12 + lim.getMonth() - cur.getMonth() - (lim.getDate() < cur.getDate() ? 1 : 0); out.appendChild(h("p", { html: spare >= 0 ? "<strong>You have about " + spare + " month" + (spare === 1 ? "" : "s") + " to spare</strong> before you turn 18. Every requirement except the board of review has to be done by then." : "<strong>That runs past your 18th birthday.</strong> Talk with your Scoutmaster right away about what’s possible. If you have a disability, ask about registering beyond the usual age." })); }
         api.star(3);
       }
       body.appendChild(h("div.pl-panel", h("div", h("p", h("label", "My rank now ", sel)), h("p", h("label", "Date of that board of review ", inp)), h("p", h("label", "My 18th birthday (optional, stays on this page) ", b18))), out)); draw();

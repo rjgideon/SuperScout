@@ -83,7 +83,7 @@ Think of a house: an unlocked window is the vulnerability, a burglar is the thre
 @todo describe spoofing and phishing, how to recognize a message or website trying to trick you, and what to do if you find one.
 **Spoofing** is faking an identity, like an email that looks like it's from a company. **Phishing** uses a fake message to trick you into clicking a link, sharing a password or sending money.
 !html <figure class="fig"><img src="assets/fig/phishing.svg" alt="A made-up phishing email with five numbered warning signs" loading="lazy"><figcaption>Five warning signs in a made-up phishing email.</figcaption></figure>
-If you get one: don't click or reply, tell a parent, report it (most email apps have a Report phishing button) and delete it. If you're unsure, go to the real website by typing its address yourself.
+If you get one: don't click or reply, tell a parent or guardian, report it (most email apps have a Report phishing button) and delete it. If you're unsure, go to the real website by typing its address yourself.
 !play cy-phish
 !play cy-inbox
 @src Federal Trade Commission: phishing scams | https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams

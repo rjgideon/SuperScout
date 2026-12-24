@@ -76,7 +76,7 @@
     pairs: [
       ["I pledge allegiance", "I promise to be loyal", ""],
       ["to the Republic", "a country whose people elect leaders to make the laws", ""],
-      ["one Nation under God", "one country, made of people who share a belief in something greater", "People explain this line in different ways. Say what it means to you."],
+      ["one Nation under God", "words added in 1954 that people explain in different ways", "Say what it means to you and your family."],
       ["indivisible", "can’t be split apart", ""],
       ["with liberty", "with freedom", ""],
       ["and justice for all", "and fair treatment for every person", ""]
@@ -186,7 +186,8 @@
       svgBox.style.touchAction = "none";
       var pad = h("p.pl-actions", [["←", -12, 0, "Move left"], ["→", 12, 0, "Move right"], ["↑", 0, -12, "Move up"], ["↓", 0, 12, "Move down"]].map(function (d) { var b = SS.btn(d[0], function () { mv(me[0] + d[1], me[1] + d[2]); }, "btn-outline"); b.setAttribute("aria-label", d[3]); return b; }),
         SS.btn("Turn and check my circle", check));
-      function person(n, x, y, col) { return '<g transform="translate(' + x + " " + y + ')"><circle r="17" fill="' + col + '" stroke="#223" stroke-width="2.5"/><circle r="8" fill="#F2C9A5" stroke="#223" stroke-width="2"/><text y="34" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#223">' + n + "</text></g>"; }
+      var SK = { You: "#8A5A3B", Alex: "#F2C9A5", Sam: "#6B4329", Kai: "#E0AC7E", Rio: "#A9714B" }, HR = { You: "#1E1510", Alex: "#B5702A", Sam: "#1E1510", Kai: "#2A1A10", Rio: "#5A3A1E" };
+      function person(n, x, y, col) { return '<g transform="translate(' + x + " " + y + ')"><circle r="17" fill="' + col + '" stroke="#223" stroke-width="2.5"/><circle r="9" fill="' + SK[n] + '" stroke="#223" stroke-width="2"/><path d="M-8-1a8 8 0 0 1 16 0q-8-5-16 0z" fill="' + HR[n] + '"/><text y="34" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#223">' + n + "</text></g>"; }
       function inside() { return LV[lv].things.filter(function (t) { return Math.hypot(t[1] - me[0], t[2] - me[1]) < LV[lv].r + (t[0] === "tent" ? 34 : 18); }); }
       function draw(bad) {
         var L = LV[lv], s = '<svg viewBox="0 0 480 300"><rect width="480" height="300" fill="#CFE3BE"/><g fill="#BBD5A6"><ellipse cx="70" cy="60" rx="60" ry="20"/><ellipse cx="380" cy="270" rx="80" ry="22"/></g>';
@@ -195,7 +196,7 @@
           else if (t[0] === "tree") s += '<g transform="translate(' + t[1] + " " + t[2] + ')"><circle r="24" fill="#3F7F5B" stroke="#223" stroke-width="2.5"/><circle r="6" fill="#6B4A2A"/></g>';
           else s += person(t[0], t[1], t[2], "#6C8EBF");
         });
-        s += '<circle cx="' + me[0] + '" cy="' + me[1] + '" r="' + L.r + '" fill="' + (bad ? "#C8453A" : "#F2B632") + '" fill-opacity=".28" stroke="' + (bad ? "#C8453A" : "#9A6B00") + '" stroke-width="3" stroke-dasharray="8 6"/>' + person("You", me[0], me[1], "#1F6B45") + '<path d="M' + (me[0] + 17) + " " + me[1] + "h" + (L.r - 20) + '" stroke="#F2C9A5" stroke-width="7" stroke-linecap="round"/><rect x="' + (me[0] + L.r - 14) + '" y="' + (me[1] - 4) + '" width="18" height="8" rx="4" fill="#A6321C"/></svg>';
+        s += '<circle cx="' + me[0] + '" cy="' + me[1] + '" r="' + L.r + '" fill="' + (bad ? "#C8453A" : "#F2B632") + '" fill-opacity=".28" stroke="' + (bad ? "#C8453A" : "#9A6B00") + '" stroke-width="3" stroke-dasharray="8 6"/>' + person("You", me[0], me[1], "#1F6B45") + '<path d="M' + (me[0] + 17) + " " + me[1] + "h" + (L.r - 20) + '" stroke="' + SK.You + '" stroke-width="7" stroke-linecap="round"/><rect x="' + (me[0] + L.r - 14) + '" y="' + (me[1] - 4) + '" width="18" height="8" rx="4" fill="#A6321C"/></svg>';
         svgBox.innerHTML = s;
       }
       function mv(x, y) { me = [SS.clamp(x, 25, 455), SS.clamp(y, 25, 262)]; fb.reset(); draw(); }
@@ -226,13 +227,13 @@
     bins: [{ id: "a", label: "Recognize", hint: "Something’s wrong here" }, { id: "b", label: "Resist", hint: "Say no, get away" }, { id: "c", label: "Report", hint: "Tell someone you trust" }],
     cards: [
       c("“This online friend keeps asking what school I go to. That’s weird.”", "a", "Noticing that something is off is the first step."),
-      c("“An adult told me to keep a secret from my parents. That’s a red flag.”", "a", "Safe adults don’t ask kids to keep secrets from their parents."),
+      c("“An adult told me to keep a secret from my family. That’s a red flag.”", "a", "Safe adults don’t ask kids to keep secrets from the people who take care of them."),
       c("“No. I’m leaving,” and they walk away", "b", "You’re allowed to say no to anyone, even an adult."),
       c("Blocks a stranger who asked for a photo", "b", "Cutting off contact is a way to resist. Save the message to show an adult first if you can."),
-      c("Tells Mom about the messages that night", "c", "Telling is never tattling when someone’s safety is involved."),
+      c("Tells a parent or guardian about the messages that night", "c", "Telling is never tattling when someone’s safety is involved."),
       c("The first adult didn’t listen, so they tell another", "c", "Keep telling until someone helps."),
       c("Yells, pulls away and runs to a crowded store", "b", "Making noise and getting to other people is a strong way to resist."),
-      c("“My stomach feels tight when he’s around.”", "a", "Trust that feeling. You don’t need proof to get away and tell.")
+      c("“My stomach feels tight when they’re around.”", "a", "Trust that feeling. You don’t need proof to get away and tell.")
     ],
     note: "It is never your fault. If you’re in danger right now, call <strong>911</strong>."
   }));
@@ -394,7 +395,7 @@
       c("Putting the slowest hiker near the front", "ok", "The group stays together and nobody gets left."),
       c("Wearing a reflective vest at dusk", "ok", "Drivers see reflective material long before dark clothing."),
       c("Earbuds in on a road hike", "no", "You need to hear cars."),
-      c("Leaving a trip plan with a parent", "ok", "If you’re late, someone knows where to look."),
+      c("Leaving a trip plan with someone at home", "ok", "If you’re late, someone knows where to look."),
       c("Going ahead alone to save time", "no", "Stay with your buddy."),
       c("Turning back when a storm builds", "ok", "The trail will still be there next week."),
       c("Crossing private land without asking", "no", "Get permission first."),

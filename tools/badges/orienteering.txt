@@ -90,7 +90,7 @@ Measure 100 meters on a flat field or track. Count every time your **left** foot
 
 @item 6a | Twenty control symbols
 @todo identify 20 international control description symbols and tell what each means.
-The International Orienteering Federation (IOF) publishes the standard symbol chart, and most club websites have a printable copy. Learn them in groups: landforms (hill, knoll, saddle, gully, pit), rocks (cliff, boulder, stony ground), water (lake, stream, marsh, well), vegetation (thicket, clearing, distinct tree) and man-made features (path, fence, building, ruin). Make flash cards and quiz a buddy.
+The International Orienteering Federation (IOF) publishes the standard symbol chart, and most club websites have a printable copy. Learn them in groups: landforms (hill, knoll, saddle, gully, pit), rocks (cliff, boulder, stony ground), water (lake, stream, marsh, well), vegetation (thicket, clearing, distinct tree) and built features (path, fence, building, ruin). Make flash cards and quiz a buddy.
 !play or-symbols
 @src IOF: International Specification for Control Descriptions | https://www.orienteer.ab.ca/pdf-files/control-description-updated-A4-2019.pdf
 

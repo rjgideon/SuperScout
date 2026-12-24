@@ -102,9 +102,9 @@
   SS.add("el-line", SS.story({
     title: "Wires on the car", kind: "Survival story", intro: "Your family’s car slid into a pole. A power line is lying across the hood. Everyone’s OK.",
     nodes: {
-      start: { text: "The line isn’t sparking. Your sister reaches for the door.", choices: [
+      start: { text: "The line isn’t sparking. Your cousin reaches for the door.", choices: [
         { t: "“Stop! Stay in the car.”", ok: true, to: "call", fb: "A quiet line can still be live. As long as you’re inside and touch nothing outside, the current goes around you." },
-        { t: "Let her out to look", fb: "The moment she touches the car and the ground together, the current can run through her." },
+        { t: "Let them out to look", fb: "The moment they touch the car and the ground together, the current can run through them." },
         { t: "Push the wire off with the ice scraper", fb: "Never touch a downed line with anything. Nothing in the car is safe for that." }] },
       call: { text: "What next?", choices: [
         { t: "Call 911, and warn people outside to stay at least 35 feet away", ok: true, to: "wait", fb: "The ground around the car can be live too. 911 will call the power company." },

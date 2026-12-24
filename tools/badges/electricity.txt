@@ -11,8 +11,8 @@
 
 @item 1a | Shut off power
 @todo explain how to turn off power to a single circuit and to the whole house.
-!html <figure class="fig"><img src="assets/fig/breaker-panel.svg" alt="A breaker panel with a main breaker at the top and labeled circuit breakers below" loading="lazy"><figcaption>A home breaker panel. Ask a parent to show you yours.</figcaption></figure>
-Find your home's breaker panel (or fuse box) with a parent. Each breaker is labeled for a room or appliance; flip it to OFF to cut that circuit. The large **main breaker**, usually at the top, shuts off the entire house.
+!html <figure class="fig"><img src="assets/fig/breaker-panel.svg" alt="A breaker panel with a main breaker at the top and labeled circuit breakers below" loading="lazy"><figcaption>A home breaker panel. Ask a parent or guardian to show you yours.</figcaption></figure>
+Find your home's breaker panel (or fuse box) with a parent or guardian. If you rent and can't get to the panel, ask the landlord or building manager to show you, or use the one at your meeting place. Each breaker is labeled for a room or appliance; flip it to OFF to cut that circuit. The large **main breaker**, usually at the top, shuts off the entire house.
 
 @item 1b | Rescue from a live wire
 @todo show how to rescue someone touching a live wire in the home.
@@ -116,7 +116,7 @@ A blown fuse has a broken strip or a darkened window. A tripped breaker sits in 
 
 @item 7 | Floor plan wiring diagram
 @todo draw a floor plan of one room showing its lights, switches and outlets, and which fuse or breaker protects each.
-Use standard symbols (a circle with two lines for an outlet, an "S" for a switch, a circle with an X or a labeled circle for a light). With a parent, switch off one breaker at a time and use a plug-in night light or lamp to see which outlets go dark.
+Use standard symbols (a circle with two lines for an outlet, an "S" for a switch, a circle with an X or a labeled circle for a light). With a parent or guardian, switch off one breaker at a time and use a plug-in night light or lamp to see which outlets go dark.
 
 @section 8 | Your electric bill | Read the meter and save energy.
 

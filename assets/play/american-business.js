@@ -59,7 +59,7 @@
     title: 'The bike shop dilemma', intro: 'You\u2019re a new part-time worker. Your choices change how much people trust the shop, and you.',
     meters: [{ id: 'trust', label: 'Trust', start: 60 }, { id: 'money', label: 'Shop money', start: 60 }],
     nodes: {
-      start: { head: 'Saturday, 10 AM', text: 'Your manager hands you a used chain in new packaging. \u201cSell it as new,\u201d she says. \u201cNobody can tell.\u201d A customer walks up. What do you do?', choices: [
+      start: { head: 'Saturday, 10 AM', text: 'You\u2019re handed a used chain in new packaging. \u201cSell it as new,\u201d your manager says. \u201cNobody can tell.\u201d A customer walks up. What do you do?', choices: [
         { t: 'Sell it as new. The manager is in charge.', to: 'found', ok: false, fb: 'You just helped tell a lie. Being told to do it doesn\u2019t make it honest.', set: { trust: -30, money: 8 } },
         { t: 'Tell the customer it\u2019s used, and offer it at a lower price.', to: 'thanks', ok: true, fb: 'Honest, and the customer still gets a deal. Trustworthy and Brave.', set: { trust: 20, money: -2 } },
         { t: 'Loudly announce that the shop cheats people.', to: 'thanks', ok: false, fb: 'You\u2019re right about the problem, but talk to the manager privately first. Courteous counts, even when you disagree.', set: { trust: -8, money: -15 } }] },

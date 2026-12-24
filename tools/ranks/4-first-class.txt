@@ -2,6 +2,7 @@
 @tags 13 requirements ; Fourth of seven ranks
 @card Patrol cook, lashings, navigation, the swimmer test, CPR and moving an injured person.
 @intro First Class means you can take care of yourself and others outdoors. Many Scouts aim to finish it within about a year of joining. After First Class, advancement shifts to leadership, merit badges and service.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> If a permanent or long-lasting disability keeps you from doing a requirement as it's written, you may be able to do an alternative one. These are possible for the first four ranks, Scout through First Class. Give the requirement a good try, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | Camping | Activities and outdoor ethics.
 
@@ -10,6 +11,7 @@
 Activities you counted for Second Class count here too. Keep your activity log up to date.
 @q You've done four campouts and three day hikes, and one service project indoors. Are you done with 1a?
 @a Not yet. That's eight activities, seven of them outdoors with four overnights. You need two more activities to reach ten.
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @item 1b | Camping's impact on the outdoors
 @todo explain how camping can affect the environment and other people outdoors, and why the Outdoor Code and Leave No Trace matter.
@@ -159,7 +161,7 @@ The tender stays on shore and holds the line; the rescuer swims out with a float
 - **Head:** a gauze pad held with a triangle bandage.
 - **Upper arm:** pad, then a roller or triangle bandage.
 - **Collarbone:** arm in a sling with a second bandage around the chest to hold it still.
-After any bandage, check fingers or toes past it. If they turn cold, numb or blue, it's too tight.
+After any bandage, check fingers or toes past it. If they feel cold, numb or tingly, or look blue or gray, it's too tight.
 !play r-bandage
 @src Red Cross: muscle, bone and joint injuries | https://www.redcross.org/take-a-class/resources/learn-first-aid/muscle-bone-joint-injury
 
@@ -191,7 +193,7 @@ Check the scene, tap and shout, call 911 and get an AED, check breathing. If the
 
 @item 7d | Home utilities
 @todo name the utilities in your home or meeting place, describe their hazards, and how to respond to emergencies with them.
-Electricity, natural gas or propane, water, and sometimes heating oil. Know where the breaker box, water shutoff and gas shutoff are. If you smell gas, get everyone out and call the gas company or 911 from outside. Don't flip switches or use a phone inside, because a spark can light gas. Stay at least 35 feet from downed power lines.
+Electricity, natural gas or propane, water, and sometimes heating oil. Know where the breaker box, water shutoff and gas shutoff are. If you rent, ask your landlord or building manager where they are and who to call. If you smell gas, get everyone out and call the gas company or 911 from outside. Don't flip switches or use a phone inside, because a spark can light gas. Stay at least 35 feet from downed power lines.
 !play r-gas
 
 @item 7e | Home emergency plan

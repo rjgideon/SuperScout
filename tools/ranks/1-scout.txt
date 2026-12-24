@@ -2,6 +2,7 @@
 @tags 7 requirements ; First of seven ranks
 @card The Oath and Law, how a troop runs, three knots, rope care and pocketknife safety.
 @intro The Scout rank is about joining. You learn what Scouts promise, how your troop and patrol work, and a few skills you will use on your very first campout. Most Scouts finish it in their first few weeks.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> If a permanent or long-lasting disability keeps you from doing a requirement as it's written, you may be able to do an alternative one. These are possible for the first four ranks, Scout through First Class. Give the requirement a good try, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | What Scouts stand for | The Oath, Law, motto, slogan, Scout spirit, the sign, salute and handshake, the First Class badge, the Outdoor Code, Leave No Trace and the Pledge of Allegiance.
 
@@ -9,7 +10,7 @@
 @todo say the Scout Oath, Scout Law, Scout motto and Scout slogan from memory, and explain what each means in your own words.
 ## The Scout Oath
 On my honor I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
-The Oath has three duties. **Duty to God and country** means living by your faith and being a good citizen. **Duty to others** means helping people without being asked. **Duty to self** means taking care of your body, your mind and your choices.
+The Oath has three duties. **Duty to God and country** means living by what you and your family believe, and being a good citizen. Families and faiths live out duty to God in different ways, and a Scout respects them all. **Duty to others** means helping people without being asked. **Duty to self** means taking care of your body, your mind and your choices.
 ## The Scout Law: 12 points
 A Scout is **trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.**
 | Point | What it looks like |
@@ -24,7 +25,7 @@ A Scout is **trustworthy, loyal, helpful, friendly, courteous, kind, obedient, c
 | Thrifty | You work, save money and avoid waste. |
 | Brave | You do what is right even when you are scared or others laugh. |
 | Clean | You keep your body, your words and your campsite clean. |
-| Reverent | You respect God and the beliefs of others. |
+| Reverent | You live out your duty to God as you and your family understand it, and you respect the beliefs of others. |
 ## Motto and slogan
 The motto is **Be Prepared**: be ready in mind and body for whatever comes. The slogan is **Do a Good Turn Daily**: help someone every day without being asked.
 Memory trick: practice the Law in groups of three (trustworthy, loyal, helpful / friendly, courteous, kind / obedient, cheerful, thrifty / brave, clean, reverent).
@@ -33,6 +34,7 @@ Memory trick: practice the Law in groups of three (trustworthy, loyal, helpful /
 @discuss Which point of the Scout Law is hardest for you, and why? What is a Good Turn you could do this week?
 @q What are the three duties in the Scout Oath?
 @a Duty to God and country, duty to other people, and duty to yourself (staying physically strong, mentally awake and morally straight).
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @item 1b | Scout spirit
 @todo explain what Scout spirit is, and describe ways you have shown it by living the Oath, Law, motto and slogan.
@@ -93,7 +95,7 @@ I pledge allegiance to the Flag of the United States of America, and to the Repu
 - **Republic:** a country where people elect representatives to make laws.
 - **Indivisible:** cannot be split apart.
 - **Liberty and justice for all:** freedom and fairness for every person.
-Face the flag, stand at attention, and put your right hand over your heart. In uniform, give the Scout salute instead.
+Face the flag, stand at attention if you're able, and put your right hand over your heart. In uniform, give the Scout salute instead.
 !play r-pledge
 @q What does "indivisible" mean in the Pledge?
 @a The nation cannot be divided; the states stay united as one country.
@@ -128,7 +130,7 @@ Testing is not a written exam. You show what you can do or explain what you know
 There are seven ranks: **Scout, Tenderfoot, Second Class, First Class, Star, Life and Eagle.**
 - **Scout to First Class:** outdoor and life skills. You can work on all four at once, but you earn them in order.
 - **Star, Life and Eagle:** time being active, merit badges, service hours and leadership.
-You must earn Eagle before your 18th birthday.
+You must finish the Eagle requirements, except the board of review, before your 18th birthday. Some Scouts with a disability can stay registered past 18 if their council approves it.
 @q Can you work on Tenderfoot and Second Class requirements before you earn Scout rank?
 @a Yes. You can work on Scout through First Class at the same time, but the ranks are awarded in order.
 
@@ -205,8 +207,8 @@ This is a talk between you and your family. It covers how to spot unsafe situati
 Remember the three R's:
 - **Recognize** situations that could be unsafe.
 - **Resist** by saying no and getting away.
-- **Report** to a parent or another adult you trust.
-If anyone, including an adult, ever makes you feel uncomfortable or asks you to keep a secret from your parents, tell a trusted adult. It is never your fault.
+- **Report** to a parent, guardian or another adult you trust.
+If anyone, including an adult, ever makes you feel uncomfortable or asks you to keep a secret from the people who take care of you, tell a trusted adult. It is never your fault.
 !play r-rrr
 @q What are the three R's of personal safety?
 @a Recognize, Resist, Report.

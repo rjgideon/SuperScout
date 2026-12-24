@@ -2,6 +2,7 @@
 @tags 8 requirements ; Sixth of seven ranks
 @card More merit badges, conservation service and teaching a younger Scout.
 @intro Life is where you start mentoring younger Scouts and planning for Eagle. Everything except merit badges must be done after your Star board of review.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> Star, Life and Eagle requirements stay the same for everyone, but if a disability keeps you from earning an Eagle-required merit badge, you may be able to earn a different badge in its place. Do as much of the required badge as you can, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | Being active | Time in your troop as a Star Scout.
 
@@ -11,6 +12,7 @@
 !play r-dates
 @q You earned Star on September 1. When is the earliest you could finish six months?
 @a March 1.
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @section 2 | Scout spirit | Living the Oath and Law.
 

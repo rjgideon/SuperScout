@@ -125,7 +125,7 @@ Things to notice: carpooling, staying on trails, using established fire rings, p
 
 @item 8b | Oath, Law, Leave No Trace and the Outdoor Code
 @todo discuss how living by the Scout Oath, Scout Law, Leave No Trace Seven Principles and the Outdoor Code helps promote sustainability.
-Connect them: a Scout is **thrifty** (don't waste), **helpful** (leave a place better), and **reverent** (respect creation). The Leave No Trace principles include "dispose of waste properly" and "leave what you find." The Outdoor Code includes being conservation-minded.
+Connect them: a Scout is **thrifty** (don't waste), **helpful** (leave a place better), and **reverent** (respect the natural world). The Leave No Trace principles include "dispose of waste properly" and "leave what you find." The Outdoor Code includes being conservation-minded.
 @discuss Which Scout Law point fits sustainability best, in your opinion?
 
 @item 8c | Five household changes

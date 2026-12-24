@@ -2,6 +2,7 @@
 @tags 12 requirements ; Third of seven ranks
 @card Fires and stoves, map and compass, water rescue and emergency first aid.
 @intro Second Class asks you to do more on your own: choose a campsite, build a fire, cook a hot meal, find your way and help in an emergency. You can work on it at the same time as Tenderfoot.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> If a permanent or long-lasting disability keeps you from doing a requirement as it's written, you may be able to do an alternative one. These are possible for the first four ranks, Scout through First Class. Give the requirement a good try, then ask your Scoutmaster early, because your council has to approve the change.</p>
 
 @section 1 | Camping and outdoor ethics | Activities, Leave No Trace and choosing a patrol site.
 
@@ -10,6 +11,7 @@
 Keep a simple log in your handbook: date, activity, where, and whether it was outdoors or overnight. Service projects, hikes and campouts count; regular meetings do not.
 @q You went on a day hike, a service project and one campout. How many more outdoor overnights do you need?
 @a At least one more overnight campout (you need two), plus enough activities to reach five total with at least three outdoors.
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @item 1b | Leave No Trace from memory
 @todo say the seven Leave No Trace principles from memory and explain how you follow them on outings.

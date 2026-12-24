@@ -24,7 +24,15 @@ Practice out loud with the timer at least three times. Three minutes feels much 
 
 @item 2 | Talk with body language and visual aids
 @todo prepare a three- to five-minute talk on a topic of your choice that uses body language and visual aids.
-!html <figure class="fig"><img src="assets/fig/body-language.svg" alt="Good and poor speaking posture: stand tall with open gestures, and avoid crossed arms or hands in pockets" loading="lazy"><figcaption>Your body tells the audience whether to trust you before you say a word.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/body-language.svg" alt="Four things an audience needs from a speaker, each with several ways to do it, shown by four different speakers" loading="lazy"><figcaption>Start with what the audience needs, then pick the way that suits you.</figcaption></figure>
+**Body language** is everything you say without words. There's no one right way to look, stand or move. Each row gives you several ways to reach the same goal.
+|Your audience needs|Ways to do it|
+|To feel you're talking to them|Look at one person, then another. Look just above their heads. Turn toward each side of the room|
+|To get every word|Speak up. Use a microphone. Slow down. Work with an interpreter or add captions|
+|To know what matters most|Use your hands. Lean in. Change your voice. Pause. Show an object or a picture|
+|To see you're ready|Stand or sit, steady and comfortable. Take one slow breath. Hold your cards or something small and quiet|
+Some habits pull attention from your words, such as reading every line, clicking a pen or pacing without a reason. Ask a friend which ones they notice in you, then trade each one for a way that works for you.
+@discuss Which of these ways feel most natural to you, and which would you like to try?
 **Visual aids** help people remember: an object you can hold up (a backpacking stove, a knot board), a poster, a map, a short slide show or a demonstration.
 - Make it big enough for the back row to see.
 - Show it when you talk about it, then put it away so it doesn't distract.

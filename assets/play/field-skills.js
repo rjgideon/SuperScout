@@ -218,13 +218,13 @@
 
   // ---------- First Class ----------
   var F = [
-    ["Oatmeal", "g", "b", 0.35], ["Whole-wheat pancakes", "g", "b", 0.5], ["Whole-grain bread", "g", "l", 0.4], ["Tortillas", "g", "ld", 0.35], ["Brown rice", "g", "d", 0.3], ["Whole-wheat pasta", "g", "d", 0.45],
-    ["Eggs", "p", "b", 0.7], ["Turkey slices", "p", "l", 1.3], ["Peanut butter", "p", "bl", 0.3], ["Ground beef", "p", "d", 1.6], ["Beans", "p", "ld", 0.4], ["Chicken", "p", "d", 1.4],
-    ["Apple", "f", "bl", 0.7], ["Banana", "f", "b", 0.3], ["Orange", "f", "ld", 0.7], ["Carrots", "v", "ld", 0.3], ["Bell pepper", "v", "ld", 0.8], ["Broccoli", "v", "d", 0.7], ["Tomato and lettuce", "v", "l", 0.6],
-    ["Milk", "d", "bld", 0.45], ["Cheese", "d", "bld", 0.5], ["Yogurt", "d", "b", 0.8], ["Soda", "x", "ld", 0.5], ["Chips", "x", "l", 0.5], ["Doughnut", "x", "b", 1], ["Cookies", "x", "ld", 0.4]
-  ], GN = { g: "Whole grains", p: "Protein", f: "Fruit", v: "Vegetables", d: "Dairy", x: "Treats" };
+    ["Oatmeal", "g", "b", 0.35], ["Whole-wheat pancakes", "g", "b", 0.5], ["Whole-grain bread", "g", "l", 0.4], ["Corn tortillas", "g", "ld", 0.35], ["Brown rice", "g", "ld", 0.3], ["Whole-wheat roti", "g", "ld", 0.35], ["Whole-wheat pasta", "g", "d", 0.45],
+    ["Eggs", "p", "b", 0.7], ["Turkey slices", "p", "l", 1.3], ["Peanut butter", "p", "bl", 0.3], ["Ground beef", "p", "d", 1.6], ["Beans", "p", "ld", 0.4], ["Lentils (dal)", "p", "ld", 0.35], ["Tofu", "p", "ld", 0.7], ["Hummus", "p", "l", 0.5], ["Chicken", "p", "d", 1.4],
+    ["Apple", "f", "bl", 0.7], ["Banana", "f", "b", 0.3], ["Orange", "f", "ld", 0.7], ["Mango", "f", "bld", 0.8], ["Carrots", "v", "ld", 0.3], ["Bell pepper", "v", "ld", 0.8], ["Broccoli", "v", "d", 0.7], ["Bok choy", "v", "d", 0.7], ["Collard greens", "v", "d", 0.5], ["Tomato and lettuce", "v", "l", 0.6],
+    ["Milk", "d", "bld", 0.45], ["Cheese", "d", "bld", 0.5], ["Yogurt", "d", "bl", 0.8], ["Fortified soy milk", "d", "bld", 0.5], ["Soda", "x", "ld", 0.5], ["Chips", "x", "l", 0.5], ["Doughnut", "x", "b", 1], ["Cookies", "x", "ld", 0.4]
+  ], GN = { g: "Whole grains", p: "Protein", f: "Fruit", v: "Vegetables", d: "Dairy or fortified soy", x: "Treats" };
   SS.add("r-menu", SS.custom({
-    title: "Patrol menu builder", kind: "Build it", intro: "Build one day of meals. Cover all five food groups, then see what it costs for your patrol. Prices are samples, so check your own store.",
+    title: "Patrol menu builder", kind: "Build it", intro: "Build one day of meals. Cover all five food groups, then see what it costs for your patrol. First ask everyone about allergies and about foods they don’t eat for faith, health or other reasons. Prices are samples, so check your own store.",
     mount: function (body, api) {
       var ppl = 6, pick = { b: {}, l: {}, d: {} }, names = { b: "Breakfast", l: "Lunch", d: "Dinner" }, out = h("div", { "aria-live": "polite" }), done = false;
       function draw() {
@@ -234,7 +234,7 @@
         out.appendChild(h("div.pl-stat", h("div", h("b", ok + " of 5"), h("span", "food groups")), h("div", h("b", "$" + cost.toFixed(2)), h("span", "per person")), h("div", h("b", "$" + (cost * ppl).toFixed(2)), h("span", "for the patrol"))));
         out.appendChild(h("p", "gpfvd".split("").map(function (g) { return (have[g] ? "✓ " : "○ ") + GN[g]; }).join("   ")));
         if (miss.length) out.appendChild(h("ul", miss.map(function (x) { return h("li", x); })));
-        if (treats > 2) out.appendChild(h("p", "That’s a lot of treats. Swap one for real food."));
+        if (treats > 2) out.appendChild(h("p", "That’s a lot of treats. Swap one for something from the five groups."));
         if (ok === 5 && !miss.length && treats <= 2) { out.appendChild(h("p.pl-endhead", "That’s a solid menu. Copy it down!")); if (!done) { done = true; api.star(3); } }
       }
       ["b", "l", "d"].forEach(function (m) {
@@ -361,12 +361,12 @@
   SS.add("r-afloat", SS.spot({
     title: "Dock check", intro: "This crew is about to launch. Find <strong>four</strong> things that break Safety Afloat.", w: 640, h: 360,
     art: '<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg"><rect width="640" height="360" fill="#CFE6F2"/><path d="M430 0h210v96q-60-30-110 0t-100-20z" fill="#5C6B78"/><path d="M560 92l-16 34h16l-14 36" fill="none" stroke="#F2D04A" stroke-width="6"/><rect y="170" width="640" height="190" fill="#5B9BC8"/><path d="M0 170h230v30H0z" fill="#B98A55" stroke="#5E3F28" stroke-width="3"/>' +
-      '<g transform="translate(330 250)"><path d="M-120-8Q0 40 120-8L104 30H-104z" fill="#C8453A" stroke="#223" stroke-width="3"/><g transform="translate(-50-34)"><circle r="14" fill="#C98F62" stroke="#223" stroke-width="2"/><path d="M-14 14h28v28h-28z" fill="#F2892B" stroke="#223" stroke-width="2"/></g><g transform="translate(46-34)"><circle r="14" fill="#8A5A3B" stroke="#223" stroke-width="2"/><path d="M-14 14h28v28h-28z" fill="#6C8EBF" stroke="#223" stroke-width="2"/></g></g>' +
-      '<g transform="translate(560 260)"><path d="M-60-6Q0 26 60-6L50 20H-50z" fill="#3F7F5B" stroke="#223" stroke-width="3"/><circle cy="-34" r="13" fill="#F2C9A5" stroke="#223" stroke-width="2"/><path d="M-13-21h26v24h-26z" fill="#F2892B" stroke="#223" stroke-width="2"/></g>' +
+      '<g transform="translate(330 250)"><path d="M-120-8Q0 40 120-8L104 30H-104z" fill="#C8453A" stroke="#223" stroke-width="3"/><g transform="translate(-50-34)"><path d="M-14 14h28v28h-28z" fill="#F2892B" stroke="#223" stroke-width="2"/>' + SS.art.face(0, -1, 18, SS.art.who(4, { mood: "ok" })) + '</g><g transform="translate(46-34)"><path d="M-14 14h28v28h-28z" fill="#6C8EBF" stroke="#223" stroke-width="2"/>' + SS.art.face(0, -1, 18, SS.art.who(3, { mood: "ok" })) + '</g></g>' +
+      '<g transform="translate(560 260)"><path d="M-60-6Q0 26 60-6L50 20H-50z" fill="#3F7F5B" stroke="#223" stroke-width="3"/><path d="M-13-21h26v24h-26z" fill="#F2892B" stroke="#223" stroke-width="2"/><g transform="translate(0-35)">' + SS.art.face(0, -1, 18, SS.art.who(6, { mood: "ok" })) + '</g></g>' +
       '<g transform="translate(120 306)"><path d="M-80-8Q0 30 80-8L66 24H-66z" fill="#E9C46A" stroke="#223" stroke-width="3"/><path d="M-30 6l10 10-6 8M-24 14l14 4" stroke="#223" stroke-width="4" fill="none"/><path d="M-60 30q20-8 40 0t40 0 40 0" stroke="#fff" stroke-width="3" fill="none"/></g>' +
-      '<g transform="translate(60 110)"><circle r="15" fill="#E0AC7E" stroke="#223" stroke-width="2"/><path d="M-16 15h32v46h-32z" fill="#1F6B45" stroke="#223" stroke-width="2"/><rect x="18" y="22" width="30" height="36" rx="3" fill="#fff" stroke="#223" stroke-width="2"/><path d="M24 32h18M24 40h18M24 48h12" stroke="#223" stroke-width="2"/></g><g transform="translate(176 140)"><rect x="-26" y="-6" width="52" height="34" fill="#A97F54" stroke="#223" stroke-width="3"/><path d="M-20-6q6-14 18-10q10-8 20 10z" fill="#F2892B" stroke="#223" stroke-width="2"/></g></svg>',
+      '<g transform="translate(60 110)"><path d="M-16 15h32v46h-32z" fill="#1F6B45" stroke="#223" stroke-width="2"/>' + SS.art.face(0, -1, 18, SS.art.who(2, { mood: "ok" })) + '<rect x="18" y="22" width="30" height="36" rx="3" fill="#fff" stroke="#223" stroke-width="2"/><path d="M24 32h18M24 40h18M24 48h12" stroke="#223" stroke-width="2"/></g><g transform="translate(176 140)"><rect x="-26" y="-6" width="52" height="34" fill="#A97F54" stroke="#223" stroke-width="3"/><path d="M-20-6q6-14 18-10q10-8 20 10z" fill="#F2892B" stroke="#223" stroke-width="2"/></g></svg>',
     spots: [
-      { x: 376, y: 236, r: 36, ok: true, name: "No life jacket", why: "The one in blue has only a shirt. Everyone in a boat wears a life jacket that fits, buckled." },
+      { x: 376, y: 236, r: 36, ok: true, name: "No life jacket", why: "One paddler has only a shirt. Everyone in a boat wears a life jacket that fits, buckled." },
       { x: 540, y: 84, r: 64, ok: true, name: "Storm coming", why: "Check the weather before you go, and stay off the water when thunder is near." },
       { x: 120, y: 308, r: 42, ok: true, name: "Cracked boat", why: "Equipment has to be sound. This one is already taking on water." },
       { x: 560, y: 240, r: 42, ok: true, name: "Boat out alone", why: "Use the buddy system. Boats pair up with a buddy boat and stay in sight." },
@@ -452,7 +452,7 @@
       back: { text: "Your dog is still inside. The gas crew is five minutes away.", choices: [
         { t: "Stay out and tell the crew about the dog", ok: true, to: "end", fb: "It’s hard, but they have the gear and the meter to go in safely." },
         { t: "Run in, it’ll only take a second", fb: "People get hurt this way. Let the crew do it." }] },
-      end: { end: true, win: true, headline: "Everyone’s safe, dog included.", text: "The crew found a burner left partly on and aired out the house. Learn tonight where your gas, water and power shutoffs are, and ask a parent when they’d want you to use them." }
+      end: { end: true, win: true, headline: "Everyone’s safe, dog included.", text: "The crew found a burner left partly on and aired out the house. Learn tonight where your gas, water and power shutoffs are, and ask a parent or guardian when they’d want you to use them." }
     }
   }));
 

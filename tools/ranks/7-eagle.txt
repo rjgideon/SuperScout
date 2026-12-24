@@ -2,6 +2,7 @@
 @tags 7 requirements ; Highest rank
 @card 21 merit badges, leadership and the Eagle Scout service project.
 @intro Eagle is the highest rank in Scouts BSA. Everything except merit badges must be done as a Life Scout, and all requirements except the board of review must be finished before your 18th birthday. Start planning early, and keep copies of everything.
+@introhtml <p class="notice"><strong>Every Scout can advance.</strong> Star, Life and Eagle requirements stay the same for everyone, but if a disability keeps you from earning an Eagle-required merit badge, you may be able to earn a different badge in its place. Do as much of the required badge as you can, then ask your Scoutmaster early, because your council has to approve the change. Some Scouts with a disability can also stay registered past 18, with approval from the council's executive board.</p>
 
 @section 1 | Being active | Time in your troop as a Life Scout.
 
@@ -9,6 +10,7 @@
 @todo be active in your troop for at least six months as a Life Scout.
 !html <figure class="fig"><img src="assets/fig/rank-path.svg" alt="The seven ranks from Scout to Eagle, with what each focuses on" loading="lazy"><figcaption>The last rank on the trail.</figcaption></figure>
 !play r-dates
+@src Guide to Advancement, section 10: members with special needs | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 
 @section 2 | Scout spirit and references | Living the Oath and Law, and people who will recommend you.
 
