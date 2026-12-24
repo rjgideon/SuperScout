@@ -202,7 +202,7 @@ Fuse only with an adult nearby, away from your face. Melted plastic is very hot 
 
 @item 5 | Pocketknife safety
 @todo explain what you need to know about using a pocketknife safely and responsibly.
-!html <figure class="fig"><img src="assets/fig/knife-safety.svg" alt="A Scout using a knife inside an arm’s-length safety circle, with knife safety rules" loading="lazy"><figcaption>Check your circle before you open the blade.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knife-safety.svg" alt="A Scout sits on a log whittling inside a dashed circle that reaches an arm’s length all around, while a friend waits outside it. A close look shows one hand holding the stick behind the blade and the knife cutting away from it. Seven knife rules" loading="lazy"><figcaption>Check your circle before you open the blade.</figcaption></figure>
 - Keep the blade closed when you are not using it.
 - Cut **away** from your body and keep your fingers behind the edge.
 - Check your **blood circle**: hold the closed knife at arm's length and turn in a circle. Nobody should be inside it.
