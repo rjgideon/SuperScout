@@ -294,14 +294,15 @@ def foot(js='', home=False):
     return '''
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout, rjgideon.github.io/SuperScout. <a href="%s#sharing">Free to share, not for sale</a>.</p>
 <nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="activities.html">Activities</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
 </div>
 </footer>
+<script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
 <script src="assets/app.js"></script>
 %s</body>
 </html>
-''' % (b, b, b, b, js)
+''' % (b, b, b, b, b, js)
 
 
 def src_links(lst):

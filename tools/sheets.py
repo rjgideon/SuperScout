@@ -258,7 +258,7 @@ def page(s):
         'Browsers can erase saved entries, so for anything that takes weeks, press **Save a backup file** now and then.']
     o.append('<aside class="sheet-tips no-print"><div class="box"><h2>Before you start</h2><ul>%s</ul></div></aside>' % ''.join('<li>%s</li>' % rich(t) for t in tips))
     o.append('<div class="sheet-wrap"><article class="paper" data-id="%s" data-title="%s">' % (s['id'], esc(s['title'])))
-    o.append('<div class="top"><div><h2>%s</h2><p>For %s%s</p></div><p class="mark">Super Scout<span>study guides</span></p></div>' % (
+    o.append('<div class="top"><div><h2>%s</h2><p>For %s%s</p></div><p class="mark">Super Scout<span>study guides</span><span class="src">rjgideon.github.io/SuperScout<br>Free to share, not for sale</span></p></div>' % (
         rich(s['title']), plain, ' <span class="copy">| <span class="copyname">%s</span></span>' % esc(s['copies'][0]) if s.get('copies') else ''))
     o.append('<p class="asks"><strong>The requirement asks you to:</strong> %s</p>' % rich(s['ask']))
     o.append(R(F('Scout\'s name', 'name', 7), F(s.get('second', 'Date started'), 'when', 5)))

@@ -36,3 +36,7 @@ Give each checked fact a source with `@src Title | https://...` under its item. 
 - `sheets/sheet.css` - screen and print styles (US Letter)
 
 Link a sheet from a guide with a line under `@todo`: `> **Sheet to print or fill in:** [Name](sheets/its-id.html). This site never receives or stores what you type. It stays in your browser until you clear it.` Keep that privacy note on every sheet and sheet link, and keep it true: sheets must not send entries anywhere. Don't rename field keys on a live sheet, or Scouts lose what they saved.
+
+## Printed pages
+
+Every printed page carries one small gray line: Super Scout, the site address, and "Free to share, not for sale". Chrome and Edge repeat it in the bottom margin (`@page` in `assets/style.css`). Safari and Firefox can't do that yet, so there guides print it at the start and end, and sheets print it top right on the first page and on pages that open with a heading. Change the text in `assets/style.css`, `sheets/sheet.css`, `tools/sheets.py` and `foot()` in `tools/build.py` together.
