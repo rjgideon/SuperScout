@@ -146,6 +146,14 @@
       g.free ? null : stars));
     if (g.intro) host.appendChild(h('p.pl-intro', { html: g.intro }));
     host.appendChild(body);
+    // when a tap swaps a long screen for a short one, bring the new screen back into view (mostly phones)
+    body.addEventListener('click', function () {
+      var was = body.offsetHeight;
+      setTimeout(function () {
+        var r = body.getBoundingClientRect();
+        if (r.top < 0 && (r.bottom < 200 || was - r.height > 150)) body.scrollIntoView({ block: 'start' });
+      }, 30);
+    }, true);
     if (g.note) host.appendChild(h('p.pl-note', { html: g.note }));
     var api = {
       id: id, body: body,

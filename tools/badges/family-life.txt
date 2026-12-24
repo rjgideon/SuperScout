@@ -409,5 +409,7 @@ Draw this in a notebook, one page for each week, 13 pages in all.
 |5. ______| | | | | | | | __ of __|
 |Notes: why I missed, what I changed| | | | | | | | |
 Use a check mark for done, a circle for planned but missed, and a dash for a day with no chore. An adult's initials once a week make it stronger.
-## Good company for this badge
+## Related guides
 [Communication](communication.html) covers listening. [Cooking](cooking.html) has a whole menu your family can eat, and [Home Repairs](home-repairs.html) has ideas for requirement 4. Ask your counselor before you count one piece of work for two badges.
+- [Personal Management](personal-management.html): budgets and planning a project
+- [Personal Fitness](personal-fitness.html): sleep, stress and staying well

@@ -628,6 +628,8 @@ Your counselor wants **your** stories. Before you meet, write one moment next to
 - Buy in this order when you can: boots or shoes that fit, a rain jacket, a pad, then a bag.
 - Ask your unit leader privately if camp fees are a problem. Many councils and troops have funds for this.
 ## Related guides
+- [Hiking](hiking.html): feet, pace and trail plans
+- [Environmental Science](environmental-science.html): what your conservation project protects
 - [Cooking](cooking.html): menus, food safety and trail meals
 - [First Aid](first-aid.html): the care in 1c, in more depth
 - [Wilderness Survival](wilderness-survival.html): shelter, signals and staying put

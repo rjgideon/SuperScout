@@ -543,8 +543,10 @@ Talk to a real person if you can, with an adult in on the conversation. Ask what
 - **Evidence:** the measurement, with a date and place
 - **Source:** who counted, and what they gain if you believe them
 - **Doubt:** what would change your mind
-## More on this site
+## Related guides
 - [Sustainability](sustainability.html): the other Eagle choice, with [Power the town](sustainability.html#play-su-grid)
 - [Wilderness Survival](wilderness-survival.html) and [First Aid](first-aid.html): for field days
 - [Public Speaking](public-speaking.html): for the report in 6
 - [American Business](american-business.html): costs, permits and careers
+- [Camping](camping.html) and [Hiking](hiking.html): Leave No Trace in practice
+- [Citizenship in the Community](citizenship-in-the-community.html): how a town decides what gets built

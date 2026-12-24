@@ -656,6 +656,9 @@ Treat these patients yourself. Several of them could have been on your lake trip
 ## Keep the skill
 Learn where the pole, the ring buoy and the AED are every time you go to a pool, a beach or a dock. It takes 30 seconds, and it's the habit that saves people. Retake CPR when your card runs out. If you like this work, ask your camp or your city pool about lifeguard training.
 ## Related guides
+- [Swimming](swimming.html): the badge you need first, and the strokes behind every rescue
+- [First Aid](first-aid.html): CPR, shock and head-to-toe care
+- [Emergency Preparedness](emergency-preparedness.html): the other half of the Eagle choice
 - [Second Class](rank-second-class.html): reaching and throwing rescues, and why not to swim out
 - [First Class](rank-first-class.html): the swimmer test, Safety Afloat and the line rescue
 - [Wilderness Survival](wilderness-survival.html): signaling for help when you're far from it

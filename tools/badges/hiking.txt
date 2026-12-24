@@ -494,7 +494,9 @@ Talk with your counselor and your parent or guardian before you start, and early
 ## Notebook table: one row for each hike
 |Date|Route and miles|Plan approved by|Start and finish|Water used|Feet: what happened|Report shared|
 | | | | | | | |
-## Where to go next
+## Related guides
+- [Camping](camping.html): packs, meals and shelter
+- [Swimming](swimming.html) and [Cycling](cycling.html): the other two choices for Eagle
 - [First Aid](first-aid.html), for every problem in 1b in more depth
 - [Orienteering](orienteering.html), for maps, compass and pacing
 - [Wilderness Survival](wilderness-survival.html), for the night you didn't plan

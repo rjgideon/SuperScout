@@ -610,4 +610,4 @@ A **shortfall** is what's left after all of that. Name yours, in dollars, and sa
 - **Inflation:** prices rising over time, so each dollar buys less.
 - **Asset and debt:** what you own, and what you owe.
 ## Related guides
-[American Business](american-business.html) covers stocks, loans and insurance from a company's side. [Communication](communication.html) helps with the family talk and the counselor meetings. [Cooking](cooking.html) has the menu and grocery budget. For protecting your accounts, see [Cybersecurity](cybersecurity.html).
+[American Business](american-business.html) covers stocks, loans and insurance from a company's side. [Communication](communication.html) helps with the family talk and the counselor meetings. [Cooking](cooking.html) has the menu and grocery budget. For protecting your accounts, see [Cybersecurity](cybersecurity.html). [Family Life](family-life.html) has money talks and projects at home, and [Personal Fitness](personal-fitness.html) is the other badge with a long log.

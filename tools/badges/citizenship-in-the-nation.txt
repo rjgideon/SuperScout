@@ -445,7 +445,9 @@ If writing by hand or typing is hard for you, dictating your own words is still 
 |4|Write and send the letter (requirement 8). Start the speech|A reply|
 |5|Requirement 4. Finish the speech. Take a tour|Nothing|
 |6|Second option for requirement 7. Practice explaining. Meet your counselor|A reply. If none comes, that's fine|
-## Keep going
+## Related guides
 - [Citizenship in the Nation at Scouting America](https://www.scouting.org/merit-badges/citizenship-in-the-nation/): the official requirements.
 - [Communication](communication.html) and [Public Speaking](public-speaking.html) help with requirements 6 and 8. The news log helps with the "fair report" work in Communication.
 - [Life rank](rank-life.html) and [Eagle rank](rank-eagle.html): see where this badge fits.
+- [Citizenship in the Community](citizenship-in-the-community.html): government where you live
+- [Citizenship in the World](citizenship-in-the-world.html): treaties, trade and other governments

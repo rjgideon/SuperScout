@@ -348,3 +348,6 @@ A plan that fits in about six weeks. Move things around to match the meeting dat
 - Your work here can lead to an Eagle project. A problem somebody told you about in an interview is a better start than a blank page. See the [Eagle rank guide](rank-eagle.html).
 - To find your own officials, start at [USAGov](https://www.usa.gov/state-local-governments).
 - Bring to your counselor: your marked map with times, your chart, your meeting notes, your interview page, your signed volunteer log and your presentation.
+## Related guides
+- [Citizenship in the Nation](citizenship-in-the-nation.html): the same three branches, one level up
+- [Citizenship in the World](citizenship-in-the-world.html): rights and duties beyond the border

@@ -1295,5 +1295,10 @@ Fill in one row for each condition in requirements 3 to 6, 11 and 13, in your ow
 - Choking: 5 back blows, 5 thrusts. CPR: 30 pushes, 2 breaths, 100 to 120 a minute, at least 2 inches deep.
 - Burns: 5 to 20 minutes of cool running water. Nosebleed: 10 to 15 minutes. Seizure: call at 5 minutes. Second epinephrine: 5 to 10 minutes. Heatstroke: about 15 minutes in cold water. Thunder: wait 30 minutes.
 ## Related guides
-[Second Class](rank-second-class.html), [First Class](rank-first-class.html), [Wilderness Survival](wilderness-survival.html), [Cooking](cooking.html). You can play every first aid activity from the [Activities](activities.html) page.
+- [Emergency Preparedness](emergency-preparedness.html): bigger emergencies, at home and in town
+- [Lifesaving](lifesaving.html): rescue and care at the water
+- [Wilderness Survival](wilderness-survival.html): when help is far away
+- [Second Class](rank-second-class.html) and [First Class](rank-first-class.html): the first aid each rank asks for
+- [Cooking](cooking.html): kitchen burns, cuts and food safety
+You can play every first aid activity from the [Activities](activities.html) page.
 > This guide is for learning. First aid advice changes, and reading isn't practice. Take a hands-on class, renew it every two years, and in a real emergency call 911 and do what the operator says.

@@ -417,6 +417,7 @@ Copy this table and fill in a row each time.
 |Date|Story in one sentence|Source|Which country's interest?|Fits requirement|
 |||||3a, 4b, 7a or 7b|
 ## Related guides
+- [Citizenship in the Nation](citizenship-in-the-nation.html) and [Citizenship in the Community](citizenship-in-the-community.html): the same ideas closer to home
 - [American Business](american-business.html): how companies, prices and trade work
 - [Communication](communication.html): interviews, and listening well
 - [Sustainability](sustainability.html): how your choices reach other places

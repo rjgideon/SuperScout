@@ -561,8 +561,9 @@ Swimming isn't best at everything. Because water carries you, it doesn't load yo
 | Sidestroke | | | |
 | Breaststroke | | | |
 | Elementary backstroke | | | |
-## Keep going
+## Related guides
+- [Lifesaving](lifesaving.html) is the natural next badge, and most of what you practiced in requirement 5 comes back there.
+- [Personal Fitness](personal-fitness.html) explains how aerobic training works.
 - The rank pages for [Second Class](rank-second-class.html) and [First Class](rank-first-class.html) cover swim tests, reaching rescues and a line rescue.
 - [Wilderness Survival](wilderness-survival.html) has more on cold, heat and staying calm.
-- Lifesaving is the natural next badge, and most of what you practiced in requirement 5 comes back there.
 - Still not comfortable in the water? Ask about lessons at a city pool, a YMCA or the Red Cross. Nobody is too old to learn.

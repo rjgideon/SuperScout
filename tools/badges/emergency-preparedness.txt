@@ -602,9 +602,12 @@ Ask your counselor **before** the event whether it will count. While you're ther
 | 4 | Finish the chart, pack your service bag | Service project or drill, then meet your counselor |
 ## A card for your wallet
 Copy this onto an index card, fill it in, and make one for each person at home: far-away contact, two meeting places, medicine and allergies, address of your home, and who's allowed to pick you up.
-## More on this site
+## Related guides
 - [Wilderness Survival](wilderness-survival.html) for shelter, fire and staying found
 - [Home Repairs](home-repairs.html) for breaker panels and water shutoffs
 - [Cooking](cooking.html) for food safety and kitchen fires
 - [Second Class](rank-second-class.html) for the 911 call and water rescues
 - [Electricity](electricity.html) for how circuits and breakers work
+- [First Aid](first-aid.html): you need this badge for requirement 1
+- [Lifesaving](lifesaving.html): the other half of the Eagle choice
+- [Citizenship in the Community](citizenship-in-the-community.html): who runs your town's emergency services

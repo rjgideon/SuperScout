@@ -626,6 +626,7 @@ New to map work? See [Orienteering](orienteering.html).
 ## No bike, or no money for one?
 Ask your troop, a community bike shop, a school program, a library that lends bikes, or an adaptive cycling program. Do that before you buy anything. For Option A, most riders like a lighter bike, but a tuned-up old one will do the job.
 ## Related guides
+- [Personal Fitness](personal-fitness.html): how to build up safely
 - [First Aid](first-aid.html): much more practice on wounds, heat, cold and bites
 - [Orienteering](orienteering.html): maps for your long ride
 - [Wilderness Survival](wilderness-survival.html): if a trail day goes wrong

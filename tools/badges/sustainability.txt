@@ -4,7 +4,7 @@
 @group outdoors
 @card Power a town, audit your water use and see where your stuff ends up.
 @official https://www.scouting.org/merit-badges/sustainability/
-@notice Checked December 23, 2026 against Scouting America's Sustainability page. Sustainability is Eagle-required as an alternative to Environmental Science: you need one of the two.
+@notice Checked December 23, 2026 against Scouting America's Sustainability page. Sustainability is Eagle-required as an alternative to [Environmental Science](environmental-science.html): you need one of the two.
 @intro Most of this badge is "pick one and discuss it with your counselor," so you get to choose topics that interest you. Several options take time: tracking food waste takes two weeks, and requirement 8 needs a campout. Start those first. Keep a notebook or a folder on your phone for notes, photos and lists, since you'll show them to your counselor.
 
 @section 1 | What sustainability means | Put it in your own words.
