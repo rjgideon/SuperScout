@@ -51,8 +51,12 @@ Use a fire only where it is allowed, in an existing fire ring, and when you real
 - **Tinder:** catches a spark or match: dry grass, wood shavings, fuzz sticks, birch bark from dead trees.
 - **Kindling:** sticks from pencil-lead to thumb-thick.
 - **Fuel:** wrist-thick dead and down wood. Gather only what you need, and only dead and down wood.
+!play p-wood
 @q Why do you need kindling between tinder and fuel?
 @a Tinder burns too fast to light big wood. Kindling catches from tinder and gets hot enough to light the fuel.
+@show
+- Shave tinder with a real knife, split or snap kindling, and cut fuel to length with a saw or an ax.
+- Lay out three neat piles, small to big, before anybody strikes a match.
 
 @item 2c | Build, light and put out a fire
 @todo at an approved place and time, build a fire with your materials using a minimal-impact method. Unless fire rules forbid it, light it, keep it burning safely for at least two minutes, then put it out with as little impact as possible, and get rid of the ashes properly.
@@ -61,6 +65,10 @@ Use a fire only where it is allowed, in an existing fire ring, and when you real
 - To put it out: **drown, stir, and feel**. Pour water, stir the ashes, pour again, and hold your hand just above the ashes. If it's warm, it's not out.
 - In a fire ring, leave it clean; in a temporary fire site, scatter cold ashes and restore the spot.
 !play r-fire
+@show
+- Build, light and put out a real fire at an approved place, with your leader there.
+- Keep it going for at least two minutes, then drown it, stir it and feel for heat.
+- If a fire ban is on, ask your leader what to do. The requirement has a rule for that.
 
 @item 2d | Camp stoves
 @todo explain when to use a lightweight stove or a propane stove, set one up and light it (unless fire rules forbid it), and describe its safety rules.
@@ -68,40 +76,62 @@ Use a fire only where it is allowed, in an existing fire ring, and when you real
 - **Propane stove:** heavier two-burner stove, for cooking patrol meals at a car-camping site.
 Safety: use stoves only with adult supervision, on a stable surface, outdoors (never in a tent), let them cool before refueling, check fittings for leaks, and store fuel away from flames.
 !play r-stove
+!play p-stove
 @q Why should you never cook in a tent?
 @a Fire risk, and stoves give off carbon monoxide, which can poison you in a closed space.
+@show
+- Set up and light a real stove with an adult there, unless fire rules forbid it.
+- Talk through your safety checks out loud as you do them.
 
 @item 2e | Plan and cook a hot breakfast or lunch
-@todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and show how to transport, store and prepare the food.
+@todo on a campout, plan and cook a hot breakfast or lunch using MyPlate or current USDA nutrition guidelines. Explain why good nutrition matters, and demonstrate how to transport, store and prepare the food.
 - Balance your plate: protein, vegetables, fruits, whole grains, and dairy or another calcium source.
 - In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid. The requirement lets you use MyPlate or the current USDA model, so ask your leader which one they'd like you to show.
 @src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
 - Keep cold food cold (cooler with ice, at 40 degrees F or colder) and keep raw meat apart from other food.
 - Wash hands before cooking; cook meat and eggs all the way through.
 Good nutrition keeps your energy up for hiking and helps you stay warm.
+!play r-cooler
 @discuss What would you cook? Walk through your shopping list and how you'd keep it safe until cooking time.
+@show
+- Pack your real food for the trip and show how you keep the cold food cold.
+- On the campout, cook it, with clean hands and raw meat kept apart.
 
 @item 2f | Sheet bend
-@todo show the sheet bend and describe a time you would use it.
+@todo demonstrate tying the sheet bend and describe a time you would use it.
 !html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>Sheet bend for 2f, bowline for 2g.</figcaption></figure>
 The sheet bend joins two ropes, even of different sizes or materials. Example: tying a thin rope to a thicker one to make a longer clothesline.
+!play p-sheet
+@show
+- Join two real ropes of different sizes and pull hard on both.
+- Say when you would use it.
 
 @item 2g | Bowline
-@todo show the bowline and describe a time you would use it.
+@todo demonstrate tying the bowline and describe a time you would use it.
 The bowline makes a loop that won't slip or tighten. Example: tying a rope around a tree or around a person in a rescue. Memory story: "The rabbit comes up the hole, around the tree, and back down the hole."
 !play r-whichknot
+!play p-bowline
+@show
+- Tie a bowline in a real rope, then pull on the loop to prove it won't slip.
+- Tie it around your own waist without looking.
+- Say when you would use it.
 
 @section 3 | Navigation | Compass and map, a 5-mile hike, hike safety, and finding direction without a compass.
 
 @item 3a | Compass and map basics
-@todo show how a compass works and how to orient a map, then use a map to point out and explain five map symbols.
+@todo demonstrate how a compass works and how to orient a map, then use a map to point out and explain five map symbols.
 !html <figure class="fig"><img src="assets/fig/compass-parts.svg" alt="A baseplate orienteering compass with its parts labeled" loading="lazy"><figcaption>The parts you’ll use on the map and in the field.</figcaption></figure>
 - A compass needle is magnetized and points to magnetic north.
 - To orient a map, line up its north with the compass's north so the map matches the land.
 - Common symbols: trail (dashed line), building, water (blue), contour lines (brown, showing elevation), campground, road types, and vegetation (green).
 !play r-symbols
+!play p-orient
 @q On a topographic map, what do contour lines that are close together mean?
 @a The land is steep there.
+@show
+- Stand outside with a real map and compass, and turn the map until it matches the land.
+- Point to something you can see, then find it on the map.
+- Point out and explain five symbols.
 
 @item 3b | Five-mile hike with map and compass
 @todo using a map and compass together, finish a 5-mile hike (or a 10-mile bike ride) approved by your adult leader and your parent or guardian.
@@ -112,15 +142,20 @@ Plan the route with your patrol, mark checkpoints, carry the Scout Basic Essenti
 Blisters, dehydration, sunburn, heat or cold, getting lost, traffic on roads, falls on steep or wet trail, and wildlife. Prevent them with good footwear, water, layers, a buddy, a plan and staying on the trail.
 
 @item 3d | Find direction without a compass
-@todo show how to find directions in the day and at night without a compass or electronic device.
+@todo demonstrate how to find directions in the day and at night without a compass or electronic device.
 !html <figure class="fig"><img src="assets/fig/direction-no-compass.svg" alt="The shadow-stick method for finding east and west, and using the Big Dipper to find the North Star" loading="lazy"><figcaption>Two ways to find north without a compass.</figcaption></figure>
 - **Shadow-stick method:** push a stick into the ground and mark the shadow tip. Wait 15 minutes and mark again. A line from the first mark to the second points roughly east.
 - **Watch method (north of the equator):** point the hour hand at the sun. Halfway between it and 12 is about south (use 1 o'clock during daylight saving time).
 - **North Star:** find the Big Dipper; the two stars at the end of its cup point to Polaris, the North Star.
 !play r-shadow
+!play p-star
 @src The Art of Manliness: direction without a compass | https://www.artofmanliness.com/skills/survival/find-direction-without-compass/
 @q In the shadow-stick method, which way does the first mark point?
 @a West. The sun moves east to west, so the shadow moves west to east: first mark is west, second is east.
+@show
+- On a sunny day, set up a real shadow stick, wait and mark north.
+- On a clear night, find the Big Dipper and point to the North Star.
+- Check yourself with a compass afterward.
 
 @section 4 | Wildlife | Identifying animals where you live or camp.
 
@@ -138,14 +173,23 @@ Scouting's **Safe Swim Defense**: a qualified adult supervises; everyone has a h
 @src Scouting America: aquatics safety | https://www.scouting.org/health-and-safety/safety-moments/aquatics-safety/
 
 @item 5b | BSA beginner test
-@todo jump feetfirst into water over your head, level off, swim 25 feet on the surface, stop, turn sharply, swim back, and return to where you started.
+@todo demonstrate that you can pass the beginner swim test: jump feetfirst into water over your head, level off, swim 25 feet on the surface, stop, turn sharply, swim back, and return to where you started.
 Practice at a pool with a lifeguard before the test. Any stroke works; what matters is staying calm and in control.
+@show
+- Take the real test in the water with a qualified adult in charge.
+- Practice each part first in shallow water: jumping in, leveling off, the sharp turn and swimming back.
 
 @item 5c | Reaching and throwing rescues
-@todo show water rescues by reaching with your arm or leg, reaching with an object, and throwing lines and objects.
+@todo demonstrate water rescues by reaching with your arm or leg, reaching with an object, and throwing lines and objects.
 !html <figure class="fig"><img src="assets/fig/reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw first.</figcaption></figure>
 Remember: **Reach, throw, row, don't go.** Lie down on the dock to reach, or reach with a pole, paddle or towel. If they're too far, throw a ring buoy, throw bag or anything that floats.
 !play r-rescue
+!play p-reach
+@src Scouting America: Lifesaving pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
+@show
+- At a pool or waterfront with a lifeguard, reach a practice victim with your arm or leg, then with an object.
+- Throw a line, and throw something that floats.
+- On dry land, practice throwing at a hula hoop 25 to 30 feet away.
 
 @item 5d | Why not swim out
 @todo explain why you should not try a swimming rescue when you can reach or throw, and why and how a rescuer avoids contact with the victim.
@@ -156,7 +200,7 @@ A panicking person can grab and push a rescuer under, so two people end up in tr
 @section 6 | First aid and emergencies | More first aid, hurry cases, prevention, emergency response and vehicle accidents.
 
 @item 6a | First aid for more injuries
-@todo show first aid for: an object in the eye; a bite from a warm-blooded animal; puncture wounds (splinter, nail, fishhook); serious burns (second-degree); heat exhaustion; shock; heatstroke, dehydration, hypothermia and hyperventilation.
+@todo demonstrate first aid for: an object in the eye; a bite from a warm-blooded animal; puncture wounds (splinter, nail, fishhook); serious burns (second-degree); heat exhaustion; shock; heatstroke, dehydration, hypothermia and hyperventilation.
 | Problem | What to do |
 | Object in the eye | Don't rub. Blink, then flush with clean water. If something is stuck in the eye, don't pull it out. Shield it with a cup, or loosely cover both eyes, and get help. Chemicals: flush for at least 15 minutes. |
 | Animal bite | Wash well with soap and running water, cover, and see a doctor. Report it; rabies is a concern. Don't try to catch the animal. |
@@ -175,6 +219,9 @@ A panicking person can grab and push a rescuer under, so two people end up in tr
 @src MedlinePlus: hyperventilation | https://medlineplus.gov/ency/article/003071.htm
 @q What's the key difference between heat exhaustion and heatstroke?
 @a Heatstroke is life-threatening: the person is very hot and confused or unconscious. Call 911 and cool them fast, in cold water if you can.
+@show
+- Show each treatment on a practice partner with real supplies.
+- Say what you're looking for as you go, and when you would call 911.
 
 @item 6b | Hurry cases
 @todo show what to do for these emergencies: stopped breathing, stroke, severe bleeding and swallowed poison.
@@ -185,6 +232,9 @@ A panicking person can grab and push a rescuer under, so two people end up in tr
 !play fa-hurry
 @src Red Cross: life-threatening bleeding | https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
 @src Red Cross: stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/stroke
+@show
+- Show what you would do for each one, in order, on a practice partner or a manikin.
+- Take a CPR and AED class if you can. It's the best practice there is.
 
 @item 6c | Preventing injuries
 @todo explain what you can do on a campout or hike to prevent or lessen the injuries in 6a and 6b.
@@ -250,7 +300,7 @@ Bullying is hurting someone on purpose, again and again, when there's an imbalan
 @section 10 | Scout spirit | Living the Oath and Law.
 
 @item 10 | Scout spirit
-@todo show Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four different points of the Scout Law (not the ones you used for Tenderfoot).
+@todo demonstrate Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four different points of the Scout Law (not the ones you used for Tenderfoot).
 
 @section 11 | Scoutmaster conference | A conversation with your Scoutmaster.
 

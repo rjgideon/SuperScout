@@ -28,6 +28,9 @@ Sources differ a little on snakebite. The Red Cross says to keep the bite lower 
 !play fa-wild
 @src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
 @src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
+@show
+- Show as many of these as you can on a practice partner, with your real kit.
+- Take turns: one of you acts out the signs, and the other says what it is and treats it.
 
 @item 1b | Scout Basic Essentials
 @todo explain how the Scout Basic Essentials address the hazards of survival situations and are basic to a survival kit.
@@ -76,6 +79,9 @@ Panic makes people run, get more lost, get hurt and forget everything they know.
 - **Survival kit** (fits in a small pouch): whistle, signal mirror, ferro rod or waterproof matches, tinder, emergency blanket or large trash bag, cord, water treatment tablets, small flashlight, compass, energy bar, duct tape wrapped around a pencil, and a note card and pencil.
 Show your counselor how you'd use each item.
 !play ws-kit
+@show
+- Open your real kits and use each thing: tie the wrap, blow the whistle, unfold the blanket.
+- For anything you can't use up, like tablets, show the label and explain it.
 
 @section 5 | Shelter | Weather, clothing, animals and building a shelter.
 
@@ -90,6 +96,9 @@ Show your counselor how you'd use each item.
 @item 5b | Clothing for extremes
 @todo show you know the proper clothing for extremely hot and cold weather and wet conditions.
 !html <figure class="fig"><img src="assets/fig/clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Your clothes are your first shelter.</figcaption></figure>
+!play p-clothes
+@show
+- Bring or lay out real clothes for heat, cold and rain, and put on the layers in order.
 
 @item 5c | Bears and raccoons
 @todo explain how to protect yourself from bears and raccoons.
@@ -112,6 +121,11 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 @item 6 | Three fires without matches
 @todo using three different methods other than matches, build and light three fires.
 !html <figure class="fig"><img src="assets/fig/fire-methods.svg" alt="A fire lay of tinder, kindling and fuel, and five ways to light a fire without matches" loading="lazy"><figcaption>Gather three times more tinder and kindling than you think you'll need.</figcaption></figure>
+!play p-fires
+@src Scouting America: Wilderness Survival pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wilderness%20Survival.pdf
+@show
+- Build and light three real fires, each a different way, with an adult there and water ready.
+- Practice at home over bare ground or a metal tray until each one works twice in a row.
 
 @section 7 | Signaling | Help rescuers find you.
 
@@ -121,11 +135,19 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 - **Sight:** bright clothing or a tarp spread in the open, a signal mirror, a flashlight flashed three times.
 - **Smoke:** add green leaves to a fire for white smoke on dark ground; three fires in a triangle mean distress.
 - **Phone:** if you have signal, call 911. Text if calls fail, and save battery.
+!play p-signal
+@src Scouting America: Wilderness Survival pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wilderness%20Survival.pdf
+@show
+- Blow three blasts, flash a light three times, and lay out a big V on the ground with real gear.
+- Never send a real distress signal for practice. Tell people nearby what you're doing, and keep a mirror away from planes and drivers.
 
 @item 7b | Signal mirror
 @todo demonstrate how to use a signal mirror.
 !html <figure class="fig"><img src="assets/fig/signal-mirror.svg" alt="Aiming a signal mirror: reflect sunlight through the V of your fingers onto an aircraft" loading="lazy"><figcaption>Many signal mirrors have a sighting hole that makes aiming easier.</figcaption></figure>
 !play ws-mirror
+@show
+- Outdoors in the sun, flash a real mirror onto a wall or a friend's shirt 50 feet away.
+- Never aim it at planes, drivers or anyone's eyes.
 
 @item 7c | Five ground-to-air signals
 @todo describe from memory five ground-to-air signals and tell what they mean.
@@ -140,7 +162,11 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 !html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>Clear water can still carry germs that make you sick.</figcaption></figure>
 A UV light pen is a fourth method: stir it in clear water for the time on the device.
 !play ws-water
+!play p-treat
 @src CDC: make water safe in an emergency | https://www.cdc.gov/water-emergency/about/index.html
+@show
+- Treat real water three ways in front of your counselor, start to finish.
+- Read the labels out loud for the amounts and the waiting time.
 
 @section 9 | Food | Why foraging is a bad bet.
 

@@ -33,20 +33,31 @@ Work out portions per person, multiply by the number eating, and price items at 
 @item 2c | Cooking gear
 @todo show which pans, utensils and other gear you need to cook and serve these meals.
 Think through each recipe: pots and pans, spatula, ladle, cutting board, knife, measuring cups, serving spoons, cooler, water jug, cleanup tubs, fuel and stove.
+!play p-gear
+@show
+- Lay out the real pots, tools and serving gear for your menu.
+- Walk through each recipe and pick up each thing as you need it.
 
 @item 2d | Food safety and waste
-@todo show how to safely handle and store fresh meat, dairy, eggs, vegetables and other perishables, and how to properly dispose of garbage, cans, plastic, wastewater and other trash.
+@todo demonstrate how to safely handle and store fresh meat, dairy, eggs, vegetables and other perishables, and how to properly dispose of garbage, cans, plastic, wastewater and other trash.
 !html <figure class="fig"><img src="assets/fig/danger-zone.svg" alt="A thermometer showing the 40 to 140 degree danger zone, and safe cooking temperatures for meats" loading="lazy"><figcaption>Keep food cold or hot, and cook it through.</figcaption></figure>
 - Keep cold food at 40 degrees F or colder; pack raw meat sealed on the bottom of the cooler.
 - Use separate cutting boards for raw meat and vegetables.
 - Cook meat and eggs fully; refrigerate leftovers fast or toss them.
 - Pack out all trash and recycling; strain and scatter wastewater 200 feet from water.
 !play r-cooler
+!play p-trash
+@show
+- Pack a real cooler for your meals and explain what goes where.
+- After a meal, sort the trash and get rid of the wastewater the right way.
 
 @item 2e | Serve as cook
 @todo on one campout, serve as the cook. Supervise your helpers using a stove or building a fire, cook the breakfast, lunch and dinner you planned, and supervise cleanup.
 Good cooks plan a timeline, assign jobs clearly, keep the cooking area clean and safe, and make sure everyone gets fed.
 @discuss What would you do differently next time you cook for the patrol?
+@show
+- Run the real kitchen for one campout: breakfast, lunch and dinner.
+- Give each helper one clear job, and check the food yourself before you serve it.
 
 @section 3 | Lashings | When to lash, the timber and clove hitches, three lashings and a camp gadget.
 
@@ -55,25 +66,39 @@ Good cooks plan a timeline, assign jobs clearly, keep the cooking area clean and
 Lash when you need a sturdy temporary structure: a camp table, tripod or flagpole. Don't lash where it harms trees, where cutting poles isn't allowed, or for anything that has to hold a person's weight without expert supervision.
 
 @item 3b | Timber hitch and clove hitch
-@todo show the timber hitch and the clove hitch.
+@todo demonstrate tying the timber hitch and the clove hitch.
 !html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>These two hitches start and finish lashings.</figcaption></figure>
 - **Timber hitch:** starts a diagonal lashing and drags logs; it tightens under pull and comes loose easily.
 - **Clove hitch:** starts and finishes most lashings; ties a line to a pole.
+!play p-poles
+@show
+- Tie a clove hitch on a real pole, two ways if you can.
+- Tie a timber hitch on a log and drag it a few feet.
 
 @item 3c | Square, shear and diagonal lashings
-@todo show the square, shear and diagonal lashings by joining two or more poles.
+@todo demonstrate tying the square, shear and diagonal lashings by joining two or more poles.
 !html <figure class="fig"><img src="assets/fig/lashings.svg" alt="Square, shear and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Practice on small poles before building a gadget.</figcaption></figure>
 - **Square lashing:** joins poles that cross at right angles.
 - **Shear lashing:** joins two poles side by side, to make an A-frame or extend a pole.
 - **Diagonal lashing:** joins poles that cross at an angle and would spring apart, like the brace on a frame.
 Each lashing has wraps (around the poles) and fraps (between the poles to tighten).
 !play r-lash
+!play p-lash
 @q What's the difference between wraps and fraps?
 @a Wraps go around the poles to bind them; fraps go between the poles, around the wraps, to pull them tight.
+@src Art of Manliness: how to tie lashings | https://www.artofmanliness.com/skills/outdoors/how-to-tie-lashings/
+@show
+- Join real poles with each lashing, then shake them. Nothing should wobble.
+- Spread the legs of the shear lashing and stand it up.
+- At home, use two broom handles or even two pencils and string.
 
 @item 3d | Build a camp gadget
 @todo use lashings to build a useful camp gadget or structure.
 Ideas: a washstand, a pot rack, a tripod for a lantern, a camp table, a flagpole.
+@show
+- Draw your gadget first and mark which lashing holds each joint.
+- Build it with real poles, test it gently, then use it at camp.
+- Take it apart when you're done.
 
 @section 4 | Orienteering and GPS | A map and compass course and electronic navigation.
 
@@ -84,8 +109,13 @@ Measure height with the stick method: hold a stick at arm's length and line up t
 !play r-height
 
 @item 4b | GPS navigation
-@todo on a campout or hike, use a handheld GPS, a phone GPS app or another electronic navigation system to find where you are, a destination and the route there, then follow it.
+@todo on a campout or hike, demonstrate how to use a handheld GPS, a phone GPS app or another electronic navigation system to find where you are, a destination and the route there, then follow it.
 Learn coordinates (latitude and longitude), how to drop a waypoint and how to follow a track. Carry a map and compass too, because batteries die and signals drop.
+!play p-gps
+@show
+- Outdoors, use a real GPS or phone app to find where you are.
+- Pick a place on the map, plan the way there, and follow it.
+- Practice in your neighborhood with an adult before the campout.
 
 @section 5 | Nature and weather | Plants, forecasts, weather warning signs and extreme weather.
 
@@ -122,6 +152,9 @@ Think through your region's biggest risks. For each: watch versus warning, where
 Jump feetfirst into water over your head, level off, and swim 75 yards in a strong manner (sidestroke, breaststroke, trudgen or crawl). Then swim 25 yards with an easy, resting backstroke. Do all 100 yards in one swim without stops, with at least one sharp turn. Then rest by floating. Practice the whole test with a lifeguard first.
 !play r-lap
 @src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
+@show
+- Take the real test in the water with a qualified adult in charge.
+- Build up to 100 yards, a lap at a time, and practice floating for a full minute.
 
 @item 6b | Safe trip afloat
 @todo explain the precautions for a safe trip afloat.
@@ -152,18 +185,29 @@ Stay low and centered, keep your weight balanced side to side, and move carefull
 @item 6e | Line rescue
 @todo with a helper and a practice victim about 30 feet from shore in deep water, show a line rescue as both the tender and the rescuer.
 The tender stays on shore and holds the line; the rescuer swims out with a floating line or rescue tube, the victim grabs it, and the tender pulls them in. Practice only with a lifeguard present.
+!play p-line
+@src Scouting America: Lifesaving pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
+@show
+- With a lifeguard there and a leader in charge, do it twice: once as the tender and once as the rescuer.
+- Practice first on grass. Walk out with the line, circle the "victim" and have the tender pull it in.
 
 @section 7 | First aid and emergencies | Bandages, moving a person, heart attack and CPR, utilities, an emergency plan and safe water.
 
 @item 7a | Bandages
-@todo show bandages for a sprained ankle and for injuries to the head, upper arm and collarbone.
+@todo demonstrate bandages for a sprained ankle and for injuries to the head, upper arm and collarbone.
 - **Sprained ankle:** figure-eight wrap over a sock and shoe; ice and elevate.
 - **Head:** a gauze pad held with a triangle bandage.
 - **Upper arm:** pad, then a roller or triangle bandage.
 - **Collarbone:** arm in a sling with a second bandage around the chest to hold it still.
 After any bandage, check fingers or toes past it. If they feel cold, numb or tingly, or look blue or gray, it's too tight.
 !play r-bandage
+!play p-bandage
 @src Red Cross: muscle, bone and joint injuries | https://www.redcross.org/take-a-class/resources/learn-first-aid/muscle-bone-joint-injury
+@src Scouting America: First Aid pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
+@show
+- Put each bandage on a real person: ankle, head, upper arm and collarbone.
+- After each one, check the fingers or toes past it.
+- Practice until you can do them in any order.
 
 @item 7b | Moving an injured person
 @todo by yourself and with a partner, show how to move someone from a smoke-filled room, and how to carry someone with a sprained ankle at least 25 yards.
@@ -171,6 +215,12 @@ After any bandage, check fingers or toes past it. If they feel cold, numb or tin
 - **Sprained ankle:** walking assist (their arm over your shoulders), or a two-person seat carry.
 Move someone only when staying would be more dangerous.
 !play r-carry
+!play p-carry
+@src Scouting America: First Aid pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
+@show
+- Show all four: smoke alone, smoke with a partner, ankle alone and ankle with a partner.
+- Measure out 25 yards and go the whole way.
+- Practice on grass or a mat, with people close to your size, and stop if anything hurts.
 
 @item 7c | Heart attack signs and CPR
 @todo name the five most common signs of a heart attack, and explain the steps of CPR.
@@ -242,7 +292,7 @@ Example: repackage food into reusable containers at home to cut wrappers.
 @section 11 | Scout spirit | Living the Oath and Law.
 
 @item 11 | Scout spirit
-@todo show Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four points of the Scout Law that you didn't use for earlier ranks.
+@todo demonstrate Scout spirit by living the Oath and Law. Tell how you've done your duty to God and lived four points of the Scout Law that you didn't use for earlier ranks.
 Between Tenderfoot, Second Class and First Class, you will have talked about all twelve points.
 
 @section 12 | Scoutmaster conference | A conversation with your Scoutmaster.

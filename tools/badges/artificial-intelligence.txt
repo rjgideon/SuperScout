@@ -135,6 +135,11 @@ Five methods: give context (who you are), state the task clearly, add details an
 @item 6d | Three clear instructions for school
 @todo demonstrate three examples of writing clear instructions for a school-related task.
 Examples: "Quiz me with 10 multiple-choice questions on the water cycle for 7th grade, one at a time, and explain any I get wrong." "Explain photosynthesis like I'm 11, in under 100 words, with one everyday example." "Check my paragraph for grammar mistakes and list them, but don't rewrite it."
+!play p-clear
+@show
+- Write three instructions of your own for three different school jobs.
+- Try each one, fix it, and show your counselor both versions.
+- Tell your counselor which tool you used, and follow your school's rules.
 
 @section 7 | Practical application | Pick one.
 

@@ -33,6 +33,9 @@
 !play fa-shop
 @src Cleveland Clinic: photokeratitis (arc eye) | https://my.clevelandclinic.org/health/articles/ultraviolet-keratitis
 @src Red Cross: burns | https://www.redcross.org/take-a-class/resources/learn-first-aid/burns
+@show
+- Show each treatment on a practice partner, away from the welding area.
+- Point out the eyewash, the fire extinguisher and the first aid kit in the shop.
 
 @section 2 | Safety gear and safety data sheets | Gear up and know your materials.
 
@@ -53,7 +56,10 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 - Clean the helmet lens and replace scratched cover lenses.
 - Store gloves and jackets away from oil and grease, which can catch fire.
 - Put tools back, sweep up, and keep a fire watch for smoldering sparks. OSHA's rule is at least half an hour after welding. The newer NFPA 51B standard says a full hour, so ask your counselor which the shop follows.
+!play p-weldcare
 @src ANSI: NFPA 51B-2019 hot work changes | https://blog.ansi.org/ansi/nfpa-51b-2019-standard-fire-welding-hot-work/
+@show
+- Put away the real gear in the shop, and explain what you check on each piece.
 
 @section 3 | How welding works | Key terms and what happens at the arc.
 
@@ -98,6 +104,8 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 5. Set voltage and wire speed from the chart inside the machine's door for your metal thickness.
 6. Ask your counselor to inspect everything before you weld.
 !play wd-setup
+@show
+- Set up the real machine with your counselor, who has to inspect and approve it before you strike an arc.
 
 @section 6 | Weld | After requirements 1 through 5 are finished.
 
@@ -106,6 +114,9 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 !html <figure class="fig"><img src="assets/fig/weld-beads.svg" alt="A welded initial, a plate covered with overlapping beads, and the travel angle for holding the gun" loading="lazy"><figcaption>Your first beads won't be pretty. Everyone's first beads look like that.</figcaption></figure>
 Pick a letter with straight lines if you can. Steady hands help: brace your arm on the table and move your whole body, not just your wrist.
 !play wd-bead
+@show
+- Weld real metal with your counselor beside you, in full protective gear.
+- Rehearse each pass cold first: same stance, same angle, same speed, with the machine off.
 
 @item 6b | Pad a plate
 @todo cover a small plate, about 3 by 3 by 1/4 inch, with weld beads side by side.

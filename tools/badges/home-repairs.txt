@@ -53,6 +53,9 @@
 - **(e) Screen:** remove the old spline (the rubber cord), lay new screen over the frame, and roll the spline into the groove with a spline roller. Trim the extra with a utility knife.
 - **(f) Glass pane:** wear thick gloves and safety glasses. Remove broken glass and old glazing, set the new pane, push in glazier's points, and seal with glazing compound.
 !play hr-fix
+@show
+- Do three of these for real, with an adult supervising.
+- Say your safety steps before you pick up a tool.
 
 @section 3 | Wood and furniture | Do three.
 
@@ -65,6 +68,9 @@
 - **(e) Sagging door or gate:** tighten the hinge screws. If they spin, use longer screws that reach the framing. A gate can be fixed with a diagonal brace or turnbuckle kit.
 - **(f) Loose step or railing:** find what moved, then add screws or construction adhesive into solid wood. A railing must hold your full weight before it's done.
 - **(g) Fence:** replace broken pickets, add screws to loose boards, or brace a leaning post.
+@show
+- Do three of these for real, with an adult supervising.
+- Say your safety steps before you pick up a tool.
 
 @section 4 | Electrical | Do two. Power OFF first, every time.
 
@@ -81,6 +87,9 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 !play hr-outlet
 @q The breaker for the kitchen trips again as soon as you reset it. What should you do?
 @a Leave it off and have an adult call an electrician. A breaker that trips right away usually means a short circuit or a faulty appliance.
+@show
+- With an adult, turn the power off and test that it's off. Then do two of these for real.
+- Say your safety steps before you pick up a tool.
 
 @section 5 | Plumbing | Find the main shutoff, then do two.
 
@@ -93,6 +102,9 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 - **(d) Leaky hose:** cut off the bad end and clamp on a hose repair coupling, or replace the rubber washer inside the hose connector.
 - **(e) Sprinkler head:** dig around it, unscrew it, rinse dirt from the filter and nozzle, and screw it back in level with the ground.
 !play hr-toilet
+@show
+- With an adult, walk to your main shutoff and show how it turns. Then do two of these for real.
+- Say your safety steps before you pick up a tool.
 
 @section 6 | Inside the house | Do three.
 
@@ -105,6 +117,9 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 - **(g) China or pottery:** clean and dry the edges and use a two-part epoxy or ceramic glue. Hold the pieces with tape while it sets.
 - **(h) Drawer slide or pulls:** tighten or replace the slide screws, make sure the slide is level, and measure the hole spacing before buying new pulls.
 !play hr-anchor
+@show
+- Do three of these for real, with an adult supervising.
+- Say your safety steps before you pick up a tool.
 
 @section 7 | Careers and hobbies | Pick one.
 

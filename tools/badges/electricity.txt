@@ -15,13 +15,16 @@
 Find your home's breaker panel (or fuse box) with a parent or guardian. If you rent and can't get to the panel, ask the landlord or building manager to show you, or use the one at your meeting place. Each breaker is labeled for a room or appliance; flip it to OFF to cut that circuit. The large **main breaker**, usually at the top, shuts off the entire house.
 
 @item 1b | Rescue from a live wire
-@todo show how to rescue someone touching a live wire in the home.
+@todo demonstrate how to rescue someone touching a live wire in the home.
 **Don't touch the person**, or the current can flow through you too. Shut off the power at the breaker or unplug the device first. If you can't, stand on something dry and push the wire or person away with something dry that doesn't conduct, like a wooden broom handle, plastic or thick cardboard. Then call 911 and give first aid.
 This is only for household current. For high-voltage lines outdoors, stay at least 35 feet back, touch nothing, and let the power company shut it off.
 !play fa-power
 @src Mayo Clinic: electrical shock first aid | https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695
 @q Your friend is frozen holding a frayed lamp cord. What's your first move?
 @a Unplug the lamp or shut off the breaker. Don't grab your friend.
+@show
+- Act it out with a partner and an unplugged cord. Never practice with live electricity.
+- Say each step out loud: power off first, then call 911, then first aid.
 
 @item 1c | Car accident with a power line
 @todo describe how to safely leave a car after an accident if a power line may be touching it.
@@ -33,10 +36,17 @@ This is only for household current. For high-voltage lines outdoors, stay at lea
 @item 1d | Unconscious after a shock
 @todo show first aid for an unconscious person who appears to have been shocked.
 Make sure the power is off before you touch them. Call 911, check for breathing, and start CPR and use an AED if they aren't breathing normally, as your First Aid training taught.
+!play p-shock
+@show
+- Act it out on a practice partner or a CPR manikin.
+- Practice chest compressions only on a manikin, never on a person.
 
 @item 1e | Electrical burns
 @todo show how to treat an electrical burn.
 Once the power is off, cool the burn with cool water and cover it loosely with a clean, dry dressing. Electrical burns can be much deeper than they look and can affect the heart, so the person always needs medical care. Look for an entry and an exit wound.
+@show
+- Show the whole treatment on a practice partner with real supplies.
+- The rehearsal under 1d has an electrical burn to practice on.
 
 @item 1f | Electrical fire
 @todo explain what to do in an electrical fire.
@@ -60,6 +70,9 @@ Look for frayed or pinched cords, cords under rugs, overloaded power strips or "
 !html <figure class="fig"><img src="assets/fig/electromagnet.svg" alt="Insulated wire coiled around an iron nail and connected to a D cell battery, picking up paper clips" loading="lazy"><figcaption>A homemade electromagnet.</figcaption></figure>
 Wrap about 50 turns of insulated wire around an iron nail, leaving the ends free, and connect them briefly to a D-cell battery. The nail picks up paper clips (attraction). To show repulsion, hold a bar magnet near the nail's end; flip the battery and the end that repelled the magnet now attracts it. Disconnect between tests, because the wire gets hot.
 !play el-magnet
+@show
+- Build a real electromagnet and show it pulling and pushing.
+- Disconnect the battery between tests, because the wire gets hot.
 
 @section 4 | Kinds of current and how it's made | AC, DC and generation.
 
@@ -111,6 +124,10 @@ Both protect the wires. A **fuse** has a thin metal strip that melts when too mu
 @item 6d | Find and reset
 @todo explain how to find a blown fuse and a tripped breaker, and show how to safely reset a breaker.
 A blown fuse has a broken strip or a darkened window. A tripped breaker sits in the middle or OFF position. To reset: unplug or switch off things on that circuit, push the breaker fully to OFF, then back to ON. If it trips again right away, stop and have an adult call an electrician.
+!play p-breaker
+@show
+- With a parent, open the panel door at home and read the labels.
+- Show how you would reset a breaker: all the way to OFF, then ON.
 
 @section 7 | Room wiring diagram | Map one room.
 
@@ -158,6 +175,9 @@ LED bulbs, turning off lights and devices, adjusting the thermostat, running ful
 !play el-three
 !html <figure class="fig"><img src="assets/fig/series-parallel.svg" alt="Two bulbs in series on one loop, and two bulbs in parallel on separate branches" loading="lazy"><figcaption>Series and parallel, for option (f). Try both in the Circuit Lab on the Electronics guide.</figcaption></figure>
 - **(f) Series vs. parallel:** in series, the bulbs share the voltage and both go out if one fails; in parallel, each bulb gets full voltage and stays on if the other fails.
+@show
+- Build your two projects with real parts, and bring them working.
+- Check each connection yourself before you hook up the battery.
 
 @section 11 | Careers | Research electricity careers.
 

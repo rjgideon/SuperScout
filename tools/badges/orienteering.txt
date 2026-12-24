@@ -26,6 +26,9 @@ You'll be running off trail through brush, so knowing poison ivy, poison oak, ve
 !play fa-trail
 @src Red Cross: learn first aid | https://www.redcross.org/take-a-class/resources/learn-first-aid/
 @src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
+@show
+- Show each treatment on a practice partner with a real kit.
+- Point out poisonous plants and animals in photos from your own area.
 
 @section 2 | What orienteering is | The sport.
 
@@ -45,6 +48,9 @@ Earth acts like a giant magnet. A compass needle is a tiny magnet balanced so it
 @todo in the field, show how to take a compass bearing and follow it.
 !html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Point, box the needle, read.</figcaption></figure>
 !play or-compass
+@show
+- In a field or park, take a bearing with a real compass and walk to it.
+- Try a triangle: walk three legs of 50 steps, turning 120 degrees each time, and see if you end where you started.
 
 @section 4 | Topographic maps | Terrain, symbols, declination, distance and orienting.
 
@@ -54,6 +60,8 @@ Earth acts like a giant magnet. A compass needle is a tiny magnet balanced so it
 The **contour interval** (on the map's margin) tells you the height between lines, often 5 meters on orienteering maps.
 !play or-contour
 !play or-terrain
+@show
+- Bring a real topographic map outdoors and point to five features, on the map and on the land.
 
 @item 4b | Ten map symbols
 @todo point out and name 10 symbols on a topographic map.
@@ -70,14 +78,26 @@ The **contour interval** (on the map's margin) tells you the height between line
 @item 4d | Magnetic north lines
 @todo show a topographic map with magnetic north-south lines.
 Orienteering maps already have magnetic north lines printed on them. On a regular topo map, draw your own: set your compass to the declination, lay it on the map, and draw parallel lines a few centimeters apart in the direction the needle would point.
+!play p-lines
+@show
+- Bring a real topographic map with magnetic north lines on it, either printed or drawn by you.
+- Lay your compass on a line to show how they are used.
 
 @item 4e | Measure distance
 @todo show how to measure distances on a map using an orienteering compass.
 Lay the compass ruler or the matching scale along your route. For a winding trail, measure it in short straight pieces and add them up. Use the calculator below to turn map distance into meters and paces.
+!play p-measure
+@show
+- Measure a straight leg and a winding trail on a real map with your compass.
+- Turn both into meters, using that map's scale.
 
 @item 4f | Orient the map
 @todo show how to orient a map using a compass.
 Set the bezel to 0 (N at the index line). Lay the compass on the map with its edge along a north line, travel arrow pointing to the top of the map. Turn the map and compass together until the red needle sits in the orienting arrow. Now everything on the map lines up with the real world. Keep it oriented as you move.
+!play p-orient
+@show
+- Stand outside with a real map and compass and line them up.
+- Point to something you can see, then find it on the map.
 
 @section 5 | Pacing | Know how far you've gone.
 
@@ -85,6 +105,9 @@ Set the bezel to 0 (N at the index line). Lay the compass on the map with its ed
 @todo set up a 100-meter pace course, find your walking and running pace for 100 meters, and tell why pace-counting matters.
 Measure 100 meters on a flat field or track. Count every time your **left** foot touches down (a pace is two steps). Walk it three times and average; then run it. Most Scouts walk about 60 to 70 paces per 100 meters. Your count goes up uphill and in thick brush. Pace counting tells you when you've gone far enough, so you don't walk past a control or stop too soon.
 !play or-pace
+@show
+- Measure out a real 100 meters and walk it, then run it.
+- Try it uphill or in the woods and see how your count changes.
 
 @section 6 | Control descriptions and techniques | Read the clues and pick smart routes.
 
@@ -97,6 +120,10 @@ The International Orienteering Federation (IOF) publishes the standard symbol ch
 @item 6b | Control description sheet
 @todo show a control description sheet and explain the information it gives.
 !html <figure class="fig"><img src="assets/fig/control-description.svg" alt="A sample control description sheet with columns A to H explained" loading="lazy"><figcaption>The sheet tells you exactly where on the feature the flag hangs.</figcaption></figure>
+!play p-control
+@show
+- Bring a real control description sheet and explain it line by line.
+- Many clubs post sheets from past events. Print one to practice with.
 
 @item 6c | Technique terms
 @todo explain these terms and when you'd use them: attack point, collecting feature, catching feature, aiming off, contouring, reading ahead, handrail, relocation, and rough versus fine orienteering.
@@ -139,3 +166,6 @@ Jobs include start official (sends runners off at their times), finish timer, co
 @item 10 | Teach your patrol
 @todo teach orienteering techniques to your patrol, troop or crew.
 Pick one skill, like taking a bearing or orienting the map, show it, have everyone try it, then run a short game, such as a compass walk in a field, to practice it.
+@show
+- Teach it outdoors, with real maps and compasses in their hands.
+- You're done when they can do it without you.

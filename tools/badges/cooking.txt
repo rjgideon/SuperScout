@@ -36,6 +36,9 @@
 @src FDA: first epinephrine nasal spray | https://www.fda.gov/news-events/press-announcements/fda-approves-first-nasal-spray-treatment-anaphylaxis
 @q Someone grabs a hot skillet handle. What's your first step?
 @a Cool the burn under cool running water right away, for at least 5 and up to 20 minutes.
+@show
+- Show each treatment on a practice partner with supplies from a real first aid kit.
+- Say how you would prevent each one in your own kitchen and at camp.
 
 @item 1c | Storing and preparing food safely
 @todo describe how to store, transport and prepare meat, fish, chicken, eggs, dairy and fresh vegetables, and how to prevent cross-contamination.
@@ -153,6 +156,9 @@ A spreadsheet works well: one row per meal, with the recipe, ingredients, amount
 @item 4d-f | Cook, time and evaluate home meals
 @todo using at least five of the ten cooking methods from requirement 3, cook and serve one breakfast, one lunch, one dinner and one dessert from your plan to yourself and at least one adult; time each meal to be ready on schedule and have an adult verify it to your counselor; and after each meal, get feedback on presentation and taste, evaluate it yourself and discuss what you learned.
 The meals can be on different days, and the adult doesn't have to be the same each time. Count your methods before you cook to be sure you'll reach five.
+@show
+- Cook the real meals at home and serve them, with an adult nearby.
+- Ask your counselor how they want to see it, such as photos, a menu or notes from the people who ate it.
 
 @section 5 | Camp cooking | Plan and cook for your patrol outdoors.
 
@@ -165,6 +171,9 @@ Before you settle the menu, ask each person about allergies, foods they avoid fo
 
 @item 5d-e | Cook outdoors for the group
 @todo outdoors, cook two of the four meals on a camp stove or backpacking stove, the third in a skillet or Dutch oven over campfire coals, and the fourth in a foil pack or on a skewer; also make one snack and one dessert, and serve everything to your patrol or a group of youth.
+@show
+- Cook and serve the real meals outdoors, for your patrol or group.
+- Practice each cooking method once at home or in the yard before the campout.
 
 @item 5f-h | Evaluate, clean up and Leave No Trace
 @todo after each meal, collect feedback and evaluate it yourself; lead the cleanup of equipment, utensils and the site, and properly store or dispose of leftovers, dishwater and trash; and discuss how you followed Leave No Trace and the Outdoor Code.
@@ -180,6 +189,9 @@ Good trail foods: oatmeal packets, tortillas, peanut butter, foil-pouch tuna or 
 
 @item 6d-e | Cook on the trail and evaluate
 @todo on a trail hike or backpacking trip, prepare and serve two meals and a snack from your plan, with at least one meal cooked over a fire or an approved trail stove with supervision; then collect feedback, evaluate and discuss.
+@show
+- Cook and serve the real trail meals on a hike or backpacking trip, with supervision.
+- Test one meal in the backyard with only the gear you would carry.
 
 @item 6f | Share the load and protect food
 @todo explain how to divide food and cooking gear among the group, how to clean the cooking area, and how to store food to protect it from animals.

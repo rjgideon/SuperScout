@@ -88,3 +88,6 @@ Rules of order let a group make decisions fairly: one topic at a time, one speak
 @src North Dakota State University: parliamentary procedure basics | https://www.ndsu.edu/agriculture/sites/default/files/2025-08/CV2269%20Parliamentary%20Procedure%20Basics.pdf
 @q During debate, two Scouts keep talking at once. As chair, what do you do?
 @a Call the meeting to order, remind everyone to wait to be recognized by the chair, then call on one speaker at a time.
+@show
+- Lead a real discussion, such as a patrol meeting, with a motion, a second, a debate and a vote.
+- Or ask your counselor to quiz you on the rules. The requirement allows either one.

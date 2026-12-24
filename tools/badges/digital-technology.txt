@@ -130,6 +130,9 @@ Easy combinations: the food budget spreadsheet, the invitation letter and a slid
 - For a roster, use **Sort** to order by rank, then patrol, then name.
 - Back up to a USB drive or cloud folder, and know where your copy is.
 For (g) or (h), get approval from your parent or guardian **and** your counselor before anything goes live, and don't post personal details or other Scouts' faces without permission.
+@show
+- Make the real files yourself. If you make the roster, sort it by rank, then patrol, then name while your counselor watches or sees the result.
+- Show where your backup copies are.
 
 @section 7 | Ethics and the law | Who owns digital work.
 

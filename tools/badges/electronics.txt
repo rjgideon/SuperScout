@@ -65,13 +65,20 @@ Use the workspace below to draw your schematic on this page. Add parts from the 
 ## Desoldering
 !html <figure class="fig"><img src="assets/fig/desolder.svg" alt="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder" loading="lazy"><figcaption>Two tools for removing solder.</figcaption></figure>
 Use **desoldering braid** (copper wick that soaks up melted solder) or a **solder sucker** (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.
+!play p-solder
 @q Your joint is lumpy, cracked or balled up on the pad. What probably happened?
 @a It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.
+@show
+- Solder a few real joints on a practice board, then take one apart.
+- Wear safety glasses, work in fresh air, and have an adult nearby.
 
 @item 3b | Avoid heat damage
 @todo show how to avoid heat damage to electronic parts.
 !html <figure class="fig"><img src="assets/fig/heatsink.svg" alt="An alligator clip clamped on a resistor lead between the joint and the resistor body" loading="lazy"><figcaption>A clip works as a heat sink.</figcaption></figure>
 Work quickly, and use a **heat sink**, like an alligator clip or tweezers clamped on the lead between the joint and the part's body, to draw heat away. Sensitive parts like transistors and ICs can go in sockets so you never solder the chip itself.
+@show
+- Solder a real part with a clip on the lead, and explain where the heat goes.
+- The "Beat the heat" part of the rehearsal under 3a walks you through it.
 
 @item 3c | Printed circuit boards
 @todo explain what a printed circuit board does and the precautions to take when soldering one.
@@ -96,7 +103,7 @@ Analog circuits handle smoothly changing signals: an audio amplifier, a radio re
 @a An AND gate: both conditions must be true.
 
 @item 4b | Binary numbers
-@todo convert three decimal numbers to binary and three binary numbers to decimal.
+@todo show how to change three decimal numbers to binary and three binary numbers to decimal.
 Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.
 !html <figure class="fig"><img src="assets/fig/binary-13.svg" alt="Binary place value boxes showing 13 as 1101" loading="lazy"><figcaption>Add the place values under each 1.</figcaption></figure>
 | Place values | 32 | 16 | 8 | 4 | 2 | 1 |
@@ -110,15 +117,21 @@ Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 
 Get it? In binary, 10 means 2. Try it on your counselor.
 @q What is 1111 in decimal, and what is 64 in binary?
 @a 1111 = 8 + 4 + 2 + 1 = 15. 64 = 1000000.
+@show
+- Work all six on paper in front of your counselor, saying each step.
+- Let your counselor pick the numbers.
 
 @item 4c | Build a circuit
 @todo do ONE: build a control device, a digital circuit or an analog circuit; find or create its schematic; and explain to your counselor how it works.
 Kits make this easy: a light-sensing night light (control), a logic gate or counter with a 7400-series chip (digital), or a small audio amplifier with an LM386 chip (analog). Explain the job of each part, using your schematic.
+@show
+- Build the real circuit and bring it working, with its schematic.
+- Trace the path of the current with your finger as you explain it.
 
 @section 5 | Measuring and the parts themselves | Ohm's law, test equipment, color codes and assembly types.
 
 @item 5a | Ohm's law
-@todo solve a simple problem about current, voltage and resistance using Ohm's law.
+@todo show how to solve a simple problem about current, voltage and resistance using Ohm's law.
 **V = I × R**: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.
 !html <figure class="fig"><img src="assets/fig/ohms-law.svg" alt="Ohm's law triangle with V on top, I and R on the bottom" loading="lazy"><figcaption>Cover V and you see I × R; cover I and you see V ÷ R.</figcaption></figure>
 ## Worked example
@@ -126,6 +139,9 @@ A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor
 !play ex-ohm
 @q A 12 V source pushes current through a 600 Ω resistor. What's the current?
 @a I = 12 ÷ 600 = 0.02 A, or 20 mA.
+@show
+- Work the problem on paper and explain each step.
+- Ask your counselor to make one up for you.
 
 @item 5b | Test equipment
 @todo explain why test equipment is needed, and name three types and how they work.
@@ -137,7 +153,7 @@ You can't see electricity, so you measure it to troubleshoot and to check that a
 !play ex-tools
 
 @item 5c | Resistor color codes
-@todo show your counselor how to read a resistor's color bands to find its resistance.
+@todo demonstrate to your counselor how to read a resistor's color bands to find its resistance.
 !html <figure class="fig"><img src="assets/fig/resistor-bands.svg" alt="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled" loading="lazy"><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
 | Color | Digit | Multiplier |
 | Black | 0 | ×1 |
@@ -154,6 +170,8 @@ On a four-band resistor, the first two bands are digits, the third is the multip
 !play ex-bands
 @q What are the bands on a 470 Ω resistor?
 @a Yellow (4), violet (7), brown (×10), then a tolerance band such as gold.
+@show
+- Read real resistors from a parts drawer, then check them with a meter.
 
 @item 5d | Through-hole vs. surface mount
 @todo explain the differences between through-hole and surface-mount assembly, and give three advantages of each.

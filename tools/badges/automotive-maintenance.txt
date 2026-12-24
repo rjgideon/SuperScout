@@ -67,6 +67,12 @@ Registration connects the car to its owner, pays for roads and lets police ident
 - **Transmission:** some cars have a dipstick (checked with the engine running and warm); many newer cars are sealed and checked by a shop.
 - **Battery:** look for white or green crust on the terminals and loose clamps. Most batteries are sealed, so there's no fluid to check.
 !play au-fluids
+!play p-dip
+@src Scouting America: Automotive Maintenance pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf
+@show
+- Open the hood of a real vehicle and check each one yourself, naming it as you go.
+- Do it with the engine cool, unless the manual says to check the transmission fluid warm.
+- If a fluid is sealed on that car, show where the manual says so.
 
 @item 2b | Fuses
 @todo locate the fuse boxes, find the type and size of the fuses, and demonstrate how to replace a burned-out fuse.
@@ -79,10 +85,20 @@ Most cars have one fuse box under the hood and one inside, near the dashboard or
 |Clear|25|
 |Green|30|
 Turn the car off, pull the fuse with the plastic puller from the box, and look for a broken metal strip inside. Replace it with **the same amp rating** only. A fuse that keeps blowing means there's a problem to fix.
+!play p-fuse
+@src Scouting America: Automotive Maintenance pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf
+@show
+- On a real vehicle, find each fuse box, pull a fuse, check it and put it back.
+- Show how you know which number goes in that spot.
 
 @item 2c | Belts and hoses
 @todo demonstrate how to check the condition and tension of belts and hoses.
 With the engine **off and cool**, look at the serpentine belt for cracks, missing chunks, fraying or a shiny glazed surface. Most serpentine belts have an automatic tensioner that sets the tension, so look for its wear mark if it has one. On older cars with V-belts, press midway between the pulleys: about half an inch of movement is normal. Squeeze the radiator and heater hoses: they should be firm, not mushy, cracked, bulging or leaking at the clamps.
+!play p-belt
+@src Scouting America: Automotive Maintenance pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf
+@show
+- On a real vehicle with the engine off and cool, check each belt and squeeze each hose.
+- Say what a bad one would look or feel like.
 
 @item 2d | Lights
 @todo check all of the vehicle's lights, including interior lights, instrument lights, warning lights and exterior bulbs.
@@ -120,13 +136,22 @@ Many cars show text messages like "Oil life 15%", "Maintenance required", "Low t
 @todo explain the difference between the tire manufacturer's and the vehicle manufacturer's specifications, and show where to find each.
 !html <figure class="fig"><img src="assets/fig/tire-sidewall.svg" alt="A tire sidewall code explained, and tread wear bars" loading="lazy"><figcaption>The sidewall describes the tire. The door sticker describes what your car needs.</figcaption></figure>
 The **tire maker's** specs are on the sidewall: size, load, speed rating and the **maximum** pressure the tire can hold. The **vehicle maker's** specs are on a sticker inside the driver's door jamb: the right tire size and the pressure to use for your car. Always inflate to the door sticker, not the sidewall.
+!play p-spec
+@show
+- On a real vehicle, point to the numbers on the sidewall and the sticker in the door frame.
+- Explain what is different about the two pressure numbers.
 
 @item 4b | Check pressure and the spare
 @todo demonstrate how to check tire pressure and properly inflate a tire, and check the spare tire.
 Check when tires are **cold** (before driving or after sitting three hours). Unscrew the valve cap, press the gauge on firmly and read it. Add air in short bursts and check again until it matches the door sticker. Put the cap back. Don't forget the spare: many compact spares need 60 psi, and some cars have a repair kit instead of a spare. Check once a month, because the dash light only comes on when a tire is already well below the right pressure.
 !play au-wear
+!play p-tire
 @src NHTSA: tires | https://www.nhtsa.gov/vehicle-safety/tires
 @src Firestone: tire wear patterns | https://www.firestonecompleteautocare.com/blog/tires/how-to-read-tire-wear-patterns
+@src Scouting America: Automotive Maintenance pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf
+@show
+- Check every tire on a real vehicle with a gauge, including the spare.
+- Add air to one tire and stop at the right number.
 
 @item 4c | Wheel alignment
 @todo explain why wheel alignment matters to tire life, and explain caster, camber and toe adjustments.
@@ -201,6 +226,9 @@ The spark plug's gap is the tiny space between its two electrodes, often less th
 Wear safety glasses, and check the manual first: some cars (especially hybrids and EVs) have special jump-start points. Never let the clamps touch each other, and never jump a battery that is cracked, bulging or smells like rotten eggs.
 !play au-jump
 @src AAA: how to jump a battery | https://www.aaa.com/autorepair/articles/how-to-jump-a-battery-and-get-yourself-back-on-the-road
+@show
+- With an adult, connect real cables to real batteries in the right order, then take them off in reverse.
+- Practice first with both cars off, touching each spot and saying which clamp goes there.
 
 @item 8e | EV range and charging
 @todo discuss what affects an electric vehicle's range, and explain how to recharge an electric or plug-in hybrid vehicle.
@@ -263,6 +291,11 @@ Pressing the pedal pushes fluid from the master cylinder through the lines. Beca
 - **Rotors:** deep grooves or a raised lip at the edge need attention.
 - **Sounds and feel:** squealing (many pads have a built-in squealer), grinding, pulling to one side, a soft or sinking pedal, or shaking when stopping.
 Write down what you found and what you'd recommend.
+!play p-brake
+@src Scouting America: Automotive Maintenance pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf
+@show
+- Inspect real brakes with your counselor or someone who works on cars.
+- Give your recommendation, and point to what made you decide.
 
 @section 11 | Projects | Pick two.
 
@@ -274,6 +307,9 @@ Write down what you found and what you'd recommend.
 - **(d)** Used oil can be recycled. Pour it into a sealed container and take it and the drained filter to an auto parts store or recycling center. The EPA says the oil from one oil change can pollute up to a million gallons of fresh water.
 !play au-wheel
 @src EPA: used oil | https://www.epa.gov/recycle/managing-reusing-and-recycling-used-oil
+@show
+- If you choose the jack, the oil change or the detailing, do the real job on a real vehicle with an adult.
+- Never put any part of yourself under a car that is held up only by a jack.
 
 @section 12 | Careers | Explore the automotive industry.
 

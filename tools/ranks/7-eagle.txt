@@ -15,7 +15,7 @@
 @section 2 | Scout spirit and references | Living the Oath and Law, and people who will recommend you.
 
 @item 2 | Scout spirit and references
-@todo as a Life Scout, show Scout spirit by living the Oath and Law. Tell how you have done your duty to God, how you have lived the Oath and Law in your everyday life, and how they will guide your life ahead. List on your Eagle Scout Rank Application the names of people who know you and would recommend you.
+@todo as a Life Scout, demonstrate Scout spirit by living the Oath and Law. Tell how you have done your duty to God, how you have lived the Oath and Law in your everyday life, and how they will guide your life ahead. List on your Eagle Scout Rank Application the names of people who know you and would recommend you.
 ## References you'll list
 - Your parents or guardians
 - A religious reference (if you aren't part of a religious group, your parent or guardian can give this)

@@ -20,9 +20,14 @@ Your **digital footprint** is everything about you online: posts, photos, commen
 - Turn off location sharing in apps that don't need it, and remove location data from photos before posting.
 - Don't post your school, address, phone number or when your family is away.
 - Use a gamer tag that isn't your real name.
+!play p-privacy
 @q A photo of you in your school jersey in front of your house. What could it reveal?
 @a Your school, your team, what your house looks like and possibly where it is, especially if location data is saved in the photo.
 !play cy-photo
+@show
+- With a parent or guardian's OK, open a real app or game and show where the privacy settings are.
+- Show how you control who sees your posts, your photos and your location.
+- Keep passwords out of sight while you show it.
 
 @item 1c | Screens and physical safety
 @todo discuss first aid and prevention for injuries from repeated device use (eyestrain, repetitive strain, handling electronics) and how to stay physically safe while using a mobile device, such as while walking or biking.
@@ -109,6 +114,10 @@ Your **attack surface** is every door into your digital life: email and social a
 @item 5b | Installing updates
 @todo explain why installing updates matters and what problems they prevent; then show how to check for, install and confirm the latest updates on a device you have permission to use.
 Updates patch vulnerabilities that attackers already know about. Most big attacks use holes that a patch had already fixed. On Windows: Settings, then Windows Update. On a Mac: System Settings, then General, then Software Update. On iPhone: Settings, General, Software Update. On Android: usually Settings, System, Software update, though the menu differs by brand.
+!play p-update
+@show
+- On a real device you have permission to use, check for updates, install them and confirm it worked.
+- If it is already up to date, show the screen that says so.
 
 @item 5c | System security (pick three)
 @todo with your parent or guardian's permission, do THREE: (1) explain good passwords and set a strong one; (2) explain and use multi-factor authentication; (3) set up a password manager; (4) run a virus scan; (5) view running programs or processes; (6) view open network connections from a command line; (7) back up a mobile device; (8) make a checklist of five ways your family can secure your home computer or network; (9) find and, with permission, fix a vulnerability.
@@ -121,6 +130,9 @@ National standards experts at NIST suggest at least 15 characters, a passphrase 
 - **(5) Running processes:** Task Manager on Windows (Ctrl+Shift+Esc), Activity Monitor on a Mac.
 - **(6) Network connections:** open Command Prompt or Terminal and type **netstat -an**.
 - **(8) Home checklist ideas:** change the router's default password, use WPA3 or WPA2 Wi-Fi encryption, keep devices updated, use MFA, back up important files.
+@show
+- Do your three on a real device, with a parent or guardian's permission.
+- Show your counselor the result, but never show or say a password.
 
 @section 6 | Cryptography | Secret codes, real encryption and file fingerprints.
 
@@ -134,7 +146,11 @@ National standards experts at NIST suggest at least 15 characters, a passphrase 
 @todo show how you can tell your connection to a website is encrypted.
 !html <figure class="fig"><img src="assets/fig/https-padlock.svg" alt="A browser address bar showing a padlock and an https address" loading="lazy"><figcaption>Check the address bar.</figcaption></figure>
 Look for **https://** at the start of the address. Many browsers also show a padlock, but Chrome replaced it with a "tune" icon in 2023 because people thought the padlock meant a site was safe to trust. It only means the connection is private. A scam site can have one too. Press the icon to see the details of the connection.
+!play p-lock
 @src BleepingComputer: Chrome drops the padlock | https://www.bleepingcomputer.com/news/google/google-will-remove-secure-website-indicators-in-chrome-117/
+@show
+- Open a real website and point to what tells you the connection is encrypted.
+- Click the icon by the address and show the connection details.
 
 @item 6c | Hands-on cryptography (pick one)
 @todo do ONE: (1) create your own code, such as a substitution cipher, use it to encrypt and decrypt a message and describe its strengths and weaknesses; (2) set up an app from an official app store that uses end-to-end encryption and explain how it works; (3) use a hashing tool to make a checksum, have someone change the file, and compare checksums; or (4) create a PGP email key, exchange public keys and send an encrypted message.

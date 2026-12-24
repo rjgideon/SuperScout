@@ -17,7 +17,7 @@
 @section 2 | Scout spirit | Living the Oath and Law.
 
 @item 2 | Scout spirit
-@todo as a Star Scout, show Scout spirit by living the Oath and Law, and tell how you have done your duty to God and lived the Oath and Law in your everyday life.
+@todo as a Star Scout, demonstrate Scout spirit by living the Oath and Law, and tell how you have done your duty to God and lived the Oath and Law in your everyday life.
 
 @section 3 | Merit badges | Five more badges, for eleven total, seven of them Eagle-required.
 
@@ -61,6 +61,10 @@ Remember EDGE: **Explain, Demonstrate, Guide, Enable.** The goal is that the you
 !play r-edge
 @q Your student watched you tie lashings but couldn't do them alone. Are you done?
 @a No. You've done Explain and Demonstrate, but not Guide and Enable. Keep coaching until they can do it on their own.
+@show
+- Teach a real Scout, in person, using all four EDGE steps.
+- Your Scout has to be able to pass the skill, so plan time for them to practice.
+- If the skill says demonstrate, teach them to do it, not just to talk about it.
 
 @section 7 | Scoutmaster conference | A conversation with your Scoutmaster.
 

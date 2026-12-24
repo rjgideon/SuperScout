@@ -89,6 +89,9 @@ Respecting terms of use is a matter of honesty and law: a Scout is trustworthy. 
 ## Example in Scratch
 Make the cat ask "How many minutes did you hike?" (the **ask and wait** block), multiply the **answer** by 100 to estimate your steps (most people take about 100 steps a minute at an easy walk), then use an **if/else** block: if the result is over 6,000, say "Great hike!"; otherwise say "Keep going!" That's input, computation, decision and output.
 !html <figure class="fig"><img src="assets/fig/code-blocks.svg" alt="Colored drag-and-drop code blocks that ask for Scouts and days, compute liters and choose a message" loading="lazy"><figcaption>The water planner as blocks.</figcaption></figure>
+@show
+- Run your real program for your counselor and let them try their own input.
+- Show a mistake you fixed, and point to the lines that make a decision.
 
 @item 5b | Program in your second language
 @todo do the same in your second language and environment.

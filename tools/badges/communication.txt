@@ -88,8 +88,12 @@ Prepare 8 to 10 open questions (ones that can't be answered yes or no). "What wa
 - End by saying their name clearly and leading the applause
 ## The invitation call
 Practice the call with your counselor playing the guest. Say who you are and what group you represent, the date, time and place, the topic and how long they'd speak, and why you chose them. Then give a way to reach you and thank them.
+!play p-invite
 @q Why save the speaker's name for the end of the introduction as well as the start?
 @a The audience hears it last right before the speaker begins, so they remember it, and it signals clearly that it's time to welcome them.
+@show
+- Give your introduction out loud, standing up, as if the guest were next to you.
+- Role-play the invitation call with your counselor on the other end.
 
 @section 5 | Report on a public meeting | Listen to several sides and report them fairly.
 
@@ -124,6 +128,9 @@ Decide before you start how you'll know it worked. For a skill, the learner show
 !play cm-edge
 @q How is this requirement different from the speech in requirement 3?
 @a The goal here isn't just to deliver a message but to make sure someone else can now do or explain something. You have to check the result.
+@show
+- Teach a real person or group.
+- Your counselor will check whether they learned it, so have them do it or explain it back to you.
 
 @section 7 | Write for readers | A letter to the editor, a blog or webpage, or a printed piece.
 

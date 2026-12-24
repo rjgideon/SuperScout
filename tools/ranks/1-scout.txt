@@ -48,13 +48,17 @@ Scout spirit means living the Oath and Law every day, not only at troop meetings
 @a No. Scout spirit is about how you live everywhere: at home, at school, online and in your community.
 
 @item 1c | Scout sign, salute and handshake
-@todo show the Scout sign, salute and handshake, and explain when to use each.
+@todo demonstrate the Scout sign, salute and handshake, and explain when to use each.
 - **Scout sign:** raise your right hand, palm forward, with your upper arm level and your forearm straight up. Hold three middle fingers up, thumb holding down the little finger. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
 - **Scout salute:** same hand shape, but touch your fingertips to your eyebrow or the brim of your hat. Use it to salute the U.S. flag when you are in uniform.
 - **Scout handshake:** shake with your **left** hand, the hand closest to your heart, as a sign of friendship. Use it to greet other Scouts and leaders.
 !play r-sign
 @q When do you use the Scout salute?
 @a To salute the U.S. flag, for example during a flag ceremony or the Pledge of Allegiance, when you are in uniform.
+@show
+- Stand up and make the sign, then the salute, then shake hands with a partner. Remember, it's the left hand.
+- Check yourself in a mirror: three fingers up, thumb over the little finger.
+- Have a friend call out a moment, like "flag ceremony," and answer with the right one.
 
 @item 1d | The First Class badge
 @todo describe the First Class Scout badge, explain what each part stands for, and tell why it matters.
@@ -163,7 +167,7 @@ A name, flag and yell give your patrol an identity. They help you feel like a te
 @section 4 | Knots and rope care | Three basic knots and how to keep rope from unraveling.
 
 @item 4a | Square knot, two half-hitches and taut-line hitch
-@todo tie a square knot, two half-hitches and a taut-line hitch, and explain how each is used.
+@todo show how to tie a square knot, two half-hitches and a taut-line hitch, and explain how each is used.
 !html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Diagrams of a square knot, two half-hitches around a post and a taut-line hitch on a tent stake line" loading="lazy"><figcaption>Practice with two different colors of rope.</figcaption></figure>
 | Knot | What it does | Example |
 | Square knot | Joins two ropes of the same size | Tying a bandage or a bundle of firewood |
@@ -172,16 +176,27 @@ A name, flag and yell give your patrol an identity. They help you feel like a te
 Square knot memory trick: right over left and under, then left over right and under. If it looks lumpy and twisted, you tied a granny knot.
 !play r-square
 !play r-whichknot
+!play p-hitches
 @q Why use a taut-line hitch on tent lines?
 @a Because it slides to adjust tension but holds under load. You can tighten a line that sags overnight without retying it.
+@show
+- Tie all three with a real rope, one after another.
+- Tie each one again while you explain what it's for.
+- Practice until your hands do it without the picture.
 
 @item 4b | Whipping and fusing rope
 @todo show how to whip the end of a rope and fuse the end of a synthetic rope.
 - **Whipping:** wrap strong thread or string tightly around the rope end to stop it from unraveling. It works on any rope.
 - **Fusing:** carefully melt the end of a **synthetic** rope (nylon, polypropylene) with a flame so the fibers stick together. Natural rope (cotton, manila) burns instead of melting, so whip it.
 Fuse only with an adult nearby, away from your face. Melted plastic is very hot and sticky.
+!play p-rope
 @q Can you fuse a manila rope?
 @a No. Manila is a natural fiber, so it burns. Whip it instead.
+@src Scout Life: whip and fuse rope | https://scoutlife.org/outdoors/164973/how-to-whip-and-fuse-the-ends-of-rope/
+@show
+- Whip the end of a real rope with string.
+- With an adult beside you, fuse the end of a nylon rope.
+- Say which rope you would whip, which you would fuse, and why.
 
 @section 5 | Pocketknife safety | Using a pocketknife safely and responsibly.
 
