@@ -12,9 +12,8 @@
   /* mood 0 to 10 sets the mouth and brows */
   function mouth(m) { var c = SS.clamp((m - 5) * 1.5, -7, 7); return '<path d="M-7 ' + n1(8 - c / 2) + "Q0 " + n1(8 + c) + " 7 " + n1(8 - c / 2) + '" stroke="' + INK + '" stroke-width="2.2" fill="none" stroke-linecap="round"/>' + (m < 4 ? '<path d="M-11-6l6-3M11-6l-6-3" stroke="' + INK + '" stroke-width="2" stroke-linecap="round"/>' : ""); }
   function person(i, m, o) {
-    o = o || {}; var s = SKIN[i % 5], hr = HAIR[(o.hair == null ? i : o.hair) % 5], c = TOP[(o.top == null ? i : o.top) % 6], H = SS.art.hairOn(0, 0, 19, o.style || SS.art.styleFor(s, i + (o.hair == null ? i : o.hair) * 2, hr), hr, TOP[((o.top == null ? i : o.top) + 3) % 6]);
-    return H.b + '<path d="M-27 46Q-27 20 0 20T27 46z" fill="' + c + '"/><rect x="-6" y="12" width="12" height="12" fill="' + s + '"/><circle r="19" fill="' + s + '"/>' + H.f +
-      (o.shut ? '<path d="M-9 0h6M3 0h6" stroke="' + INK + '" stroke-width="2.200" stroke-linecap="round"/>' : '<circle cx="-6.500" cy="0" r="2.100" fill="' + INK + '"/><circle cx="6.500" cy="0" r="2.100" fill="' + INK + '"/>') + (o.glasses ? '<g fill="none" stroke="' + INK + '" stroke-width="1.600"><circle cx="-7" cy="0" r="5.500"/><circle cx="7" cy="0" r="5.500"/><path d="M-1.500 0h3"/></g>' : "") + mouth(m);
+    o = o || {}; var A = SS.art, s = SKIN[i % 5], n = o.hair == null ? i : o.hair, hr = HAIR[n % 5], t = o.top == null ? i : o.top;
+    return A.mug(0, 0, .2556, { skin: s, hair: hr, style: o.style || A.styleFor(s, i + n * 2, hr), old: n % 5 === 3, cloth: TOP[(t + 3) % 6], shirt: TOP[t % 6], glasses: !!o.glasses, mood: o.shut ? "sleepy" : m < 4 ? "worry" : m < 6 ? "think" : m < 9 ? "ok" : "grin" });
   }
   function dog(m) { return '<path d="M-20 24Q-22-2 0-4T20 24z" fill="#B98650"/><path d="M-17-12Q-28-14-25 6Q-18 6-14-4zM17-12Q28-14 25 6Q18 6 14-4z" fill="#7A5330"/><circle cy="-5" r="16" fill="#D3A36B"/><ellipse cy="2" rx="8" ry="6" fill="#F3E3CB"/><circle cx="-6" cy="-8" r="2" fill="' + INK + '"/><circle cx="6" cy="-8" r="2" fill="' + INK + '"/><ellipse cy="-1" rx="3" ry="2.200" fill="' + INK + '"/><path d="M-4 4q4 4 8 0" stroke="' + INK + '" stroke-width="1.800" fill="none"/>'; }
   function word(m) { return m <= 2 ? "worn down" : m <= 4 ? "tense" : m <= 6 ? "OK" : m <= 8 ? "good" : "glowing"; }

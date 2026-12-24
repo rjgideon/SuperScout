@@ -13,9 +13,8 @@
   function L(d, col, w, more) { return P(d, "none", 'stroke="' + col + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round" ' + (more || "")); }
   /* a person from the waist up. (0,0) is the middle of the chest. mood: -1 worried, 0 thinking, 1 pleased */
   function bust(o, mood) {
-    var m = mood > 0 ? "M-5 -23q5 6 10 0" : mood < 0 ? "M-5 -19q5 -5 10 0" : "M-5 -21h10", b = mood < 0 ? "M-9 -34l5 -3M9 -34l-5 -3" : "M-9 -35h6M3 -35h6";
-    var H = SS.art.hairOn(0, -29, 14.5, o.t || SS.art.styleFor(o.s, SKIN.indexOf(o.s), o.h), o.h, o.c === "#17406B" ? "#B4531A" : "#17406B");
-    return H.b + P("M-24 26V8Q-24 -8 -8 -8H8Q24 -8 24 8V26z", o.c) + R(-5, -18, 10, 14, o.s, 'rx="4"') + '<ellipse cx="0" cy="-29" rx="14" ry="16" fill="' + o.s + '"/>' + H.f + '<circle cx="-5" cy="-29" r="1.900" fill="' + INK + '"/><circle cx="5" cy="-29" r="1.900" fill="' + INK + '"/>' + L(m, INK, 1.8) + L(b, INK, 1.4);
+    var A = SS.art, p = A.asked(o); p.style = o.t || A.styleFor(o.s, SKIN.indexOf(o.s), o.h); p.cloth = o.c === "#17406B" ? "#B4531A" : "#17406B"; p.mood = A.feel(mood);
+    return A.mug(0, -22, .267, p);
   }
   function who(i) { return { s: SKIN[i % 6], h: HAIR[(i * 2 + 1) % 5], c: ["#17406B", "#1F6B45", "#B4531A", "#5B3A8E", "#A6321C", "#3E6E7A"][(i * 5) % 6] }; }
   function goals(list) { return h("ul.pl-checks", list.map(function (x) { return h("li." + (x[0] ? "ok" : "no"), { html: (x[0] ? "Done: " : "To do: ") + x[1] }); })); }

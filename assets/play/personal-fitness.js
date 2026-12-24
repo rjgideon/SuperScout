@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: think.js art.js
 /* Activities for Personal Fitness. House rule for this file: no food counting, no weights, no body sizes and no comparing people. */
 (function () {
   "use strict";
@@ -13,27 +13,23 @@
   };
   function n1(x) { return Math.round(x * 10) / 10; }
   function txt(x, y, s, size, o) { o = o || {}; return '<text x="' + n1(x) + '" y="' + n1(y) + '" font-family="Source Sans 3, Arial, sans-serif" font-size="' + (size || 15) + '" font-weight="' + (o.w || 700) + '" text-anchor="' + (o.a || "middle") + '" fill="' + (o.f || INK) + '">' + s + "</text>"; }
-  function limb(p, col, w) { return '<path d="M' + p.map(function (q) { return n1(q[0]) + " " + n1(q[1]); }).join("L") + '" stroke="' + col + '" stroke-width="' + w + '" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  function limb(p, col, w) { return SS.art.tube("M" + p.map(function (q) { return n1(q[0]) + " " + n1(q[1]); }).join("L"), col, w, 1); }
   function g(x, y, s, inner) { return '<g transform="translate(' + n1(x) + " " + n1(y) + ") scale(" + s + ')">' + inner + "</g>"; }
   /* a head in side view, facing right. mood: calm, talk, puff, gasp, sore, sleepy, sing */
   function head(x, y, o, mood) {
-    var m = { calm: '<path d="M5 5q3 2 5.500 0" stroke="#1B1F1D" stroke-width="1.700" fill="none" stroke-linecap="round"/>', talk: '<ellipse cx="8" cy="5.500" rx="2.600" ry="2.200" fill="#5A1F18"/>', sing: '<ellipse cx="8" cy="5.500" rx="3" ry="3.600" fill="#5A1F18"/>', puff: '<ellipse cx="8.500" cy="5.500" rx="2.800" ry="3" fill="#5A1F18"/><path d="M2 -7l5 1.500" stroke="#1B1F1D" stroke-width="1.500"/>', gasp: '<ellipse cx="8" cy="6" rx="3.600" ry="4.200" fill="#5A1F18"/><path d="M2 -8l6 3" stroke="#1B1F1D" stroke-width="1.600"/>', sore: '<path d="M5 7q3-3 5.500 0" stroke="#1B1F1D" stroke-width="1.700" fill="none" stroke-linecap="round"/><path d="M2 -7l6 2" stroke="#1B1F1D" stroke-width="1.500"/>', sleepy: '<ellipse cx="8" cy="6" rx="2.400" ry="3" fill="#5A1F18"/>' }[mood || "calm"];
-    var eye = mood === "sleepy" ? '<path d="M3 -1.500h5" stroke="#1B1F1D" stroke-width="1.800" stroke-linecap="round"/>' : '<circle cx="6" cy="-2" r="1.700" fill="#1B1F1D"/>';
-    /* the back of the hair: a tail, a bun, locs, or a head covering. No t means short hair */
-    var bk = { tail: '<path d="M-10 0Q-18 5-16 20" stroke="' + o.h + '" stroke-width="7" fill="none" stroke-linecap="round"/>', bun: '<circle cx="-12" cy="-9" r="6" fill="' + o.h + '"/>', locs: '<path d="M-10 2L-13 18M-6 4L-8 19M-2 6L-3 18" stroke="' + o.h + '" stroke-width="3.600" fill="none" stroke-linecap="round"/>' }[o.t] || "";
-    var hr = o.t === "cover" ? '<path d="M10 -10Q0 -18-10 -12Q-17 -4-14 9L-17 18L6 17Q4 12 1 10Q-3 2 1 -5Q4 -9 10 -10z" fill="' + o.k + '"/>' : '<path d="M11 -5.500A12.500 12.500 0 1 0 -8 9.500Q-9 2-4 -3Q4 -4 11 -5.500z" fill="' + o.h + '"/><circle cx="-3.500" cy="1.500" r="2.800" fill="' + o.s + '"/>';
-    return '<g transform="translate(' + n1(x) + " " + n1(y) + ')">' + bk + '<circle r="12.500" fill="' + o.s + '"/>' + hr + eye + m + "</g>";
+    var st = { tail: "long", bun: "bun", locs: "locs", cover: "hijab" }[o.t] || SS.art.styleFor(o.s, 0, o.h); if (!o.t && st !== "coils") st = "short";
+    return SS.art.side(n1(x), n1(y) - 1, 15.5, { skin: o.s, hair: o.h, style: st, cloth: o.k, mood: { calm: "ok", talk: "talk", sing: "talk", puff: "talk", gasp: "panic", sore: "pain", sleepy: "sleepy" }[mood || "calm"], red: mood === "gasp" });
   }
   /* runner in side view, feet near y = 0. t is the moment in the stride, big is 0 (standing) to 1 (fast) */
   function runner(o, t, big, mood) {
     var A = 0.22 + big * 0.62, hip = [0, -46 + Math.abs(Math.sin(t)) * -3 * big], sh = [4 + big * 7, hip[1] - 33], s = "";
     function leg(ph) {
       var a = Math.sin(ph) * A + 0.08, bend = 0.12 + Math.max(0, Math.cos(ph)) * (0.5 + big * 1.1), k = [hip[0] + Math.sin(a) * 22, hip[1] + Math.cos(a) * 22], f = [k[0] + Math.sin(a - bend) * 21, k[1] + Math.cos(a - bend) * 21];
-      return limb([hip, k], o.l, 11) + limb([k, f], o.s, 7.500) + limb([f, [f[0] + 7, f[1] + 1 - Math.sin(a - bend) * -5]], "#2B2F2D", 6.500);
+      return limb([hip, k], o.l, 11) + limb([k, f], o.t === "cover" ? o.l : o.s, 8) + limb([f, [f[0] + 7, f[1] + 1 - Math.sin(a - bend) * -5]], "#8A4B2E", 6.500);
     }
     function arm(ph) {
       var a = Math.sin(ph) * A * 1.05, e = [sh[0] + Math.sin(a) * 16, sh[1] + 5 + Math.cos(a) * 16], b = a + 0.5 + big * 1.1, w = [e[0] + Math.sin(b) * 15, e[1] + Math.cos(b) * 15];
-      return limb([[sh[0], sh[1] + 5], e], o.c, 7.500) + limb([e, w], o.s, 6.500);
+      return limb([[sh[0], sh[1] + 5], e], o.c, 7.500) + limb([e, w], o.t === "cover" ? o.c : o.s, 6.500) + limb([w, [w[0] + 0.5, w[1]]], o.s, 8);
     }
     s += '<g opacity=".72">' + arm(t) + "</g>" + leg(t + Math.PI) + leg(t);
     s += limb([[hip[0], hip[1] - 2], [sh[0], sh[1] + 5]], o.c, 18) + arm(t + Math.PI) + limb([[sh[0] + 1, sh[1]], [sh[0] + 2, sh[1] - 5]], o.s, 8);
@@ -45,10 +41,10 @@
     for (i = 0; i < 6; i++) sp += '<path d="M0 0L' + n1(Math.cos(t * 0.5 + i * Math.PI / 3) * 22) + " " + n1(Math.sin(t * 0.5 + i * Math.PI / 3) * 22) + '" stroke="#9AA6AE" stroke-width="1.500"/>';
     var hand = [c[0] + Math.sin(a + 0.15) * 23, c[1] - Math.cos(a + 0.15) * 23], el = [(sh[0] + hand[0]) / 2 - 9, (sh[1] + hand[1]) / 2 + 3];
     return '<path d="M-18 -62L-15 -36H20L30 -10H38" stroke="#4B5A66" stroke-width="4.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="-6" r="6" fill="#fff" stroke="#2B2F2D" stroke-width="3"/>' +
-      limb([hip, [21, -44]], o.l, 12) + limb([[21, -44], [31, -18]], o.l, 9) + limb([[32, -15], [41, -14]], "#2B2F2D", 7) +
+      limb([hip, [21, -44]], o.l, 12) + limb([[21, -44], [31, -18]], o.l, 9) + limb([[32, -15], [41, -14]], "#8A4B2E", 7) +
       limb([hip, [sh[0], sh[1] + 6]], o.c, 18) + limb([[sh[0] + 1, sh[1]], [sh[0] + 2, sh[1] - 5]], o.s, 8) + head(sh[0] + 4, sh[1] - 15, o, mood) +
       '<g transform="translate(0 -24)"><circle r="23" fill="#fff" fill-opacity=".35" stroke="#2B2F2D" stroke-width="4"/>' + sp + '<circle r="17" fill="none" stroke="#7C8B96" stroke-width="2"/><circle r="4" fill="#2B2F2D"/></g>' +
-      limb([[sh[0], sh[1] + 5], el], o.c, 8) + limb([el, hand], o.s, 7);
+      limb([[sh[0], sh[1] + 5], el], o.c, 8) + limb([el, hand], o.t === "cover" ? o.c : o.s, 7) + limb([hand, [hand[0] + 0.5, hand[1]]], o.s, 9);
   }
   function animate(el, draw) {
     draw(0.9); if (SS.reduce || !window.requestAnimationFrame) return;
@@ -261,7 +257,7 @@
       }
       function desk(s) {
         var o = P.tuan, y = s === 0 ? 22 : s === 1 ? 8 : 0;
-        return '<svg viewBox="0 0 360 190" aria-hidden="true"><rect width="360" height="190" fill="#F7F0DF"/><rect x="190" y="18" width="150" height="74" rx="4" fill="#2F6B50" stroke="#8D6E49" stroke-width="6"/>' + txt(265, 62, ["7 x 8 = ?", "7 x 8 = 54?", "7 x 8 = 56"][s], 20, { f: "#fff" }) + '<rect x="0" y="160" width="360" height="30" fill="#D9C39C"/>' + limb([[96, 170], [92, 116]], "#8D6E49", 6) + '<g transform="translate(118 ' + (58 + y) + ')">' + limb([[-14, 78], [26, 80], [30, 106]], o.l, 18) + limb([[31, 108], [44, 108]], "#2B2F2D", 10) + limb([[-14, 66], [0 + y * 0.3, 14]], o.c, 30) + limb([[2, 24], [22, 48], [44, 50 - y * 0.4]], o.c, 10) + g(6 + y * 0.6, -14 + y * 0.2, 1.5, head(0, 0, o, s === 0 ? "sleepy" : s === 1 ? "sore" : "calm")) + "</g>" + '<rect x="104" y="118" width="130" height="10" rx="3" fill="#B98A57"/><path d="M118 128V168M222 128V168" stroke="#8D6E49" stroke-width="7"/><rect x="172" y="106" width="42" height="12" rx="2" fill="#fff" stroke="#9AA6AE" stroke-width="2"/>' + (s === 0 ? txt(168, 40, "z z", 18, { f: "#17406B" }) : "") + "</svg>";
+        return '<svg viewBox="0 0 360 190" aria-hidden="true"><rect width="360" height="190" fill="#F7F0DF"/><rect x="190" y="18" width="150" height="74" rx="4" fill="#2F6B50" stroke="#8D6E49" stroke-width="6"/>' + txt(265, 62, ["7 x 8 = ?", "7 x 8 = 54?", "7 x 8 = 56"][s], 20, { f: "#fff" }) + '<rect x="0" y="160" width="360" height="30" fill="#D9C39C"/>' + limb([[96, 170], [92, 116]], "#8D6E49", 6) + SS.art.perched(100, 168, 0.96, { seat: 43, skin: o.s, hair: o.h, cloth: o.k, style: { tail: "long", bun: "bun", locs: "locs", cover: "hijab" }[o.t] || SS.art.styleFor(o.s, 0, o.h), shirt: o.c, pants: o.l, mood: ["sleepy", "pain", "ok"][s], head: [[10, 10, 30], [5, 4, 12], [2, 0, 4]][s], neck: s === 0 ? [8, -100] : null, hands: [[50, -58], [55, -56]] })+ '<rect x="104" y="118" width="130" height="10" rx="3" fill="#B98A57"/><path d="M118 128V168M222 128V168" stroke="#8D6E49" stroke-width="7"/><rect x="172" y="106" width="42" height="12" rx="2" fill="#fff" stroke="#9AA6AE" stroke-width="2"/>' + (s === 0 ? txt(150, 30, "z z", 18, { f: "#17406B" }) : "") + "</svg>";
       }
       function s(k, l, a, b, st, f) { return SS.slider(l, a, b, st, v[k], f, function (x) { v[k] = x; draw(); }); }
       body.appendChild(h("div.pl-panel", h("div", s("ph", "Phone goes to its charger outside the bedroom", 20.5, 24, 0.25, clock), s("lo", "Lights out", 21, 24, 0.25, clock), s("caf", "Last caffeine", 0, 3, 1, function (x) { return CAF[x]; })), h("div", s("al", "School alarm", 5.5, 7.5, 0.25, clock), s("we", "Weekend wake-up", 6.5, 12, 0.5, clock), h("p.pl-how", "On Friday and Saturday, Tuan’s phone time and bedtime run 45 minutes later."))));

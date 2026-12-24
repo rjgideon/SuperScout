@@ -143,7 +143,7 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 
 @item 7b | Signal mirror
 @todo demonstrate how to use a signal mirror.
-!html <figure class="fig"><img src="assets/fig/signal-mirror.svg" alt="Aiming a signal mirror: reflect sunlight through the V of your fingers onto an aircraft" loading="lazy"><figcaption>Many signal mirrors have a sighting hole that makes aiming easier.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/signal-mirror.svg" alt="Aiming a signal mirror: a hand holds the mirror near the eye while the other arm stretches out with two fingers in a V. The aircraft sits in the V, and the reflected sunlight goes through the V to the aircraft." loading="lazy"><figcaption>Many signal mirrors have a sighting hole that makes aiming easier.</figcaption></figure>
 !play ws-mirror
 @show
 - Outdoors in the sun, flash a real mirror onto a wall or a friend's shirt 50 feet away.

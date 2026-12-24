@@ -7,28 +7,15 @@
   function n1(x) { return Math.round(x * 10) / 10; }
   function txt(x, y, s, size, anchor, fill, w) { return '<text x="' + n1(x) + '" y="' + n1(y) + '" font-family="Source Sans 3, Arial, sans-serif" font-size="' + (size || 15) + '" font-weight="' + (w || 700) + '" text-anchor="' + (anchor || "middle") + '" fill="' + (fill || INK) + '">' + s + "</text>"; }
   function tag(x, y, s, size) { var z = size || 15, w = s.length * z * 0.55 + 14; return '<rect x="' + n1(x - w / 2) + '" y="' + n1(y - z - 1) + '" width="' + n1(w) + '" height="' + (z + 9) + '" rx="6" fill="#fff" stroke="' + INK + '" stroke-width="1.5"/>' + txt(x, y + 2, s, z); }
-  function limb(d, col, w) { return '<path d="' + d + '" stroke="' + col + '" stroke-width="' + w + '" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'; }
+  function limb(d, col, w) { return SS.art.tube(d, col, w, 1); }
   function g(x, y, s, inner, flip) { return '<g transform="translate(' + n1(x) + " " + n1(y) + ") scale(" + (flip ? -s : s) + " " + s + ')">' + inner + "</g>"; }
   function clock(min) { var H = Math.floor(min / 60), m = Math.round(min % 60); if (m === 60) { H++; m = 0; } return ((H + 11) % 12 + 1) + ":" + (m < 10 ? "0" : "") + m + (H % 24 < 12 ? " AM" : " PM"); }
   function who(i) { return { s: SKIN[i % 5], h: HAIR[(i * 2 + 1) % 5], c: SHIRT[i % 5], p: PACK[(i * 3 + 1) % 5], hat: i % 3 === 0, t: ["short", "tail", "locs", "bun", "cover"][i % 5] }; }
-  /* hair seen from the side: a tail or braid, locs, a bun, a head covering, or short. cx, cy is the middle of a face about 9 across */
-  function hair(o, cx, cy) {
-    var t = o.t || "short", s = "", d = function (a) { return '<g transform="translate(' + cx + " " + cy + ')">' + a + "</g>"; };
-    if (t === "cover") return d('<path d="M7 -8Q-1 -13 -8 -8Q-12 -2 -10 7L-12 13L4 12Q3 9 1 7Q-1 1 1 -4Q3 -7 7 -8z" fill="' + (o.k || "#5B3A8E") + '"/>');
-    if (t === "tail") s = '<path d="M-8 1Q-13 4 -12 14" stroke="' + o.h + '" stroke-width="5" fill="none" stroke-linecap="round"/>';
-    if (t === "bun") s = '<circle cx="-9" cy="-7" r="4.500" fill="' + o.h + '"/>';
-    if (t === "locs") s = '<path d="M-8 -1L-10 11M-5 0L-6 12M-2 1L-3 11" stroke="' + o.h + '" stroke-width="2.600" fill="none" stroke-linecap="round"/>';
-    return d(s + '<path d="M-9 1A9 9 0 0 1 8 -4Q2 -5 -2 -3Q-4 2 -5 7A9 9 0 0 1 -9 1z" fill="' + o.h + '"/>');
-  }
+  function look(o, x) { var hat = o.hat && o.t !== "cover" && o.t !== "bun", s = { tail: "braids", bun: "bun", locs: "locs", cover: "hijab" }[o.t] || SS.art.styleFor(o.s, 1, o.h); return Object.assign({ skin: o.s, hair: o.h, style: hat ? "hat" : s, cloth: hat ? "#C9A46B" : o.k || "#5B3A8E", shirt: o.c }, x); }
   /* side view, facing right, feet at y = 0, about 66 tall. t swings the legs */
   function hiker(o, t, still) {
-    var a = still ? 3 : Math.sin(t || 0) * 11, b = still ? 0 : Math.cos(t || 0) * 4;
-    return limb("M-1 -27L" + n1(-a * .6) + " -14L" + n1(-a - 1) + " -2", "#3A4A57", 7) + limb("M1 -27L" + n1(a * .6 + 3) + " -14L" + n1(a) + " -2", "#4C5F6E", 7) +
-      limb("M" + n1(-a - 2) + " -2h6", "#5E3F28", 5) + limb("M" + n1(a - 1) + " -2h6", "#5E3F28", 5) +
-      '<rect x="-19" y="-51" width="13" height="25" rx="6" fill="' + o.p + '"/><rect x="-18" y="-39" width="10" height="9" rx="3" fill="#fff" opacity=".3"/><rect x="-9" y="-50" width="18" height="26" rx="8" fill="' + o.c + '"/>' +
-      limb("M3 -45L" + n1(9 + b) + " -36L" + n1(15 + b) + " -34", o.s, 6) + limb("M-3 -49L3 -30", INK, 1.6) +
-      '<circle cx="2" cy="-60" r="9" fill="' + o.s + '"/>' + hair(o, 2, -60) + '<circle cx="6.500" cy="-60" r="1.400" fill="' + INK + '"/>' +
-      (o.hat && o.t !== "cover" && o.t !== "bun" ? '<path d="M-8 -64Q2 -76 11 -65l7 2.500q-14 2-26 1.500z" fill="#A97F54"/>' : "");
+    var a = still ? 3 : Math.sin(t || 0) * 11, b = still ? 0 : Math.cos(t || 0) * 4, k = 0.38;
+    return SS.art.doll(0, 0, look(o, { view: "side", k: k, feet: [[n1((-a - 1) / k), 0], [n1(a / k), 0]], hands: [[22, -86], [n1((13 + b) / k), -84]], pack: o.p === "none" ? null : o.p, pants: "#4C5F6E", foot: "boot" }));
   }
   function meter(label, v, note) { v = Math.round(SS.clamp(v, 0, 100)); return h("div.pl-meter", h("span", label + (note ? ": " + note : "")), h("div.pl-mbar", { role: "img", "aria-label": label + " " + v + " out of 100" }, h("i", { style: { width: v + "%" }, "class": v < 35 ? "low" : "" }))); }
   function stat(label, v) { return h("div.pl-meter.num", h("span", label), h("b", v)); }
@@ -335,9 +322,9 @@
   ];
   var NONE = { s: SKIN[4], h: HAIR[2], c: "#C8453A", p: "none" };
   function mule(c) { return '<path d="M-26 -34h42q9 0 9 11v9h-54v-11q0-9 3-9z" fill="#7A5A3B"/>' + limb("M-22 -16V-2M-13 -16V-2M12 -16V-2M20 -16V-2", "#5E3F28", 6) + '<path d="M14 -30L30 -54L46 -46L42 -38L31 -37L25 -18z" fill="#7A5A3B"/>' + limb("M29 -51l-3-13M35 -52l2-12", "#5E3F28", 5) + '<circle cx="35" cy="-47" r="1.800" fill="' + INK + '"/><rect x="-20" y="-47" width="30" height="21" rx="5" fill="' + c + '" stroke="' + INK + '" stroke-width="1.500"/>'; }
-  function face(o, x, y) { return '<circle cx="' + x + '" cy="' + y + '" r="9" fill="' + o.s + '"/>' + hair(o, x, y) + '<circle cx="' + (x + 4.5) + '" cy="' + y + '" r="1.400" fill="' + INK + '"/>'; }
+  function face(o, x, y, x2) { return SS.art.side(x, y - 2, 11.5, look(o, x2)); }
   function chair(o) { return limb("M-2 -30L15 -27L23 -10", "#3A4A57", 8) + '<rect x="-12" y="-52" width="18" height="28" rx="8" fill="' + o.c + '"/>' + limb("M-14 -46V-22H12M12 -22L26 -7", INK, 4) + '<circle cx="-4" cy="-14" r="14" fill="none" stroke="' + INK + '" stroke-width="5"/><circle cx="-4" cy="-14" r="3" fill="' + INK + '"/><circle cx="26" cy="-7" r="7" fill="none" stroke="' + INK + '" stroke-width="4"/>' + limb("M-2 -46L4 -34L2 -26", o.s, 6) + face(o, -1, -61); }
-  function bike(o) { return '<circle cx="-18" cy="-12" r="12" fill="none" stroke="' + INK + '" stroke-width="4"/><circle cx="18" cy="-12" r="12" fill="none" stroke="' + INK + '" stroke-width="4"/>' + limb("M-18 -12L-6 -30H12L0 -12H-18M18 -12L12 -30l-2-8h7", "#B4531A", 3.5) + limb("M-6 -36L6 -26L1 -12", "#3A4A57", 7) + '<path d="M-11 -36Q-6 -59 6 -56L5 -36z" fill="' + o.c + '"/>' + limb("M4 -52L15 -39", o.s, 6) + face(o, 8, -65) + '<path d="M-2 -66Q2 -79 14 -74L18 -67z" fill="#17406B"/>'; }
+  function bike(o) { return '<circle cx="-18" cy="-12" r="12" fill="none" stroke="' + INK + '" stroke-width="4"/><circle cx="18" cy="-12" r="12" fill="none" stroke="' + INK + '" stroke-width="4"/>' + limb("M-18 -12L-6 -30H12L0 -12H-18M18 -12L12 -30l-2-8h7", "#B4531A", 3.5) + limb("M-6 -36L6 -26L1 -12", "#3A4A57", 7) + '<path d="M-11 -36Q-6 -59 6 -56L5 -36z" fill="' + o.c + '"/>' + limb("M4 -52L15 -39", o.s, 6) + face(Object.assign({}, o, { hat: 0 }), 8, -66, { helmet: "#3E7CB1" }); }
   function meetArt(i, place) {
     var M = MEET[i], k = M.who, city = k === "city", sl = k === "climb" ? .2 : k === "group" ? -.2 : 0, a, b, L = [], mx = k === "bike" ? 210 : 140;
     function ty(x) { return 196 + (x - 240) * sl; } function add(x, dy, s, art, flip) { L.push([ty(x) + dy, g(x, ty(x) + dy, s, art, flip)]); }

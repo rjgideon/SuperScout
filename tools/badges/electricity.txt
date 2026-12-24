@@ -28,7 +28,7 @@ This is only for household current. For high-voltage lines outdoors, stay at lea
 
 @item 1c | Car accident with a power line
 @todo describe how to safely leave a car after an accident if a power line may be touching it.
-!html <figure class="fig"><img src="assets/fig/power-line-car.svg" alt="A power line lying across a car, with the advice to stay inside and call 911" loading="lazy"><figcaption>If a power line falls on your car, stay put.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/power-line-car.svg" alt="A power line lying across a car in the rain, with sparks on the roof and the road. The driver stays inside and calls 911." loading="lazy"><figcaption>If a power line falls on your car, stay put.</figcaption></figure>
 **Stay inside** and call 911; the car's body can carry current to anyone touching it and the ground. Warn others to stay away. Leave only if the car is on fire: jump clear with feet together so you never touch the car and the ground at the same time, then shuffle or hop away with feet together for at least 35 feet.
 !play el-line
 @src Electrical Safety Foundation: downed power lines | https://www.esfi.org/downed-power-line-electrical-safety-downed-and-dangerous/

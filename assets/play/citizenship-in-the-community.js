@@ -8,26 +8,16 @@
   function at(x, y, k, s) { return '<g transform="translate(' + x + " " + y + ") scale(" + k + ')">' + s + "</g>"; }
   function limb(d, c, w) { return '<path d="' + d + '" stroke="' + c + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'; }
   /* head: s skin, h hair or hat colour, t cap|curl|bald|hat|short|gray, m mood 1 0 -1, g glasses */
-  function head(o) {
-    var s = '<rect x="-5" y="8" width="10" height="12" rx="4" fill="' + o.s + '"/><circle r="14" fill="' + o.s + '"/><circle cx="-14" cy="1" r="3" fill="' + o.s + '"/><circle cx="14" cy="1" r="3" fill="' + o.s + '"/>';
-    if (o.t === "curl") s += '<path d="M-14-2a6 6 0 0 1 1-9 6 6 0 0 1 8-6 6 6 0 0 1 10 0 6 6 0 0 1 8 6 6 6 0 0 1 1 9q-4-7-14-7T-14-2z" fill="' + o.h + '"/>';
-    else if (o.t === "cap") s += '<path d="M-14-3A14 14 0 0 1 14-3q-14-5-28 0z" fill="' + o.h + '"/><path d="M8-6q12 0 15 5l-14-1z" fill="' + o.h + '"/>';
-    else if (o.t === "hat") s += '<path d="M-10-6q1-13 10-13T10-6z" fill="' + o.h + '"/><path d="M-20-5q20-6 40 0-20 5-40 0z" fill="' + o.h + '"/>';
-    else if (o.t === "short") s += '<path d="M-14-1A14 14 0 0 1 14-1Q9-8 2-8-8-8-14-1z" fill="' + o.h + '"/>';
-    else if (o.t !== "gray") { var H = SS.art.hairOn(0, 0, 14, o.t, o.h, o.k); s = H.b + s + H.f; }
-    else s += '<path d="M-14 0q-1-6 2-9M14 0q1-6-2-9" stroke="' + (o.h || "#8A96A0") + '" stroke-width="3.500" fill="none" stroke-linecap="round"/>';
-    s += '<circle cx="-5" cy="0" r="1.900" fill="' + INK + '"/><circle cx="5" cy="0" r="1.900" fill="' + INK + '"/>';
-    if (o.g) s += '<circle cx="-5" cy="0" r="4.500" fill="none" stroke="' + INK + '" stroke-width="1.500"/><circle cx="5" cy="0" r="4.500" fill="none" stroke="' + INK + '" stroke-width="1.500"/>';
-    return s + '<path d="' + (o.m > 0 ? "M-5 6q5 5 10 0" : o.m < 0 ? "M-5 9q5-5 10 0" : "M-4 7h8") + '" stroke="' + INK + '" stroke-width="2" fill="none" stroke-linecap="round"/>';
+  function look(o) {
+    var A = SS.art, hat = o.t === "cap" || o.t === "hat";
+    return Object.assign(A.asked(o), { style: { curl: "curls", gray: "short" }[o.t] || o.t, mood: A.feel(o.m), glasses: !!o.g, legs: "long", pants: o.p || "#4E5F6E" }, hat ? { cloth: o.h, hair: "#2B2118", old: false } : {}, o.t === "gray" ? { hair: "#A9AEB2", old: true } : {});
   }
   function person(x, y, k, o, pose) {
-    var a = pose === "work" ? "M-11-52L-20-36L-6-24M11-52L20-36L10-24" : pose === "wave" ? "M-11-52L-20-30M11-52L24-70" : pose === "carry" ? "M-11-52L-16-38L-4-34M11-52L16-38L4-34" : "M-12-52L-17-30M12-52L17-30";
-    var s = limb("M-6-26L-8-2M6-26L8-2", o.p || "#3A4A57", 9) + limb("M-8 0h-5M8 0h5", INK, 6) + limb(a, o.s, 7) + '<rect x="-14" y="-60" width="28" height="38" rx="11" fill="' + o.c + '"/>' + (pose === "carry" ? '<rect x="-12" y="-42" width="24" height="16" rx="2" fill="#C49A6C" stroke="#7A5530" stroke-width="2"/>' : "") + '<g transform="translate(0-76)">' + head(o) + "</g>";
-    return at(x, y, k, s);
+    var q = pose === "work" ? { hands: [[-20, -66], [28, -66]], elbow: [-1, 1], hold: ["fist", "fist"], look: [.5, .5] } : pose === "wave" ? { pose: "wave" } : pose === "carry" ? { weight: 0, hands: [[-19, -76], [19, -76]], elbow: [1, -1], mid: '<rect x="-27" y="-30" width="54" height="34" rx="3" fill="#C49A6C" stroke="#7A5530" stroke-width="2"/><path d="M-27 -20H27M0 -30v34" stroke="#A97F54" stroke-width="3"/>' } : { weight: x % 2 ? 1 : -1 };
+    return SS.art.doll(x, y, Object.assign(look(o), { k: .52 * k }, q));
   }
   function bust(o, m) {
-    var q = {}; for (var k in o) q[k] = o[k]; q.m = m;
-    return '<svg viewBox="-34 -26 68 56" width="68" height="56" aria-hidden="true"><path d="M-24 34q0-18 24-18t24 18z" fill="' + o.c + '"/>' + head(q) + "</svg>";
+    return '<svg viewBox="-34 -26 68 56" width="68" height="56" aria-hidden="true">' + SS.art.mug(0, -2, .22, Object.assign(look(o), { mood: SS.art.feel(m) })) + "</svg>";
   }
   function tree(x, y, k) { return at(x, y, k, '<path d="M-4 0h8l-1-26h-6z" fill="#7A5530"/><circle cy="-40" r="20" fill="#2F6B50"/><circle cx="-13" cy="-30" r="13" fill="#3F8562"/><circle cx="13" cy="-31" r="13" fill="#27593F"/>'); }
   function house(x, y, w, hh, c, roof) { return '<rect x="' + x + '" y="' + (y - hh) + '" width="' + w + '" height="' + hh + '" fill="' + c + '" stroke="' + INK + '" stroke-width="2"/>' + (roof ? '<path d="M' + (x - 6) + " " + (y - hh) + "L" + (x + w / 2) + " " + (y - hh - roof) + "L" + (x + w + 6) + " " + (y - hh) + 'z" fill="#7C3B2A" stroke="' + INK + '" stroke-width="2"/>' : ""); }

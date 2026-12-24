@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: think.js art.js
 /* Activities for Cycling. Streets, speeds, distances, times and people are made up for the games. */
 (function () {
   "use strict";
@@ -37,19 +37,20 @@
       '<path d="M' + n1(s[0] - 12) + " " + n1(s[1] - 3) + 'q12-4 24 1q-4 5-12 4z" fill="' + INK + '" stroke="' + INK + '" stroke-width="2" stroke-linejoin="round"/>' +
       circ(BB[0], BB[1], 9, "none", ' stroke="#5A6570" stroke-width="3"') + line([BB, p], "#5A6570", 4) + rect(p[0] - 6, p[1] - 2, 12, 4, INK, 2);
   }
-  /* head facing right with a helmet; tilt in degrees, + tips it back */
+  /* the same five riders all through this badge */
+  var STY = ["short", "braids", "short", "coils", "long"];
+  function who(i, o) { return Object.assign({ skin: SKIN[i], hair: HAIR[i], style: STY[i], cloth: "#F2B632" }, o); }
+  function tube(pts, c, w) { return SS.art.tube("M" + pts.map(function (p) { return n1(p[0]) + " " + n1(p[1]); }).join("L"), c, w, 1); }
+  /* head facing right with a helmet */
   function headSide(x, y, i, o) {
-    o = o || {}; var t = -(o.tilt || 0);
-    var tail = i === 1 ? '<path d="M-9 4L-13 19M-6 6L-8 20" stroke="' + HAIR[i] + '" stroke-width="3.600" fill="none" stroke-linecap="round"/>' : i === 4 ? '<path d="M-10 3Q-17 8-15 22" stroke="' + HAIR[i] + '" stroke-width="6" fill="none" stroke-linecap="round"/>' : "";
-    return g(x, y, o.s || 1, tail + '<path d="M-4 6L-3 16L6 16L6 8z" fill="' + SKIN[i] + '"/>' + circ(0, 0, 12, SKIN[i]) + '<path d="M11.500 0q4 2 1 4z" fill="' + SKIN[i] + '"/>' + '<path d="M-12 1A12 12 0 0 1 2-12L0-3L-5 0L-6 8Q-12 7-12 1z" fill="' + HAIR[i] + '"/>' + circ(-2, 2, 2.6, SKIN[i], ' stroke="#00000033"') + circ(7, -1, 1.600, INK) + '<path d="M6 6q3 1.500 5-.5" stroke="' + INK + '" stroke-width="1.500" fill="none"/>' +
-      (o.bare ? "" : '<g transform="rotate(' + t + ')"><path d="M-14-3Q-15-18 1-18Q13-17 14.500-5Q0-8-14-3z" fill="' + (o.hel || "#F2B632") + '" stroke="' + INK + '" stroke-width="1.600"/><path d="M-6-15q8-2 13 4M-10-10q6-3 12-2" stroke="' + INK + '" stroke-width="1.400" fill="none"/></g>' + '<path d="M7-7L0 5L-8-4M0 5L3 12" stroke="' + INK + '" stroke-width="1.500" fill="none"/>')) ;
+    o = o || {}; return SS.art.side(x + 1, y - 2, 15.5 * (o.s || 1), who(i, { mood: o.mood || "ok", helmet: o.bare ? null : o.hel || "#F2B632" }));
   }
   /* rider on that bike */
   function rider(o) {
     o = o || {}; var i = o.i || 0, st = o.seat || 75, s = saddle(st), a = o.crank == null ? 90 : o.crank, hip = o.hip || [s[0] + 3, s[1] - 7], bar = [91, -62 + (o.bar || 0)], sh = o.sh || [hip[0] + 37, hip[1] - 38], leg = o.leg || 48;
-    function legOf(p, dark) { var f = [p[0] - 2, p[1] - 5], k = joint(hip, f, leg, leg, -1); return line([hip, k, f], dark ? o.pants2 || "#2B3942" : o.pants || "#3A4A57", 10) + line([[f[0] - 3, f[1] + 1], [f[0] + 9, f[1] + 2]], INK, 6); }
+    function legOf(p, dark) { var f = [p[0] - 2, p[1] - 5], k = joint(hip, f, leg, leg, -1); return tube([hip, k, f], dark ? "#3B4A56" : "#526675", 11) + tube([[f[0] - 3, f[1] + 1], [f[0] + 9, f[1] + 2]], "#8A4B2E", 6.5); }
     var el = joint(sh, bar, 25, 25, 1), arm = o.arm || [sh, el, [bar[0] - 1, bar[1]]];
-    return legOf(pedal(a, 180), true) + "%BIKE%" + '<path d="M' + n1(hip[0]) + " " + n1(hip[1]) + "L" + n1(sh[0]) + " " + n1(sh[1]) + '" stroke="' + (o.shirt || "#B4531A") + '" stroke-width="19" stroke-linecap="round"/>' + legOf(pedal(a), false) + headSide(sh[0] + 9, sh[1] - 22, i, o.head) + line(arm.slice(0, 2), o.shirt2 || "#8C3F12", 9) + line(arm.slice(1), SKIN[i], 7.500) + circ(arm[2][0], arm[2][1], 4.500, o.glove || SKIN[i]);
+    return legOf(pedal(a, 180), true) + "%BIKE%" + tube([sh, [sh[0] + 6, sh[1] - 14]], SKIN[i], 8) + tube([hip, sh], o.shirt || "#B4531A", 21) + legOf(pedal(a), false) + headSide(sh[0] + 9, sh[1] - 22, i, o.head) + tube(arm, SKIN[i], 7) + tube([arm[0], [arm[0][0] + (arm[1][0] - arm[0][0]) * 0.8, arm[0][1] + (arm[1][1] - arm[0][1]) * 0.8]], o.shirt || "#B4531A", 10) + tube([arm[2], [arm[2][0] + 1, arm[2][1]]], o.glove || SKIN[i], 8.5);
   }
   function ride(o) { return rider(o).replace("%BIKE%", bike(o)); }
   /* seen from above, heading up. About 14 wide, 44 long */
@@ -80,7 +81,7 @@
     if (o.door) s += '<path d="M' + (-w / 2) + " " + (t + 30) + "L" + (-w / 2 - 25) + " " + (t + 46) + '" stroke="' + INK + '" stroke-width="7" stroke-linecap="round"/><path d="M' + (-w / 2) + " " + (t + 30) + "L" + (-w / 2 - 25) + " " + (t + 46) + '" stroke="' + col + '" stroke-width="4" stroke-linecap="round"/>';
     return g(x, y, o.s || 1, s, deg);
   }
-  SS.bikeArt = { ink: INK, skin: SKIN, txt: txt, tag: tag, g: g, line: line, rect: rect, circ: circ, bike: bike, headSide: headSide, ride: ride, riderTop: riderTop, car: car }; // shared with practice-rides.js
+  SS.bikeArt = { tube: tube, who: who, ink: INK, skin: SKIN, txt: txt, tag: tag, g: g, line: line, rect: rect, circ: circ, bike: bike, headSide: headSide, ride: ride, riderTop: riderTop, car: car }; // shared with practice-rides.js
   function bang(x, y) { return '<path d="M' + x + " " + (y - 17) + 'l16 28h-32z" fill="#F2B632" stroke="' + INK + '" stroke-width="2.500" stroke-linejoin="round"/>' + txt(x, y + 7, "!", 19); }
   // ---------- 1. ride the street ----------
   /* Seen from above, riding up the picture. Positions: 0 right-hand strip, 1 right third, 2 middle, 3 left third.
@@ -660,9 +661,9 @@
   }
   function onTrike(o) {
     var s = saddle(o.seat), hip = [s[0] + 3, s[1] - 7 - (o.up || 0)], sh = [hip[0] + 9 + (o.reach > 16 ? (o.reach - 16) * .8 : 0), hip[1] - 52], bar = [66 + o.reach, -72], a = o.crank == null ? 90 : o.crank;
-    function legOf(p, dark) { var f = [p[0] - 2, p[1] - 5], k = joint(hip, f, 48, 48, -1); return line([hip, k, f], dark ? "#2B3942" : "#4B5A66", 11) + line([[f[0] - 3, f[1] + 1], [f[0] + 9, f[1] + 2]], INK, 6); }
+    function legOf(p, dark) { var f = [p[0] - 2, p[1] - 5], k = joint(hip, f, 48, 48, -1); return tube([hip, k, f], dark ? "#3B4A56" : "#526675", 12) + tube([[f[0] - 3, f[1] + 1], [f[0] + 9, f[1] + 2]], "#8A4B2E", 6.5); }
     var el = joint(sh, bar, 28, 27, 1);
-    return legOf(pedal(a, 180), true) + trike(o) + line([hip, sh], "#17406B", 21) + legOf(pedal(a), false) + headSide(sh[0] + 5, sh[1] - 22, 3, { hel: "#2F9E8F" }) + line([sh, el], "#0E2A47", 9) + line([el, bar], SKIN[3], 8) + circ(bar[0], bar[1], 5, SKIN[3]);
+    return legOf(pedal(a, 180), true) + trike(o) + tube([sh, [sh[0] + 3, sh[1] - 14]], SKIN[3], 8) + tube([hip, sh], "#2F6FA8", 23) + legOf(pedal(a), false) + headSide(sh[0] + 5, sh[1] - 22, 3, { hel: "#2F9E8F" }) + tube([sh, el, bar], SKIN[3], 7) + tube([sh, [sh[0] + (el[0] - sh[0]) * 0.8, sh[1] + (el[1] - sh[1]) * 0.8]], "#2F6FA8", 10) + tube([bar, [bar[0] + 1, bar[1]]], SKIN[3], 8.5);
   }
   var FIT = [
     { id: "bike", name: "Hana’s used bike", text: "Hana got a used bike for $40 and it rolls fine, but the last owner was a different size. Set it up so that Hana can ride all day.",
@@ -684,9 +685,8 @@
       },
       art: function (v, m) {
         var sk = SKIN[4], wob = m ? Math.sin(m.t * 9) * (v.chin > 2 ? 9 : Math.abs(v.vee) > 3 ? 5 : 1) : 0, jy = 208 + v.vee * 2, sag = Math.max(0, v.chin - 1) * 7, s = rect(0, 0, 400, 330, "#EAF3EE");
-        s += '<path d="M120 330q4-50 60-56h40q56 6 60 56z" fill="#B4531A"/>' + rect(170, 232, 58, 60, sk, 14) + '<path d="M112 160Q108 70 200 70T284 150l14 34q3 9-10 11l2 26q0 24-30 24h-48Q118 244 112 160z" fill="' + sk + '"/>' + '<path d="M112 176Q100 66 200 66q50 0 72 40l-40 6q-34 2-44 30l-6 26-14 6-4 60Q120 240 112 176z" fill="' + HAIR[4] + '"/>' + '<path d="M168 176q-4-26 14-26t14 22-14 30q-10 0-14-26z" fill="' + sk + '" stroke="#00000044" stroke-width="2"/>' +
-          circ(262, 158, 6, INK) + line([[250, 138], [274, 136]], HAIR[4], 6) + line([[256, 212], [282, 208]], INK, 4) + '<path d="M296 186q-8 5-12 0" stroke="#00000055" stroke-width="3" fill="none"/>';
-        s += line([[250, 116], [186, jy]], INK, 5) + line([[140, 128], [186, jy]], INK, 5) + '<path d="M186 ' + jy + "Q" + (196 + sag) + " " + (262 + sag * 1.6) + ' 246 246" stroke="' + INK + '" stroke-width="6" fill="none"/>' + rect(180, jy - 5, 13, 12, "#F2B632", 3, ' stroke="' + INK + '" stroke-width="2"');
+        s += '<g transform="translate(200 166) scale(2.8)">' + tube([[-1, 20], [-4, 48]], sk, 15) + '<path d="M-34 60C-32 42 -22 36 -8 36Q0 42 8 38C20 40 26 48 28 60z" fill="#B4531A" stroke="#6E3414" stroke-width="1.1"/></g>' + SS.art.dollHead(200, 166, 2.8, who(4, { mood: "calm" }), "side");
+        s += line([[250, 116], [186, jy]], INK, 5) + line([[140, 128], [186, jy]], INK, 5) + '<path d="M186 ' + jy + "Q" + (196 + sag) + " " + (262 + sag * 1.6) + ' 236 238" stroke="' + INK + '" stroke-width="6" fill="none"/>' + rect(180, jy - 5, 13, 12, "#F2B632", 3, ' stroke="' + INK + '" stroke-width="2"');
         s += '<g transform="rotate(' + (-v.tilt + wob) + ' 196 130)"><path d="M100 128Q92 34 196 30t102 92q-6 8-20 4-80-22-160 6-14 4-18-4z" fill="#F2B632" stroke="' + INK + '" stroke-width="3"/><path d="M130 70q60-34 126 4M116 98q80-34 164 0" stroke="' + INK + '" stroke-width="5" fill="none" stroke-linecap="round"/></g>';
         return svg(400, 330, s + (m ? "" : line([[318, 104], [318, 132]], "#17406B", 3) + line([[310, 104], [326, 104]], "#17406B", 3) + line([[310, 132], [326, 132]], "#17406B", 3) + txt(330, 116, "two", 15, "start", "#17406B") + txt(330, 133, "fingers", 15, "start", "#17406B")));
       } },
@@ -832,9 +832,8 @@
   function crashArt(i, mood) {
     var s = rect(0, 0, 400, 210, "#DCEBF5") + '<path d="M0 120q90-46 190-14t210-10V210H0z" fill="#B9D3B0"/>' + rect(0, 168, 400, 42, "#D9D4C7") + '<g transform="translate(62 176) skewX(-24) scale(1.050 .56)">' + bike({ col: ["#A6321C", "#17406B", "#5B3A8E"][i] }) + "</g>";
     var sk = SKIN[[1, 0, 3][i]], sh = ["#F2B632", "#2F6B50", "#C96A2B"][i];
-    s += line([[290, 160], [326, 134], [350, 164]], "#3A4A57", 15) + line([[288, 158], [282, 108]], sh, 32) + line([[286, 106], [312, 130], [322, 138]], sk, 10) + line([[276, 106], [252, 134], [250, 160]], sk, 10);
-    s += '<path d="M276 84h12v18h-12z" fill="' + sk + '"/>' + circ(284, 66, 23, sk) + '<path d="M261 62q2-22 23-22t23 22q-12-8-24-8t-22 8z" fill="' + HAIR[[1, 4, 3][i]] + '"/>';
-    s += mood === "daze" ? line([[288, 66], [295, 66]], INK, 3) + line([[273, 66], [280, 66]], INK, 3) + line([[278, 78], [290, 77]], INK, 2.5) + '<path d="M306 36q8-8 14 0t-6 8M326 28q6-6 10 0t-4 6" stroke="#17406B" stroke-width="3" fill="none"/>' : circ(277, 65, 2.5, INK) + circ(292, 65, 2.5, INK) + (mood === "ok" ? '<path d="M276 76q8 7 16 0" stroke="' + INK + '" stroke-width="2.500" fill="none"/>' : '<path d="M276 79q8-6 16 0" stroke="' + INK + '" stroke-width="2.500" fill="none"/>');
+    var w = [1, 0, 3][i], p = who(w, { shirt: ["#F2B632", "#2F6B50", "#C96A2B"][i], pants: "#4B5A66", mood: mood === "daze" ? "sleepy" : mood === "ok" ? "ok" : "worry", hands: [[18, -36], [34, -34]], head: [2, 0, mood === "daze" ? 12 : 2] });
+    s += SS.art.sitting(284, 188, 1.14, p) + (mood === "daze" ? '<path d="M316 36q8-8 14 0t-6 8M336 28q6-6 10 0t-4 6" stroke="#17406B" stroke-width="3" fill="none"/>' : "");
     s += g(368, 158, 1, '<path d="M-22 4Q-24-18 0-18T22 4q-10-4-22-4T-22 4z" fill="#fff" stroke="' + INK + '" stroke-width="2.500"/>' + (i < 2 ? line([[-4, -16], [2, -9], [-3, -3], [3, 1]], "#A6321C", 3) : line([[12, -12], [18, -4]], "#A6321C", 3)));
     return svg(400, 210, s);
   }
@@ -908,13 +907,13 @@
   }));
   // ---------- 8. trail day ----------
   function walker(x, y, i, sh, o) {
-    o = o || {}; return g(x, y, o.s || 1, line([[-4, -34], [-8, -2]], "#3A4A57", 9) + line([[4, -34], [8, -2]], "#4B5A66", 9) + line([[0, -58], [0, -38]], sh, 19) + line([[-8, -60], [-13, -44], [-8, -32]], SKIN[i], 6) + line([[8, -60], [14, -46], [o.wave ? 24 : 9, o.wave ? -62 : -33]], SKIN[i], 6) + circ(0, -78, 10.5, SKIN[i]) + '<path d="M-10.500-79q1-11 10.500-11t10.500 11q-10-5-21 0z" fill="' + HAIR[i] + '"/>' + circ(-3, -77, 1.500, INK) + circ(4, -77, 1.500, INK) + (o.buds ? circ(-10.5, -76, 2.6, "#fff", ' stroke="' + INK + '"') + circ(10.5, -76, 2.6, "#fff", ' stroke="' + INK + '"') : "") + (o.pack ? rect(-17, -66, 9, 24, "#B4531A", 4) : ""));
+    o = o || {}; return SS.art.doll(x, y, who(i, { k: 0.5 * (o.s || 1), shirt: sh, pants: "#4B5A66", weight: i % 2 ? 1 : -1, pack: o.pack ? "#B4531A" : null, hands: o.wave ? [[-27, -74], [46, -140]] : null, elbow: o.wave ? [1, 1] : null, look: [-1, 0], turn: -0.4 })) + (o.buds ? g(x, y, 0.5 * (o.s || 1), circ(-29, -140, 5, "#fff", ' stroke="' + INK + '" stroke-width="2"') + circ(27, -140, 5, "#fff", ' stroke="' + INK + '" stroke-width="2"')) : "");
   }
   function handbike(x, y, s, flip) {
-    var i = 3; return '<g transform="translate(' + x + " " + y + ") scale(" + (flip ? -s : s) + " " + s + ')">' + wheel(0, -20, 20, 0, { fat: 6 }) + line([[-2, -20], [30, -16], [62, -16], [84, -34]], "#A6321C", 5) + line([[84, -34], [78, -18]], "#A6321C", 5) + line([[8, -24], [58, -20]], "#3A4A57", 11) + line([[58, -20], [66, -30]], INK, 6) + line([[8, -26], [-2, -56]], "#2F6B50", 17) + headSide(4, -76, i, { hel: "#F2B632" }) + line([[2, -56], [26, -48], [52, -50]], SKIN[i], 6.500) + line([[84, -34], [54, -50]], "#7A858D", 4) + circ(52, -50, 5, "#5A6570") + wheel(80, -18, 18, 0, { fat: 6 }) + wheel(-6, -20, 20, 0, { fat: 6 }) + "</g>";
+    var i = 3; return '<g transform="translate(' + x + " " + y + ") scale(" + (flip ? -s : s) + " " + s + ')">' + wheel(0, -20, 20, 0, { fat: 6 }) + line([[-2, -20], [30, -16], [62, -16], [84, -34]], "#A6321C", 5) + line([[84, -34], [78, -18]], "#A6321C", 5) + SS.art.doll(8, -12, who(i, { view: "side", k: 0.58, shirt: "#2F6B50", pants: "#4B5A66", helmet: "#F2B632", hip: [0, -24], neck: [-12, -80], thigh: 46, shin: 44, arm: 1.5, feet: [[84, -8, -50], [88, -8, -50]], hands: [[74, -64], [76, -66]], elbow: [1, 1] })) + line([[84, -34], [54, -50]], "#7A858D", 4) + circ(52, -50, 5, "#5A6570") + wheel(80, -18, 18, 0, { fat: 6 }) + wheel(-6, -20, 20, 0, { fat: 6 }) + "</g>";
   }
   function horse(x, y, s) {
-    return g(x, y, s, [[-34, -46, -36, 0], [-24, -46, -22, 0], [24, -46, 22, 0], [34, -48, 36, 0]].map(function (l) { return line([[l[0], l[1]], [l[2], l[3]]], "#7A4A2A", 9); }).join("") + '<ellipse cx="0" cy="-58" rx="44" ry="20" fill="#8C5A34"/><path d="M-30-66L-58-104L-46-110L-18-78z" fill="#8C5A34"/><path d="M-50-110L-76-92Q-80-84-70-84L-48-92z" fill="#8C5A34"/><path d="M-46-112l2-12-10 8zM-42-110q14 10 20 34l-8 2q-2-18-16-30z" fill="#3B2416"/><path d="M42-66q14 6 12 40" stroke="#3B2416" stroke-width="7" fill="none" stroke-linecap="round"/>' + circ(-58, -100, 2, INK) + rect(-10, -84, 26, 9, "#A6321C", 3) + line([[4, -84], [6, -56], [2, -40]], "#3A4A57", 9) + line([[2, -88], [0, -114]], "#17406B", 16) + line([[-2, -110], [-20, -96], [-38, -96]], SKIN[2], 6) + headSide(-1, -134, 2, { hel: "#5A6570" }));
+    return g(x, y, s, [[-34, -46, -36, 0], [-24, -46, -22, 0], [24, -46, 22, 0], [34, -48, 36, 0]].map(function (l) { return line([[l[0], l[1]], [l[2], l[3]]], "#7A4A2A", 9); }).join("") + '<ellipse cx="0" cy="-58" rx="44" ry="20" fill="#8C5A34"/><path d="M-30-66L-58-104L-46-110L-18-78z" fill="#8C5A34"/><path d="M-50-110L-76-92Q-80-84-70-84L-48-92z" fill="#8C5A34"/><path d="M-46-112l2-12-10 8zM-42-110q14 10 20 34l-8 2q-2-18-16-30z" fill="#3B2416"/><path d="M42-66q14 6 12 40" stroke="#3B2416" stroke-width="7" fill="none" stroke-linecap="round"/>' + circ(-58, -100, 2, INK) + rect(-10, -84, 26, 9, "#A6321C", 3) + line([[-46, -96], [-20, -97]], "#3B2416", 2) + SS.art.doll(4, -50, who(2, { view: "side", flip: 1, k: 0.52, shirt: "#2F6FA8", pants: "#4B5A66", helmet: "#5A6570", feet: [[12, 4], [14, 2]], arm: 1.05, hands: [[46, -92], [48, -90]], elbow: [1, 1] })));
   }
   function wood(kind) {
     var s = rect(0, 0, 440, 230, "#DCEBF5") + '<path d="M0 100Q80 40 180 84T360 60t80 20V230H0z" fill="#A9C7A0"/>', i;

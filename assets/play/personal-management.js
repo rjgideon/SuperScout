@@ -20,9 +20,8 @@
   /* a friendly bust: x, y is the middle of the face */
   function face(x, y, s, i, mood) {
     var sk = SKIN[i % 5], hr = HAIR[(i * 2 + 1) % 5], sh = SHIRT[(i * 3 + 1) % 5];
-    var m = mood === "sad" ? '<path d="M-7 12q7-6 14 0" stroke="' + INK + '" stroke-width="2.200" fill="none" stroke-linecap="round"/>' : mood === "wow" ? '<ellipse cy="11" rx="4" ry="5" fill="#5A1F18"/>' : mood === "flat" ? '<path d="M-6 11h12" stroke="' + INK + '" stroke-width="2.200" stroke-linecap="round"/>' : '<path d="M-8 8q8 9 16 0" stroke="' + INK + '" stroke-width="2.200" fill="none" stroke-linecap="round"/>';
-    var H = SS.art.hairOn(0, 1, 23, SS.art.styleFor(sk, i, hr), hr, SHIRT[(i * 3 + 3) % 5]);
-    return '<g transform="translate(' + x + " " + y + ") scale(" + s + ')">' + H.b + '<path d="M-38 62Q-36 32-10 30H10Q36 32 38 62z" fill="' + sh + '"/><rect x="-8" y="16" width="16" height="20" rx="7" fill="' + sk + '"/><circle cy="1" r="23" fill="' + sk + '"/>' + H.f + '<circle cx="-8" cy="1" r="2.400" fill="' + INK + '"/><circle cx="8" cy="1" r="2.400" fill="' + INK + '"/>' + m + "</g>";
+    var A = SS.art;
+    return A.mug(x, y + s, .344 * s, { skin: sk, hair: hr, style: A.styleFor(sk, i, hr), cloth: SHIRT[(i * 3 + 3) % 5], shirt: sh, mood: { sad: "worry", wow: "panic", flat: "think" }[mood] || "ok" });
   }
   function find(host, re) { return [].filter.call(host.querySelectorAll("button"), function (x) { return re.test(x.textContent) && !x.disabled; })[0]; }
   function press(host, re, assert) { var b = find(host, re); if (!b) { assert(false, "no button " + re); return false; } b.click(); return true; }

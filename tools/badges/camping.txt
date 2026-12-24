@@ -482,7 +482,7 @@ Cost counts, too. A canister stove often costs less to buy, but its fuel costs m
 |Shenandoah National Park|12|6|
 |Leave No Trace|12|6|
 |Scouting America's Camping pamphlet|12|8|
-!html <figure class="fig"><img src="assets/fig/ca-bear.svg" alt="A triangle with tents at the top and the kitchen and food hang at the other two corners, each 100 yards from the tents. The wind blows from the tents toward the food. Below, a food bag hangs 10 to 12 feet above the ground and 4 to 8 feet out from the trunk, depending on the place. Everything with a smell goes in it." loading="lazy"><figcaption>Bears that get human food come back for more, and some have to be killed.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/ca-bear.svg" alt="A triangle with tents at the top and the kitchen and food hang at the other two corners, each 100 yards from the tents. The wind blows from the tents toward the food. Below, a food bag hangs 10 to 12 feet above the ground and 4 to 8 feet out from the trunk, depending on the place. Everything with a smell goes in it. A black bear wanders among the trees." loading="lazy"><figcaption>Bears that get human food come back for more, and some have to be killed.</figcaption></figure>
 !play r-cooler
 @q A Scout keeps one granola bar in the tent, "sealed, just for the night." Why is that everyone's problem?
 @a A wrapper doesn't stop a smell. Mice chew holes in the tent, and a bear doesn't know that it's only one bar. Everyone who sleeps nearby shares the risk.

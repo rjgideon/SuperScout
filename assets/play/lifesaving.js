@@ -11,17 +11,13 @@
   function g(x, y, s, inner) { return '<g transform="translate(' + n1(x) + " " + n1(y) + ") scale(" + s + ')">' + inner + "</g>"; }
   function drops(l) { return l.map(function (d) { return '<path d="M' + n1(d[0]) + " " + n1(d[1]) + 'q-4 6 0 8q4-2 0-8z" fill="#fff" stroke="#3E7CB1" stroke-width="1.2"/>'; }).join(""); }
   function ripple(w, y) { return '<path d="M' + -w + " " + y + "q" + w / 4 + "-6 " + w / 2 + " 0t" + w / 2 + " 0 " + w / 2 + " 0 " + w / 2 + ' 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>'; }
-  function limb(d, col, w, op) { return '<path d="' + d + '" stroke="' + col + '" stroke-width="' + (w || 8) + '" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="' + (op || 1) + '"/>'; }
-  /* head: cx, cy, r 12. tilt up = face to the sky */
+  function limb(d, col, w, op) { var s = SS.art.tube(d, col, w || 8, 1); return op && op < 1 ? '<g opacity="' + op + '">' + s + "</g>" : s; }
+  /* head: cx, cy, about 13 from the middle to the top of the hair */
+  function look(o) { var A = SS.art; return Object.assign(A.asked(o), { style: o.t || A.styleFor(o.s, SUIT.indexOf(o.c) + 1, o.h), cloth: o.c === "#17406B" ? "#B4531A" : "#17406B" }); }
   function head(cx, cy, o, mood) {
-    var s = '<g transform="translate(' + n1(cx) + " " + n1(cy) + ')">', e = '<circle cx="-4" cy="-1" r="1.7" fill="' + INK + '"/><circle cx="5" cy="-1" r="1.7" fill="' + INK + '"/>';
-    if (mood === "gasp") return s + '<circle r="12" fill="' + o.h + '"/><path d="M-10 6A12 12 0 0 0 10 6Q12-3 5-6Q0-8-5-6Q-12-3-10 6z" fill="' + o.s + '"/><path d="M-6-3h4M3-3h4" stroke="' + INK + '" stroke-width="1.8"/><ellipse cx="0.500" cy="5" rx="3.400" ry="3" fill="#5A1F18"/><path d="M-8-9q3 6 1 9" stroke="' + o.h + '" stroke-width="2.500" fill="none"/></g>';
-    if (mood === "back") return s + '<circle r="12" fill="' + o.h + '"/></g>';
-    var H = SS.art.hairOn(0, 0, 12, o.t || SS.art.styleFor(o.s, SUIT.indexOf(o.c) + 1, o.h), o.h, o.c);
-    s += H.b + '<circle r="12" fill="' + o.s + '"/>' + H.f + e;
-    if (mood === "yell") return s + '<ellipse cx="0.500" cy="6" rx="4" ry="4" fill="#5A1F18"/></g>';
-    if (mood === "tired") return s + '<path d="M-3 6h7" stroke="' + INK + '" stroke-width="1.800"/></g>';
-    return s + '<path d="M-4 4q4.500 5 9 0" stroke="' + INK + '" stroke-width="1.800" fill="none"/></g>';
+    var A = SS.art, p = look(o); if (mood === "back") return A.nape(n1(cx), n1(cy), 13, p);
+    p.mood = { gasp: "panic", yell: "panic", tired: "think" }[mood] || "ok"; if (mood === "gasp") { p.look = [0, -1]; if (/bun|puffs/.test(p.style)) p.style = "curls"; }
+    return A.face(n1(cx), n1(cy), 13.5, p);
   }
   var W = "#5B9BC8";
   /* one swimmer. The water line is y = 0. t is the moment, in radians */
@@ -33,7 +29,7 @@
     },
     passive: function (o, t) {
       var b = Math.sin(t) * 1.2;
-      return limb("M22 6L46 14M22 9L42 22", o.s, 7, .35) + limb("M-12 2L-30 16M-10 4L-20 24", o.s, 7, .4) + '<path d="M-14 ' + (5 + b) + "Q4 " + (-9 + b) + " 26 " + (6 + b) + 'z" fill="' + o.c + '"/>' + g(-22, 2 + b, 1, '<path d="M-9-4Q-20 2-17 9Q-10 14 0 10z" fill="' + o.h + '" opacity=".75"/><circle r="11" fill="' + o.h + '"/>') +
+      return limb("M22 6L46 14M22 9L42 22", o.s, 7, .35) + limb("M-12 2L-30 16M-10 4L-20 24", o.s, 7, .4) + '<path d="M-14 ' + (5 + b) + "Q4 " + (-9 + b) + " 26 " + (6 + b) + 'z" fill="' + o.c + '"/>' + g(-22, 1 + b, 1, '<g transform="rotate(-90)">' + SS.art.nape(0, 0, 13, look(o)) + "</g>") +
         '<path d="M-36 9q36-6 66 0v8q-34 5-66 0z" fill="' + W + '" opacity=".7"/>' + ripple(34, 10);
     },
     distress: function (o, t) {
@@ -47,7 +43,7 @@
     float: function (o, t) {
       var b = Math.sin(t) * 1.5;
       return limb("M-14 " + (4 + b) + "L-30 14M4 6L12 16", o.s, 7, .55) + '<path d="M-16 ' + (4 + b) + "Q2 " + (-9 + b) + " 24 " + (4 + b) + 'z" fill="' + o.c + '"/><path d="M37 ' + (4 + b) + "v-9M43 " + (4 + b) + 'v-10" stroke="' + o.s + '" stroke-width="6" stroke-linecap="round"/>' +
-        g(-27, -2 + b, 1, '<circle cy="1" r="11" fill="' + o.s + '"/><path d="M-10 6Q-14-6-4-10Q-7-2-4 11z" fill="' + o.h + '"/><path d="M3-7l4-6 4 8z" fill="' + o.s + '"/><path d="M-1-4h4" stroke="' + INK + '" stroke-width="1.600"/><path d="M8 0q3 0 3-2" stroke="' + INK + '" stroke-width="1.600" fill="none"/>') + '<path d="M-42 5q42-5 88 0v8q-46 5-88 0z" fill="' + W + '" opacity=".6"/>' + ripple(40, 7);
+        g(-28, -3 + b, 1, '<g transform="rotate(-84)">' + SS.art.side(0, 0, 13, Object.assign(look(o), { mood: "sleepy" })) + "</g>") + '<path d="M-42 5q42-5 88 0v8q-46 5-88 0z" fill="' + W + '" opacity=".6"/>' + ripple(40, 7);
     },
     crawl: function (o, t) {
       var c = Math.cos(t), s = Math.sin(t), up = s > 0;
@@ -82,7 +78,8 @@
   function who(i) { return { s: SKIN[i % 5], h: HAIR[(i * 2 + 1) % 5], c: SUIT[(i * 5 + 1) % 6] }; }
   /* a person standing on land; feet at y = 0, about 62 tall */
   function stand(x, y, s, o, armL, armR) {
-    return g(x, y, s, limb("M-6 -24L-7 -2M6 -24L7 -2", "#3A4A57", 9) + limb("M-9 -44L" + (armL || "-15 -26"), o.s, 7) + limb("M9 -44L" + (armR || "15 -26"), o.s, 7) + '<rect x="-11" y="-49" width="22" height="28" rx="8" fill="' + o.c + '"/>' + head(0, -60, o, "tired"));
+    function at(a) { return a.split(" ").map(function (v) { return v / 0.38; }); }
+    return SS.art.doll(x, y, Object.assign(look(o), { k: 0.38 * s, weight: 0, mood: "think", tee: 1, legs: "short", pants: "#3E5266", hands: [armL ? at(armL) : [-27, -74], armR ? at(armR) : [27, -74]], elbow: [1, -1] }));
   }
 
   // ---------- 1. read the water ----------
@@ -340,7 +337,7 @@
         s = '<svg viewBox="0 0 480 170" role="img" aria-label="' + (gone ? "The skyline across the water. The swimmer is gone." : "Straight behind the swimmer you see the " + LNAME[m.la].toLowerCase() + ".") + '"><rect width="480" height="170" fill="#DCEBF5"/><path d="M0 72q60-20 130-8t150-6 110 4 90-8V90H0z" fill="#2F6B50"/><rect y="84" width="480" height="86" fill="#5B9BC8"/>';
         ks.forEach(function (k) { var a = mid - ang(y, m.marks[k]); while (a > Math.PI) a -= 2 * Math.PI; while (a < -Math.PI) a += 2 * Math.PI; if (Math.abs(a) < 1.05) { c = 240 + a * F; s += g(c, 66, 1.35, ICON[k]); } });
         var px = 240 + (mid - ang(y, m.p)) * F;
-        s += gone ? "" : sw("active", px, 118, .95, 1, who(i + 1)); pic.dummy = px;
+        s += gone ? "" : sw("active", px, 118, .95, 0, who(i + 1)); pic.dummy = px;
         view.innerHTML = s + "</svg>"; view.hidden = false;
       }
       function wedge(from, to, col, half) {
@@ -513,7 +510,7 @@
     title: "What’s within reach?", kind: "Rescue decisions", intro: "Five emergencies, five different right answers. Look around first: distance, wind, helpers, and what the person in the water can still do.", note: "The people, places and distances are made up for the game. Real water never gives you this long to look around, so practice until the first step is a habit.", verb: "Check",
     cases: [
       { name: "Hotel pool, no lifeguard", story: "A child about 9 is upright in the deep end, 9 feet from the side. No splash, no sound, head tipped back. You’re with Pia, the 7-year-old from next door. The child’s parent is reading on the far side.", checks: 4,
-        art: svg(water(126) + DECK + sw("active", 190, 134, 1.2, 1, who(1)) + stand(400, 118, 1, who(3), "-24 -40") + '<path d="M330 40v78" stroke="#8A96A0" stroke-width="0"/><path d="M462 20V104" stroke="#8A96A0" stroke-width="6"/><path d="M462 20q0-14-14-10" stroke="#8A96A0" stroke-width="6" fill="none"/>' + g(436, 60, 1, RING) + tag(190, 212, "9 feet from the side")),
+        art: svg(water(126) + DECK + sw("active", 190, 134, 1.2, 0, who(1)) + stand(400, 118, 1, who(3), "-24 -40") + '<path d="M330 40v78" stroke="#8A96A0" stroke-width="0"/><path d="M462 20V104" stroke="#8A96A0" stroke-width="6"/><path d="M462 20q0-14-14-10" stroke="#8A96A0" stroke-width="6" fill="none"/>' + g(436, 60, 1, RING) + tag(190, 212, "9 feet from the side")),
         clues: [
           { t: "What the arms are doing", key: true, say: "Pressing down at both sides, over and over. The child isn’t looking at you, and can’t reach for anything." },
           { t: "The wall behind you", key: true, say: "A 12-foot reaching pole with a big hook on the end, and a ring buoy on a rope." },

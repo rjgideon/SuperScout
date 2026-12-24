@@ -11,14 +11,13 @@
   function C(x, y, r, f, s, w) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + f + '"' + (s ? ' stroke="' + s + '" stroke-width="' + (w || 2) + '"' : "") + "/>"; }
   function R(x, y, w, ht, f, s, r, sw) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + ht + '" rx="' + (r || 0) + '" fill="' + f + '"' + (s ? ' stroke="' + s + '" stroke-width="' + (sw || 2) + '"' : "") + "/>"; }
   function T(x, y, s, z, f, w, an) { return '<text x="' + x + '" y="' + y + '" ' + F + ' font-size="' + (z || 15) + '" font-weight="' + (w || 700) + '" fill="' + (f || "#1B1F1D") + '" text-anchor="' + (an || "start") + '">' + s + "</text>"; }
+  /* a style for a skin and hair pair, so one person looks the same in every scene */
+  function look(skin, hair, o) { return Object.assign({ skin: skin, hair: hair, style: A.styleFor(skin, K.indexOf(skin) + hair.charCodeAt(1), hair), cloth: "#2F6FA8", pants: "#5B6B54" }, o); }
   /* thick rounded limbs: outlines first, then the fill, so joints blend. parts: [path, width, color] */
   function limb(parts) { return parts.map(function (p) { return P(p[0], A.dark(p[2]), p[1] + 5); }).join("") + parts.map(function (p) { return P(p[0], p[2], p[1]); }).join(""); }
   function face(x, y, r, skin, hair, o) {
-    o = o || {}; var d = A.dark(skin), e = o.eyes === "shut" ? P("M-12 2q4 3 8 0M4 2q4 3 8 0", "#1B1F1D", 2.4) : C(-8, 1, 2.6, "#1B1F1D") + C(8, 1, 2.6, "#1B1F1D");
-    var H = A.hairOn(0, 0, 22, o.t || A.styleFor(skin, K.indexOf(skin) + hair.charCodeAt(1), hair), hair, "#2F6FA8");
-    return '<g transform="translate(' + x + " " + y + ") rotate(" + (o.rot || 0) + ") scale(" + r / 22 + ')">' + H.b + C(-22, 2, 4, skin, d) + C(22, 2, 4, skin, d) + C(0, 0, 22, skin, d, 2.5) +
-      H.f + e +
-      P({ ok: "M-7 10q7 6 14 0", sad: "M-6 13q6-5 12 0", open: "M-5 10q5 7 10 0z", flat: "M-5 12h10" }[o.mouth || "flat"], "#7A2E22", 2.6, o.mouth === "open" ? "#7A2E22" : "none") + "</g>";
+    o = o || {}; var st = o.t || A.styleFor(skin, K.indexOf(skin) + hair.charCodeAt(1), hair);
+    return '<g transform="translate(' + x + " " + y + ") rotate(" + (o.rot || 0) + ')">' + A.face(0, 0, r * 1.25, { skin: skin, hair: hair, style: st, cloth: "#2F6FA8", mood: o.eyes === "shut" ? "faint" : { ok: "ok", sad: "worry", open: "panic", flat: "think" }[o.mouth || "flat"] }) + "</g>";
   }
   function done(body, api, stars, head, html, again) {
     api.finish(stars >= 3 ? 1 : stars === 2 ? 0.7 : 0.3, 1, h("div", h("div", { html: html }), again || null), head);
@@ -68,7 +67,7 @@
             { t: "Sit Marcus up on a bench and bring a big drink of cold water", why: "Sitting up right away can bring it back, and nobody should drink until they’re fully awake." }] }],
         after: "Call 911 if someone doesn’t wake up within a minute, is hurt, or faints again. To prevent it, drink water, eat breakfast, sit down when you feel it coming, and tense your leg muscles while you stand.",
         src: a("Mayo Clinic: fainting", "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606") + "; " + rc("fainting", "fainting") },
-      { name: "Movie night", checks: 3, art: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg">' + R(0, 0, 360, 200, "#D9E2EC") + R(0, 150, 360, 50, "#B9A27A") + R(248, 60, 96, 14, "#8A5A3B", "#5E3A20", 4) + R(256, 74, 12, 88, "#66747F", "#3E4A54", 2) + R(326, 74, 12, 88, "#66747F", "#3E4A54", 2) + limb([["M62 158L26 152", 18, "#4B5A4B"], ["M100 152L62 158", 20, "#4B5A4B"]]) + limb([["M118 146L176 142", 38, "#8A5A9B"]]) + limb([["M160 146L196 160", 13, K[3]]]) + face(212, 138, 20, K[3], "#2A1A10", { rot: 90 }) + P("M226 108l8-10M206 104l0-12M244 122l12-4", "#A6321C", 3.5) + T(12, 26, "The bench leg is close to Zoe’s head", 15) + "</svg>",
+      { name: "Movie night", checks: 3, art: '<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg">' + R(0, 0, 360, 200, "#D9E2EC") + R(0, 150, 360, 50, "#B9A27A") + R(248, 60, 96, 14, "#8A5A3B", "#5E3A20", 4) + R(256, 74, 12, 88, "#66747F", "#3E4A54", 2) + R(326, 74, 12, 88, "#66747F", "#3E4A54", 2) + A.down(38, 148, 1.12, look(K[3], "#2A1A10", { style: "long", shirt: "#8A5A9B", rot: 90, flip: 0, hands: [[-10, -96], [-16, -74]], elbow: [-1, -1], knee: [-1, 1], feet: [[-2, 0], [4, -6]] })) + P("M232 108l8-10M206 100l0-12M170 112l-10-8", "#A6321C", 3.5) + T(12, 26, "The bench leg is close to Zoe’s head", 15) + "</svg>",
         story: "Zoe slides off a seat in the third row. Zoe’s body is stiff, and now both arms and legs are jerking.",
         clues: [
           { t: "Look at your watch", say: "It started about a minute ago, and it’s still going.", key: true },
@@ -228,11 +227,11 @@
   // ---------- remote emergency ----------
   function ridge(o) {
     var s = '<svg viewBox="0 0 480 190">' + R(0, 0, 480, 190, o.night ? "#24344D" : o.rain ? "#A9B7C2" : "#DCEBF5") + '<path d="M0 118L70 60l58 44 74-74 92 84 66-46 120 60v104H0z" fill="' + (o.night ? "#1B2A3A" : "#7C98A8") + '"/><path d="M0 138q120-34 240-8t240-10v70H0z" fill="' + (o.night ? "#22382C" : "#6E9A6B") + '"/>';
-    s += limb([["M218 160L262 158L300 162", 15, "#4A5563"], ["M178 158L216 158", 28, "#B4531A"]]) + face(156, 154, 14, K[1], "#2A1A10", { rot: -90, mouth: "sad" }) + (o.bare ? "" : R(256, 148, 52, 9, "#C9B77C", "#7A683A", 3) + R(256, 161, 52, 9, "#C9B77C", "#7A683A", 3));
+    s += A.down(312, 158, 0.86, look(K[1], "#2A1A10", { shirt: "#B4531A", mood: "pain", pants: "#4A5563" })) + (o.bare ? "" : R(256, 148, 52, 9, "#C9B77C", "#7A683A", 3) + R(256, 161, 52, 9, "#C9B77C", "#7A683A", 3));
     if (o.tarp) s += '<path d="M112 116L214 78l116 34-10 6-104-26-96 30z" fill="#3E7CB1" stroke="#17406B" stroke-width="3"/>' + P("M122 118v58M322 114v58", "#5E3A20", 4);
-    [[372, 0], [410, 2], [62, 3]].slice(0, o.few ? 1 : 3).forEach(function (p) { s += limb([["M" + p[0] + " 158v18", 15, "#4B5A4B"], ["M" + p[0] + " 132v18", 20, ["#2F6B50", "#8A5A9B", "#3E7CB1", "#F2B632"][p[1]]]]) + face(p[0], 112, 11, K[(p[1] + 2) % 5], "#2A1A10"); });
+    [[372, 0], [410, 2], [62, 3]].slice(0, o.few ? 1 : 3).forEach(function (p) { s += A.doll(p[0], 178, look(K[(p[1] + 2) % 5], "#2A1A10", { k: 0.47, shirt: ["#2F6B50", "#8A5A9B", "#3E7CB1", "#F2B632"][p[1]], mood: "think", turn: p[0] > 200 ? -0.7 : 0.7, weight: p[1] % 2 ? 1 : -1, pack: ["#7A5A3A", "#7A5A3A", "#A6321C", "#2F6FA8"][p[1]], hands: o.night && !p[1] ? [[-46, -112], [27, -74]] : null, elbow: o.night && !p[1] ? [1, -1] : null, hold: ["fist", "fist"] })); });
     if (o.rain) s += P("M40 20l-8 22M100 34l-8 22M170 12l-8 22M250 26l-8 22M330 10l-8 22M400 30l-8 22M450 14l-8 22M300 60l-8 22M60 70l-8 22", "#EAF2F8", 3);
-    if (o.night) s += C(430, 34, 15, "#F6EFC8") + P("M372 128l44 22", "#FFE9A8", 10, "none", 'opacity=".7"');
+    if (o.night) s += C(430, 34, 15, "#F6EFC8") + P("M352 126L306 100V152z", "none", 0, "#FFE9A8", 'opacity=".45"') + P("M350 126h-7", "#1B1F1D", 6);
     return s + R(8, 8, o.time.length * 9 + 20, 28, "#FFFFFF", "#1B1F1D", 8) + T(18, 28, o.time, 16) + "</svg>";
   }
   SS.add("fam-remote", SS.decide({
@@ -369,22 +368,22 @@
           { t: "Your hands look perfectly clean, so dig in", p: ["snack"], say: "Peanuts, raisins and no chocolate left.", why: "Gloves can have holes too small to see. Always wash after you take them off, even when your hands look clean." },
           { t: "Wipe your hands on your shorts, then dig in", p: ["snack", "pocket"], say: "Good enough for trail mix, right?", why: "Wiping moves germs around. It doesn’t get rid of them." }] }];
       var S = { at: 0, p: {}, why: [], wash: false, uv: false }, art = SS.svg(""), stage = h("div.pl-stage", { tabindex: "-1" }), log = h("ul.pl-notes"), d = SS.dots(steps.length);
-      var spot = { face: [150, 92], phone: [398, 196], wrist: [112, 192], fingers: [206, 200], table: [352, 214], pocket: [176, 262], can: [444, 246], kit: [310, 178], snack: [250, 196], buddy: [352, 118] };
+      var spot = { face: [150, 92], phone: [398, 196], wrist: [112, 192], fingers: [206, 200], table: [352, 214], pocket: [164, 258], can: [444, 246], kit: [310, 178], snack: [250, 196], buddy: [352, 118] };
       function glow(k) { var q = spot[k], s = "", i; for (i = 0; i < 9; i++) s += C(q[0] + Math.round(Math.cos(i * 2.4) * (5 + i * 1.7)), q[1] + Math.round(Math.sin(i * 2.4) * (4 + i * 1.3)), 3.2 + (i % 3), "#7CFF4F"); return "<g>" + C(q[0], q[1], 25, "#7CFF4F") .replace("/>", ' opacity=".28"/>') + s + "</g>"; }
       function draw() {
         var u = S.uv, g1 = S.at >= 3, g2 = S.at >= 5, bl = "#5AA7DD", sk = K[3], s = '<svg viewBox="0 0 480 300" role="img" aria-label="' + (u ? "Black light on. Germs glow on: " + (Object.keys(S.p).map(function (k) { return names[k]; }).join(", ") || "nothing") : "You at the picnic table after giving first aid") + '">' + R(0, 0, 480, 300, "#DDEBDD");
         s += '<path d="M0 60q60-36 120-10t120-8 120 6 120-14v80H0z" fill="#8FB58A"/>';
-        s += limb([["M352 196L352 160", 44, "#F2B632"]]) + face(352, 118, 21, K[2], "#1E1510", { mouth: "ok" }) + limb([["M334 160L322 192", 13, K[2]]]) + R(316, 176, 15, 13, "#fff", "#A9B4BC", 2, 1.5);
-        s += limb([["M150 330L150 164", 64, "#2F6B50"]]) + face(150, 92, 32, sk, "#5A3A1E", { mouth: S.at > 6 ? "ok" : "flat" }) + P("M144 126v8h12v-8", A.dark(sk), 3, sk);
-        s += R(168, 250, 22, 26, "#285C45", "#1F4D3A", 3);
+        s += A.doll(352, 270, look(K[2], "#1E1510", { k: 0.98, shirt: "#F2B632", weight: 0, turn: -0.5, legs: "none", hands: [[-30, -84], [20, -72]], elbow: [1, -1] })) + R(316, 176, 15, 13, "#fff", "#A9B4BC", 2, 1.5);
+        s += A.doll(150, 306, look(sk, "#5A3A1E", { k: 1.42, weight: 0, shirt: "#2F6B50", pants: "#4A5563", mood: S.at > 6 ? "ok" : "think", skipArm: [1, 1] }));
+        s += P("M157 236h14v16q-7 5-14 0z", "#2B3642", 2, "none");
         s += R(196, 206, 284, 14, "#B98A4E", "#7A5320", 4) + R(222, 220, 12, 80, "#9A6E38") + R(400, 220, 12, 80, "#9A6E38");
-        s += limb([["M118 158L92 196L118 210", 19, sk], ["M184 158L214 178L206 202", 19, sk]]) + limb([["M118 158L106 176", 28, "#2F6B50"], ["M184 158L200 168", 28, "#2F6B50"]]);
+        s += A.tube("M128 146L104 178Q98 190 106 200L113 208", sk, 15, 1) + A.tube("M172 146L204 168Q214 178 210 192L209 200", sk, 15, 1) + A.tube("M128 146L112 168", "#2F6B50", 21, 1) + A.tube("M172 146L192 160", "#2F6B50", 21, 1);
         function hand(x, y, deg, flip, on) { return A.handAt(sk, x, y, deg, 0.27, { side: "back", spread: 0.7, plain: true, glove: on ? bl : "", flip: flip, line: 1.8 }); }
         s += hand(112, 204, 140, true, !g1) + hand(210, 196, 190, false, !g2);
         if (S.at === 3 || S.at === 4) s += C(206, 224, 8, "#3E7FB1", "#17406B", 2);
         s += R(384, 186, 30, 18, "#22303A", "#000", 4) + R(238, 188, 26, 18, "#C8733A", "#7D3A12", 3) + R(290, 166, 40, 38, "#fff", "#8C9AA6", 5) + P("M310 174v20M300 184h20", "#A6321C", 6) + P("M428 226h38l-5 62h-28z", "#3E4A54", 3, "#7F8D97");
-        if (!u) s += '<g ' + F + ' font-size="14" font-weight="700" fill="#1B1F1D" text-anchor="middle"><text x="399" y="180">phone</text><text x="251" y="182">snack</text><text x="312" y="160">kit</text><text x="447" y="220">trash</text><text x="352" y="90">buddy</text></g>';
-        if (u) s += R(0, 0, 480, 300, "#1A0B3D").replace("/>", ' opacity=".8"/>') + Object.keys(S.p).map(glow).join("") + '<g ' + F + ' font-size="15" font-weight="700" fill="#E8DFFF" text-anchor="middle"><text x="399" y="242">phone</text><text x="251" y="242">snack</text><text x="312" y="146">kit</text><text x="440" y="290">trash</text><text x="352" y="90">buddy</text><text x="150" y="48">you</text></g>';
+        if (!u) s += '<g ' + F + ' font-size="14" font-weight="700" fill="#1B1F1D" text-anchor="middle"><text x="412" y="180">phone</text><text x="251" y="182">snack</text><text x="298" y="158">kit</text><text x="447" y="220">trash</text><text x="352" y="80">buddy</text></g>';
+        if (u) s += R(0, 0, 480, 300, "#1A0B3D").replace("/>", ' opacity=".8"/>') + Object.keys(S.p).map(glow).join("") + '<g ' + F + ' font-size="15" font-weight="700" fill="#E8DFFF" text-anchor="middle"><text x="399" y="242">phone</text><text x="251" y="242">snack</text><text x="312" y="146">kit</text><text x="440" y="290">trash</text><text x="352" y="80">buddy</text><text x="150" y="28">you</text></g>';
         art.innerHTML = s + "</svg>";
       }
       var names = { face: "your face", phone: "your phone", wrist: "your wrist", fingers: "your bare fingers", table: "the picnic table", pocket: "your shorts", can: "the open trash can", kit: "the clean first aid kit", snack: "the trail mix", buddy: "your buddy" };
@@ -606,10 +605,12 @@
       function person(k) {
         var p = ALL[k], x = p.x, y = p.y, c = p.c; if (S.walk && k === "sam") { x = 202; y = 244; } if (S.walk && k === "priya") { x = 290; y = 244; } p.px = x; p.py = y;
         var s = "", low = k === "kofi" && !S.open || k === "rosa" || k === "lena" || k === "dan";
-        if (k === "kofi" && S.open) s = limb([["M" + (x + 44) + " " + (y + 10) + "h34l10-6", 13, "#4B5A4B"], ["M" + (x + 22) + " " + (y + 8) + "h22", 24, c[0]]]) + face(x + 2, y + 6, 13, c[1], c[2], { rot: -88, eyes: "shut" });
-        else if (low) s = limb([["M" + x + " " + (y + 18) + "l22 2 14 6", 12, "#4B5A4B"], ["M" + x + " " + (y - 4) + "v18", 25, c[0]]]) + face(x + (k === "kofi" ? 5 : 0), y - (k === "kofi" ? 18 : 26), 14, c[1], c[2], { rot: k === "kofi" ? 34 : 0, eyes: k === "kofi" ? "shut" : "", mouth: k === "rosa" ? "open" : "sad" });
-        else s = limb([["M" + (x - 6) + " " + (y + 10) + "v20M" + (x + 6) + " " + (y + 10) + "v20", 10, "#4B5A4B"], ["M" + x + " " + (y - 10) + "v18", 23, c[0]]]) + face(x, y - 32, 13, c[1], c[2], { mouth: k === "priya" && S.t >= 7 && !S.epi ? "sad" : "flat" });
-        if (k === "lena") s += limb([["M" + (x - 8) + " " + (y - 4) + "l16 10", 9, c[1]]]) + P("M" + (x - 2) + " " + y + "l8 5", "#A6321C", job("press") ? 3 : 7);
+        var L = look(c[1], c[2], { shirt: c[0], old: k === "dan", mood: k === "rosa" ? "panic" : k === "priya" && S.t >= 7 && !S.epi || low ? "worry" : "think" }), gy = y + 32;
+        if (k === "kofi" && S.open) s = A.doll(x + 76, y + 10, Object.assign(L, { mood: "faint", rot: -90, k: 0.52, weight: 0, head: [0, 0, -14], feet: [[-2, 0, 0], [-24, -20, 0]], knee: [1, 1], hands: [[-46, -106], [-25, -121]], elbow: [1, -1] }));
+        else if (k === "kofi") s = A.sitting(x, gy - 4, 0.52, Object.assign(L, { mood: "faint", head: [8, 6, 34], hands: [[14, -14], [18, -11]] }));
+        else if (low) s = A.sitting(x - 4, gy - 4, 0.52, Object.assign(L, k === "lena" ? { hands: [[24, -48], [18, -44]], elbow: [1, 1] } : k === "rosa" ? { hands: [[12, -34], [18, -30]] } : {}));
+        else s = A.doll(x, gy + 2, Object.assign(L, { k: 0.48, weight: k === "sam" ? 1 : -1 }));
+        if (k === "lena") s += P("M" + (x + 1) + " " + (y + 5) + "l8 -1", "#A6321C", job("press") ? 3 : 6);
         if (k === "kofi") s = R(x - 30, y - 66, 17, 92, "#7A5A3A", "#4A3420", 5, 3) + C(x - 22, y - 70, 25, "#5E8A58", "#3E6A3C", 3) + s;
         var lab = p.n + (S.chk[k] ? "" : " ?"), w = lab.length * 8.4 + 14, ly = y + 34; if (k === "kofi" && S.open) x += 30; return s + R(x - w / 2, ly, w, 21, "#fff", S.now === k ? "#B4531A" : "#1B1F1D", 7, S.now === k ? 3.5 : 1.5) + T(x, ly + 16, lab, 15, "#1B1F1D", 700, "middle");
       }
@@ -689,10 +690,10 @@
       function clockText(t) { return Math.floor(t / 60) + ":" + ("0" + Math.round(t % 60)).slice(-2); }
       function draw() {
         var s = '<svg viewBox="0 0 480 330" role="img" aria-label="Gym floor and a graph of blood flow. Time ' + clockText(total()) + '">' + R(0, 0, 480, 186, "#DDE6EE") + R(0, 112, 480, 74, "#D9A766") + P("M0 140h480M0 164h480M80 112l-26 74M200 112l-14 74M330 112l12 74M430 112l24 74", "#C08C4C", 2) + P("M400 20v52M372 26h56v34h-56z", "#66747F", 4, "#fff") + P("M388 62h24", "#C8453A", 5);
-        s += limb([["M286 152L352 152L396 156", 21, "#22303A"], ["M176 152L286 152", 42, S.pads ? K[1] : "#3E7CB1"]]) + face(140, 148, 22, K[1], "#8A5A2A", { rot: -90, eyes: "shut" }) + limb([["M196 164L250 170", 13, K[1]]]);
-        if (S.pads) s += R(180, 147, 22, 17, "#fff", "#17406B", 4, 2.5) + R(256, 134, 22, 17, "#fff", "#17406B", 4, 2.5) + P("M192 166Q220 188 330 178M270 153q20 20 60 22", "#1B1F1D", 2.5);
+        s += "<!--b-->" + A.down(384, 147, 1.2, look(K[1], "#8A5A2A", { style: "short", shirt: S.pads ? K[1] : "#3E7CB1", pants: "#3A4A57", hands: [[-2, -58], [-5, -57]], elbow: [1, 1] }));
+        if (S.pads) s += R(240, 137, 20, 15, "#fff", "#17406B", 4, 2.5) + R(276, 126, 20, 13, "#fff", "#17406B", 4, 2.5) + P("M250 153Q268 182 330 176M286 139q12 30 46 33", "#1B1F1D", 2.5);
         if (S.aed) s += R(326, 164, 46, 20, "#F2B632", "#7A5A10", 5, 3) + T(349, 180, "AED", 14, "#1B1F1D", 700, "middle");
-        if (S.who.push && S.stageArt !== "clear") { var p = PEOPLE[S.swap || S.who.push], y = down ? 8 : 0; s += limb([["M236 100L250 120L286 120", 15, "#3E4A54"], ["M238 " + (92 + y) + "L230 " + (52 + y), 28, p[1]], ["M226 " + (54 + y) + "L228 " + (126 + y), 11, p[2]], ["M236 " + (56 + y) + "L232 " + (126 + y), 11, p[2]]]) + C(230, 130 + y, 10, p[2], A.dark(p[2]), 2.5) + face(222, 28 + y, 17, p[2], p[3]); }
+        if (S.who.push && S.stageArt !== "clear") { var p = PEOPLE[S.swap || S.who.push], cp = A.cpr(look(p[2], p[3], { shirt: p[1], old: p[3] === "#8A8A8A" }), 0, down ? 5 : 0), at = '<g transform="translate(154 21) scale(.706)">'; s = s.replace("<!--b-->", at + cp.behind + "</g>") + at + cp.over + "</g>"; }
         if (S.stageArt === "clear") s += T(236, 90, "Stand clear", 20, "#A6321C", 700, "middle") + P("M150 118q86-18 172 0", "#A6321C", 3, "none", 'stroke-dasharray="7 7"');
         var X = function (t) { return 44 + t / 480 * 424; }, base = 306, H = 72, t = 0, d = "M44 " + base, fl = "";
         s += R(0, 186, 480, 144, "#F7F9FB") + R(44, base - H * 0.95, 424, H * 0.35, "#E2F2E8") + P("M44 220V306H470", "#66747F", 2); S.seg.forEach(function (g) { var y = base - g[1] * H; if (g[0] >= 7 && g[1] === 0 && S.first != null && t >= S.first) fl += R(X(t), base - H, X(t + g[0]) - X(t), H, "#A6321C").replace("/>", ' opacity=".16"/>'); d += "L" + (X(t) + 1.5).toFixed(1) + " " + y.toFixed(1); t += g[0]; d += "L" + X(t).toFixed(1) + " " + y.toFixed(1); });
