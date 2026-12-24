@@ -103,7 +103,8 @@ Outlets near water (kitchens, bathrooms, garages, outdoors) should be **GFCI** o
 - **(e) Sprinkler head:** dig around it, unscrew it, rinse dirt from the filter and nozzle, and screw it back in level with the ground.
 !play hr-toilet
 @show
-- With an adult, walk to your main shutoff and show how it turns. Then do two of these for real.
+- With an adult, find your main shutoff and show how it turns. If you rent, ask the landlord or building manager where it is and whether you may touch it.
+- Do two of these for real.
 - Say your safety steps before you pick up a tool.
 
 @section 6 | Inside the house | Do three.

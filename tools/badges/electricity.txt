@@ -126,7 +126,7 @@ Both protect the wires. A **fuse** has a thin metal strip that melts when too mu
 A blown fuse has a broken strip or a darkened window. A tripped breaker sits in the middle or OFF position. To reset: unplug or switch off things on that circuit, push the breaker fully to OFF, then back to ON. If it trips again right away, stop and have an adult call an electrician.
 !play p-breaker
 @show
-- With a parent, open the panel door at home and read the labels.
+- With a parent or guardian, open the panel door at home and read the labels. If you rent and can't get to it, ask the landlord or building manager, or use the one at your meeting place.
 - Show how you would reset a breaker: all the way to OFF, then ON.
 
 @section 7 | Room wiring diagram | Map one room.
