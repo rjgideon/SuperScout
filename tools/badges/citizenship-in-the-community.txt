@@ -30,7 +30,7 @@ People use these two words in different ways. A handy way to sort them is to ask
 - **Jury duty is.** If a court sends you a summons, you must answer. For a federal jury you must be a U.S. citizen, at least 18, and have lived in the district for a year. State courts set their own rules.
 - **School is required too.** Depending on the state, you must start between ages 5 and 8 and stay until somewhere from 16 to 19. School attendance may be the first legal duty you ever had.
 - **Taxes start sooner than you think.** In a place with a sales tax, you pay it on a pair of socks. A paycheck from a summer job can be taxed, too.
-- **Selective Service** is the list the country would use if Congress ever brought back a military draft. There's no draft now. The law covers most men ages 18 through 25, citizens and most immigrants. Until December 18, 2026, they had to sign themselves up. On that date, a new law made registration **automatic**, using records the government already has. Women aren't registered. The change is brand new, so check [sss.gov](https://www.sss.gov/) for what to do when your time comes.
+- **Selective Service** is the list the country would use if Congress ever brought back a military draft. There's no draft now. The law covers most men ages 18 through 25, citizens and most immigrants. For years, they had to sign themselves up. A law signed on December 18, 2025 told the agency to make registration **automatic** a year later, in December 2026, using records the government already has. Women aren't registered. The change is brand new, and the agency's own pages were still catching up when this was checked, so look at [sss.gov](https://www.sss.gov/) when your time comes.
 ## Showing it where you are
 - **Community:** report a broken streetlight, learn your neighbors' names, go to one meeting.
 - **Scouting unit:** do your job on the duty roster before someone asks, and welcome the new Scout.
@@ -47,8 +47,10 @@ Now try being the person who starts something. Notice what happens when you do a
 @src Cornell Law School: who the Due Process Clause protects | https://www.law.cornell.edu/constitution-conan/amendment-5/persons-protected-by-the-due-process-clause-persons
 @src National Center for Education Statistics: school attendance laws | https://nces.ed.gov/programs/statereform/tab1_2-2023.asp
 @src Selective Service System: who needs to register | https://www.sss.gov/wp-content/uploads/2026/07/WhoNeedstoRegister.Final.pdf
+@src Selective Service System: 2026 to 2030 plan, with the automatic registration law | https://www.sss.gov/wp-content/uploads/2026/01/Selective-Service-System-Strategic-Plan-2026-2030-1-29-26.pdf
+@src Federal rule notice: automatic registration, Public Law 119-60, section 535 | https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=3240-AA09&operation=OPERATION_PRINT_RULE
 @src Spectrum News: registration became automatic on December 18, 2026 | https://spectrumlocalnews.com/us/snplus/politics/2026/12/18/men-military-draft-register-automatically
-@src Military Times: what is still unclear about automatic registration | https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/
+@src Military Times: what is still unclear about automatic registration (December 2026) | https://www.militarytimes.com/news/your-military/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/
 
 @section 2 | Map it and chart it | Where things are, and who is in charge of them.
 
@@ -83,12 +85,12 @@ Practice on a made-up town first. Is the fastest way always by car?
 Pick one: your city or town, your county, or your state. Local is usually easier, because you can check it with one phone call.
 ## Who does what
 !html <figure class="fig"><img src="assets/fig/cc-levels.svg" alt="Nested boxes. The state runs state highways and parks, driver licenses, state police and public universities. Inside it, the county runs the sheriff and jail, courts, public health, elections, property records and rural roads. Inside that are the city or town, with police, fire, streets, trash, parks, library and zoning; the school district, with its own elected board in most places; and special districts with one job. A separate box shows tribal nations with their own governments." loading="lazy"><figcaption>A typical setup. Yours may split the jobs differently.</figcaption></figure>
-The United States had **91,438 local governments** in 2025. Counties alone number 3,031 or 3,069, depending on who counts: the Census Bureau leaves out places where the county has no government of its own. Names change, too. Louisiana has parishes, and some cities and counties have merged. There are also 575 federally recognized tribes, each with its own government. If a tribal nation is the government closest to you, ask your counselor about charting that one.
+The United States had **91,438 local governments** in 2025. Counties are harder to count than you'd think. The Census Bureau says 3,031, because it leaves out places where the county has no government of its own. The National Association of Counties says 3,069. Names change, too. Louisiana has parishes, and some cities and counties have merged. There are also 575 federally recognized tribes, each with its own government. If a tribal nation is the government closest to you, ask your counselor about charting that one.
 ## Two ways to run a city
 !html <figure class="fig"><img src="assets/fig/cc-forms.svg" alt="Two charts side by side. Council-manager: voters elect the council, the council hires a city manager, and the manager runs police, fire, parks and library. Mayor-council: voters elect both the mayor and the council, the mayor runs the departments, and the council often approves top picks." loading="lazy"><figcaption>Same services, different chain. The arrows show who chooses whom.</figcaption></figure>
-- **Council-manager** is the most common form. In a survey from 2006, 55 percent of cities used it. Phoenix and San Antonio do.
+- **Council-manager** is the most common form, says the National League of Cities. Its page still uses a survey from **2006**, when 55 percent of cities had it, so treat that as an old number. Phoenix and San Antonio use this form.
 - **Mayor-council** comes second. It's common in older, larger cities, and in very small ones. New York and Houston use it.
-- **Town meeting:** in parts of New England, voters gather and decide things themselves. About 5 percent of municipalities do this.
+- **Town meeting:** in parts of New England, voters gather and decide things themselves. The same page puts it at about 5 percent of cities and towns, with no date.
 Many places mix these, so check the city's charter or website.
 ## County and state surprises
 In many states, voters elect more people than you'd expect. Texas counties elect a county judge, four commissioners, a sheriff, a clerk, a tax assessor-collector and more, while the county auditor is **appointed** by judges. At the state level, all 50 governors are elected. The attorney general is elected in 43 states. The secretary of state is elected in 35, and appointed or chosen another way in the rest.
@@ -124,6 +126,10 @@ Traffic court or small claims is a good place to start. Turn your phone off, sta
 ## Could you speak?
 Yes, at many meetings, and you don't have to be 18. Usually you sign up first, wait for your item and get a short time. Fairfax, Virginia, gives three minutes. San José, California, tells speakers to plan for one. Some places ask for your home address out loud. Talk about that with your parent or guardian before you go, and ask the clerk what's really needed. Speaking isn't required for the badge, but this shows you how a good comment is built.
 !play cc-comment
+@show
+- Go in person, stay long enough to hear people disagree about something, and keep the agenda you were handed.
+- Rehearse first: read the agenda at home, circle two items, and write one question for each.
+- Settle with your counselor beforehand which meeting counts, if it isn't one on the list in the requirement.
 @discuss who spoke, who was missing from the room, and whether the meeting changed anybody's mind.
 @q Eight items pass in ten seconds with no discussion. Did you just see something sneaky?
 @a Probably not. That's the consent agenda: routine items grouped into one vote, printed ahead of time. A member can usually pull one out to discuss it. If something in there matters to you, read the agenda before the meeting.
@@ -161,7 +167,7 @@ Local government has the same three branches as the country, just smaller. Some 
 Then check the **level**. The street in front of city hall may belong to the state, and your school probably doesn't belong to the city at all: about 12,500 school districts are governments of their own, while about 1,300 school systems are run by a city, county or state. Even streetlights vary. In Lakeville, Minnesota, you call the electric company. In Kansas City, Missouri, you call the city's 311 line. Counties own about 45 percent of the country's public road miles.
 !play cc-who
 @q A stop sign has been knocked down. Another neighbor wants a stop sign where there has never been one. Same branch?
-@a No. Putting back a fallen sign is a job for the executive side, today, by phone. A new sign usually needs a traffic study and may need a vote, so that request often ends up with the council. (If the missing sign makes a crossing dangerous right now, have an adult call the police.)
+@a No. Putting back a fallen sign is a job for the executive side, today, by phone. A new sign usually needs a traffic study and may need a vote, so that request often ends up with the council. (If the missing sign makes a crossing dangerous right now, that's a call to 911 or the police. You can make it yourself, or have an adult do it.)
 @src National Association of Counties: county roles | https://www.naco.org/page/county-roles-responsibilities
 @src EPA: how to report spills and violations | https://www.epa.gov/pesticide-incidents/how-report-spills-and-environmental-violations
 @src Kansas City, Missouri: street light tips | https://kcmo.gov/city-hall/departments/public-works/traffic-signs-signals-and-street-lights/street-light-tips
@@ -183,6 +189,10 @@ Email or call the office. In four sentences, say who you are, that it's for a Sc
 Two questions are **required**: What is being done? How can young people help? Mark them with a star, and ask them in the first half.
 Try a practice interview. Everything you do costs time.
 !play cc-interview
+@show
+- Sit down with a real person from that branch, in person or on a video call, with your approved adult there.
+- Rehearse on a relative or a friend who gives you long, foggy answers. Say your first question and your two starred questions out loud.
+- Before you write to anyone, get your counselor's and your parent or guardian's yes to the person, the place and the date.
 @q The person gives you a long, friendly answer that doesn't answer the question. What can you do without being rude?
 @a Take the blame yourself: "Sorry, let me ask that a better way." Then ask for something small and exact, such as a date, a number or the next step. If they still can't say, that's worth writing down too.
 @src Scouting America: Scouting's Barriers to Abuse | https://www.scouting.org/health-and-safety/safety-moments/scoutings-barriers-to-abuse/
@@ -260,7 +270,7 @@ Your library, your school counselor or a place of worship can suggest some. In 7
 @item 7b | Investigate one of them
 @todo pick **one** of your three. Use a variety of resources, such as newspapers, fliers and other literature, the internet, volunteers and employees of the group, to find out more about it.
 "A variety" means more than its website. The website shows how the group sees itself. You want at least one outside view.
-!html <figure class="fig"><img src="assets/fig/cc-check.svg" alt="Five questions in a row. Is it real? Look it up in the IRS search tool. Is it honest? Clear website, real numbers, no rush. Does it work? How much money reaches the job? Does it fit? Your age, your dates, a ride there. Is it approved? Your parent and counselor said yes." loading="lazy"><figcaption>These five questions work for giving money, too.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/cc-check.svg" alt="Five questions in a row. Is it real? Look it up in the IRS search tool. Is it honest? Clear website, real numbers, no rush. Does it work? How much money reaches the job? Does it fit? Your age, your dates, a ride there. Is it approved? Your parent or guardian and your counselor said yes." loading="lazy"><figcaption>These five questions work for giving money, too.</figcaption></figure>
 - **IRS Tax Exempt Organization Search** shows whether it's a recognized charity.
 - **Its yearly report** shows how much goes to the work.
 - **Rating groups**, such as the BBB Wise Giving Alliance and CharityWatch, cover big charities. No rating isn't a bad sign for a small one.
@@ -287,6 +297,10 @@ Four Saturdays of two hours usually teach you more than one long day, because pe
 |March 6|2.0|Sorted cans by date|The shift leader, three regulars|The baby food shelf was empty|
 The last column is the one your counselor will ask about. Have the volunteer leader sign your log.
 Before you start, ask your counselor whether the same hours can count anywhere else, such as rank service hours. Don't assume they do.
+@show
+- Do the eight hours yourself, for the charity you picked, while you're working on this badge.
+- Make a short first visit or phone call: meet the leader, see the work, and ask what to wear and what to do if you get tired or stuck.
+- Tell your counselor which charity and which jobs before you begin, and get your parent or guardian's yes.
 @discuss who else was volunteering, why they keep coming back, and what the group would do with ten more people like you.
 @q They ask you to spend your first two hours wiping shelves. You'd hoped to meet people. Is this a waste?
 @a No. Somebody has to, and it's how a busy group finds out whether you're reliable. Do it well, look at how the place works, and ask questions. Next week, ask whether you can try the front table.
@@ -311,6 +325,10 @@ Use big text and few words. Describe your pictures out loud, and add captions to
 !play cc-show
 Then practice out loud. This one gives you random topics, so you get used to talking without notes.
 !play ps-topic
+@show
+- Give your real presentation, start to finish, to your counselor or a group.
+- Run it out loud three times first: once alone with a clock, once for one person, and once with the projector switched off.
+- Agree with your counselor on the audience, the length and the format, and on anything that would help you, such as notes, captions or a recording.
 @discuss the first thing you'd show a new family on your block, and what you'd be honest with them about.
 @q A classmate says your town "doesn't have any culture." How would you answer in one slide?
 @a Show what people here do together without noticing: what they eat on a cold day, how they celebrate, what they call things, where they go when someone dies or gets married. Every place has a culture. It's hardest to see from the inside.

@@ -56,7 +56,7 @@
       { t: "Give two hours on Saturday", c: 0, f: 3, say: "You sort 200 cans. Time is a gift too." },
       { t: "Not this month", c: 0, f: 0, say: "That’s allowed. Giving is your choice, and it works best when it’s planned." }] },
     { id: "sub", t: "A free trial you forgot about turned into a $9 charge.", o: [
-      { t: "Cancel it and ask for the money back", c: 0, f: -2, say: "It takes a polite message with a parent. This time they refund it. They don’t always." },
+      { t: "Cancel it and ask for the money back", c: 0, f: -2, say: "It takes a polite message, written with a parent or guardian. This time they refund it. They don’t always." },
       { t: "Keep it. You might use it", c: 9, f: 3, bus: 2, say: "Small charges that repeat are easy to miss. This one is about $2 a week from now on." }] },
     { id: "movie", t: "The patrol is going to the movies.", o: [
       { t: "Go, with popcorn and a drink, $16", c: 16, f: 10, say: "Great night. The popcorn cost nearly as much as the film." },
@@ -603,7 +603,7 @@
   // ---------- 7. insurance year ----------
   SS.add("pm-year", SS.pack({
     title: "A year of what-ifs", intro: "Meet a made-up household: two adults and two kids in a rented third-floor apartment. One adult earns most of the money. They own one 14-year-old car worth about $3,000. You have <strong>$420 a month</strong> for protection. Choose, then turn the calendar.",
-    note: "The monthly prices are made up and much rounder than real ones. Real prices depend on where you live, your age, your health and more.",
+    note: "The monthly prices are made up and much rounder than real ones. Real prices depend on where you live, your age, your health and more. A home with one adult, or with no car, would need a different list.",
     limits: [{ id: "usd", label: "Monthly budget", max: 420, unit: "$" }], go: "Start the year",
     items: [
       { id: "liab", t: "Auto: liability", hint: "Pays others when you cause a crash", uses: { usd: 70 } },
@@ -628,7 +628,7 @@
       { t: "August: the main earner has back surgery and can’t work for four months.", need: ["dis"], ok: "Part of the paycheck keeps coming. Health insurance paid the hospital, and this pays the rent.", bad: "Health insurance pays doctors, not rent. Some jobs include disability coverage, so ask." },
       { t: "September: the car needs $350 of work, and the fridge dies in the same week.", need: ["jar"], ok: "No policy covers ordinary wear. The savings do.", bad: "No policy covers ordinary wear, and this went on a credit card." },
       { t: "October: a guest trips on your rug, breaks a wrist and asks you to pay.", need: ["rent"], ok: "Renter’s policies usually include liability too, so it helped twice in one year.", bad: "Renter’s policies usually include liability. Without one, this is between you and the hospital." },
-      { t: "December: the family next door loses a parent who earned most of their income. You think about your own household.", need: [["term", "whole"]], ok: "Nothing replaces a person. But the kids in your home could stay in it.", bad: "Life insurance is for the people who depend on your income. In this household, that’s three people." }
+      { t: "December: the yearly check of your plan. One question is left on the list: “If the main paycheck stopped for good, how would we stay in this home?”", need: [["term", "whole"]], ok: "The life insurance you chose is the answer. It could pay the rent, the food and the school costs while the family finds its feet.", bad: "Right now there’s no good answer. Life insurance is for the people who depend on an income. In this household, that’s three people." }
     ]
   }));
 
@@ -655,7 +655,7 @@
             { t: "Pay down most of the card and keep a small cushion", ok: true, why: "It cuts the interest, lowers how much of the limit is used, and leaves something for emergencies. Then set up automatic payments so nothing runs late again." },
             { t: "Close the card so it can’t be used again", why: "Closing it doesn’t erase the $1,900. It also takes away the unused limit, which can make the picture look worse." },
             { t: "Open two more cards to raise the total limit", why: "New applications can lower a score for a while, and now there are three bills to forget instead of one." }] }], src: "myFICO on what’s in a score, and the FTC on credit scores." },
-      { name: "The card nobody opened", checks: 3, art: report([["Store card, opened 2019", "$2,140 owed", RED], ["Status", "Unpaid", RED], ["Address on file", "Not theirs", RED]], "Ravi, age 17"), story: "Ravi is 17 and has never had a loan. A parent asks the credit bureaus whether Ravi has a file, and one does. You can check <strong>three</strong> things.",
+      { name: "The card nobody opened", checks: 3, art: report([["Store card, opened 2019", "$2,140 owed", RED], ["Status", "Unpaid", RED], ["Address on file", "Not theirs", RED]], "Ravi, age 17"), story: "Ravi is 17 and has never had a loan. A guardian asks the credit bureaus whether Ravi has a file, and one does. You can check <strong>three</strong> things.",
         clues: [
           { t: "How old was Ravi in 2019?", key: true, say: "Ten." },
           { t: "Did Ravi ever live at that address?", key: true, say: "No. It’s in a state Ravi has never visited." },
@@ -667,7 +667,7 @@
             { t: "Someone used Ravi’s identity to open a card", ok: true, why: "A ten-year-old can’t open a store card. A child’s Social Security number is attractive to thieves because nobody checks it for years." },
             { t: "The bureau gives everyone a starter account", why: "Bureaus don’t hand out accounts. A file normally starts when a lender reports something about you." },
             { t: "Ravi signed up for a free game with a prize", why: "A game doesn’t create a store card with $2,140 of tires on it." }] },
-          { ask: "What should Ravi and a parent do first?", answers: [
+          { ask: "What should Ravi and a guardian do first?", answers: [
             { t: "Report it at IdentityTheft.gov and dispute it with each bureau", ok: true, why: "The FTC’s site gives you a report and a step-by-step plan. Dispute it in writing with the bureaus and the store, and ask for a credit freeze. Placing one is free." },
             { t: "Pay the $2,140 so the record is clean", why: "It isn’t Ravi’s debt. Paying it could look like agreeing that it is." },
             { t: "Wait until Ravi is 18 and see if it goes away", why: "The thief can keep going, and Ravi’s first apartment or loan could be turned down." }] }], src: "FTC on protecting a child from identity theft." },

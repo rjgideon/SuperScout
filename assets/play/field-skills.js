@@ -393,7 +393,7 @@
       ["Bleeding cut on the forehead", "Gauze pad held by a folded triangle bandage tied around the head", "Don’t press hard if the skull might be broken."],
       ["Gash on the upper arm", "Gauze pad, then a roller bandage wrapped from the narrow end up", "Snug, not tight. Check the fingers."],
       ["Broken collarbone", "Sling, plus a second bandage tied around the chest", "The second one keeps the arm from swinging."],
-      ["Fingers cold and blue after wrapping", "Loosen it and wrap again", "Too tight cuts off blood flow."],
+      ["Fingers cold, tingling or numb after wrapping", "Loosen it and wrap again", "Too tight cuts off blood flow."],
       ["Shard of glass stuck in the arm", "Pad around it so it can’t move, and bandage over the pads", "Don’t pull it out. It may be holding back bleeding."]
     ]
   }));

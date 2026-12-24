@@ -7,7 +7,8 @@
 @official https://www.scouting.org/merit-badges/first-aid/
 @notice Checked December 24, 2026 against Scouting America's First Aid page, which has 15 numbered requirements. Requirement 15 is a "do ONE" choice. This guide helps you learn and practice. It doesn't replace a hands-on class, and in a real emergency you call 911.
 @intro Start three things this week, because they take the longest: sign up for a hands-on CPR and AED class (requirement 7 needs a training device your counselor approves), get your Annual Health and Medical Record filled out (2a), and set up your visit or interview if you choose 15a or 15b.
-@intro Two traps catch Scouts on this badge. The first is the word "demonstrate": your counselor will hand you a triangular bandage and a patient, so practice on family until your hands know what to do. The second is prevention: requirements 3 to 6, 11 and 13 ask for signs, first aid **and** how to prevent each one. A page in your notebook with three columns will save you.
+@intro Two traps catch Scouts on this badge. The first is the word "demonstrate": your counselor will hand you a triangular bandage and a patient, so practice until your hands know what to do. Always ask before you touch a practice partner, and stop when they say stop. The second is prevention: requirements 3 to 6, 11 and 13 ask for signs, first aid **and** how to prevent each one. A page in your notebook with three columns will save you.
+@intro If a disability or a health condition changes how you can do something here, talk with your counselor early. They can't drop part of a requirement, but they can accept a different way of doing the same thing.
 @intro First aid advice changes. Choking care, cooling for heatstroke, burn care and overdose care have all been updated in recent years. This guide was checked on December 24, 2026 against the Red Cross, American Heart Association, Mayo Clinic, MedlinePlus and CDC. Where good sources disagree, it says so.
 
 @section 1 | Handling an emergency | Stay safe, get help, find what can't wait.
@@ -50,13 +51,16 @@ Call 911. Say the address first, then what happened, how many are hurt, and whet
 Treat everyone's blood and body fluids as if they could carry a disease. You can't tell by looking.
 - **Before:** wash your hands or use hand sanitizer. Put on disposable gloves that aren't latex, since some people are allergic. No gloves? Have them press on their own wound, or use a clean plastic bag over your hand.
 - **During:** keep your hands away from your face and phone. Use a CPR mask or face shield for rescue breaths. New patient, new gloves.
-- **After:** take the gloves off without touching the outside, seal gloves and bloody bandages in a plastic bag, and throw the bag away where animals can't get it. Never reuse gloves. Then **wash with soap and water**, even if your hands look clean.
+- **After:** pinch the outside of one glove near the wrist, peel it off inside out, and hold it in your other hand. Then slide two bare fingers under the cuff of the second glove and peel it down over the first. Your skin never touches the dirty side. Seal gloves and bloody bandages in a plastic bag, and throw the bag away where animals can't get it. Never reuse gloves. Then **wash with soap and water**, even if your hands look clean.
 - **Blood on your skin or in your eye:** wash or rinse right away and tell an adult.
 !play fam-gloves
 @q You peeled off your gloves perfectly. Why wash your hands anyway?
 @a A glove can have a hole too small to see, and it's easy to brush the dirty side without noticing. Washing catches what you missed.
 @src CDC: glove removal job aid | https://reach.cdc.gov/sites/default/files/job-aids-resources/Glove%20Removal%20Job%20Aid.pdf
 @src Mayo Clinic: severe bleeding | https://www.mayoclinic.org/first-aid/first-aid-severe-bleeding/basics/ART-20056661
+@show
+- Put on gloves, smear them with washable paint or shaving cream, and take them off without getting any on your skin.
+- Bag the gloves and the used bandages, say where the bag goes, then wash your hands.
 
 @item 1d | Airway and breathing
 @todo show how you'd evaluate a patient's airway and breathing, and how you'd manage them.
@@ -73,6 +77,10 @@ To open an airway, put one hand on the forehead, lift the bony part of the chin 
 @a A relaxed tongue can slide back, and vomit can run into the lungs. On their side, both fall away from the airway. The exception is a possible neck, back, hip or pelvis injury: then leave them where they are unless they're vomiting or in danger.
 @src Red Cross: unresponsive and breathing | https://www.redcross.org/take-a-class/resources/learn-first-aid/unresponsive-and-breathing-person
 @src American Heart Association: 2024 first aid guidelines | https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+@show
+- Ask your partner first, then check their breathing out loud for 5 to 10 seconds and roll them into the recovery position.
+- Show the head tilt and chin lift on a manikin if there is one.
+- Have your partner act out other problems (choking, gasping, hurt neck), and say what you'd do for each.
 
 @item 1e | Head-to-toe exam
 @todo show a thorough examination of an accident victim.
@@ -84,25 +92,36 @@ Do this only after you've taken care of breathing and heavy bleeding. Tell them 
 5. **Arms, then legs:** bends, swelling, sore spots. Check fingers and toes for warmth, feeling and movement.
 6. **Back:** slide a gloved hand under what you can reach. Don't roll them just to look.
 Two memory aids help. **DOTS** is what you look for: deformity, open wounds, tenderness, swelling. **SAMPLE** is what you ask: signs and symptoms, allergies, medicines, past history, last food and drink, events that led up to this. Look for a medical ID on the wrist, neck or phone.
+## Reading skin
+Feel first, look second. Cold, clammy, hot, swollen or bumpy feels the same on everybody. Color doesn't look the same.
+- **Short of blood or oxygen:** lighter skin may look pale or bluish. Darker skin may look gray, ashen or yellowish brown.
+- **Sore or irritated:** lighter skin often turns pink or red. Darker skin may turn purple or a darker brown, or show hardly any change.
+- **Where to look on anyone:** the gums, the inside of the lower lip, the palms and the nail beds.
+- **Ask** them or a friend, "Is this how you usually look?"
 A resting adult breathes about 12 to 20 times a minute, with a pulse of about 60 to 100. Write the numbers and the time, then take them again. A change matters more than one reading.
 !play fam-exam
 @discuss Why should one person do the whole exam while another writes?
 @q A Scout who fell out of a tree says that only their ankle hurts. Why check everything else?
 @a The loudest pain hides the others, and serious injuries inside the belly or to the spine may not hurt much at first. A fall from higher than their own height is a reason to suspect more.
+@src EMS World: skin color assessment | https://www.hmpgloballearningnetwork.com/site/emsworld/feature/skin-color-assessment-ems-education-and-practice
+@src NHS: anaphylaxis and where to check color | https://www.nhs.uk/conditions/anaphylaxis/
 @src NOLS: visualizing the head-to-toe exam | https://www.nols.edu/?p=744711
 @src Red Cross: head, neck and spinal injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/head-neck-spinal-injury
+@show
+- Do the whole exam on a partner, head to toe, saying each check before you do it. Point instead of touching wherever they'd rather you didn't.
+- Give your partner a secret injury to act out, and see if you find it. Have someone else write down your numbers and times.
 
 @item 1f | Why shock is an emergency
 @todo discuss why shock is considered an emergency.
 In first aid, shock doesn't mean being surprised. It means that not enough blood and oxygen is reaching the brain, heart and other organs. Heavy bleeding, a bad burn, a severe allergic reaction, losing a lot of fluid or a failing heart can all cause it. It gets worse by itself, and it kills.
-**Signs:** fast, weak pulse; fast breathing; pale, gray, cool or damp skin; restless, confused or irritable; very thirsty; sick to the stomach; later, not waking up.
+**Signs:** fast, weak pulse; fast breathing; cool, damp skin that may look pale, gray or ashen (check the gums and palms); restless, confused or irritable; very thirsty; sick to the stomach; later, not waking up.
 **First aid:**
 - Call 911 and treat the cause. Stop the bleeding or help with their epinephrine.
 - Lay them flat on their back. If there's **no** sign of an injury and it doesn't hurt, prop the feet up 6 to 12 inches.
 - Keep them at a normal temperature, with something under them as well as over them.
 - **Nothing to eat or drink**, even if they beg for water.
 - If they may vomit or are getting sleepy, use the recovery position.
-@q A badly hurt friend is pale, sweaty and begging for water. What do you say?
+@q A badly hurt friend is cold, sweaty and begging for water. What do you say?
 @a "Help is on the way, and I can't give you a drink yet." Thirst is one of the signs of shock. A drink could make them vomit and choke, and they may need surgery.
 @src Red Cross: shock | https://www.redcross.org/take-a-class/resources/learn-first-aid/shock
 
@@ -117,8 +136,8 @@ In first aid, shock doesn't mean being surprised. It means that not enough blood
 Responders often begin with "If you can walk, come over here." Then they check the people who didn't move: breathing, blood flow, and following a simple request. The one who's screaming can breathe. Look at the quiet ones first, and then go around again, because people change.
 You could meet this at a car crash, a bus accident, a storm at camp, a lightning strike near a group, or when half the troop gets food poisoning.
 !play fam-triage
-@q Two Scouts are hurt. One screams about a broken arm. One sits silent and pale with a soaked sleeve. Who's first?
-@a The quiet one. Pale skin and a soaked sleeve point to heavy bleeding. Screaming takes a clear airway and a lot of air.
+@q Two Scouts are hurt. One screams about a broken arm. One sits silent and sweating with a soaked sleeve. Who's first?
+@a The quiet one. Clammy skin and a soaked sleeve point to heavy bleeding. Screaming takes a clear airway and a lot of air.
 @src HHS CHEMM: START adult triage | https://chemm.hhs.gov/startalgotext.htm
 @src San Mateo County Fire: triage step by step | https://smcfire.ca.gov/files/517dc1718/Triage-Step-by-Step.pdf
 
@@ -156,6 +175,9 @@ Pack for the group, the place and the distance from help. Your patrol can share 
 @a What's most likely to happen on this hike? What's rare but life-threatening? What can I improvise, such as a splint? What is somebody else carrying? What do I not know how to use?
 @src Red Cross: hiking first aid kit checklist | https://www.redcross.org/take-a-class/resources/articles/hiking-first-aid-kit-checklist
 @src Scouting America: first aid kits | https://www.scouting.org/health-and-safety/safety-moments/first-aid-kits
+@show
+- Lay out your real kit. Pick up each item, say when you'd use it, then use it.
+- Practice the fiddly ones at home: cutting a moleskin donut, squirting the syringe, tying the triangle.
 
 @item 2b2 | Inspect a kit with your counselor
 @todo with your counselor, inspect a unit, home, vehicle or camp first-aid kit against an approved checklist and discuss what you found.
@@ -164,22 +186,29 @@ Common findings: dried-up wipes, expired medicine, one lonely bandage, no gloves
 @q The unit kit has expired ointment, plenty of gauze and no gloves. Which one do you fix first, and why?
 @a The gloves. They protect both people every time there's blood, and they cost almost nothing. Then replace the ointment, and set a date for the next check.
 @src Scouting America: first aid kits | https://www.scouting.org/health-and-safety/safety-moments/first-aid-kits
+@show
+- Empty the real kit onto a table with your counselor, checklist in hand, and sort it into keep, replace and missing.
+- Tell whoever owns the kit what you found, and offer to help restock it.
 
 @section 3 | Wounds without outside bleeding | Bruises, burns, cold, rubs, plants, bites and stings.
 
 @item 3a | Bruises and hematomas
 @todo for bruises and hematomas (closed wounds), describe the signs, show the first aid and explain the prevention.
-A **bruise** is blood leaking under unbroken skin. On darker skin it may look purple, brown or black rather than blue. A **hematoma** is blood that collects in a pool, so you can feel a lump.
-- **Signs:** pain, swelling, a color that changes over days, sometimes a firm lump.
+A **bruise** is blood leaking under unbroken skin. A new one often looks red or purple on lighter skin, and purple, dark brown or black on darker skin, so press gently and ask where it's sore. A **hematoma** is blood that collects in a pool, so you can feel a lump.
+- **Signs:** a sore, swollen spot, a color that changes over days, sometimes a firm lump.
 - **First aid:** rest it, raise it, and use a cold pack wrapped in a thin towel for up to 20 minutes, several times a day for the first day or two. A snug elastic wrap helps with swelling.
 - **Get help if** it's very swollen or painful, still hurts after three days, a lump forms, or bruises show up for no reason. A big, hard, painful area, or a bruise on the belly or head with other signs, can mean serious bleeding inside: call 911.
 - **Prevention:** pads and helmets that fit, clear tent lines and trails, closed shoes, no horseplay on rocks.
 @src Mayo Clinic: bruise first aid | https://mayoclinic.org/first-aid/first-aid-bruise/basics/art-20056663
+@src Cleveland Clinic: bruises | https://my.clevelandclinic.org/health/diseases/15235-bruises
 @src Red Cross: wounds | https://www.redcross.org/take-a-class/resources/learn-first-aid/wounds
+@show
+- Ask your partner if you may use their arm. Rest it, raise it, and hold a cold pack wrapped in a towel on the "bruise."
+- Say how long the cold stays on, and which signs would make you call 911.
 
 @item 3b | Burns of every kind (3b to 3e)
 @todo for each of these, describe the signs, show the first aid and explain the prevention: 3b superficial, partial thickness and full thickness heat burns or scalds; 3c chemical burns; 3d electrical burns; 3e sunburn.
-!html <figure class="fig"><img src="assets/fig/fam-burns.svg" alt="Cross-sections of skin with three burn depths. Superficial: red, dry and sore, top layer only. Partial thickness: blisters, wet and very painful, into the second layer. Full thickness: white, brown or black, through both layers, and may not hurt" loading="lazy"><figcaption>These used to be called first-, second- and third-degree burns.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/fam-burns.svg" alt="Cross-sections of skin with three burn depths. Superficial: hot, dry and sore, top layer only. Partial thickness: blisters, wet and very painful, into the second layer. Full thickness: leathery or waxy, may look white, brown or black, goes through both layers, and may not hurt" loading="lazy"><figcaption>These used to be called first-, second- and third-degree burns. Go by pain, blisters and how the skin feels. A mild burn that looks red on lighter skin may hardly change the color of darker skin.</figcaption></figure>
 ## Heat burns and scalds
 1. Get away from the heat. Put out burning clothes: stop, drop and roll.
 2. **Cool it under clean, cool running water for 5 to 20 minutes.** Start right away. No running water? Use a cool, clean, wet cloth.
@@ -188,37 +217,49 @@ A **bruise** is blood leaking under unbroken skin. On darker skin it may look pu
 No ice, butter, toothpaste or petroleum jelly on a fresh burn. Don't pop blisters. When a big burn is being cooled, keep the rest of the person warm.
 **Call 911** for a deep burn, a large one, or one on the face, airway, hands, feet, a joint or the groin. Any burn with blisters or bigger than your palm needs medical care.
 |Kind|Signs|First aid|Prevention|
-|Chemical (3c)|Pain, redness, blisters, or odd-colored skin. It can keep getting worse for hours|Gloves on. Brush off dry powder first, then take off wet clothes and flush with lots of cool running water. The Red Cross says at least 15 minutes, and Mayo Clinic says at least 20. In an eye, keep flushing until help takes over. Call 911 for a large or deep one. Poison Help is 1-800-222-1222|Read labels, wear gloves and goggles, never mix cleaners|
+|Chemical (3c)|Pain or stinging, blisters, or a patch that looks or feels different from the skin around it (red on lighter skin, darker on darker skin). It can keep getting worse for hours|Gloves on. Brush off dry powder first, then take off wet clothes and flush with lots of cool running water. The Red Cross says at least 15 minutes, and Mayo Clinic says at least 20. In an eye, keep flushing until help takes over. Call 911 for a large or deep one. Poison Help is 1-800-222-1222|Read labels, wear gloves and goggles, never mix cleaners|
 |Electrical (3d)|A small mark on the skin with bigger damage inside; there may be two marks, a stopped heart or broken bones|**Turn off the power before you touch them.** Call 911. Check breathing and be ready for CPR. Cool the burn at least 15 minutes. Everyone who gets a shock should be checked by a doctor|Dry hands, whole cords, covered outlets, distance from power lines, indoors at the first thunder|
-|Sunburn (3e)|Red or tender, hot, tight skin a few hours later; later, peeling or blisters|Get out of the sun, cool cloths or a cool shower, aloe or plain lotion, extra water. Get care for big blisters, fever, chills or confusion|Shade from 10 a.m. to 2 p.m., when the sun is strongest, hat, long sleeves, broad-spectrum sunscreen SPF 30 or higher every two hours and after swimming|
+|Sunburn (3e)|Hot, tight, tender skin a few hours later; later, peeling or blisters. Lighter skin turns pink or red. Darker skin burns too, but you may not see it until it peels or blisters|Get out of the sun, cool cloths or a cool shower, aloe or plain lotion, extra water. Get care for big blisters, fever, chills or confusion|Shade from 10 a.m. to 2 p.m., when the sun is strongest, hat, long sleeves, broad-spectrum sunscreen SPF 30 or higher every two hours and after swimming|
 !play fa-everyday
 @q A camp cook puts butter on a burned palm "to soothe it." What do you tell them, kindly?
 @a Grease holds the heat in. Wipe it off gently, then get the hand under cool running water for at least 5 minutes, and as long as 20.
 @src Red Cross: burns | https://www.redcross.org/take-a-class/resources/learn-first-aid/burns
 @src American Academy of Dermatology: practice safe sun | https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/practice-safe-sun
+@src Cleveland Clinic: sunburn | https://my.clevelandclinic.org/health/diseases/21858-sunburn
+@src Medical News Today: how rashes, stings and chemical burns look on lighter and darker skin | https://www.medicalnewstoday.com/articles/317999
 @src Mayo Clinic: chemical burns | https://www.mayoclinic.org/first-aid/first-aid-chemical-burns/basics/ART-20056667?p=1
+@show
+- Heat (3b): hold your own arm under cool running water, say for how long, then cover a pretend burn loosely with a dry, non-stick pad.
+- Chemical (3c): with gloves on, brush flour off an old sleeve before you show the long rinse.
+- Electrical (3d): point to where you'd cut the power before you take one step toward your patient.
+- Sunburn (3e): move your partner to shade, use a cool cloth, and show how much sunscreen you'd put on and when.
 
 @item 3f | Snow blindness and cold skin (3f and 3g)
 @todo for each of these, describe the signs, show the first aid and explain the prevention: 3f snow blindness; 3g immersion foot, frostnip, frostbite and ice burns.
 |Problem|Signs|First aid|Prevention|
 |Snow blindness (3f), a sunburn of the eye|Hours later: gritty pain, watering, blurry sight, light hurts|Go inside or into the dark, take out contacts, don't rub, lay a cool cloth over closed eyes. It usually clears within two days. See a doctor for lost vision or longer pain|Wraparound sunglasses or goggles that block 99% to 100% of UV, even on cloudy days, on snow, sand and water|
-|Immersion (trench) foot|Feet wet for a long time, even at 60°F: tingling, numb, swollen, red or gray, blisters|Boots and wet socks off, wash and dry, warm slowly, raise, stay off them, get care|Dry socks at midday and at bedtime, boots that fit, air your feet every day|
-|Frostnip, the first warning|Pale or red, tingling, then numb; still soft|Warm it with your own skin, such as fingers in an armpit. Feeling comes back|Cover up, check each other's faces, keep moving|
-|Frostbite|Cold, numb, waxy or hard; white, gray, blue or yellow|Get somewhere warm, take off wet things and rings, soak in **warm, not hot** water (about 99°F to 104°F) until color and feeling return. Dry gauze between fingers. Get medical care; call 911 for blisters or black skin|Mittens, dry layers, no tight boots, turn back in time|
-|Ice burn|A cold pack or cold metal on bare skin: pale, stinging or numb|Take the cold away, warm slowly with lukewarm water, cover loosely|Always wrap cold packs, 20 minutes at most|
+|Immersion (trench) foot|Feet wet for a long time, even at 60°F: tingling, numb, swollen, blisters; may look red, gray or blotchy|Boots and wet socks off, wash and dry, warm slowly, raise, stay off them, get care|Dry socks at midday and at bedtime, boots that fit, air your feet every day|
+|Frostnip, the first warning|Cold, tingling, then numb; still soft. The spot looks reddish or purple, or lighter than the skin around it|Warm it with your own skin, such as fingers in an armpit. Feeling comes back|Cover up, check each other's faces, keep moving|
+|Frostbite|Cold, numb, waxy or hard. Patches may look white, gray, yellow or bluish, or just lighter or darker than the skin around them|Get somewhere warm, take off wet things and rings, soak in **warm, not hot** water (about 99°F to 104°F) until color and feeling return. Dry gauze between fingers. Get medical care; call 911 for blisters or skin that turns black and hard|Mittens, dry layers, no tight boots, turn back in time|
+|Ice burn|After a cold pack or cold metal on bare skin: stinging, then numb, stiff or waxy, maybe a lighter or darker patch|Take the cold away, warm slowly with lukewarm water, cover loosely|Always wrap cold packs, 20 minutes at most|
 **Never** rub cold skin, use snow on it, or warm it by a fire or heater, because numb skin can't feel a burn. If it might freeze again, don't thaw it yet. Freezing twice does far more damage. Try not to walk on frostbitten feet.
-@q You're an hour from the cabin, and your friend's toes are white and numb. Why might you wait to thaw them?
+@q You're an hour from the cabin, and your friend's toes are numb, stiff and waxy. Why might you wait to thaw them?
 @a They'd have to walk on thawed toes, and the toes could freeze again. Refreezing kills tissue. Keep them covered, get to the cabin, then warm them once and keep them warm.
 @src Cleveland Clinic: ultraviolet keratitis | https://my.clevelandclinic.org/health/articles/ultraviolet-keratitis
 @src CDC NIOSH: cold-related illnesses | https://www.cdc.gov/niosh/cold-stress/about/related-illness.html
 @src Red Cross: frostbite | https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite
 @src Mayo Clinic: frostbite first aid | https://www.mayoclinic.org/first-aid/first-aid-frostbite/basics/art-20056653
+@src Cleveland Clinic: frostbite | https://my.clevelandclinic.org/health/diseases/15439-frostbite
 @src Cleveland Clinic: ice burns | https://my.clevelandclinic.org/health/diseases/ice-burns
+@show
+- Snow blindness: lead your partner somewhere dark and lay a cool cloth over their closed eyes.
+- Cold feet and frostbite: fill a basin and use a thermometer to get the water between 99°F and 104°F, so you know how "warm, not hot" feels.
+- Frostnip: warm your own cold fingers in your own armpit, and say when you'd leave frozen toes alone.
 
 @item 3h | Rubs, blisters and punctures (3h to 3j)
 @todo for each of these, describe the signs, show the first aid and explain the prevention: 3h abrasions such as chafing and rope burns; 3i blisters on hands, feet, buttocks and shoulders; 3j puncture wounds from splinters, rope splinters, nails and fish hooks.
 |Problem|Signs|First aid|Prevention|
-|Chafing and rope burn (3h)|Red, stinging, raw skin|Stop the rubbing. Wash gently, pat dry, then a thin layer of petroleum jelly. Cover a raw rope burn like a scrape. Cool a hot rope burn first|Dry, smooth, wicking clothes; gloves for rope; let go of a running rope|
+|Chafing and rope burn (3h)|Stinging, raw skin that looks red, purple or darker than the skin around it|Stop the rubbing. Wash gently, pat dry, then a thin layer of petroleum jelly. Cover a raw rope burn like a scrape. Cool a hot rope burn first|Dry, smooth, wicking clothes; gloves for rope; let go of a running rope|
 |Blister (3i): heels, hands, a bike or saddle seat, pack-strap shoulders|A hot spot, then a bubble of clear fluid|Stop at the hot spot. Clean it, leave it whole, and ring it with a moleskin donut|Shoes broken in, dry socks, gloves for tools, padded and adjusted straps, bike shorts|
 |Splinter, rope splinter (3j)|A sliver you can see or feel|Wash. Pull it out with clean tweezers at the same angle it went in. Wash again and cover|Gloves for rough wood and old rope|
 |Nail or other deep puncture (3j)|A small, deep hole that hardly bleeds|If it's out: let it rinse well, cover it, and get care. If it's stuck deep: leave it in, pad around it, get help|Shoes at camp, boards with nails turned over or removed|
@@ -229,23 +270,28 @@ Puncture wounds can trap germs, and **tetanus** can get in that way. Know the da
 @src Cleveland Clinic: chafing | https://my.clevelandclinic.org/health/diseases/23517-chafing
 @src Mayo Clinic: object in the skin | https://www.mayoclinic.org/first-aid/first-aid-splinters/basics/art-20056604
 @src MedlinePlus: fishhook removal | https://medlineplus.gov/ency/article/000055.htm
+@show
+- Draw a dot on a heel and build a moleskin donut around it. Wash and cover a pretend rope burn.
+- Put a splinter in an orange and take it out with tweezers. Push a hook lightly into the peel, with an adult there, and back it out.
+- Tape a pencil to a shoe as the "nail," and pad around it so it can't move.
 
 @item 3k | Poison plants, bugs and stings (3k to 3o)
 @todo for each of these, describe the signs, show the first aid and explain the prevention: 3k rash from poisonous plants; 3l bites of chiggers, ticks, mosquitoes and biting gnats; 3m bee stings; 3n bites of spiders; 3o sting of a scorpion.
 !html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Drawings of poison ivy, poison oak and poison sumac leaves for comparison" loading="lazy"><figcaption>The oil on the leaves causes the rash. It also rides home on boots, tools and dogs.</figcaption></figure>
 |Problem|Signs|First aid|Prevention|
-|Poison ivy, oak, sumac (3k)|Itchy red streaks, bumps or blisters, hours to days later|Wash right away with dish soap or rubbing alcohol and lots of water, and wash clothes and gear. Cool cloths, calamine or hydrocortisone. Don't scratch. Go to the ER for trouble breathing, a swollen face, or a rash on the eyes, mouth or genitals. Never burn these plants, because the smoke can hurt your lungs|Know the leaves, long pants, gloves|
-|Chiggers (3l)|Groups of very itchy red bumps at the ankles, waist or skin folds, hours later|Wash well with soap, cool cloth, anti-itch cream|Avoid tall grass, repellent, tucked-in pants|
+|Poison ivy, oak, sumac (3k)|Itchy streaks, bumps or blisters, hours to days later; red on lighter skin, darker or purplish on darker skin|Wash right away with dish soap or rubbing alcohol and lots of water, and wash clothes and gear. Cool cloths, calamine or hydrocortisone. Don't scratch. Go to the ER for trouble breathing, a swollen face, or a rash on the eyes, mouth or genitals. Never burn these plants, because the smoke can hurt your lungs|Know the leaves, long pants, gloves|
+|Chiggers (3l)|Groups of very itchy bumps at the ankles, waist or skin folds, hours later|Wash well with soap, cool cloth, anti-itch cream|Avoid tall grass, repellent, tucked-in pants|
 |Tick (3l)|A small dark lump, stuck on|Fine tweezers, close to the skin, straight up, slow, no twisting. Wash. Save the tick in a bag. Watch for rash or fever|Repellent, permethrin on clothes (never on skin), middle of the trail, body check, shower within two hours|
-|Mosquitoes and biting gnats (3l)|Itchy bumps|Wash, wrapped cold pack, anti-itch cream|Repellent with DEET, picaridin or another EPA-registered ingredient; screens; empty standing water|
-|Bee sting (3m)|Sharp pain, a raised red or pale spot, sometimes a stinger|**Get the stinger out as fast as you can.** Wash, wrapped cold pack, watch for an allergic reaction|Shoes on, cover sweet drinks, stay calm, don't swat|
+|Mosquitoes and biting gnats (3l)|Itchy, raised bumps|Wash, wrapped cold pack, anti-itch cream|Repellent with DEET, picaridin or another EPA-registered ingredient; screens; empty standing water|
+|Bee sting (3m)|Sharp pain, a raised, swollen spot that's sore to touch, sometimes a stinger|**Get the stinger out as fast as you can.** Wash, wrapped cold pack, watch for an allergic reaction|Shoes on, cover sweet drinks, stay calm, don't swat|
 |Spider (3n)|Most: a sore bump. Black widow: cramps, sweating, belly pain. Brown recluse: mild at first, then a blister or a bull's-eye|Wash, wrapped cold pack, keep it raised and still. Get care for either of those two; call 911 for cramps, trouble breathing or whole-body signs|Shake out boots and gloves, look before you reach into woodpiles|
 |Scorpion (3o)|Burning pain, numbness, tingling. Danger signs: twitching, roving eyes, drooling, trouble breathing|Wash, wrapped cold pack, stay calm, get medical care or call Poison Help. Call 911 for danger signs|Shake out shoes and sleeping bags, no bare feet at night, gloves for rocks|
 **Sources differ on the stinger.** The Red Cross says a fingernail or tweezers. A CDC worker page says to scrape and never use tweezers. The American Heart Association says plucking or scraping are both fine, and that speed is what helps.
 No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with blood and you live where Lyme disease is common, call a doctor within 72 hours.
 @discuss Why might you wash your dog, your pack and your hiking poles after a day near poison ivy?
-@q Your friend was stung on the hand. The spot is sore, and now there are hives on their belly. Does that change anything?
+@q Your friend was stung on the hand. The spot is sore, and now there are hives (raised, itchy welts) on their belly. Does that change anything?
 @a Yes. Swelling right around a sting is normal. Hives somewhere else mean that the whole body is reacting. Watch their breathing, get their epinephrine if they have it, and call 911 if there's any swelling of the face, trouble breathing, throwing up or dizziness.
+@src Medical News Today: how rashes and stings look on lighter and darker skin | https://www.medicalnewstoday.com/articles/317999
 @src American Academy of Dermatology: poison ivy, oak and sumac | https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash
 @src CDC NIOSH: poisonous plants | https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html
 @src Nemours KidsHealth: chiggers | https://www.kidshealth.org/RadyChildrens/en/parents/chiggers.html
@@ -257,6 +303,10 @@ No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with
 @src CDC NIOSH: insects and scorpions | https://www.cdc.gov/niosh/outdoor-workers/about/insects-and-scorpions.html
 @src Red Cross: spider bites | https://www.redcross.org/take-a-class/resources/learn-first-aid/spider-bites
 @src Red Cross: scorpion stings | https://www.redcross.org/take-a-class/resources/learn-first-aid/scorpion-bites
+@show
+- Scrub your arms with dish soap as if you'd touched poison ivy, and say what else needs washing.
+- Glue a sesame seed to paper and lift it with fine tweezers, slow and straight up, like a tick.
+- Show how you'd get a stinger out fast, then ice it. Say which spider and scorpion signs mean 911.
 
 @item 3p | Animal, human and snake bites (3p and 3q)
 @todo for each of these, describe the signs, show the first aid and explain the prevention: 3p bite of a pet, a wild mammal or a human; 3q bite of a venomous snake.
@@ -272,13 +322,17 @@ No matches, nail polish or petroleum jelly on a tick. If a tick was swollen with
 - **Prevention:** boots and long pants, step onto logs and not over them, look before you reach or sit, use a light at night, and leave every snake alone.
 **Sources differ on position.** The Red Cross says to keep the bite lower than the heart. The CDC's worker safety page says a neutral, comfortable position. Both agree: keep it still, and get to a hospital.
 !play fa-serious
-@q A copperhead bit your friend a mile from the car. They feel fine and want to walk out. What's your plan?
+@q A copperhead bit your friend a mile from the road. They feel fine and want to walk out. What's your plan?
 @a Call 911 from right there and do what they say. Feeling fine now doesn't mean no venom. If help can't reach you, carry them if you can. If walking is the only choice, go slowly, with rests, and with someone at their side.
 @src CDC: rabies prevention | https://www.cdc.gov/rabies/prevention/index.html
 @src CDC: contact with bats | https://www.cdc.gov/rabies/bats/contact/
 @src Mayo Clinic: human bites | https://mayoclinic.org/first-aid/first-aid-human-bites/basics/art-20056633
 @src Red Cross: venomous snakebites | https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites
 @src CDC NIOSH: venomous snakes | https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html
+@show
+- Act out washing a bite, with a timer running, to feel how long 15 minutes is.
+- For the snakebite, keep your partner still, take off their watch, mark the edge of the "swelling" with washable marker and write the time.
+- Make the 911 call out loud.
 
 @section 4 | Bleeding | From a nosebleed to a tourniquet.
 
@@ -294,6 +348,9 @@ Call 911 if it's gushing, still bleeding after 15 minutes, or came with a head, 
 @a The blood goes down the throat, where it can choke you or make you throw up. It also hides how much you're bleeding.
 @src Red Cross: nosebleeds | https://www.redcross.org/take-a-class/resources/learn-first-aid/nosebleeds
 @src Mayo Clinic: nosebleeds | https://www.mayoclinic.org/first-aid/first-aid-nosebleeds/basics/art-20056683
+@show
+- Sit down, lean forward and pinch your own nose, or talk a partner through it. Hold for the full time by the clock.
+- Say what would make you call 911.
 
 @item 4b | Scratches, scrapes and shallow cuts
 @todo describe the signs of an open wound with mild or moderate bleeding, show the first aid and explain the prevention.
@@ -301,12 +358,15 @@ Call 911 if it's gushing, still bleeding after 15 minutes, or came with a head, 
 - **First aid:** gloves on. Press with clean gauze until it stops. Rinse the wound with clean running water, enough to wash out every bit of grit. Wash around it with soap. A thin layer of petroleum jelly or antibiotic ointment, then a bandage. Change it every day.
 - Skip hydrogen peroxide, iodine and alcohol in the wound. They hurt healthy tissue.
 - **Get care for** a cut that gapes, is deep, won't stop, has dirt you can't rinse out, or is on the face or over a joint.
-- **Watch for infection:** more redness, warmth, swelling, pus, red streaks, fever.
+- **Watch for infection:** more pain, warmth or swelling, pus, a fever, or streaks spreading from it (red on lighter skin, darker or purplish on darker skin).
 - **Prevention:** cut away from yourself, sharp knives, closed shoes, gloves for work.
 @q You're on a trail with one liter of drinking water and a gritty knee. Would you use some of it on the knee?
 @a Yes, if you can refill. Water that's safe to drink is safe for a wound, and rinsing is the best way to prevent infection. Poke a pinhole in a clean plastic bag to make a stream.
 @src Red Cross: wounds | https://www.redcross.org/take-a-class/resources/learn-first-aid/wounds
 @src Red Cross: wilderness and remote first aid guide | https://www.redcross.org/content/dam/redcross/training-services/no-index/wilderness-remote-first-aid-erg.pdf
+@show
+- With your partner's OK, draw a scrape on their arm with washable marker. Gloves on, press, rinse, wash around it and bandage it.
+- Use enough clean water to wash the marker away. That's how much rinsing grit takes.
 
 @item 4c | Severe bleeding
 @todo describe the signs of an open wound with severe bleeding, such as a deep cut on an arm or leg, show the first aid and explain the prevention.
@@ -323,6 +383,9 @@ If something is stuck in the wound, leave it in and press on both sides of it. I
 @a Leave it. Pulling it off can break up the clot that's forming. Add another pad on top, press harder, and make sure that you're right over the source.
 @src Red Cross: life-threatening external bleeding | https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external
 @src Mayo Clinic: severe bleeding | https://www.mayoclinic.org/first-aid/first-aid-severe-bleeding/basics/ART-20056661
+@show
+- Press with your full weight on a rolled towel, not on a person, and add a second pad when your counselor says "it soaked through."
+- Then tie a snug pressure bandage on your partner and check their fingers or toes.
 
 @item 4d | Tourniquets
 @todo tell when it is and isn't appropriate to use one or more tourniquets, list the benefits and dangers, and demonstrate applying one **without tightening it.**
@@ -333,21 +396,28 @@ If something is stuck in the wound, leave it in and press on both sides of it. I
 |Part of the arm or leg is gone|A snakebite, ever|
 **Use a second one** above the first, closer to the heart, if the first is as tight as it will go and blood still flows.
 - **Benefits:** stops deadly bleeding quickly, and frees your hands for other people or for CPR.
-- **Dangers:** it hurts a lot. It cuts off all blood to the limb, so nerves and muscle can be damaged, and the risk rises with time. Cleveland Clinic says it can usually stay on for up to two hours without lasting harm.
+- **Dangers:** it hurts a lot. It cuts off all blood to the limb, so nerves and muscle can be damaged, and the risk rises with time. Cleveland Clinic and a 2023 medical review both say that under **two hours** is usually safe, and that the risk of lasting harm climbs after that. Another review found no firm limit that all experts agree on. So don't take it off at two hours. Get help fast, and write down the time.
 Once it's on, only medical staff take it off or loosen it. Write the time where they'll see it.
+!play fam-tq
 **Homemade ones:** Mayo Clinic says to use only a manufactured tourniquet that you're trained on, and not a belt or scarf. The Red Cross wilderness guide recommends a manufactured one too, but describes a band 1 to 2 inches wide, tightened with a stick, for when nothing else will stop the bleeding and help is far away. Never use rope, cord or wire. Hard pressure is something you always have with you.
 @discuss Losing a limb is terrible, and so is bleeding to death. How would you explain that choice to a scared friend?
 @q The tourniquet has stopped the bleeding. Twenty minutes later your patient says it's agony and begs you to loosen it. What do you do?
 @a Leave it. Pain is expected. Loosening it can restart deadly bleeding. Tell them why, stay with them, and tell 911 what time it went on.
 @src Red Cross: how to apply a tourniquet | https://www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet
 @src Cleveland Clinic: tourniquet | https://my.clevelandclinic.org/health/treatments/tourniquet
+@src National Library of Medicine: tourniquet conversion and time limits | https://pmc.ncbi.nlm.nih.gov/articles/PMC10662576/
+@src National Library of Medicine: review of tourniquet nerve injuries | https://pmc.ncbi.nlm.nih.gov/articles/PMC9440764
 @src Ohio State University: tourniquets | https://health.osu.edu/health/general-health/tourniquet
+@show
+- Put a real or training tourniquet on your partner's arm or leg, 2 to 3 inches above a pretend wound, and talk through every step. **Stop before you tighten it.**
+- To feel the rod turn, use a rolled towel or a pool noodle, never a person.
+- Ask your counselor which kind you'll be handed, so you can practice with the same one.
 
 @section 5 | Breathing emergencies | Every minute counts.
 
 @item 5a | Choking
 @todo describe the signs of choking, show the first aid and explain the prevention.
-**Ask, "Are you choking?"** If they can cough, talk or cry, let them cough and stay close. If they can't, or they squeak, turn blue or gray, or hold their throat, act now.
+**Ask, "Are you choking?"** If they can cough, talk or cry, let them cough and stay close. If they can't, or they squeak, hold their throat, or their lips or gums look blue or gray, act now.
 !html <figure class="fig"><img src="assets/fig/fam-choking.svg" alt="Two panels. First, a helper stands to the side with one arm across the person's chest, bends them forward and strikes between the shoulder blades with the heel of the hand. Second, the helper stands behind with a fist just above the navel and pulls in and up" loading="lazy"><figcaption>The American Heart Association added back blows for adults and older children in 2025. The Red Cross already taught them.</figcaption></figure>
 1. Have someone call 911.
 2. **5 back blows.** Stand to the side, bend them forward at the waist, one arm across the chest, and hit firmly between the shoulder blades with the heel of your hand.
@@ -359,11 +429,14 @@ Once it's on, only medical staff take it off or loosen it. Write the time where 
 - **You're alone:** call 911, then thrust with your own fist or lean hard over a chair back or railing.
 Anyone who has choked should be checked by a doctor afterward, because the blockage or the thrusts can cause injuries.
 **Prevention:** small bites, chew, don't talk or run with food in your mouth, cut up grapes and hot dogs for small children.
-@q Your friend is coughing hard, red in the face, with tears in their eyes. Do you start back blows?
+@q Your friend is coughing hard, with tears in their eyes. Do you start back blows?
 @a No. A strong cough moves more air than you can. Stay right there and tell them to keep coughing. Start when the cough gets weak or silent.
 @src Red Cross: adult and child choking | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-child-choking
 @src MedlinePlus: choking | https://medlineplus.gov/ency/article/000049.htm
 @src American Heart Association: 2025 CPR guideline facts | https://newsroom.heart.org/facts/cpr-cardiopulmonary-resuscitation-and-updated-guidelines-2025
+@show
+- On a partner, only show where your hands and feet go. **Never do real back blows or thrusts on someone who isn't choking.**
+- Do the full 5 and 5 on a choking manikin or training vest. Your CPR class may have one.
 
 @item 5b | Asthma attack
 @todo describe the signs of an asthmatic attack, show the first aid and explain the prevention.
@@ -375,13 +448,16 @@ Anyone who has choked should be checked by a doctor afterward, because the block
 @a Medicine is prescribed for one person. Sit them up, keep them calm, send two people for their own inhaler, and call 911. The operator can tell you whether to use another person's.
 @src Red Cross: asthma attack | https://www.redcross.org/take-a-class/resources/learn-first-aid/asthma-attack
 @src Cleveland Clinic: asthma attack | https://my.clevelandclinic.org/health/diseases/asthma-attack
+@show
+- Sit your partner up and coach them through each step with an empty trainer inhaler and spacer, or a pretend one.
+- Never use anyone's real medicine for practice.
 
 @item 5c | Anaphylaxis
 @todo describe the signs of anaphylaxis from an insect bite or sting, or from a food or product allergy, show the first aid and explain the prevention.
 Anaphylaxis is a whole-body allergic reaction that can kill within half an hour. Common causes are medicines, foods such as peanuts, tree nuts, shellfish and milk, and insect stings.
-- **Signs:** hives or flushing, swelling of the face, lips or tongue, wheezing or a hoarse voice, throwing up, a weak and fast pulse, dizziness or fainting.
+- **Signs:** hives (raised, itchy welts that can be red, purplish, gray or the color of their skin), hot or flushed skin, swelling of the face, lips or tongue, wheezing or a hoarse voice, throwing up, a weak and fast pulse, dizziness or fainting.
 - **First aid:** **epinephrine right away**, and 911. One person helps with the medicine while another calls. If you're alone, medicine first.
-1. Help them use their own auto-injector: safety cap off, press firmly on the **outer middle of the thigh**, through clothes if needed, until it clicks. Hold it 3 seconds, or as its label says. There's also a nasal spray version.
+1. Help them use their own auto-injector: safety cap off, press firmly on the **outer middle of the thigh**, through clothes if needed, until it clicks. **Hold it there as long as its own label says.** The American Academy of Pediatrics lists 3 seconds for EpiPen and most generics, 2 for Auvi-Q and 10 for generic Adrenaclick. There's also a nasal spray version.
 2. Have them lie down and stay still. If breathing is hard, let them sit up.
 3. Note the time. If they're no better in 5 to 10 minutes and help isn't there, give a second dose if they have one.
 4. They must go to the hospital even if they feel fine. It can come back.
@@ -390,8 +466,13 @@ An allergy pill takes an hour or two to work and can't open a swelling airway. I
 @q Someone with a peanut allergy ate a cookie. They have hives and a scratchy throat but say, "Let's wait and see." What do you say?
 @a "Let's not." Two parts of the body are reacting. Epinephrine early works best, and waiting is the mistake people regret. Help them use it, and call 911.
 @src Red Cross: allergic reaction and anaphylaxis | https://www.redcross.org/take-a-class/resources/learn-first-aid/allergic-reaction-anaphylaxis
+@src American Academy of Pediatrics: how to use each auto-injector | https://healthychildren.org/English/health-issues/injuries-emergencies/Pages/How-to-Use-an-Epinephrine-Auto-Injector.aspx
+@src Allergy and Asthma Network: hives on skin of color | https://allergyasthmanetwork.org/chronic-urticaria/cu-skin-of-color/
 @src American Family Physician: anaphylaxis | https://www.aafp.org/pubs/afp/issues/2020/0915/p355.html
 @src Mayo Clinic: anaphylaxis | https://www.mayoclinic.org/first-aid/first-aid-anaphylaxis/basics/ART-20056608
+@show
+- Press a trainer auto-injector (no needle, no medicine) on the outer thigh and count the seconds on its label out loud. No trainer? Use a capped marker.
+- Run it with a helper: one calls 911 while the other helps with the medicine. Then act out the second dose.
 
 @item 5d | Inhalation injuries
 @todo describe the signs of inhalation injuries, show the first aid and explain the prevention.
@@ -404,6 +485,9 @@ These come from breathing smoke, hot gas, chemical fumes or **carbon monoxide**,
 @src MedlinePlus: carbon monoxide poisoning | https://medlineplus.gov/ency/article/002804.htm
 @src UMass Memorial Health: smoke inhalation | https://www.ummhealth.org/health-library/smoke-inhalation
 @src Red Cross: poison exposure | https://www.redcross.org/take-a-class/resources/learn-first-aid/poison-exposure
+@show
+- Start outside the door. Say what you see and smell, and whether it's safe, before you move.
+- Walk your partner out to fresh air, call 911 out loud, and say when you'd start CPR.
 
 @item 5e | Altitude sickness
 @todo describe the signs of altitude sickness, show the first aid and explain the prevention.
@@ -416,13 +500,16 @@ Sleeping at 8,000 feet or higher, and for some people lower, can make you sick u
 @q On day two at 10,000 feet, a Scout has a headache and can't walk heel to toe in a straight line. Is that still a "rest and see" problem?
 @a No. Losing balance is a warning sign of swelling in the brain. Start down right away with two people helping, and call for rescue.
 @src CDC Yellow Book: high-altitude travel | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+@show
+- Ask your partner the questions: headache, stomach, tired, dizzy? Then have them walk heel to toe in a straight line.
+- Tell the group your call, stop, rest or go down now, and help your partner start down.
 
 @section 6 | Loss of consciousness | Why people pass out, and what to do.
 
 @item 6a | Fainting
 @todo describe the signs of fainting, show the first aid and explain the prevention.
 Fainting is a short blackout when too little blood reaches the brain.
-- **Signs:** pale, sweaty, dizzy, "everything's going gray," then a collapse. They usually wake up within a minute.
+- **Signs:** dizzy, sweaty, sick to the stomach, cool skin that may look pale or ashen, "everything's going gray," then a collapse. They usually wake up within a minute.
 - **If someone feels faint:** have them lie down, or sit with their head between their knees. Tensing leg and arm muscles helps too.
 - **After a faint:** check breathing. Lay them flat. If nothing is injured, prop the legs up about 12 inches. Loosen tight clothes. Get up slowly.
 - **Call 911 if** they don't wake up within a minute, are hurt, or faint again. If you aren't sure why it happened, get them checked.
@@ -430,6 +517,9 @@ Fainting is a short blackout when too little blood reaches the brain.
 !play fam-alike
 @src Mayo Clinic: fainting | https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606
 @src Red Cross: fainting | https://www.redcross.org/take-a-class/resources/learn-first-aid/fainting
+@show
+- Agree with your partner on what you'll do. Then they say "I feel faint," and you help them lie down before they drop, and prop their legs on a pack.
+- Do it again as if they had already fallen: check breathing, look for injuries, loosen tight clothes, and get them up slowly.
 
 @item 6b | Hypoglycemia
 @todo describe the signs of hypoglycemia (low blood sugar), show the first aid and explain the prevention.
@@ -442,6 +532,9 @@ It mostly happens to people with diabetes who took their medicine but ate too li
 @a Yes. If it's low, sugar can save them. If it's high, that small amount won't do serious harm while you get help.
 @src CDC: treating low blood sugar | https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html
 @src Red Cross: diabetic emergencies | https://www.redcross.org/take-a-class/resources/learn-first-aid/diabetic-emergencies
+@show
+- Measure out real amounts: 4 ounces of juice, or 3 to 4 glucose tablets. Check that your partner can swallow before you hand it over.
+- Then do the round where they don't answer: nothing by mouth, 911, recovery position.
 
 @item 6c | Seizures
 @todo describe the signs of a seizure, show the first aid and explain the prevention.
@@ -455,11 +548,14 @@ It mostly happens to people with diabetes who took their medicine but ate too li
 @a How long it's been going on, and whether they've had seizures before. That's why you look at your watch first and for a medical ID second.
 @src Red Cross: seizures | https://www.redcross.org/take-a-class/resources/learn-first-aid/seizures
 @src American Heart Association: 2024 first aid guidelines | https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines
+@show
+- Look at your watch first. Clear the space, cushion the head and turn your partner on their side.
+- Your partner only has to lie there. Nobody needs to act out the shaking.
 
 @item 6d | Drug overdose and alcohol poisoning
 @todo describe the signs of drug overdose and alcohol poisoning, show the first aid and explain the prevention.
 Too much alcohol, and many drugs, slow breathing until it stops. **You don't have to know what someone took to call 911.**
-- **Signs:** can't be woken up; slow, shallow or stopped breathing; gurgling or snoring sounds; blue, gray or cold, clammy skin; tiny pupils; throwing up while asleep; a seizure.
+- **Signs:** can't be woken up; slow, shallow or stopped breathing; gurgling or snoring sounds; cold, clammy skin; lips, gums or nail beds that look blue or gray; tiny pupils; throwing up while asleep; a seizure.
 - **First aid:**
 1. Call 911. Tell the truth about what you saw. Most states have laws that may protect the person who calls for help.
 2. Not breathing, or only gasping? Start CPR.
@@ -475,6 +571,9 @@ Too much alcohol, and many drugs, slow breathing until it stops. **You don't hav
 @src CDC: about naloxone | https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html
 @src Red Cross: opioid overdose | https://www.redcross.org/take-a-class/resources/learn-first-aid/opioid-overdose
 @src University of Texas at Austin: alcohol overdose | https://healthyhorns.utexas.edu/alcohol-overdose.html
+@show
+- Tap, shout, call 911 and tell them what you see, check breathing, then use the recovery position.
+- Go through the naloxone steps with a trainer or an empty package, never with real medicine.
 
 @item 6e | Underwater hypoxic blackout
 @todo describe the signs of underwater hypoxic blackout, show the first aid and explain the prevention.
@@ -485,13 +584,16 @@ Your urge to breathe comes from carbon dioxide building up, not from running out
 @q Two good swimmers want to see who can swim the farthest underwater. A lifeguard is on duty. Is that safe enough?
 @a No. The blackout comes without a warning, and it looks like someone still swimming or resting. A lifeguard has only a very short time to notice. Race on the surface.
 @src CDC: dangerous underwater breath-holding | https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6419a3.htm
+@show
+- Do this one on dry land. **Never hold your breath underwater to show it.**
+- Shout for the guard, check breathing, call 911, and show CPR with breaths on a manikin, starting with 2 breaths.
 
 @item 6f | Cold water shock and drowning
 @todo describe the signs of cold water shock and drowning, show the first aid and explain the prevention.
 **Cold water shock** starts the second you hit cold water, long before you're cold through. You gasp, breathe wildly, and your heart races. If your head is under during that gasp, you breathe in water. It can happen in water as warm as 77°F, and it's as bad at 50 to 60°F as near freezing. Breathing trouble is worst in the first 2 to 3 minutes. Then your hands and arms weaken.
 - **If it's you:** float or hold on, keep your face out, and get control of your breathing. Then swim to safety, or pull your knees up and stay still to save heat.
 - **Drowning is usually quick and quiet.** Look for a mouth at water level, head tipped back, arms pressing down, no yelling, no kicking, not moving forward. The struggle may last less than a minute.
-- **First aid:** reach, throw or row. Go in only if you're trained. Call 911. If they aren't breathing, start CPR **with breaths**, because the problem is lack of oxygen. Red Cross guidance is 2 breaths first, then 30 pushes and 2 breaths. If you can't give breaths, push on the chest. Use an AED once they're out of the water and CPR is going.
+- **First aid:** reach, throw or row. Go in only if you're trained. Call 911. If they aren't breathing, start CPR **with breaths**, because the problem is lack of oxygen. The Red Cross teaches 2 breaths first, then 30 pushes and 2 breaths, over and over. The American Heart Association lets trained rescuers start with breaths or with pushes. If you can't give breaths, push on the chest. Use an AED once they're out of the water and CPR is going.
 - Take off wet clothes, warm them slowly, and send anyone who needed any rescue care to the hospital.
 - **Prevention:** life jacket on, buddy system, a guarded area, check the water temperature and not just the air, no alcohol.
 See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survival.html) for planning trips near water.
@@ -499,8 +601,13 @@ See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survi
 @a The water. At 52°F, cold shock hits right away and can take your breath before you can swim a stroke. Wear the life jacket.
 @src National Weather Service: cold water | https://weather.gov/safety/coldwater
 @src Virginia Department of Health: signs of drowning | https://www.vdh.virginia.gov/environmental-health/swim-healthy/drowning-prevention/
+@src Red Cross: basic life support card, 2025 | https://guidelines.redcross.org/wp-content/uploads/2025/12/BLS-ADULTS-AND-ADOLESCENTS.pdf
+@src American Heart Association: top things to know about drowning | https://professional.heart.org/en/science-news/2024-aha-and-aap-focused-update-on-special-circumstances-resuscitation-following-drowning/top-things-to-know
 @src American Heart Association: CPR with breaths after drowning | https://newsroom.heart.org/news/updated-guidance-reaffirms-cpr-with-breaths-essential-for-cardiac-arrest-following-drowning
 @src Red Cross: wilderness and remote first aid guide | https://www.redcross.org/content/dam/redcross/training-services/no-index/wilderness-remote-first-aid-erg.pdf
+@show
+- On dry land, reach or throw to a partner on the grass. Then check breathing and show CPR with breaths on a manikin.
+- If your counselor wants any part of it in the water, a lifeguard and a qualified adult have to be there.
 
 @item 6g | Lightning and electric shock
 @todo describe the signs of a lightning strike and electric shock, show the first aid and explain the prevention.
@@ -520,6 +627,9 @@ See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survi
 @src Merck Manual: lightning injuries | https://www.merckmanuals.com/home/injuries-and-poisoning/electrical-and-lightning-injuries/lightning-injuries
 @src Red Cross: lightning strike injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/lightning-strike-injury
 @src Mayo Clinic: electrical shock | https://www.mayoclinic.org/first-aid/first-aid-electrical-shocks/basics/art-20056695
+@show
+- Shock: lay an unplugged cord beside your partner. Show how you'd cut the power before you touch them.
+- Lightning: go straight to them, because they hold no charge. Check breathing, and do CPR on the manikin.
 
 @section 7 | Heart attack, CPR and AEDs | The skills most likely to save a life you know.
 
@@ -527,17 +637,17 @@ See [Orienteering](orienteering.html) and [Wilderness Survival](wilderness-survi
 @todo explain what a heart attack is.
 A heart attack happens when blood can't get to part of the heart muscle, usually because a clot blocks an artery that was already narrowed. Without oxygen, that muscle starts to die. Every minute saved keeps more of it alive.
 !html <figure class="fig"><img src="assets/fig/fam-heart.svg" alt="Two hearts side by side. Heart attack: a clot blocks an artery, and part of the muscle runs out of oxygen; the person is usually awake. Cardiac arrest: the electrical signal fails and the heart quivers; the person collapses and is not breathing" loading="lazy"><figcaption>People mix these two up. One can cause the other, and only one needs CPR.</figcaption></figure>
-@q A relative is awake, gray and holding their chest. Do they need CPR?
+@q A relative is awake, sweating and holding their chest. Do they need CPR?
 @a Not while they're awake and breathing. They need 911, rest and someone watching them. If they collapse and aren't breathing normally, start CPR right then.
 @src CDC: heart attack symptoms and recovery | https://cdc.gov/heart-disease/about/heart-attack.html
 
 @item 7b | Signs and first aid for a heart attack
 @todo describe the symptoms, the signs and the first aid for a heart attack.
-- **Chest** pressure, squeezing, fullness or pain for more than a few minutes, or that goes away and comes back.
+- **Chest** pressure, squeezing, fullness or pain for more than a few minutes, or that goes away and comes back. This is the most common sign in everybody.
 - Pain or aching in one or both arms, the shoulders, back, neck or jaw.
 - Short of breath, with or without chest pain.
-- Weak, light-headed, faint, cold sweat, sick to the stomach.
-- Women are more likely to have quieter signs, such as unusual tiredness or nausea.
+- Weak, light-headed, faint, cold sweat.
+**Signs that often get missed, in anyone:** unusual tiredness, an upset stomach or vomiting, an ache in the back or jaw, or trouble breathing with little or no chest pain. People with diabetes may feel no chest pain at all. Don't wait for the kind of heart attack you see in films.
 **What to do:**
 1. Call 911. Don't let them talk you out of it, and don't drive them yourself.
 2. Have them stop and rest however it's easiest to breathe. Loosen tight clothes.
@@ -547,6 +657,7 @@ A heart attack happens when blood can't get to part of the heart muscle, usually
 6. Stay, stay calm, and be ready for CPR.
 @q Why do so many people say, "It's only indigestion"?
 @a It can feel like pressure or burning rather than sharp pain, and nobody wants it to be true. If chest discomfort lasts more than a few minutes, let a professional decide. A false alarm is fine.
+@src American Heart Association: warning signs of a heart attack | https://www.heart.org/health-topics/heart-attack/warning-signs-of-a-heart-attack
 @src Red Cross: heart attack | https://www.redcross.org/take-a-class/resources/learn-first-aid/heart-attack
 @src CDC: heart attack symptoms and recovery | https://cdc.gov/heart-disease/about/heart-attack.html
 
@@ -565,7 +676,7 @@ If you aren't sure, start. The Red Cross says that chest pushes on someone who t
 
 @item 7d | CPR
 @todo show proper CPR technique on a training device your counselor approves.
-You need a real class or a counselor with a manikin for this one. Learn the numbers now, so that your hands can concentrate later. If kneeling or pushing is hard for your body, talk with your counselor early about how you'll do this one.
+You need a real class or a counselor with a manikin for this one. Learn the numbers now, so that your hands can concentrate later. If kneeling or pushing is hard for your body, talk with your counselor early about a different way to do the same skill.
 | |Adult or teen|Child, 1 to puberty|Baby under 1|
 |Where|Middle of the chest, lower half of the breastbone|Same, with one or two hands|Just below the nipple line, two thumbs with hands wrapped around, or the heel of one hand|
 |How deep|At least 2 inches|About 2 inches, a third of the chest|About 1 1/2 inches, a third of the chest|
@@ -580,6 +691,9 @@ You need a real class or a counselor with a manikin for this one. Learn the numb
 @discuss How could you keep the right speed without a beeper? Which song do you know at 110 beats a minute?
 @src Vanderbilt University Medical Center: high-quality CPR, 2025 guidelines | https://www.vumc.org/resuscitation-program/sites/default/files/public_files/BLS/Heartsaver/Heartsaver-CPR-AED-Summary-High-Quality-CPR%20Components-2025-Guidelines.pdf
 @src Mayo Clinic: CPR | https://www.mayoclinic.org/first-aid/cpr/basics/art-20056600
+@show
+- Do full rounds of 30 and 2 on the manikin until your counselor stops you. **Never push on a real person's chest for practice.**
+- Count out loud, and have someone watch that the chest comes all the way back up.
 
 @item 7e | What an AED does
 @todo explain how an automated external defibrillator (AED) is used.
@@ -609,6 +723,9 @@ Say each step out loud, as if you were running a team:
 @q The AED says, "No shock advised." Does that mean the person is okay?
 @a No. It means a shock won't fix this rhythm. Unless they're moving and breathing normally, go straight back to CPR.
 @src Red Cross: adult cardiac arrest | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-cardiac-arrest
+@show
+- Use a trainer AED and a manikin, with a helper who keeps pushing. No trainer? Cut pads out of paper and say the prompts yourself.
+- Don't open or switch on a public AED to practice. Ask your class or your school if they have a trainer.
 
 @item 7g | Where the AEDs are
 @todo find the usual locations of AEDs in public places in your community, by looking or with an app, and discuss why they were put there.
@@ -659,8 +776,8 @@ For each one, write down the place, the exact spot, the hours, and why someone c
 |Sprain|Pain, swelling and bruising at a joint; may feel loose|A joint that stays wobbly and sprains again, stiffness, a hidden fracture|
 |Fracture|Pain at one spot, swelling, a bend, grinding, can't put weight on it, a crack at the moment it happened|Bleeding inside, damaged nerves or blood vessels, infection in an open fracture, shock from a broken thigh, harm to a growing bone's growth plate|
 |Dislocation|Joint out of shape, severe pain, can't move it, numb or tingling below it|Pinched nerves or blood vessels, torn ligaments, happening again more easily|
-**Compartment syndrome** is a rare emergency in which swelling squeezes off the blood supply. Watch for pain that keeps getting worse, a very tight limb, numbness, or pale, cool skin.
-**Call 911 if** the part is bent or deformed, bone shows, it's numb, cold or pale, it's a thigh, hip, pelvis, head, neck or back, or you can't move them safely.
+**Compartment syndrome** is a rare emergency in which swelling squeezes off the blood supply. Watch for pain that keeps getting worse, a very tight limb, numbness, or skin that turns cool and pale or gray.
+**Call 911 if** the part is bent or deformed, bone shows, it's numb or cold, it's a thigh, hip, pelvis, head, neck or back, or you can't move them safely.
 @q Why do doctors want an X-ray of a bad "sprain" in a 13-year-old?
 @a Growing bones have growth plates near the joints, and those can break from the same twist that only sprains an adult's ankle. An injured growth plate can change how the bone grows.
 @src Red Cross: fractures | https://www.redcross.org/take-a-class/resources/learn-first-aid/fractures
@@ -674,14 +791,24 @@ For each one, write down the place, the exact spot, the hours, and why someone c
 - **Upper arm or collarbone:** sling plus a swathe around the chest to stop the swing. Tie it on the uninjured side, and not over the sore spot.
 - Never tie the knot right on the back of the neck. Pad it.
 !html <figure class="fig"><img src="assets/fig/fam-wraps.svg" alt="An ankle wrapped from the ball of the foot in figure eights up to above the ankle, with toes showing, and a wrist wrapped from the forearm in figure eights across the hand, with thumb and fingertips free" loading="lazy"><figcaption>Start at the end farthest from the heart on a leg, keep it smooth, and leave toes and fingertips showing.</figcaption></figure>
-**Cravat** means a triangular bandage folded into a long band. For an ankle, put the middle under the arch, cross it behind the ankle, cross again over the top of the foot, tuck each end under the band at the side, pull snug and tie in front. For a hand or wrist, put the middle across the palm, cross over the back of the hand, go around the wrist and tie.
+**Cravat** means a triangular bandage folded into a long band. It has no stretch, so it holds a joint still more than it squeezes.
+- **Ankle:** put the middle under the arch, cross the ends behind the ankle, cross them again in front, tuck each end under the band at its side, pull snug and tie in front. If they have to walk out, wrap right over the boot. It's a good brace, and it may not go back on.
+- **Hand or wrist:** put the middle across the palm, cross the ends over the back of the hand, bring them around, and tie at the wrist.
+Handbooks tie cravats in slightly different ways. Learn the one your counselor teaches. What matters is that it's snug, it crosses the joint, and the blood still flows.
 **Always check afterward:** press on a nail and watch the color return within about 2 seconds, ask what they feel, and have them wiggle.
 !play r-bandage
+!play p-bandage
 @q Ten minutes after you wrapped it, your friend's toes tingle. They say it feels "nice and tight." What now?
 @a Unwrap it and start again, looser. Tingling means nerves or blood flow are being squeezed. Snug support doesn't tingle.
 @src MedlinePlus: how to make a sling | https://medlineplus.gov/ency/article/000017.htm
 @src NewYork-Presbyterian: wrapping a sprained ankle | https://nyp.org/healthlibrary/shorts/document/zm2802
-@src UPMC: wrapping a sprained wrist | https://share.upmc.com/2017/01/how-to-wrap-a-wrist-sprain/
+@src UPMC: wrapping a sprained wrist | https://www.upmc.com/healthbeat/orthopaedics/wrap-wrist-ankle-sprain
+@src Scouting America: First Aid merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
+@src War Department field manual on bandaging, 1944: cravats for the ankle and palm | https://collections.nlm.nih.gov/ocr/nlm:nlmuid-1308019R-bk
+@show
+- Tie the sling three ways on a willing partner: over a splinted forearm, and with a swathe for an upper arm and for a collarbone.
+- Wrap an ankle and a wrist twice each, once with an elastic wrap and once with a cravat.
+- After every one, check warmth, feeling and movement. If it tingles, take it off right away.
 
 @item 8e | Splinting
 @todo demonstrate the right way to handle and splint suspected closed or open fractures or dislocations of: (1) a finger and a toe; (2) a forearm or wrist; (3) an upper leg; (4) a lower leg or ankle.
@@ -694,17 +821,23 @@ For each one, write down the place, the exact spot, the hours, and why someone c
 6. Tie above and below the injury, never on it. Snug, not tight.
 7. Check warmth, feeling and movement again, and keep checking. Swelling makes a good splint tight.
 |Where|How|
-|Finger or toe|Put gauze between it and its neighbor, then tape the two together above and below the sore spot. A craft stick works for a finger|
+|Finger or toe|Put gauze between it and its neighbor, then tape the two together above and below the sore spot. Keep a finger slightly bent, the way it rests, and never taped out straight. If there's no tape, have them hold a ball of soft cloth and wrap the whole hand|
 |Forearm or wrist|Rolled magazine or padded board from the elbow to the palm. Roll of gauze in the hand. Then a sling|
-|Upper leg|**A 911 call.** A broken thigh can bleed a lot inside. Don't move them, and treat for shock. If rescue is far off, put thick padding between the legs and tie the hurt leg to the good one, or use one long padded board outside, from armpit to foot, and one inside. Many hands lift together|
+|Upper leg|**A 911 call.** A broken thigh can bleed a lot inside. Don't move them, and treat for shock. If rescue is far off or you must move them: two padded boards, one outside from the armpit to the heel and one inside from the crotch to the heel, tied above and below the break. Then tie the legs together. No boards? Put thick padding between the legs and tie the hurt leg to the good one. Many hands lift together|
 |Lower leg or ankle|Padding and something stiff on both sides from above the knee to past the foot, or a sleeping pad or pillow wrapped around and tied. Leave the toes showing|
 !play fam-splint
-@q You splinted a forearm, and the fingers were fine. Half an hour later they're cool and pale. What happened, and what do you do?
-@a The arm swelled inside the ties. Loosen them, check again, and keep the hand a little above the elbow. If the color and feeling don't come back, it's a 911 emergency.
+@q You splinted a forearm, and the fingers were fine. Half an hour later they're cool and tingling. What happened, and what do you do?
+@a The arm swelled inside the ties. Loosen them, check again, and keep the hand a little above the elbow. If the warmth and feeling don't come back, it's a 911 emergency.
 @src MedlinePlus: how to make a splint | https://medlineplus.gov/ency/article/000040.htm
 @src Mayo Clinic: fractures | https://www.mayoclinic.org/first-aid/first-aid-fractures/basics/art-20056641
-@src Navy corpsman manual: splinting a thigh fracture | https://medical.tpub.com/14295/css/Thigh-Fracture-188.htm
-@src Oregon Health & Science University: improvised splints | https://www.ohsu.edu/sites/default/files/2022-08/OM22-4-Behnke.pdf
+@src Scouting America: First Aid merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
+@src San Francisco EMS: splinting, 2026 | https://media.api.sf.gov/documents/EMSA-Splinting-Final-110-1-2026.pdf
+@src Red Cross: wilderness and remote first aid guide | https://www.redcross.org/content/dam/redcross/training-services/no-index/wilderness-remote-first-aid-erg.pdf
+@src Army Study Guide: first aid for a suspected fracture | https://armystudyguide.com/content/SMCT_CTT_Tasks/Skill_Level_1/0818311034-sl1-perform-fi.shtml
+@show
+- Splint each of the four areas on a partner. Have them say "ouch" every time you move the hurt part.
+- For the thigh, get helpers, two padded boards and wide ties, and do the lift together.
+- Do one as an open fracture: cover the pretend wound first, and never press on the "bone."
 
 @section 9 | Head, neck and back | Injuries you can't see.
 
@@ -716,7 +849,7 @@ For each one, write down the place, the exact spot, the hours, and why someone c
 - **Complications:** bleeding or swelling in the brain, paralysis, trouble breathing, shock, long-lasting headaches or memory trouble, death.
 - **Prevention:** seat belts every ride, a helmet that fits, spotters, feet first into water you don't know, no climbing without a belay, falls cleared out of the campsite.
 @q A Scout crashes a bike. The helmet is cracked, but they say they feel fine. What does the helmet tell you?
-@a That a big force reached the head. Treat it as a possible head and neck injury, watch them closely, tell a parent, get them checked, and replace the helmet.
+@a That a big force reached the head. Treat it as a possible head and neck injury, watch them closely, tell their parent or guardian, get them checked, and replace the helmet.
 @src Red Cross: head, neck and spinal injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/head-neck-spinal-injury
 @src MedlinePlus: head injury first aid | https://medlineplus.gov/ency/article/000028.htm
 
@@ -725,7 +858,7 @@ For each one, write down the place, the exact spot, the hours, and why someone c
 A **concussion** is a brain injury from a bump, blow or jolt that makes the brain move fast inside the skull. Most people with one never pass out.
 - **You may notice:** dazed, clumsy, slow to answer, asks the same question again, can't remember the hit.
 - **They may feel:** headache, dizzy, sick to the stomach, bothered by light or noise, foggy, sad or cranky, sleepy. Signs can show up hours or days later.
-**First aid:** stop the activity right away. **When in doubt, sit them out.** No going back in that day. Tell a parent or leader. Stay with them and watch for danger signs. See a health care provider.
+**First aid:** stop the activity right away. **When in doubt, sit them out.** No going back in that day. Tell a parent, guardian or leader. Stay with them and watch for danger signs. See a health care provider.
 > Call 911 for any danger sign: a headache that gets worse and won't go away, throwing up again and again, one pupil bigger than the other, slurred speech, weakness or numbness, a seizure, not knowing people or places, getting more confused, passing out, or being hard to wake.
 **Recovery:** a day or two of taking it easy, less screen time, then light activity such as short walks. Most kids are back at school in a day or two and feel better in 2 to 4 weeks. Sports come back in steps, only when a provider says so. A second hit too soon can be very dangerous.
 @discuss A teammate begs you not to tell the coach about their headache. What do you do, and what do you say to them?
@@ -747,6 +880,9 @@ A roller bandage wrapped around the head like a sweatband works too.
 @src MedlinePlus: head injury first aid | https://medlineplus.gov/ency/article/000028.htm
 @src HealthLink BC: stopping bleeding from a head wound | https://healthlinkbc.ca/healthwise/how-stop-bleeding-head-wound
 @src Navy corpsman manual: triangular bandage for the head | https://medical.tpub.com/14295/css/Figure-312-Triangular-Bandage-For-The-Head-121.htm
+@show
+- Ask first. With your partner sitting down, put on gloves, hold a pad on the "wound," and tie the triangle. It should stay on when they turn their head a little.
+- Then your counselor says, "The skull feels soft." Show what you'd do differently.
 
 @item 9d | Suspected neck or back injury
 @todo demonstrate first aid for a suspected neck or back injury.
@@ -760,6 +896,9 @@ A roller bandage wrapped around the head like a sweatband works too.
 @a Yes. Without oxygen they'll die in minutes. Tip the head as little as you can, or lift the jaw forward if you're trained, and do CPR on their back.
 @src Mayo Clinic: spinal injury | https://www.mayoclinic.org/first-aid/first-aid-spinal-injury/basics/art-20056677
 @src Red Cross: head, neck and spinal injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/head-neck-spinal-injury
+@show
+- Come up from the front, kneel and hold your partner's head still for five minutes. You'll learn why helpers trade off.
+- With your counselor watching, roll a healthy partner as one piece on a mat. The person at the head gives the count.
 
 @section 10 | Moving people | Usually don't. Sometimes you must.
 
@@ -789,6 +928,9 @@ Drag headfirst, in a straight line, and as close to the ground as you can.
 @q You're alone with a friend whose ankle is badly sprained, a quarter mile from the road, in good weather. What would you choose?
 @a A walking assist, slowly, with rests, or sending for help if it hurts too much. A drag would be miserable over that distance, and nothing is chasing you.
 @src Colorado Mountain Club: patient relocation options | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
+@show
+- Have your counselor describe a patient, a distance and the helpers you have. Choose a method, say why, then do it.
+- Practice on grass or mats, with someone about your size who has said yes, and an adult close by.
 
 @item 10c | Out of a smoke-filled room
 @todo with your counselor and other Scouts, show how you'd move someone out of a smoke-filled room, first alone and then with a partner.
@@ -797,27 +939,36 @@ Smoke rises, so the best air is near the floor. **Stay low, and move fast.**
 - **With a partner:** each grab the clothes at one shoulder and crawl backward together, or both pull the blanket.
 - In real life, **don't go back into a burning building.** Get out, stay out, call 911, and tell the firefighters where the person is. This skill is for someone who's right beside you.
 - Feel doors with the back of your hand before opening them. Close doors behind you.
-Practice on a smooth floor, with an adult watching, and no real smoke.
+Practice on a smooth floor, with an adult watching, and no real smoke. The rehearsal below covers this one and 10d.
+!play p-carry
 @q Why drag, when carrying looks so much more heroic?
 @a Standing up puts both of you in the hottest, most poisonous air. A drag keeps your heads low, takes less strength, and needs no setup.
 @src Montgomery County Fire and Rescue: lifting and moving patients | https://www.montgomerycountymd.gov/mcfrs-psta/Resources/Files/EMTMod1/ch03_Lifting_and_moving.pdf
 @src UMass Memorial Health: smoke inhalation | https://www.ummhealth.org/health-library/smoke-inhalation
+@show
+- With an adult there, use a smooth floor and lights on, no smoke. Hang a string at waist height and keep both your heads under it.
+- Do it alone, then with a partner. Lift under the shoulders, not by the neck of the shirt.
 
 @item 10d | Twenty-five yards with a sprained ankle
 @todo with your counselor and other Scouts, move a person with a sprained ankle at least 25 yards, first alone and then with a partner.
 Twenty-five yards is a bit shorter than a basketball court is long, or about 30 big steps. Wrap the ankle first.
-- **Alone:** walking assist. Stand on the **hurt side**. Their arm goes over your shoulders, you hold that wrist, and your other arm goes around their waist. Step together: hurt foot and your inside foot at the same time. A piggyback works for someone you can lift easily who can hold on.
-- **With a partner:** a helper on each side, or a two-person seat. Squat facing each other, grip each other's wrists to make a seat, and have them sit and hold your shoulders. Lift on a count, and walk in step.
-Pick someone about your own size, clear the path, and stop if anybody's back complains. If lifting or walking the distance isn't something your body does, ask your counselor before the meeting how you'll show this one.
+- **Alone:** walking assist. Stand on the **hurt side**, so you take the place of the sore foot. Their arm goes over your shoulders, you hold that wrist, and your other arm goes around their waist. Step together: hurt foot and your inside foot at the same time. St. John Ambulance teaches the hurt side. The First Aid pamphlet shows the same hold without naming a side, so if your counselor teaches it another way, ask why. A piggyback works for someone you can lift easily who can hold on.
+- **With a partner:** a helper on each side, or a four-handed seat for someone who's awake and can hold on. Face each other. Each of you grips your own left wrist, then your partner's right wrist, to make a square. Squat, have them sit and hold your shoulders, lift on a count, and walk in step.
+Pick someone about your own size, clear the path, and stop if anybody's back complains. If lifting or walking the distance isn't something your body does, ask your counselor before the meeting what other way you could show the same skill.
+@src St. John Ambulance Canada: first aid reference guide | https://sja.ca/sites/default/files/2025-04/SJA-First-Aid-Reference-Guide-English.pdf
+@src Scouting America: First Aid merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
 @src St John Ambulance Victoria: moving a casualty | https://www.stjohnvic.com.au/news/moving-casualty/
 @src Colorado Mountain Club: patient relocation options | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
+@show
+- Measure 25 yards and clear the path. Do the walking assist first, then trade in your partner for the seat carry.
+- Say your count out loud every time, and set the person down before anyone gets tired.
 
 @item 10e | Improvise a stretcher
 @todo with helpers working under your direction, make a stretcher from what you have and carry someone who is presumed unconscious at least 25 yards.
 You're the leader here, so your voice is the most important tool.
 **Three stretchers that work**
 - **Jackets:** button or zip three strong jackets, turn the sleeves inside out, and slide a pole through each side.
-- **Blanket or tarp and two poles:** put one pole a third of the way across, fold the cloth over it, put the second pole down leaving room for the person, and fold the rest over both. Their weight holds it.
+- **Blanket or tarp and two poles:** lay the first pole across, about two-fifths of the way over, and fold the short part over it. Lay the second pole on top, about 6 inches in from the edge of that flap. Fold the rest of the blanket back over the second pole. The person's weight holds it all in place. Books put the first pole anywhere from a third to halfway across. Check two things: the cloth is double under the person, and the poles are wider apart than their shoulders.
 - **No poles:** roll the edges of a strong blanket tightly toward the person, and have six or more people grip the rolls.
 **Then**
 1. **Test it** with a healthy person, a few inches off the ground.
@@ -828,10 +979,16 @@ You're the leader here, so your voice is the most important tool.
 @discuss What would you change if you had to carry the stretcher for a mile instead of 25 yards?
 @q Why is "one, two, three, lift" worth settling before you start?
 @a Half of your team may lift on "three," and half after it. Say it once: "We lift on three." If one corner rises late, the patient rolls off.
+@src Scouting America: First Aid merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
+@src Army course: blanket and pole litter | https://armyintelligence.tpub.com/IS0877/Make-A-Blanket-And-Pole-Improvised-Litter-190.htm
 @src The Art of Manliness: improvised stretchers | https://www.artofmanliness.com/skills/manly-know-how/make-improvised-stretcher/
 @src Navy dental technician manual: improvised stretchers | https://medical.tpub.com/10669-c/css/Improvised-Stretchers-177.htm
 @src Colorado Mountain Club: patient relocation options | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
 @src Princeton University Outdoor Action: emergency procedures | https://www.princeton.edu/~oa/safety/emergency.shtml
+@show
+- Build it, then test it a few inches off the ground with an awake, healthy volunteer.
+- Your job is to talk, not lift. Give every order yourself, and keep one adult walking alongside.
+- The patient stays limp and quiet, but can say "stop" at any time.
 
 @section 11 | Heat and cold | Too much of either is an emergency.
 
@@ -842,11 +999,14 @@ You're the leader here, so your voice is the most important tool.
 |Signs|**Thirsty**, dry mouth, **dark, little urine**, headache, tired, dizzy, cranky|**Not thirsty**, bloated, headache, sick to the stomach, tired. Urine color can't rule it out|
 |First aid|Shade, rest, small sips often of water, a sports drink or oral rehydration mix|Shade, rest, **stop the water**, salty snacks|
 |Call 911|Signs of shock, confused, no urine, can't keep fluids down|Confused, collapses, seizure, keeps throwing up|
-|Prevention|Carry enough, start the day hydrated, drink when you're thirsty, check your urine: pale is good|Don't force water. Eat salty food on long, hot days|
+|Prevention|Carry enough, start the day hydrated, drink when you're thirsty, check your urine: light yellow is good|Don't force water. Eat salty food on long, hot days|
 @q Two hikers have headaches and feel sick. How would you tell which one needs water?
 @a Ask how much they drank, what they ate, and whether they're thirsty. Little water, thirsty, dark urine: they need fluids. Bottle after bottle, not thirsty, bloated: stop the water, give salty food and watch them closely. If you can't tell, or either one is confused, get medical help.
 @src Red Cross: dehydration | https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration
 @src American Family Physician: exercise-associated hyponatremia | https://www.aafp.org/pubs/afp/issues/2021/0215/p252.html
+@show
+- Thirsty hiker: get your partner into shade and hand over small sips of water or a sports drink.
+- Hiker who drank too much: take the bottle, offer a salty snack, and say which signs mean 911.
 
 @item 11b | Heat cramps and sore muscles
 @todo describe the signs of heat cramps and muscle pain after exertion, show the first aid and explain the prevention.
@@ -858,10 +1018,13 @@ You're the leader here, so your voice is the most important tool.
 - **Prevention:** build up slowly over days, drink and eat something salty, rest in the shade, warm up.
 @src Red Cross: heat exhaustion and heat cramps | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
 @src CDC NIOSH: heat-related illnesses | https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+@show
+- Stretch and rub a pretend cramp in your own calf, slowly, then coach a partner through the same thing.
+- Hand over a sports drink, and say how long you'd wait before they go back to work.
 
 @item 11c | Heat exhaustion
 @todo describe the signs of heat exhaustion, show the first aid and explain the prevention.
-- **Signs:** heavy sweating; cool, damp, pale or flushed skin; headache; dizzy; weak; sick to the stomach; fast pulse. **They still think clearly.**
+- **Signs:** heavy sweating; cool, damp skin that may look pale, ashen or flushed; headache; dizzy; weak; sick to the stomach; fast pulse. **They still think clearly.**
 - **First aid:** stop. Shade or a cool room. Loosen or take off extra clothes and gear. Wet the skin with cool water, and fan. If they're awake and can swallow, sips of a cool sports drink, or water. Lie down and rest.
 - **Call 911 if** they get confused, faint, throw up, can't drink, or aren't better soon. Stop the drinks, keep cooling.
 - **After:** no hard activity for at least several hours, and better not until the next day.
@@ -869,6 +1032,9 @@ You're the leader here, so your voice is the most important tool.
 @src Red Cross: heat exhaustion and heat cramps | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
 @src CDC NIOSH: heat-related illnesses | https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
 @src CDC NIOSH: getting used to heat | https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html
+@show
+- Ask your partner before you start. Move them to shade, loosen what's tight, wet their arms with a cool cloth, and fan.
+- Ask questions the whole time to check that they're thinking clearly, and say what would make you stop the drinks and call 911.
 
 @item 11d | Heatstroke
 @todo describe the signs of heatstroke, show the first aid and explain the prevention.
@@ -884,6 +1050,9 @@ Heatstroke is the most dangerous heat illness. The body can't cool itself, and t
 @a "Is their brain working normally?" Ask their name, the place and the day. Wrong or strange answers in the heat mean heatstroke: call 911, and start cooling right now.
 @src Red Cross: heat stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
 @src CDC NIOSH: heat-related illnesses | https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+@show
+- Act this out dry. Say who calls 911, who fills the tub and who holds the head up. **Don't put anyone in cold water for practice.**
+- Soak towels in a bucket and lay one on your own arm. Count how soon it warms up, so you know how often to swap.
 
 @item 11e | Chest pain in the cold
 @todo describe the signs of chest pains associated with cold exposure, show the first aid and explain the prevention.
@@ -894,6 +1063,9 @@ Cold makes blood vessels tighten, so the heart works harder. Add shoveling, or t
 @q Your neighbor stops shoveling, rubs their chest and says, "It'll pass, it always does." What do you do?
 @a Get them to sit down inside, and call 911. Pain that comes with effort in the cold is the heart asking for help, and this time it may not pass.
 @src American Heart Association: cold weather and your heart | https://heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease/cold-weather-and-cardiovascular-disease
+@show
+- Stop the work, sit your partner down out of the wind, and cover them.
+- Give the 911 call, send someone by name for the AED, and ask about their own medicine. Don't handle real pills.
 
 @item 11f | Hypothermia
 @todo describe the signs of hypothermia, show the first aid and explain the prevention.
@@ -912,6 +1084,9 @@ Hypothermia means the body is losing heat faster than it makes it, and the core 
 @src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
 @src National Weather Service: cold water | https://weather.gov/safety/coldwater
 @src CDC NIOSH: cold-related illnesses | https://www.cdc.gov/niosh/cold-stress/about/related-illness.html
+@show
+- Wrap a partner for real: pad underneath, sleeping bag, tarp around it all, hat on, face clear. Ask how they feel, and stop if they get too warm.
+- Show where the wrapped warm bottles go, and handle them as if they'd break.
 
 @section 12 | First aid for the mind | Stress, support and getting help.
 
@@ -968,7 +1143,7 @@ If this is about you, the same steps work. Please tell someone today. You matter
 
 @item 13a | Something in the eye
 @todo describe the signs of an object in the eye, show the first aid and explain the prevention.
-- **Signs:** scratchy pain, tears, redness, blinking, blurry sight.
+- **Signs:** scratchy pain, tears, blinking, blurry sight, redness in the white of the eye.
 - **Loose speck:** wash your hands. Blink. Look for it in good light. Rinse with clean water or saline, eye turned down and out so it runs away from the other eye. A speck on the eyelid may come off with a damp cotton swab. **Never rub, and never touch the colored part.**
 - **Stuck in the eye, or a cut:** leave it. Don't press. Put a paper cup over it, tape the cup in place, loosely cover the other eye so both stay still, and get emergency care.
 - **Chemical:** rinse **right away** for at least 15 minutes, holding the lids open, and call 911. Don't wait to look for the bottle.
@@ -976,6 +1151,9 @@ If this is about you, the same steps work. Please tell someone today. You matter
 - **Prevention:** safety glasses for chopping, hammering, drilling and mowing; cap on when casting; look before you push through branches.
 @src MedlinePlus: eye emergencies | https://medlineplus.gov/ency/article/000054.htm
 @src Red Cross: eye injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/eye-injury
+@show
+- Ask first, then tape a paper cup loosely over your partner's closed eye, and cover the other one.
+- Over a sink, rinse your own eye area with clean water, eye turned down and out. Never touch an eye or put anything in it for practice.
 
 @item 13b | Broken, chipped, loose or knocked-out teeth
 @todo describe the signs of a broken, chipped, loosened or knocked-out tooth, show the first aid and explain the prevention.
@@ -996,6 +1174,9 @@ If this is about you, the same steps work. Please tell someone today. You matter
 @src Mayo Clinic: tooth loss | https://www.mayoclinic.org/first-aid/first-aid-tooth-loss/basics/art-20056635
 @src MedlinePlus: broken or knocked-out tooth | https://medlineplus.gov/ency/article/000058.htm
 @src Red Cross: mouth injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/mouth-injury
+@show
+- Use a white bean as the tooth. Pick it up by one end, dip it in milk and say where it goes next.
+- Roll gauze and bite on it, and say how a baby tooth is different.
 
 @item 13c | Food poisoning
 @todo describe the signs of the vomiting and diarrhea that go with food poisoning, show the first aid and explain the prevention.
@@ -1007,6 +1188,9 @@ If this is about you, the same steps work. Please tell someone today. You matter
 @a Save the leftovers and packages in the cooler, write down who ate what and when, tell the camp's health officer, and keep others from eating it. That helps doctors find the cause.
 @src Mayo Clinic: foodborne illness | https://www.mayoclinic.org/first-aid/first-aid-food-borne-illness/basics/art-20056689
 @src CDC: preventing food poisoning | https://cdc.gov/food-safety/prevention
+@show
+- Set your partner up with a seat, a bucket and small sips on a timer, then wash your hands for a full 20 seconds.
+- Show how you'd keep them away from the kitchen, and mix a rehydration drink by its label.
 
 @item 13d | Abdominal pain
 @todo describe the signs of abdominal pain, show the first aid and explain the prevention.
@@ -1016,11 +1200,14 @@ Most stomachaches pass by themselves. Your job is to spot the ones that won't.
 - **Call 911 for** sudden, sharp pain; a hard or swollen belly; vomiting blood; black or bloody stool; pain after a hit to the belly; trouble breathing; or signs of shock. Let them lie with knees bent, and keep them warm.
 - Don't give pain medicine or laxatives without asking a doctor.
 - **Prevention:** clean hands and treated water, normal meals, plenty of fiber and water at camp, and going when you need to go.
-@q A Scout's stomachache started in the middle last night. This morning it's on the lower right, and every bump in the van makes them wince. What do you do?
+@q A Scout's stomachache started in the middle last night. This morning it's on the lower right, and every bump in the road makes them wince. What do you do?
 @a Think of appendicitis. No food or drink, no pain pills, tell an adult, and go to the ER today. If it bursts, it can spread infection through the belly.
 @src MedlinePlus: appendicitis | https://medlineplus.gov/ency/article/000256.htm
 @src MedlinePlus: abdominal pain in children | https://medlineplus.gov/ency/article/007504.htm
 @src Red Cross: abdominal injury | https://www.redcross.org/take-a-class/resources/learn-first-aid/abdominal-injury
+@show
+- Have your partner point to the sore spot. Don't press on it.
+- Help them lie down with their knees bent, cover them, and say why you're giving no food, drink or pain pills.
 
 @item 13e | Stroke
 @todo describe the signs of a stroke, show the first aid and explain the prevention.
@@ -1042,6 +1229,9 @@ A sudden, terrible headache or confusion counts too.
 @src MedlinePlus: transient ischemic attack | https://medlineplus.gov/ency/article/000730.htm
 @src Penn Medicine: what to do and not do for a stroke | https://pennmedicine.org/updates/blogs/neuroscience-blog/2019/april/how-to-detect-a-stroke-fast
 @src Stroke Foundation (Australia): while you wait for the ambulance | https://strokefoundation.org.au/About-Stroke/Learn/signs-of-stroke/What-to-do-while-you-wait-for-an-ambulance
+@show
+- Run BE FAST on a partner: walk, look, smile, raise both arms, repeat a sentence. Once, have them fail one check.
+- Look at your watch, say when they were last well, lay them on their side and make the call.
 
 @section 14 | Teach it | The best way to find out what you know.
 
@@ -1059,13 +1249,16 @@ Pick something small enough for 10 to 15 minutes, such as a nosebleed, a sling, 
 @q A younger Scout keeps making the sling backward, and you reach over to fix it. Which step did you skip?
 @a You went back to Demonstrate when they needed Guide. Keep your hands to yourself, ask what they notice, and let them find it. The skill has to end up in their hands.
 @src On Scouting: the Teaching EDGE method | https://onscouting.org/2017/05/05/living-on-the-edge-this-is-the-correct-way-to-teach-someone-a-skill/
+@show
+- Teach it with real gear in your learners' hands, not from a screen.
+- At the end, have each learner do it alone while you keep quiet. Write down what you'd change.
 
 @section 15 | Explore the field | Pick one of four.
 
 @item 15 | Visit, interview, career or hobby
 @todo do ONE: (a) visit an emergency medical services station or training center in person and learn from the responders about what they do; (b) interview an EMS professional about their work; (c) find three careers that use EMS skills, research one of them (training, education, certification, experience, expenses, job prospects, starting salary, advancement and career goals) and discuss what you learned; (d) explore how you could use these skills for a hobby or a healthy lifestyle, including training, expenses, organizations and short- and long-term goals, and discuss it.
 ## If you visit or interview (15a, 15b)
-Call the station's non-emergency number a few weeks ahead, go with a parent or leader, and be ready for them to leave in the middle of a sentence. Ask open questions: What does a normal shift look like? What do people do before you arrive that helps, or hurts? How do you take care of yourself after a hard call? What do you wish every teenager knew? Write a thank-you note.
+Call the station's non-emergency number a few weeks ahead, go with a parent, guardian or leader, and be ready for them to leave in the middle of a sentence. Ask open questions: What does a normal shift look like? What do people do before you arrive that helps, or hurts? How do you take care of yourself after a hard call? What do you wish every teenager knew? Write a thank-you note.
 ## If you research careers (15c)
 EMT, paramedic, firefighter, nurse, emergency doctor, flight nurse, athletic trainer, ski patroller, 911 dispatcher, military medic, wildland fire medic and ocean lifeguard all use these skills. Here's the kind of detail your counselor wants, from the U.S. Bureau of Labor Statistics:
 |EMT and paramedic||
@@ -1088,7 +1281,7 @@ Ideas: Wilderness First Aid (Red Cross and Scouting America courses start at age
 |1|Meet your counselor, sign up for a CPR and AED class, start your health record (2a), put the three-column table below in your notebook|
 |2|Section 1: scene, gloves, airway, exam, shock, triage. Act out the first minute at home|
 |3|Sections 3 and 4. Build your kit (2b) and use every item once|
-|4|Sections 5 and 6. Quiz a parent on when to call 911|
+|4|Sections 5 and 6. Have someone quiz you on when to call 911|
 |5|CPR class (7). Walk around town and map the AEDs|
 |6|Sections 8 to 10. Bandages, splints and carries at a troop meeting|
 |7|Sections 11 to 13. Your visit or interview (15)|

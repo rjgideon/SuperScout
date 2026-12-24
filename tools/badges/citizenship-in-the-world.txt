@@ -59,7 +59,7 @@ Choose two countries, and use their own government websites. Here's how a compar
 |Question|United States|Australia|Canada|
 |Do citizens have to vote?|No|Yes, from 18, in federal elections. You can be fined for skipping it|No|
 |Jury duty?|Yes, when called|Yes, when called|Yes, when called|
-|Military service?|No draft now. The law still has nearly all male citizens and residents ages 18 to 25 on a list, the Selective Service|Look it up|None required|
+|Military service?|No draft now. Nearly all male citizens and residents ages 18 to 25 must be on a list, the Selective Service. By law, sign-up became automatic in December 2026|Look it up|None required|
 Good questions for your own table: How do people become citizens there? Can they be citizens of two countries? Is there a year of service? What can citizens say in public about their leaders?
 @discuss which duty in another country you'd like to see here, and which one you wouldn't.
 @q In Australia, skipping a federal election without a good reason can bring a $20 penalty. Some people say this protects democracy, and some say it takes away a freedom. What is the best argument on each side?
@@ -73,6 +73,7 @@ Good questions for your own table: How do people become citizens there? Can they
 @src USA.gov: who can and can't vote | https://www.usa.gov/who-can-vote
 @src USA.gov: requirements for presidential candidates | https://www.usa.gov/requirements-for-presidential-candidates
 @src USA.gov: Selective Service | https://usa.gov/register-selective-service
+@src Selective Service System: 2026 to 2030 plan, with the automatic registration law | https://www.sss.gov/wp-content/uploads/2026/01/Selective-Service-System-Strategic-Plan-2026-2030-1-29-26.pdf
 @src Federal Court of Australia: jury service | https://fedcourt.gov.au/going-to-court/jury
 @src Government of Canada: rights and responsibilities of citizenship | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/rights-resonsibilities-citizenship.html
 
@@ -167,6 +168,7 @@ Competition needs rules, just as a game does. Most of the world's trading countr
 @src World Trade Organization: principles of the trading system | https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact2_e.htm
 @src Federal Reserve Bank of St. Louis: what is the balance of payments? | https://www.stlouisfed.org/publications/page-one-economics/2025/oct/what-is-the-balance-of-payments
 @src Council on Foreign Relations: the Supreme Court's tariff decision (February 2026) | https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts
+@src SCOTUSblog: a breakdown of the tariff decision | https://www.scotusblog.com//2026/02/a-breakdown-of-the-courts-tariff-decision/
 
 @item 4c | Two world organizations (one choice)
 @todo choose TWO of these nine and describe their role in the world: (1) the United Nations and UNICEF, (2) the International Court of Justice, (3) Interpol, (4) the World Organization of the Scout Movement, (5) the World Health Organization, (6) Amnesty International, (7) the International Federation of Red Cross and Red Crescent Societies, (8) CARE, (9) the European Union.
@@ -181,7 +183,12 @@ Competition needs rules, just as a game does. Most of the world's trading countr
 |CARE|Relief after disasters, and long projects that help families earn a living, such as savings groups. It works in more than 100 countries, and began in 1945 by sending food packages to Europe|Go where a government won't let it in|
 |European Union|27 countries share one market, many laws and a parliament. 21 of them use the euro|Decide everything. Each member still has its own government|
 ## Is the United States a member?
-It belongs to the UN, the International Court of Justice (as a UN member) and Interpol. Scouting America belongs to the World Organization of the Scout Movement, and the American Red Cross belongs to the IFRC. The European Union is only for European countries. On January 22, 2026, the United States announced that it had completed its withdrawal from the World Health Organization. In July 2025 it gave notice that it would leave UNESCO, the UN's education and culture agency, at the end of December 2026. On January 7, 2026, the president ordered withdrawal from 66 more bodies, 31 of them part of the UN system. Supporters say these bodies cost too much or work against U.S. interests. Critics say that leaving gives up influence and information. Check for changes before you talk with your counselor.
+It belongs to the UN, the International Court of Justice (as a UN member) and Interpol. Scouting America belongs to the World Organization of the Scout Movement, and the American Red Cross belongs to the IFRC. The European Union is only for European countries. Three recent changes, checked on December 24, 2026:
+- **World Health Organization:** on January 22, 2026, the United States announced that it had completed its withdrawal, a year after giving notice. WHO describes it differently. One news site, Health Policy Watch, reported from its May 2026 assembly that WHO still counts the United States as a member, because the dues for 2024 and 2025 weren't paid, and that the U.S. vote will be suspended from May 2027 if they stay unpaid.
+- **UNESCO,** the UN's education and culture agency: in July 2025 the United States gave notice. The exit takes effect at the end of December 2026.
+- **Other bodies:** on January 7, 2026, the president ordered withdrawal from 66 international organizations, 31 of them part of the UN system.
+
+Supporters say these bodies cost too much or work against U.S. interests. Critics say that leaving gives up influence and information. Check for changes before you talk with your counselor.
 Ten calls, eight groups, and not enough room for everyone's first choice.
 !play cw-help
 !play su-goals
@@ -201,7 +208,10 @@ Ten calls, eight groups, and not enough room for everyone's first choice.
 @src World Health Organization: about WHO | https://www.who.int/en/about
 @src CDC: United States completes WHO withdrawal | https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html
 @src WHO statement on the withdrawal of the United States | https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states
+@src Health Policy Watch: the World Health Assembly and the U.S. vote (May 2026) | https://healthpolicy-watch.news/who-iran-voting-rights-us-faces-suspension/
+@src Health Policy Watch: why WHO doesn't treat the U.S. exit as complete | https://healthpolicy-watch.news/who-assembly-declines-argentinas-withdrawal/
 @src UN News: United States to leave UNESCO | https://news.un.org/en/story/2025/07/1165466
+@src UNESCO: statement on the withdrawal, with the date | https://www.unesco.org/en/articles/withdrawal-united-states-america-unesco-statement-audrey-azoulay-director-general
 @src Congressional Research Service: the United States and UN reform (September 2026) | https://www.everycrsreport.com/files/2026-09-08_R49339_f58262c0af443754c967c35319eeb72e0dc25782.html
 @src White House fact sheet, January 7, 2026 (American Presidency Project) | https://www.presidency.ucsb.edu/documents/white-house-fact-sheet-president-donald-j-trump-withdraws-the-united-states-from
 
@@ -229,7 +239,7 @@ Two surprises. A country can have a long written constitution and still be nonco
 |Parliamentary republic|Lawmakers choose the head of government. A president has mostly ceremonial duties|Germany, India|
 |Absolute monarchy|A monarch holds the real power|Saudi Arabia, Brunei|
 |One-party communist state|One communist party controls the government, and no other may compete for power|China, Vietnam|
-|Military rule|Armed forces hold power, usually after a coup|Burkina Faso, Niger|
+|Military rule|Armed forces hold power, usually after a coup|Burkina Faso (since 2022), Niger (since 2023)|
 |Theocracy|Religious leaders govern, or religious law comes first|Vatican City, led by the pope|
 **One country can wear two labels.** The United States is a presidential republic, a constitutional republic, a democracy, and a **federal** country, where states share power with the national government. Germany, India, Brazil and Canada are federal too. Vatican City is both a theocracy and an absolute monarchy.
 **Labels go out of date.** A coup, an election or a new constitution can change one in a day. This table was checked in December 2026. Check the countries you choose again, with a source that has a date on it, in the week you see your counselor.
@@ -237,6 +247,9 @@ And remember that a government isn't its people. People under every kind of syst
 @q Which two labels from the table could both be true of the same country, and which two never could?
 @a A theocracy can also be an absolute monarchy, as Vatican City shows. A republic and a monarchy can't go together, because a republic has no monarch. A federal country can be nearly any type.
 @src Government of Canada: how Canadians govern themselves | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/how-canadians-govern-themselves.html
+@src Michigan State University, globalEDGE: government of Norway | https://globaledge.msu.edu/countries/norway/government
+@src International IDEA: constitutional monarchs, with Japan as an example | https://www.idea.int/sites/default/files/publications/constitutional-monarchs-in-parliamentary-democracies-primer.pdf
+@src OpenStax, Rice University: presidential governments, with the United States and Brazil | https://openstax.org/books/introduction-political-science/pages/10-2-the-executive-in-presidential-regimes
 @src German Bundestag: the Federal Chancellor | https://www.bundestag.de/en/parliament/function/chancellor
 @src Government of India: the Union | https://knowindia.india.gov.in/profile/the-union.php
 @src Vatican City State: bodies of the state | https://vaticanstate.va/en/state-and-government/government-bodies/bodies-of-the-state.html
@@ -244,6 +257,8 @@ And remember that a government isn't its people. People under every kind of syst
 @src Freedom House: Saudi Arabia, 2026 | https://freedomhouse.org/country/saudi-arabia/freedom-world/2026
 @src Freedom House: Brunei, 2026 | https://freedomhouse.org/country/brunei/freedom-world/2026
 @src Germany's development ministry: political situation in Vietnam | https://bmz.de/en/countries/viet-nam/political-situation-119756
+@src Human Rights Watch: Burkina Faso, 2026 | https://www.hrw.org/world-report/2026/country-chapters/burkina-faso
+@src Freedom House: Niger, 2026 | https://freedomhouse.org/country/niger/freedom-world/2026
 @src Africa Defense Forum: coup leaders' promises fall short (November 2026) | https://adf-magazine.com/2026/11/coup-leaders-promises-fall-short/
 
 @item 5c | Show them on a map
@@ -251,6 +266,9 @@ And remember that a government isn't its people. People under every kind of syst
 !html <figure class="fig"><img src="assets/fig/cw-map.svg" alt="A simplified world map with lettered dots. A, constitutional monarchy: Canada, Norway, Japan. B, presidential republic: United States, Brazil. C, parliamentary republic: Germany, India. D, absolute monarchy: Saudi Arabia, Brunei. E, one-party communist state: China, Vietnam. F, military rule: Burkina Faso, Niger." loading="lazy"><figcaption>An example of how a finished map can look. Make yours with your own choice of countries.</figcaption></figure>
 Use a printed outline map, a tracing or a globe with sticky dots. Pick at least one country for each type, and try to use every continent that you can. Use a pattern or a letter as well as a color, so that everybody can read it. Write the date and your source in the corner.
 Some borders are disputed, and maps from different countries draw them differently. If your map shows one, that's worth a sentence.
+@show
+- Point to each country on a real world map, paper or globe, and say which type of government it has and how you know.
+- Rehearse with the labels covered: a friend names a type, and you find a country.
 @discuss one country on your map that has changed its type of government in the last 50 years, and how it happened.
 
 @section 6 | Diplomacy | Who speaks for a country abroad.
@@ -273,7 +291,7 @@ International organizations aren't countries, so there is no embassy. Instead, t
 |Role|What they do|Today|
 |Ambassador|Represents the president, leads the whole embassy team and talks with the host government|Same|
 |Consul|Helps U.S. citizens abroad with passports, emergencies, births and arrests, and decides on visas|Same|
-|Bureau of International Information Programs|Explained the United States to people abroad: websites, speakers, publications and support for U.S. libraries and centers|Merged with the Bureau of Public Affairs on May 28, 2019. The new **Bureau of Global Public Affairs** in the State Department does this work|
+|Bureau of International Information Programs|Explained the United States to people abroad: websites, speakers, publications and support for U.S. libraries and centers|Merged with the Bureau of Public Affairs on May 28, 2019. The new **Bureau of Global Public Affairs** in the State Department does most of this work. The libraries and centers, called American Spaces, went to the Bureau of Educational and Cultural Affairs|
 |Agency for International Development (USAID)|From 1961, the main U.S. agency for foreign aid: health, food, disaster relief and development|Stopped running foreign aid on July 1, 2025. The State Department took over the programs that remained|
 |U.S. and Foreign Commercial Service|Helps U.S. companies, mostly small and medium-sized ones, to sell abroad: market advice, partners, trade shows|Part of the Department of Commerce, with staff in about 80 countries and about 100 U.S. offices|
 **What to tell your counselor.** The requirement still names all five, so explain what each one did and who does the job now. People disagree about the end of USAID. Supporters of the change said that much of the money was wasted or didn't serve U.S. interests. Critics said that the cuts cost lives and goodwill. You can describe both views without taking a side.
@@ -353,6 +371,10 @@ This is a conversation, not an interview for a report. You could meet at school,
 Don't guess where someone is from by their name, looks or accent, and don't ask anyone to speak for a whole country. Leave alone why their family moved, their immigration papers, money and what they believe, unless they bring it up. "I'd rather not say" is a fine answer to anything.
 Then trade. Tell them something about your own family's food and customs. Families in the United States have thousands of versions of both, so notice how you'd feel if one of them were called typical.
 !play cm-listen
+@show
+- Have the real conversation, in person or on a video call with the adults your youth protection rules ask for.
+- Practice your first two questions and one true story about your own family's customs, so it's a trade and not a quiz.
+- Ask before you write down or share anything personal your new friend tells you.
 @discuss one thing you expected to hear and didn't.
 @q Your new friend says, "In my family we don't celebrate that holiday, but most of my neighbors do." How would you report this to your counselor?
 @a Say exactly that. "Many people there celebrate it, and my friend's family doesn't." It's more accurate than "In that country, they celebrate it," and it shows that you listened.
@@ -362,7 +384,10 @@ Then trade. Tell them something about your own family's food and customs. Famili
 @item 7d | A world Scout jamboree (one choice)
 @todo attend a world Scout jamboree.
 World Scouting holds one every four years, for Scouts ages 14 to 17. The next is the **26th World Scout Jamboree**, July 30 to August 8, 2027, on Sobieszewo Island in Gdansk, Poland, with room for up to 50,000 people. The trip costs a lot and places are limited, so ask your council early, and ask about scholarships and fund-raising. If you're too young or it doesn't fit your family's budget, one of the other parts of 7 counts exactly the same.
-Take small things to trade, learn ten words in five languages, and write down three names each evening.
+Take small things to trade, learn how to say hello and thank you in five languages, and write down three names each evening.
+@show
+- Being there is the requirement. Watching the videos isn't the same.
+- Talk with your counselor before you go about what to notice and bring back.
 @src World Scouting: World Scout Jamboree | https://www.scout.org/node/4861
 @src 26th World Scout Jamboree: Jamboree 101 | https://www.jamboree2027.org/jamboree101/
 
@@ -370,6 +395,10 @@ Take small things to trade, learn ten words in five languages, and write down th
 @todo take part in or attend an international event in your area, such as an ethnic festival, a concert or a play.
 Many are free. Look at your library, city parks department, colleges, museums, community centers, and places of worship that invite the public. Ask before you take photos of people, and ask what's all right to touch, eat or join.
 Go as a guest, not a spectator. Try one thing, ask one person how they learned to do it, and find out **why** it's done and not only what it is. Then you'll have something to tell your counselor besides "The food was good."
+@show
+- Go in person and join in or watch from start to finish of at least one part, such as a dance, a dish being made or a play.
+- Look up the event first, so you know a few words of greeting and what it celebrates.
+- Get your parent or guardian's permission, and ask your counselor whether the event you found fits.
 @discuss how the event kept a tradition alive, and what had changed because it was happening here.
 @q A dance at a festival looks strange to you. What's a better first thought than "That's weird"?
 @a "What does this mean to the people doing it?" Then ask someone. Many of your own customs would need explaining to a visitor too: think of a pinata, a football mascot, or blowing out candles on a cake.

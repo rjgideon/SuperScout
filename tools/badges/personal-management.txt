@@ -91,7 +91,7 @@ Take the 13-week total of what comes in, and subtract the total of what goes out
 |Earn a little more|Plan something fun, on purpose|
 Savings counts as a job for your money, not as what's left over at the end. If you wait to see what's left, there usually isn't any.
 @q Your budget balances to exactly $0 left, with nothing set aside for surprises. Is that a good budget?
-@a It balances, but it's fragile. One flat tire breaks it. Moving even $2 a week into a cushion makes it much stronger.
+@a It balances, but it's fragile. One lost bus pass or flat bike tire breaks it. Moving even $2 a week into a cushion makes it much stronger.
 @src Investor.gov: Saving and Investing | https://www.investor.gov/sites/investorgov/files/2019-02/Saving-and-Investing.pdf
 
 @item 2c | Track what really happens
@@ -104,6 +104,10 @@ Savings counts as a job for your money, not as what's left over at the end. If y
 - Missed a few days? Rebuild them as well as you can, and mark them as estimates. Be honest with your counselor.
 Here are thirteen weeks in ten minutes. Set the plan first, then see what life does to it.
 !play pm-weeks
+@show
+- Keep your own record for 13 real weeks in a row, the same weeks that are in your budget.
+- Try your page out for three days before week 1. If a column doesn't work or you forget to write, fix that first.
+- Show your counselor the budget before you start, and agree on what to count if you have little or no income.
 @q In week 4 you notice you've spent twice your snack budget every week. Should you change the budget?
 @a Leave the original plan as it is, so you can compare later. But act on what you've learned: decide now whether to cut the snacks, or to spend less somewhere else for the last 9 weeks, and write that decision down.
 @src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
@@ -163,7 +167,7 @@ Ads today don't always look like ads. A person you follow online may be paid to 
 2. It lends much of the money out to other people and businesses, and charges them interest.
 3. It pays you a smaller amount of interest for the use of your money.
 4. The government insures it. At an FDIC bank or a federally insured credit union, you're covered up to **$250,000** for each depositor, at each institution, in each ownership category. If the bank fails, you get your money.
-You don't have to have much. Many banks and credit unions offer youth accounts with no monthly fee. Ask first, because a fee can be bigger than the interest.
+You don't have to have much. Many banks and credit unions offer youth accounts with no monthly fee. Ask first, because a fee can be bigger than the interest. If your family doesn't use a bank, that's fine. You can still explain how an account works, and why some people use one and some don't.
 @src FDIC: Deposit Insurance at a Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
 @src NCUA: Share Insurance Coverage | https://ncua.gov/consumers/share-insurance-coverage
 
@@ -290,22 +294,24 @@ Take it out early and you pay a penalty, often some of the interest. A CD is ins
 **Good for:** a cushion for emergencies, and goals within the next few years. Look for no monthly fee and no minimum balance.
 At a credit union, you're a member and a part owner, so your deposit is called a share, and your interest is called a dividend. It works the same way for you.
 @q If savings accounts pay so little, why does nearly everyone need one?
-@a Because its job isn't growth. Its job is to be there on the day the car breaks, so that you don't have to borrow or sell something in a bad year.
+@a Because its job isn't growth. Its job is to be there on the day something breaks, so that you don't have to borrow, or sell an investment in a bad year.
 @src FDIC: Deposit Insurance at a Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
 @src NCUA: Share Insurance Coverage | https://ncua.gov/consumers/share-insurance-coverage
 
 @item 5f | U.S. savings bond
 @todo explain what a U.S. savings bond is and how it works.
-**You lend money to the U.S. government, and it pays you back with interest.** Savings bonds are sold today as electronic records on the government's own site, TreasuryDirect.gov. You can own one as a minor.
+**You lend money to the U.S. government, and it pays you back with interest.** Savings bonds are sold today as electronic records on the government's own site, TreasuryDirect.gov. Someone under 18 can own one.
 |Kind|How it grows|
-|Series EE|Earns a set rate, and the Treasury guarantees it will double if you keep it 20 years|
+|Series EE|Earns a set rate. If you keep it 20 years, the Treasury guarantees it will be worth twice what you paid|
 |Series I|Earns a fixed rate plus a part that changes with inflation, twice a year|
-- You can buy up to **$10,000** of each kind in a calendar year, and as little as $25.
-- They're meant for years, not months. You can't cash one in the first **12 months**. If you cash one before **five years**, you give up the last three months of interest.
+- The most you can buy is **$10,000** of each kind in a calendar year. The least is $25.
+- They're meant for years, not months. You can't cash one in the first **12 months**. If you cash one before **five years**, you give up the last three months of interest. They can earn interest for up to 30 years.
 - You pay no state or local tax on the interest, and federal tax can wait until you cash it.
 **Found an old paper bond in a drawer?** It may still be good. Paper bonds were a common gift, and the Treasury's site can tell you what one is worth.
+@src TreasuryDirect: about savings bonds | https://treasurydirect.gov/savings-bonds/
+@src TreasuryDirect: EE bonds | https://treasurydirect.gov/savings-bonds/ee-bonds/
+@src TreasuryDirect: questions and answers about I bonds | https://www.treasurydirect.gov/forms/savpdp0039.pdf
 @src Investor.gov: Savings bonds | https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/savings
-@src NerdWallet: What is a savings bond? | https://www.nerdwallet.com/banking/learn/savings-bond
 
 @section 6 | Insurance | Pay a little on purpose, so one bad day can't take everything.
 
@@ -405,7 +411,7 @@ Three things set the total cost: the APR, how much you borrow, and **how long yo
 |More than 60 days after your statement|$50|All the money taken, and maybe more|
 That's the law's limit. Either way, call the moment you notice.
 ## Why the minimum is a trap
-The minimum payment mostly covers this month's interest. Very little touches what you owe. Take **$1,000 at 24% APR**, with a minimum of 1% of the balance plus interest, or $25 if that's more:
+Much of a minimum payment goes to this month's interest, so only a little touches what you owe. Each card sets its own formula. An example in the CFPB's rules is 2% of the balance or $20, whichever is more. A real card agreement in the CFPB's collection uses 1% of the balance plus interest, or $25. Take **$1,000 at 24% APR** with that second formula, and no new purchases:
 |You pay|Time to zero|Interest|
 |Only the minimum|6 years and 2 months|$887|
 |$50 a month|2 years and 2 months|$290|
@@ -418,6 +424,8 @@ Look at your family's card statement, if they're willing. By law, it has to show
 @src FTC: Comparing Credit, Charge, Secured Credit, Debit, or Prepaid Cards | https://consumer.ftc.gov/articles/comparing-credit-charge-secured-credit-debit-or-prepaid-cards
 @src FTC: Lost or Stolen Credit, ATM, and Debit Cards | https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards
 @src CFPB: Understanding minimum payments | https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_understanding-minimum-payments_guide.pdf
+@src CFPB: rules for the minimum payment warning, with an example formula | https://www.consumerfinance.gov/rules-policy/regulations/1026/m1/
+@src CFPB card agreement collection: one real minimum payment formula (2018) | https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/1_2018_Citi%20Prestige%20Card%20Agreement%20-%201.pdf
 
 @item 7d | Credit reports
 @todo explain credit reports, and how personal responsibility can affect your credit report.
@@ -493,6 +501,10 @@ Two minutes each evening is enough. Here's a pattern to copy, with your own days
 |Math study, part 1|Tue 7:00|Wed 8:30|Practice ran late|
 |Clean room|Sun 2:00|Not done|Chose a family dinner, no regrets|
 Write down the misses too. They're the useful part.
+@show
+- Live by your own calendar for seven real days, and write in the diary each evening.
+- Try it for one day first. Were your guesses about time close?
+- Pick an ordinary week. If yours has a trip, an exam or a hard time at home in it, ask your counselor about another one.
 @src Scouting America: Personal Management requirements | https://www.scouting.org/merit-badges/personal-management/
 
 @item 8d | Review it
@@ -556,11 +568,11 @@ Pay isn't the only reason to choose, but it's worth knowing. In 2025, full-time 
 
 @item 10b | What it costs, and how you'd pay
 @todo explain the costs that come with that career, such as tuition, school or training supplies, and room and board. Explain how you could prepare for those costs, and how you might make up for any shortfall.
-**First, the costs.** Average published tuition and fees for one school year, 2026 to 2027:
+**First, the costs.** Average published tuition and fees for one school year, 2026 to 2027, from the College Board:
 |Kind of school|Published price|Average after grants, first-year students|
 |Public two-year college, local|$4,210|Grants cover it, on average|
 |Public four-year, in your state|$12,290|About $1,920|
-|Public four-year, out of state|$32,730|Not listed|
+|Public four-year, out of state|$32,730|Not reported|
 |Private nonprofit four-year|$46,350|About $17,280|
 The last column is an average, and your own number could be higher or lower. Then add what it leaves out: books, tools, travel, and a place to live and eat. An **apprenticeship** turns it around: you're paid while you learn.
 **Then, the ways to pay, in the order to try them:**
@@ -574,6 +586,7 @@ A **shortfall** is what's left after all of that. Name yours, in dollars, and sa
 @q A school with a $46,000 price offers you a $30,000 grant. Another costs $13,000 and offers nothing. Which is cheaper?
 @a The $13,000 school, by $3,000 a year, before you add living costs. A large grant feels like winning, so compare what you'd really pay, for every year, side by side.
 @src College Board: Trends in College Pricing | https://research.collegeboard.org/trends/college-pricing/highlights
+@src National Association of Student Financial Aid Administrators: what students paid in 2026 to 2027 | https://www.nasfaa.org/news-item/40313/What_Students_Actually_Paid_to_Attend_College_in_2026-27
 @src Federal Student Aid: Do You Need Money for College or Career/Trade School? | https://studentaid.gov/sites/default/files/do-you-need-money.pdf
 
 @after

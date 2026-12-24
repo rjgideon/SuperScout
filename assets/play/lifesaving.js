@@ -106,7 +106,7 @@
   var SCAN_LIMIT = 30, LOOK = 5, ASK = 3;
   SS.add("ls-scan", SS.custom({
     title: "Read the water", kind: "Lookout simulation", intro: "Nobody is going to yell “I’m drowning.” Watch how everyone moves, then tap the swimmers you’re worried about for a closer look.",
-    note: "The clock only moves when you act, so watch as long as you like. Real drownings are often over in 20 to 60 seconds, and a real lookout never stops scanning.",
+    note: "The clock only moves when you act, so watch as long as you like. The 30 seconds, and what each check costs, are made up for the game. Real drownings are often over in 20 to 60 seconds, and a real lookout never stops scanning.",
     mount: function (body, api) {
       var r = 0, found = 0, total = 0, false1 = 0, notes = [], S = [], sec = 0, t = 0, still = SS.reduce, sel = null, done = false, alive = 0;
       var d = SS.dots(ROUNDS.length), top = h("p.pl-nodeh"), story = h("p.pl-story"), clock = h("p.pl-count", { "aria-live": "polite" }), pic = SS.svg(""), layer = h("div.pl-scene", pic), zone = h("div", { "aria-live": "polite" }), act = h("p.pl-actions");
@@ -213,7 +213,7 @@
   }
   SS.add("ls-throw", SS.custom({
     title: "Throw bag trainer", kind: "Aiming simulation", intro: "You’re on shore with a throw bag. Set your aim, throw, and get the line across the swimmer. Some swimmers shouldn’t get a throw at all.",
-    note: "This teaches the thinking: distance, drift and wind. Your arm has to learn the rest on a field or a pool deck, with a real bag.",
+    note: "The wind, the current, the two-second throw and the distances (except your own 25 feet) are made up for the game. It teaches the thinking: distance, drift and wind. Your arm has to learn the rest on a field or a pool deck, with a real bag.",
     mount: function (body, api) {
       var i = 0, pts = 0, throws = 0, ax = 0, ay = 30, held = null, busy = false, over = false, X = { sync: false }, d = SS.dots(THROWS.length);
       var top = h("p.pl-nodeh"), story = h("p.pl-story"), pic = SS.svg(""), fb = SS.feedback(), act = h("p.pl-actions"), ctl = h("div.pl-panel"), hold = h("div");
@@ -328,7 +328,7 @@
   ];
   SS.add("ls-mark", SS.custom({
     title: "Mark the spot", kind: "Last seen point", intro: "When someone goes under, the water closes and looks the same everywhere. Use landmarks and a second witness to find the spot again.",
-    note: "Your job from shore is the line: where you stood, and what was straight behind the person. Searching underwater is for trained people with the right gear.",
+    note: "The lakes, distances and minutes are made up for the game. Your job from shore is the line: where you stood, and what was straight behind the person. Searching underwater is for trained people with the right gear.",
     mount: function (body, api) {
       var i = 0, pts = 0, max = 0, stage = 0, gone = false, line1 = false, wi = null, pin = [240, 160], slip = false, triedW = 0;
       var d = SS.dots(MARKS.length), top = h("p.pl-nodeh"), story = h("p.pl-story", { "aria-live": "polite" }), view = SS.svg(""), vcap = h("p.pl-how", "What you see from where you stand:"), pic = SS.svg(""), layer = h("div.pl-scene", pic), fb = SS.feedback(), act = h("p.pl-actions");
@@ -437,7 +437,7 @@
   ];
   SS.add("ls-lake", SS.custom({
     title: "You run the swim", kind: "Plan it, then live with it", intro: "Twenty-four Scouts, one hot afternoon. Pick the cove, place your crew and gear, then find out what the day throws at you.",
-    note: "In real life a trained adult age 21 or older is in charge of every Scouting swim. Your plan is practice for thinking the way they do.",
+    note: "In real life a trained adult age 21 or older is in charge of every Scouting swim. Your plan is practice for thinking the way they do. The cove and its emergencies are made up. The rules in it, such as 12 feet, 30 minutes and one rescuer for every 10 people, are real.",
     mount: function (body, api) {
       var p = {}, pick = null, stage = h("div.pl-stage", { tabindex: "-1" }), slip = 0, runs = 0; body.appendChild(stage);
       function cove() {
@@ -509,7 +509,7 @@
   var RING = '<circle r="11" fill="none" stroke="#C8453A" stroke-width="7"/><path d="M-11 0a11 11 0 0 1 4-8M11 0a11 11 0 0 1-4 8" stroke="#fff" stroke-width="7" fill="none"/>';
   var AMB = "This is a case for the grown-ups who are trained, and for 911. Your part is real and it matters: see it, say it, point to it.";
   SS.add("ls-dock", SS.detect({
-    title: "What’s within reach?", kind: "Rescue decisions", intro: "Five emergencies, five different right answers. Look around first: distance, wind, helpers, and what the person in the water can still do.", verb: "Check",
+    title: "What’s within reach?", kind: "Rescue decisions", intro: "Five emergencies, five different right answers. Look around first: distance, wind, helpers, and what the person in the water can still do.", note: "The people, places and distances are made up for the game. Real water never gives you this long to look around, so practice until the first step is a habit.", verb: "Check",
     cases: [
       { name: "Hotel pool, no lifeguard", story: "A child about 9 is upright in the deep end, 9 feet from the side. No splash, no sound, head tipped back. You’re with Pia, the 7-year-old from next door. The child’s parent is reading on the far side.", checks: 4,
         art: svg(water(126) + DECK + sw("active", 190, 134, 1.2, 1, who(1)) + stand(400, 118, 1, who(3), "-24 -40") + '<path d="M330 40v78" stroke="#8A96A0" stroke-width="0"/><path d="M462 20V104" stroke="#8A96A0" stroke-width="6"/><path d="M462 20q0-14-14-10" stroke="#8A96A0" stroke-width="6" fill="none"/>' + g(436, 60, 1, RING) + tag(190, 212, "9 feet from the side")),
@@ -590,7 +590,7 @@
           { ask: "And you?", answers: [
             { t: "Send for the marina boat, call 911, and keep talking to your cousin", ok: true, why: "That’s the “row” step, done by people with a boat, jackets and practice. Your voice keeps your cousin steady until they get there." },
             { t: "Swim out with the line in your teeth. It’s only 100 feet, and you’re fast", why: "The first shock of 45-degree water makes you gasp, even with your face under. This swim has drowned many strong swimmers." },
-            { t: "Drive around to find the owner of the rowboat you saw on the way in", why: "Your cousin has minutes of good grip, not half an hour. Use the help that is already here." }] }],
+            { t: "Go around the lake to find the owner of the rowboat you saw on the way in", why: "Your cousin has minutes of good grip, not half an hour. Use the help that is already here." }] }],
         after: "Back on land, your cousin needs dry clothes, a blanket, warm, sweet sips if wide awake, and a checkup.", src: "U.S. Coast Guard, Minnesota DNR, Red Cross" }
     ]
   }));
@@ -607,7 +607,7 @@
     return s + "</svg>";
   }
   SS.add("ls-rip", SS.decide({
-    title: "Ten minutes at Gull Point", intro: "An unguarded beach, a rip current, two people drifting out, and you. You’re 14, a good swimmer, with no ocean rescue training. Your cousin Inés, 10, is with you.",
+    title: "Ten minutes at Gull Point", intro: "An unguarded beach, a rip current, two people drifting out, and you. You’re 14, a good swimmer, with no ocean rescue training. Your cousin Inés, 10, is with you.", note: "The clock and the three meters are made up for the game. A real rescue can go faster, slower or wrong, whatever you choose.",
     meters: [{ id: "them", label: "Time they have left", start: 60 }, { id: "you", label: "Your safety", start: 80 }, { id: "help", label: "Help on the way", start: 10 }],
     rounds: [
       { head: "0:00", art: beach({}), text: "A parent and a teenager were playing in the gap where no waves break. Now they’re past the breakers. The teen, about your age, is waving with both arms.", choices: [
@@ -624,7 +624,7 @@
         { t: "The bodyboard, launched by you as far as you can get it from knee-deep water", set: { them: 12, you: -18 }, flag: "float", say: "It’s light, and the first two tries come right back at you. The third one catches the current. You swallow some ocean on the way." }] },
       { head: "3:30", art: beach({ a: "active", y: 34, cool: 1, surf: 1 }), text: "The waving has stopped. The teen is on the float and yelling. The parent, a little apart, is upright and silent, head tipped back.", choices: [
         { t: "Tell every helper: “The quiet one first! The parent!”", set: { them: 16, help: 6 }, flag: "quiet", say: "Everyone was watching the loud one. The quiet one is minutes, maybe seconds, from going under. You just changed who gets help first." },
-        { t: "Shout to the teen to kick the float over to the parent", set: { them: 10, you: 0, help: -4 }, flag: "son", say: "The teen tries, and it’s the bravest thing you’ve ever seen. It might work, but a drowning parent can climb right over a child." },
+        { t: "Shout to the teen to kick the float over to the parent", set: { them: 10, you: 0, help: -4 }, flag: "teen", say: "The teen tries, and it’s the bravest thing you’ve ever seen. It might work, but a drowning parent can climb right over a child." },
         { t: "Keep the teen calm. That’s the one who can hear you, and who has a float", set: { them: -6, help: 4, you: 4 }, say: "The teen settles down and hangs on. That matters. But the person in the most danger isn’t making any noise." }] },
       { head: "4:30", art: beach({ a: "active", y: 34, cool: 1, surf: 1 }), text: function (m, f) { return "The surfer is paddling out but isn’t there yet. 911 says six more minutes. One of the joggers looks at you. “You’re a Scout, right? <strong>Can’t you swim out there?</strong>”"; }, choices: [
         { t: "Go. You have a bodyboard, and someone has to do something", set: { them: 24, you: -55 }, flag: "went", say: "The current takes you out fast. That part is easy. Holding up a grown adult who wants to climb you is not, and you’ve never practiced it." },
@@ -653,7 +653,7 @@
   // ---------- 7. twenty seconds ----------
   SS.add("ls-twenty", SS.pack({
     title: "Twenty seconds", kind: "Plan it, then live with it", intro: "Practice day at the pool, with your counselor on deck. A trained role-player is 30 feet out, and you’re in street clothes. You have 20 seconds before you go. What’s worth the time?",
-    note: "The seconds are made up for the game. Time yourself for real, and do the swim only when your counselor is there.",
+    note: "The seconds, and what each thing costs, are made up for the game. Instructors teach what to take off in different ways. Time yourself for real, and do the swim only when your counselor is there.",
     limits: [{ id: "s", label: "Time", max: 20, unit: "s" }], go: "Go",
     items: [
       { id: "shout", t: "Shout and point at someone: “You! Call 911!”", hint: "Say who, say what", uses: { s: 1 } },
@@ -685,7 +685,7 @@
 
   // ---------- 8. team on the dock ----------
   SS.add("ls-team", SS.place({
-    title: "Seven jobs, eight people", kind: "Run the emergency", intro: "The lifeguards just lifted a 12-year-old onto the dock. No response, no normal breathing. You’re the one with a clear head: who does what? More than one plan works.",
+    title: "Seven jobs, eight people", kind: "Run the emergency", intro: "The lifeguards just lifted a 12-year-old onto the dock. No response, no normal breathing. You’re the one with a clear head: who does what? More than one plan works.", note: "The people, the half mile and the camp are made up. The numbers about CPR are real. In real life, whoever is trained starts at once, and the rest gets sorted out while they work.",
     slots: [
       { id: "breath", label: "At the head", hint: "Open the airway, give breaths", cap: 1 }, { id: "chest", label: "At the chest", hint: "30 compressions, then pause for 2 breaths", cap: 1 }, { id: "next", label: "Kneeling, ready to swap", hint: "Takes over the chest in about 2 minutes", cap: 1 },
       { id: "call", label: "911 on speaker", hint: "Stays on the line", cap: 1 }, { id: "aed", label: "Fetch the AED", hint: "It’s in the dining hall", cap: 1 }, { id: "gate", label: "Meet the ambulance", hint: "Camp gate, half a mile away", cap: 2 }, { id: "water", label: "Clear the water and count", hint: "Is anybody else missing?", cap: 2 }
@@ -693,7 +693,7 @@
     cards: [
       { id: "abara", t: "Coach Abara", hint: "Adult leader, trained in CPR with breaths" }, { id: "jonah", t: "Jonah, 16", hint: "Same CPR card, but just swam the rescue and is gasping" }, { id: "sooah", t: "Soo-ah, 15", hint: "Learned compressions at school, not breaths" },
       { id: "mateo", t: "Mateo, 13", hint: "Phone in hand, knows the camp’s address" }, { id: "zuri", t: "Zuri, 12", hint: "Has fresh legs, saw the AED at lunch" }, { id: "nadia", t: "Nadia, 14", hint: "Has kept the buddy board all week" },
-      { id: "haddad", t: "Ranger Haddad", hint: "Adult with a truck, no CPR class" }, { id: "eli", t: "Eli, 11", hint: "The patient’s buddy, shaking and pale" }
+      { id: "haddad", t: "Ranger Haddad", hint: "Adult with a truck, no CPR class" }, { id: "eli", t: "Eli, 11", hint: "The patient’s buddy, shaking and very quiet" }
     ],
     sol: { abara: "breath", sooah: "chest", jonah: "next", mateo: "call", zuri: "aed", nadia: "water", haddad: "gate", eli: "water" }, go: "Start the clock",
     check: function (a) {

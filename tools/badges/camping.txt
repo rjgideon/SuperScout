@@ -9,7 +9,7 @@
 @notice **What reading can't do for you.** The nights, the tent, the pack inspection, the cooking and the conservation project all happen outdoors, with your troop and your counselor. Always follow your adult leaders, the camp's rules and the current Guide to Safe Scouting.
 @intro **What takes longest: the 20 nights in 9a.** One week of summer camp gives you 6 at most. The rest usually come from weekend campouts, so 14 more nights means about seven weekends. Write down every night from your first campout on: date, place, and where you slept.
 @intro **Start with a counselor, before your next trip.** Several requirements have to happen on or before a real campout, such as the duty roster, the pack inspection, the meals and the conservation project. If you talk first, one good weekend can cover a lot of them.
-@intro **Traps that catch Scouts:** counting cabin nights, counting all 10 nights of a long trek, forgetting to get the conservation project approved first, and cooking three meals without a trail meal on a lightweight stove. **Gear doesn't have to cost much.** Ask your troop first, then borrow, then try a thrift store. Need to do a skill differently because of a disability or a health condition? Talk with your counselor early.
+@intro **Traps that catch Scouts:** counting cabin nights, counting all 10 nights of a long trek, forgetting to get the conservation project approved first, and cooking three meals without a trail meal on a lightweight stove. **Gear doesn't have to cost much.** Ask your troop first, then borrow, then try a thrift store. Have a disability or a health condition? Talk with your counselor before you start. The requirement itself stays the same, but there may be another way for you to do it.
 
 @section 1 | Safety and first aid | See trouble early, and know what to do.
 
@@ -17,7 +17,7 @@
 @todo explain to your counselor the hazards you're most likely to meet while camping, and what you'd do to anticipate, help prevent, mitigate (lessen) and respond to each one.
 Think of those four words as a timeline. You **anticipate** at home, **prevent** when you set up, **mitigate** so that a problem stays small, and **respond** when it happens anyway.
 |Hazard|Anticipate|Prevent|Mitigate|Respond|
-|Lightning|Check the forecast and plan to be off high ground by noon|Camp low, away from lone trees and ridges|Know how far the vehicles are|Go to a building or hard-topped vehicle. Wait 30 minutes after the last thunder|
+|Lightning|Check the forecast and plan to be off high ground by noon|Camp low, away from lone trees and ridges|Know how far the nearest building or vehicle is|Go to a building or hard-topped vehicle. Wait 30 minutes after the last thunder|
 |Falling limbs|Ask rangers about dead trees|Look up before you pitch|Stay out of the woods in strong wind|Move to a clearing|
 |Fire and stoves|Check fire rules|No flames in or near tents|Water and a shovel close by|Cool a burn, and get help for a big one|
 |Bad water|Find out where water comes from|Treat it, every time|Carry a backup method|Rest, small sips, tell an adult|
@@ -36,7 +36,7 @@ Scouting America's **SAFE** checklist helps you spot them: Supervision, Assessme
 @todo discuss with your counselor why you need to know the weather conditions before and during a campout, and how you can prepare in case the weather turns bad.
 Weather decides what you pack, where you pitch, and whether you go at all.
 ## Before you go
-- Look up the forecast for the campsite itself, not your home. A mountain can be much colder and wetter than your street.
+- Look up the forecast for the campsite itself, not the town where you live. A mountain can be much colder and wetter than your street.
 - Ask what the **low** will be, not only the high. You sleep through the low.
 - Decide as a group: what would make us change the plan, and what would make us stay home?
 ## While you're there
@@ -54,25 +54,30 @@ Weather decides what you pack, where you pitch, and whether you go at all.
 
 @item 1c | First aid for camp injuries and illnesses
 @todo show the first aid for these, and how to prevent them: hypothermia, frostbite, heat reactions, dehydration, altitude sickness, insect stings, tick bites, snakebite, blisters and hyperventilation.
-"Show" means that you act it out with a partner and real supplies, so practice with your hands.
+Go by what the person **feels and tells you** first. Color changes are easy to miss, above all on brown or black skin and by headlamp. When color matters, look where skin is lighter: inside the lower lip, the gums, the palms and the nail beds.
 |Problem|What you might see|What to do|How to prevent it|
 |Hypothermia|Shivering, clumsy hands, getting quiet. **Confusion, or shivering that stops, is an emergency**|Out of wind and wet, dry clothes, hat, sleeping bag. Warm slowly. Sips of a warm, caffeine-free drink if wide awake. **Call 911** for confusion, a glassy stare or no more shivering|Stay dry, eat, wear a hat, change wet clothes|
-|Frostbite|Numb, waxy skin that's white, yellow, blue or red|Take off wet things and rings. Warm it in lukewarm water, about 99 to 104°F. Don't rub it, and don't warm it if it might freeze again|Dry socks and mittens, loose boots, buddy checks of ears and noses|
-|Heat exhaustion|Cool, damp, pale or flushed skin, headache, dizziness, nausea|Cool place, loosen clothes, wet skin and fan, sips of a sports drink or water. Call 911 if they faint, vomit or get worse|Water, shade, slow days when it's hot|
-|Heatstroke|**Confusion**, passing out, a seizure|**Call 911.** Cool them fast. Cold water up to the neck is best, with people holding them. If you can't, use ice, wet towels and fanning|The same, and buddies who speak up|
+|Frostbite|Cold, numb skin that feels firm or waxy. The patch may turn white, gray, yellow, blue, purple, red or brown, and a change can be hard to see on darker skin|Take off wet things and rings. Warm it in lukewarm water, about 99 to 104°F. Don't rub it, and don't warm it if it might freeze again|Dry socks and mittens, loose boots, buddy checks of ears and noses|
+|Heat exhaustion|Heavy sweat, cool and clammy skin, headache, dizziness, nausea, weakness. Some people look pale, gray or flushed|Cool place, loosen clothes, wet skin and fan, sips of a sports drink or water. Call 911 if they faint, vomit or get worse|Water, shade, slow days when it's hot|
+|Heatstroke|**Confusion**, passing out, a seizure. The skin feels very hot, sweaty or not|**Call 911.** Cool them fast. Cold water up to the neck is best, with people holding them. If you can't, use ice, wet towels and fanning|The same, and buddies who speak up|
 |Dehydration|Dark urine, dry mouth, tired, cranky|Rest, with small, frequent drinks|Drink before you're thirsty|
 |Altitude sickness|Headache, nausea, tiredness after going up high|Stop climbing, rest. Go down at least 1,000 feet if it gets worse. **Confused, stumbling or breathless at rest: go down now and get help**|Go up slowly, and spend a night or two partway|
-|Insect sting|Pain, redness, swelling|Pull the stinger out fast with a fingernail or tweezers, wash, wrapped cold pack. **Trouble breathing or swelling of the face: help them use their epinephrine, and call 911**|Shoes on, cover food and drinks, know who has allergies|
-|Tick bite|A tick, attached|Fine-tipped tweezers close to the skin, straight up, no twisting. Wash. Watch for a rash or fever|Long pants, repellent, tick checks every day|
+|Insect sting|A sharp pain, then a sore, warm, swollen spot|Pull the stinger out fast with a fingernail or tweezers, wash, wrapped cold pack. **Trouble breathing or swelling of the face: help them use their epinephrine, and call 911**|Shoes on, cover food and drinks, know who has allergies|
+|Tick bite|A tick, attached|Fine-tipped tweezers close to the skin, straight up, no twisting. Wash. Watch for a fever or a spreading rash. It may look red, bluish, or darker or lighter than the skin around it|Long pants, repellent, tick checks every day|
 |Snakebite|Fang marks, pain, swelling|**Call 911.** Keep them still, take off rings, wash and cover. No ice, no cutting, no sucking, no tourniquet|Look before you reach or step. Leave snakes alone|
 |Blister|A hot spot, then a bubble|Moleskin with a hole cut in it, like a doughnut. Keep it clean|Boots that fit, socks that aren't cotton, stop at the first hot spot|
-|Hyperventilation|Breathing fast, tingling fingers, dizzy, scared|Sit them down, stay calm, breathe out slowly together through pursed lips. **First time, or with pain or fever: get medical help**|Calm words, breaks, don't push scared people|
-**Where good sources differ:** for a snakebite on an arm or leg, the Red Cross says to keep it lower than the heart, and Mayo Clinic says at about heart level. Both agree on keeping it still. For frostbite, the Red Cross gives 99 to 104°F in one place and 100 to 105°F in another. Warm, not hot, is the point.
+|Hyperventilation|Breathing fast, tingling fingers, dizzy, scared|Sit them down, stay calm, breathe out slowly together through pursed lips. **First time, or with pain or fever: get medical help**|Calm words, rest breaks, and nobody pushed into something that scares them|
+**Where good sources differ:** for a snakebite on an arm or leg, the Red Cross says to keep it lower than the heart, and Mayo Clinic says at about heart level. Both agree on keeping it still. For frostbite, the Red Cross gives 99 to 104°F in one place and 100 to 105°F in another. Cleveland Clinic says about 99 to 102°F. Warm, not hot, is the point.
 **Altitude** usually starts to matter when you sleep above about 8,000 feet. If your troop travels from low country, plan an easy first day.
 Now treat eight hikers yourself. Then practice each skill for real with a buddy.
 !play fa-trail
+@show
+- Ask before you touch your practice partner, then treat all ten problems with a real first aid kit, saying each step out loud.
+- Act out what you must never do for real: hold up the epinephrine trainer without using it, and pretend the "lukewarm" water and the warm drink.
+- For altitude sickness and heatstroke, point to where you would go, who you would send, and what you would tell 911.
+- Then show the prevention: a tick check, a taped hot spot, a changed pair of socks.
 @discuss how the care changes when help is two hours away instead of ten minutes.
-@q Your friend's hands are white and numb, and you still have an hour of snow to walk through. Why might you wait to thaw them?
+@q Your friend's hands are numb and waxy, and you still have an hour of snow to walk through. Why might you wait to thaw them?
 @a Skin that thaws and then freezes again is hurt much worse. Keep the hands dry and covered, get to shelter, and warm them once they can stay warm.
 @src Mayo Clinic: blisters | https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691
 @src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
@@ -86,6 +91,10 @@ Now treat eight hikers yourself. Then practice each skill for real with a buddy.
 @src Mayo Clinic: snakebites | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
 @src CDC Yellow Book: high-altitude illness | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
 @src MedlinePlus: hyperventilation | https://medlineplus.gov/ency/article/003071.htm
+@src Mayo Clinic: frostbite symptoms on different skin | https://www.mayoclinic.org/diseases-conditions/frostbite/symptoms-causes/syc-20372656
+@src Cleveland Clinic: frostbite | https://my.clevelandclinic.org/health/diseases/15439-frostbite
+@src NHS: heat exhaustion and heatstroke | https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/
+@src CDC: Lyme disease rashes | https://www.cdc.gov/lyme/signs-symptoms/lyme-disease-rashes.html
 
 @section 2 | Outdoor ethics | Leave No Trace and the Outdoor Code, turned into a plan.
 
@@ -138,6 +147,10 @@ Three trips, one map. The best way changes with the day.
 |Phone with a GPS app|Easy to read. You may already have one, or can borrow one|Download the map first, and use airplane mode. Cold drains batteries|
 You only have to show one, so pick a tool that you or your troop can get. Whichever you choose, carry the paper map as well.
 !play or-compass
+@show
+- Spread out the topographic map of the real place, and trace your route to the campsite with a finger.
+- Use your one tool on that map: take a bearing for one leg with the compass, or mark the campsite on the GPS or phone and follow it.
+- Rehearse at a park with a buddy. Walk one leg, stop, and point to where you are on the map before you look at the screen.
 @q Route A is 3 miles with 2,000 feet of climbing. Route B is 5 miles and flat. Using the planning rule, which one is faster?
 @a They tie. A takes 90 minutes plus 60 for the climb. B takes 150 minutes. With heavy packs or tired legs, the flat route probably wins.
 @src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
@@ -168,7 +181,12 @@ A roster is fair when everyone can see it, everyone has a part, and nobody is st
 |Third visit|Lay out one packed bag as an example. Practice pitching a tent on grass or a gym floor|
 |Campout day|Help them pick the tent spot. Hands in your pockets as much as you can|
 Take notes on all five parts, because your counselor may ask about each one.
+@show
+- Meet with the patrol or den in person, and help with all five parts: roster, menu, equipment, general planning and setting up camp.
+- Rehearse your part with your own patrol, asking questions in place of giving orders.
+- Settle the date, place and adult leaders with their unit leader first, and keep all messages to youth where a leader or parent can see them.
 @discuss one thing the group did without your help, and how you got them there.
+@src Scouting America: youth protection rules | https://www.scouting.org/gss/gss01/
 
 @section 5 | Clothing and personal gear | Layers, footwear, care, essentials and inspection.
 
@@ -246,6 +264,10 @@ Treat it like a dress rehearsal. Do it a few days before you leave, so there's t
 4. Pack it, put it on, and walk for ten minutes. Fix what pokes, sways or rattles.
 5. Dress in what you'd really wear to camp, boots included.
 Expect questions such as "Can you get your rain jacket in one minute?" Ask for one thing to improve.
+@show
+- Stand in front of your Scoutmaster in the clothes and boots you would camp in, with your loaded pack on.
+- Practice at home first: have someone call out an item, and find it without emptying the bag.
+- Be ready to open the pack, say why each thing came, and name what you left behind.
 
 @section 6 | Tents, sites, packs and sleep | Your house, your street and your bed.
 
@@ -262,10 +284,20 @@ You'll also hear **three-season** and **four-season**. A three-season tent has l
 - Dry it fully at home before you store it, even if it didn't rain.
 - Stake it every time, even a dome that stands alone. An empty tent is a kite.
 ## Pitch it with a buddy
-Practice in daylight first. Lay the ground cloth, spread out the tent with the door away from the wind, stake the corners, raise the poles together, then put on the fly and pull it snug. Fold the ground cloth so that no edge sticks out to catch rain.
-@discuss who may share a tent. Your troop follows Scouting America's current rules on ages, buddies and adults, so ask a leader to walk you through them.
+Practice in daylight first. Lay the ground cloth, spread out the tent with the door away from the wind, raise it together, stake it out, then put on the fly and pull it snug. Fold the ground cloth under so that no edge sticks out to catch rain.
+**The order depends on the tent.** Many A-frames have to be staked before the poles go up. Most domes go up on their poles first. Read the directions sewn into the bag or printed by its maker.
+Rehearse a dome here, and then go outside.
+!play ca-pitch
+@show
+- Pitch a real tent with another Scout, from bag to tight fly, with each of you doing half.
+- Rehearse it twice in daylight, swapping jobs, and once with only a flashlight.
+- Take it down, shake it out, check it for tears and damp, and show how you would store it.
+@discuss who may share a tent. Scouts who share one may be no more than two years apart in age, and youth and adults sleep in separate tents. Follow your troop's youth protection rules for everything else.
 @src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
 @src Scouting America: chemical fuels and equipment | https://www.scouting.org/health-and-safety/gss/gss06/
+@src Bureau of Land Management: how to set up a tent | https://blm.gov/blog/2021-03-23/how-set-tent
+@src KOA: how to pitch different types of tents | https://koa.com/blog/how-to-set-up-any-tent-fast-how-to-pitch-different-types-of-tents/
+@src Scouting America: youth protection and tenting | https://www.scouting.org/gss/gss01/
 
 @item 6b | Camp sanitation and safe water
 @todo discuss why camp sanitation matters and why water treatment is essential. Then demonstrate two ways to treat water.
@@ -281,11 +313,17 @@ A clear, cold stream can still carry germs from animals or from people upstream.
 |Boil: a rolling boil for **1 minute**, or **3 minutes** above 6,500 feet|Kills viruses, bacteria and parasites. The CDC's top choice|Takes fuel and time to cool|
 |Filter rated 0.3 micron or smaller|Bacteria and parasites|Not viruses|
 |Chlorine dioxide tablets|Bacteria, viruses and Giardia. Some effect on Cryptosporidium (both are parasites)|Wait the full time on the label|
-|Iodine or bleach|Bacteria and viruses|Weak on parasites. Iodine isn't safe for everyone|
+|Iodine or bleach|Bacteria and viruses|Weak on parasites. Iodine isn't safe for people who are pregnant, have thyroid trouble or react to iodine|
 |UV light pen|All three, in small amounts of **clear** water|Batteries. Cloudy water blocks the light|
 If you'll use a chemical or UV light, **filter first, then disinfect.** Common camp methods don't remove chemicals or poisons made by algae. If water is green, scummy or near a mine, find another source.
 For your demonstration, pick two that work in different ways, such as boiling and a filter. Ask your counselor whether to drink it.
 !play ws-water
+The next rehearsal walks through three ways, because First Class asks for all three. For this badge you show **two**.
+!play p-treat
+@show
+- Treat real water two ways, with real gear, and read the label or directions out loud as you go.
+- Practice at home with tap water: time the boil, measure the tablets, keep the clean hose away from the dirty one.
+- Light a camp stove only outdoors with an adult there, and let the pot cool before you pour.
 @q You have a filter that stops bacteria and parasites. What's still missing, and how could you cover it?
 @a Viruses, which are too small for most filters. After filtering, add chlorine dioxide or use UV light. Or just boil the water.
 @src CDC: water treatment when hiking, camping or traveling | https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
@@ -337,6 +375,10 @@ Older external-frame packs often turn up in troop closets and at thrift stores f
 5. Dry clothes and a hat for sleeping, and a stuff sack of soft clothes for a pillow.
 Four Scouts slept badly. Can you work out why?
 !play ca-sleep
+@show
+- Outdoors, clear a spot, lay the ground cloth and pad, fluff the bag, and lie down in it to test your work.
+- Say what each layer does as you put it down, and show how you keep the bag dry in your pack.
+- If lying on the ground is hard for you, ask your counselor about building the bed at a height that works.
 @src Harvard First-Year Outdoor Program: sleeping bags | https://fop.fas.harvard.edu/sleeping-bags
 @src The Mountaineers: how to pick a sleeping bag | https://mountaineers.org/blog/how-to-pick-a-sleeping-bag
 @src REI: sleeping pads and R-value | https://www.rei.com/learn/expert-advice/sleeping-pads.html
@@ -365,13 +407,19 @@ A list without names is only a wish: "I thought you had the lighter." After the 
 - **Top and pockets:** rain jacket, water, first aid kit, map, snacks, headlamp
 - **Fuel:** upright, below or well apart from the food, and never touching it
 ## How heavy?
-One outdoor store's guideline for backpackers is no more than a quarter to a third of body weight. Aim lower if you're young, small or new to it, and ask your leader. If it's too heavy, trade gear around the patrol. Nobody has to prove anything with a pack.
+Philmont, Scouting America's backpacking ranch, recommends no more than 25 to 30 percent of your body weight. For kids, the Appalachian Mountain Club says about 10 percent, and never over 20. So start low, go up slowly, and ask your leader what's right for you. If it's too heavy, trade gear around the patrol. Nobody has to prove anything with a pack.
 Load this one, and then find out what happens on the trail.
 !play ca-pack
+@show
+- Pack your real gear and your share of the patrol gear and food, and put it on.
+- Have your counselor or a buddy call "rain!" and "blister!" and time how fast you find the jacket and the first aid kit.
+- Rehearse with a ten-minute walk, then unload and fix what swayed, poked or rattled.
 @q Your pack feels fine at home, but on the trail it pulls you backward. What do you move first?
 @a The heaviest thing, usually food or water. Bring it in tight against your back, about the height of your shoulder blades. Then snug the straps so that nothing shifts.
 @src Appalachian Mountain Club: how to pack a backpack | https://www.outdoors.org/resources/amc-outdoors/gear/how-to-pack-a-backpack/
 @src MEC: how to pack a backpack | https://www.mec.ca/en/explore/how-to-pack-a-backpack
+@src Philmont Scout Ranch: height and weight requirements, 2026 | https://www.philmontscoutranch.org/wp-content/uploads/2026/01/Philmont-Height-and-Weight-Requirements-2026.pdf
+@src Appalachian Mountain Club: backpacking with kids | https://www.outdoors.org/resources/amc-outdoors/outdoor-resources/7-tips-backpacking-young-kids/
 
 @section 8 | Stoves and food | Cook it safely, and keep the raccoons out of it.
 
@@ -389,6 +437,8 @@ Load this one, and then find out what happens on the trail.
 |Light the match first, then turn on the gas slowly|**Never refill a hot stove.** Shut it off and let it cool all the way|Never use liquid fuel to start any fire|
 |Close the valve, let it cool, then take it apart|Use only the fuel that its maker names|Pack out empties. Never put them in a fire|
 !play r-stove
+Then walk through a propane stove from setup to shutdown, talking out loud.
+!play p-stove
 @q Why light the match first and then turn on the gas, instead of the other way around?
 @a Gas that flows with no flame collects around the stove. When the match finally lights, the whole cloud burns at once.
 @src Scouting America: chemical fuels and equipment | https://www.scouting.org/health-and-safety/gss/gss06/
@@ -401,31 +451,38 @@ Load this one, and then find out what happens on the trail.
 @todo discuss the advantages and disadvantages of different types of lightweight cooking stoves.
 !html <figure class="fig"><img src="assets/fig/ca-stoves.svg" alt="Three stoves. A canister stove is light, small and quick, but weak below freezing, and empties must be packed out. A liquid fuel stove works in deep cold and has a refillable bottle, but it is heavier and needs pumping and practice. A two-burner propane stove is steady and big enough for griddles, but far too heavy to carry." loading="lazy"><figcaption>The two-burner isn't a lightweight stove. It's here so that you can see what you give up, and what you gain.</figcaption></figure>
 Why does cold matter so much? A canister stove runs on the pressure inside the can, and cold gas has less pressure. With a liquid fuel stove, you make the pressure yourself with a pump. That's why winter campers and high mountain climbers often choose liquid fuel.
-Cost counts, too. A canister stove costs less to buy, but its fuel costs more. One stove maker figures about $6 for an hour of cooking on canisters and $1.50 on white gas. For two or three trips a year, that hardly matters. Try your troop's stoves before you buy anything.
+Cost counts, too. A canister stove often costs less to buy, but its fuel costs more. One stove maker's estimate was about $6 for an hour of cooking on canisters and $1.50 on white gas. Prices change, so check a store. For two or three trips a year, the difference hardly matters. Try your troop's stoves before you buy anything.
 !play ca-stove
 @q Your group's trip is in July, but at 11,000 feet. What would you ask before you pick a stove?
 @a How cold does it get at night and in the morning, when you cook? Even in July, mornings up there can be near freezing. Then ask how many people, how many days, and who knows how to use each stove.
 @src MSR (Cascade Designs): canister stoves and liquid fuel | https://www.cascadedesigns.com/blog/canister-stoves-vs-liquid-fuel
+@src REI: how to choose a backpacking stove | https://www.rei.com/learn/expert-advice/backpacking-stove.html
 
 @item 8c | Menu, recipes, food list and protection
 @todo prepare a camp menu for your patrol with recipes and a food list. It needs two breakfasts, three lunches and two suppers. Explain how the menu would differ from one for a backpacking or float trip. Discuss how to protect your food against bad weather, animals and contamination.
 > **Sheets to print or fill in:** [Camping merit badge menu and food list](sheets/camping-menu.html) and [Recipe card](sheets/recipe-card.html). This site never receives or stores what you type. It stays in your browser until you clear it.
 |Kind of trip|What changes|
-|Camping near the van|A cooler, fresh food, cans, a griddle and a Dutch oven are all fine|
+|Camping beside the parking lot|A cooler, fresh food, cans, a griddle and a Dutch oven are all fine|
 |Backpacking|Light, dry, quick to cook, little trash. No cooler, no cans, no glass. Repack at home into bags|
 |Float trip|You can bring more weight, but everything needs a waterproof container that's tied in|
 ## From menu to shopping list
-1. Ask about allergies, health needs, and food people don't eat for their faith or by choice. Plan meals that **everyone** can share.
+1. Ask everyone, privately if they like, about allergies, health needs, and food they don't eat for their faith or by choice. Plan meals that **everyone** can share.
 2. Write the seven meals. Then write a recipe for each, with the amount for one person.
 3. Multiply by the number of people. If one person eats half a cup of dry oats, eight people need four cups.
 4. Add it all up into one list, and check what the troop already has.
 5. Price it. Beans, rice, oats, pasta and store brands stretch the money.
 !play ca-menu
+**Halal, kosher, vegetarian or allergic?** Ask the Scout or their family what works, since people keep these rules in different ways. Look for halal or kosher marks on packages, ask whether pots and pans need to be separate, and read every label for allergens, every time.
 ## Three things attack your food
 - **Weather.** Rain, heat and sun. Use bins with lids, double bags, and keep the cooler in shade.
-- **Animals.** Never keep food or anything that smells in a tent. In bear country, sleep 100 yards from where you cook and store food. For a hang, Yellowstone's rule is **10 feet up and 4 feet out** from the trunk. The Camping pamphlet is stricter on the hang (12 feet up, 8 feet out) and looser on the distance (200 feet). Follow the rules of the place where you're camping, and use a bear locker or bear-resistant can if you're told to.
+- **Animals.** Never keep food or anything that smells in a tent. In bear country, sleep about 100 yards from where you cook and store food. Use a bear locker or a bear-resistant can wherever one is required. Some parks, such as Olympic, say to use a locker or an approved container. Where hanging is allowed, **the numbers differ**, as the table below shows. The rule of the place where you're camping wins.
 - **Contamination.** Clean hands, clean boards, raw meat sealed at the bottom of the cooler. Keep cold food at 40°F or below. Perishable food that's been warmer than that for two hours goes in the trash, or after one hour if it's hotter than 90°F.
-!html <figure class="fig"><img src="assets/fig/ca-bear.svg" alt="A triangle with tents at the top and the kitchen and food hang at the other two corners, each 100 yards from the tents. The wind blows from the tents toward the food. Below, a food bag hangs 10 feet above the ground and 4 feet out from the trunk. Everything with a smell goes in it." loading="lazy"><figcaption>Bears that get human food come back for more, and some have to be killed.</figcaption></figure>
+|Who says so|Feet up|Feet out from the trunk|
+|Yellowstone National Park|10|4|
+|Shenandoah National Park|12|6|
+|Leave No Trace|12|6|
+|Scouting America's Camping pamphlet|12|8|
+!html <figure class="fig"><img src="assets/fig/ca-bear.svg" alt="A triangle with tents at the top and the kitchen and food hang at the other two corners, each 100 yards from the tents. The wind blows from the tents toward the food. Below, a food bag hangs 10 to 12 feet above the ground and 4 to 8 feet out from the trunk, depending on the place. Everything with a smell goes in it." loading="lazy"><figcaption>Bears that get human food come back for more, and some have to be killed.</figcaption></figure>
 !play r-cooler
 @q A Scout keeps one granola bar in the tent, "sealed, just for the night." Why is that everyone's problem?
 @a A wrapper doesn't stop a smell. Mice chew holes in the tent, and a bear doesn't know that it's only one bar. Everyone who sleeps nearby shares the risk.
@@ -433,6 +490,9 @@ Cost counts, too. A canister stove costs less to buy, but its fuel costs more. O
 @src Yellowstone National Park: a food-conditioned bear | https://www.nps.gov/yell/learn/news/25012.htm
 @src FDA: handling food safely outdoors | https://www.fda.gov/food/buy-store-serve-safe-food/handling-food-safely-while-eating-outdoors
 @src Scouting America: Camping merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Camping.pdf
+@src Shenandoah National Park: food storage | https://www.nps.gov/shen/planyourvisit/food-storage.htm
+@src Leave No Trace: hanging a bear bag | https://lnt.org/hanging-a-bear-bag/
+@src Olympic National Park: wilderness food storage | https://www.nps.gov/olym/planyourvisit/wilderness-food-storage.htm
 
 @item 8d | Cook for your patrol
 @todo while camping outdoors, cook at least one breakfast, one lunch and one dinner for your patrol from the meals you planned in 8c. At least one of those has to be a trail meal that requires a lightweight stove.
@@ -440,12 +500,19 @@ Cost counts, too. A canister stove costs less to buy, but its fuel costs more. O
 - Practice each dish once at home or at a meeting. Camp is a hard place to learn that rice takes 20 minutes.
 - Get your roster helpers started early, and give each one a clear job.
 - Start water first. In cold, wind or high places, it takes longer than you think.
-- Use a thermometer for meat, and wash your hands more than you want to.
+- Use a thermometer for meat: 165°F for poultry and 160°F for ground meat. Wash your hands more than you want to.
 - Have a backup meal that needs no cooking.
 - Write down what ran out, what was left over, and what you'd change. Your counselor will want to hear it.
 These meals might also help with rank or the [Cooking](cooking.html) badge. Ask both counselors before you count one meal twice.
+@show
+- On a real campout, cook the breakfast, the lunch and the dinner for your patrol, with an adult there for the stove.
+- Cook the trail meal on a lightweight stove. Light it, cook, let it cool and pack it yourself.
+- Rehearse at home: make each dish once and time it, or practice the stove steps with the fuel left off.
+- If fires or stoves are banned that weekend, don't light anything. Ask your counselor about another date.
 @q Your trail lunch is tuna and crackers. It's light and it's good. Does it meet the lightweight stove part?
 @a No, because it doesn't need a stove. Turn it into a hot dish, such as tuna with noodles you boil on the trail, or cook a different meal.
+@src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
+@src FoodSafety.gov: safe minimum internal temperatures | https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
 
 @section 9 | Your camping record | Twenty nights, two adventures and a conservation project.
 
@@ -469,10 +536,14 @@ These meals might also help with rank or the [Cooking](cooking.html) badge. Ask 
 ## The fine print
 - **Whose event?** A troop, patrol, district or council activity counts. A trip with only your family or friends doesn't, even in uniform.
 - **Whose tent?** Pitch it yourself, or with the buddy who shares it. If camp has tents already standing, that's fine. A tent that a parent or leader put up for you isn't.
-- **What's long-term?** Scouting magazine's experts have described it as at least five nights in a row. The requirement itself doesn't give a number. For a four-night trip, or a camp you left early, ask your counselor.
+- **What's long-term?** The requirement doesn't say how many nights, and Scouting's own sources differ. The national camp standards call a council camp long-term at **four** nights or more. The Order of the Arrow and an older Scouting magazine answer say at least **five** in a row. A week of summer camp counts either way. For a four-night trip, or a camp you left early, ask your counselor first.
 - **Hammocks:** hang them no higher than 3 feet at the ends, from strong, live trees, with nothing hard underneath. Never one above another, and never over water.
 Now try it on four Scouts' logs. Then use the counter on your own.
 !play ca-nights
+@show
+- Sleep outside for at least 20 nights, on real Scouting campouts.
+- Write each one down the next morning: date, place, whose event, and what you slept in.
+- Every so often, compare your log with your troop's records and show it to your counselor, so there are no surprises at the end.
 @discuss your own record with your counselor early on, before you think you're done.
 @q You've done summer camp four times, 6 nights each, and five troop weekends in tents. Are you done?
 @a 6 + 2 + 2 + 2 = 12 from camp, and 10 from weekends. That's 22, so yes. Without the weekends, 24 nights of summer camp would be worth only 12.
@@ -480,6 +551,8 @@ Now try it on four Scouts' logs. Then use the counter on your own.
 @src On Scouting: interpreting requirement 9a (2012, older wording) | https://onscouting.org/2012/06/07/ask-the-expert-interpreting-camping-merit-badge-requirement-9a/
 @src On Scouting: what is and isn't a camping night (2015) | https://onscouting.org/2015/06/24/ask-expert-isnt-camping-night-camping-mb/
 @src Scouting America: hammock safety | https://www.scouting.org/health-and-safety/incident-report/incident-reviews/hammock/
+@src Scouting America: national camp standards, long-term and short-term camps (2024 pages) | https://www.scouting.org/wp-content/uploads/2023/11/2024-NCAP-Standards-Replacement-Pages.pdf
+@src Order of the Arrow: membership and the long-term camp | https://oa-scouting.org/about/membership
 
 @item 9b | Two adventures
 @todo on any of the camping trips you count for 9a, do **two** of these, with proper preparation and qualified supervision: (1) hike up a mountain and gain at least 1,000 vertical feet; (2) backpack, snowshoe or cross-country ski for at least 4 miles; (3) take a bike trip of at least 15 miles or at least 4 hours; (4) take a nonmotorized trip on the water of at least 4 hours or 5 miles; (5) plan and carry out an overnight snow camping experience; (6) rappel down a route of 30 feet or more.
@@ -492,9 +565,13 @@ The two don't have to happen on the same trip, but each has to be part of a camp
 |Snow camping|A cold night near home first|Dry sleeping clothes, extra food, a warm place to retreat to|
 |Rappel, 30 feet|Ground school|A qualified instructor, helmets, inspected ropes|
 **1,000 vertical feet** means height gained, not trail length. Check it on the map: count contour lines from the lowest point to the top.
-If your body works differently, talk with your counselor about which two fit you best. Handcycles, sit-skis and adaptive paddling gear exist, and some programs lend them.
+If your body works differently, talk with your counselor about which two fit you best. Handcycles, sit-skis and adaptive paddling gear exist, and some programs lend them. Settle how you'll do it before the trip.
+@show
+- Do two of the six for real, each as part of a camping trip that counts for 9a.
+- Rehearse shorter first: half the miles, half the climb, or a practice on flat ground with the same gear.
+- Before you go, tell your counselor the route, who is supervising and what training they have. For climbing and boating, the leader needs the training Scouting America asks for.
 @q You backpack 2 miles in on Saturday and 2 miles out on Sunday. Does that make 4 miles?
-@a It adds up to 4, but the requirement doesn't say whether it can be split over two days. Don't guess. Ask your counselor first, or plan a route with 4 miles in one stretch.
+@a It adds up to 4, but the requirement doesn't say whether it can be split over two days, and we found no official answer. Ask your counselor before you go, or plan a route with 4 miles in one stretch.
 @src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
 @src On Scouting: interpreting requirement 9a (2012, older wording) | https://onscouting.org/2012/06/07/ask-the-expert-interpreting-camping-merit-badge-requirement-9a/
 
@@ -508,6 +585,10 @@ If your body works differently, talk with your counselor about which two fit you
 5. Take a photo before and after, and write down who, where, how long, and what changed.
 If you spot a problem while you're camping, report it and offer to help. Don't start fixing it on your own.
 Projects that land managers often need: pulling invasive plants, fixing trail drainage, closing a shortcut with brush, cleaning up a shoreline, or taking out extra fire rings.
+@show
+- Do the work yourself, with tools and gloves, at the place the land manager approved.
+- Rehearse the tool first: have an adult show you how to carry it, use it and set it down.
+- Ask your counselor what they want to see afterward, such as the approval, photos or a word from the ranger.
 @src Scouting America: Camping merit badge | https://www.scouting.org/merit-badges/camping/
 
 @section 10 | Look back | What the nights taught you.
@@ -543,7 +624,7 @@ Your counselor wants **your** stories. Before you meet, write one moment next to
 ## Camping on a small budget
 - Ask your quartermaster what the troop lends. Tents, stoves and pots are usually shared.
 - Borrow a pack and a sleeping bag for your first few trips. You'll learn what you like.
-- A trash bag is a fine pack liner. A clean soda bottle holds water as well as an expensive one.
+- A trash bag makes a fine pack liner. A clean soda bottle holds water as well as an expensive one.
 - Buy in this order when you can: boots or shoes that fit, a rain jacket, a pad, then a bag.
 - Ask your unit leader privately if camp fees are a problem. Many councils and troops have funds for this.
 ## Related guides

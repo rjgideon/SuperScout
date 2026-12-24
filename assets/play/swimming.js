@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: think.js art.js practice.js
 /* Swimming merit badge activities: stroke lab, stroke detective, pace the 150, rip current, cold water, throwing a ring, dive check, lake set-up, water weight.
    The swimmers are drawn from joint positions, so every stroke fault in the lab is a real change in how the body moves. */
 (function () {
@@ -560,4 +560,61 @@
       function run(L) { L.forEach(function (v) { api._x(v); b(/Try this depth/); }); b(/Next person|See how/); } run([10, 20, 30, 86, 58]); run([20, 86]); run([60, 80, 10]); assert(host.querySelector(".pl-end") && SS.best("sw-weight") < 3, "guessing is not three stars"); b(/Play again/); run([58]); run([86]); run([10]); assert(SS.best("sw-weight") === 3, "weight three stars");
     }
   }));
+
+  // ---------- 7: three ways down ----------
+  var DOWN = { skin: "#8A5A3B", shirt: "#1F6B45", trunks: "#17406B", cap: "#F2B632" }, PIKE = { skin: "#E0AC7E", shirt: "#7A4E8E", trunks: "#22303A", cap: "#fff" }, TUCK = { skin: "#6B4329", shirt: "#B4531A", trunks: "#17406B", cap: "#9CD0C8" };
+  /* one swimmer. Local x runs from hip to head, then the whole figure is turned by rot. o: {x, y, rot, legs:[knee, ankle, toe], arms:[elbow, hand], arms2, face} */
+  function diver(o, c) {
+    var L = o.legs || [[-40, 5], [-78, 4], [-92, 6]], K = o.legs2 || L.map(function (q) { return [q[0], -q[1]]; }), far = shade(c.skin), A = o.arms, B = o.arms2 || A;
+    return '<g transform="translate(' + o.x + " " + o.y + ") rotate(" + o.rot + ') scale(.62)">' + leg([0, -3], K[0], K[1], K[2], far) + arm([70, -4], B[0], B[1], far) + poly([[72, 0], [88, 0]], 11, c.skin) + leg([0, 3], L[0], L[1], L[2], c.skin) + poly([[4, 0], [70, 0]], 27, c.shirt) + '<path d="M4 -15.500H20V15.500H4A15.500 15.500 0 0 1 4 -15.500Z" fill="' + c.trunks + '" stroke="' + INK + '" stroke-width="1.5"/>' + poly([[2, 2], [L[0][0] * 0.55, L[0][1] * 0.55 + 1]], 16, c.trunks) + head(98, 0, o.face == null ? 90 : o.face, false, c, "") + arm([70, 3], A[0], A[1], c.skin) + "</g>";
+  }
+  function pool(inner, over) {
+    return SS.scene('<rect width="360" height="84" fill="#E4F1F9"/><rect y="84" width="360" height="170" fill="#8CC3E2"/><path d="M0 234q90 -10 180 0t180 -2v24H0z" fill="#C9AE78"/>' + inner + '<rect y="84" width="360" height="160" fill="#3E7CB1" opacity=".18"/><path d="M0 84H360" stroke="#fff" stroke-width="4"/>' + (over || ""), "#E4F1F9");
+  }
+  function hoop(x, y) { return '<ellipse cx="' + x + '" cy="' + y + '" rx="15" ry="7" fill="none" stroke="#7A2419" stroke-width="8"/><ellipse cx="' + x + '" cy="' + y + '" rx="15" ry="7" fill="none" stroke="#F2B632" stroke-width="5"/>'; }
+  /* arrow along a straight "Mx yVy2" or "Mx yHx2" path */
+  function flow(d) { var m = /M([\d.]+) ([\d.]+)([VH])([\d.]+)/.exec(d), v = m[3] === "V", x = v ? +m[1] : +m[4], y = v ? +m[4] : +m[2], s = +m[4] > +(v ? m[2] : m[1]) ? 1 : -1; return '<path d="' + d + '" fill="none" stroke="#A6321C" stroke-width="4" stroke-dasharray="7 6"/><path d="' + (v ? "M" + (x - 9) + " " + y + "h18l-9 " + 14 * s : "M" + x + " " + (y - 9) + "v18l" + 14 * s + " -9") + 'z" fill="#A6321C"/>'; }
+  var STRAIGHT = [[-40, 3], [-79, 2], [-93, 3]], REACH = [[104, 6], [140, 4]];
+  function upAgain(c) { return pool(diver({ x: 180, y: 172, rot: -90, legs: STRAIGHT, arms: [[104, 4], [140, 2]], arms2: [[52, 30], [22, 36]] }, c) + hoop(203, 158) + flow("M112 214V112")); }
+  function feetFirst(n) {
+    if (n === 0) return pool(hoop(250, 230) + diver({ x: 180, y: 140, rot: -90, legs: [[-38, 14], [-76, 6], [-90, 12]], arms: [[56, 34], [66, 66]], arms2: [[56, -34], [66, -66]] }, DOWN));
+    if (n === 1) return pool(hoop(250, 230) + diver({ x: 180, y: 112, rot: -90, legs: STRAIGHT, arms: [[42, 22], [8, 22]], arms2: [[42, -22], [8, -22]] }, DOWN) + flow("M106 128V72"));
+    if (n === 2) return pool(hoop(250, 230) + diver({ x: 180, y: 166, rot: -90, legs: STRAIGHT, arms: [[96, 30], [132, 22]], arms2: [[96, -30], [132, -22]] }, DOWN) + flow("M106 118V206"));
+    if (n === 3) return pool(hoop(256, 226) + diver({ x: 176, y: 176, rot: 34, legs: [[26, 30], [-6, 44], [-14, 54]], legs2: [[24, 24], [-8, 38], [-16, 48]], arms: [[100, 14], [128, 10]] }, DOWN));
+    return upAgain(DOWN);
+  }
+  function pike(n) {
+    if (n === 0) return pool(hoop(236, 230) + diver({ x: 142, y: 94, rot: 0, legs: STRAIGHT, arms: REACH }, PIKE) + flow("M50 124H110"));
+    if (n === 1) return pool(hoop(236, 230) + diver({ x: 210, y: 96, rot: 82, legs: [[-5, 40], [-10, 79], [-12, 93]], legs2: [[-8, 40], [-13, 79], [-15, 93]], arms: REACH }, PIKE));
+    if (n === 2) return pool(hoop(236, 230) + diver({ x: 216, y: 104, rot: 90, legs: STRAIGHT, arms: REACH }, PIKE) + flow("M150 112V190"));
+    if (n === 3) return pool(hoop(250, 230) + diver({ x: 216, y: 150, rot: 84, legs: [[-40, 8], [-78, 12], [-92, 14]], legs2: [[-40, -8], [-78, -6], [-92, -8]], arms: REACH }, PIKE));
+    return upAgain(PIKE);
+  }
+  function tuck(n) {
+    if (n === 0) return pool(hoop(236, 230) + diver({ x: 142, y: 94, rot: 0, legs: STRAIGHT, arms: REACH }, TUCK) + flow("M50 124H110"));
+    if (n === 1) return pool(hoop(236, 230) + diver({ x: 196, y: 98, rot: 66, legs: [[34, 26], [2, 36], [-8, 46]], legs2: [[32, 20], [0, 30], [-10, 40]], arms: [[92, 24], [120, 14]] }, TUCK) + '<path d="M156 78q-22 40 -2 82" fill="none" stroke="#A6321C" stroke-width="4" stroke-dasharray="7 6"/><path d="M146 160l18 -6 1 18z" fill="#A6321C"/>');
+    if (n === 2) return pool(hoop(236, 230) + diver({ x: 206, y: 106, rot: 90, legs: STRAIGHT, arms: REACH }, TUCK) + flow("M140 112V190"));
+    return upAgain(TUCK);
+  }
+  function lab(f, t) { return function (n) { return f(n).replace("</svg>", SS.caption(t[n]) + "</svg>"); }; }
+  SS.add("sw-down", SS.rehearse({ title: "Three ways down", kind: "Rehearsal", intro: "Go under feetfirst, then headfirst in a pike and a tuck, one move at a time. Say each move out loud. That’s what you’ll do on the deck before you get in.",
+    note: "In the water, only under Safe Swim Defense: a qualified adult in charge, a lookout, a buddy watching you, and water you’ve checked. Never alone.", parts: [
+    SS.part("Feetfirst", "You’re upright in deep, clear water. There’s a ring on the bottom, 8 feet down.", lab(feetFirst, ["Upright, arms wide, breathing easily", "Kick and press down: you rise", "Drop with toes pointed, palms push up", "Tuck, tip forward, pick it up", "Up with one hand over your head"]), [
+      ["Your buddy is watching and nobody’s below you. How do you start?", "One ordinary breath, then a kick and a push down with both hands", "The higher you rise, the more weight you have to sink with.", [["Ten fast, deep breaths, so you have extra oxygen", "Never. That hides the warning to breathe, and people black out underwater."], ["Let all your air out and wait to sink", "You’d go down slowly and have nothing left for the bottom."]], 1],
+      ["You’re up to your chest, and you start to drop. What do your arms do?", "Stay at your sides until your head goes under, then sweep up", "Palms up, pushing water toward the surface. That sends you down.", [["Press down again, harder than the first time", "Pressing down lifts you. Now you have to push the other way."], ["Reach for the bottom right away", "Your feet are going first. Reaching down stops the drop."]], 2],
+      ["Your ears feel full, and the ring is a few feet away. Now?", "Pinch, blow gently, then tuck, tip forward and pick it up", "If your ears still hurt, leave the ring and come up. It’ll be there next time.", [["Push on, since it’s only a few more feet", "Pressure builds fast in the first few feet. Pain means stop."], ["Shake your head until they pop", "That doesn’t clear them. Pinch your nose and blow gently."]], 3],
+      ["Got it. How do you come up?", "Look up, one hand overhead, and swim to the surface", "That hand finds a swimmer, a float or the dock before your head does.", [["Eyes closed, as fast as you can", "You could hit someone, or the bottom of the dock."], ["Stay down and look for a second ring", "One breath, one job. Rest at the top before you go again."]], 4]
+    ], ["Say all four moves on the deck", "Do the rise and drop without going to the bottom", "With your counselor watching, bring up a real object"]),
+    SS.part("Pike", "Headfirst, with straight legs. You’re floating face down, stretched out.", lab(pike, ["Moving forward, face down", "Bend at the waist, arms point down", "Legs straight up: their weight drives you", "Feet under? Now you may kick", "Up with one hand over your head"]), [
+      ["What gets a pike started?", "A breaststroke pull for speed, then a sharp bend at the waist", "The forward speed turns into downward speed.", [["Lift your head and look for the ring", "Your head leads your body. Looking up keeps you on top."], ["Stop, then push your face under", "With no speed, you just float there bent over."]], 1],
+      ["Your arms point at the bottom. What about your legs?", "Lift them straight up over your hips", "Legs in the air are heavy, and that weight pushes you down.", [["Kick hard to drive yourself down", "Kicking in the air does nothing but splash."], ["Bend your knees and let them trail", "Bent legs stay low, and you stall just under the surface."]], 2],
+      ["You’re sliding down. When do you kick?", "Once both feet are under the water", "Until then, stay stretched and let your legs do the pushing.", [["Right away, to help it along", "Wait for water around your feet, or there’s nothing to push."], ["Never. Kicking uses up air", "A few kicks are fine. You need them for 7c, too."]], 3],
+      ["Object in hand, and time to breathe.", "One hand up, look up, and swim to the surface", "Rest until your breathing is easy before the next one.", [["Turn around and go down again at once", "Rest first. Dives with no rest between them are how blackouts happen."], ["Let your breath out all at once and shoot up", "Let it go gently on the way. And keep a hand up."]], 4]
+    ], ["Practice the bend and leg lift on a mat", "Do a pike in deep water without the object", "Do it again with the object, and tell your buddy what you felt"]),
+    SS.part("Tuck", "Also headfirst, and easier to learn. Pick this one or the pike for 7b.", lab(tuck, ["Moving forward, face down", "Knees to chest, and roll forward", "Legs shoot up straight, and down you go", "Up with one hand over your head"]), [
+      ["How does a tuck begin?", "Pull your knees to your chest and roll forward", "You’re a ball for one second, tipping until your head points down.", [["Pull your knees up and sit back", "Now your feet are lowest, and you’re going the wrong way."], ["Throw your head back", "That rolls you onto your back."]], 1],
+      ["You’re upside down in a ball. Next?", "Push your legs straight up and reach for the bottom", "Same finish as the pike: straight body, legs overhead.", [["Stay curled up until you reach the bottom", "Curled up, you just hang there. Straighten out and you sink."], ["Kick sideways to turn around", "Point your legs at the sky, then slide down."]], 2],
+      ["You’ve got the ring.", "One hand up, look up, swim to the surface, then rest", "Every dive ends the same way: safely at the top.", [["Race your buddy back up", "No races. One of you should be watching from the surface anyway."], ["Hang around down there to show off", "Nobody gets a prize for staying under."]], 3]
+    ], ["Do a tuck in deep water with your buddy watching", "Try both headfirst dives, and choose the one you’ll show", "For 7c, add three underwater strokes, and rest between rounds"])
+  ] }));
 })();

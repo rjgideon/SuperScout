@@ -22,7 +22,7 @@ There is no single right answer here. A government survey looks at who lives in 
 - In 2025, about **65%** of children in the United States lived with both of their biological or adoptive parents, **21%** with one parent, and **10%** in a stepfamily.
 - About 1 child in 28 lived with neither parent in 2022. Half of those children lived with a grandparent, and about 293,000 lived with foster parents.
 - Homes keep changing. In 1975, one person living alone made up 20% of households. In 2025, it was 29%.
-None of these is the "real" kind. A common family is not a better one.
+These numbers come from three different surveys, and surveys count in different ways. Pew Research Center, for example, said in 2026 that 17% of children live in a blended family, because it counts half siblings as well as stepparents. None of these is the "real" kind. A common family is not a better one.
 ## What families do
 |For the people in it|For society|
 |Food, a home, and care when you're sick|Healthy people who can learn and work|
@@ -46,6 +46,7 @@ Good things spread the same way. Can you find the two moments that turn an eveni
 @a Think about who has to walk through it, clean it, share it, look for the missing charger, or pay for the bugs. Some things really are only your business. Part of living with people is telling the two apart.
 @src U.S. Census Bureau: families and living arrangements, 2025 | https://www.census.gov/newsroom/press-releases/2025/families-and-living-arrangements.html
 @src National Center for Family and Marriage Research: children's family structure, 2025 | https://www.bgsu.edu/ncfmr/resources/data/family-profiles/childrens-family-structure-2025-fp-26-06.html
+@src Pew Research Center: children in blended families, 2026 | https://www.pewresearch.org/short-reads/2026/04/21/5-facts-about-u-s-children-living-in-blended-families
 @src ChildStats.gov: living arrangements of children, 2022 | https://www.childstats.gov/americaschildren23/tables/fam1b.asp
 
 @section 2 | Why you matter | Say it, and hear it back.
@@ -94,6 +95,10 @@ Two homes, a hospital stay, a move, or a parent on deployment can all break up 9
 ## The effect on your family
 Before you begin, write down one thing that chores cause trouble about at home. Look again on day 45 and day 90. Is there less nagging? Who sat down for ten minutes who didn't before? What did you find out about how much work a home takes?
 Studies link chores to better working memory, self-control and getting along with others. They show a link, not proof that chores were the cause.
+@show
+- Do your five or more chores, in your real home or homes, for 90 days, and mark the record the same day.
+- Practice each new chore once with somebody who knows it: which soap, where the bags are, what "finished" looks like.
+- Settle two things with your counselor before day 1: whether your list counts, and what to do about days when you're sick or away.
 @discuss which chore had the biggest effect on someone else, and how you know.
 @q On day 88 you see that you never marked the last two weeks of dishes. You're sure you did "most of them." What do you do?
 @a Write exactly that: "Days 75 to 88 not marked. I think I did most of them." Then show your counselor. It may cost you a few more days. A record made up at the end would cost you more, even if nobody ever noticed.
@@ -123,6 +128,10 @@ Your **objective** is what will be different. Make it something you can check, a
 - Better: "Anyone can find a clean towel in 10 seconds. Now it takes about a minute. I timed three people."
 Test your plan here, before you spend a real Saturday.
 !play fl-solo
+@show
+- Carry out your own project at home, from the first question to the last clean-up.
+- Do a dry run first: measure, lay out the pieces, and ask one person who'll use it to try it.
+- Get both yeses, from your parent or guardian and from your counselor, before you start. Have an adult there for tools, ladders or chemicals.
 @discuss what you'd do differently, and whether the project still works two weeks later.
 @q You built a shelf that looks great, but nobody uses it. Did the project fail?
 @a The shelf is a success, and the objective may not be. Ask people why. Perhaps it's too high, or it's in the wrong room. If you then move it and they use it, you'll have the best story that your counselor hears all month.
@@ -141,6 +150,10 @@ Your counselor will want to hear what each person did, so **watching doesn't cou
 ## Fit the job to the person
 Ask each person, "What would you like to do?" before you hand anything out. Then look for the real job inside what they can do. A three-year-old can water seeds. Someone who gets tired quickly can be the one who knows how. Someone who's never home can do the shopping on the way.
 !play fl-project
+@show
+- Do the project together for real, with a part for every person who's joining in.
+- The day before, walk through the plan with your family: who does what, when, and what happens if it rains or somebody is worn out.
+- If your family is small, far apart or changing, agree with your counselor on who takes part.
 @q Your sibling, 6, wants to help paint, and you're sure it will slow you down. What do you weigh?
 @a It will slow you down. But this requirement is about taking part, not about a perfect fence. Give them a real piece with an edge that doesn't matter, an old shirt, and someone beside them. Then finish the edge yourself later.
 @src University of Delaware Extension: matching roles to abilities in family meetings | https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/the-tale-of-family-meetings
@@ -197,10 +210,14 @@ Now try it, with a family that has one tablet, one chair-climber and a topic nob
 **Do several short ones.** Seven serious topics in one night is a lecture, and nobody will come to the next one. Here's one way to split them.
 !html <figure class="fig"><img src="assets/fig/fl-topics.svg" alt="Meeting 1: Scout Oath and Law, etiquette and manners. Meeting 2: money and technology. Meeting 3: dangers and addictions, and a family crisis. A separate private talk: growing up and choices." loading="lazy"><figcaption>Start with the easy ones. Topic 3 belongs in a private talk.</figcaption></figure>
 ## Before you begin
-- Go through the whole list with your parent or guardian **first**. They may know something that you don't: a worry about money, a relative who's ill, a topic that isn't right for the youngest person in the room.
+- Go through the whole list with your parent or guardian **first**. They may know something you don't: a worry about money, a relative who's ill, a topic that isn't right for the youngest person in the room.
 - Agree on what little ones will be there for, and what they won't.
 - Bring **one good question** for each topic, not a speech. The items below have some.
 - After each meeting, write three lines: the date and who came, what you talked about, and what you decided.
+@show
+- Run the meetings yourself, with your real family and your own agenda.
+- Rehearse the opening out loud: the ground rules, your first question, and what you'll say if it gets heated.
+- Show the agenda to your parent or guardian first. If a full family meeting isn't safe or possible, tell your counselor before you try.
 @q You're about to start on money when your guardian says, "Not with your friend from next door sitting here." What do you change?
 @a The time, not the topic. Sharing the agenda early is what let them tell you. Move money to a meeting with only the family there.
 @src NC State Extension: family meetings build healthy families | https://content.ces.ncsu.edu/family-meetings-build-healthy-families
@@ -222,7 +239,7 @@ Pick two points of the Law, not all twelve, and ask the others what they'd look 
 @item 6b2 | Topic 2: dangers and addictions
 @todo at a family meeting, discuss the greatest dangers and addictions that young people face today, for example mental health challenges, tobacco, alcohol, drugs, and other things such as debts and social media.
 ## Start with the good news
-Most young people **aren't** using. In a national survey in 2026, 91% of 8th graders, 83% of 10th graders and 70% of 12th graders had used no alcohol, cannabis or nicotine in the last 30 days. "Everybody does it" isn't true.
+Most young people **aren't** using. In the yearly Monitoring the Future survey in 2026, 91% of 8th graders, 83% of 10th graders and 70% of 12th graders said that they'd used no alcohol, cannabis or nicotine in the last 30 days. "Everybody does it" isn't true.
 ## Why your age matters
 The parts of the brain that handle judgment keep developing into your twenties. The National Institute on Drug Abuse says that the earlier people start using drugs, the more likely they are to have a serious problem later. Waiting really does protect you. With nicotine, the CDC says that young people can show signs of addiction before they're even using it every day.
 Addiction is a health condition, not a weakness or a bad character. People recover, usually with help. If somebody in your family lives with one, you didn't cause it, and it isn't your job to fix it.
@@ -234,6 +251,7 @@ Addiction is a health condition, not a weakness or a bad character. People recov
 |Debt|Payments that look tiny|Has anyone here ever regretted owing money?|
 |Social media|No stopping point, and always one more|Which app is hardest for each of us to put down? Adults go first|
 The U.S. Surgeon General reported that teens who spend more than 3 hours a day on social media face **double the risk** of poor mental health. That's a link, and it doesn't prove the cause. Social media also helps many people find friends and support.
+There are four short stories in the next activity. The last one is about a friend who has felt low for weeks. Skip any that you'd rather not do.
 !play fl-hooks
 @discuss which danger you think is greatest for people your age in your own school or town, and why.
 @q Why does "What would make it hard to say no?" work better at a family meeting than "Drugs are bad"?
@@ -256,7 +274,7 @@ The U.S. Surgeon General reported that teens who spend more than 3 hours a day o
 - "What should I do if someone pushes me to do something I don't want to do?"
 - "Whom can I ask, if I have a question I don't want to ask you?"
 Bodies change on many different timetables, and the part of the brain that weighs up consequences is the last to finish, well into the twenties. So in a heated moment, a plan you made earlier beats a decision on the spot. Side by side is easier than face to face, so try a walk, a drive or the dishes. A doctor or a school nurse can answer questions too, and they've heard every one of them before.
-**If your parent or guardian isn't the right person**, or you don't feel comfortable with them, tell your counselor that you'd like to choose another trusted adult. You don't have to explain why.
+**If your parent or guardian isn't the right person**, or you don't feel comfortable with them, tell your counselor that you'd like to have this talk with another trusted adult, such as a relative, a doctor or a school nurse. You don't have to explain why. The requirement does say "parent or guardian," so work out with your counselor who can stand in that place for you.
 **Nobody has the right to touch you, or to ask for pictures of you, in a way that feels wrong.** If that happens, it isn't your fault. Tell an adult you trust.
 @src American Academy of Pediatrics: stages of adolescence | https://www.healthychildren.org/English/ages-stages/teen/Pages/Stages-of-Adolescence.aspx
 
@@ -272,6 +290,7 @@ You're not asking to see anyone's pay. You're learning how the people you live w
 ## Try a pretend budget
 If real numbers are too private, make some up together. A pretend home brings in $3,200 a month after taxes. Rent, food, power, phones and getting to work take $2,750. What happens to the other $450? What if a $300 repair comes along?
 **Falling behind happens to a lot of families.** The CFPB's advice is to list every bill, pay first for the things you can't lose, such as your home and your power, and **call before** you miss a payment.
+The next story follows a made-up family through a tight month. If that's too close to home right now, skip it.
 !play fl-money
 Your counselor may also like to hear about the lemonade stand in [American Business](american-business.html), or about wants and needs in [Sustainability](sustainability.html).
 @q A shop offers a $600 phone for "just $30 a month." What two questions do you ask before anything else?
@@ -294,7 +313,7 @@ Write down **three adults** you could call, at least one of them outside your ho
 - **It isn't your fault, and it isn't yours to fix alone.** Adults have the main job here.
 - **Some secrets have to be told.** If somebody may be hurt, tell, even if you promised not to.
 - **Keep telling.** If the first adult doesn't help, go to a second, and a third.
-988 is free, open day and night, and offers support for mental health, substance use and more. At Childhelp you'll reach a trained counselor at any hour, and they won't ask your name. To text them, send GO to 1-800-422-4453. Scouting's own helpline for reporting abuse is 1-844-726-8871.
+988 is free, open day and night, and offers support for mental health, substance use and more. At Childhelp you'll reach a trained counselor at any hour, and they won't ask your name. If you tell them exactly who is being hurt, they may have to pass that on, so that somebody can help. To text them, send GO to 1-800-422-4453. Scouting's own helpline for reporting abuse is 1-844-726-8871.
 The next activity has some serious situations in it. It's fine to do it with an adult, or to skip it.
 !play fl-help
 !play r-rrr

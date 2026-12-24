@@ -7,10 +7,10 @@
 @official https://www.scouting.org/merit-badges/environmental-science/
 @notice Checked December 24, 2026 against Scouting America's Environmental Science page. For Eagle, you need Environmental Science **or** [Sustainability](sustainability.html), one of the two. You may earn both, and the second one counts as an elective.
 @notice **The requirements have changed.** This is the newer set with 11 numbered requirements. Many worksheets and guides online still follow the old one, so check that yours has a requirement 11 before you start.
-@notice **Safety first.** Get your counselor's approval for your study area, and go with a buddy and an adult. Look at wildlife, and don't touch or feed it. Never mix household chemicals. Never open or move old containers you find outdoors.
+@notice **Safety first.** Get your counselor's approval for your study area, and go with a buddy and an adult. Look at wildlife, and don't touch or feed it. **Around water,** stay on the bank, don't wade or reach in, and stay away from floods, fast water and thin ice. **With any chemical,** even a test kit, work with an adult, wear goggles and gloves, read the label first, and wash your hands after. Never mix household chemicals. Never open or move old containers you find outdoors.
 @intro **What takes longest:** the two days of watching in 2, the week of practice in 7(a) if you pick it, and the reports in 6. Flowers only bloom part of the year, so if you want 8(b), check the calendar first.
 @intro **Start here:** ask your counselor to approve one good place, such as a creek, a park corner or a camp trail. A smart choice can serve requirements 2, 5(b), 8(b) and 9 all at once.
-@intro **Traps that catch Scouts:** doing all the choices when you need only one from each of 3 to 8, picking an area without approval, and forgetting that 6 has you present to your patrol or troop. Laws and species lists also changed in 2026, so put a date next to every fact you write down.
+@intro **Traps that catch Scouts:** doing all the choices when you need only one from each of 3 to 8, picking an area without approval, and forgetting that 6 has you present to your patrol or troop. Several federal rules also changed in 2026, and some are still in court, so put a date next to every fact you write down.
 
 @section 1 | What environmental science is | Your own words, and your own opinion.
 
@@ -30,6 +30,8 @@ Science can tell you what is likely to happen. It can't tell you what matters mo
 @discuss something near you that got better or worse, and how you'd find out why instead of guessing.
 @q A friend says, "It was freezing yesterday, so the planet can't be getting warmer." What would a scientist ask for?
 @a More days, more places and more years. One day in one town is weather. A pattern needs many measurements taken the same way.
+@src University of Mount Union: what is environmental science? | https://www.mountunion.edu/academics/undergraduate-degrees/environmental-science/what-is-environmental-science-a-comprehensive-guide
+@src University of Alabama: environmental science | https://catalog.ua.edu/undergraduate/arts-sciences/environmental-science
 
 @section 2 | Ecology | Two days in one place, with your eyes, ears and nose.
 
@@ -43,10 +45,16 @@ Pick a spot small enough to know well: 30 steps across is plenty. A pond edge, a
 |Sound|Count different calls for five minutes without moving|
 |Smell|Wet soil, flowers, rot, smoke, exhaust, fuel|
 |A sketch map|Water, sun and shade, paths, trash, and where you sat|
-Sit still for ten minutes before you write anything. Animals come back when you stop moving. If you use a wheelchair or don't see or hear well, talk with your counselor about which senses and which spot will work for you.
-**Stay safe:** tell an adult where you'll be, bring water, know the local ticks, snakes and [poison plants](first-aid.html), and leave nests, dens and young animals alone.
+Start with a few quiet minutes of only looking, listening and smelling, before you write anything. Many animals come back once you stop moving. If getting to a spot is hard for you, or you don't see, hear or smell well, talk with your counselor beforehand about the place and about how you'll take in each part, for example with a buddy, binoculars or a recording.
+**Stay safe:** go with a buddy and an adult, bring water, know the local ticks, snakes and [poison plants](first-aid.html), and leave nests, dens and young animals alone. Smell the air, not a strange liquid or container. By a pond or creek, work from the bank and stay out of the water.
+@show
+- Go to your approved place on two days, and sit, look, listen and smell with your notebook open.
+- Rehearse for ten minutes in a schoolyard or by a street tree, so the real visits go smoothly.
+- Go back at the same times on both days, so that your notes can be compared.
 @q You saw 12 kinds of birds on Saturday morning and 3 on Sunday afternoon. Can you say that birds are leaving?
 @a No. You changed the time of day, so that could be the reason. Go back at the same hour before you say anything about the birds.
+@src Cornell Lab of Ornithology: sit spots | https://www.birds.cornell.edu/k12/sit-spots-spark-guide
+@src National Park Service: nature journaling | https://www.nps.gov/kefj/learn/education/classrooms/nature-journaling.htm
 
 @item 2b | Sort out how it works
 @todo write notes on the living parts, the nonliving parts (such as rocks) and the formerly living parts. Include how they interact: food chain, predators, native species, invasive species, and how people's activities have affected the place.
@@ -71,22 +79,31 @@ Look for changes in both directions: a trail, a drain pipe, mowing, night lights
 @section 3 | Air pollution | Do ONE of the three choices.
 
 @item 3a | Choice (a): particulates
-@todo if you pick 3(a): find out what particulate matter (PM) is, how it gets into the air, the harm it can do and what is being done about it. Then run an experiment that tests for particulates in the air, and be ready to go over the results with your counselor.
+@todo if you pick 3(a): find out what particulate matter (PM) is, how it gets into the air, the harm it can do and what is being done about it. Then do an experiment that tests for the particulates that pollute the air, and discuss it all with your counselor.
 **Particulate matter** is tiny bits of solid and droplets of liquid floating in the air: dust, soot, smoke, pollen and more.
 !html <figure class="fig"><img src="assets/fig/es-pm-size.svg" alt="Drawn to one scale: a human hair cut across, about 70 micrometers wide, beside a PM10 speck one seventh as wide and a PM2.5 speck about one thirtieth as wide." loading="lazy"><figcaption>The specks that worry doctors most are the ones you can't see.</figcaption></figure>
 - **How it gets there:** straight from fires, unpaved roads, fields, building sites and smokestacks. Much of the fine kind forms in the air itself, when gases from power plants, factories and vehicles react.
-- **What it does:** particles smaller than 10 micrometers can get deep into the lungs, and some reach the blood. PM2.5 carries the most risk, above all for people with heart or lung disease, children and older adults. Fine particles also cause the haze that hides views in national parks.
-- **What's being done:** the EPA sets limits, and states write plans to meet them. The yearly limit for PM2.5 was cut from 12 to **9 micrograms in a cubic meter of air** in 2024. Some states, industries and later the EPA itself asked a court to undo that. On June 26, 2026, the court kept the 9.
+- **What it does:** particles smaller than 10 micrometers can get deep into the lungs, and some may reach the blood. PM2.5 carries the most risk, above all for people with heart or lung disease, children and older adults. Fine particles also cause the haze that hides views in national parks.
+- **What's being done:** the EPA sets limits, and states write plans to meet them. The yearly limit for PM2.5 was cut from 12 to **9 micrograms in a cubic meter of air** in 2024. Some states, industries and later the EPA itself asked a court to undo that. On June 26, 2026, a federal appeals court kept the 9. Several states and business groups have asked the Supreme Court to take the case, and as of late December 2026 it hadn't said yes or no.
 ## Your experiment
 !html <figure class="fig"><img src="assets/fig/es-sticky-card.svg" alt="Four steps. Make: draw a 5 by 5 grid on a white card and smear on petroleum jelly. Set out: same height, hours and day at each spot, two or more cards each. Collect: bring them in with a sealed blank card. Count: use a magnifier, average each spot and subtract the blank." loading="lazy"><figcaption>A few cents of supplies, and a real result.</figcaption></figure>
-Sticky cards catch the big particles that fall. They can't show PM2.5, so compare your counts with the day's air report on AirNow, or ask your counselor about borrowing a low-cost sensor. Test your plan here first. It's harder to be fair than it looks.
+Sticky cards catch the big particles that fall. They can't show PM2.5, so look up the day's air report on AirNow as well, or ask your counselor about borrowing a low-cost sensor. A cheap sensor's numbers may not match an official monitor's until they're corrected.
+**Stay safe:** choose spots you can reach from the ground, away from traffic and smoke, with the owner's permission. Never light something just to make smoke. If your counselor suggests a test that uses chemicals, do it with an adult, with goggles and gloves, by the label.
+**If you share your result** with your troop, at school or online, say exactly what you tested: how many cards, where, when, and that they caught big dust, not PM2.5. Say "we counted more specks here," not "this place is unsafe." Don't name a business or a person as the cause, because the cards can't tell you that. Leave out addresses and faces.
+Test your plan here first. It's harder to be fair than it looks.
 !play es-dust
+@show
+- Make real cards, set them out, collect them and count, with a blank card and at least two at each spot.
+- Rehearse the counting with a buddy on one card. If your two counts are far apart, agree on what counts as a speck.
+- Bring the cards, the table of counts and one thing you would change next time.
 @q Your card by the road has 60 specks and the one in the yard has 20. What else would you want to know before you blame the road?
 @a Whether they were out for the same hours, at the same height, on the same day, and how many specks a card gets just from being handled. You'd also want more than one card in each place.
 @src EPA: particulate matter basics | https://www.epa.gov/pm-pollution/particulate-matter-pm-basics
 @src EPA: wildfire smoke guide (who is most at risk) | https://www.epa.gov/system/files/documents/2026-06/wildfire-guide-for-public-health-officials-2026.pdf
 @src North Carolina DEQ: sampling particulate matter | https://deq.nc.gov/about/divisions/air-quality/air-quality-outreach/air-quality-public-involvement/air-awareness/its-our-air/1-7-sampling-particulate-matter
-@src ALL4: court upholds the 9.0 PM2.5 standard (June 26, 2026) | https://www.all4inc.com/4-the-record-articles/d-c-circuit-upholds-annual-pm2-5-naaqs-revision-to-9-0-%C2%B5g-m%C2%B3/
+@src EPA: understanding air sensor data | https://www.epa.gov/air-sensor-toolbox/understanding-air-sensor-data
+@src Harvard Environmental and Energy Law Program: the PM2.5 court decision (July 2026) | https://eelp.law.harvard.edu/wp-content/uploads/2026/07/PM2.5-NAAQS-Quick-Take.pdf
+@src Supreme Court: docket 26-277, the PM2.5 case | https://www.supremecourt.gov/docket/docketfiles/html/public/26-277.html
 
 @item 3b | Choice (b): air and transportation
 @todo if you pick 3(b): discuss how air pollution and transportation affect each other, with at least three examples, and compare the effects of two kinds of transportation.
@@ -123,13 +140,14 @@ Look past the tailpipe, too: noise, cost, time, safety, who can use it, how it's
 ## Benefits and costs
 A 2011 EPA study put the benefits for 2020 at about $2 trillion, more than 30 times the cost. Its low estimate was about 3 to 1, and its high one 90 to 1. Benefits are mostly longer, healthier lives, which are hard to price. Costs are easier to see: scrubbers, cleaner fuel, permits, higher prices for some goods, and jobs lost in some towns while others gained.
 ## What people disagree on
-How strict is strict enough? Who pays? Should the law cover gases that warm the climate? In February 2026 the EPA withdrew its 2009 finding that those gases from vehicles endanger people, and ended the limits based on it. Supporters say Congress never gave the EPA that power, and that the rules cost too much. Opponents say the science and the law both require action, and they went to court. Check what has happened since.
+How strict is strict enough? Who pays? Should the law cover gases that warm the climate? In February 2026 the EPA withdrew its 2009 finding that those gases from vehicles endanger people, and ended the vehicle limits based on it. The EPA says the law never gave it that power, and that the change saves money. Opponents, including health groups and about half the states, say the science and the law both require action, and they went to court. Check what has happened since.
 @q A factory says a new filter costs $1 million a year. What would you want to know before you call that too much?
 @a What it prevents, who is breathing the air now, who would pay, whether something cheaper does the same job, and what happened in places that already did it.
 @src EPA: evolution of the Clean Air Act | https://www.epa.gov/clean-air-act-overview/evolution-clean-air-act
 @src EPA: summary of the Clean Air Act | https://www.epa.gov/laws-regulations/summary-clean-air-act
 @src EPA: progress cleaning the air | https://www.epa.gov/clean-air-act-overview/progress-cleaning-air-and-improving-peoples-health
-@src Kirkland & Ellis: EPA rescinds the endangerment finding (March 2026) | https://www.kirkland.com/publications/kirkland-alert/2026/03/us-environmental-protection-agency-issues-final-rule
+@src EPA: final rule on the endangerment finding (February 2026) | https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment
+@src Jones Day: the court challenges to that rule (June 2026) | https://www.jonesday.com/en/insights/2026/06/challenges-to-epas-repeal-of-the-2009-endangerment-finding
 
 @section 4 | Water pollution | Do ONE of the three choices.
 
@@ -154,6 +172,7 @@ Then follow the water after the drain: a sewer and a treatment plant, or a septi
 
 @item 4b | Choice (b): too much water, or too little
 @todo if you pick 4(b): identify a place in your community or region that has floods, droughts or both from time to time. Collect facts about past events, look into the effects on the environment, and discuss what you find.
+**Never go near a flood, or a swollen creek, to see it.** Work from records and photos, and visit the place only when it's calm, with an adult.
 Use numbers with dates, not only stories. Good places to look are the drought history for your county on drought.gov, river levels from the USGS, your county emergency office, the library's newspaper files, and people who were there.
 |Look for|After a flood|During a drought|
 |Water quality|Sewage, fuel and soil in the river|Warmer, saltier water, and pollution that isn't diluted|
@@ -265,15 +284,19 @@ Many states keep their own lists, and so does the IUCN, a worldwide group. The s
 |What's being done|Protected refuges, and care along the whole flyway|
 |How many|About 540 in the main wild flock, winter 2025 to 2026, still listed as endangered|
 Choose a different species from your own state. Plants, mussels and insects count too, and few people have heard their stories. Your state wildlife department and the U.S. Fish and Wildlife Service have lists by state.
-**Law check, December 2026:** in September 2026 the federal agencies stopped defining "harm" to include damage to habitat. They say the law never covered it. Critics say it leaves nests and homes open to loss. Being on the list, and the duty of federal agencies not to put a species in danger, didn't change.
+**Law check, December 2026:** on September 14, 2026, two federal agencies dropped their rule that spelled out what "harm" to a listed animal means. That rule had counted damage to habitat that kills or injures wildlife. The agencies say the law itself never went that far. Critics say it leaves nests and homes open to loss. Killing or injuring a listed animal is still against the law.
 ## 100 words is short
 Give each of the four facts one or two sentences, and end with one thing your listeners can do. Read it aloud. If you stumble, cut a word.
+@show
+- Present your report out loud to your patrol or troop, with your drawing or photo where everyone can see it.
+- Rehearse it aloud twice for one person, and ask what they remember.
 @q Your source says "2,000 remain" but has no date. What's wrong with using it?
 @a It could be 20 years old. Look for a count with a year and the name of who counted. If you can't find one, say that in your report.
 @src U.S. Fish and Wildlife Service: 2025-2026 whooping crane survey | https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026
 @src International Crane Foundation: still endangered (2026) | https://savingcranes.org/news/resources/whooping-crane-population-holds-steady-at-540-but-work-remains-to-secure-species-future/
 @src U.S. Fish and Wildlife Service: Endangered Species Act basics | https://www.fws.gov/sites/default/files/documents/endangered-species-act-basics-february-2023.pdf
 @src Federal Register: the "harm" definition (July 14, 2026) | https://www.federalregister.gov/documents/2026/07/14/2026-14195/rescinding-the-definition-of-harm-under-the-endangered-species-act
+@src U.S. Fish and Wildlife Service: the same rule in brief (July 2026) | https://www.fws.gov/press-release/2026-07/department-interior-restores-clear-esa-enforcement-rescinding-misguided-harm
 
 @item 6b | Choice (b): a comeback story
 @todo if you pick 6(b): research a species that used to be endangered or threatened and has recovered. Find out how it recovered and its new status. Write a 100-word report, and present it to your patrol or troop.
@@ -285,6 +308,9 @@ A comeback happens when someone finds the one thing holding a species back and f
 |Red-cockaded woodpecker|Planned fires, nest boxes set into pines, and landowners who joined in|**Better, but not recovered.** Moved from endangered to threatened in October 2024|
 |Black-footed ferret|Raised in captivity, released, and guarded from plague|**Still endangered.** About 300 in the wild|
 Only a species that has come **off** the list, or been recorded as recovered, fits this choice. The last two rows don't, yet.
+@show
+- Present your report to your patrol or troop, and say what the species was before, what changed, and its status today.
+- Rehearse with a buddy who asks one hard question, such as "Who counted them?"
 @q After the DDT ban, why did people still raise falcons in captivity?
 @a The East had no nesting falcons left, so none could spread back on their own for a long time. Fixing the cause made recovery possible, and releasing birds made it faster.
 @src U.S. Fish and Wildlife Service: bald eagle | https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus
@@ -302,6 +328,10 @@ You need a person before you need a place. Good people to ask are a state wildli
 - What did you change, what did it cost, and who paid?
 - How do you know it worked? What would you do differently?
 Some sites are kept private to protect the species. Don't post the exact location of nests or rare plants. Ask before you take pictures.
+@show
+- Visit the finished project with an adult and the professional, look at the work up close, then report to your patrol or troop.
+- Rehearse your questions with a buddy, and bring a notebook.
+- Get your counselor's approval and the date settled before you contact the site.
 @discuss the difference between "we built it" and "it worked," and what they measured.
 @src U.S. Fish and Wildlife Service: habitat restoration in Vermont, an example | https://www.fws.gov/project/habitat-restoration
 @src Scouting America: merit badge counselors and youth protection | https://www.scouting.org/merit-badge-tips-guide/merit-badge-counselor/
@@ -319,6 +349,10 @@ Measure first, or you won't know if it worked. Read the water meter or a bill, c
 |Walk, share a ride or combine trips|Miles or trips|
 Pick two that you control. You don't need to buy anything. If your household already uses very little, look at your school or camp, where one change can reach hundreds of people.
 !play su-water
+@show
+- Practice at least two of your five ways for a full week, and write down the measurement every day.
+- Try one day as a test first, to see whether your way of measuring works.
+- Bring the numbers, even if they went the wrong way.
 @q You cut your showers from 12 minutes to 6 for a week, but the water bill didn't budge. Did you fail?
 @a Not at all. One person's week is a small part of a month's bill, and a leak or someone else's laundry can hide it. That's why you also measure the thing you changed.
 @src EPA WaterSense: statistics and facts | https://www.epa.gov/watersense/statistics-and-facts
@@ -332,6 +366,10 @@ Spread your 10 items across all three R's. Recycling is easy to photograph. Redu
 |Yogurt tubs|Trash, since our city doesn't take them|Buy one large tub, and use it for seedlings|
 Your own list should say what your town really does. Rules differ from one city to the next.
 !play su-bin
+@show
+- Gather your 10 real items or photos, and lay them out in three groups for your counselor: reduce, reuse, recycle.
+- Rehearse on a buddy: hold up each one, say where it goes now, and say what would be better.
+- Rinse what you bring, and use a photo for anything sharp, leaking or dirty.
 @q A cup says "recyclable" on the bottom. Is it?
 @a Only if your local program takes it, it's clean and dry, and someone buys the material. The label tells you it could be. Your town's list tells you if it is.
 @src EPA: waste management hierarchy | https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy
@@ -371,25 +409,32 @@ Those plants are for the eastern United States. Use a list for your own region.
 !play es-garden
 ## What Scouts can do
 Plant native flowers that bloom one after another, even in pots. Leave some bare soil, dead stems and leaves, since many native bees nest in the ground or in stems. Skip the bug spray, above all on open flowers. Milkweed feeds monarch caterpillars, which can't eat anything else.
-**Date check:** the monarch butterfly was proposed as a threatened species in December 2024. As of December 2026 it isn't listed. The Fish and Wildlife Service has agreed to decide by 2030.
+**Date check:** the monarch butterfly was proposed as a threatened species in December 2024. As of December 2026 it isn't listed. The Fish and Wildlife Service now has until June 6, 2030, to decide.
 @q A garden is full of flowers in July. Why might the bees still go hungry?
 @a They need food from spring to fall. If nothing blooms in April or October, the early queens or the last bees of the year have nothing to eat.
 @src Penn State Extension: who are our pollinators? | https://extension.psu.edu/who-are-our-pollinators
 @src U.S. Forest Service: which flowers suit which pollinators | https://www.fs.usda.gov/managing-land/wildflowers/pollinators/syndromes
 @src U.S. Fish and Wildlife Service: monarch status | https://www.fws.gov/our-work/pollinators/save-monarch
+@src DTN Progressive Farmer: monarch listing decision due by June 2030 | https://www.dtnpf.com/agriculture/web/ag/news/article/2026/10/23/monarch-listing-decision-delayed
 @src Center for Biological Diversity: monarch decision due by 2030 | https://biologicaldiversity.org/w/news/press-releases/endangered-species-act-protection-for-monarch-butterfly-delayed-until-2030-2026-09-30/
 @src Penn State: pollinator plants by bloom time | https://cdn.craft.cloud/e4a9a4fc-44e9-42c4-b2f9-46a7e976c393/assets/programs/Pollinator-plants-arranged-by-bloom-time-pdf.pdf
 
 @item 8b | Choice (b): an hour among the flowers
 @todo if you pick 8(b): during pollination season, visit an area with flowering plants for one hour. Record which pollinators visit and which plants each one visits. Explain their importance, and what Scouts can do to support them.
 > **Sheet to print or fill in:** [One-hour pollinator watch](sheets/pollinator-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
-Pick a warm, sunny, calm day. Late morning is a good bet. Choose three or four kinds of flowers you can see from one place.
+Pick a warm, sunny, calm day, above about 60°F. Morning to early afternoon is a good bet for bees. Choose three or four kinds of flowers you can see from one place.
 |Time|Visitor (or a description)|Plant|Visits|What it did|
 |10:05|Small, green, shiny bee|Black-eyed Susan|3|Walked all over the middle|
 You don't need the exact species. "Fuzzy, size of a grape, orange belt" is good data. Photos help later. Put a tally mark for each flower visited, not each animal seen.
 **Be calm around bees.** Move slowly, don't swat, wear closed shoes, and don't block a nest. If you or a buddy is allergic to stings, bring the epinephrine and tell your adult, or choose 8(a) or 8(c).
+@show
+- Sit by real flowers for a full hour with a watch and your log, and mark every visit.
+- Rehearse for five minutes first with a buddy who watches the same flowers, then compare your tallies.
 @q In your hour, 40 of 50 visits were by one kind of bee. Does that make it the most important pollinator there?
 @a For that hour, on those flowers, it was the busiest. Another day, a moth at night or a bee in early spring may matter more. One hour shows you a slice.
+@src Colorado State University Extension: bee monitoring cheat sheet | https://extension.colostate.edu/wp-content/uploads/2026/07/Monitoring_Cheat_Sheet_July2021-updated.pdf
+@src Penn State Extension: who are our pollinators? | https://extension.psu.edu/who-are-our-pollinators
+@src Red Cross: insect bites and stings | https://www.redcross.org/take-a-class/resources/learn-first-aid/insect-bites-and-stings
 
 @item 8c | Choice (c): pollination and farming
 @todo if you pick 8(c): find out why pollination matters to agriculture, and the economic benefits and costs. List four agricultural crops and the pollinator for each, and discuss how the plant and the pollinator depend on each other.
@@ -458,6 +503,7 @@ Now run a review of your own. The three-star endings don't all make the same cho
 @q A report compares a big parking lot, a medium one and a small one. What's missing?
 @a A truly different answer, such as a shuttle, sharing a lot next door, or no lot at all. Three sizes of one idea is one alternative.
 @src Federal Register: NEPA rules removed (January 8, 2026) | https://www.govinfo.gov/content/pkg/FR-2026-01-08/html/2026-00178.htm
+@src Columbia Law School, Sabin Center: the NEPA rules are rescinded (January 2026) | https://climate.law.columbia.edu/content/council-environmental-quality-announces-final-rules-rescinding-nepa-implementing
 
 @section 11 | Careers | Three to find, one to dig into.
 

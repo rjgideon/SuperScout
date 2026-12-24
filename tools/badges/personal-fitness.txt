@@ -7,10 +7,10 @@
 @official https://www.scouting.org/merit-badges/personal-fitness/
 @notice Checked December 24, 2026 against Scouting America's Personal Fitness page and the 2026 pamphlet. This badge is required for Eagle.
 @notice **The physical exam comes first.** Requirement 1a must be done before requirements 2 to 9. If a requirement goes against your family's religious convictions, it can be skipped, but only with written statements from your parent or guardian and the proper religious advisors, and your parent or guardian accepts responsibility.
-@notice **Your body, your numbers.** This guide has no calorie counts, no target weights and no tables that rank you against other people. You don't need them for this badge. If thinking about food, weight or exercise ever feels stressful, tell a parent, a doctor or another adult you trust. That's a strong thing to do, and help works.
+@notice **Your body, your numbers.** This guide has no calorie counts, no target weights and no tables that rank you against other people. You don't need them for this badge. If thinking about food, weight or exercise ever feels stressful, tell a parent or guardian, a doctor or another adult you trust. That's a strong thing to do, and help works.
 @intro **What takes longest:** the calendar. The program in requirement 8 lasts 12 weeks, and before it starts you need the physical, your first tests, a three-day food and drink log, and two approvals. Plan on 14 to 20 weeks in all. You can't speed it up by working harder.
-@intro **What to do first:** ask your parent or guardian to book the physical exam and a dental exam this week. Appointments are often the slowest step. If cost is a worry, ask your school nurse, a community health center or your Scoutmaster what's free nearby.
-@intro **Traps that catch Scouts:** starting to train before the plan is approved, forgetting the tests at the end of weeks 4 and 8, and keeping the log in your head. Tell your counselor early if you have asthma, diabetes, a disability, an injury or anything else that changes how you move. You can agree on tests and activities that fit you.
+@intro **What to do first:** ask your parent or guardian to book the physical exam and a dental exam this week. Appointments are often the slowest step. If cost is a worry, ask your school nurse, a community health center or your unit leader what's free nearby.
+@intro **Traps that catch Scouts:** starting to train before the plan is approved, forgetting the tests at the end of weeks 4 and 8, and keeping the log in your head. Tell your counselor early if you have asthma, diabetes, a disability, an injury or anything else that changes how you move. Your training plan can be built from activities that fit you. The tests are set by the pamphlet, so ask before test day what's possible (see 6a).
 
 @section 1 | Check-ups first | See a health-care practitioner and a dentist, and learn what they're looking for.
 
@@ -38,7 +38,7 @@ A habit is powerful because it's small and it repeats. Moving your body most day
 |What|What it does to fitness|
 |Smoking|Damages lungs and blood vessels, so muscles get less oxygen|
 |Vapes and other nicotine|Nicotine is addictive and can harm the parts of a growing brain that handle attention, learning and mood|
-|Alcohol|Slows reactions and judgment, spoils sleep, and affects a brain that's still developing|
+|Alcohol|Slows reactions, clouds judgment, breaks up sleep, and can get in the way of a brain that's still developing|
 |Other drugs, and medicine that isn't yours|Can upset heart rhythm, breathing and judgment, sometimes the first time|
 |Energy drinks|Children's doctors say teens should skip them. The caffeine can cause a racing heart and poor sleep|
 Choose a year's worth of habits for Sefa, then see what the year throws back.
@@ -49,6 +49,8 @@ Choose a year's worth of habits for Sefa, then see what the year throws back.
 @src CDC: health effects of vaping | https://www.cdc.gov/tobacco/e-cigarettes/health-effects.html
 @src CDC: e-cigarette use among youth | https://www.cdc.gov/tobacco/e-cigarettes/youth.html
 @src HHS: Physical Activity Guidelines, executive summary | https://odphp.health.gov/sites/default/files/2019-10/PAG_ExecutiveSummary.pdf
+@src National Institute on Alcohol Abuse and Alcoholism: alcohol and your health, for teens | https://niaaaforteens.niaaa.nih.gov/alcohol-and-your-health
+@src Cleveland Clinic: alcohol and sleep | https://health.clevelandclinic.org/why-you-should-limit-alcohol-before-bed-for-better-sleep
 @src Yale Medicine: how caffeine is reshaping teen sleep | https://www.yalemedicine.org/news/wired-and-tired-how-caffeine-is-reshaping-teen-sleep
 
 @item 1a3 | Diseases you can prevent
@@ -56,13 +58,14 @@ Choose a year's worth of habits for Sefa, then see what the year throws back.
 Prevention comes in four kinds. Learn one example of each and you can explain any of them.
 |Kind|Examples|How|
 |Vaccines|Tetanus, whooping cough, meningitis, flu, cancers caused by HPV|A vaccine trains your immune system before you meet the germ|
-|Clean habits|Colds, flu, stomach bugs, strep|Wash hands with soap for 20 seconds, cover coughs, don't share bottles, stay home when sick|
+|Clean habits|Colds, flu, stomach bugs, strep|Wash hands with soap for at least 20 seconds, cover coughs, don't share bottles, stay home when sick|
 |Daily choices|Heart disease, type 2 diabetes, some cancers, tooth decay|Stay active, sleep, eat a variety of foods, brush, stay away from tobacco|
 |Protection|Skin cancer, hearing loss, head injury|Shade, long sleeves, hat, sunscreen every 2 hours; ear protection; helmet and seat belt|
 "Can be prevented" means the **odds go down**. Some people do everything right and still get sick, through genes or plain bad luck. Illness is never a punishment, and nobody should be blamed for it.
 @q Flu shots don't stop every case of flu. Why do doctors still call that prevention?
 @a Because it lowers your chance of getting it, and very strongly lowers the chance of a case bad enough for the hospital. It also means fewer people for you to pass it to.
 @src American Academy of Pediatrics: vaccines for teens | https://healthychildren.org/English/safety-prevention/immunizations/Pages/Immunizations-for-Teenagers-and-Young-Adults.aspx
+@src CDC: about handwashing | https://www.cdc.gov/clean-hands/about/index.html
 @src CDC: skin cancer awareness | https://www.cdc.gov/cancer/features/skin-cancer.html
 
 @item 1a4 | The seven warning signs of cancer
@@ -145,7 +148,7 @@ This is a health topic, not only good manners. The CDC links long-lasting loneli
 
 @item 3a | Lowering your risk
 @todo answer and discuss with your counselor: are you living in a way that lowers your risk of preventable diseases?
-Section 3 is a talk, not an exam. "Not yet, but I'm working on it" is a fine answer to any of these nine questions. If one is private, tell your counselor so. Youth protection rules apply here as everywhere: bring a buddy or a parent, or meet where others can see you.
+Section 3 is a talk, not an exam. "Not yet, but I'm working on it" is a fine answer to any of these nine questions. If one is private, tell your counselor so. Youth protection rules apply here as everywhere: bring a buddy or your parent or guardian, or meet where others can see you.
 For this one, go back to the table in 1a3 and pick **two things you already do** and **one you could add this month**. Specific beats grand: "I refill my bottle at lunch" says more than "I'll be healthier."
 
 @item 3b | Vaccines
@@ -157,10 +160,12 @@ Bring a copy of your record, or ask your parent or guardian to look at it with y
 @item 3c | Harmful practices
 @todo answer and discuss: are you free from poor nutrition habits, and from alcohol, tobacco, drugs and other harmful practices?
 Nutrition first: a "poor habit" here means something like skipping meals or hardly ever drinking water. It doesn't mean a food you like. No single food is the problem.
-Now the rest. If the honest answer is "no," or "someone at home isn't," you aren't in trouble for saying it. Tell an adult you trust. Quitting is easier with help, and nicotine is hard for anyone to quit alone. In the United States, smokefree.gov lists free quit lines and text programs for teens, and you can **call or text 988** at any hour if things feel too heavy.
+Now the rest. If the honest answer is "no," or "someone at home isn't," you aren't in trouble for saying it. Tell an adult you trust. Quitting is easier with help, and nicotine is hard for anyone to quit alone. In the United States, the free quit line is **1-800-QUIT-NOW** (1-800-784-8669), teen.smokefree.gov has help made for teens, and you can **call or text 988** at any hour if things feel too heavy.
 @q Your older cousin, whom you admire, vapes and wants to stop. What helps more: telling them the facts, or something else?
 @a They've heard the facts. Try, "Do you want help with it?" Then do something with them at the hour they usually vape, and help them find a quit line. Support works better than a lecture.
 @src CDC: e-cigarette use among youth | https://www.cdc.gov/tobacco/e-cigarettes/youth.html
+@src CDC: help for young people who want to quit | https://cdc.gov/tobacco/e-cigarettes/youth-quitting.html
+@src 988 Suicide and Crisis Lifeline: call, text or chat | https://988lifeline.org/
 
 @item 3d | A full night's sleep
 @todo discuss the advantages of getting a full night's sleep.
@@ -217,7 +222,7 @@ Your family and your religious leaders, if you have them, define this, not your 
 
 @item 3i | A good home life
 @todo answer and discuss: do you support family activities and the effort to keep a good home life?
-Bring one real example: a chore you do without being asked, a sibling you help, a meal you cook, a quarrel you cooled down. If home is hard right now, that's not yours to fix alone. Tell your counselor, a school counselor or another safe adult. The Family Life merit badge goes deeper into all of this.
+Bring one real example: a chore you do without being asked, a sibling you help, a meal you cook, a quarrel you cooled down. If home is hard right now, that's not yours to fix alone. Tell your counselor, a school counselor or another safe adult. The [Family Life](family-life.html) guide goes deeper into all of this, with ideas for chores, projects and family meetings.
 Now try a week that asks for all four sides at once. There isn't one right path.
 !play pf-week
 @q In the game, you can't do everything. In your own last week, which side went hungry?
@@ -316,7 +321,7 @@ What helps your body find the place that's right for it:
 The American Academy of Pediatrics advises **against** dieting for teens, and against teasing or commenting on anyone's weight, your own included. Eating together and being active for fun and fitness help far more. Leave out anything that promises fast change: skipping meals, cutting out whole food groups on your own, "cleanses," pills and powders. They can hurt a growing body.
 **Any worry about your weight or how you eat belongs with a parent or guardian and your health-care practitioner,** not an app or a friend. If food or exercise is taking up a lot of your thoughts, or a friend's, tell an adult soon. It's common, it isn't anyone's fault, and it gets better with help.
 @q A teammate says, "I'm skipping lunch until the meet." What could you do?
-@a Be a friend, not a judge. "I'm worried about you. Come and sit with me?" is a good start. Then tell a coach, parent or counselor, even if you were asked not to. A person who isn't eating enough needs an adult's help, and you'd want someone to do the same for you.
+@a Be a friend, not a judge. "I'm worried about you. Come and sit with me?" is a good start. Then tell a coach, a parent or guardian, or a school counselor, even if you were asked not to. A person who isn't eating enough needs an adult's help, and you'd want someone to do the same for you.
 @src Stanford Medicine: children's doctors advise against dieting and weight talk | https://med.stanford.edu/news/all-news/2016/08/new-guidelines-offer-one-approach-to-prevent-teen-obesity-eating-disorders.html
 
 @section 6 | Know your starting point | First tests and a three-day log, before requirements 7 and 8.
@@ -324,9 +329,9 @@ The American Academy of Pediatrics advises **against** dieting for teens, and ag
 @item 6a | The first tests
 @todo before requirements 7 and 8, complete the aerobic fitness, flexibility and muscular strength tests as described in the pamphlet. Record your results and identify the areas you need to improve.
 > **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It stays in your browser until you clear it.
-!html <figure class="fig"><img src="assets/fig/pf-tests.svg" alt="Six panels. A Scout runs for the one-mile test. A Scout sits with straight legs and reaches along a box. A Scout does a curl-up with knees bent. A Scout does a push-up. A Scout does a pull-up. The last panel shows a Scout in a wheelchair with the words another way to test, agreed with doctor and counselor." loading="lazy"><figcaption>One aerobic test, one flexibility test and at least two strength tests.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/pf-tests.svg" alt="Six panels. A Scout runs for the one-mile test. A Scout sits with straight legs and reaches along a box. A Scout does a curl-up with knees bent. A Scout does a push-up. A Scout does a pull-up. The last panel shows a Scout in a wheelchair with a note: if a test doesn't fit you, ask your counselor before test day." loading="lazy"><figcaption>One aerobic test, one flexibility test and at least two strength tests.</figcaption></figure>
 |Test|What the 2026 pamphlet asks|What counts|
-|Aerobic|Run or walk one mile as fast as you can|Your time. Walking is allowed|
+|Aerobic (one test, no choices)|Run or walk one mile as fast as you can|Your time. Walking is allowed|
 |Flexibility|Sit-and-reach box. Shoes off, knees flat, reach four times|The fourth reach, held for one second|
 |Strength 1|Curl-ups for 60 seconds, a partner holding your feet, knees bent, arms crossed|Each clean one. No bouncing|
 |Strength 2|Push-ups or pull-ups for 60 seconds. You may do both|Push-ups to a 90-degree elbow with a straight body, or a pull-up from a full hang until the chin clears the bar|
@@ -335,13 +340,21 @@ Your counselor has the official list, so check it together, as pamphlets change.
 Do it the same way each time: same course, same time of day, same warm-up, a normal night's sleep, and food a few hours earlier. Write those things beside the result.
 **Stop if you feel chest pain or tightness, dizziness, trouble breathing, or sharp pain. Slow to a walk or roll, sit down, and tell an adult.** If chest pain, fainting or trouble breathing doesn't pass quickly, call 911.
 ## If a test doesn't fit your body
-Talk with your practitioner and your counselor **before** test day. Together you might choose a timed push on a flat path in a wheelchair, a swim, an arm-cycle test, wall push-ups, or a seated reach. If you have asthma, bring your inhaler and your action plan. Ask your counselor to check how Scouting America wants any change recorded, and use the same version every time.
+Talk with your practitioner and your counselor **before** test day. If you have asthma, bring your inhaler and your action plan.
+- **Help with the same test** is fine to ask about: a flat path, a quiet place, a spotter, more time to get ready, or covering the mile in a wheelchair. Your counselor decides whether it's still the same test. Use the same setup every time.
+- **Swapping a test for another one isn't allowed**, and your counselor can't change that. Scouting America's Guide to Advancement (10.1.2.6) says that single requirements inside a merit badge can't be changed or replaced.
+- **If you can't do a test even with help,** ask your unit leader about an **alternative merit badge** for Eagle. You do as much of this badge as you can first. Then your council looks at the request, with a statement from a health professional. Many Scouts with disabilities have earned Eagle.
 The pamphlet also has tables that compare you with other people your age. You don't need them. The requirement asks you to improve on **your own** first result.
 !play r-minute
+@show
+- Do the mile, the sit-and-reach, the curl-ups, and the push-ups or pull-ups for real, and write down each result right away.
+- On an earlier day, practice the form slowly with somebody who knows it. Ask your partner before you hold their feet or touch them.
+- Ask your counselor whether they want to be there or will accept a signed record, and test only after your physical exam.
 @q You run the first mile on a cool morning and the week 4 mile on a hot afternoon. It's slower. Did you lose fitness?
 @a You can't tell. Two things changed. Write down the heat, keep training, and set the next test up like the first one.
 @src Scouting America: Personal Fitness merit badge pamphlet, 2026 | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Fitness.pdf
 @src Nemours KidsHealth: exercise and asthma | https://www.nemours.org/kidshealth/parents/articles/exercise-asthma.html
+@src Scouting America: Guide to Advancement, section 10 (Scouts with disabilities) | https://filestore.scouting.org/filestore/pdf/gta-section-10.pdf
 @src CDC: physical activity for people with disability | https://www.cdc.gov/disability-and-health/articles-documents/physical-activity-for-people-with-disability.html
 
 @item 6b | Three days of food and drink
@@ -418,6 +431,11 @@ Here are four logs from made-up Scouts. What would you tell each of them?
 !play pf-myth
 ## If a number doesn't improve
 Look at the log before you look at yourself. Was the test fair? Was that area in the plan? Did the plan grow? Talk with your counselor. The requirement asks for improvement in each area, even a small one, and there may be time for a few more weeks and another test.
+@show
+- Train for 12 weeks on your approved plan, and write in the log on the day you train.
+- Repeat every test at the end of weeks 4, 8 and 12, set up the same way each time.
+- Try one full session with a parent, guardian or buddy before week 1, so the warm-up, the main part and the cool-down feel familiar.
+- If you're ill, hurt or away for a week or more, talk with your counselor right then about how to go on.
 @discuss what you'll still be doing six months from now. Name the day, the place and the person.
 @q At week 8 your mile is better, your push-ups are better and your sit-and-reach hasn't moved. What do you change for the last four weeks?
 @a Keep what works, and add stretching while you're warm, on most training days. Hamstrings and lower back matter most for that test. Four weeks is enough to see a change if you're steady.
@@ -459,14 +477,15 @@ Ask one person who does the job three questions. What did you do yesterday? What
 |Weeks 9 to 12|Hold on to your rest days. Last tests at the end|
 |After week 12|Bring the log and talk it all through with your counselor|
 ## Good things to know
-- The Tenderfoot, Second Class and First Class ranks have fitness requirements of their own. The tests are close cousins of these. Ask your Scoutmaster and counselor what can count for both.
+- The Tenderfoot, Second Class and First Class ranks have fitness requirements of their own. The tests are close cousins of these. Ask your unit leader and counselor what can count for both.
 - Buddies help. Train with a friend, but keep separate logs and separate goals.
 - Your log and medical form are private. Show your counselor what the requirement needs, and keep the rest.
 ## If you need to talk
 - Call or text **988** for any kind of emotional crisis, day or night, in the United States.
-- A parent or guardian, school nurse, school counselor, doctor or Scoutmaster can help you find the next step for worries about food, weight, mood or substances.
+- A parent or guardian, school nurse, school counselor, doctor or unit leader can help you find the next step for worries about food, weight, mood or substances.
 ## Related guides
 - [Tenderfoot](rank-tenderfoot.html): the 30-day fitness challenge
 - [Cooking](cooking.html): food groups and planning meals
 - [First Aid](first-aid.html): sprains, heat illness and chest pain
-- [Swimming](swimming.html): a great way to train that's easy on joints
+- [Swimming](swimming.html): a way to train that's easy on joints
+- [Family Life](family-life.html): chores, projects and family meetings

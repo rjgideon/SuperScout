@@ -1,4 +1,4 @@
-@badge hiking | Hiking | Five long walks, planned by you. Learn to read the weather, your map and your own feet, then build up from ten miles to twenty.
+@badge hiking | Hiking | Five long hikes, planned by you. Learn to read the weather, your map and your own feet, then build up from ten miles to twenty.
 @version Follows the requirements on scouting.org (checked Dec 24, 2026)
 @checked December 24, 2026
 @eagle yes
@@ -8,6 +8,7 @@
 @notice Checked December 24, 2026 against Scouting America's Hiking page. For Eagle, you need Swimming **or** Hiking **or** Cycling, one of the three. You may earn more than one, and the extra ones count as electives.
 @notice **Your written plan comes first.** Every one of the five hikes needs a plan that your counselor, or someone your counselor names, approves *before* you start walking. A hike without an approved plan may not count, however far you went.
 @notice These hikes can also count for rank hiking requirements. They can't count for another merit badge.
+@intro **A word about "walk."** On this page, hiking and walking mean covering the miles the way you get around: on foot, in a wheelchair or trail chair, or with a cane, crutches, a walker or a prosthesis. The distances are the same for everybody. There's more under "If you use a wheelchair" at the bottom.
 @intro **What takes longest:** getting ready. Most people can't go from the couch to 20 miles in a month without getting hurt. Plan on two or three months from your first training walk to the twenty, and look at the weather for that season before you pick dates.
 @intro **Start with your feet and your counselor.** Wear your hiking shoes on short walks now, so that they're proven before the first ten. Meet your counselor early, and ask what they want to see in a plan, who else may approve one, and how many days ahead they need it.
 @intro **Traps that catch Scouts:** a 9.6-mile hike that everyone called ten, two hikes on the same day, new shoes on the big day, going out fast because it feels easy, and reports written from memory three weeks later. Write each report the same night.
@@ -45,16 +46,21 @@ Lightning deserves its own practice:
 
 @item 1b1 | Cold: hypothermia and frostbite
 @todo show the first aid for hypothermia and frostbite. (1b lists thirteen problems. This page has them in five groups: cold, heat and sun, breathing and altitude, ankles and blisters, bites and stings.)
-**Show** means act it out on a volunteer. Talk while you work, so that your counselor hears what you look for and why.
+**Show** means act it out on a volunteer who has said yes. Ask before each touch, and talk while you work, so that your counselor hears what you look for and why.
 |Problem|What you see|What you do|
 |Hypothermia: the whole body gets too cold, below 95°F|Shivering, clumsy hands, mumbling, poor choices. Later, shivering that **stops**|Get out of the wind and wet. Wet clothes off, dry layers and a hat on, wrap them up, and put something under them. Small sips of a warm drink only if they're awake and can swallow. Warm them slowly, and wrap any warm bottle in cloth|
-|Frostbite: the skin itself freezes|Numb, cold, waxy skin: white, gray, yellow, blue or red|Get to shelter. Take off wet things and rings. Soak in warm, not hot, water, about 99°F to 104°F, until color and feeling return. Then loose, dry gauze, with some between fingers or toes|
-**Call 911** for someone who is confused, stops shivering, is stiff or won't wake up, and for blistered or black frostbitten skin.
+|Frostbite: the skin itself freezes|Numb, very cold, hard or waxy skin. The color changes too: it may look white, gray, bluish, red or purple on lighter skin. On brown and Black skin that's hard to see, so look for ashy or waxy patches and go by touch|Get to shelter. Take off wet things and rings. Soak in warm, not hot, water, about 99°F to 104°F, until it's warm and soft and feeling returns. Then loose, dry gauze, with some between fingers or toes|
+**Call 911** for someone who is confused, stops shivering, is stiff or won't wake up, and for frostbitten skin that blisters, stays numb or turns dark.
 **Don't** rub frostbite, or thaw it if it could freeze again on the way out. Freezing twice does far more harm.
 @q Your buddy was shivering hard and has stopped, but they're still wet and seem sleepy. Is that better?
 @a It's worse. The body has run low on the energy to shiver. Get help coming, get them dry and wrapped, and handle them gently.
 @src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
 @src Red Cross: frostbite | https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite
+@src Mayo Clinic: frostbite signs on different skin | https://www.mayoclinic.org/diseases-conditions/frostbite/symptoms-causes/syc-20372656
+@show
+- On a volunteer, act out getting someone out of the wind, into dry layers, wrapped and off the cold ground. Use a real sleeping bag or blanket. Layers go on over their clothes.
+- For frostbite, test real water with a thermometer or your elbow so you learn what 99°F to 104°F feels like. Then wrap dry gauze between your partner's fingers.
+- Say when you'd call 911, and why you wouldn't rub or refreeze the skin.
 
 @item 1b2 | Heat and sun: dehydration, heat exhaustion, heatstroke, sunburn
 @todo show the first aid for dehydration, heat exhaustion, heatstroke and sunburn.
@@ -63,16 +69,21 @@ Lightning deserves its own practice:
 |Dehydration|Thirst, dry mouth, dark urine, tired or cranky|Shade, then small, frequent sips of water or a sports drink|
 |Heat exhaustion|Heavy sweat, clammy skin, headache, weak, dizzy, sick to the stomach|Shade and air. Loosen clothes, wet the skin, fan. Slow sips. No more hiking for hours after it passes|
 |Heatstroke|Confused, staggering, having a seizure or passed out|**Call 911.** Cool them right away: cold water up to the neck if you can, watching them the whole time. If not, soak clothes, fan, and pack ice or cold cloths on. Nothing to drink if they aren't fully awake|
-|Sunburn|Red, hot, sore skin a few hours later|Get out of the sun. Cool, damp cloths for about 10 minutes, aloe, extra water. Leave blisters whole|
+|Sunburn|Hot, tight, sore skin a few hours later. It looks pink or red on white skin, and it's harder to see on brown or Black skin, so feel for heat and ask where it hurts|Get out of the sun. Cool, damp cloths for about 10 minutes, aloe, extra water. Leave blisters whole|
 ## Too much water is a problem, too
 Drinking a lot more than your thirst asks for, with no food, can wash the salt in your blood down to a dangerous level. The Park Service lists headache, sick stomach, trouble walking, confusion and seizures, which look a lot like heat illness. So **drink when you're thirsty, stop when you aren't, and eat salty snacks.** If someone has been drinking all day and is getting worse, stop the water and get medical help.
-@q Two hikers sit down at the same spot. One is sweaty, pale and says, "I feel awful." The other is sweaty and asks where the bus is, but there's no bus. Who needs 911?
+@q Two hikers sit down at the same spot. One is sweaty, clammy and says, "I feel awful." The other is sweaty and asks where the bus is, but there's no bus. Who needs 911?
 @a The second one. Sweat doesn't rule out heatstroke. Confusion is the sign that counts.
 @src Red Cross: dehydration | https://www.redcross.org/take-a-class/resources/learn-first-aid/dehydration
 @src Red Cross: heat exhaustion | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-exhaustion
 @src Red Cross: heat stroke | https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke
+@src Mayo Clinic: sunburn signs | https://www.mayoclinic.org/diseases-conditions/sunburn/symptoms-causes/syc-20355922
 @src Mayo Clinic: sunburn first aid | https://www.mayoclinic.org/first-aid/first-aid-sunburn/basics/art-20056643
 @src National Park Service: introduction to backcountry hiking | https://www.nps.gov/grca/planyourvisit/upload/intro-bc-hike.pdf
+@show
+- Move your volunteer to shade, loosen, wet and fan. Use a damp cloth and a real fan or hat, and ask before you get anyone wet.
+- Act out heatstroke separately. Say "I'm calling 911," then point to what you'd really use for cooling: a creek, a tub, a tarp with water, ice packs.
+- Have your partner play "tired" and then "confused," and tell your counselor how you knew the difference.
 
 @item 1b3 | Breath and height: hyperventilation and altitude sickness
 @todo show the first aid for hyperventilation and altitude sickness.
@@ -90,25 +101,40 @@ Drinking a lot more than your thirst asks for, with no food, can wash the salt i
 @src MedlinePlus: hyperventilation | https://medlineplus.gov/ency/article/003071.htm
 @src Study: hazards of paper-bag rebreathing | https://pubmed.ncbi.nlm.nih.gov/2499228/
 @src CDC Yellow Book: altitude illness | https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html
+@show
+- Sit with a volunteer and coach slow breathing out loud. Your partner breathes normally and acts the part. Nobody should really breathe fast for practice.
+- For altitude, act out the talk: ask about headache, appetite and balance, have them walk a straight line, then say "we stay" or "we go down."
 
 @item 1b4 | Ankles and blisters
 @todo show the first aid for a sprained ankle and for blisters.
 ## Sprained ankle
-**Rest** it, **ice** it for 15 to 20 minutes at a time with cloth in between, **wrap** it with an elastic bandage that's snug but not tight, and **raise** it above the heart. Check that the toes stay warm, pink or their usual color, and able to feel.
-If a mild sprain has to walk out, the Hiking pamphlet says to take the shoe off, wrap the ankle in a figure 8, loosen the laces and put the shoe back on over the wrap. Poles or a buddy's shoulder take some of the weight.
-**Get medical care** if they can't put weight on it, the bone itself hurts when pressed, the foot is numb, or it looks crooked. Then nobody walks out on it. Splint it, keep them warm and send for help.
+**Rest** it, **ice** it for 15 to 20 minutes at a time with cloth in between, **wrap** it with an elastic bandage that's snug but not tight, and **raise** it above the heart. Check that the toes stay warm, keep their usual color, and can feel a touch.
+**Can they walk out on it?** Test it before you decide. Sit them down, and have them move the ankle gently. Then let them stand and take a few steps, with a hand to hold.
+- **It moves, and they can put weight on it without bad pain:** it's a mild sprain. Wrap it, take the weight out of their pack, use poles or a buddy's shoulder, go slowly, and take the shortest way out. Stop and check it often.
+- **They can't put weight on it, they heard a pop, it swelled up fast, the bone itself hurts when pressed, the foot is numb, or it looks crooked:** nobody walks out on it. Splint it, keep them warm and send for help.
+**Shoe on or off?** Teachers differ. The Hiking pamphlet takes the shoe off, wraps the ankle in a figure 8, loosens the laces and puts the shoe back on over the wrap. Mountain rescuers warn that a swollen foot may not go back in, and that the boot is good support, so many people wrap right over it. Learn the way your counselor teaches. Either way, someone who limps out should still see a doctor, because a small break can feel like a sprain.
+Practice the over-the-boot wrap here. It's the first of the four.
+!play p-bandage
 ## Blisters
 !html <figure class="fig"><img src="assets/fig/hi-moleskin.svg" alt="How to cover a hot spot and a blister. A hot spot gets one smooth patch over it. A blister is cleaned and left whole, then a ring of moleskin goes around it with the hole over the bubble, then gauze and tape on top." loading="lazy"><figcaption>Cover a hot spot. Build a ring around a blister.</figcaption></figure>
 Leave a blister whole if you can stand it, because unbroken skin keeps germs out. If it's so sore that you can't walk, Mayo Clinic describes a clean way to drain it: wash, wipe with antiseptic, prick near the edge with a sterilized needle, leave the skin on, add ointment and cover it. Have a trained adult do that, not you in the dirt. Anyone with diabetes or poor blood flow should ask a doctor first.
-**See a doctor** for spreading color, warmth, pus or growing pain.
+**See a doctor** for warmth and swelling that spread, pus or growing pain. The skin around it may turn red on lighter skin, and purplish or darker on brown or Black skin.
 Now you're hours from help, with a sprained ankle, a blister and eight other patients. The heat and cold problems from above come back, too.
 !play fa-wild
 @q Why does a ring work better than a thick pad placed right on top of the blister?
 @a A pad on top makes the tightest spot in the shoe even tighter. A ring holds the shoe away from the sore place.
 @src Mayo Clinic: sprain first aid | https://www.mayoclinic.org/first-aid/first-aid-sprain/basics/art-20056622
+@src American Hiking Society: a sprained ankle on a hike | https://americanhiking.org/treat-sprained-ankle/
+@src NOLS Wilderness Medicine: test whether it's usable | https://www.nols.edu/blog/what-to-do-when-you-sprain-your-ankle-in-the-wilderness-video/
+@src REI: how to treat a sprained ankle | https://www.rei.com/learn/expert-advice/how-to-treat-a-sprained-ankle.html
+@src Mountain Rescue Association: an ankle injury, step by step | https://mra.org/the-most-common-wilderness-injury-a-case-report-2/
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
 @src Mayo Clinic: blister first aid | https://www.mayoclinic.org/first-aid/first-aid-blisters/basics/art-20056691
 @src American Hiking Society: blisters | https://americanhiking.org/blisters/
+@show
+- Wrap a real ankle in a figure 8 with an elastic bandage, check the toes, then help your partner walk with poles or your shoulder.
+- Cut a moleskin ring and build a blister pad on a real heel. A dot of washable marker makes a fine blister.
+- Ask your counselor whether they want the shoe on or off for the ankle.
 
 @item 1b5 | Bites and stings: insects, ticks, snakes
 @todo show the first aid for insect stings, tick bites and snakebite.
@@ -128,6 +154,10 @@ Eight patients, one bad day in the brush. Stings, ticks and a snake are all in h
 @src Red Cross: tick bites | https://www.redcross.org/take-a-class/resources/learn-first-aid/tick-bites
 @src Red Cross: venomous snakebites | https://www.redcross.org/take-a-class/resources/learn-first-aid/venomous-snake-bites
 @src Mayo Clinic: snakebite first aid | https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681
+@show
+- Show a sting with a sticker for the stinger, then wash, a wrapped cold pack, and watching the person. Show an epinephrine auto-injector with a trainer that has no needle.
+- Practice tick removal with fine-tipped tweezers on a poppy seed or a bit of clay stuck to an orange.
+- For snakebite, act it out: rings off, person still, loose clean cover, 911. Leave the cutting, sucking and ice in the old movies.
 
 @section 2 | Hiking well | Good practices, Leave No Trace and the Outdoor Code.
 
@@ -141,7 +171,7 @@ Eight patients, one bad day in the brush. Stings, ticks and a snake are all in h
 - **Stop at every junction** until the whole group is there.
 - **Carry the Scout Basic Essentials,** even on a sunny four-hour walk.
 ## On a road
-If there's a sidewalk, use it. If there isn't, walk on the left, **facing traffic**, as far from the cars as you can, in single file. Cross all together, at a corner or a crosswalk, or where drivers can see you from far away.
+If there's a sidewalk, use it. If there isn't, stay on the left, **facing traffic**, as far from the cars as you can, in single file. That goes for wheelchairs, too. Cross all together, at a corner or a crosswalk, or where drivers can see you from far away.
 !html <figure class="fig"><img src="assets/fig/hi-road.svg" alt="A road seen from the side. Four hikers in bright vests walk single file on the left shoulder, facing the cars that come toward them on the near side." loading="lazy"><figcaption>Bikes ride with the traffic. People on foot walk against it.</figcaption></figure>
 !play r-hike
 ## At night
@@ -154,11 +184,15 @@ If the worst happens, here's what to do:
 !play r-lost
 @discuss how you'd run a night hike differently for a group with two brand-new Scouts in it.
 @q Why should hikers on a road face traffic, when people on bikes ride with it?
-@a On foot you're slow and can step off the road in a second, so seeing the car helps you most. A bike is faster, can't hop sideways, and is safer where drivers expect it.
+@a You're slow, and you can get off the road quickly if you see the car coming, so seeing it helps you most. A bike is faster, can't hop sideways, and is safer where drivers expect it.
 @src NHTSA: pedestrian safety | https://www.nhtsa.gov/road-safety/pedestrian-safety
 @src Scouting America: barriers to abuse (two adults, buddy system) | https://www.scouting.org/health-and-safety/safety-moments/scoutings-barriers-to-abuse/
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
 @src National Park Service: Hike Smart, ten essentials | https://www.nps.gov/grca/learn/photosmultimedia/hike_smart-02.htm
+@show
+- On a training hike, lead for a mile: set the pace by the slowest hiker, stop at each junction and count heads.
+- Show a road section in a safe, quiet place with an adult there: single file, facing traffic, bright clothing on.
+- Walk a short, easy trail after dark with your two adult leaders, and show how you use your light and close the gaps.
 
 @item 2a2 | Courtesy to others
 @todo explain and show how you treat other people on the trail (part of 2a).
@@ -174,6 +208,10 @@ Trails work because strangers make small deals with each other all day long. Mos
 @a You may keep going, because the rule is on your side. You may also stop and wave them through. The rule settles who *can* go first. Kindness can always give it up.
 @src National Park Service: hiking etiquette | https://www.nps.gov/articles/hikingetiquette.htm
 @src Leave No Trace: yielding 101 | https://lnt.org/yielding-101/
+@show
+- On a real trail, pass somebody politely, give way to somebody, and move your group off for a break.
+- Rehearse the hard ones with friends in a hallway or on a field: one plays a horse and rider, one rolls or walks uphill, one rides a bike.
+- Be ready to tell your counselor about one time you gave up the right of way on purpose.
 
 @item 2a3 | Choosing footwear
 @todo explain how to choose footwear for hiking (part of 2a).
@@ -188,15 +226,18 @@ You don't need expensive boots. For most trails in good weather, sturdy running 
 - Lace up and walk around, then down a slope or stairs. Toes shouldn't hit the front, and the heel shouldn't slide.
 - Then **break them in:** around home, to school, a 2-mile walk, a 4-mile walk. Only then a ten.
 **Socks:** wool or synthetic, not cotton, which holds sweat against your skin. Thickness is part of the fit, so test shoes and socks as a team.
-**Money is tight?** Ask your troop, council or a used-sports shop. Clean, well-fitting used shoes with tread left on them are far better than new ones that don't fit. If you use braces, orthotics or a prosthesis, build up your miles with them on, and ask the person who fits them about long days.
+**Money is tight?** Ask your troop, council or a used-sports shop. Clean, well-fitting used shoes with tread left on them are far better than new ones that don't fit. If you use braces, orthotics or a prosthesis, build up your miles with them on, and ask the person who fits them about long days. **If you roll,** your tires, gloves and cushion are your footwear. Test them on short trips first, and watch for sore spots on your hands and anywhere you sit or press.
 @q Your new boots feel great in the store. Your first ten is on Saturday, three days away. What do you wear?
 @a The old shoes that you've already walked in. Wear the new boots on short walks, and bring them out in a few weeks.
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
 @src American Orthopaedic Foot and Ankle Society: proper shoe fit | https://www.footcaremd.org/resources/how-to-help/10-points-of-proper-shoe-fit
+@show
+- Bring the shoes and socks you'll really hike in, or your gloves and tires. Show the finger's width at the toe, the heel that doesn't slide, and the tread.
+- Walk down a slope or some stairs in them, and say what you're feeling for.
 
 @item 2a4 | Caring for feet and footwear
 @todo explain and show how to take care of your feet and your footwear (part of 2a).
-A 20-mile day is something like 40,000 steps. If a shoe is wrong by a hair, it's wrong 40,000 times. This is the skill that decides whether you finish.
+A 20-mile day on foot is something like 40,000 steps. If a shoe is wrong by a hair, it's wrong 40,000 times. This is the skill that decides whether you finish.
 !html <figure class="fig"><img src="assets/fig/hi-blister.svg" alt="Three cross-sections of a heel. Standing still, the bone, skin and sock line up. With every step the bone slides while the skin sticks to the damp sock. After thousands of steps the skin layers tear and fluid fills the gap." loading="lazy"><figcaption>It isn't just rubbing. The skin gets pulled one way while the bone goes the other.</figcaption></figure>
 ## Before the hike
 - **Trim toenails** straight across a few days ahead. Long nails hit the front of the shoe on every downhill.
@@ -228,6 +269,10 @@ Wash and dry your feet, and look between the toes. Brush the mud off your shoes,
 @src REI: lacing hiking boots | https://www.rei.com/learn/expert-advice/lacing-hiking-boots.html
 @src Texas Parks and Wildlife magazine: foot care | https://tpwmagazine.com/archive/2014/apr/scout7_skillbuilder_footcare/
 @src New Zealand Mountain Safety Council: what happened to my toes? | https://www.mountainsafety.org.nz/discover/read/what-happened-to-my-toes
+@show
+- On a training hike, stop at the first warm spot and take care of it for real, with your own foot kit.
+- Show a heel lock and one other lacing trick on your own shoe, then loosen it until your toes feel right.
+- Show your counselor how you clean and dry your shoes, and what's in your foot kit.
 
 @item 2b | Leave No Trace on the move
 @todo read aloud or recite the Leave No Trace Seven Principles, and discuss why each one matters while you hike.
@@ -277,7 +322,7 @@ Train for a few weeks and the same hill gets easier, because your heart and musc
 5. **Copy the real thing:** the same shoes, socks and pack, and some hills or stairs if your route has them.
 6. **Ease off** in the last week.
 Start every walk with 5 to 10 easy minutes, and finish the same way.
-**No hills nearby?** Stairs, a parking ramp or a windy beach will do. **No time for long walks?** Three walks of 20 minutes still count toward your week. Swimming, biking, dancing and wheeling build your heart and lungs. Only time on your feet, or on your wheels, toughens the parts that touch the ground.
+**No hills nearby?** Stairs, a parking ramp or a windy beach will do. **No time for long walks?** Three walks of 20 minutes still count toward your week. Swimming, biking, dancing and wheeling build your heart and lungs. Only time on your feet or on your wheels gets your skin and joints used to the miles.
 !play hi-train
 ## From ten to twenty
 Your four 10-mile hikes *are* the training. Space them out over 6 to 10 weeks. Between them, slip in a 13 or a 15. It doesn't count toward the badge, but it shows you what happens after mile ten. You don't have to walk the full distance in training. The Washington Trails Association suggests reaching 80 to 90 percent of your goal a couple of weeks ahead, which is 16 to 18 miles.
@@ -304,15 +349,19 @@ Each of the four tens below teaches one part of planning. By the twenty, you'll 
 - **Easy to leave.** Mark places where you could stop early and meet a ride.
 - **Water** you can count on, and a bathroom plan.
 - **Permission** for any private land, and a check on fees, permits, hunting seasons and closed trails.
-**A city hike counts.** Nothing in the requirement asks for wilderness. Greenways, riverwalks, big parks and quiet streets make good tens, with taps, bathrooms and buses along the way.
+**City miles are fine.** Nothing in the requirement asks for wilderness. Greenways, riverwalks, big parks and quiet streets make good tens, with taps, bathrooms and buses along the way.
 Plan one of each. There are several good routes on both maps, and some tempting bad ones.
 !play hi-route
 For help with contour lines and measuring on a map, use the [Orienteering](orienteering.html) guide.
 @discuss why each of your exit points is where it is.
 @q Your loop is 4.9 miles. Can you walk it twice for the ten?
-@a Twice is 9.8, so no. Add at least a fifth of a mile, and a bit more to be safe. Walking a loop twice may be fine, but ask your counselor first. That's what sharing the plan early is for.
+@a Twice is 9.8, so no. You'd need at least a fifth of a mile more, and a bit extra to be safe. As for repeating a loop at all, the requirement asks for continuous miles and doesn't say either way. That's your counselor's call, so ask when you share the plan, before you hike.
 @src Scouting America: Hiking merit badge requirements | https://www.scouting.org/merit-badges/hiking/
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
+@show
+- Cover all 10 miles yourself, in one continuous hike, after your plan is approved.
+- Rehearse with a shorter hike on part of the route, and check your measuring against real trail signs.
+- Leave a copy of the plan at home, and take at least two registered adult leaders if it's a Scouting activity.
 
 @item 4b | Second 10-mile hike: clothing and equipment
 @todo take the second 10-mile hike, on a different day, with a new written plan approved before you start: map route, clothing and equipment list, trail lunch.
@@ -331,6 +380,10 @@ Now pack one and find out what the day has in store:
 @a It blocks wind on a ridge or at lunch, holds in heat when someone is hurt and has to sit, and keeps wet brush off you. It earns its place on most days, even dry ones.
 @src National Park Service: the ten essentials | https://www.nps.gov/articles/10essentials.htm
 @src Red Cross: hypothermia | https://www.redcross.org/take-a-class/resources/learn-first-aid/hypothermia
+@show
+- Hike the second 10 on a different day, carrying the gear you wrote down.
+- The night before, lay everything out, check it against your list, and carry the loaded pack around for ten minutes.
+- When you're home, mark what you used, what you didn't, and what you missed.
 
 @item 4c | Third 10-mile hike: lunch and water
 @todo take the third 10-mile hike, on a different day, with a new written plan approved before you start: map route, clothing and equipment list, trail lunch.
@@ -340,13 +393,18 @@ Walking all day takes a lot of fuel. **Eat a real breakfast, then a little somet
 !play hi-lunch
 ## Water
 Nobody can give you one right number. It depends on heat, hills, your body and your pace. A common starting point is **2 quarts,** and more in heat. Know where you'll refill. Then keep track of what you really drink, and use that number next time.
-**Treat every creek, lake and spring,** however clear it looks. The CDC puts boiling first: a rolling boil for 1 minute, or 3 minutes above 6,500 feet. Next best is a filter that's marked 1 micron or smaller, and then a disinfectant. No treatment makes water with farm or factory chemicals in it safe.
+**Treat every creek, lake and spring,** however clear it looks. The CDC puts boiling first: a rolling boil for 1 minute, or 3 minutes above 6,500 feet. Next best is a filter that's marked 1 micron or smaller, and then a disinfectant. No treatment here takes farm or factory chemicals out, so skip water that might hold them.
+!play p-treat
 @discuss what you'd pack for someone in your group who eats differently from you.
 @q It's 85°F. You've had plenty of water but no food since breakfast, and you feel queasy with a headache. Is more water the answer?
 @a Not by itself. Get into the shade, rest, and eat something salty with small sips. If you get worse, or confused, that's an emergency. Too much water without salt can cause the same signs as too little.
 @src USDA: food safety while hiking and camping | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-safety-while-hiking-camping
 @src CDC: water treatment when hiking and camping | https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html
 @src National Park Service: Hike Smart, ten essentials | https://www.nps.gov/grca/learn/photosmultimedia/hike_smart-02.htm
+@show
+- Hike the third 10 on another day, and eat the trail lunch from your plan.
+- Try the same lunch on a training walk first, left in your pack for the same number of hours.
+- If you'll treat water, do it once at home with your own filter or tablets, following the label.
 
 @item 4d | Fourth 10-mile hike: pace, time and turning around
 @todo take the fourth 10-mile hike, on a different day, with a new written plan approved before you start: map route, clothing and equipment list, trail lunch.
@@ -367,6 +425,10 @@ Work backward from sunset. Take off an hour for surprises and the time you need 
 @src National Park Service: hiking tips | https://www.nps.gov/grca/planyourvisit/hike-tips.htm
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
 @src American Hiking Society: don't get stuck in the dark | https://americanhiking.org/trip-safety-stuck-in-the-dark/
+@show
+- Hike the fourth 10 on another day, and write down the time at every mile or landmark.
+- Before you go, do the time estimate on paper and set a turn-around time. Tell the group what it is at the trailhead.
+- If you reach that time, turn around, even if the miles don't work out that day.
 
 @item 4e | The 20-mile hike
 @todo take one 20-mile hike of continuous miles, on a different day from the other four, with a written plan approved before you start: map route, clothing and equipment list, trail lunch. Short rests and one meal are fine. An overnight stop isn't.
@@ -385,12 +447,16 @@ Walk one here first. Try it fast, then try it smart:
 |Miles 15 to 20|Shorter steps, more small breaks, headlamps handy|
 |Afterward|Dry shoes, a real meal, and somebody rested to do the driving|
 **Choose a route with outs.** Pick one with a bus stop, road or parking lot every few miles. A route that passes the start at mile 10 lets you drop off gear, or a tired friend.
-**Stopping is allowed.** If you stop at 14, you have a 14-mile training walk and a story. You try again another day, and nobody thinks less of you.
+**Stopping is allowed.** If you stop at 14, you have a 14-mile training hike and a story. You try again another day, and nobody thinks less of you.
 @discuss the point where your group would call it off. Agree on it before you go.
 @q It's mile 12. You're an hour behind, one friend is limping, and everybody says that they're fine. What do you look at before you decide?
 @a The heel first: "fine" isn't information. Then the clock, sunset and your group's real pace: 8 miles at 2 miles an hour is 4 hours. Then the next exit point. If the numbers don't work, you know now, near a road, and not at mile 17.
 @src Scouting America: Hiking merit badge requirements | https://www.scouting.org/merit-badges/hiking/
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
+@show
+- Cover all 20 miles in one day, with an approved plan and short rests, and no more than one meal stop.
+- Do a long training day of 15 to 18 miles a couple of weeks ahead, in the same shoes, or on the same wheels, with the same pack.
+- Agree on the stopping point rules with your adult leaders before you start, and have a ride standing by.
 
 @section 5 | Tell the story | A short report after each hike.
 
@@ -420,7 +486,11 @@ Ask before you put someone else's name, photo or bad moment in your report.
 |19 or 20|The twenty, with two easy weeks before it|
 Holidays, exams, heat and snow will move things. Leave gaps.
 ## If you use a wheelchair, or hiking works differently for your body
-Talk with your counselor and your parent or guardian before you start. Scouting America's Guide to Advancement says that you may use the equipment you use every day, such as a wheelchair, while you do a requirement, and how you do something can often be adjusted. But merit badge requirements themselves can't be swapped or shortened, so ten miles stays ten miles. Paved trails, rail trails and boardwalks make good routes. If a disability keeps you from finishing an Eagle-required badge, you can apply to your council for an alternative badge. You'll need to be First Class, and to have a statement from a health professional. Swimming and Cycling are the other two choices for this Eagle requirement, so look at those first.
+Talk with your counselor and your parent or guardian before you start, and early. Scouting America's Guide to Advancement draws a clear line.
+- **How you do it can change.** You may use what you use every day, such as a wheelchair, braces, crutches or hearing aids. Your counselor can agree to a slower pace, a different place, or another way to show the same skill, unless the requirement rules it out. No council paperwork is needed for that.
+- **What you do can't.** The requirements inside a merit badge can't be changed or swapped for others. So ten miles stays ten miles, and twenty stays twenty.
+- **If the badge truly can't be done,** look first at Swimming and Cycling, the other two choices for this Eagle requirement. If those won't work either, you can ask your council for an **alternative merit badge**, a whole badge in place of a whole badge. Do as much of the original as you can first. You'll need to be First Class, with a statement from a health professional, and the council's advancement committee has to say yes before you start on the alternative.
+**Route ideas:** paved greenways, rail trails, boardwalks and riverwalks. Check the surface, slope, gates and bathrooms ahead of time, because "accessible" on a map can mean only the first half mile. Plan charging spots for a power chair, and gloves and a repair kit for a manual one.
 ## Notebook table: one row for each hike
 |Date|Route and miles|Plan approved by|Start and finish|Water used|Feet: what happened|Report shared|
 | | | | | | | |

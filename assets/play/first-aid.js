@@ -1,4 +1,4 @@
-// needs: art.js think.js
+// needs: art.js think.js practice.js
 /* First Aid merit badge activities. Every treatment step was checked on December 24, 2026 against the Red Cross, American Heart Association,
    Mayo Clinic, MedlinePlus, CDC and other pages listed in the guide. */
 (function () {
@@ -51,7 +51,7 @@
       { name: "The long flag ceremony", checks: 3, art: bust({ skin: K[0], hair: "#6B4423", shirt: "#B4531A", mood: "faint", pale: true }),
         story: "It’s hot, and everyone has been standing still for 20 minutes. Marcus folds up and lands on the grass.",
         clues: [
-          { t: "What happened just before?", say: "The Scout in the next spot says, “Marcus went pale and sweaty and said everything was turning gray.”", key: true },
+          { t: "What happened just before?", say: "The Scout in the next spot says, “Marcus got sweaty, looked washed out and said everything was turning gray.”", key: true },
           { t: "How long was Marcus out?", say: "About 15 seconds. Both eyes were open by the time you knelt down.", key: true },
           { t: "How is Marcus now?", say: "Marcus can tell you the day and the place. Mostly embarrassed.", key: true },
           { t: "Who was standing nearby?", say: "Two friends from the patrol. It doesn’t change what you do." },
@@ -59,7 +59,7 @@
           { t: "Does anything hurt?", say: "No. Marcus came down on grass, with no bumps and no neck or back pain." }],
         stages: [
           { ask: "Faint or seizure?", answers: [
-            { t: "Marcus fainted", ok: true, why: "Marcus went pale with a warning feeling, was out for seconds, and woke up clear. After a seizure, people are often sleepy and confused for up to 20 minutes." },
+            { t: "Marcus fainted", ok: true, why: "Marcus had a warning feeling, was out for seconds, and woke up clear. After a seizure, people are often sleepy and confused for up to 20 minutes." },
             { t: "Marcus had a seizure", why: "There was no stiffening or shaking, and Marcus woke right up and made sense." }] },
           { ask: "What do you do first?", answers: [
             { t: "Keep Marcus flat on the ground, prop up both legs, and loosen the collar", ok: true, why: "Lying flat helps blood reach the brain. If nothing is injured, prop the legs up about 12 inches." },
@@ -152,9 +152,47 @@
     ]
   }));
 
+  // ---------- tourniquet rehearsal (the practice band is never tightened on a person) ----------
+  function tqArt(n, leg) {
+    var sk = leg ? K[4] : K[1], X = leg ? 190 : 176, s = R(0, 0, 360, 280, "#E3F0EA");
+    s += leg ? limb([["M-20 150L96 146", 92, sk], ["M104 146L250 152", 68, sk], ["M262 156L286 156", 54, sk], ["M292 160L296 110", 34, sk]]) + '<path d="M-10 92h70q12 54 0 114h-70z" fill="#5B6B54" stroke="' + A.dark("#5B6B54") + '" stroke-width="3"/>' + P("M100 122q12 24 0 48", A.dark(sk), 3)
+      : limb([["M-20 150L70 148", 82, sk], ["M76 148L252 152", 58, sk], ["M264 152L286 152", 58, sk]]) + limb([["M290 134L332 128", 14, sk], ["M292 148L340 146", 14, sk], ["M292 163L336 165", 14, sk], ["M270 126L300 98", 15, sk]]) + '<path d="M-10 98h48q10 50 0 104h-48z" fill="#3E7CB1" stroke="#17406B" stroke-width="3"/>' + P("M72 128q10 20 0 40", A.dark(sk), 3);
+    s += '<ellipse cx="236" cy="150" rx="16" ry="9" fill="#A6321C" stroke="#5E1F12" stroke-width="2.5"/>';
+    if (n === 0) s += R(212, 128, 48, 44, "#fff", "#9AA7B0", 6, 3) + P("M236 138v24M224 150h24", "#A6321C", 6);
+    if (n >= 1) s += '<path d="M' + (X - 13) + " " + (leg ? 108 : 114) + "h26q5 40 0 " + (leg ? 84 : 72) + "h-26q5-40 0-" + (leg ? 84 : 72) + 'z" fill="#22303A" stroke="#000" stroke-width="2"/>';
+    if (n === 1) s += P("M" + X + " 98V74M" + (X - 7) + " 88l7 10 7-10", "#17406B", 4) + T(X, 66, "strap here", 16, "#17406B", 700, "middle");
+    if (n >= 2) s += P("M" + (X - 6) + " " + (leg ? 190 : 184) + "l-10 34", "#22303A", 13);
+    if (n === 2) s += P("M" + (X - 40) + " 196l-12 34m-4-12l4 12 11-7", "#B4531A", 4) + T(X - 62, 222, "pull it tight", 16, "#B4531A", 700, "end");
+    if (n >= 3) s += '<g transform="rotate(' + (n === 3 ? -28 : 0) + " " + X + ' 124)">' + R(X - 32, 118, 64, 12, "#C9D3DA", "#66747F", 6, 2.5) + "</g>";
+    if (n === 3) s += P("M" + (X - 36) + " 98A44 44 0 0 1 " + (X + 34) + " 92m-15-1l15 1 1-15", "#B4531A", 4);
+    if (n >= 4) s += P("M" + (X + 26) + " 110v26", "#F2B632", 7);
+    if (n >= 5) s += R(18, 40, 118, 34, "#fff", "#1B1F1D", 8) + T(77, 63, "On at 2:40", 17, "#1B1F1D", 700, "middle");
+    if (n === 6) s += '<path d="M' + (X - 47) + " " + (leg ? 104 : 112) + "h24q5 42 0 " + (leg ? 88 : 74) + "h-24q5-42 0-" + (leg ? 88 : 74) + 'z" fill="#22303A" stroke="#000" stroke-width="2"/>' + R(X - 62, 116, 52, 12, "#C9D3DA", "#66747F", 6, 2.5);
+    var c = leg ? ["Pressing hard, but it won’t stop", "Two to three inches above the wound", "Strap pulled as far as it will go", "Twist the rod until the bleeding stops", "Rod locked in its clip", "Time written down", "Still bleeding: a second one, closer to the heart"] : ["Pressing hard, but it won’t stop", "Two to three inches above the wound", "Strap pulled snug", "On a training limb: twist the rod", "Rod locked in its clip", "Time written down"];
+    return SS.scene(s + SS.caption(c[n]));
+  }
+  SS.add("fam-tq", SS.rehearse({
+    title: "Tourniquet rehearsal", kind: "Rehearsal", intro: "Get the order into your head here. Then do it on a partner, and stop before you tighten anything.",
+    note: "Never tighten a tourniquet on a person for practice. It hurts, and it can do damage. Turn the rod only on a training arm, a rolled towel or a pool noodle.", parts: [
+    SS.part("On an arm", "Kai was cutting a tent stake and the knife slipped. The forearm is bleeding hard, and someone is on the phone with 911. You have a manufactured tourniquet in the kit.", function (n) { return tqArt(n, false); }, [
+      ["What do you try first?", "Hard, direct pressure with both hands", "Pressure stops most bleeding. The tourniquet is for when it can’t.", [["The tourniquet, since you’ve got one", "Use it when pressure fails, or when you can’t keep pressing."], ["Rinse the cut so you can see it", "That washes away the clot. Press first."]], 0],
+      ["You’ve pressed hard, and it’s still pouring. Where does the strap go?", "Two to three inches above the cut, toward the shoulder", "Between the wound and the heart, on bare skin or flat cloth.", [["Right on top of the cut", "It has to squeeze the blood vessels before they reach the wound."], ["On the elbow, where it bends", "Never on a joint. If the spot falls on one, go above it."]], 1],
+      ["The strap is around the arm.", "Pull the loose end tight and fasten it down", "Get all the slack out now, or you’ll twist forever. With a partner, stop here and just talk through the rest.", [["Leave it loose and let the rod do the work", "Then the rod runs out of turns before the bleeding stops."], ["Tie a knot in it, to be safe", "The fastener holds it. A knot only slows you down."]], 2],
+      ["Now, on the training arm only.", "Twist the rod until the bleeding stops", "In real life it hurts a lot, and that’s expected. Tell them so.", [["Twist until it feels snug, like a bandage", "Snug isn’t enough. Blood can still get in and can’t get out."], ["Give it exactly three turns", "It isn’t about a number. You turn until the bleeding stops."]], 3],
+      ["The bleeding stopped. You’re still holding the rod.", "Lock it in its clip", "Now it can’t unwind, and your hands are free.", [["Hold it until the ambulance comes", "Your hands will tire. That’s what the clip is for."], ["Unwind it a bit to ease the pain", "Never loosen it. That restarts the bleeding."]], 4],
+      ["Last step?", "Write down the time where the medics will see it", "The time it went on helps the hospital decide what to do.", [["Cover it with a blanket so it isn’t scary", "Keep it in plain sight, so nobody misses it."], ["Take it off after ten minutes to check", "Only medical staff take it off."]], 5]
+    ], ["Say the six steps out loud without looking", "Place one on a partner’s arm, and stop before you tighten it", "Turn the rod all the way on a rolled towel or a pool noodle"]),
+    SS.part("On a leg", "A falling rock cut Noor’s lower leg. You’re pressing with all your weight, and blood is still soaking through.", function (n) { return tqArt(n, true); }, [
+      ["You decide to use the tourniquet. Where?", "Two to three inches above the wound, and not on the knee", "If you ran out of room below the knee, you’d go above it.", [["Around the ankle, below the wound", "That’s the wrong side. The blood comes from above."], ["As high on the thigh as it will go", "Some teams do that when they can’t find the wound. You can see this one."]], 1],
+      ["Then?", "Pull the strap tight, twist until it stops, clip it, and write the time", "Same four moves, every time.", [["Pull it tight and wait to see", "The strap alone won’t stop heavy bleeding in a leg."], ["Twist first, then pull the strap", "Slack first. Then the rod works."]], 5],
+      ["The rod won’t turn any more, and it’s still bleeding.", "Put a second one just above the first, closer to the heart", "Legs are thick, so they need a second one more often than arms do.", [["Take the first off and start over", "It’s doing part of the job. Leave it."], ["Put the second one below the wound", "Both go on the heart side."]], 6],
+      ["Noor says, “It hurts so much. Loosen it, please.”", "“I know it hurts. It’s saving you. I’m staying right here.”", "Tell the truth, stay with them, and keep them warm. Shock is the next danger.", [["Loosen it for just a minute", "That can restart deadly bleeding."], ["Give them pain pills and some water", "They may need surgery. Nothing by mouth."]], 6]
+    ], ["Place one on a partner’s lower leg, and stop before you tighten it", "Point to where a second one would go, and say why", "Tell your counselor three times you would not use one"])
+  ] }));
+
   // ---------- first aid kit ----------
   SS.add("fam-kit", SS.pack({
-    title: "Pack the trail kit", intro: "You’re the medic for a patrol day hike. Your kit can weigh 16 ounces and cost $32. Pack it, then find out what kind of day it is.",
+    title: "Pack the trail kit", intro: "You’re the medic for a patrol day hike. Your kit can weigh 16 ounces and cost $32. Pack it, then find out what kind of day it is.", note: "The weights and prices are made up for the game. Weigh your own kit and check real prices.",
     limits: [{ id: "oz", label: "Weight", max: 16, unit: "oz" }, { id: "d", label: "Cost", max: 32, unit: "$" }], go: "Hit the trail",
     items: [
       { id: "glove", t: "Disposable gloves", hint: "Two pairs, not latex", uses: { oz: 0.5, d: 1 } },
@@ -196,7 +234,7 @@
     return s + R(8, 8, o.time.length * 9 + 20, 28, "#FFFFFF", "#1B1F1D", 8) + T(18, 28, o.time, 16) + "</svg>";
   }
   SS.add("fam-remote", SS.decide({
-    title: "Four miles in", intro: "Rowan’s lower leg is broken, four miles up a trail with six Scouts and two leaders. The leaders ask what you’d do. Every choice buys something and costs something.",
+    title: "Four miles in", intro: "Rowan’s lower leg is broken, four miles up a trail with six Scouts and two leaders. The leaders ask what you’d do. Every choice buys something and costs something.", note: "The times, meters and points are made up for the game. Real rescues can take much longer.",
     meters: [{ id: "pt", label: "Rowan’s condition", start: 60 }, { id: "team", label: "Group strength", start: 65 }, { id: "ph", label: "Phone battery", start: 40 }, { id: "help", label: "Rescue on its way", start: 10 }],
     rounds: [
       { head: "The first ten minutes", art: ridge({ time: "3:10 PM", bare: true }), text: "Rowan is awake and in pain. The leg is swollen but not bleeding. Clouds are building. You have one bar of signal that comes and goes.", choices: [
@@ -232,13 +270,13 @@
 
   // ---------- nerves ----------
   SS.add("fam-nerves", SS.decide({
-    title: "Wen’s first weekend", intro: "You’re the patrol leader. Wen is 11 and new. This weekend holds a first night away, a rappel and a campfire skit. You can’t make the nerves disappear, but you can help.",
+    title: "Wen’s first weekend", intro: "You’re the patrol leader. Wen is 11 and new. This weekend holds a first night away, a rappel and a campfire skit. You can’t make the nerves disappear, but you can help.", note: "The meters are made up for the game. Nobody’s feelings come with a number, and what helps one person may not help another.",
     meters: [{ id: "calm", label: "Wen’s calm", start: 50 }, { id: "trust", label: "Wen trusts you", start: 45 }, { id: "sure", label: "“I can do this”", start: 35 }],
     rounds: [
       { head: "Friday, 8 PM: missing home", text: "Wen has gone quiet and says, “My stomach hurts. I want to call home.”", choices: [
         { t: "“Lots of people feel this on night one. Want to help me with the lanterns?”", set: { calm: 12, trust: 8, sure: 5 }, say: "It helps to know it’s normal, and busy hands help more. Wen still wonders about that call." },
         { t: "Sit down and ask what the hardest part is, even though the game is starting", set: { trust: 20, calm: 5 }, flag: "listened", say: "It’s the dark, not the distance. You both miss capture the flag. Wen will remember that you stayed." },
-        { t: "Find the Scoutmaster together and ask about a short call home", set: { calm: 15, trust: 6, sure: -6 }, flag: "adult", say: "Wen feels better, then a bit worse after hanging up. Leaders and parents decide about calls, so asking was right." }] },
+        { t: "Find the Scoutmaster together and ask about a short call home", set: { calm: 15, trust: 6, sure: -6 }, flag: "adult", say: "Wen feels better, then a bit worse after hanging up. Leaders and families decide about calls, so asking was right." }] },
       { head: "Friday, 10 PM: lights out", text: "Your tent is next door. You hear sniffling.", choices: [
         { t: "Lend Wen your spare flashlight for the night", set: { calm: 14, sure: 6 }, say: function (m, f) { return f.listened ? "Because you asked, you knew it was the dark. It’s exactly the right thing." : "A lucky guess. The light helps a lot."; } },
         { t: "Talk through the tent wall about tomorrow’s pancakes until it’s quiet", set: { trust: 12, calm: 8 }, say: "Boring talk is oddly calming. You’ll be tired in the morning." },
@@ -258,7 +296,7 @@
       { head: "Sunday morning", text: "The gear is packed. What do you do with the last ten minutes?", choices: [
         { t: "Ask Wen, “What was hard, and what helped?”", set: { sure: 14, trust: 8 }, say: "Naming what worked is how it becomes a plan for next time." },
         { t: "Tell a leader how the weekend went for Wen, good and hard", set: { calm: 8, trust: 6, sure: 4 }, flag: "adult", say: "Now an adult can keep an eye out too. You were never supposed to carry this by yourself." },
-        { t: "Tell the whole patrol how brave Wen was", set: { sure: 14, calm: -6 }, say: "Wen turns red and grins. For some people that’s a gift, and for others it’s a spotlight." }] }],
+        { t: "Tell the whole patrol how brave Wen was", set: { sure: 14, calm: -6 }, say: "Wen looks at the ground and grins. For some people that’s a gift, and for others it’s a spotlight." }] }],
     end: function (m, f) {
       var n = [m.calm, m.trust, m.sure].filter(function (x) { return x >= 85; }).length, min = Math.min(m.calm, m.trust, m.sure), s = n >= 2 && min >= 65 ? 3 : min >= 52 ? 2 : 1;
       return { stars: s, head: s === 3 ? "“When’s the next campout?” Wen asks." : s === 2 ? "Wen had a good weekend, with some wobbles." : "Wen got through it. Next time could go easier.",
@@ -268,7 +306,7 @@
 
   // ---------- litter team ----------
   SS.add("fam-litter", SS.place({
-    title: "Build the carry team", intro: "Your practice patient is lying on a stretcher you made. It’s 25 yards to the shelter. Eight people, eight jobs. Put each one where they help most.", go: "Lift and carry",
+    title: "Build the carry team", intro: "Your practice patient is lying on a stretcher you made. It’s 25 yards to the shelter. Eight people, eight jobs. Put each one where they help most.", note: "Matching heights within two inches is a rule for this game. In real life, get as close as you can, and trade often.", go: "Lift and carry",
     slots: [
       { id: "hl", label: "Head end, left", hint: "The heavy end", cap: 1 }, { id: "hr", label: "Head end, right", hint: "The heavy end", cap: 1 },
       { id: "ml", label: "Middle, left", cap: 1 }, { id: "mr", label: "Middle, right", cap: 1 },
@@ -383,7 +421,7 @@
   // ---------- build a splint ----------
   SS.add("fam-splint", SS.custom({
     title: "Splint lab", kind: "Simulation", intro: "Help is far away and the hurt limb has to be kept still. Choose your materials, tap where the ties go, then test it. Things change after 20 minutes.",
-    note: "Splint only when you must move someone or help is a long way off. If 911 is minutes away, keep the limb still with your hands and padding, and wait.",
+    note: "Splint only when you must move someone or help is a long way off. If 911 is minutes away, keep the limb still with your hands and padding, and wait. The tightness scale is made up for the game. On a real person, you go by warmth, feeling and movement.",
     mount: function (body, api) {
       var cases = {
         arm: { name: "Forearm", story: "Mei fell off a bike three miles from the road. One forearm is swollen and hurts right in the middle. The skin isn’t broken. There’s a watch on that wrist.", ends: "fingers", up: "elbow", low: "wrist", skin: K[0], ring: "Take off the watch",
@@ -409,7 +447,7 @@
         if (S.pad === "leaf") s += '<g fill="#8A9A3B" stroke="#56621E" stroke-width="1.5">' + [110, 142, 172, 206, 240, 270, 304].map(function (x, i) { return '<path d="M' + x + " " + (92 + (i % 3) * 20) + 'q14-14 28 0-14 14-28 0z"/>'; }).join("") + "</g>";
         if (S.rig != null) { var g = c.rigid[S.rig]; s += R(g.a, 146, g.b - g.a, g.ok ? 24 : 11, g.ok ? "#F2B632" : "#8A6A45", g.ok ? "#8A6410" : "#4A3420", 6, 3) + (g.ok ? R(g.a, 66, g.b - g.a, 18, "#F2B632", "#8A6410", 6, 3) : ""); }
         tieX.forEach(function (x, i) { if (S.ties[i]) { var w = 15 - press() * 0.6; s += P("M" + x + " 62q" + (6 - press()) + " 54 0 110", "#17406B", w + 4) + P("M" + x + " 62q" + (6 - press()) + " 54 0 110", "#3E7CB1", w); s += C(x, 62, 7, "#3E7CB1", "#17406B", 2.5); } });
-        s += T(216, 24, "sore spot", 15, "#A6321C", 700, "middle") + P("M216 30v34", "#A6321C", 2.5) + T(key === "arm" ? 78 : 88, 200, c.up, 15, "#17406B", 700, "middle") + T(key === "arm" ? 316 : 346, 200, c.low, 15, "#17406B", 700, "middle") + T(472, 224, c.ends + (f === 2 ? ": pale, numb" : f === 1 ? ": cool, tingly" : ": warm, OK"), 15, f ? "#A6321C" : "#1E7145", 700, "end");
+        s += T(216, 24, "sore spot", 15, "#A6321C", 700, "middle") + P("M216 30v34", "#A6321C", 2.5) + T(key === "arm" ? 78 : 88, 200, c.up, 15, "#17406B", 700, "middle") + T(key === "arm" ? 316 : 346, 200, c.low, 15, "#17406B", 700, "middle") + T(472, 224, c.ends + (f === 2 ? ": cold, numb" : f === 1 ? ": cool, tingly" : ": warm, OK"), 15, f ? "#A6321C" : "#1E7145", 700, "end");
         if (S.phase) s += R(356, 6, 118, 28, "#fff", "#1B1F1D", 8) + T(415, 26, "20 min later", 15, "#1B1F1D", 700, "middle");
         art.innerHTML = s + "</svg>";
       }
@@ -469,14 +507,14 @@
   // ---------- head-to-toe exam ----------
   SS.add("fam-exam", SS.custom({
     title: "What aren’t they telling you?", kind: "Head-to-toe exam", intro: "Three patients each point at one thing. Something else matters more. Tap the body to look and feel, tap a question to ask, then give the medics your report.",
-    note: "Real exams go in the same order every time, head to toe, so nothing gets skipped. Ask first, say what you’re about to do, and check one part at a time.",
+    note: "Real exams go in the same order every time, head to toe, so nothing gets skipped. Ask first, say what you’re about to do, and check one part at a time. The points are made up for the game.",
     mount: function (body, api) {
       var Z = { head: [180, 46, "Head and eyes"], neck: [180, 106, "Neck, back of it"], chest: [180, 158, "Chest and breathing"], belly: [180, 216, "Belly"], hips: [180, 270, "Hips"], armR: [104, 184, "Right arm"], handR: [70, 262, "Right hand and wrist"], armL: [256, 184, "Left arm"], handL: [290, 262, "Left hand and wrist"], legR: [150, 344, "Right leg"], legL: [210, 344, "Left leg"], footR: [142, 446, "Right foot"], footL: [218, 446, "Left foot"] };
       var Q = { S: "How do you feel?", A: "Any allergies?", M: "Any medicines?", P: "Medical history?", L: "When did you last eat or drink?", E: "What happened?" };
       var N = { head: "No bumps. Pupils are the same size.", neck: "Not sore anywhere.", chest: "Rises evenly. Breathing is easy.", belly: "Soft. Nothing hurts.", hips: "Nothing hurts.", armR: "Fine.", armL: "Fine.", handR: "Warm. Good grip.", handL: "Warm. Good grip.", legR: "Fine.", legL: "Fine.", footR: "Warm. Can feel you and push.", footL: "Warm. Can feel you and push." };
       var PT = [
         { name: "Theo, 13", skin: K[0], hair: "#B5702A", shirt: "#B4531A", pants: "#4A5563", says: "“It’s just my wrist. Help me up?”", story: "You find Theo lying faceup below a rock ledge that’s taller than you are.",
-          f: { handR: ["Swollen wrist. Theo won’t grip your hand.", 1], neck: ["Theo flinches. It’s sore in the middle, at the back.", 2], footR: ["“Your hand feels kind of fuzzy.” The toes tingle.", 2], footL: ["Same thing: tingling, and a weak push.", 2], legL: ["An old, pale skateboard scar.", 1], E: ["“I slipped off the top and landed on my back.”", 2] }, a: { S: "“Okay, I guess. Embarrassed.”", A: "“Cats.”", M: "“Nope.”", P: "“Tonsils out in second grade.”", L: "“A sandwich at noon.”" },
+          f: { handR: ["Swollen wrist. Theo won’t grip your hand.", 1], neck: ["Theo flinches. It’s sore in the middle, at the back.", 2], footR: ["“Your hand feels kind of fuzzy.” The toes tingle.", 2], footL: ["Same thing: tingling, and a weak push.", 2], legL: ["An old skateboard scar.", 1], E: ["“I slipped off the top and landed on my back.”", 2] }, a: { S: "“Okay, I guess. Embarrassed.”", A: "“Cats.”", M: "“Nope.”", P: "“Tonsils out in second grade.”", L: "“A sandwich at noon.”" },
           trap: ["Help Theo sit up so you can see the back", "Stop there. After a fall from higher than a person’s own height, sitting up could turn a neck injury into a lifelong one. Leave Theo the way you found them."],
           ask: "What do you do for Theo?", plan: [["Have Theo lie still while you hold the head, and call 911", 1, "A sore neck plus tingling feet means a possible spinal injury. The wrist can wait."], ["Splint the wrist, then help Theo walk slowly out to the road", 0, "The wrist is what Theo noticed. The tingling feet are what matter, and walking could make them much worse."], ["Roll Theo onto one side with a jacket under the head", 0, "Theo is awake and breathing well, so there’s no reason to move, and a good reason not to."]] },
         { name: "Amara, 15", skin: K[2], hair: "#1E1510", shirt: "#2F6B50", pants: "#5B6B54", says: "“I just skinned my knee.”", story: "Amara went over the handlebars. Amara is sitting against a tree, looks tired, and lies down when you ask.",
@@ -546,12 +584,12 @@
   // ---------- triage after a storm ----------
   SS.add("fam-triage", SS.custom({
     title: "Who needs you first?", kind: "Triage simulation", intro: "A storm just dropped a huge limb on Camp Cedar. Six people need you, and the ambulance will take 12 minutes. Each check or treatment costs you one minute. Giving orders is free.",
-    note: "Triage means sorting by who can’t wait, not by who is loudest. People change, so sorting never really stops.",
+    note: "Triage means sorting by who can’t wait, not by who is loudest. People change, so sorting never really stops. The minutes, and how fast each person gets worse, are made up for the game.",
     mount: function (body, api) {
       var ALL = {
         rosa: { n: "Rosa", x: 398, y: 84, far: "“MY ANKLE! SOMEBODY! OW!”", tag: "y", c: ["#8A5A9B", K[1], "#1E1510"], find: "Breathing fine, since Rosa is yelling. One ankle is swollen and can’t take any weight. No bleeding.", acts: [["Tell Rosa to keep still, and that help is coming", "Rosa calms down a little, and was never in danger."], ["Wrap the ankle neatly", "A tidy job, and it took a whole minute somebody else needed."]] },
         kofi: { n: "Kofi", x: 84, y: 92, far: "Slumped against a tree. Very quiet.", tag: "r", c: ["#3E7CB1", K[2], "#1E1510"], find: "Kofi felt faint and slid down, says a friend. Nothing hit them. No answer when you speak. Kofi’s chin is down on the chest, and each breath gurgles.", acts: [["Tip the head back, lift the chin, then roll Kofi onto one side", "The gurgle stops, and air moves in and out. Somebody should keep watching Kofi.", "open"], ["Shake Kofi and shout “Kofi!” until you get an answer", "Kofi doesn’t wake up, and the airway is still pinched shut."], ["Splash cool water on Kofi’s face", "Now Kofi is wet. The airway is still pinched shut."]] },
-        lena: { n: "Lena", x: 250, y: 118, far: "Pale. Holding one arm. The sleeve is soaked.", tag: "r", c: ["#F2B632", K[0], "#B5702A"], find: "A deep cut on the forearm. It’s bleeding fast and steadily through the sleeve. Lena answers you.", acts: [["Press hard on the cut with a folded shirt", "It slows down as long as someone keeps pressing. The moment you leave, it starts again.", "press"], ["Rinse it so you can see how deep it is", "Rinsing washes away the clot. It’s bleeding harder."], ["Tie a shoelace tight above the cut", "A thin lace cuts into the skin and doesn’t stop the bleeding. Use hard pressure, or a real tourniquet if you’re trained."]] },
+        lena: { n: "Lena", x: 250, y: 118, far: "Not talking. Holding one arm. The sleeve is soaked.", tag: "r", c: ["#F2B632", K[0], "#B5702A"], find: "A deep cut on the forearm. It’s bleeding fast and steadily through the sleeve. Lena answers you.", acts: [["Press hard on the cut with a folded shirt", "It slows down as long as someone keeps pressing. The moment you leave, it starts again.", "press"], ["Rinse it so you can see how deep it is", "Rinsing washes away the clot. It’s bleeding harder."], ["Tie a shoelace tight above the cut", "A thin lace cuts into the skin and doesn’t stop the bleeding. Use hard pressure, or a real tourniquet if you’re trained."]] },
         sam: { n: "Sam", x: 146, y: 206, far: "Walking in circles, holding an elbow.", tag: "g", c: ["#2F6B50", K[3], "#3A2A20"], find: "A scraped elbow. “I’m fine. Can I do something?”", acts: [["Clean and bandage the scrape", "It’s a nice bandage. The scrape could have waited an hour."]] },
         priya: { n: "Priya", x: 330, y: 196, far: "Walking. Says, “Wasps got me.”", tag: "r", c: ["#C8453A", K[4], "#1E1510"], find: "", acts: [["Help Priya use the epinephrine auto-injector and lie down", "Priya’s breathing eases within minutes. The hospital is still a must.", "epi"], ["Put a cold pack on the stings", "The bumps feel better. The throat doesn’t."], ["Have Priya sit and take slow, deep breaths", "It isn’t nerves. The airway is swelling."]] },
         dan: { n: "Dan", x: 430, y: 192, far: "Sitting in the mud, shivering.", tag: "y", c: ["#5B6B54", K[0], "#8A8A8A"], find: "Soaked and cold, with sore ribs. Dan, the camp ranger, is breathing well and talks in full sentences.", acts: [["Get a dry blanket around Dan and a pad underneath", "The shivering stops after a while. “Go help the kids,” says Dan."]] } };

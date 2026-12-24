@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: think.js art.js practice.js
 /* Emergency Preparedness activities. Safety facts were checked on the pages listed in the guide's sources.
    Times, readings and speeds inside the games are made up so the choices stay clear; each game says so. */
 (function () {
@@ -443,7 +443,7 @@
   SS.add("ep-tree", SS.custom({
     title: "Call out the troop", kind: "Plan it, then test it",
     intro: "Your troop has 24 families. The call comes in: “How many Scouts can you send, and when?” Design a plan that reaches everyone and gets a real head count back within 30 minutes. Then run it on three mornings when things go wrong.",
-    note: "Each call takes 2 minutes in the game. Real call lists hold private phone numbers, so keep them with adult leaders and parents, and follow Scouting America’s youth protection rules for calls and messages.",
+    note: "Each call takes 2 minutes in the game. Real call lists hold private phone numbers, so keep them with adult leaders and families, and follow Scouting America’s youth protection rules for calls and messages.",
     mount: function (body, api) {
       var o = api._plan || { how: null, fan: 1, miss: null, back: null }; api._plan = o;
       function plan() {
@@ -566,6 +566,7 @@
   // ---------- 3c: go bag ----------
   SS.add("ep-bag", SS.pack({
     title: "Ten minutes to go", intro: "A wildfire is moving toward town, and officials just told your street to leave. You have one backpack, plus whatever you got ready this week with your saved $70. You’ll be gone three days. What’s in the bag?",
+    note: "Weights and prices are made up for the game, and this family leaves by car. If you’d go on foot or by bus, your bag has to be lighter still.",
     limits: [{ id: "lb", label: "Weight", max: 22, unit: "lb" }, { id: "c", label: "Spent", max: 70, unit: "$" }],
     items: [
       { id: "water", t: "One gallon of water", hint: "In eight bottles", uses: { lb: 8.4, c: 2 } },
@@ -606,6 +607,7 @@
   // ---------- 2b: the ice storm ----------
   SS.add("ep-ice", SS.decide({
     title: "Five days without power", intro: "Freezing rain is coming tonight. Your family of four has a gas grill, one small generator, two five-gallon gas cans and a street full of neighbors. There’s no perfect way through this one.",
+    note: "The meters are made up for the game. No car, grill or generator where you live? Ask what would do the same job: a ride you’ve already arranged, food you can eat cold, a warming center, a neighbor.",
     meters: [{ id: "w", label: "Warmth", start: 65 }, { id: "f", label: "Food and water", start: 60 }, { id: "g", label: "Fuel", start: 55 }, { id: "p", label: "Phone battery", start: 75 }, { id: "n", label: "Neighbors", start: 40 }],
     rounds: [
       { head: "Sunday, 4 PM", text: "The rain turns to ice around 8. You have time for one good errand.", choices: [
@@ -690,7 +692,7 @@
         clues: [{ t: "Follow the sound of the motor", key: true, say: "It’s a generator, running inside the attached garage. The big door is open a couple of feet." }, { t: "Listen at the window", key: true, say: "An alarm inside is beeping, over and over." }, { t: "Knock hard and shout Sam’s name", key: true, say: "No answer, and Sam doesn’t turn over." }, { t: "Check the mailbox", say: "Two days of mail. The storm kept everyone home." }, { t: "Look at the porch lights", say: "Off, like the rest of the street." }],
         stages: [
           { ask: "Sam is ten steps from the front door. What do you do?", answers: [{ t: "Stay outside, call 911, and say you think it’s carbon monoxide", ok: true, why: "Firefighters bring their own air. If you go in, you can pass out before you feel sick, and then there are two people to save." }, { t: "Hold your breath, run in, and drag Sam out to the lawn", why: "This is how rescuers become victims. Moving a person takes far longer than one breath, and carbon monoxide can knock you out with almost no warning." }, { t: "Run in just long enough to switch the generator off", why: "The garage is where the gas is thickest. And the house would still be full of it." }, { t: "Open the garage door all the way and wait for it to clear", why: "An open door isn’t enough to make it safe, and Sam doesn’t have time to wait." }] },
-          { ask: "The dispatcher picks up. What do they need first?", answers: [{ t: "The address, one person down inside, and a generator in the garage", ok: true, why: "Where, who and what. Now the crew can put on air packs on the way." }, { t: "Your name, how you know Sam, and how long the power’s been out", why: "They may ask later. The address comes first, in case the call drops." }, { t: "Sam’s parents’ phone number, so the dispatcher can reach them", why: "Sending help comes first. The family can be called after that." }] },
+          { ask: "The dispatcher picks up. What do they need first?", answers: [{ t: "The address, one person down inside, and a generator in the garage", ok: true, why: "Where, who and what. Now the crew can put on air packs on the way." }, { t: "Your name, how you know Sam, and how long the power’s been out", why: "They may ask later. The address comes first, in case the call drops." }, { t: "Sam’s family’s phone number, so the dispatcher can reach them", why: "Sending help comes first. The family can be called after that." }] },
           { ask: "Sam’s younger sibling Pim wobbles out the front door with a headache. Now what?", answers: [{ t: "Keep Pim outside in the fresh air, and tell the dispatcher", ok: true, why: "Fresh air first. The medics need to check Pim, even if the headache starts to fade." }, { t: "Ask Pim to go back and open the windows by the couch", why: "Pim is already poisoned. Nobody goes back in until the fire crew says it’s safe." }, { t: "Walk Pim to your house to lie down for a while", why: "Pim could get worse, and the crew needs to know everyone who was inside." }] }],
         after: "Sam woke up in the ambulance, breathing oxygen. A generator belongs outdoors, at least 20 feet from any building, with the exhaust pointed away.", src: '<a href="https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers">CPSC: carbon monoxide questions</a>' },
       { name: "Case 2: Headaches at home", art: CO2, story: "It’s the first cold week. Everyone at home has had headaches and upset stomachs since Saturday. The adults think it’s the flu.", checks: 3,
@@ -791,8 +793,53 @@
           { need: "cool", ask: "The fire’s out. Ava’s forearm is burned.", say: "Run cool, not cold, water over the burn for at least 10 minutes. Slip off the ring and watch before the swelling starts." },
           { need: ["call"], ask: "There are blisters across Ava’s hand.", say: "Burns on hands, faces, feet or joints, or big or deep ones anywhere, need medical care right away. Get your leader and make the call." },
           { need: "cover", ask: "What goes on the burn while you wait?", say: "A loose, clean, dry cover. No ice, no butter, and don’t break the blisters." },
-          { need: "stay", ask: "Ava is shaky and says, “I’m cold.”", say: "Turn off the stove, sit with Ava, and keep Ava warm. If Ava gets pale, confused or weak, tell the dispatcher." }],
+          { need: "stay", ask: "Ava is shaky and says, “I’m cold.”", say: "Turn off the stove, sit with Ava, and keep Ava warm. If Ava’s skin turns cold and clammy, or Ava gets confused or weak, tell the dispatcher." }],
         early: { cool: "Put the fire out first.", smother: "That helps too. But stopping Ava from running comes first, and it takes one second.", cover: "Cool it first. Covering a hot burn traps the heat.", call: "Yes, soon. The next few seconds matter most.", stay: "There’s more to do before you can sit with Ava." },
         after: "Say it out loud when you practice: stop, drop, cover your face, and roll.", src: L("U.S. Fire Administration: stop, drop and roll", "https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html") + "; " + L("Mayo Clinic: burns", "https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649") }]
   }));
+
+  // ---------- 7: build and carry a blanket stretcher ----------
+  function litterBuild(n) {
+    var cloth = '#7FA3C7', two = '#4F7FAE', edge = '#2C4F73';
+    function bl(x, w, c) { return '<rect x="' + x + '" y="62" width="' + w + '" height="150" fill="' + c + '" stroke="' + edge + '" stroke-width="3"/>'; }
+    function pole(x) { return '<path d="M' + x + ' 34V240" stroke="#4E3115" stroke-width="15" stroke-linecap="round"/><path d="M' + x + ' 34V240" stroke="#9A6A38" stroke-width="10" stroke-linecap="round"/>'; }
+    function arrow(x1, x2, y) { var d = x2 > x1 ? -1 : 1; return '<path d="M' + x1 + ' ' + y + 'Q' + (x1 + x2) / 2 + ' ' + (y - 26) + ' ' + x2 + ' ' + y + 'l' + 12 * d + ' -10m' + -12 * d + ' 10l' + 13 * d + ' 6" fill="none" stroke="#A6321C" stroke-width="4" stroke-linecap="round"/>'; }
+    var s = '';
+    if (n === 0) s = bl(40, 280, cloth) + '<path d="M180 66V208" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>';
+    if (n === 1) s = bl(40, 280, cloth) + '<path d="M180 66V208" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>' + pole(138);
+    if (n === 2) s = bl(138, 182, cloth) + bl(138, 98, two) + pole(138) + arrow(70, 128, 60);
+    if (n === 3) s = bl(138, 182, cloth) + bl(138, 98, two) + pole(138) + pole(226);
+    if (n >= 4) s = bl(138, 88, two) + pole(138) + pole(226) + (n === 4 ? arrow(300, 238, 60) : '');
+    if (n === 5) s += '<g stroke-linecap="round"><path d="M172 160V204M192 160V204" stroke="#33404A" stroke-width="13"/><path d="M182 116V152" stroke="#F2B632" stroke-width="34"/><path d="M160 112l-4 40M204 112l4 40" stroke="#8A5A3B" stroke-width="9"/><circle cx="182" cy="84" r="15" fill="#8A5A3B" stroke="#4A3324" stroke-width="2"/><path d="M167 82q0-16 15-16t15 16q-6-7-15-7t-15 7z" fill="#2E211A"/></g>';
+    return SS.scene(s + SS.caption(['Blanket flat, seen from above', 'First pole, a foot off the middle', 'Short side folded over the pole', 'Second pole, on top of both layers', 'The rest folded over the second pole', 'Tested low, with a healthy helper'][n]), '#E6EEDC');
+  }
+  function litterCarry(n) {
+    var up = n >= 3, y = up ? 200 : 232, SK = ['#C98F62', '#6B4329', '#E0AC7E', '#8A5A3B', '#F2C9A5', '#A9714B'], SH = ['#1F6B45', '#7A4E8E', '#B4531A', '#2F6FA8'];
+    function p(x, dy, i, low) { var g = person(x, 238 + dy, SK[i], SH[i % 4], 2.5); return low ? '<g transform="translate(0 238) scale(1 .76) translate(0 -238)">' + g + '</g>' : g; }
+    var s = '<path d="M0 238h360v20H0z" fill="#8FAE72"/>', low = n === 2;
+    if (n === 4) s += [118, 160, 202, 244].map(function (x, k) { return person(x, 140, SK[(k + 1) % 6], '#5B6770', 1.7); }).join('') + '<text x="181" y="58" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#1B1F1D">fresh team, ready to swap</text>';
+    s += p(84, -8, 1, low) + p(276, -8, 3, low);
+    s += '<path d="M52 ' + y + 'H308" stroke="#4E3115" stroke-width="10" stroke-linecap="round"/><path d="M52 ' + y + 'H308" stroke="#9A6A38" stroke-width="6" stroke-linecap="round"/><path d="M112 ' + (y - 4) + 'H250v9Q181 ' + (y + 16) + ' 112 ' + (y + 5) + 'z" fill="#4F7FAE" stroke="#2C4F73" stroke-width="2"/>';
+    s += '<g stroke-linecap="round" transform="translate(0 ' + (y - 14) + ')"><path d="M196 0H240" stroke="#33404A" stroke-width="13"/><path d="M150 0H188" stroke="#F2B632" stroke-width="19"/><circle cx="127" cy="-2" r="11.500" fill="#A9714B" stroke="#4A3324" stroke-width="1.500"/><path d="M116 -4q0-11 13-11-7 9-4 22-9-2-9-11z" fill="#2E211A"/></g>';
+    if (n >= 1) s += '<g transform="translate(0 ' + (y - 14) + ')"><path d="M160 -13V15M184 -13V15M222 -10V15" stroke="#A6321C" stroke-width="5"/><path d="M112 9q14 7 28 0" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/></g>';
+    s += p(56, 0, 0, low) + p(304, 0, 2, low);
+    if (n === 2 || n === 3) s += '<path d="M66 58h128a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H86l-16 22 2-22h-6a10 10 0 0 1-10-10V68a10 10 0 0 1 10-10z" fill="#fff" stroke="#1B1F1D" stroke-width="2"/><text x="130" y="84" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">' + (n === 2 ? '“Ready? Lift.”' : '“Small steps.”') + '</text>';
+    return SS.scene(s + SS.caption(['One person on the stretcher, four to carry', 'Padded under the hollows and tied in', 'Everybody squats. One voice gives the call', 'Up together, level, and off you go', 'Trade before anyone’s hands give out'][n]), '#DCEBF5');
+  }
+  SS.add("ep-litter", SS.rehearse({ title: "Build a stretcher, then carry it", kind: "Rehearsal", intro: "Two jobs: fold a blanket around two poles so it holds a person, then lift and carry as a crew. Have a blanket and two broom handles beside you and copy along.",
+    note: "Practice low, on grass, with a healthy person who has said yes and an adult to spot. Never move someone who may have a neck or back injury unless they’re in danger where they are.", parts: [
+    SS.part("Build it", "A blanket and two strong poles, each longer than the person. No knots, no pins. Friction and the person’s own weight hold it.", litterBuild, [
+      ["The blanket is flat on the ground. Where does the first pole go?", "Lengthwise, about a foot to one side of the middle", "Off the middle on purpose. That leaves a short side to fold and a long side to wrap.", [["Lengthwise, right on the outside edge", "Then there’s nothing to fold over it, so the pole just rolls away."], ["Straight across the middle, side to side", "The poles run from head to foot, so the carriers have handles."]], 1],
+      ["Pole one is down. What next?", "Fold the short side over the pole, flat on the long side", "Now part of the blanket is two layers thick.", [["Roll the pole up in the short side a few times", "Rolling uses up the cloth, and it can unroll under weight."], ["Lay the second pole right beside the first", "Fold first. The second pole goes on top of both layers."]], 2],
+      ["Now the second pole.", "On top of both layers, about two feet from the first", "About as wide as the person. Slide it in or out to fit.", [["On the single layer, out past the fold", "Then only one layer holds the weight, and it slips."], ["Under the blanket, so it doesn’t dig in", "Underneath, nothing wraps around it. It has to sit on top."]], 3],
+      ["There’s blanket left over. Where does it go?", "Up and over the second pole, across to the first", "Every layer now pins the one below it. The person’s weight pulls it tight.", [["Tucked underneath, out of the way", "It has to come over the top, where the person’s weight can hold it."], ["Trimmed off so nobody trips", "That’s the piece that locks the stretcher together."]], 4],
+      ["It looks great. Is it ready for the patient?", "Test it a few inches up with a healthy person as heavy as the patient", "If a pole cracks or the cloth slides, you find out six inches off the ground.", [["Yes, because the folds look tight", "Looks don’t hold weight. Test it first."], ["Test it by having someone bounce on it", "Bouncing can break good poles. Lift slowly and just hold."]], 5]
+    ], ["Build one while you look at the picture", "Build it again without looking, then lift a full pack on it", "Lift a healthy helper a few inches and set them down gently"]),
+    SS.part("Carry it", "Your helper is lying on the stretcher. You have four carriers and a few more people to trade in.", litterCarry, [
+      ["Before anybody grabs a pole, what does the patient need?", "Padding under the head and knees, and ties to keep them from sliding", "Snug, not tight. Check that they can breathe easily and feel their toes.", [["Nothing, as long as you hurry", "On the first slope they’d slide. Every bump lands on the sore place."], ["One tight strap across the chest", "That makes it hard to breathe, and the legs still slide."]], 1],
+      ["Four people reach for the poles. Who decides when to lift?", "One person at the head, out loud, after asking if everyone’s ready", "Everybody lifts on the same word, so the stretcher stays level.", [["Whoever is strongest, when they feel ready", "One corner goes up first, and the patient tips."], ["Nobody. Just watch each other and go", "Watching isn’t a signal. Somebody always starts late."]], 2],
+      ["Everybody’s squatting. How do you come up?", "Straight back, push with your legs, all at once", "Legs are strong. Backs get hurt.", [["Bend over and pull with your arms", "That puts all the weight on your lower back."], ["Head end first, then the feet", "The patient would slide toward the low end."]], 3],
+      ["Your fingers are getting tired after a few minutes. What now?", "Say so, and swap with a fresh carrier before your grip goes", "Rescue teams trade about every 10 to 15 minutes. Setting it down to swap is fine.", [["Hang on until you reach the shelter", "Grips give out without warning, and the patient falls."], ["Walk faster to get it over with", "Fast is bumpy, and it wears everybody out sooner."]], 4]
+    ], ["Lift, hold and lower a loaded stretcher three times, with one person calling", "Carry a healthy helper 25 yards on flat grass with four on the handles", "Carry again and swap one carrier, while someone else watches the patient’s face"])
+  ] }));
 })();

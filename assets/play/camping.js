@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: think.js art.js practice.js
 /* Activities for the Camping guide. Distances in the camp map come from real rules (200 feet, 100 yards).
    Speeds, temperatures, weights and prices inside the games are made up, and each game says so. */
 (function () {
@@ -52,7 +52,7 @@
       return w < 200 ? [false, "The kitchen is about " + r10(w) + " feet from the creek. Greasy, soapy water runs downhill into everyone’s drinking water. Even biodegradable soap needs 200 feet of soil first."] : [true, "You strain the dishwater, pack out the bits and scatter the rest. The creek is about " + r10(w) + " feet away, and it stays clean."];
     }, at: "kit" },
     { id: "wind", t: "Midnight. The wind picks up.", f: function (p) {
-      if (p.tent === "C") return [false, "Crack. A limb from one of the bare trees lands where nobody happens to be. Dead trees are called widowmakers for a reason. No bark and no needles was the clue."];
+      if (p.tent === "C") return [false, "Crack. A limb from one of the bare trees lands where nobody happens to be. Falling limbs can kill. No bark and no needles was the clue."];
       if (p.tent === "E") return [false, "Nothing blocks the wind on a bald knob. Poles bend flat, and with thunder around, a high, open spot is the worst place to be."];
       if (p.tent === "G") return [false, "The tents slant on the stones all night, right under the limb that holds up everybody’s food."];
       return [true, "The rainflies hum, the stakes hold, and there’s nothing dead overhead to fall."];
@@ -576,31 +576,69 @@
     }
   }));
 
+  // ---------- pitch it: a rehearsal for the hands-on part of 6a ----------
+  function pitchArt(n) {
+    var s = '<rect width="360" height="280" fill="#DCEBF5"/><path d="M0 128Q90 110 180 122T360 116V280H0z" fill="#B9CF9A"/>' + pine(26, 134, .8) + pine(334, 128, .7) + line("M296 62h40M306 76h34M280 90h42M280 90l9-7M280 90l9 7", "#fff", 4, .95) + txt(318, 50, "wind", 14, "middle", "#17406B"), stake = function (x, y, d) { return line("M" + x + " " + y + "l" + d * 9 + " -13", "#A6321C", 5); };
+    if (n === 0) s += line("M120 214l22-8M196 226l18 6M236 200l16-10", "#6B4A2E", 5) + '<ellipse cx="166" cy="206" rx="8" ry="5" fill="#8C8377" stroke="' + INK + '" stroke-width="1.5"/>';
+    if (n >= 1) s += n === 1 ? '<path d="M92 226L126 184H252L286 226z" fill="#4F6F8C" stroke="' + INK + '" stroke-width="2.5"/>' : '<path d="M84 228L122 180H256L294 228z" fill="#4F6F8C" opacity=".0"/>';
+    if (n === 2) s += '<path d="M80 228L120 180H258L298 228z" fill="#D9722E" stroke="' + INK + '" stroke-width="2.5"/><path d="M80 228L120 180 134 180 112 228z" fill="#8A4318"/>' + txt(196, 210, "tent, flat", 15, "middle", INK);
+    if (n >= 3) {
+      s += '<path d="M80 228Q92 104 190 100T298 228z" fill="' + (n >= 5 ? "#2F6B50" : "#D9722E") + '" stroke="' + INK + '" stroke-width="2.5"/><path d="M96 228Q112 158 132 150 146 176 150 228z" fill="' + INK + '" opacity=".75"/>';
+      s += line("M82 226Q120 96 204 100T296 226M118 196Q170 96 220 104T262 200", n >= 5 ? "#1F4D3A" : "#F2B632", n >= 5 ? 3 : 5);
+    }
+    if (n >= 4) s += stake(72, 238, -1) + stake(306, 238, 1) + line("M82 228L70 232M298 228L308 232", INK, 2.5);
+    if (n >= 5) s += line("M112 142L40 236M270 142L346 236", INK, 2.2) + stake(38, 242, -1) + stake(348, 242, 1);
+    return SS.scene(s + SS.caption(["Looked up, looked down, picked up sticks", "Ground cloth down", "Tent on top, door away from the wind", "Poles in, and up it goes", "Corners staked, tops leaning out", "Fly on, lines snug, air space all around"][n]));
+  }
+  SS.add("ca-pitch", SS.rehearse({ title: "Pitch it with a buddy", kind: "Rehearsal", intro: "You and another Scout have a dome tent, a ground cloth and 20 minutes of daylight. Say each step out loud, the way you’d do it with a real buddy.",
+    note: "This is one kind of dome. Your tent’s own directions come first, because some tents have to be staked before the poles go up.", parts: [SS.part("Dome tent", "You’ve picked a level, durable spot, and nothing is out of the bag yet.", pitchArt, [
+      ["What do you do before you unroll anything?", "Look up for dead limbs, then pick up sticks and stones", "One stone can poke a hole in the floor, or in your sleep.", [["Dig a small ditch around the spot for the rain", "Digging scars the ground. A spot that drains well does the job."], ["Pull up the plants so that the ground is smooth", "Leave the ground as you found it. Move only the loose things."]], 0],
+      ["Next is the ground cloth. How big should it end up?", "A little smaller than the tent floor, with any extra folded under", "Now the rain that runs off the tent lands on soil, not on the cloth.", [["A little bigger, so your boots have a dry place", "Rain lands on the edge and runs right under you."], ["Exactly as it came, whatever sticks out", "Fold it. An edge that sticks out catches rain like a bowl."]], 1],
+      ["Your buddy spreads out the tent. Which way does the door face?", "Away from the wind", "Rain stays out when you open it, and the wind can’t fill the tent like a balloon.", [["Into the wind, for fresh air", "The first gust with the door open lifts the whole tent."], ["Toward the campfire, for the warmth", "Sparks melt holes in tents. Keep well away from any fire."]], 2],
+      ["The poles are together. How do you raise it?", "One of you on each side, bend the poles together, slowly", "You push the poles gently, and your buddy guides them into the corners. Talk the whole time.", [["Pull each pole through its sleeve from the far end", "The sections come apart inside the sleeve. Push, don’t pull."], ["One of you bends a pole fast while the other films it", "A pole that’s bent hard from one side can snap."]], 3],
+      ["It stands up by itself. What about stakes?", "Stake each corner, with the top of the stake leaning away from the tent", "Pull the floor square and snug first. A slant of about 45 degrees holds best.", [["Skip them, since a dome stands on its own", "An empty dome is a kite."], ["Stake each corner, with the top leaning toward the tent", "The first strong tug slides it right out."]], 4],
+      ["Last, the fly. How should it sit?", "Snug, with a gap between the fly and the tent wall", "Damp air can escape, and rain can’t soak through where the two would touch.", [["Loose, resting right on the tent wall", "Where they touch, water comes through."], ["Tight on the windy side, and loose on the other", "It flaps all night. Snug each line a little, then go around again."]], 5]
+    ], ["Pitch a real tent with another Scout, out loud", "Swap jobs and do it again", "Take it down, shake it out, and hang it up until it’s dry"])] }));
+
   // ---------- 7. a weekend of food ----------
   var FOOD = [
-    { id: "eggs", k: "b", t: "Egg and sausage tacos", cost: 22, cold: 1, hint: "$22 · needs the cooler" }, { id: "oats", k: "b", t: "Oatmeal, raisins and seeds", cost: 10, hint: "$10 · dry box" }, { id: "yog", k: "b", t: "Yogurt and granola cups", cost: 18, cold: 1, milk: 1, hint: "$18 · needs the cooler · milk" }, { id: "cakes", k: "b", t: "Just-add-water pancakes, bananas", cost: 12, hint: "$12 · dry box · no milk in this mix" },
-    { id: "turk", k: "l", t: "Turkey wraps and apples", cost: 24, cold: 1, hint: "$24 · needs the cooler" }, { id: "ramen", k: "l", t: "Ramen with dried vegetables", cost: 12, stove: 1, hint: "$12 · light · boils on a small stove" }, { id: "melt", k: "l", t: "Grilled cheese and soup", cost: 16, cold: 1, milk: 1, hint: "$16 · needs the cooler · milk" }, { id: "tuna", k: "l", t: "Tuna or bean pouches, pita, carrots", cost: 18, hint: "$18 · dry box · no cooking" }, { id: "salad", k: "l", t: "Black bean and corn salad, chips", cost: 14, hint: "$14 · heavy cans · no cooking" },
-    { id: "chick", k: "s", t: "Raw chicken foil packs", cost: 30, cold: 1, hint: "$30 · needs the cooler" }, { id: "curry", k: "s", t: "Lentil curry and rice", cost: 16, hint: "$16 · dry box" }, { id: "mac", k: "s", t: "Mac and cheese with broccoli", cost: 14, milk: 1, hint: "$14 · dry box · milk" }, { id: "spag", k: "s", t: "Spaghetti, jar of tomato sauce", cost: 15, hint: "$15 · dry box" }
+    { id: "eggs", k: "b", t: "Egg and pork sausage tacos", cost: 22, cold: 1, meat: 1, hint: "$22 · needs the cooler · pork" }, { id: "oats", k: "b", t: "Oatmeal, raisins and seeds", cost: 10, hint: "$10 · dry box" }, { id: "yog", k: "b", t: "Yogurt and granola cups", cost: 18, cold: 1, milk: 1, hint: "$18 · needs the cooler · milk" }, { id: "cakes", k: "b", t: "Just-add-water pancakes, bananas", cost: 12, hint: "$12 · dry box · no milk in this mix" },
+    { id: "turk", k: "l", t: "Turkey wraps and apples", cost: 24, cold: 1, meat: 1, hint: "$24 · needs the cooler · meat" }, { id: "ramen", k: "l", t: "Noodles with dried vegetables", cost: 12, stove: 1, hint: "$12 · light · vegetable broth · boils on a small stove" }, { id: "melt", k: "l", t: "Grilled cheese and soup", cost: 16, cold: 1, milk: 1, hint: "$16 · needs the cooler · milk" }, { id: "tuna", k: "l", t: "Tuna or bean pouches, pita, carrots", cost: 18, hint: "$18 · dry box · no cooking · each Scout picks" }, { id: "salad", k: "l", t: "Black bean and corn salad, chips", cost: 14, hint: "$14 · heavy cans · no cooking" },
+    { id: "chick", k: "s", t: "Raw chicken foil packs", cost: 30, cold: 1, meat: 1, hint: "$30 · needs the cooler · meat" }, { id: "curry", k: "s", t: "Lentil curry and rice", cost: 16, hint: "$16 · dry box" }, { id: "mac", k: "s", t: "Mac and cheese with broccoli", cost: 14, milk: 1, hint: "$14 · dry box · milk" }, { id: "spag", k: "s", t: "Spaghetti, jar of tomato sauce", cost: 15, hint: "$15 · dry box" }
   ];
+  // who is at the table: each group rules out some cards, and one menu can work for everybody
+  var TABLE = [
+    { b: "Kavya: milk allergy", say: "<strong>Kavya is allergic to milk.</strong>", no: ["milk"], ok: "everyone, Kavya too, can eat every meal. You still read the labels.", bad: function (f) { return f.t + ": there’s milk in it. Don’t make Kavya eat something separate when the whole patrol could share a meal that’s safe."; } },
+    { b: "Rosa: vegetarian", say: "<strong>Rosa is vegetarian,</strong> and eats eggs and milk, but no meat or fish.", no: ["meat"], ok: "Rosa can eat every meal with everybody else, and picks a bean pouch, not tuna.", bad: function (f) { return f.t + ": Rosa would have to pick around the meat. Choose a meal the whole patrol can share."; } },
+    { b: "Sam: halal", say: "<strong>Sam eats halal food,</strong> which rules out pork, and other meat unless it’s halal. This store’s meat isn’t marked halal.", no: ["meat"], ok: "Sam can eat every meal. Sam’s family helped you check the packages.", bad: function (f) { return f.t + " won’t work for Sam. The meat here isn’t marked halal. Find a halal butcher, or pick a meal without meat."; } },
+    { b: "Theo: kosher", say: "<strong>Theo keeps kosher.</strong> This store’s meat isn’t marked kosher, and Theo doesn’t mix meat with milk.", no: ["meat"], ok: "Theo can eat every meal. You looked for kosher marks, and asked Theo’s family about pots and pans.", bad: function (f) { return f.t + " won’t work for Theo. The meat here isn’t marked kosher. Order some that is, or pick a meal without meat."; } },
+    { b: "All four", say: "<strong>All four are coming:</strong> Kavya (milk allergy), Rosa (vegetarian), Sam (halal) and Theo (kosher). This store’s meat isn’t marked halal or kosher.", no: ["milk", "meat"], ok: "one menu, and nobody sits out. This is easier than cooking four suppers.", bad: function (f) { return f.t + (f.meat ? ": there’s meat in it that Rosa, Sam and Theo don’t eat." : ": there’s milk in it, and Kavya is allergic.") + " Look for a meal that all eight can share."; } }
+  ], who = 0;
   SS.add("ca-menu", SS.place({
-    title: "Seven meals, one cooler", intro: "Eight Scouts, Friday noon to Sunday afternoon. You have <strong>$112</strong> and one small cooler. The ice is fresh on Friday and <strong>melted by Saturday noon</strong>. Saturday’s lunch is a <strong>trail meal</strong> from your packs, cooked on a lightweight stove. <strong>Kavya is allergic to milk.</strong>",
-    note: "Prices are samples for the game. Check your own store, and read the label on every package when someone has an allergy.",
+    title: "Seven meals, one cooler", intro: "Eight Scouts, Friday noon to Sunday afternoon. You have <strong>$112</strong> and one small cooler. The ice is fresh on Friday and <strong>melted by Saturday noon</strong>. Saturday’s lunch is a <strong>trail meal</strong> from your packs, cooked on a lightweight stove. Then choose who’s at the table.",
+    note: "Prices are samples for the game. People keep food rules in different ways, so ask each Scout or their family. Read the label on every package when someone has an allergy.",
     slots: [{ id: "fl", label: "Friday lunch", hint: "On arrival", cap: 1 }, { id: "fs", label: "Friday supper", cap: 1 }, { id: "sb", label: "Saturday breakfast", cap: 1 }, { id: "sl", label: "Saturday trail lunch", hint: "Cooked 4 miles from camp", cap: 1 }, { id: "ss", label: "Saturday supper", cap: 1 }, { id: "ub", label: "Sunday breakfast", cap: 1 }, { id: "ul", label: "Sunday lunch", cap: 1 }],
     cards: FOOD, go: "Shop and go",
     check: function (at) {
       var by = {}, slots = ["fl", "fs", "sb", "sl", "ss", "ub", "ul"], nm = { fl: "Friday lunch", fs: "Friday supper", sb: "Saturday breakfast", sl: "the trail lunch", ss: "Saturday supper", ub: "Sunday breakfast", ul: "Sunday lunch" }, cost = 0; FOOD.forEach(function (f) { if (at[f.id]) { by[at[f.id]] = f; cost += f.cost; } });
-      var empty = slots.filter(function (s) { return !by[s]; }), odd = slots.filter(function (s) { return by[s] && by[s].k !== s.charAt(1); }), warm = slots.slice(3).filter(function (s) { return by[s] && by[s].cold; }), milk = slots.filter(function (s) { return by[s] && by[s].milk; }), tr = by.sl;
+      var empty = slots.filter(function (s) { return !by[s]; }), odd = slots.filter(function (s) { return by[s] && by[s].k !== s.charAt(1); }), warm = slots.slice(3).filter(function (s) { return by[s] && by[s].cold; }), T = TABLE[who], bar = slots.filter(function (s) { return by[s] && T.no.some(function (k) { return by[s][k]; }); }), tr = by.sl;
       return [
         { ok: !empty.length && !odd.length, t: empty.length ? "<strong>Hungry patrol:</strong> nothing is planned for " + nm[empty[0]] + "." : odd.length ? "<strong>Wrong meal:</strong> " + by[odd[0]].t.toLowerCase() + " for " + nm[odd[0]] + "? The requirement asks for two breakfasts, three lunches and two suppers." : "<strong>All seven meals are planned:</strong> two breakfasts, three lunches, two suppers." },
         { ok: cost <= 112 && !empty.length, t: "<strong>Money:</strong> $" + cost + " of $112" + (cost > 112 ? ". Something has to change. Cooler food often costs more." : ", or about $" + (Math.round(cost / 8 * 100) / 100).toFixed(2) + " for each Scout.") },
         { ok: !warm.length, t: warm.length ? "<strong>Food safety:</strong> " + by[warm[0]].t + " would sit in a warm cooler until " + nm[warm[0]] + ". Perishable food above 40°F for more than two hours goes in the trash. Eat cooler food first." : "<strong>Food safety:</strong> cooler food gets eaten first, while there’s still ice." },
-        { ok: !milk.length, t: milk.length ? "<strong>Allergy:</strong> " + by[milk[0]].t + " has milk. Don’t make Kavya eat something separate when the whole patrol could share a meal that’s safe." : "<strong>Allergy:</strong> everyone, Kavya too, can eat every meal. You still read the labels." },
+        { ok: !bar.length, t: "<strong>Everyone eats:</strong> " + (bar.length ? T.bad(by[bar[0]]) : T.ok) },
         { ok: !!tr && !!tr.stove, t: tr && tr.stove ? "<strong>Trail meal:</strong> light, dry, and hot in minutes on a small stove." : "<strong>Trail meal:</strong> " + (tr ? tr.t + " isn’t a light meal cooked on a backpacking stove." : "Saturday lunch is empty.") + " At least one of your real meals must be a trail meal that needs a lightweight stove." }
       ];
     },
     sol: { salad: "fl", spag: "fs", eggs: "sb", ramen: "sl", curry: "ss", oats: "ub", tuna: "ul" },
-    after: "<p>On a <strong>backpacking</strong> trip, the chicken, the cans and the jar would all stay home, because you carry every ounce. On a <strong>float trip</strong>, weight matters less, but everything has to survive a dunking.</p>"
+    after: "<p>On a <strong>backpacking</strong> trip, the chicken, the cans and the jar would all stay home, because you carry every ounce. On a <strong>float trip</strong>, weight matters less, but everything has to survive a dunking.</p><p>Now pick another table at the top. How much of your menu still works?</p>"
   }));
+  var MENU = SS.games["ca-menu"], menuMount = MENU.mount;
+  MENU.mount = function (body, api) {
+    var say = h("p.pl-story", { "aria-live": "polite", html: TABLE[who].say });
+    body.appendChild(h("div.pl-tabs", { role: "group", "aria-label": "Who is at the table?" }, TABLE.map(function (t, i) { return h("button.pl-tab", { type: "button", "aria-pressed": String(i === who), onclick: function () { who = i; api.restart(); var b = body.querySelectorAll(".pl-tab")[i]; if (b) b.focus({ preventScroll: true }); } }, t.b); })));
+    body.appendChild(say); menuMount(body, api);
+  };
 
   // ---------- 8. which tent for which trip ----------
   var TRIP = {

@@ -81,12 +81,13 @@ Draw a table with six rows and three columns: purpose, my family, my community. 
 |Executive (Article II)|The President, the Vice President, the Cabinet and the departments and agencies|Carries out the laws, commands the armed forces, makes treaties with the Senate's consent|The President is elected every four years, by way of the Electoral College|
 |Judicial (Article III)|The Supreme Court and the other federal courts|Decides cases, and says what the law and the Constitution mean|Nominated by the President, confirmed by the Senate, and in office "during good Behaviour," which usually means for life|
 Here's one way to remember it: **one branch writes the rule, one carries it out, and one decides the arguments about it.**
-The numbers matter. The House goes by population, so a state may have one representative or more than 50. The Senate gives every state two. The Supreme Court has nine justices. It's asked to hear more than 7,000 cases a year, and takes 100 to 150.
+The numbers matter. The House goes by population, so a state may have one representative or more than 50. The Senate gives every state two. The Supreme Court has nine justices. It's asked to hear about 5,000 to 7,000 new cases a year. In the terms that began in 2019 to 2023, it heard arguments in only about 70 of them a year.
 @q A park ranger writes you a ticket for flying a drone in a national park. Which branch does the ranger work for, and where do the other two come in?
 @a The executive branch, which carries out the law. Congress passed the law that lets the Park Service make rules. If you fight the ticket, a federal court decides.
 @src National Archives: the Constitution, what does it say? | https://www.archives.gov/founding-docs/constitution/what-does-it-say
 @src House of Representatives: the House explained | https://www.house.gov/the-house-explained
-@src U.S. Courts: Supreme Court procedures | https://www.uscourts.gov/about-federal-courts/educational-resources/about-educational-outreach/activity-resources/supreme-court-procedures
+@src Supreme Court: the Court and its caseload | https://www.supremecourt.gov/about/courtatwork.aspx
+@src U.S. Courts: cases argued and decided, 2019 to 2023 terms | https://www.uscourts.gov/sites/default/files/2025-01/supcourt_a1_0930.2024.pdf
 
 @item 3b | Why divide it up?
 @todo explain why it's important to divide powers among different branches.
@@ -137,9 +138,10 @@ You don't have to be 18 for most of this, and for much of it you don't even have
 Many states let teenagers help at the polls or sign up to vote before they turn 18. Your county election office can tell you, and it costs nothing to ask.
 @discuss which of these you'd really do this year, and what would stop you.
 @q Someone says, "One vote doesn't matter, so why bother?" You can answer with more than elections. How?
-@a One person can also sit on a jury, speak at a hearing, comment on a rule, bring a lawsuit or write a letter that gets read aloud. Clarence Gideon sent one handwritten petition to the Supreme Court from a prison cell, and it changed trials in every state.
+@a One person can also sit on a jury, speak at a hearing, comment on a rule, bring a lawsuit or write a letter that gets read aloud. Clarence Gideon sent one handwritten petition to the Supreme Court from a prison cell in Florida. In 1963, the Court used that case to say that states must provide a lawyer when someone facing a serious charge can't pay for one.
 @src National Archives: the Bill of Rights, a transcription | https://www.archives.gov/founding-docs/bill-of-rights-transcript
 @src U.S. Courts: Gideon v. Wainwright | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/sixth-amendment-activities/gideon-v-wainwright/facts-and-case-summary-gideon-v-wainwright
+@src U.S. Department of Justice: Gideon's case and the new trial | https://www.justice.gov/archives/atj/history
 @src U.S. Courts: access to court proceedings | https://www.uscourts.gov/court-records/access-court-proceedings
 @src U.S. Courts: jury service | https://www.uscourts.gov/court-programs/jury-service
 
@@ -186,7 +188,7 @@ At first, the Bill of Rights limited **only the national government**. A state c
 - **Citizenship:** "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside."
 - **Due process:** no state may take away "life, liberty, or property, without due process of law."
 - **Equal protection:** no state may deny to any person "the equal protection of the laws."
-Case by case, the Supreme Court has used it to apply most of the Bill of Rights to the states. Equal protection was the reason for Brown v. Board of Education in 1954, which said that public schools may not be separated by race. People still argue in court about exactly how far these words reach. That's normal. It's how the words stay alive.
+Case by case, the Supreme Court has used it to apply most of the Bill of Rights to the states. Equal protection was the reason for Brown v. Board of Education in 1954, which said that public schools may not be separated by race. People still argue in court about exactly how far these words reach, and they did in 2026, too. (The [Citizenship in the World](citizenship-in-the-world.html) guide has that case, under requirement 2.) Arguing about it isn't a sign that the amendment failed. Every generation has had to ask what its words cover.
 ## Rights have edges
 Hardly any right is unlimited, and the edges are where it gets interesting. Six people below say that their rights were broken. Some are right, and some aren't.
 !play cn-rights
@@ -195,7 +197,7 @@ Hardly any right is unlimited, and the edges are where it gets interesting. Six 
 - **13th (1865)** ended slavery, "except as a punishment for crime."
 - **14th (1868)** wrote citizenship by birth into the Constitution, in the words above, and promised equal protection. Even so, most Native people weren't counted as citizens until a law in 1924.
 - **15th (1870)** said the vote can't be denied because of race.
-- **19th (1920)** said the vote can't be denied because of sex.
+- **19th (1920)** said the vote can't be denied because of sex. A few places had moved sooner: New Jersey let some women who owned property vote until 1807, and several states opened the vote before 1920.
 - **24th (1964)** banned poll taxes in federal elections.
 - **26th (1971)** set the voting age at 18.
 !play cn-vote
@@ -208,6 +210,11 @@ Hardly any right is unlimited, and the edges are where it gets interesting. Six 
 @src National Archives: Voting Rights Act (1965) | https://www.archives.gov/milestone-documents/voting-rights-act
 @src National Archives: the fight for the Native vote after World War II | https://text-message.blogs.archives.gov/2019/11/12/the-war-after-the-war-the-american-indian-fight-for-the-vote-after-wwii/
 @src National Park Service: woman suffrage timeline | https://www.nps.gov/articles/us-suffrage-timeline-1648-to-2016.htm
+@src Museum of the American Revolution: when women voted in New Jersey, 1776 to 1807 | https://www.amrevmuseum.org/virtualexhibits/when-women-lost-the-vote-a-revolutionary-story
+@src National Park Service: Georgia and the 19th Amendment | https://www.nps.gov/articles/georgia-and-the-19th-amendment.htm
+@src New Georgia Encyclopedia: woman suffrage | https://www.georgiaencyclopedia.org/articles/history-archaeology/woman-suffrage
+@src National Archives: Wong Kim Ark and the 1898 ruling | https://www.archives.gov/san-francisco/highlights/wong-kim-ark
+@src National Constitution Center: United States v. Wong Kim Ark (1898) | https://constitutioncenter.org/the-constitution/supreme-court-case-library/united-states-v-wong-kim-ark-1898
 @src U.S. Courts: Tinker v. Des Moines | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/first-amendment-activities/tinker-v-des-moines/facts-and-case-summary-tinker-v-des-moines
 @src U.S. Courts: New Jersey v. T.L.O. | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/fourth-amendment-activities/new-jersey-v-tlo/facts-and-case-summary-new-jersey-v-tlo
 @src U.S. Courts: Miranda v. Arizona | https://www.uscourts.gov/about-federal-courts/educational-resources/educational-activities/fifth-amendment-activities/miranda-v-arizona/facts-and-case-summary-miranda-v-arizona
@@ -271,7 +278,7 @@ You don't have to say which side is right. You do have to show that you can see 
 |Frederick Douglass, "What to the Slave Is the Fourth of July?", 1852|The turn from praise to anger, and the turn back to hope|
 |Abraham Lincoln, Gettysburg Address, 1863|About 270 words. Which ones could you cut?|
 |Susan B. Anthony, "Is It a Crime for a U.S. Citizen to Vote?", 1873|How someone facing trial builds an argument from the Constitution|
-|Chief Standing Bear, a Ponca leader, in a Nebraska courtroom, 1879|The question of who counts as a person under the law. It reached us through an interpreter, so ask how sure we are of the exact words|
+|Chief Standing Bear, a Ponca leader, in a Nebraska courtroom, 1879|The question of who counts as a person under the law. An interpreter known as Bright Eyes put the speech into English, so ask how sure we are of the exact words|
 |Franklin D. Roosevelt, the Four Freedoms, 1941|Preparing a divided country for a war that it wasn't in yet|
 |Margaret Chase Smith, Declaration of Conscience, 1950|Criticizing your own side|
 |Martin Luther King Jr., "I Have a Dream," 1963|How it uses the Declaration and the idea of a promise not kept. Dr. King's text is under copyright, so this page doesn't quote it. Listen to a recording through your library or school|
@@ -284,7 +291,10 @@ There are hundreds more. Is there one that connects to your own family's story? 
 @src National Constitution Center: Douglass, "What to the Slave Is the Fourth of July?" | https://constitutioncenter.org/the-constitution/historic-document-library/detail/frederick-douglass-what-to-the-slave-is-the-fourth-of-july-1852
 @src Library of Congress: Gettysburg Address | https://www.loc.gov/exhibits/gettysburg-address/
 @src Library of Congress: Washington's Farewell Address | https://guides.loc.gov/washington-farewell-address
+@src Mount Vernon: the Farewell Address as a public letter | https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/george-washington-s-farewell-address/
 @src Library of Congress: Chief Standing Bear's landmark case | https://blogs.loc.gov/law/2019/11/chief-standing-bear-and-his-landmark-civil-rights-case/
+@src National Park Service: Standing Bear, the trial and the interpreter | https://www.nps.gov/mnrr/learn/historyculture/standingbear.htm
+@src U.S. Courts: Standing Bear's courtroom speech | https://www.uscourts.gov/standing-bears-courtroom-speech-native-american-heritage-month
 @src National Archives: Roosevelt's annual message, the Four Freedoms | https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress
 @src U.S. Senate: Smith's Declaration of Conscience | https://www.senate.gov/artandhistory/history/common/generic/Speeches_Smith_Declaration.htm
 @src Federal Judicial Center: the trial of Susan B. Anthony | https://www.fjc.gov/sites/default/files/trials/susanbanthony.pdf
@@ -335,14 +345,19 @@ Then connect it to something real. "It's about courage" is a start. "It made me 
 
 @item 7a | Visit a landmark or a Register site
 @todo (one choice of four; do two) visit a place that's listed as a National Historic Landmark or is on the National Register of Historic Places. Tell your counselor what you learned about the site and what you found interesting about it.
-!html <figure class="fig"><img src="assets/fig/cn-lists.svg" alt="A large oval for the National Register of Historic Places, with more than 90,000 listings. Inside it, a smaller oval for National Historic Landmarks, about 2,600 places that matter to the whole nation. Beside them, a national monument is a site set aside by a President or by Congress, and a federal facility is a place where a federal agency does its work." loading="lazy"><figcaption>Four different things with similar names.</figcaption></figure>
-There's probably one near you. The Register has more than 90,000 listings: bridges, farmhouses, theaters, schools, ships, whole streets. Landmarks are the 2,600 or so that matter to the entire country. All landmarks are also on the Register.
+!html <figure class="fig"><img src="assets/fig/cn-lists.svg" alt="A large oval for the National Register of Historic Places, with more than 95,000 listings. Inside it, a smaller oval for National Historic Landmarks, about 2,600 places that matter to the whole nation. Beside them, a national monument is a site set aside by a President or by Congress, and a federal facility is a place where a federal agency does its work." loading="lazy"><figcaption>Four different things with similar names.</figcaption></figure>
+There's probably one near you. The Register has more than 95,000 listings: bridges, farmhouses, theaters, schools, ships, whole streets. Landmarks are the 2,600 or so that matter to the entire country. All landmarks are also on the Register.
 **To find one:** search the National Park Service's lists by state, or ask your library or your State Historic Preservation Office. **Before you go:** many are private homes or businesses. Being on the list doesn't mean that the door is open. Looking from the sidewalk is free, and is sometimes enough. If you can't get to a place or into one, talk with your counselor about how you'll do this.
 **Bring back:** what happened here, to whom, why it made the list, and one thing that surprised you. Ask whose story isn't on the sign.
 !play cn-trip
+@show
+- Go there. Walk around it, read every sign, and talk with a guide, a neighbor or a volunteer if there is one.
+- Before you leave home, look the place up on the National Park Service's list and write down the date it was listed.
+- Settle with your counselor that this place counts, and bring an adult and a buddy.
 @q Your town has an old mill with a plaque that says "Historic." How do you find out if it counts?
 @a Look it up in the National Park Service's list, or ask the state preservation office. A plaque can come from a town, a club or the owner. Only the list tells you.
 @src National Park Service: the National Register and the landmarks program | https://www.nps.gov/subjects/nationalhistoriclandmarks/nr-and-nhl.htm
+@src National Park Service: National Register database | https://www.nps.gov/subjects/nationalregister/database-research.htm
 
 @item 7b | Tour a capitol
 @todo (one choice of four; do two) tour your state capitol building or the U.S. Capitol. Tell your counselor what you learned about the building, its function and its history.
@@ -351,6 +366,10 @@ There's probably one near you. The Register has more than 90,000 listings: bridg
 - **Function:** Which rooms do the work? Can you watch a session or a committee from the gallery?
 - **History:** What was the worst day here? What was the best?
 Many state capitols offer free tours, and want groups to book ahead. Tours of the U.S. Capitol are free, too. You book through the Capitol Visitor Center, or through the office of your representative or a senator.
+@show
+- Take the tour in person, and find the room where votes happen.
+- Rehearse your three questions on the way: one on the building, one on its function, one on its history. Ask at least one of them out loud to the guide.
+- When you book, ask about ramps, seating, interpreters and quiet times if anyone in your group needs them.
 @q Why go while the legislature is in session, if you can?
 @a You see the function, not only the furniture. You may even see your own state legislator at work, and hear people argue about something that will reach your town.
 @src U.S. Capitol Visitor Center: book a tour | https://www.visitthecapitol.gov/visit/book-a-tour
@@ -366,6 +385,10 @@ Many state capitols offer free tours, and want groups to book ahead. Tours of th
 |National park visitor center or offices|Trails and jobs|Places kept for everybody|
 |Post office, on a behind-the-counter tour|Your mail|The same stamp price to every address|
 **Call first.** Many of these are secure buildings. Ask for the public affairs or outreach office, say how many are coming, and ask about ID, bags and photos. Some offer online tours, so ask your counselor whether that would count for you.
+@show
+- Tour the place, watch somebody do their job there, and write down what you saw before you're home.
+- Practice the phone call first with a parent or guardian playing the office: who you are, how many are coming, which badge, two possible dates.
+- Check that it's a federal office, and get your counselor's OK before you book.
 @q The guide spends the whole hour on the machines. What do you still need to ask before you leave?
 @a What this place does for people nearby, and how it serves the whole country. The requirement asks for all three: what you saw, the local function and the national service.
 @src National Weather Service, Flagstaff: office tour information | https://www.weather.gov/fgz/tours
