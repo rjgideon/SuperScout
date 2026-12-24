@@ -15,7 +15,7 @@ title band, notice, activities list, requirements, More help, Sources, Progress 
 Markup
   @rank key | Title | lead            or    @badge key | Title | lead
   @tags Tag one ; Tag two             (ranks)
-  @version text, @eagle yes|no, @official url, @group words for the home page filters   (badges)
+  @version text, @eagle yes|no, @official url, @checked date, @group words for the home page filters   (badges)
   @card one line for the home page card
   @notice extra sentence for the notice (may repeat)
   @intro paragraph (may repeat)       @introhtml raw HTML after the intro (may repeat)
@@ -43,7 +43,8 @@ SITE = 'Super Scout'
 # and 7.0.3.2 (merit badges) say a Scout must do what "show" and "demonstrate" ask.
 GTA = 'https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf'
 KINDS = {'sort': 'Sort it', 'sequence': 'Put it in order', 'match': 'Match it', 'words': 'Fill the gaps', 'spot': 'Spot it',
-         'story': 'Choose your path', 'sim': 'Simulation', 'quiz': 'Quick quiz', 'custom': 'Try it'}
+         'story': 'Choose your path', 'sim': 'Simulation', 'quiz': 'Quick quiz', 'custom': 'Try it',
+         'pack': 'Plan it, then live with it', 'decide': 'You decide', 'place': 'Build the plan', 'detect': 'Investigate'}
 
 # 24 x 24 line icons for the round emblems
 ICON = {
@@ -67,10 +68,20 @@ ICON = {
  'entrepreneurship': '<path d="M9 17.5h6M10 20.5h4M12 3a6 6 0 0 0-3.5 10.900V15h7v-1.100A6 6 0 0 0 12 3z"/>',
  'citizenship-in-the-nation': '<path d="M5 21V3.5M5 4.5c5-2.5 8 2.5 14 0v9c-6 2.5-9-2.5-14 0"/>',
  'camping': '<path d="M12 4.5L3 19.5h18zM12 11l-4 8.5M12 11l4 8.5"/>',
+ 'first-aid': '<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M8.5 7.5V5.500h7v2M12 10.500v6M9 13.500h6"/>',
+ 'citizenship-in-the-community': '<path d="M3 20.500h18M5 20.500V10l7-5.500 7 5.500v10.500M9.500 20.500V15h5v5.500M12 4.500V2.500M9 11h6"/>',
+ 'citizenship-in-the-world': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.200 2.600 4.500 5.600 4.500 9S15.200 18.400 12 21c-3.200-2.600-4.500-5.600-4.500-9S8.800 5.600 12 3z"/>',
+ 'personal-fitness': '<path d="M2.500 12.500h4l2-5 3.500 10 3-8 1.500 3h5"/>',
+ 'emergency-preparedness': '<path d="M6 18v-5.500a6 6 0 0 1 12 0V18M4 18h16v2.500H4zM12 6.500V3M5 7L3 5M19 7l2-2M12 10.500v4"/>',
+ 'lifesaving': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.800"/><path d="M9.300 9.300L5.600 5.600M14.700 9.300l3.700-3.700M9.300 14.700l-3.700 3.700M14.700 14.700l3.700 3.700"/>',
+ 'environmental-science': '<path d="M9.500 3h5M10.500 3v6L5 18.500A1.700 1.700 0 0 0 6.500 21h11a1.700 1.700 0 0 0 1.500-2.500L13.500 9V3M7.800 14.500h8.400"/>',
+ 'swimming': '<circle cx="17" cy="8" r="2"/><path d="M4 13.500l6-6 5 5M2.500 16.500c1.600-1.400 3.200-1.400 4.800 0s3.200 1.400 4.700 0 3.200-1.400 4.800 0 3.200 1.400 4.700 0M2.500 20.500c1.600-1.400 3.200-1.400 4.800 0s3.200 1.400 4.700 0 3.200-1.400 4.800 0 3.200 1.400 4.700 0"/>',
+ 'hiking': '<path d="M7 3h6v8.500l5.500 2.500a3 3 0 0 1 2 2.800V18H7zM7 18v2.500h13.500V18M13 6.500h-2.500M13 9.500h-2.500"/>',
+ 'cycling': '<circle cx="6" cy="16" r="3.800"/><circle cx="18" cy="16" r="3.800"/><path d="M6 16l3.500-7h6L18 16M9.500 9l3 7H6M12.500 16l3-7M8 6.500h3M15.500 9l-.8-3h2.300"/>',
+ 'family-life': '<circle cx="8" cy="7" r="2.800"/><circle cx="16.500" cy="8" r="2.300"/><circle cx="12.300" cy="14" r="1.900"/><path d="M3 20v-3.500a5 5 0 0 1 5-5M21 20v-3.500a4.500 4.500 0 0 0-4.500-4.500M8.800 21v-.8a3.500 3.500 0 0 1 7 0v.8"/>',
  'activities': '<path d="M8 5.5v13l11-6.5z"/>',
 }
-PLANNED = [('Camping', 'camping', 'outdoors eagle'), ('Citizenship in the Nation', 'citizenship-in-the-nation', 'citizenship eagle'),
-           ('Entrepreneurship', 'entrepreneurship', 'business'), ('Personal Management', 'personal-management', 'business eagle')]
+PLANNED = [('Entrepreneurship', 'entrepreneurship', 'business')]
 GROUPS = [('business', 'Business and careers'), ('citizenship', 'Citizenship'), ('life', 'Life skills'), ('outdoors', 'Outdoors'), ('stem', 'STEM')]
 LOGO = '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>'
 RANK_PAGE = 'https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/'
@@ -184,7 +195,7 @@ def body(lines, used):
 
 
 def parse(path):
-    r = {'intro': [], 'top': [], 'sections': [], 'after': [], 'notice': [], 'tags': [], 'sources': [], 'eagle': False, 'version': '', 'official': RANK_PAGE, 'group': '', 'card': ''}
+    r = {'intro': [], 'top': [], 'sections': [], 'after': [], 'notice': [], 'tags': [], 'sources': [], 'eagle': False, 'version': '', 'official': RANK_PAGE, 'group': '', 'card': '', 'checked': 'December 23, 2026'}
     cur = mode = None
     for raw in open(path, encoding='utf-8'):
         ln = raw.rstrip('\n')
@@ -195,7 +206,7 @@ def parse(path):
                 r['kind'] = tag[1:]
                 r['key'], r['title'], r['lead'] = [x.strip() for x in val.split('|', 2)]
             elif tag == '@tags': r['tags'] = [x.strip() for x in val.split(';') if x.strip()]
-            elif tag in ('@version', '@official', '@group', '@card'): r[tag[1:]] = val
+            elif tag in ('@version', '@official', '@group', '@card', '@checked'): r[tag[1:]] = val
             elif tag == '@eagle': r['eagle'] = val == 'yes'
             elif tag in ('@intro', '@notice'): r[tag[1:]].append(val)
             elif tag == '@introhtml': r['top'].append('!html ' + val)
@@ -391,7 +402,7 @@ def guide(r, prev, nxt, num=None):
     if after:
         o.append('\n<h2 id="more">More help</h2>\n' + after)
     if srcs:
-        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>\n<ul class="sources">')
+        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on %s. If you find something wrong, tell your counselor or leader and go by the official source.</p>\n<ul class="sources">' % r['checked'])
         o.append('<li><a href="%s">Scouting America: official requirements</a></li>' % r['official'])
         for x in srcs:
             o.append('<li><a href="%s">%s</a>%s</li>' % (html.escape(x[1]), inline(x[0]), ': ' + inline(x[2]) if len(x) > 2 else ''))
