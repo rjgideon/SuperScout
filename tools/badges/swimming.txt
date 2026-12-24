@@ -346,6 +346,8 @@ This is a real skill in deep water, so do it only with trained rescuers standing
 @todo float faceup in a resting position for at least 3 minutes with as little movement as you can.
 Take a normal full breath, lay your head back until your ears are in the water, and stretch your arms out and up like a Y. Bend your knees a little if your legs pull you down. Keep plenty of air in your lungs: breathe out and in quickly, then rest.
 **If you sink a bit, that's normal.** Lean, muscular people float low, and their feet drop until the body hangs at a slant. That still counts as floating, as long as your face stays out and you're resting. Don't kick to get higher, because it only upsets your balance.
+Go through the moves here first. All three floating requirements are in it.
+!play sw-float
 @q Your feet keep sinking during the back float. What two things could you try?
 @a Stretch your arms farther above your head, and bend your knees. Both move weight toward your head end, so you balance flatter. Or let your legs hang and float at a slant.
 @src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
@@ -361,6 +363,7 @@ Survival floating, also called drown-proofing, is for **warm** water when you ha
 - Breathe out underwater, so that you only have to breathe in at the top.
 - Press down gently. A big push shoots you up, and then you sink farther.
 - Practice in water you can stand in first, with your buddy counting.
+**Rehearse it:** **Survival float** in [Float four ways](#play-sw-float).
 @q Which would you choose in a warm lake with no waves: the back float or the survival float?
 @a The back float, if you can do it. Your face stays out, you can breathe and see, and rescuers can see your face. Survival floating is for when the back float doesn't work.
 @src Scouting America: Swimming merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf
@@ -381,6 +384,7 @@ Survival floating, also called drown-proofing, is for **warm** water when you ha
 HELP stands for **heat escape lessening posture**. Draw your knees to your chest, press your arms against your sides, keep your head out of the water, and stay still. It covers the places that lose heat fastest: armpits, sides and groin. Some life jackets tip you forward in this position. If yours does, keep your legs together, your arms at your sides, and your head back.
 ## Huddle
 With two or more people, press close together, chests or sides touching, with small or weak people in the middle. A huddle saves heat, keeps everyone's spirits up, and is easier for a rescuer to see.
+**Rehearse it:** **HELP** and **Huddle** in [Float four ways](#play-sw-float).
 @discuss What would you do in cold water if one friend has no life jacket?
 @q Why do both positions need a life jacket?
 @a They work because you hold still. Without a jacket you'd have to paddle to stay up, and moving is what loses the heat.
@@ -498,6 +502,7 @@ Most people build up to it: sitting on the edge first, then kneeling, then on on
 **"Shallow" is the path you take, not the water you're in.** The Red Cross allows shallow-angle dives only into deep water.
 Bend, swing your arms, and spring **out** more than down. Stretch long in the air and go in at a low angle, hands first, arms still protecting your head. Point your fingers up as you go in, glide just under the surface, then start to swim.
 Scouting's pamphlet doesn't spell out the steps for this one. What's here follows how coaches teach a flat start from a pool deck, so if your counselor teaches it a little differently, do it their way.
+!play sw-enter
 @discuss What are the diving rules at the pool where you'll do this? Who sets them?
 @q A dock has 8 feet of water right below it. Is that enough to say yes to a dive?
 @a Not yet. You need the depth all the way out to where you'd come up, plus clear water, an open bottom, a low enough dock, and a local rule that allows it. A dive carries you several feet forward.

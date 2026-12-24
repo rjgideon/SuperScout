@@ -325,6 +325,7 @@ What you **can** do from outside:
 - **Cover it loosely** with something clean and dry, and call 911 for a large or deep burn, or one on the face, hands, feet or a joint.
 - **Can't drop or roll?** Someone who uses a wheelchair, or can't get to the ground, stays put. Smother the flames with a blanket or towel.
 Practice this one on grass. It feels silly, and that's a good reason to do it now.
+**Rehearse it:** **Sleeve on fire** in [Save them and stay safe](#play-ep-rescue).
 @src U.S. Fire Administration: stop, drop and roll | https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html
 @src Mayo Clinic: burn first aid | https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649
 @q Why cover the face before rolling?
@@ -419,6 +420,7 @@ Minnesota's guide says to keep off ice thinner than 4 inches. Ask people who kno
 - **By sound:** a horn or whistle, again and again.
 - **By radio:** VHF channel 16. Say "Mayday" three times, then the boat's name, where you are, what's wrong and how many people are aboard. If the boat only has a dead engine and nobody is in danger, tell them that instead.
 Save flares and energy for when somebody could see or hear you. Take turns.
+!play ep-boat
 @src Coast Guard Navigation Center: distress signals | https://www.navcen.uscg.gov/node/261
 @src Coast Guard Navigation Center: radio calls for boaters | https://navcen.uscg.gov/radio-information-for-boaters
 @src U.S. Coast Guard: federal boating requirements | https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf

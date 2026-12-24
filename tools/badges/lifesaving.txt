@@ -280,6 +280,8 @@ You'll do two separate rescues, with **two different floating aids**. This one t
 - **Approach:** strong and straight, with your head up so that you never lose sight of them.
 - **Voice:** you ask questions, listen, and give short directions. "Can you hear me? Take this. Kick."
 - **Space:** you give the float and leave. You don't hang around within arm's reach.
+Learn the order and the words here. How to hold someone comes from your counselor, in person. Later requirements use this activity, too.
+!play ls-go
 @q Why talk to someone who seems too scared to listen?
 @a Their answer tells you how much they can still do. A calm voice also helps them settle, and a plan ("hold this and kick") gives them something to do besides grab you.
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
@@ -296,6 +298,7 @@ Talk about these with your counselor before you try it:
 - Which kick lets you tow and still see the subject?
 - How do you know the subject is still holding on?
 - What will you do if they start climbing along the float toward you?
+**Rehearse it:** **Give it, then tow** in [Swimming rescue rehearsal](#play-ls-go).
 @discuss when you'd choose to leave the float with the person (8a), and when you'd choose to tow (8b).
 @q In 8a you leave the subject to get in alone. What would make you switch to a tow?
 @a If they're worn out, hurt, cold, too scared to kick, or being pushed away from safety by wind or current, a float alone won't bring them home.
@@ -342,6 +345,7 @@ A person who is drowning doesn't mean to hurt you. Their body wants one thing: u
 - **Wait:** if they can't follow, stay close but out of reach, until they are calm enough, or tired enough, to be helped safely.
 Waiting is the hardest part, because it feels like doing nothing. In fact you're watching, talking and choosing the moment. Lifeguard manuals in Britain and Australia teach a gap of about 7 to 10 feet, leaning back with your feet toward the person, ready to kick away.
 **Instructors teach the waiting part in different ways.** The Lifesaving pamphlet has you back off and stay close enough to tow. The two overseas manuals have you keep your distance, keep talking, and hand over something that floats. Do it the way your counselor shows you, and remember that sending for a float beats waiting.
+**Rehearse it:** **Lead and wait** in [Swimming rescue rehearsal](#play-ls-go).
 @discuss how it might feel to wait while someone struggles, and what would help you stay with the plan.
 @q Your subject calms down and starts kicking toward you. Do you swim in and grab them?
 @a No. It's working. Keep moving back and keep talking. A person who is saving themselves is the best result you can get.
@@ -360,6 +364,7 @@ Waiting is the hardest part, because it feels like doing nothing. In fact you're
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 This subject is **calm, answering you, and floating on their back**. That's why contact is allowed at all. Lifesaving groups call any tow where you touch the person a last resort. Tell them what you're going to do before you do it.
 Your counselor will look for a clear voice, a steady pace, and a face that stays out of the water the whole way.
+**Rehearse it:** **A tired swimmer** in [Swimming rescue rehearsal](#play-ls-go).
 @q Halfway in, your subject stops answering. What has changed?
 @a The whole rescue. You may no longer have a tired swimmer but someone who is losing consciousness. Call out for help, keep the face clear, and get to where trained people can start care.
 @src Royal Life Saving Western Australia: contact tows | https://royallifesavingwa.com.au/your-community/aquatic-industry/contact-tow-techniques
@@ -380,6 +385,7 @@ This subject is **worn out but still answering**, and can't manage a back float.
 |Effort for you|Lower|High|
 |Distance|Longer|Short|
 That's how the Lifesaving pamphlet and Royal Life Saving compare them. The exact grip changes from teacher to teacher, so use your counselor's.
+**Rehearse it:** **A tired swimmer** in [Swimming rescue rehearsal](#play-ls-go), and think about which tow you would choose.
 @q Someone is exhausted, and the shore is 100 yards away. Why isn't the strongest hold the best answer?
 @a Because you won't last. After a short way there are two tired swimmers. A float, a boat or a rest partway beats a hold you can't keep up.
 @src Royal Life Saving Western Australia: contact tows | https://royallifesavingwa.com.au/your-community/aquatic-industry/contact-tow-techniques
@@ -401,6 +407,7 @@ Practice rules to agree on before you start:
 - One pair at a time, with someone watching from the deck
 - A clear stop signal, such as two taps, that both people obey at once
 - Nobody holds hard, and nobody keeps holding as a joke
+**Rehearse it:** **If they grab you** in [Swimming rescue rehearsal](#play-ls-go).
 @discuss what you'd do in the first few seconds after you get free.
 @q You're free, and the person is still in trouble. Do you go straight back?
 @a Not the same way. Get out of reach, catch your breath, talk to them, and change the plan: get a float, get help, or lead and wait. Whatever let them grab you will happen again.
@@ -420,6 +427,7 @@ Practice rules to agree on before you start:
 **Why speak and splash first?** Because you need to know which rescue this is. Someone who jerks awake and grabs you is an active subject, and you want to be out of reach when you find out.
 **Why hurry the exit?** Because CPR needs a firm, flat surface. You can't do good chest compressions in the water. Out of the water, onto the back, and start care.
 A float under the subject does the lifting for you, so this is the version to use whenever you have a float.
+**Rehearse it:** **No answer** in [Swimming rescue rehearsal](#play-ls-go).
 @q Why does the requirement mention getting assistance to take the person out of the water?
 @a A limp person is very heavy, and lifting alone can hurt both of you or waste time. It usually takes more than one rescuer, so call for hands early.
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
@@ -434,6 +442,7 @@ A float under the subject does the lifting for you, so this is the version to us
 The wrist tow is for someone reached from the front who isn't responding. Your counselor will show you how it turns the subject faceup, and how to keep their mouth and nose clear on the way in.
 **Not everyone teaches this one.** Royal Life Saving in Western Australia says not to use a wrist tow on an unconscious person, because it doesn't hold the airway open. A Los Angeles lifeguard guide uses the wrist only to roll the person over, then changes to a better hold. The requirement asks you to show the wrist tow, so learn it well. In a real rescue, a float under the shoulders is the better plan.
 Set a goal with your partner: how many seconds is it from the first touch to the subject's face being out of the water? That's the number to improve.
+**Rehearse it:** **No answer** in [Swimming rescue rehearsal](#play-ls-go).
 @q What should already be happening on shore while you swim?
 @a Someone has called 911, someone is getting the AED, others are ready at the edge to help lift, and the rest of the swimmers are out of the water.
 @src Royal Life Saving Western Australia: contact tows | https://royallifesavingwa.com.au/your-community/aquatic-industry/contact-tow-techniques
@@ -452,6 +461,7 @@ From behind, you can take hold under the arms and support the subject on the way
 |Equipment assist|Front or rear|You have any float. This is the first choice|
 |Wrist tow|Front|They're facedown, and you reach the head end first|
 |Armpit tow|Rear|You arrive behind them, or need more control|
+**Rehearse it:** **No answer** in [Swimming rescue rehearsal](#play-ls-go).
 @q Which of the three would you hope to use in real life, and what would you have to do ahead of time to make it possible?
 @a The equipment assist. It's only possible if rescue floats are kept where people swim, and that's planned before anyone gets wet.
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
@@ -475,6 +485,7 @@ Open water looks the same everywhere a second after someone sinks. So:
 !play ls-mark
 Rescuers search only where it's safe: clear water, no weeds or sunken trees, and not too deep. In murky water, or when the spot isn't known, it's a job for a trained team. A rescuer who gets worn out searching becomes the next person missing.
 **Why feetfirst?** When you can't see the bottom, your feet find it before your head does.
+**Rehearse it:** **Feetfirst** in [Three ways down](#play-sw-down).
 @q A friend marks the spot by tossing in a tennis ball. What's the problem, and what's better?
 @a The ball drifts with wind and current, so in a few minutes it marks the wrong place. Landmarks on shore don't move.
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
@@ -490,6 +501,8 @@ A headfirst dive gets you down faster, but only makes sense in clear water, wher
 - **One or two normal deep breaths, no more.** Breathing hard and fast first can make you pass out underwater.
 - **Ears:** if the pressure hurts, stop and come up. Don't push through it.
 - **Never dive for the weight alone.** Someone watches from the deck, and your buddy counts the seconds.
+Rehearse both dives on dry land first. In this requirement, what you pick up is a 10-pound weight.
+!play sw-down
 @q You see a Scout take ten quick, huge breaths to "load up" on air before the dive. Why do you stop them?
 @a Fast breathing doesn't store extra oxygen. It washes out carbon dioxide, which is what makes you feel you need air. Without that alarm, they can black out before they ever feel short of breath.
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
@@ -529,6 +542,7 @@ The water is your helper here. It holds the person's weight, so you don't have t
 - the head, neck and back stay in line
 - nobody lifts, twists or hurries the person out, as long as they're breathing and help is coming
 A calm voice is part of the care: "Don't move your head. Don't nod. I've got you, and help is on the way."
+**Rehearse it:** **Hurt neck** in [Swimming rescue rehearsal](#play-ls-go).
 @q Why is staying in the water often better than getting them out quickly?
 @a Lifting bends the spine. As long as they're breathing, warm enough and well supported, the water holds them more gently than people can. If they stop breathing, that changes, and they need to come out for CPR.
 @src Red Cross: basic water rescue participant's manual | https://lynnwoodwa.gov/files/sharedassets/public/parks-recreation-and-cultural-arts/recreation/basic-water-rescue-participant-manual.pdf
@@ -543,6 +557,7 @@ A calm voice is part of the care: "Don't move your head. Don't nod. I've got you
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 This is the one time you must move someone with a possible spinal injury, because they can't breathe facedown. The aim is to roll the whole body **as one piece**, like a log, so that the neck doesn't bend or twist on the way.
 Practice it many times with people of different sizes. Swap roles and be the subject too. You'll quickly feel which rescuers keep your head steady.
+**Rehearse it:** **Hurt neck** in [Swimming rescue rehearsal](#play-ls-go).
 @discuss with your counselor how you'd decide what to do if you were alone, the subject wasn't breathing, and help was minutes away.
 @q Your partner says, "Turning them might hurt the neck more. Shouldn't we wait for the ambulance?" What's the answer?
 @a No. Nobody can breathe facedown in the water, and a few minutes without air can kill. Turn them as smoothly as you can, right away, and check their breathing.
