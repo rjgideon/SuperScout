@@ -132,7 +132,7 @@ National Weather Service (weather.gov), a weather radio, a trusted weather app o
 
 @item 5c | Natural signs of bad weather
 @todo describe at least three natural signs that hazardous weather is coming, the dangers it could bring, and what to do.
-!html <figure class="fig"><img src="assets/fig/clouds.svg" alt="Cloud types and what they mean" loading="lazy"><figcaption>Watch the sky through the day.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/clouds.svg" alt="Four kinds of cloud over a camp, from left to right. Cumulus: white heaps, fair weather. Cirrus: thin high wisps, change may be coming. Nimbostratus: a low gray sheet with steady rain. Cumulonimbus: a tall dark tower with a flat top, rain and lightning, thunderstorms." loading="lazy"><figcaption>Watch the sky through the day.</figcaption></figure>
 - **Tall, dark, building clouds (cumulonimbus):** thunderstorms with lightning. Get off ridges and away from water and lone trees.
 - **Wind shifts and a sudden temperature drop:** a front is coming; secure camp, get rain gear out.
 - **A ring around the sun or moon, or thickening high clouds:** rain may arrive within a day.
@@ -256,7 +256,7 @@ Include two ways out of each room, a meeting place outside, where to shelter in 
 
 @item 7f | Safe drinking water in an emergency
 @todo explain how to get safe water to drink in an emergency.
-!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>The same methods work at home in an emergency.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Three ways to make water safe. Boil: a pot at a rolling boil on a camp stove. Filter: dirty water in a bag is squeezed through a filter into a clean bottle. Chemical: a tablet dissolving in a bottle of water." loading="lazy"><figcaption>The same methods work at home in an emergency.</figcaption></figure>
 Store a gallon per person per day. To treat water: boil it at a rolling boil for one minute (three minutes above 6,500 feet), or use treatment tablets or plain household bleach exactly as directed and wait 30 minutes. Many filters stop germs like Giardia but not viruses, so treat the water after filtering. Water heaters and ice cubes are emergency sources at home. None of this removes fuel or chemicals, so find another source if water smells odd.
 !play r-water
 @src CDC: make water safe in an emergency | https://www.cdc.gov/water-emergency/about/index.html

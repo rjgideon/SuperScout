@@ -65,7 +65,7 @@ Every Scout takes turns cooking and cleaning so the work is fair, everyone learn
 
 @item 2b | Clean up safely
 @todo on a campout, demonstrate how to safely clean the pots, utensils and dishes used to prepare, serve and eat a meal.
-!html <figure class="fig"><img src="assets/fig/three-pot.svg" alt="Three pots for camp dishwashing: wash in soapy water, rinse in clean water, sanitize" loading="lazy"><figcaption>The three-pot method for camp dishes.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/three-pot.svg" alt="Three steaming pots on a camp table with arrows from one to the next: wash in hot soapy water, rinse in hot clean water, sanitize in water with a little bleach or tablets." loading="lazy"><figcaption>The three-pot method for camp dishes.</figcaption></figure>
 A common camp setup uses three pots or tubs:
 - **Wash:** hot water with a little biodegradable soap.
 - **Rinse:** hot, clean water.
@@ -166,7 +166,7 @@ Before helping anyone, check that the scene is safe, and put on gloves if blood 
 
 @item 4b | Poisonous and hazardous plants
 @todo describe common poisonous or hazardous plants, find any that grow where you live or camp, and explain how to treat exposure.
-!html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Poison ivy and poison oak with leaves of three, and poison sumac with many leaflets on red stems" loading="lazy"><figcaption>Learn which of these grow where you camp.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Three plants to leave alone. Poison ivy: a hairy vine with three leaflets, the middle one on a longer stalk and the side ones notched like mittens. Poison oak: a shrub with three leaflets with rounded lobes. Poison sumac: nine smooth leaflets in pairs on a red stem, with pale hanging berries." loading="lazy"><figcaption>Learn which of these grow where you camp.</figcaption></figure>
 - **Poison ivy:** "leaves of three, let it be." Can be a vine or a bush.
 - **Poison oak:** three leaves shaped like oak leaves; common in the West and Southeast.
 - **Poison sumac:** 7 to 13 leaflets on a stem, grows in wet, swampy areas.

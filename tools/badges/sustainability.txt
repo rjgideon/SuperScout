@@ -72,7 +72,7 @@ Common factors: drought and climate, poor soil, war and conflict, poverty, poor 
 
 @item 5 | Energy
 @todo do ONE and discuss it with your counselor: (a) learn about coal, gas, geothermal, hydropower, nuclear, petroleum, solar and wind, and describe how three common U.S. sources affect sustainability; (b) list eight ways your family uses energy and, for one home use and one transportation use, give three ways to use less; or (c) list five ways your family could save energy at home, with the benefits and risks of each, and try them if you can.
-!html <figure class="fig"><img src="assets/fig/energy-sources.svg" alt="Nonrenewable energy sources coal, natural gas, petroleum and nuclear beside renewable solar, wind, hydropower and geothermal" loading="lazy"><figcaption>The eight sources requirement 5 asks about.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/energy-sources.svg" alt="Nonrenewable energy sources: a pile of coal, a gas burner, an oil pump, and a nuclear plant with cooling towers. Renewable sources: solar panels, wind turbines, a dam, and a geothermal plant drawing heat from below the ground." loading="lazy"><figcaption>The eight sources requirement 5 asks about.</figcaption></figure>
 ## Energy sources at a glance
 | Source | Renewable? | Notes |
 | Coal | No | Reliable but highest carbon emissions and mining impacts |

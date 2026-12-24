@@ -58,7 +58,7 @@ Start with a few quiet minutes of only looking, listening and smelling, before y
 
 @item 2b | Sort out how it works
 @todo write notes on the living parts, the nonliving parts (such as rocks) and the formerly living parts. Include how they interact: food chain, predators, native species, invasive species, and how people's activities have affected the place.
-!html <figure class="fig"><img src="assets/fig/es-ecosystem.svg" alt="A forest edge beside a pond with numbered parts. Number 1, living: a tree, a bird, a worm and a fish. Number 2, nonliving: the sun, a rock and the water. Number 3, formerly living: a fallen log and the leaf litter." loading="lazy"><figcaption>The log was alive once, and now mushrooms live on it. Formerly living things keep feeding the rest.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/es-ecosystem.svg" alt="A forest edge beside a pond, with the ground cut open and numbered parts. Number 1, living: a tree, a bird, a worm and a fish. Number 2, nonliving: the sun, a rock and the water. Number 3, formerly living: a fallen log and the leaf litter." loading="lazy"><figcaption>The log was alive once, and now mushrooms live on it. Formerly living things keep feeding the rest.</figcaption></figure>
 ## From list to web
 A list isn't an ecosystem. The links are. For each thing you found, ask **what does it eat, what eats it, and where does it go when it dies?**
 - **Producers** make food from sunlight: plants and algae.
@@ -397,7 +397,7 @@ Call your county or city waste office, or search its site for "household hazardo
 
 @item 8a | Choice (a): pollinators in your region
 @todo if you pick 8(a): investigate pollination and why it matters. List five pollinators in your region and the plants that attract each one. Explain their importance, and what Scouts can do to support them.
-!html <figure class="fig"><img src="assets/fig/es-pollination.svg" alt="Two flowers of the same kind. A bee picks up pollen from the anthers of flower A, carries it to flower B, and leaves it on the stigma. Seeds then form in the ovary, which may swell into a fruit." loading="lazy"><figcaption>The visitor comes for lunch. The flower gets a delivery service.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/es-pollination.svg" alt="Two flowers of the same kind, cut open to show the parts. A bee picks up pollen from the anthers of flower A, carries it to flower B, and leaves it on the stigma. Seeds then form in the ovary, which may swell into a fruit." loading="lazy"><figcaption>The visitor comes for lunch. The flower gets a delivery service.</figcaption></figure>
 Pollination moves pollen from the part that makes it to the part that turns it into seeds. Wind does it for corn and oaks. For many other plants, an animal has to. Roughly three quarters of the world's major food crops depend on pollination.
 |Visitor|Often likes|One plant that feeds it|
 |Native bees|White, yellow or blue, with a place to land|Beardtongue, asters|

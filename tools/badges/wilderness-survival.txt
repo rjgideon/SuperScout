@@ -108,7 +108,7 @@ Never keep food, trash or anything that smells (toothpaste, sunscreen) in your t
 
 @item 5d | Forest and snow shelters
 @todo describe how to build or find survival shelters in a forest or in snow.
-!html <figure class="fig"><img src="assets/fig/survival-shelters.svg" alt="Four survival shelters: a debris hut, a lean-to, a tarp tent and a tree-well shelter in snow" loading="lazy"><figcaption>Small, dry, out of the wind and insulated from the ground.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/survival-shelters.svg" alt="Four survival shelters. A debris hut: a ridgepole on a stump with stick ribs under a thick pile of leaves. A lean-to: a ridgepole on two forked sticks with poles and boughs leaning behind it. A tarp tent: a tarp over a line between two trees, held down by rocks. A tree-well shelter: a pit in the snow under evergreen branches, its floor lined with boughs." loading="lazy"><figcaption>Small, dry, out of the wind and insulated from the ground.</figcaption></figure>
 Pick a dry spot out of the wind but not at the bottom of a valley, where cold air sinks. Look around first for a natural shelter, like a fallen tree, a rock overhang or thick evergreens. Never dig into a snowbank that could collapse, and always keep an air hole in any snow shelter.
 !play ws-shelter
 
@@ -120,7 +120,7 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 
 @item 6 | Three fires without matches
 @todo using three different methods other than matches, build and light three fires.
-!html <figure class="fig"><img src="assets/fig/fire-methods.svg" alt="A fire lay of tinder, kindling and fuel, and five ways to light a fire without matches" loading="lazy"><figcaption>Gather three times more tinder and kindling than you think you'll need.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/fire-methods.svg" alt="A fire lay in three parts: a nest of tinder, a teepee of pencil-thick kindling, and a stack of wrist-thick fuel. Below, five ways to light it without matches: scraping a ferro rod with the back of a knife, striking steel on flint over char cloth, focusing the sun with a lens, touching a 9-volt battery to steel wool, and spinning a bow drill." loading="lazy"><figcaption>Gather three times more tinder and kindling than you think you'll need.</figcaption></figure>
 !play p-fires
 @src Scouting America: Wilderness Survival pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wilderness%20Survival.pdf
 @show
@@ -159,7 +159,7 @@ Use dead and fallen material only, not live branches. Test it before dark: lie i
 
 @item 8 | Three ways to treat water
 @todo demonstrate three ways to treat water found outdoors to prepare it for drinking.
-!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Boiling, filtering and chemical treatment to make outdoor water safe to drink" loading="lazy"><figcaption>Clear water can still carry germs that make you sick.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/water-treatment.svg" alt="Three ways to make water safe. Boil: a pot at a rolling boil on a camp stove. Filter: dirty water in a bag is squeezed through a filter into a clean bottle. Chemical: a tablet dissolving in a bottle of water." loading="lazy"><figcaption>Clear water can still carry germs that make you sick.</figcaption></figure>
 A UV light pen is a fourth method: stir it in clear water for the time on the device.
 !play ws-water
 !play p-treat
