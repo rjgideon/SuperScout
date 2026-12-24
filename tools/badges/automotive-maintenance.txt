@@ -6,6 +6,7 @@
 @official https://www.scouting.org/merit-badges/automotive-maintenance/
 @notice Checked December 23, 2026 against Scouting America's Automotive Maintenance page, which lists the 2025 version (Scouting America Requirements 33216). You'll need a car or truck and its owner's manual for many steps; if your family doesn't have one, your counselor can help you find one.
 @intro You don't have to want to be a mechanic to earn this badge. Almost everyone drives, and knowing what's under the hood helps you stay safe, save money and not get talked into repairs you don't need. Work with an adult every time you're under the hood, keep the engine off and cool unless a step needs it running, and keep the owner's manual handy: it's the final word for your vehicle.
+@intro **No car at home?** Plenty of families don't have one. Ask your counselor early which vehicle you can use. It could be your counselor's, or one that belongs to a relative, a neighbor or a leader, as long as the owner says yes and an adult is there.
 
 @section 1 | Safety and registration | Staying safe, how cars are powered and the paperwork.
 
@@ -53,6 +54,7 @@ Rules are different in every state, and some have changed recently. Texas, for e
 @item 1h | Registration
 @todo explain why a vehicle must be registered and find out your family car's annual registration renewal fee.
 Registration connects the car to its owner, pays for roads and lets police identify vehicles. Driving without current registration can mean a ticket. The renewal notice or your state's DMV website shows the fee.
+If your family doesn't have a car, ask your counselor whether you can look up the fee for the vehicle you're using for this badge.
 
 @section 2 | General maintenance | Fluids, fuses, belts, lights and filters.
 
@@ -248,7 +250,7 @@ Nearly everything: fuel injection, the engine computer, ignition, power steering
 
 @item 9a | Diagram the drive train
 @todo diagram the drive train and explain its parts.
-!html <figure class="fig"><img src="assets/fig/drivetrain.svg" alt="Top views of front-wheel, rear-wheel and four-wheel drive cars showing the engine, transmission, driveshaft, differential and driven wheels" loading="lazy"><figcaption>Draw your family car's version for your counselor.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/drivetrain.svg" alt="Top views of front-wheel, rear-wheel and four-wheel drive cars showing the engine, transmission, driveshaft, differential and driven wheels" loading="lazy"><figcaption>Find out which one your vehicle has, and draw it for your counselor.</figcaption></figure>
 - **Transmission:** changes gears so the engine stays in its best speed range.
 - **Driveshaft:** a spinning tube that carries power from front to back.
 - **Differential:** lets the left and right wheels turn at different speeds in a turn.

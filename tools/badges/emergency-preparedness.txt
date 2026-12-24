@@ -199,6 +199,7 @@ The two households below have houses and a car, and one has a generator. If your
 Once the smoke alarm sounds, you may have **less than 2 minutes** to get out. There's no time to invent a plan.
 - **Two ways out of every room.** Usually that's the door and a window. Try the windows. Painted-shut ones don't count.
 - **Smoke alarms** in every bedroom, outside each sleeping area and on every level, basement included. Test them once a month, and replace each alarm when it's 10 years old.
+- **Options for people with hearing impairments:** alarms that flash a strobe light, and alarms that shake the bed or pillow to wake someone up. Strobe alarms aren't recommended for anyone with a seizure disorder. Ask your fire department or the Red Cross which kind would work in your home and where to get one.
 - **Sleep with the door shut.** In tests by the Fire Safety Research Institute, rooms with closed doors averaged below 100°F while rooms with open doors went over 1,000°F.
 - **One meeting place** outside, in front of the home, that everybody can name: a tree, a mailbox, a bus stop, a neighbor's steps.
 - **In an apartment building,** know where every exit door and stairway is on your floor. Always take the stairs in a fire, never the elevator.
@@ -210,6 +211,8 @@ The family in this game has a two-story house. The same four questions fit an ap
 !play ep-escape
 @src U.S. Fire Administration: plan 2 ways out | https://www.usfa.fema.gov/downloads/pdf/publications/two_ways_out_infographic.pdf
 @src U.S. Fire Administration: apartment fire safety | https://www.usfa.fema.gov/downloads/fief/apartment_fire_safety.pdf
+@src American Red Cross: bed shaker and strobe alarms | https://www.redcross.org/local/georgia/about-us/news-and-events/news/how-the-red-cross-is-making-home-fire-safety-more-accessible.html
+@src Oregon State Fire Marshal: fire safety for people who are deaf or hard of hearing | https://oregon.gov/osfm/education/Documents/Fire-Safety-for-Deaf-or-Hard-of-Hearing.pdf
 @src U.S. Fire Administration: smoke alarms | https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
 @src American Red Cross: home fire safety | https://www.redcross.org/content/dam/redcross/atg/PDF_s/Preparedness___Disaster_Recovery/Disaster_Preparedness/Home_Fire/FireSafety.pdf
 @src Fire Safety Research Institute: Close Before You Doze | https://fsri.org/programs/close-you-doze
@@ -226,7 +229,7 @@ The family in this game has a two-story house. The same four questions fit an ap
 !html <figure class="fig"><img src="assets/fig/ep-two-kits.svg" alt="A big bin that stays home with water, food, a radio, tools and plastic sheeting, next to a backpack with medicine, documents, clothes, a charger and cash" loading="lazy"><figcaption>One bin that stays, and one bag each that goes.</figcaption></figure>
 **Do the water math first.** Ready.gov says **1 gallon per person per day for several days**, for drinking and washing. A gallon weighs a little over 8 pounds. For four people and three days, that's 12 gallons and about 100 pounds. That's why most of the water lives in the bin, and only some rides in the bag.
 - **You don't need to buy it all at once.** Shop at home first. Most families already own a lot of the list.
-- **Personal needs come first:** prescriptions, glasses, diapers, pet food, hearing aid batteries, a cane or a wheelchair charger.
+- **Personal needs come first:** prescriptions, glasses, feminine hygiene products, diapers, pet food, hearing aid batteries, a cane or a wheelchair charger.
 - **Ask "what's it for?"** about each item. Your counselor will. A wrench or pliers shuts off utilities. Plastic and tape seal a room. A whistle calls for help when your voice is gone.
 - **Check it at least once a year.** Trade out old food, dead batteries and shoes that don't fit anymore.
 !play ep-bag
@@ -557,7 +560,7 @@ Keep the call list private. It has families' phone numbers on it.
 @todo using the checklist in the merit badge pamphlet or one your counselor approves, put together or inspect a personal emergency service pack for a mobilization call, and explain what the items are for.
 This pack isn't the family kit. It lets **you** work a shift for others without needing care yourself. Think of a day pack plus an overnight. Sort it into five questions:
 | Question | Examples | Why |
-| Will I stay healthy? | Water bottle, food for a day, your medicine, first aid kit, hand gel | You can't help if you're the next patient |
+| Will I stay healthy? | Water bottle, food for a day, your medicine, first aid kit, hand gel, feminine hygiene products | You can't help if you're the next patient |
 | Am I dressed for the job? | Rain gear, extra layer, sturdy shoes, work gloves, hat | Service often means standing outside for hours |
 | Can I see and be seen? | Headlamp, spare batteries, reflective vest, whistle | Emergencies don't wait for daylight |
 | Can I do the work? | Notebook and pencil, watch, map, pocketknife if it's allowed there | Messages, counts and directions need writing down |

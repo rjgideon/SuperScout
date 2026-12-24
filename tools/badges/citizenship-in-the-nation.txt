@@ -280,10 +280,13 @@ You don't have to say which side is right. You do have to show that you can see 
 |Susan B. Anthony, "Is It a Crime for a U.S. Citizen to Vote?", 1873|How someone facing trial builds an argument from the Constitution|
 |Chief Standing Bear, a Ponca leader, in a Nebraska courtroom, 1879|The question of who counts as a person under the law. An interpreter known as Bright Eyes put the speech into English, so ask how sure we are of the exact words|
 |Franklin D. Roosevelt, the Four Freedoms, 1941|Preparing a divided country for a war that it wasn't in yet|
+|Dennis Chavez, a senator from New Mexico, on civil liberties, May 12, 1950|Speaking up while "few dare to oppose the drift." Margaret Chase Smith spoke about three weeks later, so compare the two|
 |Margaret Chase Smith, Declaration of Conscience, 1950|Criticizing your own side|
+|Patsy Takemoto Mink, to the Democratic National Convention, July 12, 1960|Asking a party to stand by its promise on civil rights. Mink drafted it on an empty envelope, and later became the first woman of color in Congress. Before you choose it, check with your counselor that you can find enough of the text|
 |Martin Luther King Jr., "I Have a Dream," 1963|How it uses the Declaration and the idea of a promise not kept. Dr. King's text is under copyright, so this page doesn't quote it. Listen to a recording through your library or school|
 |Lyndon B. Johnson, "The American Promise," 1965|A President asking Congress for a voting rights law, one week after marchers were beaten in Selma|
 |Ronald Reagan, at the Brandenburg Gate in Berlin, 1987|A challenge aimed at one leader, and heard by the whole world|
+|Norman Mineta, to the House of Representatives, September 17, 1987|Asking the nation to make up for a wrong the speaker lived through. Mineta was 10 when the family was sent away in World War II, along with other Japanese Americans. The bill passed that day, 243 to 141|
 There are hundreds more. Is there one that connects to your own family's story? Ask.
 **About the author,** find out more than dates. What job did they have at the time? What had they lived through? What did they risk by saying it?
 @q Why does it matter whether the author wrote the words alone?
@@ -299,6 +302,10 @@ There are hundreds more. Is there one that connects to your own family's story? 
 @src U.S. Senate: Smith's Declaration of Conscience | https://www.senate.gov/artandhistory/history/common/generic/Speeches_Smith_Declaration.htm
 @src Federal Judicial Center: the trial of Susan B. Anthony | https://www.fjc.gov/sites/default/files/trials/susanbanthony.pdf
 @src National Archives: "Tear Down This Wall" | https://www.archives.gov/publications/prologue/2007/summer/berlin.html
+@src U.S. House history office: Dennis Chavez and the Cold War | https://history.house.gov/Exhibitions-and-Publications/HAIC/Historical-Essays/Separate-Interests/Cold-War/
+@src Library of Congress: Patsy Mink and the 1960 convention | https://guides.loc.gov/patsy-mink-papers/about/collection-overview
+@src U.S. House history office: Mineta and the long road to redress | https://history.house.gov/Exhibitions-and-Publications/APA/Historical-Essays/Exclusion-to-Inclusion/Redress/
+@src Pacific Citizen, September 25, 1987: Mineta's words in the House | https://pacificcitizen.org/wp-content/uploads/archives-menu/Vol.105_%2309_Sep_25_1987.pdf
 @src LBJ Library: The American Promise | https://www.lbjlibrary.org/object/text/special-message-congress-american-promise-03-15-1965
 @src National Archives: the March on Washington | https://www.archives.gov/milestone-documents/official-program-for-the-march-on-washington
 

@@ -96,7 +96,7 @@ S('home-emergency-plan', 'Home emergency plan', 'What everyone at home does in a
    H('Practice'), T('drill', [('Date', 'd', 20), ('Time it took', 't', 20), ('What we\'ll fix next time', 'f', 60)], 2, more=True),
    H('Contacts', 'Write these by hand after you print, so they\'re never stored on a device. For fire or danger to life, get out and call 911.'),
    HAND('Out-of-area person we all check in with', 'Neighbor or nearby adult', 'Utility companies, or your landlord or building manager', 'Poison Control: 1-800-222-1222')],
-  tips=['Any home works: a house, an apartment, a mobile home, a shelter or two homes. If you live in two places, make a plan for each.', 'Keep the finished plan where everyone at home can see it. Don\'t post it online.'])
+  tips=['Think about each person\'s own supplies, too: medicine, glasses, baby items and feminine hygiene products.', 'Any home works: a house, an apartment, a mobile home, a shelter or two homes. If you live in two places, make a plan for each.', 'Keep the finished plan where everyone at home can see it. Don\'t post it online.'])
 
 S('trash-notes', 'Outing trash notes', 'Write down the trash from one outing, plan to cut it, and compare the next one.',
   [(FIR, '9c', '9c')],
@@ -148,7 +148,7 @@ S('gear-checklist', 'Clothing and gear checklists', 'Clothing for warm and cold 
    R(F('Campout and dates', 'camp', 6), F('Expected weather', 'wx', 6)),
    HALF([T('p', [('Item', 'i', 80), ('Packed', 'k', 20, 'check')], 11, more=True)], [T('q', [('Item', 'i', 80), ('Packed', 'k', 20, 'check')], 11, more=True)]),
    H('Patrol gear for this campout (7a)'), T('g', [('Item', 'i', 46), ('Who carries it', 'w', 36), ('Packed', 'k', 18, 'check')], 8, more=True)],
-  tips=['You don\'t need new or expensive gear. Ask your troop what it lends, and look at thrift stores and hand-me-downs.'])
+  tips=['You don\'t need new or expensive gear. Ask your troop what it lends, and look at thrift stores and hand-me-downs.', 'Easy to forget: medicine, glasses, a toothbrush and feminine hygiene products.'])
 
 S('leave-no-trace-plan', 'Leave No Trace and Outdoor Code plan', 'What you will do, and what your group will do, for each principle on your next outing.',
   [(CAMP, '2', '2')],
@@ -202,7 +202,7 @@ S('hike-plan', 'Hike plan', 'Route, clothing and equipment, and trail lunch for 
    BRK(), HALF([H('Clothing and equipment'), T('g', [('Item', 'i', 80), ('Packed', 'k', 20, 'check')], 20, more=True)], [H('Trail lunch and snacks'), T('l', [('Item', 'i', 80), ('Packed', 'k', 20, 'check')], 9, more=True), BOX('Water: how much, and where to refill', 'water', 3), BOX('Weather forecast and turn-back rule', 'wx', 3)]),
    BOX('If someone gets hurt: the way out, and how we\'d get help', 'help', 2),
    HAND('Counselor or designee who approved this plan before the hike', 'Date')],
-  copies=HIKES, second='Date written', tips=['The signature line is for a pen. Your counselor may prefer to approve by email or message, and that\'s fine.', 'After the hike, fill in the matching [hike report](hike-report.html).'])
+  copies=HIKES, second='Date written', tips=['The signature line is for a pen. Your counselor may prefer to approve by email or message, and that\'s fine.', 'Easy to forget: medicine, sun protection, a bathroom kit and feminine hygiene products.', 'After the hike, fill in the matching [hike report](hike-report.html).'])
 
 S('hike-report', 'Hike report', 'A short report for each of your five hikes, while you still remember it.',
   [('hiking', '5', '5')],
@@ -461,7 +461,7 @@ S('mobilization-plan', 'Troop mobilization plan', 'How your troop would gather a
    BRK(), HALF([BOX('What each Scout brings', 'bring', 5), BOX('Troop gear', 'gear', 5)], [BOX('Check-in, buddies and check-out', 'safe', 5), BOX('How parents and guardians say yes, and how Scouts get there and home', 'perm', 5)]),
    R(F('Work we can do safely, and work we leave to trained adults', 'work', 6, 3), F('How we fit under the person in charge at the scene', 'ics', 6, 3), F('My part in the plan', 'mine', 6, 2), F('When we practice', 'prac', 6, 2)),
    HAND('Contact list: write names and phone numbers by hand, or attach your troop\'s own list', full=True)],
-  tips=['Don\'t type phone numbers or addresses here. Your troop already keeps those safely.'], second='Date')
+  tips=['Personal items to put on the list of what each Scout brings: medicine, water, food and feminine hygiene products.', 'Don\'t type phone numbers or addresses here. Your troop already keeps those safely.'], second='Date')
 
 # =============== citizenship, environment and technology ===============
 CC, ES, SU = 'citizenship-in-the-community', 'environmental-science', 'sustainability'
