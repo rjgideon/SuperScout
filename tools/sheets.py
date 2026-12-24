@@ -235,6 +235,9 @@ def foot(js=True):
     return f.replace('</body>', '<script src="%s"></script>\n</body>' % ver('sheet.js')) if js else f
 
 
+PRIVACY = '<strong>Your privacy:</strong> this site never receives, collects or stores what you type. It\'s saved only in this browser on this device, so you can come back to it, and it stays there until you clear it. On a shared computer, press <strong>%s</strong> when you\'re done.'
+
+
 def page(s):
     who = 'leader' if all(u[0].startswith('rank-') for u in s['uses']) else 'counselor' if not any(u[0].startswith('rank-') for u in s['uses']) else 'leader or counselor'
     plain = ', '.join('%s %s' % (NAMES[g], r) for g, r, _ in s['uses'])
@@ -250,9 +253,8 @@ def page(s):
     o.append('<div class="btns"><button class="btn" type="button" id="sheet-print">Print or save as PDF</button> <button class="btn btn-outline" type="button" id="sheet-blank">Print it blank</button> '
              '<button class="btn btn-outline" type="button" id="sheet-backup">Save a backup file</button> <button class="btn btn-outline" type="button" id="sheet-restore">Open a backup</button> '
              '<button class="btn btn-outline" type="button" id="sheet-clear">Clear this sheet</button><input type="file" id="sheet-file" accept=".json,application/json" hidden></div>')
-    o.append('<p class="saved" id="sheet-status" role="status"></p><noscript><p class="notice">Turn on JavaScript to save what you type. The sheet still prints blank without it.</p></noscript></div></div>')
+    o.append('<p class="saved" id="sheet-status" role="status"></p><noscript><p class="notice">Turn on JavaScript to save what you type. The sheet still prints blank without it.</p></noscript><p class="privacy">%s</p></div></div>' % PRIVACY % 'Clear this sheet')
     tips = list(s.get('tips', [])) + (['This sheet prints sideways. If the preview shows it upright, choose landscape.'] if land else []) + [
-        'What you type stays in this browser on this device. Nothing is sent to us or anyone else. On a shared computer, print your sheet and then press **Clear this sheet**.',
         'Browsers can erase saved entries, so for anything that takes weeks, press **Save a backup file** now and then.']
     o.append('<aside class="sheet-tips no-print"><div class="box"><h2>Before you start</h2><ul>%s</ul></div></aside>' % ''.join('<li>%s</li>' % rich(t) for t in tips))
     o.append('<div class="sheet-wrap"><article class="paper" data-id="%s" data-title="%s">' % (s['id'], esc(s['title'])))
@@ -282,7 +284,7 @@ def listing(sheets):
     o.append('<section class="section"><div class="wrap two"><div><h2>How they work</h2><ul><li><strong>They\'re optional.</strong> A notebook, a spreadsheet or the pages in a pamphlet work too. Use what helps you.</li>'
              '<li><strong>They cover the written part only.</strong> You still show, explain and discuss each requirement with your leader or counselor, who decides when it\'s complete.</li>'
              '<li><strong>The ideas are yours.</strong> The sheets have the headings and the right number of days or meals. You bring the answers.</li></ul></div>')
-    o.append('<div><h2>Your privacy</h2><p>What you type stays in this browser on this device. There are no accounts, and nothing is sent to us or anyone else. That also means a sheet won\'t follow you to another device unless you save a backup file and open it there.</p>'
+    o.append('<div><h2>Your privacy</h2><p>This site never receives, collects or stores what you type on a sheet. There are no accounts. Your entries are saved only in this browser on this device, and they stay there until you clear them. On a shared computer, clear them when you\'re done.</p><p>That also means a sheet won\'t follow you to another device unless you save a backup file and open it there.</p>'
              '<p><button class="btn btn-outline" type="button" id="clear-all">Erase all saved sheets on this device</button></p><p class="saved" id="clear-all-status" role="status"></p></div></div></section>')
     for hd, gs, band in (('Ranks', [g for g, _ in RANKS], True), ('Merit badges', sorted(BADGES, key=BADGES.get), False)):
         o.append('<section class="section%s"><div class="wrap"><h2>%s</h2><div class="sheet-list">' % (' band' if band else '', hd))

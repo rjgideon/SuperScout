@@ -35,4 +35,4 @@ Give each checked fact a source with `@src Title | https://...` under its item. 
 - `sheets/sheet.js` - saves entries in the visitor's browser only, adds up totals, clears, and saves or opens a backup file. It makes no network requests
 - `sheets/sheet.css` - screen and print styles (US Letter)
 
-Link a sheet from a guide with a line under `@todo`: `> **Sheet to print or fill in:** [Name](sheets/its-id.html)`. Don't rename field keys on a live sheet, or Scouts lose what they saved.
+Link a sheet from a guide with a line under `@todo`: `> **Sheet to print or fill in:** [Name](sheets/its-id.html). This site never receives or stores what you type. It stays in your browser until you clear it.` Keep that privacy note on every sheet and sheet link, and keep it true: sheets must not send entries anywhere. Don't rename field keys on a live sheet, or Scouts lose what they saved.
