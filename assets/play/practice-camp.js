@@ -173,9 +173,9 @@
   }
   function collar(n) {
     var o = Object.assign({}, A.who ? A.who(4) : { skin: K[4] }, { mood: "pain" }), s = '<path d="M84 290V160q4-44 56-48h80q52 4 56 48v130z" fill="#C8453A" stroke="#7A2419" stroke-width="4"/><path d="M164 86h32v32h-32z" fill="' + o.skin + '"/>' + face(180, 58, 40, 4, { mood: n > 2 ? "ok" : "pain" }) + (n === 0 ? '<path d="M204 116q24-8 40 4" stroke="#F2B632" stroke-width="6" stroke-dasharray="6 7" fill="none"/>' : "");
-    if (n < 1) s += line("M272 150L268 216 188 208", skin(4), 24);
-    if (n === 1) s += cloth("M150 108L262 226 120 250z") + line("M272 150L268 214 178 192", skin(4), 24);
-    if (n >= 2) s += line("M272 150L270 200", "#C8453A", 26) + cloth("M144 108L286 206Q276 232 250 230L148 206 134 176z") + cloth("M212 104l14-2 50 90-14 6z") + line("M150 186l-14-4", skin(4), 18);
+    if (n < 1) s += line("M272 150L268 216 214 211", skin(4), 24) + A.reach(o.skin, 262, 215, 208, 210, { w: 19, plain: false, over: true });
+    if (n === 1) s += cloth("M150 108L262 226 120 250z") + line("M272 150L268 214 212 201", skin(4), 24) + A.reach(o.skin, 262, 213, 206, 199, { w: 19, plain: false, over: true });
+    if (n >= 2) s += line("M272 150L270 200", "#C8453A", 26) + A.reach(o.skin, 230, 206, 166, 192, { w: 18, plain: false }) + cloth("M144 108L286 206Q276 232 250 230L148 206 134 176z") + cloth("M212 104l14-2 50 90-14 6z");
     if (n >= 3) s += band("M86 176L276 172", 17);
     return sv(s + cap(["A hurt collarbone", "Triangle under the arm, point at the elbow", "Up and tied at the side of the neck", "A second bandage holds the arm still"][n]));
   }
@@ -219,7 +219,8 @@
   }
   function seat(n) {
     var s;
-    if (n === 1) { s = '<g transform="translate(20 -6)">' + line("M-40 92H238", skin(0), 24) + line("M250 20V188", skin(3), 24) + line("M370 200H82", skin(3), 24) + line("M70 270V104", skin(0), 24) + line("M50 92H90", skin(0), 24) + '</g>'; s += '<text x="180" y="138" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">four arms<tspan x="180" dy="19">make a square</tspan></text>'; }
+    if (n === 1) { var sq = [[-60, 92, 207, 92, 0], [250, -40, 250, 157, 3], [400, 200, 113, 200, 3], [70, 320, 70, 135, 0]];
+      s = '<g transform="translate(20 -6)">' + [false, true].map(function (over) { return sq.map(function (a) { return A.reach(skin(a[4]), a[0], a[1], a[2], a[3], { w: 27, pose: "grip", plain: false, over: over }); }).join(""); }).join("") + '</g>'; s += '<text x="180" y="138" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">four arms<tspan x="180" dy="19">make a square</tspan></text>'; }
     else if (n === 0) s = person(96, 0, "#2F6FA8") + person(180, 2, "#C8453A", { lift: 1, mood: "pain" }) + person(264, 3, "#1F6B45");
     else s = person(110, 0, "#2F6FA8") + person(250, 3, "#1F6B45") + line("M160 " + (n === 2 ? 196 : 176) + "L150 " + (n === 2 ? 238 : 222) + "M200 " + (n === 2 ? 196 : 176) + "L206 " + (n === 2 ? 238 : 222), "#2F4A66", 15) + line("M122 142L162 " + (n === 2 ? 188 : 172) + "M238 142L198 " + (n === 2 ? 188 : 172), skin(0), 11) + line("M180 " + (n === 2 ? 142 : 122) + "V" + (n === 2 ? 186 : 166), "#C8453A", 34) + line("M168 " + (n === 2 ? 138 : 118) + "Q140 124 112 124M192 " + (n === 2 ? 138 : 118) + "Q220 124 248 124", skin(2), 10) + face(180, n === 2 ? 100 : 80, 22, 2, { mood: "ok" });
     return sv(room(s) + cap(["Two of you, one sprained ankle", "Hold your own left wrist, then your partner’s right", "They sit back, arms around your shoulders", "Stand with your legs, step together"][n]));

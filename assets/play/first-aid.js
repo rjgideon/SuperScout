@@ -154,10 +154,11 @@
   }));
 
   // ---------- tourniquet rehearsal (the practice band is never tightened on a person) ----------
+  var FORE = "M-20 107C40 105 130 116 180 122C212 126 236 133 258 137V166C236 170 212 178 180 182C130 188 40 194 -20 192z";
   function tqArt(n, leg) {
     var sk = leg ? K[4] : K[1], X = leg ? 190 : 176, s = R(0, 0, 360, 280, "#E3F0EA");
-    s += leg ? limb([["M-20 150L96 146", 92, sk], ["M104 146L250 152", 68, sk], ["M262 156L286 156", 54, sk], ["M292 160L296 110", 34, sk]]) + '<path d="M-10 92h70q12 54 0 114h-70z" fill="#5B6B54" stroke="' + A.dark("#5B6B54") + '" stroke-width="3"/>' + P("M100 122q12 24 0 48", A.dark(sk), 3)
-      : limb([["M-20 150L70 148", 82, sk], ["M76 148L252 152", 58, sk], ["M264 152L286 152", 58, sk]]) + limb([["M290 134L332 128", 14, sk], ["M292 148L340 146", 14, sk], ["M292 163L336 165", 14, sk], ["M270 126L300 98", 15, sk]]) + '<path d="M-10 98h48q10 50 0 104h-48z" fill="#3E7CB1" stroke="#17406B" stroke-width="3"/>' + P("M72 128q10 20 0 40", A.dark(sk), 3);
+    s += leg ? P("M-20 102L96 102C150 106 220 118 264 128C274 122 278 110 284 98C290 86 304 88 307 100C312 124 309 150 313 176C314 192 298 195 286 191C274 186 264 182 250 184C200 188 150 188 96 190L-20 196z", A.dark(sk), 5, sk) + P("M268 146q8 -6 14 2M291 108q7 -2 13 2", A.dark(sk), 2.5) + '<path d="M-10 92h70q12 54 0 114h-70z" fill="#5B6B54" stroke="' + A.dark("#5B6B54") + '" stroke-width="3"/>' + P("M100 122q12 24 0 48", A.dark(sk), 3)
+      : P(FORE, A.dark(sk), 5, sk) + A.handAt(sk, 254, 151, 90, 0.43, { side: "back", spread: 0.35 }) + '<path d="' + FORE + '" fill="' + sk + '"/>' + '<path d="M-10 98h48q10 50 0 104h-48z" fill="#3E7CB1" stroke="#17406B" stroke-width="3"/>' + P("M72 128q10 20 0 40", A.dark(sk), 3);
     s += '<ellipse cx="236" cy="150" rx="16" ry="9" fill="#A6321C" stroke="#5E1F12" stroke-width="2.5"/>';
     if (n === 0) s += R(212, 128, 48, 44, "#fff", "#9AA7B0", 6, 3) + P("M236 138v24M224 150h24", "#A6321C", 6);
     if (n >= 1) s += '<path d="M' + (X - 13) + " " + (leg ? 108 : 114) + "h26q5 40 0 " + (leg ? 84 : 72) + "h-26q5-40 0-" + (leg ? 84 : 72) + 'z" fill="#22303A" stroke="#000" stroke-width="2"/>';
@@ -378,8 +379,8 @@
         s += R(168, 250, 22, 26, "#285C45", "#1F4D3A", 3);
         s += R(196, 206, 284, 14, "#B98A4E", "#7A5320", 4) + R(222, 220, 12, 80, "#9A6E38") + R(400, 220, 12, 80, "#9A6E38");
         s += limb([["M118 158L92 196L118 210", 19, sk], ["M184 158L214 178L206 202", 19, sk]]) + limb([["M118 158L106 176", 28, "#2F6B50"], ["M184 158L200 168", 28, "#2F6B50"]]);
-        function hand(x, y, on) { return on ? C(x, y, 15, bl, "#2F6FA8", 3) + P("M" + (x - 8) + " " + (y + 8) + "l-3 9M" + x + " " + (y + 10) + "v10M" + (x + 8) + " " + (y + 8) + "l3 9", "#2F6FA8", 9) + P("M" + (x - 8) + " " + (y + 8) + "l-3 9M" + x + " " + (y + 10) + "v10M" + (x + 8) + " " + (y + 8) + "l3 9", bl, 5.5) : C(x, y, 14, sk, A.dark(sk), 3); }
-        s += hand(122, 212, !g1) + hand(206, 206, !g2);
+        function hand(x, y, deg, flip, on) { return A.handAt(sk, x, y, deg, 0.27, { side: "back", spread: 0.7, plain: true, glove: on ? bl : "", flip: flip, line: 1.8 }); }
+        s += hand(112, 204, 140, true, !g1) + hand(210, 196, 190, false, !g2);
         if (S.at === 3 || S.at === 4) s += C(206, 224, 8, "#3E7FB1", "#17406B", 2);
         s += R(384, 186, 30, 18, "#22303A", "#000", 4) + R(238, 188, 26, 18, "#C8733A", "#7D3A12", 3) + R(290, 166, 40, 38, "#fff", "#8C9AA6", 5) + P("M310 174v20M300 184h20", "#A6321C", 6) + P("M428 226h38l-5 62h-28z", "#3E4A54", 3, "#7F8D97");
         if (!u) s += '<g ' + F + ' font-size="14" font-weight="700" fill="#1B1F1D" text-anchor="middle"><text x="399" y="180">phone</text><text x="251" y="182">snack</text><text x="312" y="160">kit</text><text x="447" y="220">trash</text><text x="352" y="90">buddy</text></g>';
@@ -437,8 +438,10 @@
         var c = cases[key], sk = c.skin, f = flow(), tip = f === 2 ? "#B9C3CE" : f === 1 ? "#D3C6BE" : sk, bend = S.pos === "fix" ? 0 : 8, s = '<svg viewBox="0 0 480 234" role="img" aria-label="' + c.name + ' with the splint so far">' + R(0, 0, 480, 234, "#E3F0EA");
         var sw = S.phase ? 12 : 4;
         if (key === "arm") {
-          s += limb([["M-20 60L70 116", 76, sk], ["M70 118L216 " + (118 + bend) + "L318 116", 58, sk], ["M330 116L352 116", 62, sk]]) + limb([["M376 92L428 88", 15, tip], ["M380 109L440 108", 15, tip], ["M380 126L434 128", 15, tip], ["M374 143L418 149", 14, tip], ["M336 88L366 62", 16, tip]]);
-          s += '<path d="M-10 -10h70l-14 90-60 10z" fill="#8A5A9B" stroke="' + A.dark("#8A5A9B") + '" stroke-width="3"/>'; if (!S.ring) s += P("M306 88v58", "#33404A", 13) + R(296, 104, 20, 26, "#9CCBEA", "#33404A", 5, 3);
+          s += limb([["M-20 60L70 116", 76, sk], ["M70 118L80 118", 60, sk]]);
+          var fa = "M70 88Q216 " + (84 + bend) + " 326 101V131Q216 " + (154 + bend) + " 70 148z";
+          s += P(fa, A.dark(sk), 5, sk) + A.handAt(sk, 322, 116, 90, 0.5, { side: "back", spread: 0.35, tips: f ? tip : "" }) + '<path d="' + fa + '" fill="' + sk + '"/><circle cx="70" cy="117" r="35" fill="' + sk + '"/>';
+          s += '<path d="M-10 -10h70l-14 90-60 10z" fill="#8A5A9B" stroke="' + A.dark("#8A5A9B") + '" stroke-width="3"/>'; if (!S.ring) s += P("M312 101v30", "#33404A", 12) + R(302, 105, 20, 22, "#9CCBEA", "#33404A", 5, 3);
         } else {
           s += limb([["M-20 118L80 116", 92, sk], ["M90 116L216 " + (116 + bend) + "L336 122", 66, sk]]) + '<path d="M322 84h52l12-26q30-6 34 14l4 92q-54 14-100-8z" fill="#7A5A3A" stroke="#4A3420" stroke-width="3"/>' + P("M386 66l22-8", S.ring ? "#C9B08A" : "#2A1A10", S.ring ? 4 : 6) + P("M376 88l40-10M376 108l44-8", S.ring ? "#C9B08A" : "#2A1A10", S.ring ? 3 : 6);
           s += '<path d="M-10 60h64q10 52 0 112h-64z" fill="#5B6B54" stroke="' + A.dark("#5B6B54") + '" stroke-width="3"/>' + limb([["M428 92l8 0", 15, tip], ["M430 110l8 0", 14, tip], ["M430 126l6 0", 13, tip], ["M428 142l5 0", 12, tip]]);

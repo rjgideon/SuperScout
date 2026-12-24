@@ -13,12 +13,95 @@
     parts.forEach(function (p) { a += '<path d="' + p[0] + '" stroke="' + o + '" stroke-width="' + (p[1] + 5) + '"/>'; b += '<path d="' + p[0] + '" stroke="' + skin + '" stroke-width="' + p[1] + '"/>'; });
     return '<g fill="none" stroke-linecap="round" stroke-linejoin="round">' + a + b + '</g>';
   }
-  var ARM = [['M-30 150 L120 152', 92], ['M100 152 L222 152', 72], ['M214 152 L248 152', 84], ['M264 122 L316 112', 19], ['M270 141 L334 136', 20], ['M270 161 L330 163', 20], ['M264 180 L314 189', 18], ['M228 122 L262 88', 22]];
-  A.arm = function (skin) { return '<rect x="-10" y="92" width="60" height="122" rx="10" fill="#4A6B8A"/>' + limb(ARM, skin) + '<path d="M-10 92h52q10 60 0 122h-52z" fill="#5B7FA3" stroke="#3B5873" stroke-width="3"/>' + '<g fill="none" stroke="' + dark(skin) + '" stroke-width="2" stroke-linecap="round"><path d="M322 107l8-1M338 131l8 0M334 158l8 1M318 186l7 2"/></g>'; };
+  var FORE = 'M-30 104C40 102 105 108 148 115C172 119 188 125 212 129L212 171C188 174 172 180 148 185C105 192 40 197 -30 196z';
+  /* forearm and the back of the hand, thumb up; the wrist is near 206,150 */
+  A.arm = function (skin) { return '<rect x="-10" y="92" width="60" height="122" rx="10" fill="#4A6B8A"/><path d="' + FORE + '" fill="' + skin + '" stroke="' + dark(skin) + '" stroke-width="5"/><g transform="translate(210 150) rotate(90) scale(.62)">' + A.hand(skin, { side: 'back', spread: 0.45, k: 0.62 }) + '</g><path d="' + FORE + '" fill="' + skin + '"/><path d="M-10 92h52q10 60 0 122h-52z" fill="#5B7FA3" stroke="#3B5873" stroke-width="3"/>'; };
   A.knee = function (skin) { return limb([['M-30 96 L196 112', 100], ['M200 112 L214 320', 84]], skin) + '<path d="M-10 40L92 48q12 54 0 112L-10 152z" fill="#7A8F5A" stroke="#56683B" stroke-width="3"/><path d="M176 92q22-16 46 0M170 136q26 18 54-2" fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>'; };
-  A.foot = function (skin) { return limb([['M130 -30 L128 170', 76], ['M124 200 L262 214', 58], ['M118 206 L122 208', 80], ['M262 216 L290 220', 44]], skin) + '<g fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round"><path d="M286 200q10 6 12 14M118 160q-6 10 0 18" opacity=".7"/></g><rect y="250" width="360" height="30" fill="#B9A27A"/>'; };
-  A.sole = function (skin) { skin = A.palmside(skin); return limb([['M178 236 L180 150', 96], ['M184 150 L186 104', 112], ['M140 62 L140 60', 34], ['M172 48 L172 46', 30], ['M200 48 L200 46', 28], ['M224 58 L224 56', 26], ['M244 74 L244 72', 24]], skin); };
-  A.palm = function (skin) { skin = A.palmside(skin); return limb([['M176 310 L178 190', 118], ['M130 150 L118 74', 32], ['M164 140 L160 48', 33], ['M200 140 L204 54', 32], ['M232 154 L246 84', 29], ['M128 214 L70 162', 36]], skin) + '<path d="M130 176q40 22 96 0M134 214q20-24 44-22" fill="none" stroke="' + dark(skin) + '" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>'; };
+  A.foot = function (skin) {
+    var d = dark(skin);
+    return '<path d="M91 -10L93 118Q92 150 84 174Q74 204 82 226Q90 247 118 247Q146 247 166 240Q196 232 226 240Q256 248 284 247Q307 246 309 231Q310 216 296 208Q272 199 246 190Q212 178 188 162Q168 146 166 112L168 -10z" fill="' + skin + '" stroke="' + d + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<g fill="none" stroke="' + d + '" stroke-width="2.5" stroke-linecap="round" opacity=".6"><path d="M118 156q-9 12 1 24q12 4 17 -8M270 226q14 -2 22 6M272 204q5 5 5 11"/></g>' + A.nail(296, 215, 112, 11, 14, skin) + '<rect y="250" width="360" height="30" fill="#B9A27A"/>';
+  };
+  A.sole = function (skin) {
+    skin = A.palmside(skin); var d = dark(skin), e = ' fill="' + skin + '" stroke="' + d + '" stroke-width="5"', body = 'M126 104Q124 86 144 82Q190 72 236 90Q248 100 243 124Q236 158 228 190Q224 218 220 236Q210 262 180 262Q150 262 141 238Q136 222 146 198Q152 180 142 158Q130 134 126 104z';
+    return '<path d="' + body + '"' + e + '/>' + [[146, 62, 19, 25, -4], [180, 52, 12.5, 18, 2], [205, 57, 11.5, 16.5, 8], [226, 67, 10.5, 15, 14], [243, 82, 9.5, 13.5, 22]].map(function (t) { return '<ellipse cx="' + t[0] + '" cy="' + t[1] + '" rx="' + t[2] + '" ry="' + t[3] + '" transform="rotate(' + t[4] + ' ' + t[0] + ' ' + t[1] + ')"' + e + '/>'; }).join('') +
+      '<path d="' + body + '" fill="' + skin + '"/><g fill="none" stroke="' + d + '" stroke-width="2.5" stroke-linecap="round" opacity=".4"><path d="M140 88Q190 74 236 96M142 132Q180 150 230 136M160 236Q180 244 202 236"/></g>';
+  };
+  /* open palm, fingers up. A.tips are the fingertips (index, middle, ring, little) for marks and bandages */
+  A.palm = function (skin, tips) { return '<g transform="translate(178 276)">' + A.hand(skin, { arm: 30, tips: tips }) + '</g>'; };
+  A.tips = [[126, 72, -8], [163, 52, -2], [200, 62, 4], [234, 99, 12]];
+  // ---- hands ----
+  /* One natural hand for the whole site. It points up, with the wrist at 0,0 and the longest fingertip near 0,-232, thumb on the left.
+     A palm with the thumb on the left is the same shape as the back of the other hand, so one outline does both.
+     A.hand(skin, o): side 'palm|back', spread (0 together, 1 wide), pose 'open|vee|two|fist|grip' (all but open are seen from the back, with the thumb and the other fingers folded away; grip curls over something), glove (a color), plain (no lines or nails, for small sizes), tips (a color for sore or frozen fingertips), arm (length of forearm to draw), k (the scale it will be shown at, so its outline matches the picture around it) */
+  function spline(p) {
+    var n = p.length, d = 'M' + p[0][0].toFixed(1) + ' ' + p[0][1].toFixed(1), i, a, b, c, e;
+    for (i = 0; i < n; i++) { a = p[(i + n - 1) % n]; b = p[i]; c = p[(i + 1) % n]; e = p[(i + 2) % n]; d += 'C' + [b[0] + (c[0] - a[0]) / 6, b[1] + (c[1] - a[1]) / 6, c[0] - (e[0] - b[0]) / 6, c[1] - (e[1] - b[1]) / 6, c[0], c[1]].map(function (v) { return v.toFixed(1); }).join(' '); }
+    return d + 'z';
+  }
+  /* share of the length, half width: a little wider at each joint, round at the tip */
+  var SHAPE = [[-0.24, 0.5], [0.02, 0.505], [0.22, 0.485], [0.43, 0.495], [0.6, 0.46], [0.75, 0.455], [0.88, 0.405], [0.965, 0.27]];
+  /* base x, base y, lean, length, width, bend */
+  var FINGERS = [[-38, -122, -9, 88, 25.5, 3], [-11, -129, -2.5, 101, 26.5, 1.5], [16, -126, 4.5, 94, 25.5, -1.5], [41, -112, 12, 73, 22.5, -4]];
+  function finger(f, lean, len) {
+    var t = (f[2] * lean) * Math.PI / 180, L = f[3] * len, u = [Math.sin(t), -Math.cos(t)], v = [Math.cos(t), Math.sin(t)];
+    function at(s, w) { var k = f[5] * 4 * s * (s - 1) * (s > 0 ? 1 : 0) * len; return [f[0] + u[0] * L * s + v[0] * (w * f[4] + k), f[1] + u[1] * L * s + v[1] * (w * f[4] + k)]; }
+    return { at: at, w: f[4], L: L, a: f[2] * lean, tip: spline([[0.72, -0.44], [0.8, -0.44], [0.88, -0.405], [0.965, -0.27], [1, 0], [0.965, 0.27], [0.88, 0.405], [0.8, 0.44], [0.72, 0.44], [0.69, 0]].map(function (q) { return at(q[0], q[1]); })), d: spline(SHAPE.map(function (q) { return at(q[0], -q[1]); }).concat([at(1, 0)], SHAPE.slice().reverse().map(function (q) { return at(q[0], q[1]); }))) };
+  }
+  function cross(F, s, w, sag) { var a = F.at(s, -w), b = F.at(s, w), m = F.at(s + sag, 0); return 'M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) + 'Q' + m[0].toFixed(1) + ' ' + m[1].toFixed(1) + ' ' + b[0].toFixed(1) + ' ' + b[1].toFixed(1); }
+  /* a soft rounded nail that sits inside the fingertip */
+  function nail(x, y, a, w, h, skin) {
+    var c = mix(skin, '#FFE9E2', lum(skin) > 0.6 ? 0.55 : 0.42), r = w / 2;
+    return '<path transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + a.toFixed(1) + ')" d="M' + -r + ' ' + (-h * 0.1) + 'Q' + -r + ' ' + -h * 0.52 + ' 0 ' + -h * 0.55 + 'Q' + r + ' ' + -h * 0.52 + ' ' + r + ' ' + (-h * 0.1) + 'Q' + r * 1.02 + ' ' + h * 0.46 + ' 0 ' + h * 0.48 + 'Q' + -r * 1.02 + ' ' + h * 0.46 + ' ' + -r + ' ' + (-h * 0.1) + 'z" fill="' + c + '" stroke="' + mix(skin, dark(skin), 0.55) + '" stroke-width="1.2"/>';
+  }
+  A.nail = nail;
+  A.hand = function (skin, o) {
+    o = o || {}; var tuck = !!o.pose && o.pose !== 'open', shut = o.pose === 'fist' || o.pose === 'grip', back = tuck || o.side === 'back', s = o.glove || (back ? skin : A.palmside(skin)), d = dark(s), sp = o.spread == null ? 1 : o.spread, arm = o.arm || 0, bare = o.plain || o.glove, z = 1 / (o.k || 1);
+        var F = FINGERS.map(function (f, i) { var lean = o.pose === 'vee' ? [1.9, -5, 1, 1][i] : tuck ? [0.3, 0.6, 1, 1][i] : 0.35 + 0.65 * sp; return finger(f, shut ? 0.4 : lean, o.pose === 'grip' ? 0.5 : shut || (tuck && i > 1) ? 0.27 : 1); });
+    var out = sp;
+    var palm = 'M-33 ' + arm + 'L-33 4Q-34 -14 -44 -34Q-56 -60 -54 -88Q-53 -112 -50 -126Q-38 -136 -24 -132Q-10 -142 3 -134Q17 -140 29 -128Q42 -128 52 -114Q58 -92 55 -66Q52 -32 38 -10Q34 -2 34 6L34 ' + arm + 'z';
+    var q = 1 - out, T = tuck ? spline([[-32, -14], [-50, -44], [-60, -72], [-58, -92], [-48, -104], [-34, -90], [-26, -40]])
+      : spline([[-30, -6], [-46, -32], [-62, -58 - 6 * q], [-79 + q, -80 - 11 * q], [-93 + 4 * q, -99 - 14 * q], [-106 + 9 * q, -117 - 15 * q], [-110 + 13 * q, -128 - 13 * q], [-104 + 15 * q, -137 - 12 * q], [-94 + 14 * q, -134 - 13 * q], [-79 + 11 * q, -119 - 13 * q], [-68 + 9 * q, -107 - 12 * q], [-54 + 4 * q, -97 - 9 * q], [-44, -88], [-26, -60]]);
+    var line = '<g fill="none" stroke="' + d + '" stroke-linecap="round" stroke-width="' + Math.min(2 * z, 3) + '" opacity=".5">', edge = ' stroke="' + d + '" stroke-width="' + 5 * z + '" stroke-linejoin="round"';
+    var thin = ' stroke="' + d + '" stroke-width="' + 1.6 * z + '"', g = [palm, T].concat(F.map(function (f) { return f.d; })).map(function (p) { return '<path d="' + p + '"' + edge + '/>'; }).join('');
+    F.forEach(function (f) { g += '<path d="' + f.d + '"' + thin + '/>'; });
+    g += '<path d="' + palm + '"/><path d="' + T + '"/>';
+    if (o.tips) F.forEach(function (f) { g += '<path d="' + f.tip + '" fill="' + o.tips + '"/>'; });
+    if (!bare) {
+      g += '<path d="M-31 -2Q-46 -30 -58 -52Q-50 -84 -28 -74Q-6 -58 -16 -22Q-20 -6 -31 -2z" fill="' + d + '" opacity="' + (back ? 0 : 0.1) + '"/>' + line;
+      if (back) {
+        F.forEach(function (f, i) { if (!tuck || (i < 2 && !shut)) g += '<path d="' + cross(f, 0.4, 0.2, 0.02) + cross(f, 0.46, 0.24, -0.02) + cross(f, 0.72, 0.16, 0.012) + '"/><path d="' + cross(f, -0.13 - (i === 3 ? 0.04 : 0), 0.26, 0.07) + '" opacity=".7"/>'; });
+        g += '<path d="M-52 -92Q-46 -78 -48 -64"/></g>';
+        F.forEach(function (f, i) { var p = f.at(0.875, 0); if (!tuck || (i < 2 && !shut)) g += nail(p[0], p[1], f.a, f.w * 0.5, f.w * 0.62, s); });
+        if (!tuck) g += nail(-99.5 + 13 * q, -124.5 - 13 * q, -38 + 8 * q, 13.5, 17, s);
+      } else {
+        F.forEach(function (f) { g += '<path d="' + cross(f, 0.05, 0.36, -0.03) + cross(f, 0.43, 0.36, -0.025) + cross(f, 0.73, 0.32, -0.02) + '"/>'; });
+        g += '<path d="M-48 -88Q-14 -92 6 -72Q18 -58 40 -56"/><path d="M52 -92Q22 -84 4 -100Q-6 -110 -10 -122"/><path d="M-47 -86Q-18 -78 -14 -46Q-13 -22 -22 -6"/><path d="M' + (-92 + 5 * q) + ' ' + (-98.5 - 14 * q) + 'q7 -2 9.5 -9.5M-26 4Q0 10 27 3" opacity=".7"/></g>';
+      }
+    }
+    return '<g fill="' + s + '">' + g + '</g>';
+  };
+  /* The same hand put into a picture: wrist at x,y, fingers toward deg (0 up, 90 right), at scale k */
+  A.handAt = function (skin, x, y, deg, k, o) { o = Object.assign({ k: k * 5 / 2 / ((o && o.line) || 2.5) }, o); return '<g transform="translate(' + x + ' ' + y + ') rotate(' + deg + ') scale(' + (o.flip ? -k : k) + ' ' + k + ')">' + A.hand(skin, o) + '</g>'; };
+  /* A forearm from the elbow to the wrist with a hand on the end, for people in scenes.
+     o: w (width at the wrist), turn (degrees the hand bends from the forearm), flip (thumb on the other side), line (outline width), over (only the hand, to lay it on top of another arm), and everything A.hand takes */
+  A.reach = function (skin, x1, y1, x2, y2, o) {
+    o = Object.assign({ plain: true, spread: 0.2, side: 'back' }, o); var w = o.w || 16, k = w / 64, a = Math.atan2(y2 - y1, x2 - x1), n = [-Math.sin(a), Math.cos(a)], line = o.line || 2.5, s = o.side === 'palm' ? A.palmside(skin) : skin;
+    o.k = k * 5 / (2 * line);
+    function q(x, y, h) { return (x + n[0] * h).toFixed(1) + ' ' + (y + n[1] * h).toFixed(1); }
+    var h = w / 2, H = h * 1.35, f = 'M' + q(x1, y1, H) + 'L' + q(x2, y2, h) + 'L' + q(x2, y2, -h) + 'L' + q(x1, y1, -H) + 'A' + H.toFixed(1) + ' ' + H.toFixed(1) + ' 0 0 0 ' + q(x1, y1, H) + 'z';
+    var c = Math.cos(a), S = Math.sin(a), patch = 'M' + q(x2 - c * 14, y2 - S * 14, h) + 'L' + q(x2 + c * 3, y2 + S * 3, h - 0.5) + 'L' + q(x2 + c * 3, y2 + S * 3, 0.5 - h) + 'L' + q(x2 - c * 14, y2 - S * 14, -h) + 'z';
+    return (o.over ? '' : '<path d="' + f + '" fill="' + skin + '" stroke="' + dark(skin) + '" stroke-width="' + 2 * line + '" stroke-linejoin="round"/>') + '<g transform="translate(' + x2.toFixed(1) + ' ' + y2.toFixed(1) + ') rotate(' + (a * 180 / Math.PI + 90 + (o.turn || 0)).toFixed(1) + ') scale(' + (o.flip ? -k : k).toFixed(3) + ' ' + k.toFixed(3) + ')">' + A.hand(skin, o) + '</g><path d="' + (o.over ? patch : f + patch) + '" fill="' + skin + '"/>';
+  };
+  /* Two hands pushing on a chest, seen from the side: heel of one hand down, the other on top, fingers laced and held up, arms straight.
+     x,y is the spot under the heel of the hand */
+  A.press = function (skin, x, y, k) {
+    var d = dark(skin), e = ' fill="' + skin + '" stroke="' + d + '" stroke-width="3" stroke-linejoin="round"';
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + (k || 1) + ')"><path d="M14 -34L62 -152L86 -144L34 -20z"' + e + '/>' +
+      '<path d="M-22 -4Q-26 -14 -20 -24L-6 -36Q8 -40 20 -30Q34 -22 40 -18L62 -20Q70 -20 70 -14Q70 -9 62 -8L40 -4Q20 2 -10 0Q-18 0 -22 -4z"' + e + '/>' +
+      '<path d="M-44 -152L-20 -152L-2 -60Q0 -48 10 -44Q26 -38 36 -30L58 -34Q67 -35 68 -29Q68 -24 60 -22L36 -17Q14 -12 -4 -18Q-20 -24 -23 -40z"' + e + '/>' +
+      '<g fill="none" stroke="' + d + '" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M38 -30q3 6 0 12M38 -17q3 6 1 12M-16 -52q6 4 12 1M50 -32q2 4 1 8M52 -19q2 4 1 9"/></g></g>';
+  };
   // ---- people ----
   /* mix two colors, t = share of the second one */
   function mix(a, b, t) { return '#' + [1, 3, 5].map(function (i) { return ('0' + Math.round(parseInt(a.substr(i, 2), 16) * (1 - t) + parseInt(b.substr(i, 2), 16) * t).toString(16)).slice(-2); }).join(''); }

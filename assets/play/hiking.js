@@ -1,4 +1,4 @@
-// needs: think.js
+// needs: art.js think.js
 /* Activities for Hiking. Speeds, energy, soreness and costs in these games are made up so that the choices matter. */
 (function () {
   "use strict";
@@ -510,7 +510,7 @@
   // ---------- 8. foot detective ----------
   function foot(o) {
     var s = o.s, i, toes = [[118, 62, 13, 18], [146, 58, 9, 14], [167, 65, 8.5, 13], [186, 77, 8, 12], [202, 93, 7.5, 11]], r = '<svg viewBox="0 0 480 270" role="img" aria-label="' + o.label + '"><rect width="480" height="270" fill="#F7F5EF"/>' + txt(150, 26, "The foot, from above", 15) + txt(360, 26, "The shoe", 15);
-    r += '<path d="M106 78Q98 120 108 156Q112 196 116 220Q130 252 154 246Q176 238 176 208Q178 170 200 136Q214 112 208 96Q168 38 106 78z" fill="' + s + '"/>'; toes.forEach(function (t, k) { r += '<ellipse cx="' + t[0] + '" cy="' + t[1] + '" rx="' + t[2] + '" ry="' + t[3] + '" fill="' + s + '" stroke="' + INK + '" stroke-opacity=".25" stroke-width="1.500"/><path d="M' + (t[0] - t[2] * .5) + " " + (t[1] - t[3] * .35) + "q" + t[2] * .5 + "-" + t[3] * .6 + " " + t[2] + " 0v" + t[3] * .4 + "h-" + t[2] + 'z" fill="' + (o.nail && k < 2 ? "#5A3A5E" : "#FBEFE6") + '" stroke="' + INK + '" stroke-opacity=".35"/>'; });
+    r += '<path d="M106 78Q98 120 108 156Q112 196 116 220Q130 252 154 246Q176 238 176 208Q178 170 200 136Q214 112 208 96Q168 38 106 78z" fill="' + s + '"/>'; toes.forEach(function (t, k) { r += '<ellipse cx="' + t[0] + '" cy="' + t[1] + '" rx="' + t[2] + '" ry="' + t[3] + '" fill="' + s + '" stroke="' + INK + '" stroke-opacity=".25" stroke-width="1.500"/>' + SS.art.nail(t[0], t[1] - t[3] * .42, (k - 1) * 7, t[2] * 1.05, t[3] * .8, o.nail && k < 2 ? "#5A3A5E" : s); });
     if (o.damp) for (i = 0; i < 6; i++) r += '<path d="M' + (112 + i * 14) + " " + (112 - (i % 2) * 8) + 'q7-5 14 0t14 0" stroke="#fff" stroke-width="3" fill="none" opacity=".85"/>';
     if (o.spot) r += '<circle cx="' + o.spot[0] + '" cy="' + o.spot[1] + '" r="' + (o.spot[2] || 15) + '" fill="#C8453A" opacity=".55"/><circle cx="' + o.spot[0] + '" cy="' + o.spot[1] + '" r="' + ((o.spot[2] || 15) + 6) + '" fill="none" stroke="' + INK + '" stroke-width="2" stroke-dasharray="4 4"/>';
     if (o.bubble) r += '<ellipse cx="' + o.spot[0] + '" cy="' + o.spot[1] + '" rx="12" ry="10" fill="#FBEFE6" stroke="' + INK + '" stroke-width="1.500"/>'; if (o.crease) r += '<path d="M180 96q16 8 26 24" stroke="' + INK + '" stroke-width="3" fill="none"/>';
