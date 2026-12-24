@@ -166,9 +166,9 @@
 }
 /* where the page margin can't carry the source line (see style.css), it goes top right on each page, in space that's already empty */
 @media print{main::before,main::after{content:none!important}
- html:not(.margin-line) .paper .mark span{display:none}
- html:not(.margin-line) .paper .mark{line-height:1.05}
- html:not(.margin-line) .paper .mark .src{display:block;font-size:7pt;font-weight:400;line-height:1.15;color:#666}
+ html:not(.margin-line) .paper .mark{line-height:1.05;white-space:nowrap}
+ html:not(.margin-line) .paper .mark span{display:inline;margin-left:.25em;font:inherit;color:inherit;text-transform:capitalize}
+ html:not(.margin-line) .paper .mark .src{display:block;margin:0;font:400 7pt/1.15 "Source Sans 3",Arial,sans-serif;color:#666;text-transform:none}
  html:not(.margin-line) .paper h3.brk{position:relative}
- html:not(.margin-line) .paper h3.brk::before{content:"Super Scout  |  rjgideon.github.io/SuperScout";position:absolute;top:0;right:0;font:400 7pt/1.2 "Source Sans 3",Arial,sans-serif;color:#666;white-space:pre}
+ html:not(.margin-line) .paper h3.brk::before{content:"Super Scout Study Guides  |  rjgideon.github.io/SuperScout";position:absolute;top:0;right:0;font:400 7pt/1.2 "Source Sans 3",Arial,sans-serif;color:#666;white-space:pre}
 }

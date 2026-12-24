@@ -306,7 +306,7 @@ def foot(js='', home=False):
     return '''
 <footer class="site-footer">
 <div class="wrap">
-<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout, rjgideon.github.io/SuperScout. <a href="%s#sharing">Free to share, not for sale</a>.</p>
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout Study Guides, rjgideon.github.io/SuperScout. <a href="%s#sharing">Free to share, not for sale</a>.</p>
 <nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="activities.html">Activities</a><a href="sheets/index.html">Sheets</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
 </div>
 </footer>

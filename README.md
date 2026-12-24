@@ -39,4 +39,4 @@ Link a sheet from a guide with a line under `@todo`: `> **Sheet to print or fill
 
 ## Printed pages
 
-Every printed page carries one small gray line: Super Scout, the site address, and "Free to share, not for sale". Chrome and Edge repeat it in the bottom margin (`@page` in `assets/style.css`). Safari and Firefox can't do that yet, so there guides print it at the start and end, and sheets print it top right on the first page and on pages that open with a heading. Change the text in `assets/style.css`, `sheets/sheet.css`, `tools/sheets.py` and `foot()` in `tools/build.py` together.
+Every printed page carries one small gray line: Super Scout Study Guides, the site address, and "Free to share, not for sale". Chrome and Edge repeat it in the bottom margin (`@page` in `assets/style.css`). Safari and Firefox can't do that yet, so there guides print it at the start and end, and sheets print it top right on the first page and on pages that open with a heading. Change the text in `assets/style.css`, `sheets/sheet.css`, `tools/sheets.py` and `foot()` in `tools/build.py` together.
