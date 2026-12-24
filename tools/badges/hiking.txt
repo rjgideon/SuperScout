@@ -45,7 +45,7 @@ Lightning deserves its own practice:
 @src Scouting America: Hiking merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf
 
 @item 1b1 | Cold: hypothermia and frostbite
-@todo show the first aid for hypothermia and frostbite. (1b lists thirteen problems. This page has them in five groups: cold, heat and sun, breathing and altitude, ankles and blisters, bites and stings.)
+@todo show that you know the first aid for hypothermia and frostbite. (1b lists thirteen problems. This page has them in five groups: cold, heat and sun, breathing and altitude, ankles and blisters, bites and stings.)
 **Show** means act it out on a volunteer who has said yes. Ask before each touch, and talk while you work, so that your counselor hears what you look for and why.
 |Problem|What you see|What you do|
 |Hypothermia: the whole body gets too cold, below 95°F|Shivering, clumsy hands, mumbling, poor choices. Later, shivering that **stops**|Get out of the wind and wet. Wet clothes off, dry layers and a hat on, wrap them up, and put something under them. Small sips of a warm drink only if they're awake and can swallow. Warm them slowly, and wrap any warm bottle in cloth|
@@ -63,7 +63,7 @@ Lightning deserves its own practice:
 - Say when you'd call 911, and why you wouldn't rub or refreeze the skin.
 
 @item 1b2 | Heat and sun: dehydration, heat exhaustion, heatstroke, sunburn
-@todo show the first aid for dehydration, heat exhaustion, heatstroke and sunburn.
+@todo show that you know the first aid for dehydration, heat exhaustion, heatstroke and sunburn.
 !html <figure class="fig"><img src="assets/fig/hi-heat.svg" alt="Two cards. Heat exhaustion: thinking clearly, sweaty, cool clammy skin, headache, weak. Move to shade, wet and fan, sip fluids. Heatstroke: confused, seizure or passed out. Call 911, then cool with cold water up to the neck, or soak, fan and use ice." loading="lazy"><figcaption>If the brain isn't working right, treat it as heatstroke.</figcaption></figure>
 |Problem|What you see|What you do|
 |Dehydration|Thirst, dry mouth, dark urine, tired or cranky|Shade, then small, frequent sips of water or a sports drink|
@@ -86,7 +86,7 @@ Drinking a lot more than your thirst asks for, with no food, can wash the salt i
 - Have your partner play "tired" and then "confused," and tell your counselor how you knew the difference.
 
 @item 1b3 | Breath and height: hyperventilation and altitude sickness
-@todo show the first aid for hyperventilation and altitude sickness.
+@todo show that you know the first aid for hyperventilation and altitude sickness.
 **Hyperventilation** is breathing much faster or deeper than your body needs, often from fear or panic. It drops the carbon dioxide in your blood, and that causes dizziness, tingling lips and fingers, and cramped hands, which feel scary and make it worse.
 1. Sit them down somewhere calm. Speak slowly and softly.
 2. Breathe with them: in through the nose, then slowly out through puckered lips, as if you're blowing on a candle without putting it out.
@@ -106,7 +106,7 @@ Drinking a lot more than your thirst asks for, with no food, can wash the salt i
 - For altitude, act out the talk: ask about headache, appetite and balance, have them walk a straight line, then say "we stay" or "we go down."
 
 @item 1b4 | Ankles and blisters
-@todo show the first aid for a sprained ankle and for blisters.
+@todo show that you know the first aid for a sprained ankle and for blisters.
 ## Sprained ankle
 **Rest** it, **ice** it for 15 to 20 minutes at a time with cloth in between, **wrap** it with an elastic bandage that's snug but not tight, and **raise** it above the heart. Check that the toes stay warm, keep their usual color, and can feel a touch.
 **Can they walk out on it?** Test it before you decide. Sit them down, and have them move the ankle gently. Then let them stand and take a few steps, with a hand to hold.
@@ -137,7 +137,7 @@ Now you're hours from help, with a sprained ankle, a blister and eight other pat
 - Ask your counselor whether they want the shoe on or off for the ankle.
 
 @item 1b5 | Bites and stings: insects, ticks, snakes
-@todo show the first aid for insect stings, tick bites and snakebite.
+@todo show that you know the first aid for insect stings, tick bites and snakebite.
 |Problem|What you do|
 |Insect sting|Get the stinger out **fast**, with a fingernail or tweezers. Wash with soap and water. Wrapped cold pack. Then watch the person, not only the sting|
 |Severe allergic reaction|Swelling of the face, lips or tongue, trouble breathing, hives, or signs of shock: **call 911** and help them use their own epinephrine. A second dose may be needed in 5 to 10 minutes if they're no better|

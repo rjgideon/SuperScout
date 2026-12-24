@@ -26,7 +26,7 @@ Markup notes are at the top of `tools/build.py`. The builder keeps page order an
 Scouting America's Guide to Advancement (topic 5.0.8.0, for ranks and merit badges) says demonstrate means to physically do the activity. An activity on a screen can prepare a Scout but never stands in for that. So every item that asks a Scout to show, demonstrate, tie, build or otherwise do something gets:
 1. `@todo` with the official verb kept (show, demonstrate, explain, discuss).
 2. Where it helps, an activity that rehearses the real steps in order.
-3. An `@show` block: a line `@show`, then `- ` lines (or `1. ` lines) saying what the Scout physically does and how to rehearse it. The builder adds the "Do it for real" box, the rule line and a "Hands-on" tag.
+3. An `@show` block: a line `@show`, then `- ` lines (or `1. ` lines) saying what the Scout physically does and how to rehearse it. The builder adds the "Do it for real" box, the rule line and a "Hands-on" tag. `@showrule text` replaces the rule line for a requirement that says "demonstrate or simulate" (First Aid 7f).
 
 ## Facts and sources
 Give each checked fact a source with `@src Title | https://...` under its item. The builder shows it there and again in the guide's Sources section.

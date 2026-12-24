@@ -47,7 +47,7 @@ Call 911. Say the address first, then what happened, how many are hurt, and whet
 @src FCC: what to know about texting 911 | https://www.fcc.gov/what-you-need-know-about-text-911
 
 @item 1c | Germs, gloves and trash
-@todo show the precautions that lower the risk of passing an infection between you and the person you're helping, including getting rid of used first-aid supplies safely.
+@todo demonstrate the precautions that lower the risk of passing an infection between you and the person you're helping, including getting rid of used first-aid supplies safely.
 Treat everyone's blood and body fluids as if they could carry a disease. You can't tell by looking.
 - **Before:** wash your hands or use hand sanitizer. Put on disposable gloves that aren't latex, since some people are allergic. No gloves? Have them press on their own wound, or use a clean plastic bag over your hand.
 - **During:** keep your hands away from your face and phone. Use a CPR mask or face shield for rescue breaths. New patient, new gloves.
@@ -63,7 +63,7 @@ Treat everyone's blood and body fluids as if they could carry a disease. You can
 - Bag the gloves and the used bandages, say where the bag goes, then wash your hands.
 
 @item 1d | Airway and breathing
-@todo show how you'd evaluate a patient's airway and breathing, and how you'd manage them.
+@todo demonstrate how you'd evaluate and manage a patient's airway and breathing.
 **Look, listen and feel** for 5 to 10 seconds. Is the chest rising? Is air moving? Snoring or gurgling means the airway is partly blocked. A gasp every few seconds is **not** breathing.
 |What you find|What you do|
 |Talking, coughing or crying|The airway is open. Keep watching.|
@@ -83,7 +83,7 @@ To open an airway, put one hand on the forehead, lift the bony part of the chin 
 - Have your partner act out other problems (choking, gasping, hurt neck), and say what you'd do for each.
 
 @item 1e | Head-to-toe exam
-@todo show a thorough examination of an accident victim.
+@todo demonstrate a thorough examination of an accident victim.
 Do this only after you've taken care of breathing and heavy bleeding. Tell them what you're about to do, use the same order every time, and compare one side with the other.
 1. **Head:** bumps, blood, fluid from ears or nose, pupils the same size.
 2. **Neck:** ask about pain before you touch. Any pain means stop, and hold the head still.
@@ -156,7 +156,7 @@ Fill yours out with a parent or guardian. You'll learn things about your own his
 @src Scouting America: health record safety moment | https://www.scouting.org/health-and-safety/safety-moments/annual-health-and-medical-record
 
 @item 2b1 | Your hiking first aid kit
-@todo using a checklist from the pamphlet or one your counselor approves, put together a personal first-aid kit for hiking and backpacking, and show the proper use of each item.
+@todo using a checklist from the pamphlet or one your counselor approves, put together a personal first-aid kit for hiking and backpacking, and demonstrate the proper use of each item to your counselor.
 A kit you can't use is just weight. Handle every item, say when you'd use it, and show it.
 |Job|What to carry|
 |Protect yourself|Non-latex gloves, hand sanitizer, CPR face shield|
@@ -675,7 +675,7 @@ If you aren't sure, start. The Red Cross says that chest pushes on someone who t
 @src Mayo Clinic: CPR | https://www.mayoclinic.org/first-aid/cpr/basics/art-20056600
 
 @item 7d | CPR
-@todo show proper CPR technique on a training device your counselor approves.
+@todo demonstrate proper CPR technique on a training device your counselor approves.
 You need a real class or a counselor with a manikin for this one. Learn the numbers now, so that your hands can concentrate later. If kneeling or pushing is hard for your body, talk with your counselor early about a different way to do the same skill.
 | |Adult or teen|Child, 1 to puberty|Baby under 1|
 |Where|Middle of the chest, lower half of the breastbone|Same, with one or two hands|Just below the nipple line, two thumbs with hands wrapped around, or the heel of one hand|
@@ -710,7 +710,7 @@ In many sudden collapses the heart's electrical signal turns to chaos, and the h
 @src Red Cross: adult cardiac arrest | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-cardiac-arrest
 
 @item 7f | Use an AED
-@todo demonstrate using an AED, or act it out, with an AED training device if one is available.
+@todo demonstrate **or simulate** the proper use of an AED, with an AED training device if one is available.
 Say each step out loud, as if you were running a team:
 1. "It's safe. No response. Not breathing."
 2. "**You**, call 911. **You**, get the AED. I'm starting CPR."
@@ -723,6 +723,7 @@ Say each step out loud, as if you were running a team:
 @q The AED says, "No shock advised." Does that mean the person is okay?
 @a No. It means a shock won't fix this rhythm. Unless they're moving and breathing normally, go straight back to CPR.
 @src Red Cross: adult cardiac arrest | https://www.redcross.org/take-a-class/resources/learn-first-aid/adult-cardiac-arrest
+@showrule This one says demonstrate **or simulate**, and it asks for a training device if one is available. The gym rescue above is good practice. Whether it can count toward simulating is up to your counselor, so ask first, and plan on using a trainer.
 @show
 - Use a trainer AED and a manikin, with a helper who keeps pushing. No trainer? Cut pads out of paper and say the prompts yourself.
 - Don't open or switch on a public AED to practice. Ask your class or your school if they have a trainer.
@@ -916,7 +917,7 @@ A roller bandage wrapped around the head like a sweatband works too.
 @src MedlinePlus: broken bone | https://medlineplus.gov/ency/article/000001.htm
 
 @item 10b | Choose the best way
-@todo if someone must be moved, tell how you'd choose the best method, and demonstrate it.
+@todo if someone must be moved, tell how you'd choose the best method. Then demonstrate the methods.
 Ask four questions: **How hurt are they? How far? How rough is the ground? Who's helping?**
 !html <figure class="fig"><img src="assets/fig/fam-moves.svg" alt="Four panels: dragging someone by the shirt under smoke, a walking assist with an arm over the helper's shoulders, a two-person seat with linked arms, and a stretcher made from two poles through the sleeves of three jackets" loading="lazy"><figcaption>Lift with your legs, keep your back straight, and don't twist.</figcaption></figure>
 |Method|Good for|Not for|
@@ -929,11 +930,11 @@ Drag headfirst, in a straight line, and as close to the ground as you can.
 @a A walking assist, slowly, with rests, or sending for help if it hurts too much. A drag would be miserable over that distance, and nothing is chasing you.
 @src Colorado Mountain Club: patient relocation options | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
 @show
-- Have your counselor describe a patient, a distance and the helpers you have. Choose a method, say why, then do it.
+- Have your counselor describe a patient, a distance and the helpers you have. Choose a method, say why, then do it. Do that again with new patients until you've shown each method in the table. The stretcher is 10e.
 - Practice on grass or mats, with someone about your size who has said yes, and an adult close by.
 
 @item 10c | Out of a smoke-filled room
-@todo with your counselor and other Scouts, show how you'd move someone out of a smoke-filled room, first alone and then with a partner.
+@todo with your counselor and other Scouts, demonstrate how to move someone out of a smoke-filled room, first alone and then with a partner.
 Smoke rises, so the best air is near the floor. **Stay low, and move fast.**
 - **Alone:** kneel behind the head, grip the shirt at both shoulders so your forearms cradle the head, and crawl backward. Or roll them onto a blanket and pull it from the head end.
 - **With a partner:** each grab the clothes at one shoulder and crawl backward together, or both pull the blanket.
@@ -950,7 +951,7 @@ Practice on a smooth floor, with an adult watching, and no real smoke. The rehea
 - Do it alone, then with a partner. Lift under the shoulders, not by the neck of the shirt.
 
 @item 10d | Twenty-five yards with a sprained ankle
-@todo with your counselor and other Scouts, move a person with a sprained ankle at least 25 yards, first alone and then with a partner.
+@todo with your counselor and other Scouts, demonstrate how to move a person with a sprained ankle at least 25 yards, first alone and then with a partner.
 Twenty-five yards is a bit shorter than a basketball court is long, or about 30 big steps. Wrap the ankle first.
 - **Alone:** walking assist. Stand on the **hurt side**, so you take the place of the sore foot. Their arm goes over your shoulders, you hold that wrist, and your other arm goes around their waist. Step together: hurt foot and your inside foot at the same time. St. John Ambulance teaches the hurt side. The First Aid pamphlet shows the same hold without naming a side, so if your counselor teaches it another way, ask why. A piggyback works for someone you can lift easily who can hold on.
 - **With a partner:** a helper on each side, or a four-handed seat for someone who's awake and can hold on. Face each other. Each of you grips your own left wrist, then your partner's right wrist, to make a square. Squat, have them sit and hold your shoulders, lift on a count, and walk in step.

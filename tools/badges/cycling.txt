@@ -37,7 +37,7 @@ Try them on two streets where the drivers react to you.
 @src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
 
 @item 1b | First aid on a ride
-@todo show your counselor first aid for cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites and snakebite.
+@todo show your counselor that you know first aid for cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites and snakebite.
 First, get off the road or trail, and send someone each way to warn other riders.
 Go by what the person **feels and tells you** before you go by color. Redness or paleness can be hard to see, above all on brown or black skin. Check the inside of the lower lip, the gums, the palms and the nail beds.
 |Problem|What to do|
@@ -336,7 +336,7 @@ Some towns also ask for a bell or a registration sticker. Write down your serial
 @section 5 | Basic handling | Smooth and in control, with your eyes up.
 
 @item 5 | Handling skills for your counselor
-@todo show your counselor how to mount properly, start and stop (including emergency stops), ride in a straight line, turn, shift gears, scan and signal.
+@todo demonstrate basic handling skills to your counselor: how to mount properly, start and stop (including emergency stops), ride in a straight line, turn, shift gears, scan and signal.
 Practice in an empty lot or on a quiet path. Use chalk or halves of old tennis balls for lines and corners.
 |Skill|What good looks like|A drill|
 |Mount and start|Straddle the frame, not the saddle. One pedal at about 10 o'clock. Look back, press down, and sit as you roll|Ten starts, no wobble|
@@ -368,7 +368,7 @@ Small chainring in front and big cog in back is easy: many quick turns for a slo
 @section 6A | Option A: road biking | Do all of this option, or all of Option B, with the buddy system.
 
 @item 6A1a | Left turns
-@todo take a road safety test with your counselor. On an urban street with light traffic, make a proper left turn from the center of the street. Also show another left-turn technique, the kind used in heavy traffic.
+@todo take a road safety test with your counselor. On an urban street with light traffic, make a proper left turn from the center of the street. Also demonstrate another left-turn technique, the kind used in heavy traffic.
 The official note about adaptive cycles is under Option B, not here. If you ride one, settle this option with your counselor before the test.
 Walk or ride the street with your counselor first, and talk it through. Both turns are drawn in 2-2.
 **From the center of the street:** look back early, signal, move over in steps, wait at the center line, yield to everyone coming at you, and finish on the right side of the new street.
@@ -382,7 +382,7 @@ Walk or ride the street with your counselor first, and talk it through. Both tur
 @src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
 
 @item 6A1b | Right turns, and right-turn-only lanes
-@todo in the same test, make a proper right turn (part b). Also show the right things to do at a right-turn-only lane when you're going straight (part c).
+@todo in the same test, make a proper right turn (part b). Also demonstrate the right things to do at a right-turn-only lane when you're going straight (part c).
 **Right turn:** look, signal, keep to the right part of the lane, slow down before the corner, and stop or yield if the sign says so. Look left for cars, and right for people about to cross. Don't swing wide.
 **Going straight past a right-turn-only lane:** move over into the lane that goes straight **before** the turn lane begins, with a look and a signal. Cars turning right cross behind you into their lane. If there's a bike lane between the two, that's your spot.
 **Watch for the right hook.** That's a driver who passes you and turns right across your path. Never ride up along the right side of a truck or bus at a corner. If you can't see its mirrors, the driver can't see you.
@@ -479,7 +479,7 @@ A **cue sheet** is a list of turns, with the distance to each one: "Mile 12.4, l
 @section 6B | Option B: trail or mixed surface | Do all of this option, or all of Option A, with the buddy system.
 
 @item 6B1a | Body position
-@todo on a mountain bike or another properly equipped, human-powered cycle, show your counselor: neutral position, ready position, bike and body separation (side to side, and forward and back), and how you position your body for cornering.
+@todo on a mountain bike or another properly equipped, human-powered cycle, demonstrate for your counselor: neutral position, ready position, bike and body separation (side to side, and forward and back), and how you position your body for cornering.
 **Which cycles count?** Mountain bikes, gravel bikes, tandems if you pedal too, hand-powered cycles, recumbents, adult tricycles and other adaptive cycles. If yours doesn't let you stand or lean, talk with your counselor beforehand about how you'll show the same idea: keeping your weight where the tires grip.
 !html <figure class="fig"><img src="assets/fig/bk-cycles.svg" alt="Six cycles: a mountain bike, a gravel bike, a tandem, an adult tricycle with a basket, a handcycle with a rider pedaling by hand, and a recumbent with a seat back and pedals in front." loading="lazy"><figcaption>All of these are human-powered. Check that the trail is wide enough before you go.</figcaption></figure>
 !html <figure class="fig"><img src="assets/fig/bk-body.svg" alt="Six positions. Neutral: standing on level pedals. Ready: elbows out, hips back and low. Corner: the bike leans while the rider stays more upright. Climb seated: chest low. Short steep climb: standing. Downhill: crouched with hips back." loading="lazy"><figcaption>The bike moves. You stay loose on top of it.</figcaption></figure>
@@ -504,7 +504,7 @@ On a **trike or handcycle**, the cycle doesn't lean the way a bike does. The one
 @src Scouting America: Cycling merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf
 
 @item 6B1b | Shifting, climbing and descending
-@todo show proper shifting for climbs and obstacles (part b). Show proper technique for riding up and down hills, including when to ride seated, crouched or standing (part c).
+@todo in the same demonstration, show proper shifting for climbs and obstacles (part b). Show proper technique for riding up and down hills, including when to ride seated, crouched or standing (part c).
 **Shift early.** One or two gears easier before the climb starts, while the pedals still turn fast. If you grind to a stop in a high gear, you're walking. For a log or a rock step, pick a gear you can push with one firm stroke.
 |Where|Position|Why|
 |Long climb|Seated, sliding toward the front of the saddle, chest low|Keeps weight on the back wheel so it grips, and saves energy|
@@ -523,7 +523,7 @@ Gear practice is in the Gear Lab, under requirement 5.
 @src REI: basic mountain biking techniques | https://www.rei.com/learn/expert-advice/mountain-biking-techniques.html
 
 @item 6B2a | Trail manners and who yields
-@todo take a trail safety test with your counselor. Show proper trail etiquette to hikers and other cyclists, including when to yield the right-of-way.
+@todo take a trail safety test with your counselor, and demonstrate what follows. Show proper trail etiquette to hikers and other cyclists, including when to yield the right-of-way.
 !html <figure class="fig"><img src="assets/fig/bk-yield.svg" alt="Who goes first on a shared trail, from left to right: 1 horses, 2 people on foot, 3 riders going up, 4 riders going down." loading="lazy"><figcaption>Cyclists yield to horses and to people on foot. Riders going down yield to riders coming up.</figcaption></figure>
 **To yield** means that you slow down, let them know you're there, and stop if you need to. It doesn't mean ringing a bell and squeezing by.
 - **People on foot:** slow to a walk, call out early, and wait until they've stepped aside.
@@ -543,7 +543,7 @@ Some trails have their own rules, such as one-way days or bikes only. The sign w
 @src National Park Service: rules of the trail | https://home.nps.gov/chat/planyourvisit/rules-of-the-trail.htm
 
 @item 6B2b | Obstacles, rocks, gravel and roots
-@todo in the same test, cross an obstacle properly, either by riding over it or by getting off (part b). Cross rocks, gravel and roots properly (part c).
+@todo in the same test, demonstrate how to cross an obstacle correctly, either by riding over it or by getting off (part b). Cross rocks, gravel and roots properly (part c).
 **Look, decide, then commit.** Stop and look at anything new. Ask: Can I see the other side? What happens if I don't make it? A drop, a road or a tree right behind it means walk.
 - **Riding over a log or a rock:** straight at it, never at an angle. Level pedals. Lift or push the front wheel up, shift your weight forward as it lands, and let the back wheel roll over. Start with a stick and work up to ankle height.
 - **Getting off:** nobody loses points for it. Lift the bike over, and stay on the trail.

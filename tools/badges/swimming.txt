@@ -137,7 +137,7 @@ Dog paddling doesn't count as a strong stroke. Neither does treading water when 
 @section 3 | Five strokes | Good form in each one, before you worry about distance.
 
 @item 3a | Front crawl or trudgen
-@todo swim the front crawl or the trudgen correctly and with good form.
+@todo demonstrate the front crawl or the trudgen, correctly and with good form.
 !html <figure class="fig"><img src="assets/fig/sw-crawls.svg" alt="Four side views of front crawl: reach, catch with a high elbow, press back, and recover while breathing to the side. Below them, four side views of back crawl: little finger enters, elbow bends underwater, hand pushes toward the feet, straight arm lifts over" loading="lazy"><figcaption>Both crawls keep one arm working while the other comes back.</figcaption></figure>
 ## Front crawl, piece by piece
 - **Body:** face down and level. Look down and slightly ahead, with the water line just above your eyebrows.
@@ -164,7 +164,7 @@ The first swimmer in the lab is doing front crawl. The other four strokes in thi
 - Practice with a buddy at a supervised pool. Ask them to watch one thing at a time: head, then elbows, then kick.
 
 @item 3b | Back crawl
-@todo swim the back crawl correctly and with good form.
+@todo demonstrate the back crawl correctly and with good form.
 - **Body:** flat on your back, hips up, ears in the water, eyes on the ceiling or the sky. Your head stays still while your shoulders roll.
 - **Arms:** one arm lifts out straight and comes over. The little finger goes in first, in line with your shoulder. Underwater, **bend the elbow** and push water toward your feet, then finish past your hip.
 - **Legs:** a steady flutter, a bit deeper than in front crawl. The upward kick does the work, like punting a ball with the top of your foot. Keep your knees under the surface.
@@ -185,7 +185,7 @@ The first swimmer in the lab is doing front crawl. The other four strokes in thi
 - Warm up with a cup of water on your forehead while you kick on your back, with a lifeguard on duty. A still head keeps the cup there.
 
 @item 3c | Sidestroke
-@todo swim the sidestroke correctly and with good form.
+@todo demonstrate the sidestroke correctly and with good form.
 !html <figure class="fig"><img src="assets/fig/sw-glides.svg" alt="Three rows seen from above. Sidestroke: glide, pull and tuck, scissors kick, glide. Breaststroke: glide, pull and breathe, reach and whip kick, glide. Elementary backstroke: glide, hands up the sides, sweep and whip kick, glide" loading="lazy"><figcaption>In all three, you do nothing at all for part of every stroke. That's the rest.</figcaption></figure>
 - **Body:** on your side in one long line, lower ear in the water, nose and mouth out. The top shoulder points at the sky.
 - **Arms:** the lower arm (the leading arm) starts stretched ahead of you, then pulls to your chest. Meanwhile the top arm slides up your side to meet it. Then they part: the top arm pushes down to your thigh while the lower arm reaches forward.
@@ -208,7 +208,7 @@ A good trick is to picture picking an apple with the leading hand, passing it to
 - Settle which side you'll use. Showing one good side is usually what a counselor looks for, but ask.
 
 @item 3d | Breaststroke
-@todo swim the breaststroke correctly and with good form.
+@todo demonstrate the breaststroke correctly and with good form.
 - **Body:** flat on your front. Between strokes your face is in, with the water just above your eyebrows.
 - **Arms:** from a full stretch, press out wider than your shoulders, bend your elbows, and bring your hands together under your chin. Then shoot them forward. Your hands never go back to your hips.
 - **Legs:** the **whip kick**. Heels come up toward your hips with your knees about hip-wide. Turn your toes out, then whip your feet out, back and together.
@@ -232,7 +232,7 @@ Now take what you've learned about all five strokes and help some swimmers who a
 - Hold the pool wall and do ten slow whip kicks while a buddy calls out "toes out" each time. Stay where an adult is supervising.
 
 @item 3e | Elementary backstroke
-@todo swim the elementary backstroke correctly and with good form.
+@todo demonstrate the elementary backstroke correctly and with good form.
 This is the stroke for when you're tired, and it costs far less energy than the front crawl.
 - **Body:** on your back, stretched out, forehead slightly higher than your chin so water runs off your face.
 - **Arms:** slide both hands up your sides to your shoulders, reach out with your palms facing your feet, and sweep them to your thighs together.
@@ -280,7 +280,7 @@ This is the stroke for when you're tired, and it costs far less energy than the 
 @section 5 | Water rescues | Help without becoming the second victim.
 
 @item 5a | Reach and throw
-@todo show how to do water rescues by reaching with an arm or leg, by reaching with a suitable object, and by throwing lines and objects. Explain why you shouldn't try a swimming rescue when reaching or throwing is possible, and explain why and how a rescue swimmer avoids contact with the victim.
+@todo demonstrate water rescues by reaching with an arm or leg, by reaching with a suitable object, and by throwing lines and objects. Explain why you shouldn't try a swimming rescue when reaching or throwing is possible, and explain why and how a rescue swimmer avoids contact with the victim.
 **First, make noise.** Shout for a lifeguard or an adult, and send someone to call 911. Then pick the safest thing that will work.
 ## Reach
 - Lie on your stomach, or crouch low and brace your feet. Spread out so you can't be pulled in.
@@ -354,7 +354,7 @@ Take a normal full breath, lay your head back until your ears are in the water, 
 - Try it first in water where you can stand, with a buddy's hand near your back. Say yes before they hold you up.
 
 @item 6b | Survival floating
-@todo show survival floating for at least 5 minutes.
+@todo demonstrate survival floating for at least 5 minutes.
 !html <figure class="fig"><img src="assets/fig/sw-survival.svg" alt="Four steps: hang face down with arms loose, breathe out while the arms come up and legs part, press down gently and lift the mouth for a breath, then hang again" loading="lazy"><figcaption>Slow is the whole point. It should feel lazy.</figcaption></figure>
 Survival floating, also called drown-proofing, is for **warm** water when you have no life jacket and can't float on your back, perhaps because of waves. You hang face down, loose, and lift your mouth only for a breath.
 - Keep each hang **short and comfortable**. Come up before you want air. This isn't a breath-holding test.
@@ -370,7 +370,7 @@ Survival floating, also called drown-proofing, is for **warm** water when you ha
 - Agree on a sign you'll give every minute, such as a thumbs-up, so watchers know you're fine.
 
 @item 6c | HELP and huddle positions
-@todo while wearing a properly fitted life jacket approved by the U.S. Coast Guard, show the HELP and huddle positions, and explain what they're for.
+@todo while wearing a properly fitted life jacket approved by the U.S. Coast Guard, demonstrate the HELP and huddle positions, and explain what they're for.
 !html <figure class="fig"><img src="assets/fig/sw-help.svg" alt="Left: one person in a life jacket with knees up and arms pressed in, the HELP position. Middle: three people huddled together. Right: a person treading water with arrows showing heat leaving" loading="lazy"><figcaption>All three wear life jackets. Without one, you can't hold still.</figcaption></figure>
 ## First, the life jacket
 1. Read the label: Coast Guard approved, right weight and chest size, right kind of use.

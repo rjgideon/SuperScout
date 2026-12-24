@@ -26,6 +26,7 @@ Markup
   @show                    then '- ' lines, or '1. ' lines when order matters: the "Do it for real" box, for every item
                            that says show, demonstrate, tie, build or the like. Say what the Scout physically does and
                            how to rehearse it. The builder adds the rule line (activities are practice, never a stand-in)
+  @showrule text           replaces that rule line, for the rare requirement that says "demonstrate or simulate"
   @src Title | url         a source for this item; it is listed under the item and again under Sources
   @source Title | url | what it was used for     a source for the whole guide
   @after                   the lines that follow go under More help
@@ -218,9 +219,9 @@ def parse(path):
                 r['sections'].append({'id': sid, 'head': head, 'short': short, 'items': []}); mode = None
             elif tag == '@item':
                 k, t = [x.strip() for x in val.split('|', 1)]
-                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'discuss': '', 'show': [], 'q': '', 'a': [], 'src': []}
+                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'discuss': '', 'show': [], 'showrule': '', 'q': '', 'a': [], 'src': []}
                 r['sections'][-1]['items'].append(cur); mode = 'body'
-            elif tag in ('@todo', '@discuss', '@q'): cur[tag[1:]] = val
+            elif tag in ('@todo', '@discuss', '@q', '@showrule'): cur[tag[1:]] = val
             elif tag == '@show': mode = 'show'
             elif tag == '@a': cur['a'].append(val)
             elif tag == '@src': cur['src'].append([x.strip() for x in val.split('|')])
@@ -326,6 +327,8 @@ def do_real(it, rank, plays):
     """The "Do it for real" box: what the Scout physically does for this item."""
     first = 'The activit%s here %s practice, not a stand-in.' % (('y', 'is') if plays == 1 else ('ies', 'are')) if plays else 'Reading about it is only the start.'
     ask = 'Ask your leader who can test you and how they want to see it.' if rank else 'Ask your counselor how they want to see it. In person is best.'
+    if it['showrule']:
+        return '<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s</p>\n%s\n</div>' % (inline(it['showrule']), body(it['show'], []))
     return ('<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s <a href="%s">Scouting America\'s rules</a> say you have to physically do this one yourself. %s</p>\n%s\n</div>'
             % (first, GTA, ask, body(it['show'], [])))
 

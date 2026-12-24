@@ -171,7 +171,7 @@ This one is hard on purpose. There's pressure, there are other people, and every
 @section 4 | Reaching rescues | The safest rescue there is.
 
 @item 4 | Reach
-@todo show reaching rescues using different items, such as your arm, your leg, a towel, a shirt, a paddle and a pole.
+@todo demonstrate reaching rescues using different items, such as your arm, your leg, a towel, a shirt, a paddle and a pole.
 Practice at the side of a pool or a dock, with your counselor there and a practice victim who knows the plan.
 !html <figure class="fig"><img src="assets/fig/ls-reach.svg" alt="On the left, a rescuer lies on the dock and sweeps a pole under the swimmer's arm. On the right, a rescuer stands and leans over the edge, jabbing the pole down, which can hurt the swimmer and pull the rescuer in." loading="lazy"><figcaption>Low and leaning back beats tall and leaning out.</figcaption></figure>
 1. **Shout for help first.** Point at one person and tell them what to do.
@@ -200,7 +200,7 @@ Practice at the side of a pool or a dock, with your counselor there and a practi
 @section 5 | Throwing rescues | Past them, never at them.
 
 @item 5 | Throw
-@todo show throwing rescues using different items, such as a line, a ring buoy, a rescue bag and a free-floating support. Land at least one aid within reach of a practice victim who is 25 feet from shore.
+@todo demonstrate throwing rescues using different items, such as a line, a ring buoy, a rescue bag and a free-floating support. Land at least one aid within reach of a practice victim who is 25 feet from shore.
 **Practice more than you think you need.** In one study, only about 1 in 5 untrained adults could land a line within 2 meters (about 6 and a half feet) of the target on the first try. Trained children did it well at about 33 feet.
 !html <figure class="fig"><img src="assets/fig/ls-throw.svg" alt="Three views from above. In still water, aim past the shoulder. In a side wind, aim upwind and let the bag blow back. In moving water, aim ahead of the swimmer, where they will be when the line lands." loading="lazy"><figcaption>You are throwing the line. The bag is only there to carry it.</figcaption></figure>
 |Aid|How to use it|
@@ -272,7 +272,7 @@ A boat can reach farther than any throw, carry more than one person, and keep th
 @section 8 | Rescues with a float | Two buoyant aids, two rescues, deep water.
 
 @item 8a | Give it, let go, back away
-@todo in deep water, rescue a conscious practice subject 30 feet from shore. Use a proper entry and a strong approach stroke, and speak to the subject to judge their condition and to encourage them. In this rescue, present one of the two floating aids that your counselor supplies, let go of it, and swim a safe distance away while the subject moves to safety.
+@todo in deep water, correctly demonstrate the rescue of a conscious practice subject 30 feet from shore. Use a proper entry and a strong approach stroke, and speak to the subject to judge their condition and to encourage them. In this rescue, present one of the two floating aids that your counselor supplies, let go of it, and swim a safe distance away while the subject moves to safety.
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 You'll do two separate rescues, with **two different floating aids**. This one tests whether you can help someone **and stay out of reach**.
 ## What your counselor is watching for
@@ -289,7 +289,7 @@ You'll do two separate rescues, with **two different floating aids**. This one t
 - Then do it at 30 feet in deep water. Ask your subject afterward if they could hear you.
 
 @item 8b | Give it, then tow
-@todo in a separate rescue, with the same standards for entry, approach and talking to the subject, present the other floating aid to a conscious practice subject 30 feet from shore in deep water, and tow the subject to safety.
+@todo demonstrate a separate rescue. With the same standards for entry, approach and talking to the subject, present the other floating aid to a conscious practice subject 30 feet from shore in deep water, and tow the subject to safety.
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 Now the subject keeps the float, and you do the moving. The aid is still a buffer: they hold one part of it, you hold another.
 Talk about these with your counselor before you try it:
@@ -334,7 +334,7 @@ Practice on dry land, with a swimsuit underneath and a friend with a watch. Deci
 @section 10 | Keep your distance | Why contact is the last resort.
 
 @item 10 | Avoiding contact, lead and wait
-@todo discuss with your counselor why it matters to avoid contact with an active subject, and show lead-and-wait techniques.
+@todo discuss with your counselor why it matters to avoid contact with an active subject, and demonstrate lead-and-wait techniques.
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 A person who is drowning doesn't mean to hurt you. Their body wants one thing: up. If you're the nearest thing, they'll climb you. Two people who both go under is called a **double drowning**, and it often starts with a rescuer who had no float and no plan.
 **Lead and wait** is what you do when you have no aid and the person won't, or can't, be helped safely yet:
@@ -522,7 +522,7 @@ Sources differ on how. The American Heart Association has trained rescuers lift 
 @src Scouting America: Lifesaving merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf
 
 @item 15b | Support a faceup subject
-@todo in calm water of standing depth, show how to support a faceup subject.
+@todo demonstrate how you manage a spinal injury. In calm water of standing depth, support a faceup subject.
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 The water is your helper here. It holds the person's weight, so you don't have to lift. The goals are easy to say and take practice to do:
 - the face stays out of the water
@@ -539,7 +539,7 @@ A calm voice is part of the care: "Don't move your head. Don't nod. I've got you
 - Swap places. The one being held notices every wobble.
 
 @item 15c | Turn a facedown subject
-@todo in standing-depth water, show how to turn a subject from facedown to faceup while keeping them supported.
+@todo demonstrate how you manage a spinal injury. In standing-depth water, turn a subject from facedown to faceup while keeping them supported.
 > **In person only.** Learn and practice this with a trained counselor, under Safe Swim Defense, never from a web page. In a real emergency, get help and reach or throw first. Don't jump in: untrained rescuers often drown.
 This is the one time you must move someone with a possible spinal injury, because they can't breathe facedown. The aim is to roll the whole body **as one piece**, like a log, so that the neck doesn't bend or twist on the way.
 Practice it many times with people of different sizes. Swap roles and be the subject too. You'll quickly feel which rescuers keep your head steady.
@@ -581,7 +581,7 @@ Breaths given in the water are only for rescuers trained to do it.
 @src Red Cross: drowning and abdominal thrusts | https://www.redcross.org/content/dam/redcross/Health-Safety-Services/scientific-advisory-council/Scientific%20Advisory%20Council%20ADVISORY%20-%20Drowning%20and%20Abdominal%20Thrusts.pdf
 
 @item 16b | CPR on a mannequin
-@todo show proper CPR, including rescue breathing, on a mannequin designed for it. A current CPR/AED instructor, trained by a nationally certified provider, must guide you.
+@todo demonstrate CPR knowledge and skills, including rescue breathing, on a mannequin designed for it. A current CPR/AED instructor, trained by a nationally certified provider, must guide you.
 **Reading won't earn this one.** Look for a Red Cross or American Heart Association class that includes breaths, not a "hands-only" one. Ask if the instructor will also teach the order for drowning. Take the certificate to your counselor.
 |What|Adult numbers|
 |Where|Center of the chest, on a firm, flat surface|
