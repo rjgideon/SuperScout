@@ -145,6 +145,7 @@ def scripts(used):
 def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'(?<![\w*])\*([A-Za-z][^*]{0,60}?)\*(?![\w*])', r'<em>\1</em>', s)
     return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: '<a href="%s">%s</a>' % (m.group(2).replace('"', '%22'), m.group(1)), s)
 
 
