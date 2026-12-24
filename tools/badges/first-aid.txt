@@ -957,6 +957,7 @@ Ask four questions: **How hurt are they? How far? How rough is the ground? Who's
 |Two-person seat carry|Awake, can hold on, wide path|Not awake, neck or back injury|
 |Stretcher with a team|Can't walk, longer trip, enough people|Too few people to trade off|
 Drag headfirst, in a straight line, and as close to the ground as you can.
+**Rehearse it:** the **Smoke** parts and the **Ankle** parts in [Move them safely](#play-p-carry).
 @q You're alone with a friend whose ankle is badly sprained, a quarter mile from the road, in good weather. What would you choose?
 @a A walking assist, slowly, with rests, or sending for help if it hurts too much. A drag would be miserable over that distance, and nothing is chasing you.
 @src Colorado Mountain Club: patient relocation options | https://www.cmc.org/groups-sections/front-range-groups/denver/course-templates/backcountry-incident-management-school/course-materials/patient-relocation-options_121725.pdf
@@ -987,6 +988,7 @@ Twenty-five yards is a bit shorter than a basketball court is long, or about 30 
 - **Alone:** walking assist. Stand on the **hurt side**, so you take the place of the sore foot. Their arm goes over your shoulders, you hold that wrist, and your other arm goes around their waist. Step together: hurt foot and your inside foot at the same time. St. John Ambulance teaches the hurt side. The First Aid pamphlet shows the same hold without naming a side, so if your counselor teaches it another way, ask why. A piggyback works for someone you can lift easily who can hold on.
 - **With a partner:** a helper on each side, or a four-handed seat for someone who's awake and can hold on. Face each other. Each of you grips your own left wrist, then your partner's right wrist, to make a square. Squat, have them sit and hold your shoulders, lift on a count, and walk in step.
 Pick someone about your own size, clear the path, and stop if anybody's back complains. If lifting or walking the distance isn't something your body does, ask your counselor before the meeting what other way you could show the same skill.
+**Rehearse it:** the two **Ankle** parts in [Move them safely](#play-p-carry).
 @src St. John Ambulance Canada: first aid reference guide | https://sja.ca/sites/default/files/2025-04/SJA-First-Aid-Reference-Guide-English.pdf
 @src Scouting America: First Aid merit badge pamphlet | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf
 @src St John Ambulance Victoria: moving a casualty | https://www.stjohnvic.com.au/news/moving-casualty/
