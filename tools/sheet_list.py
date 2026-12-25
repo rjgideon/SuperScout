@@ -30,11 +30,11 @@ S('fitness-30-day', '30-day fitness plan and log', 'Your starting scores, a plan
   'record your best in four tests, write a plan to improve in each one, keep track of your activity for at least 30 days, then test again and show improvement of any size.',
   [H('Tests and plan'),
    T('test', [('Best at the start', 'a', 15), ('My plan to improve', 'plan', 35), ('Best after 30 days', 'b', 15), ('Change', 'c', 12)],
-     ['Pushups|correct ones in 60 seconds', 'Situps or curl-ups|correct ones in 60 seconds', 'Back-saver sit-and-reach|distance', '1-mile walk or run|time'], first='Test', h='.62in'),
-   R(F('Date of first tests', 'd1', 4), F('Date of last tests', 'd2', 4), F('Things that could get in the way, and my backup plan', 'back', 12, 3)),
-   BOX('After 30 days: what helped me improve, and what was hardest', 'think', 5),
-   BRK(), H('Activity log', 'Write what you did: a number, minutes or a distance. Rest days count as part of a plan, so write "rest".'),
-   T('log', [('Date', 'date', 11), ('Pushups', 'p', 13), ('Situps or curl-ups', 's', 13), ('Stretching', 'r', 14), ('Walk or run', 'w', 15), ('Notes', 'n', 28)], 30, num=True, more=True, first='Day', h='.26in')
+     ['Pushups|correct ones in 60 seconds', 'Situps or curl-ups|correct ones in 60 seconds', 'Back-saver sit-and-reach|distance', '1-mile walk or run|time'], first='Test', h='.4in'),
+   R(F('Date of first tests', 'd1', 3), F('Date of last tests', 'd2', 3), F('Things that could get in the way, and my backup plan', 'back', 6)),
+   H('Activity log', 'One line a day. Write a number, minutes or a distance. Rest days count as part of a plan, so write "rest".'),
+   T('log', [('Date', 'date', 11), ('Pushups', 'p', 13), ('Situps or curl-ups', 's', 13), ('Stretching', 'r', 14), ('Walk or run', 'w', 15), ('Notes', 'n', 28)], 30, num=True, more=True, first='Day', h='.27in', grid=True),
+   BOX('After 30 days: what helped me improve, and what was hardest', 'think', 2)
   ],
   tips=['These scores are only for comparing you with you. Any improvement counts.', 'If a test doesn\'t work for your body, talk with your leader about the alternative requirements Scouting America offers.'])
 

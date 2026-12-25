@@ -74,14 +74,17 @@ def RESULT(label, calc, w=4, money=False):
     return '<div class="f" style="--w:%d"><span>%s</span>%s</div>' % (w, rich(label), OUTPUT(calc, money, not calc.startswith('n ')))
 
 
-def T(key, cols, rows, more=False, foot=None, h=None, first='', num=False, caption=None):
+def T(key, cols, rows, more=False, foot=None, h=None, first='', num=False, caption=None, grid=False):
     """A table. cols: (name, key, width in percent, kind) with kind text, num, check, or ('calc', 'chain'[, 'money']).
     rows: a number of blank rows, or a list of row names (a name may be 'Name|small note').
     first: heading over the row names. more: an "Add a row" button. num: number the blank rows.
+    grid: stay a table on phones too (it scrolls sideways) instead of one box per row. Good for long logs.
     foot: list of cells for a totals row, each text or a ready-made output; the first cell is the label."""
     named = not isinstance(rows, int)
     used = sum(c[2] for c in cols)
-    o = ['<table class="tb"%s>' % (' style="--h:%s"' % h if h else '')]
+    o = ['<table class="tb%s"%s>' % (' grid' if grid else '', ' style="--h:%s"' % h if h else '')]
+    if grid:
+        o.insert(0, '<div class="scroll" tabindex="0" role="group" aria-label="Table: %s">' % esc(first or key))
     if caption:
         o.append('<caption>%s</caption>' % rich(caption))
     o.append('<colgroup>')
@@ -119,7 +122,7 @@ def T(key, cols, rows, more=False, foot=None, h=None, first='', num=False, capti
         n = len(cols) + (1 if named or num else 0)
         span = n - len(foot) + 1
         o.append('<tfoot><tr><th scope="row" colspan="%d">%s</th>%s</tr></tfoot>' % (span, foot[0], ''.join('<td>%s</td>' % c for c in foot[1:])))
-    o.append('</table>')
+    o.append('</table>' + ('</div>' if grid else ''))
     if more:
         o.append('<p class="more"><button type="button" data-more="%s">Add a row</button></p>' % key)
     return ''.join(o)

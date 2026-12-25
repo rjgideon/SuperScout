@@ -109,19 +109,21 @@
 .sheet-list li a{font-weight:600}
 .sheet-list .act-kind{font-size:15.5px;color:var(--muted)}
 .official li{margin:0 0 8px}
-@media (max-width:700px){
+/* screen only: a phone must not carry this one-box-per-row layout onto paper */
+@media screen and (max-width:700px){
+ .grid{min-width:700px}.grid tbody th,.grid thead th:first-child{position:sticky;left:0;z-index:1}
  .paper{padding:18px 14px;border-radius:0}.sheet-wrap{padding:16px 0 40px}
  .paper .top{display:block}.paper .mark{text-align:left;margin-top:6px}
  .f{grid-column:1/-1}.half{display:block}.paper ul.plain{columns:1}.ticks{grid-template-columns:1fr}
- .tb:not(.days):not(.weeks),.tb:not(.days):not(.weeks) tbody,.tb:not(.days):not(.weeks) tr,.tb:not(.days):not(.weeks) td,.tb:not(.days):not(.weeks) tbody th,.tb:not(.days):not(.weeks) tfoot,.tb:not(.days):not(.weeks) tfoot th{display:block;width:auto}
- .tb:not(.days):not(.weeks) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
- .tb:not(.days):not(.weeks) tr{border:1.5px solid var(--rule);border-radius:8px;margin:0 0 12px;overflow:hidden}
- .tb:not(.days):not(.weeks) td{border:0;border-top:1px solid var(--line);padding:4px 8px;text-align:left}
- .tb:not(.days):not(.weeks) tbody th{border:0}
- .tb:not(.days):not(.weeks) td::before{content:attr(data-l);display:block;font-size:13.5px;font-weight:700;color:var(--green)}
- .tb:not(.days):not(.weeks) td.c{display:flex;align-items:center;justify-content:space-between}
+ .tb:not(.days):not(.weeks):not(.grid),.tb:not(.days):not(.weeks):not(.grid) tbody,.tb:not(.days):not(.weeks):not(.grid) tr,.tb:not(.days):not(.weeks):not(.grid) td,.tb:not(.days):not(.weeks):not(.grid) tbody th,.tb:not(.days):not(.weeks):not(.grid) tfoot,.tb:not(.days):not(.weeks):not(.grid) tfoot th{display:block;width:auto}
+ .tb:not(.days):not(.weeks):not(.grid) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .tb:not(.days):not(.weeks):not(.grid) tr{border:1.5px solid var(--rule);border-radius:8px;margin:0 0 12px;overflow:hidden}
+ .tb:not(.days):not(.weeks):not(.grid) td{border:0;border-top:1px solid var(--line);padding:4px 8px;text-align:left}
+ .tb:not(.days):not(.weeks):not(.grid) tbody th{border:0}
+ .tb:not(.days):not(.weeks):not(.grid) td::before{content:attr(data-l);display:block;font-size:13.5px;font-weight:700;color:var(--green)}
+ .tb:not(.days):not(.weeks):not(.grid) td.c{display:flex;align-items:center;justify-content:space-between}
  .paper .tb .g>textarea,.paper .tb .g::after,.paper .tb input:not([type=checkbox]){font-size:16px}
- .tb:not(.days):not(.weeks) .g>textarea,.paper .tb:not(.days):not(.weeks) input:not([type=checkbox]){background:#FCFBF7;border-bottom:1.5px solid var(--rule)}
+ .tb:not(.days):not(.weeks):not(.grid) .g>textarea,.paper .tb:not(.days):not(.weeks):not(.grid) input:not([type=checkbox]){background:#FCFBF7;border-bottom:1.5px solid var(--rule)}
  .days tbody th,.days thead th:first-child,.weeks tbody th,.weeks thead th:first-child{width:130px}
 }
 @media print{
@@ -158,6 +160,7 @@
  .paper .weeks input:not([type=checkbox]),.weeks output{font-size:9pt;padding:3px 1px;min-height:.235in}
  .weeks .g::after,.days .g::after{font-size:9.5pt;line-height:1.15;min-height:.23in;padding:3px 5px}
  .tb tbody th{line-height:1.2}.weeks .echo,.days .echo{line-height:1.15}
+ .grid .g::after{font-size:10pt;line-height:1.15;padding:2px 4px}.grid tbody th{padding:2px 5px}.grid thead th{padding:3px 4px}
  .ticks label{font-size:10.5pt}.tb tfoot th,.tb tfoot td{padding:3px 5px}
  .blank .g::after{content:" "}
  .blank .paper input:not([type=checkbox]),.blank .paper output,.blank .echo,.blank .days thead small{color:transparent!important}
