@@ -92,7 +92,7 @@
       { need: 'lukewarm', ask: 'How do you warm the fingers?', say: 'Soak them in warm water, about 99 to 104\u00b0F, which feels like body temperature and not hot, until the feeling, warmth and usual color come back. It will sting.' },
       { need: 'dressing', ask: 'They\u2019re warm and soft again, and sore.', say: 'Loosely cover with dry, clean gauze, and put some between the fingers.' },
       { need: 'adult', ask: 'Are you done?', say: 'Have a professional look at frostbite. Blisters, skin that has turned hard and black, or signs of hypothermia mean call 911.' }],
-    after: 'If there\u2019s any chance the skin could freeze again, wait to thaw it. Freezing twice does far more damage. No water? Use warm skin, like an armpit. Color changes can be hard to see on brown or black skin, so go by numb, cold, hard and waxy.', src: rc('frostbite', 'frostbite') + '; ' + a('Mayo Clinic: frostbite', 'https://www.mayoclinic.org/diseases-conditions/frostbite/symptoms-causes/syc-20372656') };
+    after: 'If there\u2019s any chance the skin could freeze again, wait to thaw it. Freezing twice does far more damage. No water? Use warm skin, like an armpit. Color changes can be hard to see on darker skin tones, so go by numb, cold, hard and waxy.', src: rc('frostbite', 'frostbite') + '; ' + a('Mayo Clinic: frostbite', 'https://www.mayoclinic.org/diseases-conditions/frostbite/symptoms-causes/syc-20372656') };
 
   C.sunburn = { name: 'Sunburn', title: 'Forgot the sunscreen', story: 'After a day on the lake, a Scout\u2019s face feels hot, tight and sore. No fever, no blisters.',
     tools: ['shade', 'wetcloth', 'aloe', 'sips', 'moresun', 'butter', 'ice', 'rub'],
@@ -102,7 +102,7 @@
       { need: 'wetcloth', name: 'Cool, wet cloth', ask: 'It feels hot.', say: 'Lay a cloth soaked in cool tap water on the skin for about 10 minutes, several times a day.' },
       { need: 'aloe', ask: 'What soothes it?', say: 'Aloe or a plain lotion without alcohol helps.' },
       { need: 'sips', name: 'Extra water', ask: 'And from the inside?', say: 'Sunburn dries you out, so drink extra water for the next day.' }],
-    after: 'Get medical help for large blisters, fever, chills, confusion or signs of infection. People of every skin color can burn. On light skin it looks pink or red, but on brown or black skin you may see no change, so go by heat and pain. Next time: sunscreen, hat, shirt and shade.', src: a('Mayo Clinic: sunburn', MC + 'first-aid-sunburn/basics/art-20056643') + '; ' + a('NHS: sunburn', 'https://www.nhs.uk/conditions/sunburn/') };
+    after: 'Get medical help for large blisters, fever, chills, confusion or signs of infection. People of every skin color can burn. On light skin it looks pink or red, but on darker skin tones you may see no change, so go by heat and pain. Next time: sunscreen, hat, shirt and shade.', src: a('Mayo Clinic: sunburn', MC + 'first-aid-sunburn/basics/art-20056643') + '; ' + a('NHS: sunburn', 'https://www.nhs.uk/conditions/sunburn/') };
 
   C.choke = { name: 'Choking', title: 'Hot dog trouble', story: 'At lunch a Scout stands up suddenly, hands at their throat. No sound is coming out.',
     tools: ['asks', 'phone', 'backblows', 'thrusts', 'drinkwater', 'liedown', 'wait', 'leanback'], no: { liedown: 'Keep them standing while they\u2019re awake. Lying down is for CPR if they pass out.', wait: 'If they could cough or talk, you\u2019d let them cough. Silence means the airway is blocked. Act now.', leanback: 'Leaning back lets the food slide deeper.', drinkwater: 'Water can\u2019t get past the blockage and could make it worse.' },
@@ -195,7 +195,7 @@
       { need: 'liedown', ask: 'Position?', say: 'Help them lie flat on their back.' },
       { need: 'blanket', ask: 'They\u2019re cold and clammy.', say: 'Keep them from getting chilled, under them as well as on top. Don\u2019t overheat them.' },
       { need: 'keepcalm', ask: 'Until help arrives?', say: 'Stay, talk calmly and keep checking breathing. Fear and pain make shock worse.' }],
-    after: 'Skin in shock can look pale, gray or bluish. On brown or black skin, look inside the lips and at the palms and the soles of the feet. Shock can follow bleeding, a bad burn, an allergic reaction or a serious illness. Treat the cause if you can, such as pressing on a wound.', src: rc('shock', 'shock') + '; ' + a('St John Ambulance: shock', 'https://www.sja.org.uk/first-aid-advice/shock/') };
+    after: 'Skin in shock can look pale, gray or bluish. On darker skin tones, look inside the lips and at the palms and the soles of the feet. Shock can follow bleeding, a bad burn, an allergic reaction or a serious illness. Treat the cause if you can, such as pressing on a wound.', src: rc('shock', 'shock') + '; ' + a('St John Ambulance: shock', 'https://www.sja.org.uk/first-aid-advice/shock/') };
 
   C.dehyd = { name: 'Dehydration', title: 'Empty bottle since breakfast', story: 'A Scout is thirsty and cranky with a dry mouth. They say their urine is dark. They\u2019re alert.',
     tools: ['shade', 'sips', 'rest', 'chug', 'salt', 'walkoff', 'leanback'], no: { walkoff: 'They\u2019ll sweat out even more.', leanback: 'That won\u2019t help here.' },
@@ -327,7 +327,7 @@
 
   function game(ids) { return ids.map(function (k) { return C[k]; }); }
   SS.cases = C;
-  var NOTE = 'Skin gives clues, but they look different on different people. Feel for heat, cold and swelling, and ask what hurts. On brown or black skin, check for a gray or blue color inside the lips, on the palms and on the soles of the feet.';
+  var NOTE = 'Skin gives clues, but they look different on different people. Feel for heat, cold and swelling, and ask what hurts. On darker skin tones, check for a gray or blue color inside the lips, on the palms and on the soles of the feet.';
   SS.add('fa-everyday', SS.sim({ title: 'Trail medic: everyday injuries', kind: 'First aid simulation', note: NOTE, intro: 'Ten patients need you. Pick what to do, in the right order, and watch what happens. Wrong moves lower your care quality.', tools: SS.tools, scenes: game(['scrape', 'blister', 'burn', 'sting', 'tick', 'snake', 'nose', 'frost', 'sunburn', 'choke']) }));
   SS.add('fa-serious', SS.sim({ title: 'Trail medic: tougher cases', kind: 'First aid simulation', note: NOTE, intro: 'These patients need quick thinking. Read the signs, then act in the right order.', tools: SS.tools, scenes: game(['eye', 'bite', 'nail', 'hook', 'burn2', 'heatex', 'heatst', 'shock', 'dehyd', 'hypo', 'hyper']) }));
   SS.add('fa-hurry', SS.sim({ title: 'Hurry cases', kind: 'Emergency simulation', note: NOTE, intro: 'Four emergencies where minutes matter. What do you do first?', tools: SS.tools, scenes: game(['nobreath', 'stroke', 'bleed', 'poison']) }));
