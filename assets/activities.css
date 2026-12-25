@@ -10,3 +10,5 @@
 .find-note{margin:14px 0 0;font-size:15.5px;color:var(--muted)}
 .act-kind{padding-right:4px}
 @media print{.finder .search,.finder .chips,.find-label,.topic-select,#act-clear{display:none}}
+/* on a phone, a shorter title band so the filters show sooner */
+@media (max-width:640px){[data-activities] .guide-head{padding:14px 0 18px}[data-activities] .crumbs{margin:0 0 10px}[data-activities] .guide-title .emblem{width:60px;height:60px}[data-activities] .guide-title .emblem svg{width:32px;height:32px}[data-activities] .guide-head .eyebrow{display:none}[data-activities] .guide-head .lead{margin:10px 0 12px;font-size:17px;line-height:1.45}.finder{padding:22px 0}.finder .search,.finder .chips,.topic-select{margin-bottom:14px}}
