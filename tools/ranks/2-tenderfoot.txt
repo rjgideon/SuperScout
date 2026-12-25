@@ -88,7 +88,7 @@ Eating together builds teamwork and friendship. It is when the patrol talks over
 
 @item 3a | Use a square knot
 @todo demonstrate a practical use of the square knot.
-!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Diagrams of a square knot, two half-hitches around a post and a taut-line hitch on a tent stake line" loading="lazy"><figcaption>You need all three knots for Tenderfoot.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Three knots. In the square knot, two ropes make two loops that hold each other, and each end lies beside its own rope. In the two half-hitches and the taut-line hitch, the rope crosses the front of a wooden post, comes back behind it, and is tied around its own long part, so the post stands through the loop" loading="lazy"><figcaption>You need all three knots for Tenderfoot.</figcaption></figure>
 Good uses: tying a triangle bandage sling, closing a stuff sack, tying two equal-size ropes together for a light job. It is not safe for heavy loads or climbing, because it can slip.
 @show
 - Tie one around something real: a triangle bandage sling on a friend, a bundle of kindling or a stuff sack.

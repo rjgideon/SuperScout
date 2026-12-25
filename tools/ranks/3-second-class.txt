@@ -31,7 +31,7 @@ Have one real example from your outings for each.
 @item 1c | Choose a patrol site
 @todo on a campout, pick a site for your patrol and recommend it to your patrol leader, senior patrol leader or troop guide. Explain what to think about when picking a site and where to put tents.
 - **Safety:** no dead branches overhead, not in a dry streambed or low area that floods, away from cliffs.
-- **Ground:** flat, high, and durable (already-used sites, gravel, dry grass).
+- **Ground:** flat, high, and durable (a flat dirt patch that other campers have already worn, or dry grass).
 - **Water and bathroom:** within a reasonable walk, but tents at least 200 feet from lakes and streams.
 - **Weather:** shelter from wind; think about where the morning sun will hit.
 - **Others:** space from other groups for privacy and quiet.

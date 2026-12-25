@@ -49,12 +49,14 @@ Scout spirit means living the Oath and Law every day, not only at troop meetings
 
 @item 1c | Scout sign, salute and handshake
 @todo demonstrate the Scout sign, salute and handshake, and explain when to use each.
-- **Scout sign:** raise your right hand, palm forward, with your upper arm level and your forearm straight up. Hold three middle fingers up, thumb holding down the little finger. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
-- **Scout salute:** same hand shape, but touch your fingertips to your eyebrow or the brim of your hat. Use it to salute the U.S. flag when you are in uniform.
+- **Scout sign:** raise your right arm to shoulder height, elbow bent square, palm forward. Hold your three middle fingers up and together, and cover the nail of your little finger with your thumb. The three fingers stand for the three parts of the Oath. Use it when you say the Oath or Law, and when a leader raises it to ask for quiet.
+- **Scout salute:** same hand shape, but bring it up palm down until your first finger touches the tip of your right eyebrow or the brim of your hat. Use it to salute the U.S. flag when you are in uniform.
 - **Scout handshake:** shake with your **left** hand, the hand closest to your heart, as a sign of friendship. Use it to greet other Scouts and leaders.
+!html <figure class="fig"><img src="assets/fig/scout-sign-salute.svg" alt="Left: a Scout making the Scout sign. The right upper arm is level, the elbow is bent square and the palm faces forward. A close look shows the three middle fingers up and together, with the thumb covering the nail of the little finger. Right: a Scout saluting with the same hand shape, first finger at the tip of the right eyebrow. A close look shows the finger touching the brim of a cap" loading="lazy"><figcaption>The sign and the salute use the same right hand. Shake hands with your left.</figcaption></figure>
 !play r-sign
 @q When do you use the Scout salute?
 @a To salute the U.S. flag, for example during a flag ceremony or the Pledge of Allegiance, when you are in uniform.
+@src Scouting America: sign, salute and handshake | https://www.scouting.org/cub-scout-activities/scouts-bsa-sign-salute-and-handshake/
 @show
 - Stand up and make the sign, then the salute, then shake hands with a partner. Remember, it's the left hand.
 - Check yourself in a mirror: three fingers up, thumb over the little finger.
@@ -62,6 +64,7 @@ Scout spirit means living the Oath and Law every day, not only at troop meetings
 
 @item 1d | The First Class badge
 @todo describe the First Class Scout badge, explain what each part stands for, and tell why it matters.
+!html <figure class="fig"><img src="assets/fig/first-class-badge.svg" alt="The First Class badge as drawn in 1911, with five parts pointed out. 1: the fleur-de-lis, a shape with three points. 2: the two stars. 3: the eagle and shield. 4: the scroll that says Be Prepared, with its ends turned up. 5: the knot hanging below the scroll" loading="lazy"><figcaption>This drawing comes from the 1911 Boy Scouts Handbook, which is out of copyright. We added the color and labels. Today’s badge has the same five parts, but its artwork is different, so look at the one in your handbook too.</figcaption></figure>
 - **Fleur-de-lis (three-pointed shape):** the north point on a compass. It shows a Scout can find the right way. The three points stand for the three parts of the Oath.
 - **Two stars:** truth and knowledge.
 - **Eagle and shield:** freedom and being ready to defend it.
@@ -70,6 +73,8 @@ Scout spirit means living the Oath and Law every day, not only at troop meetings
 It matters because First Class is the goal of your first year or so in Scouting. When you earn it, you have the outdoor skills to take care of yourself and others.
 @q Why is the scroll turned up at the ends?
 @a To look like a smile: a Scout does their duty cheerfully.
+@src Scouting America: what the parts of the badge mean (Scouting Adventure 1D) | https://www.scouting.org/wp-content/uploads/2019/03/03-The-Philmont-Cub-Scout-Roundtable-Supplements-October-2018.pdf
+@src Boy Scouts Handbook, 1911 (Project Gutenberg) | https://www.gutenberg.org/ebooks/29558
 
 @item 1e | Outdoor Code and Leave No Trace
 @todo say the Outdoor Code from memory, list the seven Leave No Trace principles, and explain how the two are different.
@@ -168,12 +173,13 @@ A name, flag and yell give your patrol an identity. They help you feel like a te
 
 @item 4a | Square knot, two half-hitches and taut-line hitch
 @todo show how to tie a square knot, two half-hitches and a taut-line hitch, and explain how each is used.
-!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Diagrams of a square knot, two half-hitches around a post and a taut-line hitch on a tent stake line" loading="lazy"><figcaption>Practice with two different colors of rope.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-basic.svg" alt="Three knots. In the square knot, two ropes make two loops that hold each other, and each end lies beside its own rope. In the two half-hitches and the taut-line hitch, the rope crosses the front of a wooden post, comes back behind it, and is tied around its own long part, so the post stands through the loop" loading="lazy"><figcaption>Practice with two different colors of rope.</figcaption></figure>
 | Knot | What it does | Example |
 | Square knot | Joins two ropes of the same size | Tying a bandage or a bundle of firewood |
 | Two half-hitches | Ties a rope to a post or ring | Tying a dining fly line to a tree |
 | Taut-line hitch | A loop you can slide to tighten or loosen | Tent guylines |
-Square knot memory trick: right over left and under, then left over right and under. If it looks lumpy and twisted, you tied a granny knot.
+Square knot memory trick: right over left and under, then left over right and under. If it looks twisted and the ends stick out, you tied a granny knot.
+!html <figure class="fig"><img src="assets/fig/knots-granny.svg" alt="A square knot and a granny knot side by side. In the square knot, the blue loop passes over both red strands and each end lies flat beside its own rope. In the granny knot, the blue loop passes over one red strand and under the other, and both ends stick out to the side" loading="lazy"><figcaption>Follow the blue loop to tell them apart.</figcaption></figure>
 !play r-square
 !play r-whichknot
 !play p-hitches

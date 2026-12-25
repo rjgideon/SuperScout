@@ -56,7 +56,29 @@
     return '<path transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + a.toFixed(1) + ')" d="M' + -r + ' ' + (-h * 0.1) + 'Q' + -r + ' ' + -h * 0.52 + ' 0 ' + -h * 0.55 + 'Q' + r + ' ' + -h * 0.52 + ' ' + r + ' ' + (-h * 0.1) + 'Q' + r * 1.02 + ' ' + h * 0.46 + ' 0 ' + h * 0.48 + 'Q' + -r * 1.02 + ' ' + h * 0.46 + ' ' + -r + ' ' + (-h * 0.1) + 'z" fill="' + c + '" stroke="' + mix(skin, dark(skin), 0.55) + '" stroke-width="1.2"/>';
   }
   A.nail = nail;
+  /* The hand for the Scout sign and salute: three middle fingers up and together, the thumb covering the nail of the little finger. */
+  function scoutHand(skin, o) {
+    var back = o.side === 'back', s = back ? skin : A.palmside(skin), d = dark(s), z = 1 / (o.k || 1), arm = o.arm || 0, F = FINGERS.slice(0, 3).map(function (f, i) { return finger(f, [-0.33, 0, -0.55][i], 1); });
+    var palm = 'M-33 ' + arm + 'L-33 4Q-34 -14 -44 -34Q-54 -58 -53 -88Q-53 -112 -50 -126Q-38 -136 -24 -132Q-10 -142 3 -134Q17 -140 29 -128Q' + (back ? '48 -128 55 -110' : '40 -126 50 -112') + 'Q58 -92 55 -66Q52 -32 38 -10Q34 -2 34 6L34 ' + arm + 'z';
+    var pinky = spline([[30, -112], [36, -124], [48, -124], [56, -110], [54, -92], [46, -76], [36, -62], [25, -58], [18, -66], [20, -80], [26, -96]]);
+    var thumb = spline([[-33, 4], [-46, -26], [-56, -54], [-44, -76], [-24, -84], [0, -88], [22, -92], [36, -92], [43, -82], [39, -70], [24, -65], [4, -62], [-9, -52], [-14, -36], [-17, -14], [-20, 4]]);
+    var edge = ' stroke="' + d + '" stroke-width="' + 5 * z + '" stroke-linejoin="round"', thin = ' stroke="' + d + '" stroke-width="' + 2 * z + '"', g = [palm].concat(back ? ['M-33 0Q-46 -20 -58 -46Q-62 -66 -52 -84L-30 -40z'] : []).concat(F.map(function (f) { return f.d; })).map(function (p) { return '<path d="' + p + '"' + edge + '/>'; }).join('');
+    F.forEach(function (f) { g += '<path d="' + f.d + '"' + thin + '/>'; });
+    if (back) g += '<path d="M-33 0Q-46 -20 -58 -46Q-62 -66 -52 -84L-30 -40z"/>';
+    g += '<path d="' + palm + '"/>';
+    var line = '<g fill="none" stroke="' + d + '" stroke-linecap="round" stroke-width="' + Math.min(2 * z, 3) + '" opacity=".5">';
+    if (back) {
+      if (!o.plain) { g += line; F.forEach(function (f) { g += '<path d="' + cross(f, 0.4, 0.2, 0.02) + cross(f, 0.46, 0.24, -0.02) + cross(f, 0.72, 0.16, 0.012) + '"/><path d="' + cross(f, -0.13, 0.26, 0.07) + '" opacity=".7"/>'; }); g += '<path d="M34 -118Q44 -122 51 -110"/><path d="M-46 -92Q-42 -74 -46 -58"/></g>'; F.forEach(function (f) { var p = f.at(0.875, 0); g += nail(p[0], p[1], f.a, f.w * 0.5, f.w * 0.62, s); }); }
+      return '<g fill="' + s + '">' + g + '</g>';
+    }
+    if (!o.plain) { g += line; F.forEach(function (f) { g += '<path d="' + cross(f, 0.05, 0.36, -0.03) + cross(f, 0.43, 0.36, -0.025) + cross(f, 0.73, 0.32, -0.02) + '"/>'; }); g += '<path d="M-46 -98Q-14 -104 14 -100"/><path d="M-20 -14Q-10 -34 6 -48" opacity=".7"/><path d="M-26 4Q0 10 27 3" opacity=".7"/></g>'; }
+    g += '<path d="' + pinky + '"' + edge + '/><path d="' + pinky + '"/>';
+    g += '<path d="' + thumb + '"' + edge + '/><path d="' + thumb + '"/><path d="M-31 -10L-31 12L-10 12L-14 -14z"/>';
+    if (!o.plain) g += line + '<path d="M-14 -84Q-10 -74 -12 -62M42 -120Q48 -112 46 -102"/></g>' + nail(28, -80.5, 86, 13.5, 17, s);
+    return '<g fill="' + s + '">' + g + '</g>';
+  }
   A.hand = function (skin, o) {
+    if (o && o.pose === 'scout') return scoutHand(skin, o);
     o = o || {}; var tuck = !!o.pose && o.pose !== 'open', shut = o.pose === 'fist' || o.pose === 'grip', back = tuck || o.side === 'back', s = o.glove || (back ? skin : A.palmside(skin)), d = dark(s), sp = o.spread == null ? 1 : o.spread, arm = o.arm || 0, bare = o.plain || o.glove, z = 1 / (o.k || 1);
         var F = FINGERS.map(function (f, i) { var lean = o.pose === 'vee' ? [1.9, -5, 1, 1][i] : tuck ? [0.3, 0.6, 1, 1][i] : 0.35 + 0.65 * sp; return finger(f, shut ? 0.4 : lean, o.pose === 'grip' ? 0.5 : shut || (tuck && i > 1) ? 0.27 : 1); });
     var out = sp;
@@ -451,3 +473,41 @@
   tool('squeeze', 'Wait until tomorrow', '<circle cx="24" cy="25" r="16" fill="#fff"/><path d="M24 15v10l-7 5"/>', 'Don\u2019t wait on this one.');
   tool('keepcalm', 'Stay with them, reassure', '<circle cx="16" cy="14" r="6" fill="#F2C9A5"/><circle cx="33" cy="14" r="6" fill="#8A5A3B"/><path d="M6 40q0-16 10-16 6 0 8 6 3-6 9-6 9 0 9 16z" fill="#4A6B8A"/>');
 })();
+/* Ropes. A rope is one smooth line through points; draw it piece by piece, lowest piece first, so overs and unders are real. */
+(function (A) {
+  A.ropeLine = function (p, a, b, ext) {
+    var out = [], N = 14, e = ext || [0, 0];
+    function piece(i, k) {
+      var p0 = p[i - 1] || p[i], p1 = p[i], p2 = p[i + 1], p3 = p[i + 2] || p2, t = k / N, L = Math.hypot(p2[0] - p1[0], p2[1] - p1[1]);
+      function tan(u, v) { var d = Math.hypot(v[0] - u[0], v[1] - u[1]) || 1; return [(v[0] - u[0]) / d * L * 0.9, (v[1] - u[1]) / d * L * 0.9]; }
+      var m1 = tan(p0, p2), m2 = tan(p1, p3), t2 = t * t, t3 = t2 * t;
+      out.push([0, 1].map(function (q) { return ((2 * t3 - 3 * t2 + 1) * p1[q] + (t3 - 2 * t2 + t) * m1[q] + (-2 * t3 + 3 * t2) * p2[q] + (t3 - t2) * m2[q]).toFixed(1); }).join(" "));
+    }
+    if (e[0] && a > 0) piece(a - 1, N - 1);
+    for (var i = a; i < b; i++) for (var k = i > a ? 1 : 0; k <= N; k++) piece(i, k);
+    if (e[1] && b < p.length - 1) piece(b, 1);
+    return "M" + out.join("L");
+  };
+  A.rope = function (d, col, w) {
+    return '<g fill="none" stroke-linejoin="round" stroke-linecap="butt"><path d="' + d + '" stroke="#2B2F33" stroke-width="' + (w + 4) + '"/><path d="' + d + '" stroke="' + col + '" stroke-width="' + w + '"/></g>';
+  };
+  /* the whipped tip of a rope, so nobody has to guess which part is the end */
+  A.ropeTip = function (x, y, deg, w) { return '<g transform="translate(' + x + " " + y + ") rotate(" + deg + ')"><rect x="-13" y="' + (-w / 2 - 2) + '" width="15" height="' + (w + 4) + '" rx="4" fill="#FFF6DF" stroke="#2B2F33" stroke-width="2"/><path d="M-8.500 ' + -w / 2 + "V" + w / 2 + "M-3.500 " + -w / 2 + "V" + w / 2 + '" stroke="#2B2F33" stroke-width="1.3"/></g>'; };
+  /* Two ropes tied with two crossings, in a 520 by 210 space. first and second are "R" (right over left) or "L" (left over right).
+     The bottom three crossings come from the first move and the top three from the second.
+     Different moves make a square knot, the same move twice makes a granny. */
+  A.twoCrossings = function (first, second, o) {
+    o = o || {}; var R = o.red || "#C8453A", B = o.blue || "#2F6FA8", w = o.w || 15, granny = first === second, half = !second;
+    var red = half ? [[-10, 158], [96, 158], [168, 128], [214, 100], [260, 128], [306, 156], [352, 128], [398, 92], [430, 58], [446, 18]]
+      : [[-10, 125], [110, 125], [200, 124], [260, 145], [318, 166], [356, 150], [368, 105], [356, 60], [318, 44], [260, 65]].concat(granny ? [[216, 84], [182, 78], [154, 50], [140, 14]] : [[200, 86], [110, 86], [22, 86]]);
+    var blue = red.map(function (p) { return [520 - p[0], p[1]]; }), n = red.length - 1;
+    var cut = half ? [[0, 3], [3, 5], [5, n]] : [[0, 2], [2, 4], [4, 6], [6, 8], [8, 10], [10, n]];
+    var b = first === "R" ? [0, 2, 0] : [2, 0, 2], t = second === "R" ? [2, 0, 2] : [0, 2, 0], z = half ? b : b.concat(t), lo = "", hi = "", mid = "";
+    cut.forEach(function (c, i) {
+      var e = [i, i < cut.length - 1], s = A.rope(A.ropeLine(red, c[0], c[1], e), R, w); if (z[i]) hi += s; else lo += s;
+      mid += A.rope(A.ropeLine(blue, c[0], c[1], e), B, w);
+    });
+    function tip(p) { var a = p[n - 1], q = p[n]; return A.ropeTip(q[0], q[1], (Math.atan2(q[1] - a[1], q[0] - a[0]) * 180 / Math.PI).toFixed(1), w); }
+    return lo + mid + hi + tip(red) + tip(blue);
+  };
+})(window.SS.art);

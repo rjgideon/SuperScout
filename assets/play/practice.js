@@ -87,44 +87,28 @@
   };
 
   // ---------- rope pictures ----------
-  /* a rope is one smooth line through points; each part sits at its own height, so overs and unders are real */
-  function spline(p, a, b) {
-    var out = [], N = 14;
-    for (var i = a; i < b; i++) {
-      var p0 = p[i - 1] || p[i], p1 = p[i], p2 = p[i + 1], p3 = p[i + 2] || p2;
-      for (var k = 0; k <= N; k++) {
-        if (k === 0 && i > a) continue;
-        var t = k / N, L = Math.hypot(p2[0] - p1[0], p2[1] - p1[1]);
-        function tan(u, v) { var d = Math.hypot(v[0] - u[0], v[1] - u[1]) || 1; return [(v[0] - u[0]) / d * L * 0.9, (v[1] - u[1]) / d * L * 0.9]; }
-        var m1 = tan(p0, p2), m2 = tan(p1, p3), t2 = t * t, t3 = t2 * t;
-        out.push([0, 1].map(function (q) { return ((2 * t3 - 3 * t2 + 1) * p1[q] + (t3 - 2 * t2 + t) * m1[q] + (-2 * t3 + 3 * t2) * p2[q] + (t3 - t2) * m2[q]).toFixed(1); }).join(" "));
-      }
-    }
-    return "M" + out.join("L");
-  }
-  function cord(d, col, w, tip) {
-    return '<g fill="none" stroke-linejoin="round" stroke-linecap="' + (tip ? "round" : "butt") + '"><path d="' + d + '" stroke="#2B2F33" stroke-width="' + (w + 4) + '"/><path d="' + d + '" stroke="' + col + '" stroke-width="' + w + '"/></g>';
-  }
   var TAN = "#D9B56A", RED = "#C0392B";
   /* k: {w,h,wide,back:[svg under everything],mid:{z:svg},pts,parts:[[from,to,z,stage]],say:[caption per stage]} */
   function knot(k, n) {
     var items = (k.solid || []).map(function (s) { return { z: s[0], s: s[1] }; });
-    k.parts.forEach(function (q) { if (q[3] <= n) items.push({ z: q[2], s: cord(spline(k.pts, q[0], q[1]), q[3] === n && n ? RED : TAN, k.wide || 13) }); });
+    k.parts.forEach(function (q) { if (q[3] <= n) items.push({ z: q[2], s: SS.art.rope(SS.art.ropeLine(k.pts, q[0], q[1], [1, k.parts.some(function (r) { return r[0] === q[1] && r[3] <= n; })]), q[3] === n && n ? RED : TAN, k.wide || 13) }); });
     items.sort(function (a, b) { return a.z - b.z; });
     return '<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg"><rect width="480" height="300" fill="#F7F5EF"/>' + items.map(function (x) { return x.s; }).join("") + (k.say && k.say[n] ? '<rect y="264" width="480" height="36" fill="#F7F5EF"/><text x="240" y="288" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#1B1F1D">' + k.say[n] + "</text>" : "") + "</svg>";
   }
   function wood(x, y, w, hh) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + hh + '" rx="6" fill="#8B5A2B" stroke="#4E3115" stroke-width="3"/>'; }
+  /* a round post standing up: the top shows its cut end, so the rope can be seen to go around it */
+  function post(x, w) { var c = x + w / 2, r = w / 2; return '<path d="M' + x + " 22V252Q" + c + " 264 " + (x + w) + " 252V22z\" fill=\"#8B5A2B\" stroke=\"#4E3115\" stroke-width=\"3\"/><path d=\"M" + (x + w - 9) + " 28V250M" + (x + w - 17) + " 60V236\" stroke=\"#6E4420\" stroke-width=\"3\" fill=\"none\"/><path d=\"M" + (x + 8) + " 30V248\" stroke=\"#A9743C\" stroke-width=\"3\" fill=\"none\"/><ellipse cx=\"" + c + "\" cy=\"22\" rx=\"" + r + "\" ry=\"9\" fill=\"#D9AE76\" stroke=\"#4E3115\" stroke-width=\"3\"/><ellipse cx=\"" + c + "\" cy=\"22\" rx=\"" + r * 0.5 + "\" ry=\"4\" fill=\"none\" stroke=\"#9A6A35\" stroke-width=\"1.5\"/>"; }
   var KN = SS.knots = {
-    half: { solid: [[0, wood(378, 10, 42, 250)]], pts: [[-20, 90], [200, 90], [370, 90], [420, 94], [440, 120], [420, 148], [370, 152], [275, 152], [240, 138], [226, 90], [238, 56], [258, 58], [267, 90], [267, 124], [262, 156], [242, 190], [200, 196], [166, 176], [150, 90], [162, 56], [182, 58], [191, 90], [192, 130], [190, 196], [184, 246]],
-      parts: [[0, 4, 1, 0], [4, 5, -1, 0], [5, 7, 1, 0], [7, 11, 3, 1], [11, 13, 0, 1], [13, 16, 4, 2], [16, 20, 3, 3], [20, 22, 0, 3], [22, 24, 4, 4]],
-      say: ["Around the post and back", "Over the line and behind it", "Out through the gap: one half-hitch", "Again, the same way", "Out through its own gap: two half-hitches"] },
-    taut: { solid: [[0, wood(404, 10, 30, 250)]], pts: [[-20, 90], [200, 90], [396, 90], [434, 94], [452, 120], [434, 148], [396, 152], [260, 152], [230, 138], [220, 90], [230, 56], [248, 58], [255, 90], [260, 114], [274, 116], [283, 90], [293, 56], [311, 58], [318, 90], [320, 122], [314, 156], [290, 190], [205, 198], [170, 178], [152, 90], [162, 56], [182, 58], [190, 90], [192, 130], [190, 198], [184, 248]],
-      parts: [[0, 4, 1, 0], [4, 5, -1, 0], [5, 7, 1, 0], [7, 11, 3, 1], [11, 13, 0, 1], [13, 17, 3, 2], [17, 19, 0, 2], [19, 22, 4, 3], [22, 26, 3, 4], [26, 28, 0, 4], [28, 30, 4, 5]],
-      say: ["Around the stake and back", "First wrap, inside the loop", "Second wrap, inside the loop", "Bring the end out of the loop", "One more wrap, outside the loop", "Out through its own gap: taut-line hitch"] },
+    half: { solid: [[0, post(362, 56)]], pts: [[-20, 90], [200, 90], [352, 90], [424, 95], [446, 121], [424, 147], [344, 152], [275, 152], [240, 138], [226, 90], [238, 56], [258, 58], [267, 90], [267, 124], [262, 156], [242, 190], [200, 196], [166, 176], [150, 90], [162, 56], [182, 58], [191, 90], [192, 130], [190, 196], [184, 246]],
+      parts: [[0, 4, 1, 0], [4, 6, -1, 0], [6, 7, 1, 0], [7, 11, 3, 1], [11, 13, 0, 1], [13, 16, 4, 2], [16, 20, 3, 3], [20, 22, 0, 3], [22, 24, 4, 4]],
+      say: ["Across the front of the post, back behind it", "Over the line and behind it", "Out through the gap: one half-hitch", "Again, the same way", "Out through its own gap: two half-hitches"] },
+    taut: { solid: [[0, post(382, 48)]], pts: [[-20, 90], [200, 90], [372, 90], [436, 95], [456, 121], [436, 147], [364, 152], [260, 152], [230, 138], [220, 90], [230, 56], [248, 58], [255, 90], [260, 114], [274, 116], [283, 90], [293, 56], [311, 58], [318, 90], [320, 122], [314, 156], [290, 190], [205, 198], [170, 178], [152, 90], [162, 56], [182, 58], [190, 90], [192, 130], [190, 198], [184, 248]],
+      parts: [[0, 4, 1, 0], [4, 6, -1, 0], [6, 7, 1, 0], [7, 11, 3, 1], [11, 13, 0, 1], [13, 17, 3, 2], [17, 19, 0, 2], [19, 22, 4, 3], [22, 26, 3, 4], [26, 28, 0, 4], [28, 30, 4, 5]],
+      say: ["Across the front of the stake, back behind it", "First wrap, inside the loop", "Second wrap, inside the loop", "Bring the end out of the loop", "One more wrap, outside the loop", "Out through its own gap: taut-line hitch"] },
     bowline: { pts: [[212, -20], [212, 34], [212, 94], [220, 144], [254, 166], [290, 146], [294, 110], [262, 90], [212, 92], [160, 114], [124, 179], [150, 238], [220, 250], [266, 224], [268, 168], [262, 130], [256, 90], [244, 42], [212, 18], [180, 30], [184, 56], [214, 64], [236, 90], [242, 126], [238, 164], [232, 212]],
       parts: [[0, 6, 1, 0], [6, 9, 2, 0], [9, 13, 1, 0], [13, 15, 0, 1], [15, 17, 3, 1], [17, 20, 0, 2], [20, 23, 4, 3], [23, 25, 0, 3]],
       say: ["A small loop: the hole", "The rabbit comes up out of the hole", "Around behind the tree", "And back down the hole: bowline"] },
-    sheet: { wide: 11, solid: [[1, cord("M70 80H270C352 80 352 190 270 190H-20", "#5B8FB8", 24)]], pts: [[500, 136], [400, 136], [340, 136], [292, 132], [252, 116], [230, 80], [216, 44], [190, 42], [176, 80], [173, 135], [176, 190], [192, 228], [222, 228], [238, 190], [250, 150], [262, 114], [278, 78], [290, 34]],
+    sheet: { wide: 11, solid: [[1, SS.art.rope("M70 80H270C352 80 352 190 270 190H-20", "#5B8FB8", 24)]], pts: [[500, 136], [400, 136], [340, 136], [292, 132], [252, 116], [230, 80], [216, 44], [190, 42], [176, 80], [173, 135], [176, 190], [192, 228], [222, 228], [238, 190], [250, 150], [262, 114], [278, 78], [290, 34]],
       parts: [[0, 1, 0, 0], [1, 3, 0, 1], [3, 7, 4, 1], [7, 11, 0, 2], [11, 17, 2, 3]],
       say: ["Fold the thick rope into a U", "Thin rope up through the U", "Around behind both sides", "Tucked under itself: sheet bend"] },
     clove: { solid: [[0, wood(20, 96, 440, 62)]], pts: [[176, 290], [178, 220], [180, 160], [181, 125], [180, 92], [168, 74], [152, 92], [142, 127], [134, 162], [142, 180], [162, 160], [208, 124], [256, 92], [264, 74], [252, 72], [242, 96], [230, 128], [220, 162], [214, 182], [210, 160], [213, 125], [216, 92], [220, 24]],

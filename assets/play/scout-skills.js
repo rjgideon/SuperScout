@@ -1,3 +1,4 @@
+// needs: art.js
 /* Games for Scout and Tenderfoot */
 (function () {
   "use strict";
@@ -44,7 +45,7 @@
     title: "Leave No Trace match-up", intro: "Match each principle to a Scout who’s doing it.", left: "Principle", right: "In action", take: 7,
     pairs: [
       ["Plan ahead and prepare", "Checks the weather and fire rules before leaving home", "Good plans prevent most problems."],
-      ["Travel and camp on durable surfaces", "Pitches the tent on gravel instead of wildflowers", "Rock, gravel, sand, dry grass and snow stand up to feet."],
+      ["Travel and camp on durable surfaces", "Pitches the tent on a flat patch of bare dirt where others have camped, not on wildflowers", "Ground that’s already worn can’t be hurt much more. Rock, sand, dry grass and snow hold up well too."],
       ["Dispose of waste properly", "Packs out orange peels and twist ties", "Peels can take many months to break down. Pack them out."],
       ["Leave what you find", "Takes a photo of an arrowhead and leaves it there", "Let the next person discover it too."],
       ["Minimize campfire impacts", "Cooks on a stove and skips the fire", "A stove leaves no scar and uses no wood."],
@@ -129,16 +130,14 @@
 
   // square knot or granny
   function ropeArt(first, second) {
-    var R = "#C8453A", B = "#2F6FA8", s = '<svg viewBox="0 0 520 190" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="190" fill="#F4EFE0"/>';
-    function p(d, col) { return '<path d="' + d + '" fill="none" stroke="#3A2A1A" stroke-width="21" stroke-linecap="round"/><path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="16" stroke-linecap="round"/>'; }
-    function q(d, col) { return p(d, col).replace(/round/g, "butt"); }
-    if (!first) return s + p("M20 95H215", R) + p("M500 95H305", B) + '<g font-family="Arial" font-size="17" font-weight="700" fill="#3A2A1A" text-anchor="middle"><text x="118" y="66">left end</text><text x="402" y="66">right end</text></g></svg>';
-    if (!second) return s + (first === "R" ? p("M20 120Q180 120 260 82T330 34", R) + p("M500 120Q340 120 260 82T190 34", B) : p("M500 120Q340 120 260 82T190 34", B) + p("M20 120Q180 120 260 82T330 34", R)) + '<text x="260" y="176" text-anchor="middle" font-family="Arial" font-size="17" fill="#3A2A1A">The ends have traded sides. Cross them again.</text></svg>';
-    var good = first !== second;
-    if (good) // two flat interlocked loops, each rope's end lies beside its own long part
-      return s + p("M500 82H350C295 82 285 52 230 52H218Q182 52 182 95Q182 138 218 138H230C285 138 295 108 350 108H500", B) + p("M20 82H170C225 82 235 52 290 52H302Q338 52 338 95Q338 138 302 138H290C235 138 225 108 170 108H20", R) +
-        q("M200 55Q182 62 182 95Q182 128 200 135", B) + q("M364 82H350Q322 82 308 72", B) + q("M364 108H350Q322 108 308 118", B) + '<text x="260" y="180" text-anchor="middle" font-family="Arial" font-size="17" fill="#3A2A1A">Square: flat, and each end lies beside its own rope.</text></svg>';
-    return s + p("M20 95H190Q250 60 300 80T330 160", R) + p("M500 95H330Q270 130 220 110T190 30", B) + p("M190 95Q240 128 290 100", R) + p("M330 95Q285 62 232 84", B) + '<text x="190" y="180" text-anchor="middle" font-family="Arial" font-size="17" fill="#3A2A1A">Granny: lumpy, and the ends stick out sideways.</text></svg>';
+    var A = SS.art, R = "#C8453A", B = "#2F6FA8";
+    function say(y, t, bold) { return '<text x="260" y="' + y + '" text-anchor="middle" font-family="Arial" font-size="17"' + (bold ? ' font-weight="700"' : "") + ' fill="#3A2A1A">' + t + "</text>"; }
+    function box(inner) { return '<svg viewBox="0 0 520 244" xmlns="http://www.w3.org/2000/svg"><rect width="520" height="244" fill="#F4EFE0"/>' + inner + "</svg>"; }
+    function near(x, y, t) { return '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#3A2A1A">' + t + "</text>"; }
+    if (!first) return box(A.rope("M-10 105H206", R, 15) + A.rope("M530 105H314", B, 15) + A.ropeTip(208, 105, 0, 15) + A.ropeTip(312, 105, 180, 15) + near(150, 78, "left end") + near(370, 78, "right end") + say(216, "Two ropes the same size. Cross the ends."));
+    if (!second) return box(A.twoCrossings(first) + near(394, 26, "red end") + near(126, 26, "blue end") + say(208, first === "R" ? "Blue went over red, then under and up." : "Red went over blue, then under and up.") + say(230, "The ends have traded sides. Cross them again."));
+    if (first !== second) return box(A.twoCrossings(first, second) + near(60, 62, "red end") + near(460, 62, "blue end") + say(208, "Square: flat, and each end lies beside its own rope.", 1) + say(230, "The blue loop goes " + (first === "R" ? "over" : "under") + " both red strands."));
+    return box(A.twoCrossings(first, second) + near(92, 26, "red end") + near(428, 26, "blue end") + say(208, "Granny: twisted, and the ends stick out.", 1) + say(230, "The blue loop goes over one red strand and under the other."));
   }
   SS.ropeArt = ropeArt;
   SS.add("r-square", SS.custom({
