@@ -82,9 +82,9 @@ def T(key, cols, rows, more=False, foot=None, h=None, first='', num=False, capti
     foot: list of cells for a totals row, each text or a ready-made output; the first cell is the label."""
     named = not isinstance(rows, int)
     used = sum(c[2] for c in cols)
-    o = ['<table class="tb%s"%s>' % (' grid' if grid else '', ' style="--h:%s"' % h if h else '')]
+    o = ['<table class="tb%s"%s>' % (' longlog' if grid else '', ' style="--h:%s"' % h if h else '')]
     if grid:
-        o.insert(0, '<div class="scroll" tabindex="0" role="group" aria-label="Table: %s">' % esc(first or key))
+        o.insert(0, '<div class="scroll" tabindex="0" role="group" aria-label="Table, %s">' % esc(caption or 'one row for each ' + (first or 'line').lower()))
     if caption:
         o.append('<caption>%s</caption>' % rich(caption))
     o.append('<colgroup>')
