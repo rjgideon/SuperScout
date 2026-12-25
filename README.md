@@ -10,6 +10,7 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 - `assets/play/play.js`, `assets/play/play.css` - the engine behind the activities (sorting, matching, ordering, stories, spot-the-hazard, hands-on simulations, quizzes, custom labs)
 - `assets/play/think.js` - four more activity kinds, for choices with trade-offs: `SS.pack` (choose what to bring within limits, then live with it), `SS.decide` (a story where each choice moves meters), `SS.place` (put things where they fit, by rules), `SS.detect` (gather clues, then judge). Start an activity file that uses them with `// needs: think.js`. Notes on each are in the file
 - `assets/play/<guide>.js` - the activities themselves
+- `tools/topics.txt`, `tools/catalog.py`, `assets/activities.js`, `assets/activities.css` - topics, times, search and filters on the Activities page (see below)
 - `assets/fig/*.svg` - the pictures. The builder copies each one into its page, so they use the site font and can be swiped on a phone. `tools/figures/*.py` drew the first versions, and some have been corrected by hand since, so edit the SVG and rebuild.
 - Ropes and plants: draw knots with `A.rope`, `A.ropeLine` and `A.ropeTip` in `assets/play/art.js` (lowest piece first, so overs and unders are real), and square or granny knots with `A.twoCrossings`. `assets/play/plants.js` draws the plants to know by sight (`A.plant('ivy')`, `oak`, `sumac`, `stag`, `creeper`). The First Class badge picture comes from the 1911 handbook, which is out of copyright; don't swap in today's artwork.
 - People: every person on the site comes from `assets/play/art.js`, in one simple storybook style. `A.who(i, {...})` picks one of ten people (hair, head covering, skin tone, glasses, hearing aid), and `A.doll`, `A.mug` (head and shoulders), `A.seated` (wheelchair), `A.sitting`, `A.kneeling`, `A.down` and others draw them. Someone wearing a hijab always gets long sleeves and long pants. Where a grip matters, use the realistic hands (`A.hand`, `A.handAt`, `A.reach`) in a close-up.
@@ -23,7 +24,14 @@ Markup notes are at the top of `tools/build.py`. The builder keeps page order an
 ## Adding an activity
 1. Add it to a file in `assets/play/` with `SS.add('some-id', SS.sort({ title: '...', ... }))`. The first property must be `title`.
 2. Put `!play some-id` on a line of its own in the guide's text file.
-3. Build. The activity is listed at the top of its guide and on `activities.html` by itself.
+3. Add a line to `tools/topics.txt` with its topics, like `some-id: knots camping`. The build stops if you forget.
+4. Build. The activity is listed at the top of its guide and on `activities.html` by itself, with its time.
+
+## Topics and times on the Activities page
+`activities.html` can be searched and filtered by topic and time. `assets/activities.js` runs the filters, and `activities()` in `tools/build.py` writes the page. The filters are kept in the page address after the `#`, so a leader can share a link like `activities.html#topic=knots&time=4-6`. Nothing is saved, and browsers don't send that part of an address to the site.
+- **Topics** are in `tools/topics.txt`: the list of topics, then one line per activity. Pick the topics a Scout would look under, whichever guide the activity is in.
+- **Times** are estimates that `tools/catalog.py` works out: one minute to get going, plus a minute for every 140 words a Scout reads in one full play-through, and never less than two. Nobody has timed Scouts yet. If they turn out faster or slower, change `WPM` there. For an activity with a clock or drawing in it, set the minutes in `tools/topics.txt`.
+- **Search** covers titles, topics, guide names, introductions, the patients or parts inside an activity, and words it uses often.
 
 ## Requirements that say show or demonstrate
 Scouting America's Guide to Advancement (topic 5.0.8.0, for ranks and merit badges) says demonstrate means to physically do the activity. An activity on a screen can prepare a Scout but never stands in for that. So every item that asks a Scout to show, demonstrate, tie, build or otherwise do something gets:

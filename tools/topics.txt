@@ -1,0 +1,474 @@
+# Topics and times for the Activities page (activities.html). tools/build.py reads this file.
+#
+# Every activity needs a line under Activities, or the build stops and says which one is missing:
+#   id: topic topic
+# After the | in the list of topics are more words that find the topic in a search.
+# Give the topics a Scout would look under, whichever guide the activity is in. One to three is plenty.
+#
+# Times work themselves out from what is in the activity (the rule is at the top of tools/catalog.py). Add a time only
+# for one with a clock or drawing in it, where the words don't show how long it takes:
+#   id: topic topic = 3 minutes, because it runs a two-minute talk
+
+[Topics]
+basics: Scout basics | advancement
+aid: First aid | medic injury hurt
+knots: Knots and ropes | tie tying
+fire: Fire and stoves | campfire flame
+food: Cooking and food | meal recipe eat
+camping: Camping and gear
+hiking: Hiking
+maps: Maps and compass | navigation orienteering
+water: Swimming and boating | swimming lifesaving
+emergency: Storms and emergencies | survival disaster lost
+nature: Nature | environment animals plants conservation
+fitness: Fitness and health | exercise workout
+tools: Tools and repairs | fix
+wheels: Bikes and cars | cycling bicycle automotive
+electric: Electricity | electronics
+computers: Computers and AI | technology coding
+online: Online safety | cybersecurity internet scam
+money: Money and business | finance
+government: Government | citizenship civics
+leading: Leading and speaking | leadership communication teamwork
+people: Family and friends
+
+[Activities]
+# Scout to Eagle
+r-oath: basics
+r-law: basics people
+r-sign: basics
+r-lnt: nature camping hiking
+r-pledge: basics government
+r-who: basics leading
+r-steps: basics
+r-square: knots
+r-whichknot: knots
+p-hitches: knots
+p-rope: knots
+r-circle: tools
+r-rrr: people online
+r-pack: camping hiking
+r-site: camping emergency
+r-dishes: food camping
+p-half: knots
+p-taut: knots
+r-tools: tools
+p-tools: tools
+fa-everyday: aid
+r-plants: nature aid hiking
+r-kit: aid
+r-lost: emergency hiking
+r-hike: hiking
+r-minute: fitness = 3 minutes, because the clock runs for one and there are two exercises
+r-flag: basics
+p-flag: basics
+r-edge: leading knots
+r-lnt2: nature camping
+p-wood: fire
+r-fire: fire
+r-stove: fire food camping
+p-stove: fire food camping
+r-cooler: food camping
+p-sheet: knots
+p-bowline: knots
+r-symbols: maps
+p-orient: maps
+r-shadow: maps
+p-star: maps nature
+r-tracks: nature
+r-swim: water
+r-rescue: water emergency
+p-reach: water emergency
+fa-serious: aid
+fa-hurry: aid emergency
+r-911: emergency aid
+r-save: money
+r-menu: food camping
+p-gear: food camping
+p-trash: camping food nature
+p-poles: knots
+r-lash: knots
+p-lash: knots
+r-height: nature maps
+p-gps: maps
+r-storm: emergency hiking
+r-watch: emergency
+r-lap: water
+r-afloat: water
+r-boat: water
+p-line: water emergency
+r-bandage: aid
+p-bandage: aid
+r-carry: aid emergency
+p-carry: aid
+r-cpr: aid
+r-gas: emergency
+r-water: emergency food
+r-dates: basics
+r-badges: basics
+r-jobs: basics leading
+r-counts: basics leading
+r-conserve: basics nature
+r-project: basics leading
+r-projorder: basics leading
+
+# American Business
+ab-permission: money
+ab-areas: money
+ab-stand: money food = 8 minutes, because there are five days to plan
+ab-insurance: money
+ab-ethics: money people
+
+# Artificial Intelligence
+ai-terms: computers
+ai-not: computers
+ai-time: computers
+ai-auto: computers
+ai-ethics: computers
+ai-fake: online computers people
+ai-train: computers
+ai-prompt: computers
+p-clear: computers leading
+
+# Automotive Maintenance
+au-fluids: wheels
+p-dip: wheels tools
+p-fuse: wheels tools electric
+p-belt: wheels tools
+au-lights: wheels
+p-spec: wheels
+au-wear: wheels
+p-tire: wheels tools
+au-stroke: wheels
+au-jump: wheels electric
+p-brake: wheels tools
+au-mile: wheels money
+au-wheel: wheels tools
+
+# Camping
+ca-weather: emergency camping leading
+fm-camp: aid camping
+ca-trek: maps hiking
+or-compass: maps
+ca-roster: camping leading
+ca-layers: camping hiking
+ca-tent: camping
+ca-pitch: camping
+ws-water: emergency camping hiking
+p-treat: emergency camping hiking
+ca-camp: camping nature
+ca-sleep: camping
+ca-pack: camping hiking
+ca-stove: fire food camping
+ca-menu: food camping money
+ca-nights: camping basics
+
+# Citizenship in the Community
+cc-block: government leading
+cc-map: maps
+cc-chart: government
+cc-comment: government leading
+cc-lot: government leading
+cm-fair: government leading
+cc-who: government
+cc-interview: government leading
+cc-budget: government money
+cc-charity: government money
+cc-show: leading government
+ps-topic: leading = 4 minutes, because the talk is timed for two
+
+# Citizenship in the Nation
+cn-philly: government
+cn-preamble: government
+cn-bill: government
+cn-balance: government
+cn-rights: government
+cn-vote: government
+cn-news: government online
+cn-speech: government leading
+cn-trip: government
+cn-letter: government leading
+
+# Citizenship in the World
+cw-path: government
+cw-cabinet: government leading
+cw-land: government maps
+cw-river: government nature
+cw-islands: government money
+cw-tariff: government money
+cw-help: government emergency
+su-goals: nature government
+cw-paper: government
+cw-embassy: government
+cw-desk: government
+cm-listen: people leading
+
+# Communication
+cm-channel: leading people
+cm-benefit: leading money
+ps-structure: leading
+p-invite: leading
+cm-edge: leading knots
+cm-court: leading basics
+
+# Cooking
+ck-fire: fire food emergency
+fa-kitchen: aid food
+ck-temp: food
+ck-danger: food
+ck-math: food
+ck-methods: food
+ck-coals: food fire
+ck-time: food
+
+# Cybersecurity
+p-privacy: online computers
+cy-photo: online
+cy-choice: online computers
+cy-cia: online computers
+cy-vte: online computers
+cy-mal: online computers
+cy-phish: online
+cy-inbox: online
+p-update: online computers
+cy-pass: online
+p-lock: online computers
+cy-caesar: computers online
+cy-crack: computers online
+cy-hash: computers online
+
+# Cycling
+bk-street: wheels
+bk-head: aid wheels
+fm-ride: aid wheels
+bk-cross: wheels
+bk-shop: wheels tools
+bk-fit: wheels
+bk-wrench: wheels tools
+bk-flat: wheels tools
+bk-gears: wheels fitness
+bk-drill: wheels
+bk-road: wheels
+bk-fifty: wheels maps
+bk-dirt: wheels
+bk-trail: wheels leading
+
+# Digital Technology
+dt-bits: computers
+dt-pixels: computers = 4 minutes, because it's for drawing
+dt-sound: computers
+dt-lossy: computers
+dt-run: computers
+dt-codes: computers
+dt-packets: computers
+dt-ip: computers money
+dt-ewaste: computers nature
+
+# Electricity
+fa-power: aid electric emergency
+el-line: electric emergency wheels
+p-shock: aid electric
+el-home: electric
+el-magnet: electric
+el-breaker: electric
+p-breaker: electric tools
+el-bill: electric money
+el-terms: electric
+el-three: electric
+
+# Electronics
+ex-parts: electric
+p-solder: electric tools
+ex-gates: electric computers
+ex-binary: computers electric
+ex-ohm: electric
+ex-tools: electric tools
+ex-bands: electric
+
+# Emergency Preparedness
+ep-five: emergency
+ep-ice: emergency people
+ep-flood: emergency
+ep-escape: emergency fire
+ep-bag: emergency
+ep-co: emergency
+ep-rescue: emergency
+ep-signal: emergency
+ws-signals: emergency
+ws-mirror: emergency
+ep-boat: emergency water
+ep-carry: emergency aid
+ep-litter: emergency aid
+ep-icp: emergency leading
+ep-tree: emergency leading
+
+# Environmental Science
+es-web: nature
+es-dust: nature
+es-watershed: nature water
+es-fish: nature
+es-hill: nature
+es-recover: nature
+su-water: nature money
+su-bin: nature
+es-closet: nature
+es-garden: nature
+es-invader: nature
+es-hall: nature leading
+
+# Family Life
+fl-ripple: people
+fl-chores: people
+fl-solo: people tools
+fl-project: people leading
+fl-meeting: people leading
+fl-hooks: people online fitness
+fl-money: people money
+fl-help: people
+fl-tech: people online
+fl-manners: people food
+fl-chair: people
+
+# First Aid
+fam-remote: aid emergency hiking
+fam-gloves: aid
+fm-air: aid
+fam-exam: aid
+fam-triage: aid emergency
+fam-kit: aid hiking
+fm-burns: aid
+fm-cold: aid
+fm-skin: aid
+fm-bugs: aid nature
+fm-bites: aid nature
+fm-blood: aid
+fam-tq: aid
+fm-breath: aid
+fam-alike: aid
+fm-out: aid
+fm-zap: aid electric emergency
+fam-aed: aid emergency
+fa-wild: aid
+fam-splint: aid
+fm-head: aid
+fam-litter: aid
+fm-heat: aid
+fam-nerves: people leading camping
+fm-odds: aid
+
+# Hiking
+hi-turn: hiking emergency
+fm-hike: aid hiking
+hi-yield: hiking
+hi-foot: hiking aid
+hi-train: hiking fitness
+hi-route: maps hiking
+hi-pack: hiking
+hi-lunch: hiking food
+hi-twenty: hiking
+
+# Home Repairs
+hr-ladder: tools
+hr-hazard: tools
+hr-fix: tools
+hr-outlet: tools electric
+hr-toilet: tools
+hr-anchor: tools
+
+# Lifesaving
+ls-lake: water leading
+ls-scan: water emergency
+ls-rip: water emergency
+ls-dock: water emergency
+ls-throw: water knots
+ls-go: water emergency
+ls-twenty: water emergency
+ls-mark: water emergency
+sw-down: water
+ls-team: water aid emergency
+
+# Orienteering
+fa-trail: aid hiking
+or-contour: maps
+or-terrain: maps
+or-decl: maps
+p-lines: maps
+p-measure: maps
+or-pace: maps
+or-symbols: maps
+p-control: maps
+or-terms: maps
+
+# Personal Fitness
+pf-clock: fitness
+pf-shield: fitness
+pf-sleep: fitness
+pf-week: fitness
+pf-talk: fitness
+pf-coach: fitness
+pf-circuit: fitness
+pf-log: fitness
+pf-myth: fitness online
+
+# Personal Management
+pm-buy: money
+su-needs: money
+pm-weeks: money
+pm-market: money
+pm-race: money
+pm-year: money people
+pm-borrow: money
+pm-min: money
+pm-credit: money
+pm-week: money leading
+pm-plan: money leading
+pm-gap: money
+
+# Programming
+pg-history: computers
+pg-lang: computers
+pg-license: computers
+pg-robot: computers
+pg-order: computers
+pg-bugs: computers
+
+# Public Speaking
+ps-body: leading
+ps-motion: leading
+ps-rules: leading
+
+# Sustainability
+su-grid: electric nature
+su-cycle: nature
+
+# Swimming
+sw-lake: water leading
+sw-rip: water emergency
+sw-stroke: water fitness
+sw-coach: water fitness
+sw-pace: water fitness
+sw-throw: water emergency
+sw-float: water
+sw-cold: water emergency
+sw-dive: water
+sw-enter: water
+sw-weight: water fitness
+
+# Welding
+fa-shop: aid tools
+wd-gear: tools
+p-weldcare: tools
+wd-setup: tools
+wd-bead: tools
+wd-joints: tools
+wd-read: tools
+
+# Wilderness Survival
+ws-order: emergency
+ws-night: emergency fire
+ws-kit: emergency
+p-clothes: camping hiking
+ws-bear: nature camping
+ws-shelter: emergency camping
+p-fires: fire emergency
+p-signal: emergency

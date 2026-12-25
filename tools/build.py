@@ -7,6 +7,7 @@ Sources
   tools/ranks/*.txt    one file per rank (file names set the order)
   tools/badges/*.txt   one file per merit badge guide
   tools/index.html     home page template ({{HEAD}}, {{RANKS}}, {{BADGES}} and so on are filled in)
+  tools/topics.txt     topics for each activity; tools/catalog.py works out the times
   assets/play/*.js     the activities; "!play id" in a text file puts one on the page
 
 Page order is the same everywhere: ranks come before merit badges in menus, lists and footers. On a guide:
@@ -34,7 +35,9 @@ Body lines: '## h3', '- bullet', '1. step', '| a | b |' table rows (first row = 
   '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
 Inline: **bold**, [text](url)
 """
-import hashlib, html, os, re, subprocess, sys
+import hashlib, html, json, os, re, subprocess, sys
+
+import catalog
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
@@ -119,6 +122,8 @@ def load_games():
 
 
 GAMES, NEEDS = load_games()
+TOPICS, INFO = catalog.load({f: open(os.path.join(PLAY, f), encoding='utf-8').read() for f in NEEDS}, os.path.join(TOOLS, 'topics.txt'))
+TIMES = [('', 'Any time'), ('2-3', '2 to 3 min'), ('4-6', '4 to 6 min'), ('7-10', '7 to 10 min'), ('11-99', 'Over 10 min')]  # filters on the Activities page
 
 
 def play_tag(gid, used):
@@ -449,19 +454,52 @@ def planned(p):
 
 
 def activities(ranks, badges):
-    total = len({g for r in ranks + badges for g in r['used']})
-    o = [head('Activities | ' + SITE, 'Every hands-on activity on Super Scout in one place: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities')]
+    """activities.html: the finder (assets/activities.js runs it), then every activity by guide."""
+    data = {}
+    for r in ranks + badges:
+        for g in r['used']:
+            data.setdefault(g, {'t': GAMES[g]['title'], 'k': GAMES[g]['kind'], 'm': INFO[g]['min'], 'p': INFO[g]['topics'], 'w': INFO[g]['words'], 'o': INFO[g]['often'], 'g': []})['g'].append([r['file'], r['title']])
+    total = len(data)
+
+    def chips(attr, opts):
+        return '\n'.join('<li><button class="chip" type="button" data-%s="%s" aria-pressed="%s">%s</button></li>' % (attr, k, 'false' if k else 'true', n) for k, n in opts)
+    topics = [('', 'All topics')] + [t[:2] for t in TOPICS]
+    o = [head('Activities | ' + SITE, 'Find a hands-on activity by topic or by how much time you have: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities').replace('</head>', '<link rel="stylesheet" href="assets/activities.css">\n</head>')]
     o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
     o.append('<div class="guide-title">%s<div><p class="eyebrow">Learn by doing</p>\n<h1>Activities</h1></div></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
+    o.append('''<section class="section finder" id="find" hidden><div class="wrap">
+<h2>What can I do today?</h2>
+<form class="search" role="search">
+<label class="sr-only" for="act-search">Search activities</label>
+<input id="act-search" type="search" placeholder="Search, like bowline or tent" autocomplete="off">
+<button class="btn" type="submit">Search</button>
+</form>
+<p class="find-label" id="find-time">How much time do you have?</p>
+<ul class="chips" aria-labelledby="find-time">
+%s
+</ul>
+<p class="find-label" id="find-topic">Pick a topic</p>
+<ul class="chips topic-chips" aria-labelledby="find-topic">
+%s
+</ul>
+<select class="topic-select" id="act-topic" aria-labelledby="find-topic">
+%s
+</select>
+<p class="find-status"><strong id="act-count" role="status"></strong> <button class="btn btn-outline btn-small" type="button" id="act-clear" hidden>Clear filters</button></p>
+<div id="act-results" hidden></div>
+<p class="find-note">Times are estimates from how much there is to read and do in each activity.</p>
+</div></section>
+<script type="application/json" id="act-data">%s</script>''' % (chips('time', TIMES), chips('topic', topics), '\n'.join('<option value="%s">%s</option>' % x for x in topics),
+                      json.dumps({'activities': data, 'topics': {k: n + ' ' + more for k, n, more in TOPICS}}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')))
     for hd, gid, lst in (('Ranks', 'ranks', ranks), ('Merit badges', 'badges', badges)):
-        o.append('<section id="%s" class="section%s"><div class="wrap">\n<h2>%s</h2>\n<div class="act-groups">' % (gid, ' band' if gid == 'badges' else '', hd))
+        o.append('<section id="%s" class="section by-guide%s"><div class="wrap">\n<h2>%s</h2>\n<div class="act-groups">' % (gid, ' band' if gid == 'ranks' else '', hd))
         for i, r in enumerate(lst):
             if r['used']:
                 o.append('<div class="act"><div class="card-top">%s<h3><a href="%s">%s</a></h3></div>\n<ul>%s</ul></div>' % (
                     emblem(r['key'], i + 1 if gid == 'ranks' else None), r['file'], r['title'],
-                    ''.join('<li><a href="%s#play-%s">%s</a><span class="act-kind">%s</span><span class="act-stars" data-stars="%s"></span></li>' % (r['file'], g, html.escape(GAMES[g]['title'], quote=False), GAMES[g]['kind'], g) for g in r['used'])))
+                    ''.join('<li><a href="%s#play-%s">%s</a><span class="act-kind">About %d min · %s</span><span class="act-stars" data-stars="%s"></span></li>' % (r['file'], g, html.escape(GAMES[g]['title'], quote=False), INFO[g]['min'], GAMES[g]['kind'], g) for g in r['used'])))
         o.append('</div></div></section>')
-    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script>document.querySelectorAll("[data-stars]").forEach(function(e){var n=SS.best(e.getAttribute("data-stars"));e.innerHTML=SS.starRow(n);e.setAttribute("role","img");e.setAttribute("aria-label",n+" of 3 stars");window.sg=window.sg||{};window.sg[e.getAttribute("data-stars")]=n;});document.querySelector("[data-star-total]").textContent=Object.keys(window.sg||{}).reduce(function(a,k){return a+window.sg[k]},0)+" of %d stars";</script>\n' % (total * 3)))
+    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script src="assets/activities.js"></script>\n'))
     return '\n'.join(o)
 
 
