@@ -5,12 +5,13 @@ S(id, title, card, uses, ask, body, ...)
   ask     what the requirement asks, in our own words, with every number in it
   body    blocks from tools/sheets.py: R(F(...)) fields, T table, H heading, BOX writing space, DRAW pencil space, HAND lines for pen
   tips    shown on screen only
+  note_first  True when the last page is one full table, so the closing note prints on page 1
   copies  names for several copies of the same sheet, such as one for each hike
   land    True for landscape paper
 Field keys must not change once a sheet is live, or Scouts lose what they saved.
 Leave the Scout's thinking to the Scout: headings and the right number of rows, never the answers.
 """
-from sheets import F, R, H, P, UL, BOX, TICKS, T, HALF, DRAW, HAND, BRK, DAYGRID, MONEYGRID, OUTPUT, RESULT
+from sheets import F, R, H, P, UL, BOX, TICKS, T, HALF, DRAW, HAND, BRK, FLOW, DAYGRID, MONEYGRID, OUTPUT, RESULT
 
 SHEETS = []
 
@@ -30,13 +31,13 @@ S('fitness-30-day', '30-day fitness plan and log', 'Your starting scores, a plan
   'record your best in four tests, write a plan to improve in each one, keep track of your activity for at least 30 days, then test again and show improvement of any size.',
   [H('Tests and plan'),
    T('test', [('Best at the start', 'a', 15), ('My plan to improve', 'plan', 35), ('Best after 30 days', 'b', 15), ('Change', 'c', 12)],
-     ['Pushups|correct ones in 60 seconds', 'Situps or curl-ups|correct ones in 60 seconds', 'Back-saver sit-and-reach|distance', '1-mile walk or run|time'], first='Test', h='.4in'),
+     ['Pushups|correct ones in 60 seconds', 'Situps or curl-ups|correct ones in 60 seconds', 'Back-saver sit-and-reach|distance', '1-mile walk or run|time'], first='Test', h='.75in'),
    R(F('Date of first tests', 'd1', 3), F('Date of last tests', 'd2', 3), F('Things that could get in the way, and my backup plan', 'back', 6)),
-   H('Activity log', 'One line a day. Write a number, minutes or a distance. Rest days count as part of a plan, so write "rest".'),
-   T('log', [('Date', 'date', 11), ('Pushups', 'p', 13), ('Situps or curl-ups', 's', 13), ('Stretching', 'r', 14), ('Walk or run', 'w', 15), ('Notes', 'n', 28)], 30, num=True, more=True, first='Day', h='.27in', grid=True),
-   BOX('After 30 days: what helped me improve, and what was hardest', 'think', 2)
+   BOX('After 30 days: what helped me improve, and what was hardest', 'think', 6),
+   BRK(), H('Activity log', 'One line a day: a number, minutes or a distance. Rest days are part of a plan, so write "rest".'),
+   T('log', [('Date', 'date', 11), ('Pushups', 'p', 13), ('Curl-ups or situps', 's', 13), ('Stretching', 'r', 14), ('Walk or run', 'w', 15), ('Notes', 'n', 28)], 30, num=True, more=True, first='Day', h='.27in', grid=True)
   ],
-  tips=['These scores are only for comparing you with you. Any improvement counts.', 'If a test doesn\'t work for your body, talk with your leader about the alternative requirements Scouting America offers.'])
+  note_first=True, tips=['These scores are only for comparing you with you. Any improvement counts.', 'If a test doesn\'t work for your body, talk with your leader about the alternative requirements Scouting America offers.'])
 
 S('activity-4-weeks', 'Four-week activity log', 'Four weeks of being active at least 30 minutes a day, five days a week.',
   [(SEC, '7a and 7b', '7a'), (FIR, '8a and 8b', '8a')],
@@ -418,7 +419,7 @@ S('teaching-plan', 'Teaching plan', 'Plan a lesson with Teaching EDGE, get your 
   [('communication', '6', '6'), ('first-aid', '14', '14'), ('artificial-intelligence', '7, lesson option', '7')],
   'plan how you\'ll teach a skill or topic, prepare teaching aids, teach it, and find out whether the person learned it. First Aid asks you to use EDGE. The Artificial Intelligence option is a short lesson on AI for your patrol or a group of Scouts.',
   [R(F('What I\'ll teach', 'what', 7), F('To whom, and how many', 'who', 5), F('When and where', 'when2', 6), F('Discussed with or approved by my counselor on', 'ok', 6), F('By the end, the learner will be able to', 'goal', 12, 1)),
-   H('The lesson'), T('e', [('What I\'ll say and do', 's', 46), ('Teaching aid', 'a', 20), ('Minutes', 'm', 10, 'num')], ['Explain|how it\'s done and why', 'Demonstrate|show the steps', 'Guide|let them practice with help', 'Enable|let them do it alone'], first='EDGE', h='.62in', foot=['Total minutes', '', OUTPUT('e.*.m')]),
+   H('The lesson'), T('e', [('What I\'ll say and do', 's', 46), ('Teaching aid', 'a', 20), ('Minutes', 'm', 10, 'num')], ['Explain|how it\'s done and why', 'Demonstrate|show the steps', 'Guide|let them practice with help', 'Enable|let them do it alone'], first='EDGE', h='.56in', foot=['Total minutes', '', OUTPUT('e.*.m')]),
    R(F('Teaching aids to make or gather', 'aids', 6, 2), F('How I\'ll make it work for everyone who\'s learning', 'all', 6, 2)),
    BOX('How I\'ll check that they learned it', 'chk', 1), BOX('Afterward: what they learned, and what I\'d change', 'after', 2)],
   copies=['Lesson 1', 'Lesson 2', 'Lesson 3'], second='Date',
@@ -438,7 +439,7 @@ FIVE = [('Prevention', 'a', 17), ('Protection', 'b', 17), ('Mitigation', 'c', 16
 S('emergency-chart', 'Ten emergencies chart', 'Prevention, protection, mitigation, response and recovery for 10 emergency situations.',
   [(EP, '2b', '2b')],
   'with a chart, a spreadsheet or another method your counselor approves, show that you understand all five parts of emergency preparedness (prevention, protection, mitigation, response and recovery) for 10 situations from the official list. Then discuss it.',
-  [H('My chart'), T('c', [('Situation', 's', 17)] + FIVE, 10, h='.9in'),
+  [FLOW(), H('My chart'), T('c', [('Situation', 's', 17)] + FIVE, 10, h='.9in'),
    H('Choose 10 of these'), UL(['Stovetop or oven fire', 'Flammable liquid fire at home', 'Gas leak at home or near outdoor cooking', 'Food poisoning', 'Automobile crash', 'Vehicle stalled in the desert', 'Vehicle trapped in a blizzard', 'Injury in the backcountry', 'Boating or water accident', 'Toxic chemical spill or release', 'Nuclear power plant emergency', 'Fire or explosion in a public place', 'Violence in a public place', 'Wildland fire', 'Avalanche, snowslide or rockslide', 'Earthquake', 'Tsunami', 'Major flood or flash flood with a water outage', 'Hurricane with a power outage', 'Tornado', 'Lightning storm'])],
   land=True, tips=['Start with the ones most likely where you live.', 'Short notes are enough. You\'ll do the explaining out loud.', 'If one of these has happened to you or feels too close, choose another.'])
 
@@ -446,7 +447,7 @@ S('activity-prevention-plan', 'Emergency prevention plan for an activity', 'One 
   [(EP, '4b', '4b')],
   'make emergency prevention plans for five family activities outside the home, as approved by your counselor. Each one needs an analysis of possible hazards, what you propose to do to prevent, protect from, mitigate, respond to and recover from emergencies, and your reasons.',
   [R(F('Activity', 'act', 5), F('Place', 'place', 4), F('Approved by my counselor on', 'ok', 3)),
-   T('h', [('Possible hazard', 'h', 15), ('Prevent', 'a', 14), ('Protect', 'b', 14), ('Mitigate', 'c', 14), ('Respond', 'd', 15), ('Recover', 'e', 14), ('My reasons', 'y', 14)], 5, more=True, h='.74in'),
+   T('h', [('Possible hazard', 'h', 15), ('Prevent', 'a', 14), ('Protect', 'b', 14), ('Mitigate', 'c', 14), ('Respond', 'd', 15), ('Recover', 'e', 14), ('My reasons', 'y', 14)], 5, more=True, h='.7in'),
    R(F('Where we\'d meet, the nearest exits and where to get help', 'meet', 12, 1))],
   land=True, copies=['Activity %d' % i for i in range(1, 6)], second='Date',
   tips=['Examples: a picnic in a park, a movie, a worship service, a day at the beach, a trip to see a relative, a ball game or a concert.', 'Requirement 4 gives you a choice. If you do 4a, the home inspection, use the checklist in the pamphlet or one your counselor approves.'])

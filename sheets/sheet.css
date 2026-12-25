@@ -99,7 +99,9 @@
 .weeks output,.tb td.num output{text-align:right;font-size:14px}
 .echo{min-height:22px;overflow-wrap:anywhere}
 .brk{break-before:page}
-@media print{.paper .brk{margin-top:0}}
+@media print{.sec,.half,.fields,.ticks,.draw,.hand,.paper .end{break-inside:avoid}.sec.flow{break-inside:auto}.sec.brk>h3:first-child,.sec.brk>.half:first-child h3:first-child{margin-top:0}}
+/* iPhones and iPads lay a printed page out about 590px wide and enlarge it. This brings sheets back to the size they have on a computer. */
+@media print{@supports (-webkit-touch-callout:none){.paper{zoom:.82}}}
 /* list of all sheets */
 .sheet-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;margin:0 0 8px}
 .sheet-list .act{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 20px}
@@ -160,7 +162,7 @@
  .paper .weeks input:not([type=checkbox]),.weeks output{font-size:9pt;padding:3px 1px;min-height:.235in}
  .weeks .g::after,.days .g::after{font-size:9.5pt;line-height:1.15;min-height:.23in;padding:3px 5px}
  .tb tbody th{line-height:1.2}.weeks .echo,.days .echo{line-height:1.15}
- .longlog .g::after{font-size:10pt;line-height:1.15;padding:2px 4px}.longlog tbody th{padding:2px 5px}.longlog thead th{padding:3px 4px}
+ .longlog .g::after{font-size:9pt;line-height:1.1;padding:1px 4px}.longlog tbody th{padding:2px 5px}.longlog thead th{padding:3px 4px}
  .ticks label{font-size:10.5pt}.tb tfoot th,.tb tfoot td{padding:3px 5px}
  .blank .g::after{content:" "}
  .blank .paper input:not([type=checkbox]),.blank .paper output,.blank .echo,.blank .days thead small{color:transparent!important}
@@ -170,8 +172,8 @@
 /* where the page margin can't carry the source line (see style.css), it goes top right on each page, in space that's already empty */
 @media print{main::before,main::after{content:none!important}
  html:not(.margin-line) .paper .mark{line-height:1.05;white-space:nowrap}
- html:not(.margin-line) .paper .mark span{display:inline;margin-left:.25em;font:inherit;color:inherit;text-transform:capitalize}
- html:not(.margin-line) .paper .mark .src{display:block;margin:0;font:400 7pt/1.15 "Source Sans 3",Arial,sans-serif;color:#666;text-transform:none}
- html:not(.margin-line) .paper h3.brk{position:relative}
- html:not(.margin-line) .paper h3.brk::before{content:"Super Scout Study Guides  |  rjgideon.github.io/SuperScout";position:absolute;top:0;right:0;font:400 7pt/1.2 "Source Sans 3",Arial,sans-serif;color:#666;white-space:pre}
+ html:not(.margin-line) .paper .mark span{display:inline;font:inherit;color:inherit}
+ html:not(.margin-line) .paper .mark .src{display:block;margin:0;font:400 7pt/1.15 "Source Sans 3",Arial,sans-serif;color:#666}
+ html:not(.margin-line) .paper .sec.brk{position:relative}
+ html:not(.margin-line) .paper .sec.brk::before{content:"Super Scout Study Guides  |  rjgideon.github.io/SuperScout";position:absolute;top:0;right:0;font:400 7pt/1.2 "Source Sans 3",Arial,sans-serif;color:#666;white-space:pre}
 }

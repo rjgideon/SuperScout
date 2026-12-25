@@ -41,7 +41,14 @@ def F(label, key, w=6, lines=1, kind='text'):
 
 
 def R(*fields):
-    return '<div class="fields">%s</div>' % ''.join(fields)
+    """Fields side by side. Each printed line is its own block, so a page can only break between lines (iPhones cut through grids)."""
+    o, line, used = [], [], 0
+    for f in fields:
+        w = int(re.search(r'--w:(\d+)', f).group(1))
+        if line and used + w > 12:
+            o.append(line); line, used = [], 0
+        line.append(f); used += w
+    return ''.join('<div class="fields">%s</div>' % ''.join(x) for x in o + [line])
 
 
 def H(text, hint=None):
@@ -143,8 +150,13 @@ def HAND(*lines, full=False):
 
 
 def BRK():
-    """Start a new page when printed. page() moves the mark onto the block that follows."""
+    """Start a new page when printed. sections() puts the mark on the section that follows."""
     return '<div class="brk"></div>'
+
+
+def FLOW():
+    """Let the section that follows run over a page break between rows. For tables longer than a page."""
+    return '<div class="flow"></div>'
 
 
 def DAYGRID(key, names, days, per):
@@ -186,6 +198,26 @@ def MONEYGRID(key, groups, weeks, names_from=None):
     o.append('<tr class="sum"><th scope="row">Left over<br><small>income, minus the rest</small></th>')
     o += ['<td class="num">%s</td>' % OUTPUT(' - '.join('%s%s.*.%d' % (key, g, w) for g in gs)) for w in range(1, weeks + 1)]
     o.append('<td class="num">%s</td></tr></tbody></table></div>' % OUTPUT(' - '.join('%s%s.*.*' % (key, g) for g in gs)))
+    return ''.join(o)
+
+
+def sections(body):
+    """Wrap each heading with what follows it, so print keeps them on one page when they fit. BRK() starts a page."""
+    o, cur, cls = [], [], ''
+    def close():
+        if not cur: return
+        head = cls or cur[0].startswith(('<h3', '<div class="half"'))
+        o.append('<section class="sec%s">%s</section>' % (cls, ''.join(cur)) if head else ''.join(cur))
+    for b in body:
+        starts = b.startswith('<h3') or b.startswith('<div class="half"><div><h3')
+        if b in (BRK(), FLOW()):
+            if cur: close(); cur, cls = [], ''
+            cls += ' brk' if b == BRK() else ' flow'
+            continue
+        if cur and starts:
+            close(); cur, cls = [], ''
+        cur.append(b)
+    close()
     return ''.join(o)
 
 
@@ -261,14 +293,17 @@ def page(s):
         'Browsers can erase saved entries, so for anything that takes weeks, press **Save a backup file** now and then.']
     o.append('<aside class="sheet-tips no-print"><div class="box"><h2>Before you start</h2><ul>%s</ul></div></aside>' % ''.join('<li>%s</li>' % rich(t) for t in tips))
     o.append('<div class="sheet-wrap"><article class="paper" data-id="%s" data-title="%s">' % (s['id'], esc(s['title'])))
-    o.append('<div class="top"><div><h2>%s</h2><p>For %s%s</p></div><p class="mark">Super Scout<span>study guides</span><span class="src">rjgideon.github.io/SuperScout<br>Free to share, not for sale</span></p></div>' % (
+    o.append('<div class="top"><div><h2>%s</h2><p>For %s%s</p></div><p class="mark">Super Scout <span>Study Guides</span><span class="src">rjgideon.github.io/SuperScout<br>Free to share, not for sale</span></p></div>' % (
         rich(s['title']), plain, ' <span class="copy">| <span class="copyname">%s</span></span>' % esc(s['copies'][0]) if s.get('copies') else ''))
     o.append('<p class="asks"><strong>The requirement asks you to:</strong> %s</p>' % rich(s['ask']))
     o.append(R(F('Scout\'s name', 'name', 7), F(s.get('second', 'Date started'), 'when', 5)))
-    text = re.sub(r'<div class="brk"></div><(\w+) class="', r'<\1 class="brk ', ''.join(s['body']))
-    o.append(re.sub(r'<div class="brk"></div><(\w+)', r'<\1 class="brk"', text))
-    o.append('<p class="end">Optional help for the written part only, not an official Scouting America form. You still show, explain or discuss the rest with your %s, '
-             'who decides when the requirement is complete. Checked %s.</p>' % (who, CHECKED))
+    end = ('<p class="end">Optional help for the written part only, not an official Scouting America form. You still show, explain or discuss the rest with your %s, '
+           'who decides when the requirement is complete. Checked %s.</p>' % (who, CHECKED))
+    body = sections(s['body'])
+    if s.get('note_first'):  # the last page is a full table, so the note goes on the first page
+        o.append(body.replace('<section class="sec brk">', end + '<section class="sec brk">', 1))
+    else:
+        o.append(body + end)
     o.append('</article></div>\n</main>' + foot())
     return '\n'.join(o)
 
