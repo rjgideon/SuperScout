@@ -77,7 +77,7 @@ write(P('signal-mirror.svg'), svg(800, 312, ''.join(p), 'Aiming a signal mirror:
 # 5. Fire methods
 p = [t(400, 24, 'Fire without matches', 17, weight=700)]
 p.append(panel(6, 40, 788, 196) + t(400, 64, 'Build the fire lay first: tinder, kindling, fuel', 14, weight=700))
-p.append('<ellipse cx="160" cy="190" rx="34" ry="12" fill="#D9C08A"/>' + t(160, 214, 'Tinder: dry grass, bark shavings,', 11) + t(160, 226, 'cotton balls with petroleum jelly', 11))
+p.append('<ellipse cx="160" cy="190" rx="34" ry="12" fill="#D9C08A"/>' + t(160, 214, 'Tinder: dry grass, wood shavings,', 11) + t(160, 226, 'and bark from dead wood', 11))
 for i in range(7):
     a = math.radians(-90 + (i - 3) * 14)
     p.append('<path d="M%.0f 190 L%.0f %.0f" stroke="%s" stroke-width="3"/>' % (400 + (i - 3) * 12, 400 + 70 * math.cos(a) * 0.2, 190 - 70, '#A87C4F'))
