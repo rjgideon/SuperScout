@@ -7,7 +7,7 @@
 @official https://www.scouting.org/merit-badges/first-aid/
 @notice Checked December 24, 2026 against Scouting America's First Aid page, which has 15 numbered requirements. Requirement 15 is a "do ONE" choice. This guide helps you learn and practice. It doesn't replace a hands-on class, and in a real emergency you call 911.
 @intro Start three things this week, because they take the longest: sign up for a hands-on CPR and AED class (requirement 7 needs a training device your counselor approves), get your Annual Health and Medical Record filled out (2a), and set up your visit or interview if you choose 15a or 15b.
-@intro Requirements 3 to 6, 11 and 13 ask for signs, first aid **and** prevention, so open the bar on those every time. And when you practice, always ask before you touch a partner, and stop when they say stop.
+@intro Requirements 3 to 6, 11 and 13 ask for signs, first aid **and** prevention, so read the part behind the tap on those every time. And when you practice, always ask before you touch a partner, and stop when they say stop.
 @more Before you start: hands-on practice, disabilities, and how this guide was checked
 @intro Two traps catch Scouts on this badge. The first is the word "demonstrate": your counselor will hand you a triangular bandage and a patient, so practice until your hands know what to do. The second is prevention. A page in your notebook with three columns (signs, first aid, prevention) will save you.
 @intro If a disability or a health condition changes how you can do something here, talk with your counselor early. They can't drop part of a requirement, but they can accept a different way of doing the same thing.
@@ -252,7 +252,7 @@ A **bruise** is blood leaking under unbroken skin. A new one often looks red or 
 1. Get away from the heat. Put out burning clothes: stop, drop and roll.
 2. **Cool it under clean, cool running water for 5 to 20 minutes.** Start right away. No running water? Use a cool, clean, wet cloth.
 3. Slip off rings, watches and tight clothes before it swells, unless they're stuck to the skin.
-4. Cover it loosely with a clean, dry, non-stick dressing.
+4. Cover it loosely with a clean, dry, non-stick dressing. If the burn is big, keep the rest of the person warm.
 !never put ice, butter, toothpaste or petroleum jelly on a fresh burn, and never pop blisters.
 !911 for a deep burn (stiff, leathery or waxy, and it may not hurt), a large one, or one on the face, airway, hands, feet, a joint or the groin. Any burn with blisters or bigger than your palm needs medical care.
 **The other three**
@@ -270,7 +270,6 @@ A **bruise** is blood leaking under unbroken skin. A new one often looks red or 
 **Sources differ on chemical burns.** The Red Cross says to rinse at least 15 minutes, and treats every chemical burn as an emergency. Mayo Clinic says at least 20 minutes, and 911 for a large or deep one, or one on places such as the hands, feet, face or groin. If you aren't sure, call.
 
 !html <figure class="fig"><img src="assets/fig/fam-burns.svg" alt="Cross-sections of skin with three burn depths. Superficial: hot, dry and sore, top layer only. Partial thickness: blisters, wet and very painful, into the second layer. Full thickness: leathery or waxy, may look white, brown or black, goes through both layers, and may not hurt" loading="lazy"><figcaption>These used to be called first-, second- and third-degree burns. Go by pain, blisters and how the skin feels. A mild burn that looks red on lighter skin may hardly change the color of darker skin.</figcaption></figure>
-When a big burn is being cooled, keep the rest of the person warm.
 @q A camp cook puts butter on a burned palm "to soothe it." What do you tell them, kindly?
 @a Grease holds the heat in. Wipe it off gently, then get the hand under cool running water for at least 5 minutes, and as long as 20.
 @src Red Cross: burns | https://www.redcross.org/take-a-class/resources/learn-first-aid/burns
