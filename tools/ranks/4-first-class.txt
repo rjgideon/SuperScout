@@ -21,7 +21,7 @@ Campers can trample plants, cause erosion, leave trash, feed wildlife by acciden
 
 @item 2a | Plan a campout menu
 @todo help plan a menu for one campout with at least one breakfast, one lunch and one dinner, and cooking for at least two of those meals. Explain how it follows MyPlate or the current USDA model and meets nutrition needs.
-> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Sample: pancakes, sausage and fruit for breakfast; sandwiches, carrots and an apple for lunch; chili, cornbread and salad for dinner. Check that every meal has protein, fruits or vegetables, whole grains, and a dairy option.
 In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid in place of the MyPlate picture. Either one can guide your menu, so ask your leader which to show.
 @src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
@@ -29,12 +29,12 @@ In January 2026 the USDA put out new Dietary Guidelines with a new food pyramid 
 
 @item 2b | Budget and shopping list
 @todo using your menu, make a budget and a list of how much food you need to feed three or more youth, and get the ingredients.
-> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Work out portions per person, multiply by the number eating, and price items at a store. Divide the total by the number of Scouts to get the cost per person.
 
 @item 2c | Cooking gear
 @todo show which pans, utensils and other gear you need to cook and serve these meals.
-> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [First Class patrol menu, food list and gear](sheets/patrol-menu.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Think through each recipe: pots and pans, spatula, ladle, cutting board, knife, measuring cups, serving spoons, cooler, water jug, cleanup tubs, fuel and stove.
 !play p-gear
 @show
@@ -251,7 +251,7 @@ Electricity, natural gas or propane, water, and sometimes heating oil. Know wher
 
 @item 7e | Home emergency plan
 @todo make an emergency action plan for your home that covers fire, storm, power outage and water outage.
-> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Include two ways out of each room, a meeting place outside, where to shelter in a storm, an emergency kit (water, food, flashlights, batteries, first-aid kit, medicines), and family contact numbers.
 
 @item 7f | Safe drinking water in an emergency
@@ -265,7 +265,7 @@ Store a gallon per person per day. To treat water: boil it at a rolling boil for
 
 @item 8a | Four more weeks of activity
 @todo after Second Class 7a, be physically active at least 30 minutes a day, five days a week, for four weeks, and keep track.
-> **Sheet to print or fill in:** [Four-week activity log](sheets/activity-4-weeks.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Four-week activity log](sheets/activity-4-weeks.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 
 @item 8b | Share and set a goal
 @todo share the challenges and successes from 8a, and set a goal to keep physical activity part of your daily life.
@@ -284,7 +284,7 @@ Examples: litter in a local creek, invasive plants in a park, water use during d
 
 @item 9c | Reduce your trash
 @todo on a Scouting or family outing, notice the trash you make. Before your next similar outing, decide how to reduce, recycle or reuse it, follow that plan, and compare the results.
-> **Sheet to print or fill in:** [Outing trash notes](sheets/trash-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Outing trash notes](sheets/trash-notes.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Example: repackage food into reusable containers at home to cut wrappers.
 
 @item 9d | Three hours of service

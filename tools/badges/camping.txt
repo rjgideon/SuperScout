@@ -100,7 +100,7 @@ Now treat every problem on the list yourself. Then practice each skill for real 
 
 @item 2 | The Seven Principles, the Outdoor Code and your plan
 @todo learn the Leave No Trace Seven Principles and the Outdoor Code, and explain what they mean. Then write a plan, one for you and one for your group, for putting them into practice on your next outing.
-> **Sheet to print or fill in:** [Leave No Trace and Outdoor Code plan](sheets/leave-no-trace-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Leave No Trace and Outdoor Code plan](sheets/leave-no-trace-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 The **Outdoor Code** is a promise about how you'll think and act: be clean in your outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded. The **Seven Principles** are the skills that keep the promise.
 |Principle|What it means at camp|
 |Plan ahead and prepare|Know the rules, the weather and the busy times. Go in small groups|
@@ -127,7 +127,7 @@ Write one page. On the left, seven lines for **you**. On the right, seven lines 
 
 @item 3 | A written plan and a map route
 @todo make a written plan for an overnight trek. Show how to get to your camping spot with a topographic map and **one** of these: (a) a compass, (b) a GPS receiver, or (c) a smartphone with a GPS app.
-> **Sheet to print or fill in:** [Overnight trek plan](sheets/trek-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Overnight trek plan](sheets/trek-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 A topographic map shows height with brown **contour lines**. Every point on one line is at the same height. Lines close together mean steep, and lines far apart mean gentle.
 !html <figure class="fig"><img src="assets/fig/ca-contour.svg" alt="On the left, a hill drawn as rings on a map, with the rings crowded together on the side near A and spread out on the side near B. On the right, the same hill from the side, steep near A and gentle near B. The planning rule is 30 minutes for each mile with a pack plus 30 minutes for each 1,000 feet of climbing, so 2 miles with 500 feet of climbing takes 75 minutes." loading="lazy"><figcaption>This planning rule is our own rule of thumb, not an official one. Time your patrol on a short hike and adjust it.</figcaption></figure>
 ## What goes in the plan
@@ -160,7 +160,7 @@ You only have to show one, so pick a tool that you or your troop can get. Whiche
 
 @item 4a | Duty roster
 @todo make a duty roster that shows how your patrol is organized for a real overnight campout, and list what each person is assigned to do.
-> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 A roster is fair when everyone can see it, everyone has a part, and nobody is stuck with the same job. Make it with your patrol, not for them.
 1. **List the jobs** for each meal: cook, helper, cleanup. Add water, stove or fire, and food hang.
 2. **List the people,** and ask four questions. What can you do? What do you want to learn? What can't you be near or do? When will you be gone?
@@ -173,7 +173,7 @@ A roster is fair when everyone can see it, everyone has a part, and nobody is st
 
 @item 4b | Help another group get ready
 @todo help a Scout patrol or a Webelos Scout unit in your area get ready for a real campout. Include the duty roster, menu planning, equipment needs, general planning and setting up camp.
-> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Patrol duty roster](sheets/duty-roster.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 "Help" means that they do the campout and you coach. Ask your Scoutmaster to connect you with a Webelos den or a newer patrol, and plan it with their leader. Adult leaders set the rules on who may camp and for how long, so let them handle that part.
 |Meeting|What you could do|
 |First visit|Ask what they've done before and what worries them. Agree on the date and place with their leader|
@@ -192,7 +192,7 @@ Take notes on all five parts, because your counselor may ask about each one.
 
 @item 5a | Clothing for warm and cold weather
 @todo prepare a list of clothing you'd need for overnight campouts in warm weather and in cold weather. Explain what "layering" means.
-> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Layering** means wearing several thinner pieces that each do one job, so you can add or remove them as the weather and your work change.
 |Layer|Its job|Examples|
 |Base, next to skin|Move sweat away|Wool or synthetic top and long underwear|
@@ -239,7 +239,7 @@ Three words cover most of it: **clean, dry, loose.** Dirt wears things out, damp
 
 @item 5d | The Scout Basic Essentials
 @todo list the outdoor essentials you need for any campout (the Scout Basic Essentials), and explain why you need each one.
-> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 These come along every time, even on a day hike, because they cover the things that go wrong most often.
 |Essential|Why|
 |Pocketknife|Repairs, food, cutting tape or cord|
@@ -387,7 +387,7 @@ Four Scouts slept badly. Can you work out why?
 
 @item 7a | Checklist of personal and patrol gear
 @todo for an overnight campout with your patrol, make a checklist of the personal gear and the patrol gear that you'll need.
-> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Clothing and gear checklists](sheets/gear-checklist.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Make two lists. **Personal gear** is what only you use. **Patrol gear** is shared, so it gets a second column: who carries it.
 |Personal|Patrol|
 |Clothing and rain gear for this forecast|Tents, stakes, ground cloths|
@@ -460,7 +460,7 @@ Cost counts, too. A canister stove often costs less to buy, but its fuel costs m
 
 @item 8c | Menu, recipes, food list and protection
 @todo prepare a camp menu for your patrol with recipes and a food list. It needs two breakfasts, three lunches and two suppers. Explain how the menu would differ from one for a backpacking or float trip. Discuss how to protect your food against bad weather, animals and contamination.
-> **Sheets to print or fill in:** [Camping merit badge menu and food list](sheets/camping-menu.html) and [Recipe card](sheets/recipe-card.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheets to print or fill in:** [Camping merit badge menu and food list](sheets/camping-menu.html) and [Recipe card](sheets/recipe-card.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 |Kind of trip|What changes|
 |Camping beside the parking lot|A cooler, fresh food, cans, a griddle and a Dutch oven are all fine|
 |Backpacking|Light, dry, quick to cook, little trash. No cooler, no cans, no glass. Repack at home into bags|
@@ -518,7 +518,7 @@ These meals might also help with rank or the [Cooking](cooking.html) badge. Ask 
 
 @item 9a | Twenty nights
 @todo camp at least 20 nights at designated Scouting activities or events. **One** long-term camping experience can count for up to six nights in a row. Each **additional** long-term trip can count for two nights. For every night, sleep outdoors under the sky, in a tent you pitched (or one that was provided and already set up), in a hammock strung safely outdoors, or in a lean-to or other three-sided shelter with an open front. Indoor lock-ins, cabins, hotels and other covered buildings don't count.
-> **Sheet to print or fill in:** [Camping nights log](sheets/camping-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Camping nights log](sheets/camping-log.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/ca-nights.svg" alt="Three made-up Scouts. The first has 6 nights from summer camp and 14 from seven weekends, for 20. The second has 6 from the first camp, 2 from the second camp and 12 from six weekends, for 20. The third has 6 from a 10-night trek and 6 from three weekends, for 12, with 8 to go." loading="lazy"><figcaption>Long trips help, but weekends do most of the work.</figcaption></figure>
 ## How to count
 |Trip|Nights that count|

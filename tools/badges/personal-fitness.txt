@@ -328,7 +328,7 @@ The American Academy of Pediatrics advises **against** dieting for teens, and ag
 
 @item 6a | The first tests
 @todo before requirements 7 and 8, complete the aerobic fitness, flexibility and muscular strength tests as described in the pamphlet. Record your results and identify the areas you need to improve.
-> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/pf-tests.svg" alt="Six panels. A Scout runs for the one-mile test. A Scout sits with straight legs and reaches along a box. A Scout does a curl-up with knees bent. A Scout does a push-up. A Scout does a pull-up. The last panel shows a Scout in a wheelchair with a note: if a test doesn't fit you, ask your counselor before test day." loading="lazy"><figcaption>One aerobic test, one flexibility test and at least two strength tests.</figcaption></figure>
 |Test|What the 2026 pamphlet asks|What counts|
 |Aerobic (one test, no choices)|Run or walk one mile as fast as you can|Your time. Walking is allowed|
@@ -359,7 +359,7 @@ The pamphlet also has tables that compare you with other people your age. You do
 
 @item 6b | Three days of food and drink
 @todo keep track of what you eat and drink for three days, then identify three healthy eating goals to work on.
-> **Sheet to print or fill in:** [Three-day food and drink notes](sheets/eating-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Three-day food and drink notes](sheets/eating-notes.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 You're a detective looking for **patterns**, not a judge handing out marks. Write what and roughly when. No weighing, no counting. Choose two school days and one weekend day if you can, and don't change anything while you're watching.
 !html <figure class="fig"><img src="assets/fig/pf-log.svg" alt="A made-up log of three days. The mornings on Thursday and Friday say nothing, late for bus. Drinks on Thursday and Friday show only one water. Three goals follow: pack something the night before on 4 school days, fill a bottle at home and at lunch, and add a vegetable you like to dinner 5 nights a week." loading="lazy"><figcaption>A made-up Scout's log. Each goal adds something, and you can tell whether it happened.</figcaption></figure>
 ## Turning a pattern into a goal
@@ -375,7 +375,7 @@ Don't choose a goal that takes away whole foods or meals. If keeping a food log 
 
 @item 7 | Your 12-week program
 @todo use your results from requirement 6 to outline a comprehensive 12-week physical fitness program. Build in the endurance, intensity and warm-up guidelines from the pamphlet. Before you start, have the program approved by your counselor and your parents or guardian.
-> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [12-week fitness program](sheets/fitness-program.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 "Comprehensive" means all three areas: aerobic, strength and flexibility. Put in more for your weakest one.
 |Part|A sensible starting range|Where it comes from|
 |How often|3 to 5 aerobic days a week, strength on 3 days, at least one full rest day|Pamphlet; children's doctors|
@@ -411,7 +411,7 @@ Now coach someone else before you coach yourself. Try rushing it once, just to s
 
 @item 8 | Do the program and keep the log
 @todo complete the program from requirement 7. Keep a log of your activity (how long, how far, how many repetitions, your exercise heart rate and so on) and of your weekly healthy eating goals. Repeat the aerobic, muscular strength and flexibility tests every four weeks and record the results. After the 12th week, repeat all the tests, record them, and show improvement in each area. Then discuss with your counselor how well you met your eating goals, what the experience meant to you and how it helped, and your long-term plans for your fitness.
-> **Sheet to print or fill in:** [12-week fitness log](sheets/fitness-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [12-week fitness log](sheets/fitness-log.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 ## A log that takes one minute
 Do it before you take your shoes off. Paper, a notes app or a voice memo all work. One line is enough:
 |Date|What|How long or far|Reps|Pulse|How it felt|Eating goals|

@@ -243,7 +243,7 @@ Walking off-trail crushes plants and causes erosion; cutting across switchbacks 
 
 @item 6a | Record your fitness baseline
 @todo record your best in four tests: pushups in 60 seconds, sit-ups or curl-ups in 60 seconds, back-saver sit-and-reach distance, and a 1-mile walk or run time.
-> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Ask a leader to show good form before you test. Write your scores in your handbook.
 !play r-minute
 | Test | What you record |
@@ -254,12 +254,12 @@ Ask a leader to show good form before you test. Write your scores in your handbo
 
 @item 6b | Make a 30-day plan
 @todo make a plan to improve in each of the four activities and track your activity for at least 30 days.
-> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 A simple plan: practice three to five days a week, a few more reps each week, stretch daily and walk or run a little farther over time. Track it on a calendar or in a notes app. Ask a parent or guardian if you have any health concerns.
 
 @item 6c | Show improvement
 @todo after 30 days, retest and show any improvement in each activity.
-> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [30-day fitness plan and log](sheets/fitness-30-day.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Any improvement counts. The point is learning that steady practice works.
 @discuss What was hardest about sticking to your plan? What helped?
 @show

@@ -413,7 +413,7 @@ def guide(r, prev, nxt, num=None):
             o.append('<li><a href="%s">%s</a>%s</li>' % (html.escape(x[1]), inline(x[0]), ': ' + inline(x[2]) if len(x) > 2 else ''))
         o.append('</ul>')
     rec = 'your handbook and Scoutbook' if rank else 'Scoutbook and your blue card'
-    o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
+    o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
     o.append(bar + '\n<div class="table-box" style="margin-top:16px"><table class="tracker">\n<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>\n<tbody>')
     for s in r['sections']:
         for it in s['items']:

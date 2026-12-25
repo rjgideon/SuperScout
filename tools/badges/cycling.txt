@@ -438,7 +438,7 @@ Cross only at a marked crossing. Anywhere else is trespassing, and trains can't 
 
 @item 6A2 | Six road rides
 @todo stay off main highways, and take two rides of 10 miles each, two of 15 miles each, and two of 25 miles each. Then write a report with the dates, the routes, and interesting things you saw.
-> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 That's 100 miles. Each step is only a little more than the last one.
 |Week|Ride|What to learn from it|
 |1|10 miles|Your real speed, with stops|
@@ -461,7 +461,7 @@ That's 100 miles. Each step is only a little more than the last one.
 
 @item 6A3 | The 50-mile day
 @todo after the six rides in 6A2, do ONE of these. **(a)** Lay out a 50-mile trip on a road map, staying away from main highways, and make the ride in eight hours or less. **(b)** Take part in an organized bike tour of at least 50 miles and finish it in eight hours or less. Afterward, use the tour's cue sheet to make a map of the ride.
-> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Road ride log](sheets/ride-log-road.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Do the math first.** Fifty miles in eight hours is about 6¼ miles an hour, with stops included. If your group rides at 10 miles an hour, that's five hours of riding, and three left for food, flats and shade. Time is not the problem for most Scouts. Heat, water, wind and a sore seat are.
 |Choice|Good for|Watch out for|
 |(a) Your own route|You choose the day, the roads and the pace. It's free|You plan the water, the food and the way out|
@@ -590,7 +590,7 @@ Mountain bikers' own organization, IMBA, puts it in six ideas: **respect the lan
 
 @item 6B4 | Six trail rides
 @todo on trails approved by your counselor, take two rides of 2 miles each, two of 5 miles each, and two of 8 miles each. Then prepare a report with the dates, the routes, and interesting things you saw.
-> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Get the trails approved first.** Bring your counselor a list with the name, the length, the difficulty and who manages it.
 |Ride|Miles|Try|
 |1 and 2|2 each|The same easy loop twice. Work on neutral and ready|
@@ -605,7 +605,7 @@ That's 30 miles. Trail miles take much longer than road miles, so plan by **time
 
 @item 6B5 | The 22-mile day
 @todo after the rides in 6B4, lay out a 22-mile trip on a trail map. You may include more than one trail system if you need to. Stay away from main highways. Then ride it in one day.
-> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Trail ride log](sheets/ride-log-trail.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Loops are your friend. A 7-mile loop, ridden once each way, plus another loop of 8, comes to 22, and you pass your water and your ride home three times.
 - **Add up the miles from the map**, then check them against the signs. Write the running total at each junction.
 - **Guess your speed from your 8-mile rides.** At 5 miles an hour, 22 miles is almost four and a half hours of riding. Add an hour or more for food and fixes.

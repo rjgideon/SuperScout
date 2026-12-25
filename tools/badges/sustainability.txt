@@ -45,7 +45,7 @@ Look up your area on the U.S. Drought Monitor and your county's flood maps. Prac
 
 @item 3 | Food
 @todo do ONE and discuss it with your counselor: (a) explore the sustainability of plant-based, animal-based and aquaculture (farmed fish) foods, and trace where four foods come from and how they're processed and shipped to you; (b) identify four things that limit food availability in different parts of the world, how each affects worldwide food supplies, and three ways people or communities can grow their own food; or (c) make a plan to cut your household's food waste, measure a starting point, and track results for two weeks.
-> **Sheet to print or fill in:** [Two-week food waste log](sheets/food-waste-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Two-week food waste log](sheets/food-waste-log.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/compost.svg" alt="A compost pile layered with green nitrogen-rich scraps and brown carbon-rich materials" loading="lazy"><figcaption>Composting turns food waste into garden soil.</figcaption></figure>
 ## Option (a): trace your food
 Pick four foods, like milk, eggs, canned tuna, avocados or ketchup. For each, find out where it's grown or raised, how it's processed, how far it travels and how it's kept cold or fresh. Compare: foods that travel far by air, or need lots of water or feed, usually cost more resources.
@@ -62,7 +62,7 @@ Common factors: drought and climate, poor soil, war and conflict, poverty, poor 
 
 @item 4 | Community
 @todo do ONE and discuss it with your counselor: (a) sketch a sustainable community and explain how housing, workplaces, shops, schools and transportation affect energy, pollution, resources and the economy; (b) identify one unsustainable practice in your community and write a plan to fix it; or (c) identify five sustainability factors in housing and rate your own home on them.
-> **Sheet to print or fill in:** [Community sustainability plan](sheets/community-fix-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Community sustainability plan](sheets/community-fix-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 ## Ideas for each option
 - **(a)** Put homes, schools and shops close enough to walk or bike, add bus lines, parks and trees, and keep industry away from homes and water sources. Explain why each choice helps.
 - **(b)** Examples: no recycling at the park, lots of empty lots with standing water, idling cars at school pickup. A good written plan names the problem, who could fix it, the steps, the cost and how you'd know it worked.
@@ -94,7 +94,7 @@ Raising the thermostat in summer saves energy but could be unsafe for babies or 
 
 @item 6 | Stuff
 @todo do ONE and discuss it with your counselor: (a) list 15 of your own items, sort them into needs and wants, and donate, repurpose or recycle what you no longer need; (b) list five ways having too much stuff affects you, your family, your community and the world, looking at cost, time, upkeep, health, storage and waste, and how to avoid piling up stuff; or (c) research waste's effects on land, water and air, the "trash vortex," the plastic recycling numbers, and the lifespan and recyclability of one household electronic device.
-> **Sheet to print or fill in:** [List of 15 things I own](sheets/stuff-list.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [List of 15 things I own](sheets/stuff-list.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/waste-hierarchy.svg" alt="Waste choices from best to worst: refuse and reduce, reuse and repair, recycle, recover, landfill" loading="lazy"><figcaption>Start at the top of the list.</figcaption></figure>
 ## Option (c) background
 - The **trash vortex** (often called the Great Pacific Garbage Patch) is an area of the North Pacific where ocean currents swirl and collect floating plastic. It isn't a solid island you could walk on. Most of it is tiny broken-down pieces, spread out and hard to see.
@@ -124,7 +124,7 @@ Design (shape, plastic type), sourcing (oil and gas become PET plastic), product
 
 @item 8a | Observe on a campout
 @todo on a campout or other outdoor Scouting activity, take notes on the sustainability practices you and other Scouts use, looking at transportation, forestry, soil conservation, water, habitat, buildings, campsites and sanitation, and share what you learned.
-> **Sheet to print or fill in:** [Campout sustainability notes](sheets/campout-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Campout sustainability notes](sheets/campout-notes.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Things to notice: carpooling, staying on trails, using established fire rings, packing out trash, washing dishes away from water, how camp buildings are heated and lit, and how the camp handles wastewater and latrines.
 
 @item 8b | Oath, Law, Leave No Trace and the Outdoor Code

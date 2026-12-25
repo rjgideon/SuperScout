@@ -13,6 +13,7 @@
 .sheet-tools .pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700;margin:0 0 12px}
 .saved{margin:10px 0 0;font-size:16.5px;color:var(--muted);min-height:1.6em}
 .saved button{font:inherit;font-weight:700;color:var(--green);background:none;border:0;padding:4px 6px;text-decoration:underline;cursor:pointer}
+.keep-note{margin:12px 0 0;max-width:8.5in}
 .privacy{margin:10px 0 0;padding:10px 14px;background:var(--sand);border-radius:8px;max-width:8.5in}
 .sheet-tips{margin:22px auto 0;max-width:8.5in;padding:0 16px}
 .sheet-tips .box{background:var(--sand);border-left:5px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 18px}

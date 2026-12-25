@@ -70,7 +70,7 @@ Ask your parent or guardian to write a list as well, without looking at yours. T
 
 @item 3 | Five chores and a true record
 @todo prepare a list of your regular home duties or chores, **at least five**, and do them for **90 days**. Keep a record of how often you do each one. Discuss with your counselor the effect that your chores had on your family.
-> **Sheet to print or fill in:** [90-day chore record](sheets/chore-record.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [90-day chore record](sheets/chore-record.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 ## Start in ten minutes
 1. **List what you already do.** Then add until you have at least five, and maybe six, in case one falls through.
 2. **Agree on them.** Ask your parent or guardian which ones would really help. Show the list to your counselor, because what counts is your counselor's call.
@@ -206,7 +206,7 @@ Now try it, with a family that has one tablet, one chair-climber and a topic nob
 
 @item 6b | Your agenda and your meetings
 @todo prepare a meeting agenda that includes the **seven topics** in 6b(1) to 6b(7). Review it with your parent or guardian. Then carry out **one or more** family meetings.
-> **Sheet to print or fill in:** [Family meeting agenda](sheets/family-meeting.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Family meeting agenda](sheets/family-meeting.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Do several short ones.** Seven serious topics in one night is a lecture, and nobody will come to the next one. Here's one way to split them.
 !html <figure class="fig"><img src="assets/fig/fl-topics.svg" alt="Meeting 1: Scout Oath and Law, etiquette and manners. Meeting 2: money and technology. Meeting 3: dangers and addictions, and a family crisis. A separate private talk: growing up and choices." loading="lazy"><figcaption>Start with the easy ones. Topic 3 belongs in a private talk.</figcaption></figure>
 ## Before you begin

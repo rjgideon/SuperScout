@@ -37,7 +37,7 @@ Science can tell you what is likely to happen. It can't tell you what matters mo
 
 @item 2a | Watch one place for two days
 @todo choose a place to observe, get your counselor's approval, and study its ecosystem over a two-day period using sight, sound and smell.
-> **Sheet to print or fill in:** [Two-day ecosystem notes](sheets/ecosystem-notes.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Two-day ecosystem notes](sheets/ecosystem-notes.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Pick a spot small enough to know well: 30 steps across is plenty. A pond edge, a vacant lot, a street tree and the ground under it, or a camp fire lane all work. Then go more than once. Dawn, noon and dusk are three different places.
 |Each visit|Write down|
 |The basics|Date, start and end time, temperature, wind, sky|
@@ -421,7 +421,7 @@ Plant native flowers that bloom one after another, even in pots. Leave some bare
 
 @item 8b | Choice (b): an hour among the flowers
 @todo if you pick 8(b): during pollination season, visit an area with flowering plants for one hour. Record which pollinators visit and which plants each one visits. Explain their importance, and what Scouts can do to support them.
-> **Sheet to print or fill in:** [One-hour pollinator watch](sheets/pollinator-log.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [One-hour pollinator watch](sheets/pollinator-log.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Pick a warm, sunny, calm day, above about 60°F. Morning to early afternoon is a good bet for bees. Choose three or four kinds of flowers you can see from one place.
 |Time|Visitor (or a description)|Plant|Visits|What it did|
 |10:05|Small, green, shiny bee|Black-eyed Susan|3|Walked all over the middle|

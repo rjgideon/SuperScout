@@ -37,7 +37,7 @@ Some disasters can't be prevented. Nobody stops an earthquake. For those, put yo
 
 @item 2b | Your chart, and one example
 @todo make a chart, spreadsheet or something else your counselor approves that shows how you understand all five aspects for **10** of the 21 listed situations, then discuss it with your counselor.
-> **Sheet to print or fill in:** [Ten emergencies chart](sheets/emergency-chart.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Ten emergencies chart](sheets/emergency-chart.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Set it up as a table: 10 rows for the situations, five columns for the aspects. Pick a mix. Choose the ones most likely where you live, at least one from camping, and one that scares you a little, since a plan helps with that.
 ## One example, worked all the way through
 This one isn't on the official list, so you can see how it's done without using up one of yours. **The situation: a windstorm drops a big branch on a campsite.**
@@ -169,7 +169,7 @@ The next five parts cover all 21 situations. Each gives you two of the five aspe
 
 @item 3a | Family meeting: stay in or get out
 @todo meet with your family about the situations on your 2b chart, plan for both sheltering in place and evacuating your home, and discuss the plan with your counselor.
-> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Keep it to 30 minutes, with snacks. Bring your chart, a map and paper. You're looking for decisions, not a lecture.
 | Decide together | If we stay | If we go |
 | When? | Who tells us it's safer to stay in? | What makes us leave without waiting to be told? |
@@ -195,7 +195,7 @@ The two households below have houses and a car, and one has a generator. If your
 
 @item 3b | Home fire escape plan
 @todo make a family fire escape plan and practice it with your family, with a floor plan that shows the ways out of your home and a map that shows a safe meeting place.
-> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Home emergency plan](sheets/home-emergency-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Once the smoke alarm sounds, you may have **less than 2 minutes** to get out. There's no time to invent a plan.
 - **Two ways out of every room.** Usually that's the door and a window. Try the windows. Painted-shut ones don't count.
 - **Smoke alarms** in every bedroom, outside each sleeping area and on every level, basement included. Test them once a month, and replace each alarm when it's 10 years old.
@@ -246,7 +246,7 @@ The family in this game has a two-story house. The same four questions fit an ap
 
 @item 4 | Home safety inspection or five prevention plans
 @todo do ONE: (a) with an adult, inspect your home or a similar building for hazards with a home safety checklist, and show your counselor the checklist and what you found; or (b) for five family activities away from home, write emergency prevention plans that look at the possible hazards, propose what to do to prevent, protect, mitigate, respond and recover, and give your reasons.
-> **Sheet to print or fill in (choice b):** [Emergency prevention plan for an activity](sheets/activity-prevention-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in (choice b):** [Emergency prevention plan for an activity](sheets/activity-prevention-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 ## Option A: inspect a home
 !html <figure class="fig"><img src="assets/fig/ep-generator.svg" alt="A cutaway house with a carbon monoxide alarm on each level and outside the bedrooms, and a generator 20 feet or more from the building with its exhaust pointing away" loading="lazy"><figcaption>Check where the alarms are, and where a generator would go.</figcaption></figure>
 Any building where people live or meet will do: an apartment, a relative's home or your troop's meeting place, with permission. Go room by room, low to high. Get down on your knees once in each room to see what a toddler sees. Write what you found, how serious it is, and who will fix it.
@@ -540,7 +540,7 @@ When you're called:
 
 @item 9b | Troop mobilization plan
 @todo prepare a written plan for calling out your troop to do emergency service; or, if your troop already has one, present it to your counselor and explain your part in making it work.
-> **Sheet to print or fill in:** [Troop mobilization plan](sheets/mobilization-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Troop mobilization plan](sheets/mobilization-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Ask your Scoutmaster first. Many troops have a plan in a folder somewhere. If yours does, check whether the phone numbers still work. A plan should answer:
 - **Who can call us out,** and which adult decides whether we go?
 - **How does the word travel,** and what does a caller do when nobody answers?

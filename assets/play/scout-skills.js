@@ -386,7 +386,7 @@
 
   // one-minute tester
   SS.add("r-minute", SS.custom({
-    title: "One-minute counter", kind: "Tool", intro: "Have a buddy tap for each good rep while the clock runs. Your scores stay on this device.",
+    title: "One-minute counter", kind: "Tool", intro: "Have a buddy tap for each good rep while the clock runs. Your scores are saved only on this device.",
     mount: function (body, api) {
       var KEY = "superscout:reps", data; try { data = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { data = []; }
       var left = 60, n = 0, t = null, mode = "Pushups";

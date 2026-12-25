@@ -11,7 +11,7 @@
 
 @item 1 | Study your own communication
 @todo do ONE of these: (a) keep a one-day log of how and how long you communicate, (b) keep a three-day listening journal with four kinds of listening, (c) have a small group share personal stories and watch how each person communicates, or (d) list as many ways to communicate as you can and say when each would be a poor choice. Discuss what you found with your counselor.
-> **Sheets to print or fill in:** [One-day communication log](sheets/communication-log.html), [Three-day listening journal](sheets/listening-journal.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheets to print or fill in:** [One-day communication log](sheets/communication-log.html), [Three-day listening journal](sheets/listening-journal.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/comm-loop.svg" alt="A sender sends a message through a channel to a receiver, who sends feedback back, with noise getting in the way" loading="lazy"><figcaption>Good communicators watch for feedback and adjust.</figcaption></figure>
 ## Choosing an option
 - **Option (a), the one-day log**, is the quickest. Carry a note card or use your phone's notes. Every time you communicate, write the time, who, how (talking, text, video call, email, a note, body language) and roughly how long.
@@ -115,7 +115,7 @@ Active listening means focusing on what the speaker is saying, not on what you'l
 
 @item 6 | Teach a skill
 @todo with your counselor's approval, develop a plan to teach a skill or inform someone about something, prepare teaching aids, carry out the plan, and check with your counselor whether the person learned what you intended.
-> **Sheet to print or fill in:** [Teaching plan](sheets/teaching-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Teaching plan](sheets/teaching-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/edge-method.svg" alt="The EDGE teaching method: explain, demonstrate, guide, enable" loading="lazy"><figcaption>The same method you use to teach rank skills.</figcaption></figure>
 ## Use EDGE
 Scouts already know a good teaching method from rank advancement:
@@ -152,7 +152,7 @@ Free tools like Google Docs, Canva or Microsoft Word work fine. Use a clear head
 
 @item 8 | Program and master of ceremonies
 @todo plan a troop or crew court of honor, campfire program or interfaith worship service: get the patrol leaders' council to approve it, write the script, prepare the program, and serve as master of ceremonies.
-> **Sheet to print or fill in:** [Program and script plan](sheets/program-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Program and script plan](sheets/program-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 !html <figure class="fig"><img src="assets/fig/run-sheet.svg" alt="A sample court of honor run sheet with times, parts and who leads each part" loading="lazy"><figcaption>A run sheet keeps the MC and everyone else on time.</figcaption></figure>
 ## Steps
 - Talk with your Scoutmaster about when the next event is. Courts of honor are often only a few times a year, so plan early.

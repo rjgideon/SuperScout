@@ -56,7 +56,7 @@ Now try being the person who starts something. Notice what happens when you do a
 
 @item 2a | Map your community
 @todo use an electronic mapping tool or a paper map of your community to find and mark all four groups: (1) chief government buildings, such as city hall, the county courthouse and public works or services; (2) the fire station, police station and hospital nearest your home; (3) parks, playgrounds, recreation areas and trails; (4) historical or other points of interest. Record how far each one is from your home, with the driving time **and** the walking or biking time.
-> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 You need a map with marks on it and a list to go with it. Make the list first, so nothing gets missed.
 |Place|Group|Distance by road|Driving|Walking or biking|
 |City hall (these numbers are made up)|Government|1.8 miles|6 minutes|36 minutes walking|
@@ -81,7 +81,7 @@ Practice on a made-up town first. Is the fastest way always by car?
 
 @item 2b | Chart your government
 @todo draw a chart of how your local **or** state government is organized. Show the top offices, and mark which ones are elected and which are appointed.
-> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Community places and government chart](sheets/community-distances.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Pick one: your city or town, your county, or your state. Local is usually easier, because you can check it with one phone call.
 ## Who does what
 !html <figure class="fig"><img src="assets/fig/cc-levels.svg" alt="Nested boxes. The state runs state highways and parks, driver licenses, state police and public universities. Inside it, the county runs the sheriff and jail, courts, public health, elections, property records and rural roads. Inside that are the city or town, with police, fire, streets, trash, parks, library and zoning; the school district, with its own elected board in most places; and special districts with one job. A separate box shows tribal nations with their own governments." loading="lazy"><figcaption>A typical setup. Yours may split the jobs differently.</figcaption></figure>

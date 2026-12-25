@@ -311,7 +311,7 @@ Give real examples, from hikes that you've done. These show the idea, so come up
 
 @item 3 | Aerobic hiking and your conditioning plan
 @todo explain how hiking is an aerobic activity. Develop a plan for conditioning yourself for 10-mile hikes, and describe how you'll increase your fitness for longer hikes.
-> **Sheet to print or fill in:** [Hiking conditioning plan](sheets/conditioning-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Hiking conditioning plan](sheets/conditioning-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 ## Why it's aerobic
 **Aerobic** means "with oxygen." In aerobic activity, your big muscles move in a steady rhythm for a long time. Your lungs bring in oxygen, your heart pumps it out, and your muscles use it to turn food into movement for hours. Hiking fits every part of that. The federal activity guidelines list it as a moderate aerobic activity for young people, who should move for 60 minutes or more a day.
 **The talk test:** if you can chat, you're at a pace that you can hold all day. If you can only gasp a few words, you've gone past what your oxygen supply can keep up with. Slow down until you can talk. Hills, heat and heavy packs all push you toward gasping, so change your speed and keep your *effort* even.
@@ -342,7 +342,7 @@ Your four 10-mile hikes *are* the training. Space them out over 6 to 10 weeks. B
 
 @item 4a | First 10-mile hike: the plan and the route
 @todo take a 10-mile hike, the first of four. The five hikes for requirement 4 are four of 10 miles and one of 20, **each on a different day, and each of continuous miles**. Before **every** hike, write a hike plan with map routes, a clothing and equipment list and the items for a trail lunch, and share it with your counselor, or someone your counselor names, for approval **before** you start. During each hike you may stop for as many short rests as you need, and for one meal, but not for an extended time such as overnight.
-> **Sheet to print or fill in:** [Hike plan](sheets/hike-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Hike plan](sheets/hike-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Each of the four tens below teaches one part of planning. By the twenty, you'll have them all.
 !html <figure class="fig"><img src="assets/fig/hi-plan.svg" alt="A sample one-page hike plan with a marked map, start time, time estimate, turn-around time, water stops, clothing and gear list, trail lunch, exit points and a line for approval before the hike." loading="lazy"><figcaption>A made-up example. Yours needs your own route, list and lunch.</figcaption></figure>
 ## What makes a good first route
@@ -434,7 +434,7 @@ Work backward from sunset. Take off an hour for surprises and the time you need 
 
 @item 4e | The 20-mile hike
 @todo take one 20-mile hike of continuous miles, on a different day from the other four, with a written plan approved before you start: map route, clothing and equipment list, trail lunch. Short rests and one meal are fine. An overnight stop isn't.
-> **Sheet to print or fill in:** [Hike plan](sheets/hike-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Hike plan](sheets/hike-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Twenty isn't two tens. The second ten starts with tired legs, damp socks and half the daylight gone. At 2.5 miles an hour, plus climbing and breaks, it's a 10 to 11 hour day. That means a long day of the year, a start near sunrise, and a route with little climbing.
 Walk one here first. Try it fast, then try it smart:
 !play hi-twenty
@@ -464,7 +464,7 @@ Walk one here first. Try it fast, then try it smart:
 
 @item 5 | Five short reports
 @todo after each hike in requirement 4, write a short report and share it with your counselor. If you hike on one continuous trek, you may write it during each hike. Include the date, a description or map of the route, the weather, any interesting things you saw, and the challenges you met and how you overcame them. It may also include something you learned about yourself, about the outdoors, or about the people you were with.
-> **Sheet to print or fill in:** [Hike report](sheets/hike-report.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Hike report](sheets/hike-report.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Half a page is enough. The trick is to **collect it while you walk**: one photo or one line at every stop.
 |What to note|A weak line|A strong line|
 |Weather|"Nice"|"41°F at 7:30, fog until ten, then sun and a north wind"|

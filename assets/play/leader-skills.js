@@ -30,7 +30,7 @@
 
   var EB = ["First Aid", "Citizenship in the Community", "Citizenship in the Nation", "Citizenship in the World", "Communication", "Cooking", "Personal Fitness", ["Emergency Preparedness", "Lifesaving"], ["Environmental Science", "Sustainability"], "Personal Management", ["Swimming", "Hiking", "Cycling"], "Camping", "Family Life"];
   SS.add("r-badges", SS.custom({
-    title: "Merit badge scoreboard", kind: "Planner", intro: "Tap every badge you’ve earned and set your number of other badges. It does the “or” math for you. Your list stays on this device.",
+    title: "Merit badge scoreboard", kind: "Planner", intro: "Tap every badge you’ve earned and set your number of other badges. It does the “or” math for you. Your list is saved only on this device.",
     mount: function (body, api) {
       var KEY = "superscout:badges", st; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { st = {}; } st.got = st.got || {}; st.other = st.other || 0;
       var out = h("div", { "aria-live": "polite" }), wrap = h("div");

@@ -1283,7 +1283,7 @@ A sudden, terrible headache or confusion counts too.
 
 @item 14 | Teach a first-aid skill with EDGE
 @todo with your counselor's guidance, plan how you'll teach a first-aid skill or topic using the Teaching EDGE method, discuss your plan with your counselor, then teach it to your family or to one or more Scouts.
-> **Sheet to print or fill in:** [Teaching plan](sheets/teaching-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Teaching plan](sheets/teaching-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 |Step|You do|If you were teaching a square knot|
 |**E**xplain|Say what it is, why it matters and how it works|"This joins two ends of the same rope, for a bandage or a package."|
 |**D**emonstrate|Do it slowly, talking through each step|Tie it twice, once with your back to them so left stays left|

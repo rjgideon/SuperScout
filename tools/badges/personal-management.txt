@@ -6,7 +6,7 @@
 @card Live a thirteen-week budget, race compound interest, and test an investment plan in a hundred pretend futures.
 @official https://www.scouting.org/merit-badges/personal-management/
 @notice Checked December 24, 2026 against Scouting America's Personal Management page. This is one of the 13 Eagle-required badges, and everyone does it. There's no other badge you can choose in its place.
-@notice **This page is not financial advice.** It explains how things work and never recommends a product, a company or a stock. Every price, rate and market in the games is made up. Nothing you set in a game is stored or sent, except the stars you've earned, which stay in your own browser.
+@notice **This page is not financial advice.** It explains how things work and never recommends a product, a company or a stock. Every price, rate and market in the games is made up. Nothing you set in a game is stored or sent, except the stars you've earned, which are saved only in your own browser.
 @intro **Start the 13 weeks first.** Requirement 2 needs a written budget, and then a record of what really happened over the same 13 weeks in a row. That's a quarter of a year, and nothing can shorten it. Write the budget this week, show it to your counselor, and begin tracking. You can do every other requirement while the weeks go by.
 @intro **You don't need an allowance or a job.** Gifts, odd jobs, chores or a few dollars a month are enough. If you have no income of your own, talk with your counselor and a parent or guardian about a small budget you can plan and track, such as your share of the groceries, school lunch or troop costs. The skill is planning and comparing, not having a lot.
 @intro **Traps that catch Scouts.** The budget comes before the tracking, not after it. The 13 weeks are in a row. The family purchase in requirement 1 is a plan, and your family doesn't have to buy anything. The project in requirement 9 stays on paper. And money can be private: ask your family what they're comfortable having you share, and use made-up or rounded numbers with your counselor where they prefer.
@@ -24,7 +24,7 @@
 
 @item 1b | Write the savings plan
 @todo write a plan for how your family would save the money. Discuss it with your counselor and with your family, and talk about how the family's other needs have to be considered.
-> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 A savings plan answers four questions: **how much, by when, from where, and what gives way?**
 |Step|An example on a smaller scale: a $360 tent for a family of four|
 |How much|$360, plus $30 tax, so $390|
@@ -42,7 +42,7 @@ Try your own numbers here.
 
 @item 1c | Write the shopping strategy
 @todo write a shopping strategy. Use consumer publications or rating systems to judge the quality of the item or service. Then comparison shop for the best price with prices from at least two different sources. Call around, study ads, and look at sales, coupons, alternatives, buying used and waiting for a sale.
-> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Savings plan and shopping strategy](sheets/savings-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Quality first, then price. A cheap thing that breaks twice isn't cheap.
 !html <figure class="fig"><img src="assets/fig/pm-true-cost.svg" alt="Bars comparing three printers. A new bargain printer costs 59 dollars plus 330 of ink over three years, 389 in all. A new tank printer costs 189 plus 90, or 279. A refurbished one costs 95 plus 150, or 245." loading="lazy"><figcaption>Made-up prices. The lowest tag ended up as the highest cost.</figcaption></figure>
 ## Judge the quality
@@ -64,7 +64,7 @@ Buying from a stranger? Go with an adult, meet where there are people, and test 
 
 @item 2a | Prepare the budget
 @todo write a budget of your expected income (allowance, gifts, wages), expenses and savings for 13 weeks in a row.
-> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Do this **before** you start tracking. A budget is a guess about the future, and the point is to find out how good your guesses are.
 !html <figure class="fig"><img src="assets/fig/pm-budget.svg" alt="A sample week. Thirty dollars of expected income is split into five jobs: needs 8 dollars, goal 10, cushion 5, fun 6 and giving 1. The five add up to 30. If out is less than in, decide where the extra goes. If out is more than in, trim or earn more." loading="lazy"><figcaption>A sample week. Yours will have different amounts, and that's fine.</figcaption></figure>
 ## How to build it
@@ -96,7 +96,7 @@ Savings counts as a job for your money, not as what's left over at the end. If y
 
 @item 2c | Track what really happens
 @todo track and record your actual income, expenses and savings for 13 weeks in a row, the same 13 weeks you budgeted. Show your records to your counselor.
-> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [13-week budget and money record](sheets/budget-13-week.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Write it down the day it happens.** By Sunday you'll have forgotten the vending machine. A pocket notebook, an index card or a spreadsheet all work. Pick the one you'll have with you.
 - Keep receipts in one envelope until you've written them down.
 - Record the zero weeks too. "Nothing in, nothing out" is a real record.
@@ -471,7 +471,7 @@ Bankruptcy is a legal way out when nothing else can work. It can stay on a credi
 
 @item 8a | The prioritized to-do list
 @todo write a "to do" list of tasks or activities for the coming week, such as homework, chores and personal projects. List them in order of importance to you.
-> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 First empty your head onto paper. Then sort. **Important** and **due soon** are two different things.
 !html <figure class="fig"><img src="assets/fig/pm-matrix.svg" alt="A grid with four boxes. Matters and due soon: do it first, like a project due Friday. Matters but not due soon: give it a day, like emailing your counselor. Matters less but due soon: keep it small, like group messages. Neither: let it go, or save it for fun." loading="lazy"><figcaption>The top right box is where good weeks are won. Nothing reminds you to do those things.</figcaption></figure>
 - **Make each one doable.** "Science project" is a cloud. "Find three facts about bridges" is a task.
@@ -496,7 +496,7 @@ If your days change a lot, or you live in two homes, or you care for someone, ma
 
 @item 8c | Live it, with a diary
 @todo follow the schedule for one week. Keep a daily diary or journal of when you completed each task on your list, compared with when you'd scheduled it.
-> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [One-week planner and diary](sheets/week-planner.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 Two minutes each evening is enough. Here's a pattern to copy, with your own days and tasks:
 |Task|Planned|Done|What happened|
 |Return library book|Mon 4:00|Mon 4:10|Fine|
@@ -525,7 +525,7 @@ Look for the reasons behind the misses:
 
 @item 9a | Goal, timeline and description (9a to 9c)
 @todo write a project plan that shows these steps, including the result you want. This project stays on paper. You could use a camping trip, a community service project, a school or religious event, or an annual patrol plan. (9a) Define the project: what is your goal? (9b) Make a timeline that shows the steps you need to take from beginning to completion. (9c) Describe your project.
-> **Sheet to print or fill in:** [Project plan on paper](sheets/project-plan.html). This site never receives or stores what you type. It stays in your browser until you clear it.
+> **Sheet to print or fill in:** [Project plan on paper](sheets/project-plan.html). This site never receives or stores what you type. It's saved only in your own browser, so save a backup file too.
 **Goal.** Write it so that you could prove you reached it. "Have a good campout" can't be checked. "Take 8 Scouts to a state park for one night, for under $20 each, and cook three meals" can.
 **Timeline.** Start at the date that can't move and work backward.
 !html <figure class="fig"><img src="assets/fig/pm-timeline.svg" alt="A bar chart for a family game day, planned over six weeks. Asking to use the field and listing gear come first, then the budget, invitations, supplies, jobs, reminders and a weather check, the day itself, and thank-you notes and final costs afterward." loading="lazy"><figcaption>A sample: a family game day. Some steps overlap, and some have to wait for others.</figcaption></figure>
