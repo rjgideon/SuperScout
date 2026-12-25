@@ -166,7 +166,7 @@ Before helping anyone, check that the scene is safe, and put on gloves if blood 
 
 @item 4b | Poisonous and hazardous plants
 @todo describe common poisonous or hazardous plants, find any that grow where you live or camp, and explain how to treat exposure.
-!html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Three plants to leave alone. Poison ivy: a hairy vine with three leaflets, the middle one on a longer stalk and the side ones notched like mittens. Poison oak: a shrub with three leaflets with rounded lobes. Poison sumac: nine smooth leaflets in pairs on a red stem, with pale hanging berries." loading="lazy"><figcaption>Learn which of these grow where you camp.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/poison-plants.svg" alt="Three plants to leave alone. Poison ivy: a hairy vine on a tree trunk, with shiny leaflets in threes, the middle one on a longer stalk and the side ones notched like mittens. Poison oak: a shrub with leaflets in threes with rounded lobes, pale and fuzzy underneath. Poison sumac: smooth leaflets in pairs on a red stem beside a swamp, with pale hanging berries." loading="lazy"><figcaption>Learn which of these grow where you camp.</figcaption></figure>
 - **Poison ivy:** "leaves of three, let it be." Can be a vine or a bush.
 - **Poison oak:** three leaves shaped like oak leaves; common in the West and Southeast.
 - **Poison sumac:** 7 to 13 leaflets on a stem, grows in wet, swampy areas.

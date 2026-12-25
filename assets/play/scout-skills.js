@@ -1,4 +1,4 @@
-// needs: art.js
+// needs: art.js plants.js
 /* Games for Scout and Tenderfoot */
 (function () {
   "use strict";
@@ -311,32 +311,14 @@
   }));
 
   // plants
-  function leaf(n, kind) {
-    var g = { ivy: "#4E9A4A", oak: "#6BA04A", sumac: "#4E8F3E", creeper: "#3F8A4C", straw: "#5BAA52", stag: "#5E8F3A" }[kind], s = "", d = "#2E5A2A";
-    function blade(x, y, a, L, W, lob) {
-      var p;
-      if (lob === "oak") p = "M0 0Q" + W + " " + (-L * .12) + " " + W * .55 + " " + (-L * .3) + "Q" + W * 1.35 + " " + (-L * .5) + " " + W * .5 + " " + (-L * .66) + "Q" + W * .7 + " " + (-L * .95) + " 0 " + (-L) + "Q" + -W * .7 + " " + (-L * .95) + " " + -W * .5 + " " + (-L * .66) + "Q" + -W * 1.35 + " " + (-L * .5) + " " + -W * .55 + " " + (-L * .3) + "Q" + -W + " " + (-L * .12) + " 0 0z";
-      else if (lob === "saw") { p = "M0 0"; for (var i = 1; i <= 6; i++) { var w = W * Math.sin(Math.PI * i / 7) * 1.05; p += "L" + w + " " + (-L * i / 7 + 3) + "L" + w * .82 + " " + (-L * i / 7 - 2); } p += "L0 " + -L; for (i = 6; i >= 1; i--) { w = W * Math.sin(Math.PI * i / 7) * 1.05; p += "L" + -w * .82 + " " + (-L * i / 7 - 2) + "L" + -w + " " + (-L * i / 7 + 3); } p += "z"; }
-      else p = "M0 0C" + W * 1.3 + " " + (-L * .25) + " " + W * .9 + " " + (-L * .7) + " 0 " + -L + "C" + -W * .9 + " " + (-L * .7) + " " + -W * 1.3 + " " + (-L * .25) + " 0 0z";
-      return '<g transform="translate(' + x + " " + y + ") rotate(" + a + ')"><path d="' + p + '" fill="' + g + '" stroke="' + d + '" stroke-width="2" stroke-linejoin="round"/><path d="M0 0V' + -L * .9 + '" stroke="' + d + '" stroke-width="1.5"/></g>';
-    }
-    if (kind === "ivy" || kind === "oak" || kind === "straw") {
-      s += '<path d="M110 172V118" stroke="' + (kind === "ivy" ? "#A6553A" : d) + '" stroke-width="4"/>' + (kind === "ivy" ? '<path d="M110 118V84" stroke="#A6553A" stroke-width="3"/>' : "");
-      var lob = kind === "oak" ? "oak" : kind === "straw" ? "saw" : "";
-      s += blade(108, 118, -78, 78, kind === "straw" ? 36 : 26, lob) + blade(112, 118, 78, 78, kind === "straw" ? 36 : 26, lob) + blade(110, kind === "ivy" ? 86 : 118, 0, kind === "ivy" ? 74 : 84, kind === "straw" ? 38 : 28, lob);
-    } else if (kind === "creeper") { s += '<path d="M110 172V108" stroke="' + d + '" stroke-width="4"/>'; [-100, -52, 0, 52, 100].forEach(function (a) { s += blade(110, 108, a, 82, 22, "saw"); }); }
-    else { s += '<path d="M110 176V40" stroke="' + (kind === "sumac" ? "#C0392B" : "#8A6A4A") + '" stroke-width="4"/>'; var k = kind === "sumac" ? 5 : 7; for (var i = 0; i < k; i++) { var y = 160 - i * (118 / (k - 1)); s += blade(109, y, -66, 62, kind === "sumac" ? 12 : 8, kind === "stag" ? "saw" : "") + blade(111, y, 66, 62, kind === "sumac" ? 12 : 8, kind === "stag" ? "saw" : ""); } s += blade(110, 42, 0, 36, 11, kind === "stag" ? "saw" : ""); }
-    return '<svg viewBox="0 0 220 180" style="max-width:300px;margin:0 auto"><rect width="220" height="180" fill="#F2F7EA"/>' + s + "</svg>";
-  }
-  SS.leaf = leaf;
   SS.add("r-plants", SS.quiz({
     title: "Touch it or not?", kind: "Plant ID", intro: "Look at the leaves. What is it, and what do you do?",
     qs: [
-      { art: leaf(3, "ivy"), q: "A vine with three smooth leaflets. The middle one has a longer stem.", a: ["Poison ivy. Don’t touch.", "Virginia creeper. It’s harmless.", "Wild strawberry"], why: "Leaves of three, let them be. The longer middle stem is a good clue." },
-      { art: leaf(3, "oak"), q: "Three leaflets with rounded lobes, and fuzzy underneath.", a: ["Poison oak. Don’t touch.", "A baby oak tree", "Poison sumac"], why: "Real oak leaves grow one at a time. Three together with rounded lobes means poison oak." },
-      { art: leaf(11, "sumac"), q: "A shrub in a swamp with smooth-edged leaflets in pairs and a reddish stem.", a: ["Poison sumac. Stay back.", "Staghorn sumac. It’s harmless.", "Poison ivy"], why: "7 to 13 smooth leaflets in a wet place is poison sumac. Its berries are pale and hang down." },
-      { art: leaf(15, "stag"), q: "A roadside shrub on a dry hill with many saw-toothed leaflets and red berries that point up.", a: ["Staghorn sumac. It isn’t the poison one.", "Poison sumac", "Poison oak"], why: "Dry ground, jagged edges and upright red berries point to the harmless sumacs." },
-      { art: leaf(5, "creeper"), q: "A climbing vine with five toothed leaflets.", a: ["Virginia creeper. It isn’t poison ivy.", "Poison ivy", "Poison oak"], why: "Five leaflets, not three. Its sap can still bother some people’s skin, so look and don’t handle." },
+      { art: SS.art.plant("ivy"), q: "A vine with three smooth leaflets. The middle one has a longer stem.", a: ["Poison ivy. Don’t touch.", "Virginia creeper. It’s harmless.", "Wild strawberry"], why: "Leaves of three, let them be. The longer middle stem is a good clue." },
+      { art: SS.art.plant("oak"), q: "Three leaflets with rounded lobes, and fuzzy underneath.", a: ["Poison oak. Don’t touch.", "A baby oak tree", "Poison sumac"], why: "Real oak leaves grow one at a time. Three together with rounded lobes means poison oak." },
+      { art: SS.art.plant("sumac"), q: "A shrub in a swamp with smooth-edged leaflets in pairs and a reddish stem.", a: ["Poison sumac. Stay back.", "Staghorn sumac. It’s harmless.", "Poison ivy"], why: "7 to 13 smooth leaflets in a wet place is poison sumac. Its berries are pale and hang down." },
+      { art: SS.art.plant("stag"), q: "A roadside shrub on a dry hill with many saw-toothed leaflets and red berries that point up.", a: ["Staghorn sumac. It isn’t the poison one.", "Poison sumac", "Poison oak"], why: "Dry ground, jagged edges and upright red berries point to the harmless sumacs." },
+      { art: SS.art.plant("creeper"), q: "A climbing vine with five toothed leaflets.", a: ["Virginia creeper. It isn’t poison ivy.", "Poison ivy", "Poison oak"], why: "Five leaflets, not three. Its sap can still bother some people’s skin, so look and don’t handle." },
       { q: "You just brushed against poison ivy. What’s first?", a: ["Rinse with soapy, lukewarm water right away", "Wait to see if a rash shows up", "Rub it with leaves"], why: "The oil soaks in fast. The sooner you wash, the better." },
       { q: "Back home, what else needs washing?", a: ["Clothes, boots, tools and the dog", "Nothing else", "Only your socks"], why: "The oil stays on things and can give you a rash later." },
       { q: "Can your tent mate catch your rash from the blisters?", a: ["No, but they can get it from oil on your gear", "Yes, the blister fluid spreads it"], why: "The fluid has no plant oil in it. Unwashed gear does." }

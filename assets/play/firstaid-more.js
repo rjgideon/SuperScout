@@ -1,4 +1,4 @@
-// needs: art.js firstaid.js
+// needs: art.js firstaid.js plants.js
 /* More first aid patients, one for each kind of trouble in First Aid requirements 1d, 3 to 6, 9, 11 and 13.
    Each case follows the text and sources in tools/badges/first-aid.txt. Change both together.
    Case: [name, title, story, picture, steps [need, ask, say, badge, name], wrong tools, {no}, after, sources] */
@@ -156,7 +156,7 @@
     ["rinse", "It's out.", "Wash it again. Squeeze lightly to let it bleed a drop.", "Rinsed"],
     ["bandage", "Last?", "Cover it, and watch for infection.", "Covered"]], ["match", "pop", "rub", "gloves"], { pop: "Digging makes a bigger hole. Leave a deep one for a professional." },
     "Leave it for a professional if it's deep, near the eye, or won't come out.", mc("object in the skin", "first-aid-splinters/basics/art-20056604")]);
-  add("ivy", ["Poison ivy", "Three leaves, too late", "A Scout just walked through a patch of poison ivy in shorts. There's no rash yet.", limb("knee", 2, function (d, s) { return (d.soap ? "" : '<g fill="#5E8F3C" stroke="#33561D" stroke-width="2">' + [[150, 150], [172, 138], [192, 154]].map(function (p) { return '<path d="M' + p[0] + " " + p[1] + 'q-16-22 6-34 18 14-6 34z"/>'; }).join("") + "</g>") + (d.wetcloth ? "" : d.soap ? "" : '<path d="M150 200l60-20M156 220l58-18" stroke="#F2E9B0" stroke-width="5" opacity=".7"/>') + (d.calamine ? '<path d="M176 190q26 10 44-4M186 226q18 6 34-4M192 258q14 4 26-2" stroke="#F6C9D8" stroke-width="13" stroke-linecap="round" fill="none"/>' : ""); }), [
+  add("ivy", ["Poison ivy", "Three leaves, too late", "A Scout just walked through a patch of poison ivy in shorts. There's no rash yet.", limb("knee", 2, function (d, s) { return (d.soap ? "" : SS.art.three("ivy", 172, 150, -10, 0.5, { seed: 3 })) + (d.wetcloth ? "" : d.soap ? "" : '<path d="M150 200l60-20M156 220l58-18" stroke="#F2E9B0" stroke-width="5" opacity=".7"/>') + (d.calamine ? '<path d="M176 190q26 10 44-4M186 226q18 6 34-4M192 258q14 4 26-2" stroke="#F6C9D8" stroke-width="13" stroke-linecap="round" fill="none"/>' : ""); }), [
     ["soap", "The oil is on the skin right now.", "Wash right away with dish soap or rubbing alcohol and lots of water. The sooner the better.", "Oil washed off", "Wash with dish soap now"],
     ["dry", "What else has oil on it?", "Clothes, boots, trekking poles, the dog. Wash them all, with gloves on.", "Gear washed", "Change and wash the clothes"],
     ["wetcloth", "Next day: itchy streaks and bumps.", "Cool, damp cloths calm the itch. On lighter skin the rash looks red, and on darker skin it can look darker or purplish.", "Cool cloths", "Cool, damp cloths"],
