@@ -101,3 +101,27 @@
   });
   openFromHash();
 })();
+
+/* Detail behind a tap (@more in the guides): one button opens it all, and printing always includes it */
+(function () {
+  'use strict';
+  var all = document.querySelectorAll('details.more'), btn = document.getElementById('more-all'), shut = null;
+  if (!all.length) return;
+  function set(open) { all.forEach(function (d) { d.open = open; }); }
+  if (btn) {
+    var label = btn.textContent, on = false;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      on = !on; set(on); btn.textContent = on ? 'Hide the extra detail' : label;
+    });
+  }
+  window.addEventListener('beforeprint', function () {
+    if (shut) return;
+    shut = [].filter.call(all, function (d) { return !d.open; });
+    set(true);
+  });
+  window.addEventListener('afterprint', function () {
+    (shut || []).forEach(function (d) { d.open = false; });
+    shut = null;
+  });
+})();

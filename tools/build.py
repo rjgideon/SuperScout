@@ -26,13 +26,21 @@ Markup
   @discuss text            @q question      @a answer (may repeat)
   @show                    then '- ' lines, or '1. ' lines when order matters: the "Do it for real" box, for every item
                            that says show, demonstrate, tie, build or the like. Say what the Scout physically does and
-                           how to rehearse it. The builder adds the rule line (activities are practice, never a stand-in)
+                           how to rehearse it. The builder adds the rule line (activities are practice, never a stand-in).
+                           In a guide that uses @more, the list goes behind a tap, so put a safety rule for practice on a
+                           '!never ' line, which stays in view
   @showrule text           replaces that rule line, for the rare requirement that says "demonstrate or simulate"
+  @more label              for long guides: the body lines above it are "The short version", always in view. The body lines
+                           below it, and the item's sources, go behind a tap that shows the label. Name what is there
+                           ("Prevention, and why it works"). Never put behind it: when to call 911, what never to do, or
+                           the steps for anything life-threatening. In a guide that uses it, items without it keep their
+                           whole body in view and only their sources go behind a tap. @more before the first @section
+                           does the same for the @intro lines after it
   @src Title | url         a source for this item; it is listed under the item and again under Sources
   @source Title | url | what it was used for     a source for the whole guide
   @after                   the lines that follow go under More help
 Body lines: '## h3', '- bullet', '1. step', '| a | b |' table rows (first row = header), '> note', plain paragraph,
-  '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
+  '!911 text' and '!never text' (bold lines that read "Call 911 ..." and "Never ..."), '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
 Inline: **bold**, [text](url)
 """
 import hashlib, html, json, os, re, subprocess, sys
@@ -180,6 +188,9 @@ def body(lines, used):
             flush(); raw = []
         elif ln.startswith('!html '):
             flush(); out.append(ln[6:])
+        elif ln.startswith('!911 ') or ln.startswith('!never '):
+            word, _, rest = ln[1:].partition(' ')
+            flush(); out.append('<p class="%s"><strong>%s</strong> %s</p>' % (('call911', 'Call 911', inline(rest)) if word == '911' else ('never', 'Never', inline(rest))))
         elif ln.startswith('!play '):
             flush(); out.append(play_tag(ln[6:].strip(), used))
         elif ln.startswith('## '):
@@ -202,7 +213,7 @@ def body(lines, used):
 
 
 def parse(path):
-    r = {'intro': [], 'top': [], 'sections': [], 'after': [], 'notice': [], 'tags': [], 'sources': [], 'eagle': False, 'version': '', 'official': RANK_PAGE, 'group': '', 'card': '', 'checked': 'December 23, 2026'}
+    r = {'intro': [], 'top': [], 'sections': [], 'after': [], 'notice': [], 'tags': [], 'sources': [], 'eagle': False, 'intromore': [], 'introlabel': '', 'version': '', 'official': RANK_PAGE, 'group': '', 'card': '', 'checked': 'December 23, 2026'}
     cur = mode = None
     for raw in open(path, encoding='utf-8'):
         ln = raw.rstrip('\n')
@@ -215,7 +226,9 @@ def parse(path):
             elif tag == '@tags': r['tags'] = [x.strip() for x in val.split(';') if x.strip()]
             elif tag in ('@version', '@official', '@group', '@card', '@checked'): r[tag[1:]] = val
             elif tag == '@eagle': r['eagle'] = val == 'yes'
-            elif tag in ('@intro', '@notice'): r[tag[1:]].append(val)
+            elif tag in ('@intro', '@notice'): r['intromore' if tag == '@intro' and r['introlabel'] else tag[1:]].append(val)
+            elif tag == '@more' and cur is None: r['introlabel'] = val
+            elif tag == '@more': cur['more'] = val; mode = 'morebody'
             elif tag == '@introhtml': r['top'].append('!html ' + val)
             elif tag == '@introplay': r['top'].append('!play ' + val)
             elif tag == '@source': r['sources'].append([x.strip() for x in val.split('|')])
@@ -224,7 +237,7 @@ def parse(path):
                 r['sections'].append({'id': sid, 'head': head, 'short': short, 'items': []}); mode = None
             elif tag == '@item':
                 k, t = [x.strip() for x in val.split('|', 1)]
-                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'discuss': '', 'show': [], 'showrule': '', 'q': '', 'a': [], 'src': []}
+                cur = {'key': k, 'title': t, 'todo': '', 'body': [], 'more': '', 'morebody': [], 'discuss': '', 'show': [], 'showrule': '', 'q': '', 'a': [], 'src': []}
                 r['sections'][-1]['items'].append(cur); mode = 'body'
             elif tag in ('@todo', '@discuss', '@q', '@showrule'): cur[tag[1:]] = val
             elif tag == '@show': mode = 'show'
@@ -232,10 +245,10 @@ def parse(path):
             elif tag == '@src': cur['src'].append([x.strip() for x in val.split('|')])
             elif tag == '@after': mode = 'after'
             else: sys.exit('unknown tag %s in %s' % (tag, path))
-        elif mode == 'show' and re.match(r'(- |\d+\. )', ln): cur['show'].append(ln)
+        elif mode == 'show' and re.match(r'(- |\d+\. |!never )', ln): cur['show'].append(ln)
         elif mode == 'show' and ln.strip(): sys.exit('only list lines can follow @show in %s: %r' % (path, ln))
         elif mode == 'show': pass
-        elif mode == 'body': cur['body'].append(ln)
+        elif mode in ('body', 'morebody'): cur[mode].append(ln)
         elif mode == 'after': r['after'].append(ln)
         elif ln.strip(): sys.exit('stray line in %s: %r' % (path, ln))
     return r
@@ -328,10 +341,20 @@ def src_links(lst):
     return '; '.join('<a href="%s">%s</a>' % (html.escape(x[1]), inline(x[0])) for x in lst)
 
 
-def do_real(it, rank, plays):
+def more(label, inner, mid=''):
+    """Detail behind a tap. app.js opens it for printing, for links into it and for the "Show all the detail" button."""
+    return '<details class="more"%s>\n<summary><span>%s</span></summary>\n<div class="more-body">\n%s\n</div>\n</details>' % (' id="more-%s"' % mid if mid else '', inline(label), inner)
+
+
+def do_real(it, rank, plays, brief=False):
     """The "Do it for real" box: what the Scout physically does for this item."""
     first = 'The activit%s here %s practice, not a stand-in.' % (('y', 'is') if plays == 1 else ('ies', 'are')) if plays else 'Reading about it is only the start.'
     ask = 'Ask your leader who can test you and how they want to see it.' if rank else 'Ask your counselor how they want to see it. In person is best.'
+    if brief:
+        rule = inline(it['showrule']) or ('%s<a href="%s">You have to physically do this one yourself</a>. Ask your %s how they want to see it.'
+                                          % ('The activity is practice. ' if plays else '', GTA, 'leader' if rank else 'counselor'))
+        return ('<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s</p>\n%s\n%s\n</div>'
+                % (rule, body([x for x in it['show'] if x.startswith('!')], []), more('How to practice it', body([x for x in it['show'] if not x.startswith('!')], []))))
     if it['showrule']:
         return '<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s</p>\n%s\n</div>' % (inline(it['showrule']), body(it['show'], []))
     return ('<div class="do-real">\n<h3>Do it for real</h3>\n<p>%s <a href="%s">Scouting America\'s rules</a> say you have to physically do this one yourself. %s</p>\n%s\n</div>'
@@ -345,12 +368,16 @@ def guide(r, prev, nxt, num=None):
     signer = 'A leader has signed off' if rank else 'My counselor has signed off'
     noun = 'rank' if rank else 'merit badge'
     top = body(r['top'], used)
+    brief = any(it['more'] for s in r['sections'] for it in s['items'])
     secs = []
     for s in r['sections']:
         o = ['\n<h2 id="req-%s"><span class="reqno">Requirement %s</span> %s</h2>\n<p class="short">%s</p>' % (s['id'], s['id'], inline(s['head']), inline(s['short']))]
         for it in s['items']:
             k, before = it['key'], len(used)
             inner = body(it['body'], used)
+            if it['more']:
+                inner = '<h3 class="quick">The short version</h3>\n' + inner
+            rest = body(it['morebody'], used)
             mark = '<span class="play-mark">%s</span>' % ('Activity' if len(used) - before == 1 else '%d activities' % (len(used) - before)) if len(used) > before else ''
             if it['show']:
                 mark = '<span class="real-mark">Hands-on</span> ' + mark
@@ -358,14 +385,17 @@ def guide(r, prev, nxt, num=None):
             if it['todo']:
                 o.append('<p class="todo">What you need to do: %s</p>' % inline(it['todo']))
             o.append(inner)
+            src = '<p class="src">Checked against: %s</p>' % src_links(it['src']) if it['src'] else ''
+            if it['more']:
+                o.append(more(it['more'], rest + '\n' + src, k))
             if it['show']:
-                o.append(do_real(it, rank, len(used) - before))
+                o.append(do_real(it, rank, len(used) - before, brief))
             if it['discuss']:
                 o.append('<p class="discuss"><strong>Be ready to discuss</strong> %s</p>' % inline(it['discuss']))
             if it['q']:
                 o.append('<details class="check"><summary>Check yourself: %s</summary>\n%s</details>' % (inline(it['q']), '\n'.join('<p>%s</p>' % inline(a) for a in it['a'])))
-            if it['src']:
-                o.append('<p class="src">Checked against: %s</p>' % src_links(it['src']))
+            if src and not it['more']:
+                o.append(more('Where this came from', src) if brief else src)
             o.append('<label class="markdone"><input type="checkbox" data-track="%s"> %s %s</label>\n</div>\n</details>' % (k, signer, k))
         secs.append('\n'.join(o))
     after = body(r['after'], used)
@@ -393,9 +423,13 @@ def guide(r, prev, nxt, num=None):
     o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. %s %s</p>' % (who, extra))
     for p in r['intro']:
         o.append('<p>%s</p>' % inline(p))
+    if r['introlabel']:
+        o.append(more(r['introlabel'], '\n'.join('<p>%s</p>' % inline(p) for p in r['intromore'])))
+    if brief:
+        o.append('<p class="more-all">Each requirement opens with a short version. Tap the bar under it for the rest. <button class="btn btn-outline btn-small" type="button" id="more-all" hidden>Show all the detail</button></p>')
     if used:
-        o.append('<nav class="handson" aria-labelledby="handson-h">\n<h2 id="handson-h">Activities in this guide</h2>\n<p>Play these to learn the material. Your best stars save on this device.</p>\n<ul>%s</ul>\n</nav>' %
-                 ''.join('<li><a href="#play-%s">%s</a></li>' % (g, html.escape(GAMES[g]['title'], quote=False)) for g in used))
+        o.append('<nav class="handson" aria-labelledby="handson-h">\n<h2 id="handson-h">Activities in this guide</h2>\n<p>Play these to learn the material. Your best stars save on this device.</p>\n%s\n</nav>' %
+                 (more('See all %d activities' % len(used), '<ul>%s</ul>') if brief else '<ul>%s</ul>') % ''.join('<li><a href="#play-%s">%s</a></li>' % (g, html.escape(GAMES[g]['title'], quote=False)) for g in used))
     if top:
         o.append(top)
     srcs, seen = [], set()
@@ -412,11 +446,13 @@ def guide(r, prev, nxt, num=None):
     if after:
         o.append('\n<h2 id="more">More help</h2>\n' + after)
     if srcs:
-        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on %s. If you find something wrong, tell your counselor or leader and go by the official source.</p>\n<ul class="sources">' % r['checked'])
-        o.append('<li><a href="%s">Scouting America: official requirements</a></li>' % r['official'])
+        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on %s. If you find something wrong, tell your counselor or leader and go by the official source.</p>' % r['checked'])
+        lst = ['<ul class="sources">']
+        lst.append('<li><a href="%s">Scouting America: official requirements</a></li>' % r['official'])
         for x in srcs:
-            o.append('<li><a href="%s">%s</a>%s</li>' % (html.escape(x[1]), inline(x[0]), ': ' + inline(x[2]) if len(x) > 2 else ''))
-        o.append('</ul>')
+            lst.append('<li><a href="%s">%s</a>%s</li>' % (html.escape(x[1]), inline(x[0]), ': ' + inline(x[2]) if len(x) > 2 else ''))
+        lst = '\n'.join(lst + ['</ul>'])
+        o.append(more('See all %d sources' % (len(srcs) + 1), lst) if brief else lst)
     rec = 'your handbook and Scoutbook' if rank else 'Scoutbook and your blue card'
     o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
     o.append(bar + '\n<div class="table-box" style="margin-top:16px"><table class="tracker">\n<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>\n<tbody>')

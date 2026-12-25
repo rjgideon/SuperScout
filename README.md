@@ -21,6 +21,14 @@ Markup notes are at the top of `tools/build.py`. The builder keeps page order an
 
 `@checked December 24, 2026` in a guide sets the date its Sources section shows. Change it when you check the guide again. When a requirement changes, fix the `@todo` line, `@notice` and `@version` too.
 
+## Long guides: a short version first
+First Aid opens every requirement with a short version and keeps the rest behind a tap. To do the same in another guide, add one `@more label` line inside an item. What's above it stays in view, and what's below it, with the item's sources, goes behind a bar that shows the label.
+- **In view:** the signs, the steps in order, the activity, when to call 911 and what never to do. Write those last two as `!911 for ...` and `!never ...` lines, which print as "Call 911 for ..." and "Never ..." in their own boxes. All the steps for anything life-threatening stay in view.
+- **Behind the tap:** prevention, reasons, variations, where sources differ, sources. Say in the label what's there, and start it with "Prevention" where the requirement asks for that.
+- Move words, don't write them twice, so the two parts can't disagree.
+- One `@more` in a guide also puts its "Do it for real" lists, activities list, sources list and per-item sources behind taps. In an `@show` list, a `!never` line stays in view, so use it for practice safety ("never push on a real person's chest").
+- `assets/app.js` opens the taps for printing, for links that point inside them, and for the "Show all the detail" button. Printing still covers only the requirements the reader has opened.
+
 ## Adding an activity
 1. Add it to a file in `assets/play/` with `SS.add('some-id', SS.sort({ title: '...', ... }))`. The first property must be `title`.
 2. Put `!play some-id` on a line of its own in the guide's text file.
