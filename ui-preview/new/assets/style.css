@@ -123,7 +123,7 @@ a.card,.card:has(.card-link){transition:transform .25s var(--ease),box-shadow .2
 .guide-main{padding-top:32px}
 .notice{background:var(--sand);border:1px solid var(--sand-line);border-radius:12px;padding:14px 18px;margin:0 0 20px}
 .part-body .notice{margin:16px 0}
-.handson{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 20px;margin:24px 0 0}
+.handson{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 20px;margin:24px 0}
 .handson h2{margin:0 0 4px;font-size:var(--t-xl)}.handson p{margin:0 0 12px;color:var(--muted);font-size:var(--t-sm)}
 .handson ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .handson a{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:999px;background:var(--orange-tint);color:var(--orange-text);font-weight:700;font-size:var(--t-sm);line-height:1.3;text-decoration:none}
@@ -236,6 +236,7 @@ dl.glossary dt{font-weight:700;margin-top:12px}dl.glossary dd{margin:2px 0 12px}
 @media print{.site-header,.site-nav,.toc,.site-footer,.btn,.play,.handson{display:none}.layout{display:block}details.part,details.check,details.more{border:0}details>summary::after{display:none!important}
 .content>h2{display:block}.reqno{display:block;padding:0;background:none;color:#444;font:600 11pt/1.3 "Source Sans 3",sans-serif;text-align:left}.reqno .sr-only{position:static;width:auto;height:auto;clip:auto;overflow:visible}
 .content>p,.part-body>p,.part-body>ul,.part-body>ol{max-width:none}
+.notice,.todo,.discuss,.call911,.never{break-inside:avoid}
 details.more>summary{padding:0;min-height:0}details.more::details-content{content-visibility:visible;height:auto}.more-body{padding:0}}
 .muted{color:var(--muted)}
 /* circuit lab (Electronics guide) */
