@@ -25,5 +25,6 @@ q.f.forEach(function(x){var i=document.createElement('iframe');i.width=x.w||W;i.
  (x.click||[]).forEach(function(s){var a=s.split('@@'),e=d.querySelectorAll(a[0])[+a[1]||0];if(e)e.click();else log.push('no '+s)});
  if(x.css){var st=d.createElement('style');st.textContent=x.css;d.head.appendChild(st)}
  setTimeout(function(){d.documentElement.style.scrollBehavior='auto';if(x.to){var e=d.querySelector(x.to);if(e)w.scrollTo(0,e.getBoundingClientRect().top+w.scrollY+(x.dy||0));else log.push('no '+x.to)}else w.scrollTo(0,x.y||0);
+  if(x.probe)log.push(x.u+' '+[].map.call(d.querySelectorAll(x.probe),function(e){var o='';for(var p=e;p;p=p.parentElement){var c=w.getComputedStyle(p),b=p.getBoundingClientRect();o+='\n  '+name(p)+' '+c.position+' '+c.display+' of:'+c.overflowX+'/'+c.overflowY+' top'+c.top+' y'+Math.round(b.top)+' h'+Math.round(b.height)+' w'+Math.round(b.width)+' cont:'+c.contain+' tr:'+c.transform}return o}).join('')+' sw'+d.documentElement.scrollWidth+' sy'+w.scrollY+' iw'+w.innerWidth);
   if(q.audit)log.push(audit(w,x.u));if(!--left)out.textContent=(log.join('\n')||'ready')+'\nDONE'},x.wait||500)}catch(e){log.push(String(e));if(!--left)out.textContent=log.join('\n')+'\nDONE'}},700)};box.appendChild(i)});
 </script></body></html>
