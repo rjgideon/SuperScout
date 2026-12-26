@@ -51,7 +51,8 @@
 .pl-row.ok .pl-rowt::after{content:"";display:inline-block;width:16px;height:16px;margin-left:8px;vertical-align:-2px;background:var(--good);-webkit-mask:var(--ok) center/contain no-repeat;mask:var(--ok) center/contain no-repeat}
 .pl-grip{flex:none;font-size:24px;line-height:1;padding:8px 4px;color:#7D8FA3}
 .pl-grip:empty{width:24px;height:40px;padding:0;background:radial-gradient(circle,#7D8FA3 2.2px,transparent 2.8px) center/10px 10px;background-clip:content-box;border:solid transparent;border-width:5px 2px}
-.pl-rowt{flex:1;line-height:1.35}
+.pl-rowt{flex:1;min-width:0;line-height:1.35}
+@media (max-width:360px){.pl-row{gap:6px;padding:8px 6px}.pl-row::before{width:18px}.pl-moves{flex-direction:column}}
 .pl-moves{flex:none;display:flex;gap:4px}
 .pl-moves button{width:44px;height:44px;padding:0;display:grid;place-items:center;border:2px solid var(--pl);border-radius:9px;background:#fff;color:var(--pl);font-size:19px;font-weight:700;cursor:pointer}.pl-moves button:disabled{opacity:.25}
 .pl-moves button:hover:not(:disabled){background:var(--pl-tint)}
