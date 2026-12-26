@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Layout check</title>
-<style>body{margin:0;background:#777;font:13px/1.4 monospace}#f{display:flex;gap:12px;padding:8px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}pre{background:#fff;margin:0 8px;padding:8px;white-space:pre-wrap}</style></head><body><div id="f"></div><pre id="o">working</pre>
+<style>body{margin:0;background:#777;font:13px/1.4 monospace}#f{display:flex;gap:12px;padding:8px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}pre{background:#fff;margin:0 8px;padding:8px;white-space:pre-wrap}</style></head><body><div id="f" aria-hidden="true"></div><pre id="o">working</pre>
 <script>
 // Temporary page used to look at the site at phone widths. Not linked from anywhere.
 var q=JSON.parse(new URLSearchParams(location.search).get('q')||'{}'),W=q.w||390,H=q.h||844,S=q.s||1,box=document.getElementById('f'),out=document.getElementById('o'),left=q.f.length,log=[];
@@ -20,6 +20,7 @@ function audit(w,label){
  var hs=[].map.call(d.querySelectorAll('h1,h2,h3,h4'),function(h){return +h.tagName[1]});for(var i=1;i<hs.length;i++)if(hs[i]>hs[i-1]+1)add('HEADING SKIP',hs[i-1]+'>'+hs[i]);
  var t='== '+label+' height '+de.scrollHeight+'\n';Object.keys(r).forEach(function(k){t+=k+'\n';Object.keys(r[k]).sort(function(a,b){return r[k][b]-r[k][a]}).slice(0,q.max||25).forEach(function(v){t+='   '+r[k][v]+' x '+v+'\n'})});return t}
 q.f.forEach(function(x){var i=document.createElement('iframe');i.width=x.w||W;i.height=x.h||H;if(S!=1){i.style.zoom=S}i.src=x.u;i.onload=function(){var w=i.contentWindow,d=w.document;setTimeout(function(){try{
+ var sb=d.createElement('style');sb.textContent='html{scrollbar-width:none}';if(!x.bar)d.head.appendChild(sb);
  if(x.open)d.querySelectorAll(x.open).forEach(function(e){for(var p=e;p;p=p.parentElement)if(p.tagName=='DETAILS')p.open=true});
  (x.click||[]).forEach(function(s){var a=s.split('@@'),e=d.querySelectorAll(a[0])[+a[1]||0];if(e)e.click();else log.push('no '+s)});
  if(x.css){var st=d.createElement('style');st.textContent=x.css;d.head.appendChild(st)}

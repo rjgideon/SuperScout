@@ -1,0 +1,180 @@
+/* Super Scout sheets: logs, rosters, menus and plans to fill in on screen or print on US Letter paper.
+   Works with assets/style.css. Page size and direction are set in each page by tools/sheets.py. */
+.sheet-page{background:var(--cream)}
+.sheet-head{background:var(--green-dark) var(--topo) center/600px 400px;color:#fff;padding:22px 0 26px}
+.sheet-head h1{margin:0 0 8px;font-size:clamp(28px,4.4vw,42px)}
+.sheet-head .lead{margin:0;font-size:19px}
+.sheet-head .for a{color:#fff}.sheet-head .for{margin:10px 0 0;font-weight:600}
+.sheet-tools{background:#fff;border-bottom:1px solid var(--line)}
+.sheet-tools .wrap{padding-top:16px;padding-bottom:14px}
+.sheet-tools .btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sheet-tools .btn{min-height:46px;padding:0 18px;font-size:17px}
+.sheet-tools select{font:inherit;font-size:17px;min-height:46px;padding:0 10px;border:2px solid var(--green);border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.sheet-tools .pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700;margin:0 0 12px}
+.saved{margin:10px 0 0;font-size:16.5px;color:var(--muted);min-height:1.6em}
+.saved button{font:inherit;font-weight:700;color:var(--green);background:none;border:0;padding:4px 6px;text-decoration:underline;cursor:pointer}
+.keep-note{margin:12px 0 0;max-width:8.5in}
+.privacy{margin:10px 0 0;padding:10px 14px;background:var(--sand);border-radius:8px;max-width:8.5in}
+.sheet-tips{margin:22px auto 0;max-width:8.5in;padding:0 16px}
+.sheet-tips .box{background:var(--sand);border-left:5px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 18px}
+.sheet-tips h2{margin:0 0 4px;font-size:19px}.sheet-tips ul{margin:0;padding-left:22px}.sheet-tips li{margin:3px 0}.sheet-tips p{margin:4px 0}
+.sheet-wrap{padding:22px 16px 48px}
+/* the paper */
+.paper{--rule:#8C958F;box-sizing:border-box;width:100%;max-width:8.5in;margin:0 auto;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:6px;padding:.45in .5in;font-size:16px;line-height:1.4;color:#111}
+.land .paper{max-width:11in}.land .sheet-tips{max-width:11in}
+.paper h2{margin:0;font-size:23px}
+.paper .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:3px solid var(--green);padding-bottom:8px;margin-bottom:10px}
+.paper .top p{margin:2px 0 0;font-size:15px;font-weight:600;color:var(--green)}
+.paper .mark{flex:none;font-family:Bitter,Georgia,serif;font-weight:700;font-size:14px;color:var(--green);text-align:right;line-height:1.3}
+.paper .mark span{display:block;font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:13px;color:#444}
+.paper .asks{margin:0 0 12px;font-size:15px}
+.paper h3{margin:18px 0 6px;font-size:17.5px;color:var(--green-dark);break-after:avoid}
+.paper p.hint{margin:0 0 6px;font-size:14.5px;color:#444;break-after:avoid}
+
+.paper ul.plain{margin:0 0 8px;padding-left:20px;font-size:14.5px;columns:2;column-gap:24px}
+.land .paper ul.plain{columns:3}
+.paper ul.plain li{break-inside:avoid}
+/* fields */
+.fields{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px 14px;margin:0 0 8px;align-items:end}
+.f{display:flex;flex-direction:column;grid-column:span var(--w,6);min-width:0;break-inside:avoid;font-size:14.5px;font-weight:700;color:#2A332E}
+.g{display:grid;min-width:0;font-weight:400}
+.g::after{box-sizing:border-box;content:attr(data-v) " ";white-space:pre-wrap;overflow-wrap:anywhere;visibility:hidden}
+.g>textarea,.g::after{grid-area:1/1/2/2;font:400 16px/1.4 "Source Sans 3",system-ui,sans-serif;color:#111;padding:5px 6px;margin:0;border:1px solid transparent;min-width:0;width:100%;min-height:var(--h,32px)}
+.g>textarea{resize:none;overflow:hidden;background:#FCFBF7;border-radius:0;border-bottom:1.5px solid var(--rule)}
+.f .big>textarea{border:1px solid var(--rule);border-radius:4px}
+.paper input:not([type=checkbox]):not([type=file]){font:400 16px/1.4 "Source Sans 3",system-ui,sans-serif;color:#111;width:100%;min-width:0;min-height:32px;padding:4px 6px;margin:0;border:0;border-bottom:1.5px solid var(--rule);background:#FCFBF7;border-radius:0}
+.paper textarea:focus,.paper input:focus{outline:3px solid var(--orange);outline-offset:0;background:#fff;position:relative;z-index:2}
+.paper output{display:block;font-weight:700;min-height:22px}
+/* tables */
+.tb{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14.5px;margin:0 0 6px;background:#fff}
+.tb caption{text-align:left;font-weight:700;padding:0 0 4px}
+.tb th,.tb td{border:1px solid var(--rule);padding:0;vertical-align:top}
+/* on paper the row height is the one set for each table */
+.tb thead{display:table-header-group}
+.tb tr{break-inside:avoid}
+.tb thead th{background:var(--green-tint);padding:4px 6px;font-size:13.5px;line-height:1.25;vertical-align:bottom;overflow-wrap:break-word}
+.tb tbody th{padding:6px;font-weight:700;text-align:left;background:#F7F5EF;overflow-wrap:break-word}
+.tb tbody th small{display:block;font-weight:400;font-size:13px;line-height:1.3}
+.tb .g>textarea,.tb .g::after{border:0;min-height:max(34px,var(--h,34px));padding:6px;font-size:15px}
+.tb .g>textarea{background:transparent}
+.paper .tb input:not([type=checkbox]){border:0;background:transparent;min-height:max(34px,var(--h,34px));font-size:15px}
+.tb tfoot td,.tb tfoot th{background:#F7F5EF;padding:6px;font-weight:700;text-align:left}
+.tb td.c{text-align:center;vertical-align:middle}
+.tb td.o{padding:6px;background:#F7F5EF}
+.paper input[type=checkbox]{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:4px;border:1.5px solid #333;border-radius:4px;background:#fff;vertical-align:middle;cursor:pointer;display:inline-grid;place-content:center}
+.paper input[type=checkbox]:checked::before{content:"";width:13px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg) translate(1px,-2px)}
+.paper input[type=checkbox]:focus-visible{outline:3px solid var(--orange);outline-offset:1px}
+.more{margin:0 0 8px}
+.more button{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 14px;border:2px dashed var(--green);border-radius:10px;background:#fff;color:var(--green);cursor:pointer}
+.more button:hover{background:var(--green-tint)}
+.half{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.half>*{min-width:0}
+.ticks{display:grid;grid-template-columns:repeat(var(--n,2),1fr);gap:2px 16px;margin:0 0 8px}
+.ticks label{display:flex;align-items:flex-start;gap:4px;font-size:15px;line-height:1.35;padding:2px 0}
+.ticks label>span{padding-top:5px}
+/* paper only parts: drawing space and lines to sign or write by hand */
+.draw{border:1px solid var(--rule);border-radius:4px;height:var(--h,3in);margin:0 0 8px;background-image:linear-gradient(#DDE3DF 1px,transparent 1px),linear-gradient(90deg,#DDE3DF 1px,transparent 1px);background-size:.25in .25in;display:flex;align-items:flex-start;break-inside:avoid}
+.draw span{background:#fff;font-size:14.5px;padding:3px 8px;color:#444;border-radius:0 0 4px 0}
+.hand{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 4px;break-inside:avoid}
+.hand p{flex:1 1 40%;margin:0;font-size:14px;color:#333;border-top:1.3px solid #333;padding-top:3px;margin-top:26px}
+.hand.lines p{flex-basis:100%;margin-top:22px}
+.paper .mark .src{display:none}
+.paper .end{margin:16px 0 0;padding-top:6px;border-top:1px solid var(--line);font-size:13px;color:#444;line-height:1.35}
+/* day and week grids */
+.scroll{overflow-x:auto;margin:0 0 10px}
+.days{table-layout:fixed;min-width:1010px}
+.days thead th{padding:3px 0;text-align:center;font-size:12.5px;font-weight:700}
+.days thead th:first-child{text-align:left;padding-left:6px;width:172px}
+.days th:last-child,.days td:last-child{width:44px;text-align:center}
+.days thead small{display:block;font-weight:400;font-size:10px;line-height:1.1;min-height:11px}
+.days tbody th{padding:0;background:#fff;position:sticky;left:0;z-index:1}
+.days tbody th .echo{padding:6px}
+.days td{text-align:center;vertical-align:middle}
+.paper .days input[type=checkbox]{margin:3px 0;width:22px;height:22px}
+.weeks{min-width:1010px}
+.weeks thead th{text-align:center;padding:3px 1px;font-size:12.5px}.weeks thead th:first-child{text-align:left;width:168px;padding-left:6px}
+.weeks tbody th{padding:0;background:#fff;position:sticky;left:0;z-index:1}
+.weeks tr.grp th{background:var(--green-tint);padding:3px 6px;position:static}
+.weeks tr.sum th,.weeks tr.sum td{background:#F7F5EF;padding:4px 3px;font-weight:700}.weeks tr.sum th{padding-left:6px}
+.paper .weeks input{text-align:right;padding:4px 2px;font-size:14px}
+.weeks output,.tb td.num output{text-align:right;font-size:14px}
+.echo{min-height:22px;overflow-wrap:anywhere}
+.brk{break-before:page}
+@media print{.sec,.half,.fields,.ticks,.draw,.hand,.paper .end{break-inside:avoid}.sec.flow{break-inside:auto}.sec.brk>h3:first-child,.sec.brk>.half:first-child h3:first-child{margin-top:0}}
+/* iPhones and iPads lay a printed page out about 590px wide and enlarge it. This brings sheets back to the size they have on a computer. */
+@media print{@supports (-webkit-touch-callout:none){.paper{zoom:.82}}}
+/* list of all sheets */
+.sheet-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px;margin:0 0 8px}
+.sheet-list .act{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 20px}
+.sheet-list h3{margin:0 0 8px;font-size:21px}
+.sheet-list ul{list-style:none;margin:0;padding:0}
+.sheet-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:8px 0;border-top:1px solid var(--line);line-height:1.35}
+.sheet-list li a{font-weight:600}
+.sheet-list .act-kind{font-size:15.5px;color:var(--muted)}
+.official li{margin:0 0 8px}
+/* screen only: a phone must not carry this one-box-per-row layout onto paper */
+@media screen and (max-width:700px){
+ .longlog{min-width:700px}.longlog tbody th,.longlog thead th:first-child{position:sticky;left:0;z-index:1}
+ .paper{padding:18px 14px;border-radius:0}.sheet-wrap{padding:16px 0 40px}
+ .paper .top{display:block}.paper .mark{text-align:left;margin-top:6px}
+ .f{grid-column:1/-1}.half{display:block}.paper ul.plain{columns:1}.ticks{grid-template-columns:1fr}
+ .tb:not(.days):not(.weeks):not(.longlog),.tb:not(.days):not(.weeks):not(.longlog) tbody,.tb:not(.days):not(.weeks):not(.longlog) tr,.tb:not(.days):not(.weeks):not(.longlog) td,.tb:not(.days):not(.weeks):not(.longlog) tbody th,.tb:not(.days):not(.weeks):not(.longlog) tfoot,.tb:not(.days):not(.weeks):not(.longlog) tfoot th{display:block;width:auto}
+ .tb:not(.days):not(.weeks):not(.longlog) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .tb:not(.days):not(.weeks):not(.longlog) tr{border:1.5px solid var(--rule);border-radius:8px;margin:0 0 12px;overflow:hidden}
+ .tb:not(.days):not(.weeks):not(.longlog) td{border:0;border-top:1px solid var(--line);padding:4px 8px;text-align:left}
+ .tb:not(.days):not(.weeks):not(.longlog) tbody th{border:0}
+ .tb:not(.days):not(.weeks):not(.longlog) td::before{content:attr(data-l);display:block;font-size:13.5px;font-weight:700;color:var(--green)}
+ .tb:not(.days):not(.weeks):not(.longlog) td.c{display:flex;align-items:center;justify-content:space-between}
+ .paper .tb .g>textarea,.paper .tb .g::after,.paper .tb input:not([type=checkbox]){font-size:16px}
+ .tb:not(.days):not(.weeks):not(.longlog) .g>textarea,.paper .tb:not(.days):not(.weeks):not(.longlog) input:not([type=checkbox]){background:#FCFBF7;border-bottom:1.5px solid var(--rule)}
+ .days tbody th,.days thead th:first-child,.weeks tbody th,.weeks thead th:first-child{width:130px}
+}
+@media print{
+ html,body{background:#fff!important}
+ .skip,.draft-banner,.site-header,.site-footer,.sheet-head,.sheet-tools,.sheet-tips,.more,.no-print{display:none!important}
+ .sheet-wrap{padding:0}
+ .paper,.land .paper{max-width:none;border:0;box-shadow:none;border-radius:0;padding:0;font-size:11pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .scroll{overflow:visible}.scroll.keep{break-inside:avoid}.days tbody th,.weeks tbody th{padding:0}.echo{min-height:0;padding:3px 5px!important}.weeks tr.sum th,.weeks tr.sum td{padding:2px 3px}.days,.weeks{min-width:0}
+ .days tbody th,.weeks tbody th{position:static}
+ .paper h2{font-size:17pt}.paper h3{font-size:12.5pt;margin-top:12pt}
+ .paper .asks,.paper p.hint,.paper ul.plain{font-size:10pt}
+ .paper .end{font-size:8.5pt}
+ .f{font-size:10pt}
+ .g::after{visibility:visible}
+ .g>textarea{display:none}
+ .f .g::after{border-bottom:1px solid #555;min-height:var(--h,.24in)}
+ .f output{border-bottom:1px solid #555;min-height:.24in}
+ .tb tbody th{padding:3px 5px}.paper .top{padding-bottom:5pt;margin-bottom:6pt}.paper .asks{margin-bottom:6pt}
+ .f .big::after{border:1px solid #777;border-radius:3px}
+ .g::after{font-size:11pt;padding:3px 5px}
+ .tb{font-size:10pt}.tb thead th{font-size:9.5pt}
+ .tb .g::after,.paper .tb input:not([type=checkbox]){font-size:10.5pt;line-height:1.25;padding:3px 5px;min-height:var(--h,.3in)}
+ .paper input:not([type=checkbox]){background:transparent;font-size:11pt}
+ .paper input::placeholder{color:transparent}
+ .paper .f input:not([type=checkbox]){border-bottom:1px solid #555}
+ .paper input[type=date].none{color:transparent}
+ .paper input[type=date]::-webkit-calendar-picker-indicator{display:none}
+ .paper input[type=checkbox]{width:15px;height:15px;border-radius:2px;margin:3px}
+ .paper input[type=checkbox]:checked::before{width:9px;height:5px;border-width:0 0 2px 2px}
+ .paper .days input[type=checkbox]{width:14px;height:14px;margin:4px 0}
+ .days thead th:first-child{width:1.7in}.weeks thead th:first-child{width:1.65in}
+ .days thead th{font-size:8pt}.days thead small{font-size:6pt}
+ .weeks thead th{font-size:8.5pt}
+ .paper .weeks input:not([type=checkbox]),.weeks output{font-size:9pt;padding:3px 1px;min-height:.235in}
+ .weeks .g::after,.days .g::after{font-size:9.5pt;line-height:1.15;min-height:.23in;padding:3px 5px}
+ .tb tbody th{line-height:1.2}.weeks .echo,.days .echo{line-height:1.15}
+ .longlog .g::after{font-size:9pt;line-height:1.1;padding:1px 4px}.longlog tbody th{padding:2px 5px}.longlog thead th{padding:3px 4px}
+ .ticks label{font-size:10.5pt}.tb tfoot th,.tb tfoot td{padding:3px 5px}
+ .blank .g::after{content:" "}
+ .blank .paper input:not([type=checkbox]),.blank .paper output,.blank .echo,.blank .days thead small{color:transparent!important}
+ .blank .paper input[type=checkbox]:checked::before{display:none}
+ .blank tr.extra{display:none}
+}
+/* where the page margin can't carry the source line (see style.css), it goes top right on each page, in space that's already empty */
+@media print{main::before,main::after{content:none!important}
+ html:not(.margin-line) .paper .mark{line-height:1.05;white-space:nowrap}
+ html:not(.margin-line) .paper .mark span{display:inline;font:inherit;color:inherit}
+ html:not(.margin-line) .paper .mark .src{display:block;margin:0;font:400 7pt/1.15 "Source Sans 3",Arial,sans-serif;color:#666}
+ html:not(.margin-line) .paper .sec.brk{position:relative}
+ html:not(.margin-line) .paper .sec.brk::before{content:"Super Scout Study Guides  |  rjgideon.github.io/SuperScout";position:absolute;top:0;right:0;font:400 7pt/1.2 "Source Sans 3",Arial,sans-serif;color:#666;white-space:pre}
+}
