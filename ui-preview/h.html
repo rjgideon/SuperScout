@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Layout check</title>
-<style>body{margin:0;background:#777;font:13px/1.4 monospace}#f{display:flex;gap:12px;padding:8px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}pre{background:#fff;margin:0 8px;padding:8px;white-space:pre-wrap}</style></head><body><div id="f" aria-hidden="true"></div><pre id="o">working</pre>
+<style>body{margin:0;background:#777;font:13px/1.4 monospace}pre{background:#fff;margin:0 8px;padding:8px;white-space:pre-wrap}</style></head><body><div id="f" aria-hidden="true"></div><pre id="o">working</pre>
 <script>
 // Temporary page used to look at the site at phone widths. Not linked from anywhere.
-var q=JSON.parse(new URLSearchParams(location.search).get('q')||'{}'),W=q.w||390,H=q.h||844,S=q.s||1,box=document.getElementById('f'),out=document.getElementById('o'),left=q.f.length,log=[];
+var q=JSON.parse(new URLSearchParams(location.search).get('q')||'{}'),W=q.w||390,H=q.h||844,S=q.s||1,box=document.getElementById('f').attachShadow({mode:'closed'}),out=document.getElementById('o'),left=q.f.length,log=[];box.innerHTML='<style>:host{display:flex;gap:12px;padding:8px;align-items:flex-start;flex-wrap:'+(q.wrap?'wrap':'nowrap')+'}iframe{border:0;background:#fff;flex:none}</style>';
 function lum(c){c=c.map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
 function rgb(s){var m=s.match(/[\d.]+/g);return m?m.map(Number):[0,0,0,0]}
 function name(e){return e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(typeof e.className=='string'&&e.className?'.'+e.className.trim().split(/\s+/).join('.'):'')}
