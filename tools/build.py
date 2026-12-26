@@ -371,7 +371,7 @@ def guide(r, prev, nxt, num=None):
     brief = any(it['more'] for s in r['sections'] for it in s['items'])
     secs = []
     for s in r['sections']:
-        o = ['\n<h2 id="req-%s"><span class="reqno">Requirement %s</span> %s</h2>\n<p class="short">%s</p>' % (s['id'], s['id'], inline(s['head']), inline(s['short']))]
+        o = ['\n<h2 id="req-%s"><span class="reqno"><span class="sr-only">Requirement </span>%s</span> <span>%s</span></h2>\n<p class="short">%s</p>' % (s['id'], s['id'], inline(s['head']), inline(s['short']))]
         for it in s['items']:
             k, before = it['key'], len(used)
             inner = body(it['body'], used)
@@ -381,7 +381,7 @@ def guide(r, prev, nxt, num=None):
             mark = '<span class="play-mark">%s</span>' % ('Activity' if len(used) - before == 1 else '%d activities' % (len(used) - before)) if len(used) > before else ''
             if it['show']:
                 mark = '<span class="real-mark">Hands-on</span> ' + mark
-            o.append('\n<details class="part" id="part-%s">\n<summary><span class="itemno">%s</span> <span>%s</span> %s<span class="done-mark">Done</span></summary>\n<div class="part-body">' % (k, k, inline(it['title']), mark))
+            o.append('\n<details class="part" id="part-%s">\n<summary><span class="itemno">%s</span> <span class="part-head"><span class="part-title">%s</span> <span class="marks">%s<span class="done-mark">Done</span></span></span></summary>\n<div class="part-body">' % (k, k, inline(it['title']), mark))
             if it['todo']:
                 o.append('<p class="todo">What you need to do: %s</p>' % inline(it['todo']))
             o.append(inner)
@@ -407,16 +407,25 @@ def guide(r, prev, nxt, num=None):
               ('rank-' if rank else '') + r['key'], 'ranks' if rank else 'badges')]
     o.append('<main id="main">\n<div class="guide-head">\n<div class="wrap">')
     o.append('<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#%s">%s</a> <span aria-hidden="true">›</span> %s</p>' % (('ranks', 'Ranks') if rank else ('badges', 'Merit badges')) .__add__((h1,)))
-    o.append('<div class="guide-title">%s<div>\n<p class="eyebrow">%s</p>\n<h1>%s</h1></div></div>\n<p class="lead">%s</p>\n<div class="meta">' % (
-        emblem(r['key'], num), 'Rank %d of 7' % num if rank else 'Merit badge', h1, inline(r['lead'])))
+    o.append('<div class="guide-title">%s<h1>%s</h1></div>\n<p class="lead">%s</p>\n<p class="version">%s</p>\n<div class="meta">' % (
+        emblem(r['key'], num), h1, inline(r['lead']), 'Follows the 2024 requirements (still current, checked Dec 23, 2026)' if rank else inline(r['version'])))
     if rank:
-        o.append('<span class="tag">Follows the 2024 requirements (still current, checked Dec 23, 2026)</span>')
         for t in r['tags']:
             o.append('<span class="tag tag-plain">%s</span>' % inline(t))
     else:
-        o.append('<span class="tag">%s</span>' % inline(r['version']))
         o.append('<span class="tag %s">%s</span>' % (('tag-eagle', 'Eagle-required') if r['eagle'] else ('tag-plain', 'Not Eagle-required')))
     o.append('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>\n</div>\n</div>\n</div>\n<div class="wrap guide-main">' % r['official'])
+    srcs, seen = [], set()
+    for x in [i for s in r['sections'] for it in s['items'] for i in it['src']] + r['sources']:
+        if x[1] not in seen:
+            seen.add(x[1]); srcs.append(x)
+    # contents: app.js keeps the bar's label on the requirement being read (phones) and marks it in the list
+    o.append('<div class="layout">\n<nav class="toc" aria-label="On this page"><details open>\n<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of %d done</span></summary>\n<div class="toc-body">\n<h2>Jump to</h2>\n<ol>' % n)
+    for s in r['sections']:
+        o.append('<li><a href="#req-%s"><b>%s</b> <span>%s</span></a></li>' % (s['id'], s['id'], inline(s['head'])))
+    o.append('</ol>\n<ul>%s%s<li><a href="#tracker">Progress tracker</a></li></ul>' % ('<li><a href="#more">More help</a></li>' if after else '', '<li><a href="#sources">Sources</a></li>' if srcs else ''))
+    bar = '<p class="progress-label">Your progress: <span data-progress-text>0 of %d done</span></p>\n<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>' % n
+    o.append('<div class="progress-box">\n%s\n</div>\n</div>\n</details></nav>\n<script>if(matchMedia("(max-width:979px)").matches)document.querySelector(".toc details").open=false</script>\n\n<div class="content">' % bar)
     who = ('Use the Scouts BSA Handbook or Scouting America\'s website for the exact wording, and work with your troop leaders, who sign off each requirement.' if rank
            else 'Always work from the official requirements and with a registered merit badge counselor.')
     extra = ' '.join(([RANK_NOTICE] if rank else []) + [inline(x) for x in r['notice']])
@@ -432,16 +441,6 @@ def guide(r, prev, nxt, num=None):
                  (more('See all %d activities' % len(used), '<ul>%s</ul>') if brief else '<ul>%s</ul>') % ''.join('<li><a href="#play-%s">%s</a></li>' % (g, html.escape(GAMES[g]['title'], quote=False)) for g in used))
     if top:
         o.append(top)
-    srcs, seen = [], set()
-    for x in [i for s in r['sections'] for it in s['items'] for i in it['src']] + r['sources']:
-        if x[1] not in seen:
-            seen.add(x[1]); srcs.append(x)
-    o.append('<div class="layout">\n<nav class="toc" aria-label="On this page">\n<h2>Jump to</h2>\n<ol>')
-    for s in r['sections']:
-        o.append('<li><a href="#req-%s">%s</a></li>' % (s['id'], inline(s['head'])))
-    o.append('</ol>\n<ul>%s%s<li><a href="#tracker">Progress tracker</a></li></ul>' % ('<li><a href="#more">More help</a></li>' if after else '', '<li><a href="#sources">Sources</a></li>' if srcs else ''))
-    bar = '<p class="progress-label">Your progress: <span data-progress-text>0 of %d done</span></p>\n<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>' % n
-    o.append('<div class="progress-box">\n%s\n</div>\n</nav>\n\n<div class="content">' % bar)
     o.extend(secs)
     if after:
         o.append('\n<h2 id="more">More help</h2>\n' + after)
@@ -458,7 +457,7 @@ def guide(r, prev, nxt, num=None):
     o.append(bar + '\n<div class="table-box" style="margin-top:16px"><table class="tracker">\n<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>\n<tbody>')
     for s in r['sections']:
         for it in s['items']:
-            o.append('<tr><td>%s</td><td><a href="#part-%s">%s</a></td><td><input type="checkbox" data-track="%s" aria-label="%s done"></td></tr>' % (it['key'], it['key'], inline(it['title']), it['key'], it['key']))
+            o.append('<tr><td>%s</td><td><a href="#part-%s">%s</a></td><td><label><input type="checkbox" data-track="%s" aria-label="%s done"></label></td></tr>' % (it['key'], it['key'], inline(it['title']), it['key'], it['key']))
     o.append('</tbody></table></div>\n<button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>')
     nav = []
     if prev: nav.append('<a class="btn btn-outline btn-small" href="%s">Previous: %s</a>' % (prev['file'], prev['title']))
@@ -502,7 +501,7 @@ def activities(ranks, badges):
     topics = [('', 'All topics')] + [t[:2] for t in TOPICS]
     o = [head('Activities | ' + SITE, 'Find a hands-on activity by topic or by how much time you have: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities').replace('</head>', '<link rel="stylesheet" href="assets/activities.css">\n</head>')]
     o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
-    o.append('<div class="guide-title">%s<div><p class="eyebrow">Learn by doing</p>\n<h1>Activities</h1></div></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
+    o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
     o.append('''<section class="section finder" id="find" hidden><div class="wrap">
 <h2>What can I do today?</h2>
 <form class="search" role="search">

@@ -7,7 +7,7 @@
   var chips = document.querySelectorAll('[data-filter]');
   var cards = document.querySelectorAll('[data-card]');
   var search = document.getElementById('badge-search');
-  var empty = document.getElementById('no-results');
+  var empty = document.getElementById('no-results'), count = document.getElementById('badge-count'), clear = document.getElementById('badge-clear');
   var current = 'all';
 
   function applyFilters() {
@@ -20,9 +20,16 @@
       card.hidden = !ok;
       if (ok) shown++;
     });
-    if (empty) empty.style.display = shown ? 'none' : 'block';
+    if (empty) empty.hidden = shown > 0;
+    // guides that are only planned have no link, so they don't count
+    var links = 0, total = 0;
+    cards.forEach(function (card) { if (card.querySelector('.card-link')) { total++; if (!card.hidden) links++; } });
+    var any = !!q || current !== 'all';
+    if (count) count.textContent = any ? links + ' of ' + total + ' guides' : 'All ' + total + ' guides';
+    if (clear) clear.hidden = !any;
   }
 
+  if (clear) clear.addEventListener('click', function () { search.value = ''; chips[0].click(); search.focus({ preventScroll: true }); });
   chips.forEach(function (chip) {
     chip.addEventListener('click', function () {
       current = chip.getAttribute('data-filter');
@@ -124,4 +131,34 @@
     (shut || []).forEach(function (d) { d.open = false; });
     shut = null;
   });
+})();
+
+/* Contents: say which requirement is on screen, and on phones close the list after a choice */
+(function () {
+  'use strict';
+  var toc = document.querySelector('.toc');
+  if (!toc) return;
+  var box = toc.querySelector('details'), now = toc.querySelector('[data-toc-now]'), first = now.textContent;
+  var phone = window.matchMedia('(max-width:979px)'), at = null, waiting = false;
+  var links = [].map.call(toc.querySelectorAll('a[href^="#"]'), function (a) { return { a: a, to: document.getElementById(a.getAttribute('href').slice(1)) }; }).filter(function (x) { return x.to; });
+
+  function look() {
+    waiting = false;
+    var hit = null;
+    links.forEach(function (x) { if (x.to.getBoundingClientRect().top < 140) hit = x; });
+    if (hit === at) return;
+    if (at) at.a.removeAttribute('aria-current');
+    at = hit;
+    if (at) at.a.setAttribute('aria-current', 'true');
+    now.textContent = at ? [].map.call(at.a.children.length ? at.a.children : [at.a], function (e) { return e.textContent; }).join('. ') : first;
+  }
+  function soon() { if (!waiting) { waiting = true; requestAnimationFrame(look); } }
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  look();
+
+  phone.addEventListener('change', function () { box.open = !phone.matches; });
+  toc.addEventListener('click', function (e) { if (phone.matches && e.target.closest('a')) box.open = false; });
+  document.addEventListener('click', function (e) { if (phone.matches && box.open && !toc.contains(e.target)) box.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && phone.matches && box.open) { box.open = false; box.querySelector('summary').focus(); } });
 })();

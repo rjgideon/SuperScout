@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=c87505fa">
-<link rel="stylesheet" href="assets/play/play.css?v=1405c390">
+<link rel="stylesheet" href="assets/style.css?v=8aebfede">
+<link rel="stylesheet" href="assets/play/play.css?v=dadd5433">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,10 +36,11 @@ Super Scout Study Guides</a>
 <section class="hero">
 <div class="wrap">
 <div class="hero-text">
-<p class="eyebrow">Study guides for Scouts BSA, the Scouting America program for ages 11 to 17</p>
 <h1>Learn it by doing it</h1>
+<p class="for-who">Study guides for Scouts BSA, the Scouting America program for ages 11 to 17</p>
 <p class="lead">Every rank from Scout to Eagle, plus 30 merit badges, in plain language with pictures. Treat a scraped knee, follow a compass bearing, build a circuit and escape the woods, all on this page before you try the real thing.</p>
-<p class="meta"><a class="btn" href="#ranks">Start with the ranks</a> <a class="btn btn-outline" href="#badges">Browse merit badges</a> <a class="btn btn-outline" href="activities.html">See all 378 activities</a> <a class="btn btn-outline" href="sheets/index.html">Print a log, roster or menu</a></p>
+<p class="meta"><a class="btn" href="#ranks">Start with the ranks</a> <a class="btn btn-outline" href="#badges">Browse merit badges</a></p>
+<p class="hero-links"><a href="activities.html">See all 378 activities</a> <a href="sheets/index.html">Print a log, roster or menu</a></p>
 </div>
 <div class="hero-art"><svg viewBox="0 0 360 320" role="img" aria-label="A tent under the stars beside a lake and mountains"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17406B"/><stop offset=".6" stop-color="#3C6E86"/><stop offset="1" stop-color="#F2B632"/></linearGradient><clipPath id="disc"><circle cx="180" cy="160" r="150"/></clipPath></defs><circle cx="180" cy="160" r="156" fill="#F2B632"/><g clip-path="url(#disc)"><rect width="360" height="320" fill="url(#sky)"/><g fill="#FFF3CF"><circle cx="96" cy="62" r="2.4"/><circle cx="140" cy="40" r="1.8"/><circle cx="196" cy="66" r="2"/><circle cx="246" cy="44" r="2.6"/><circle cx="284" cy="88" r="1.8"/><circle cx="70" cy="108" r="1.8"/><circle cx="166" cy="88" r="1.6"/></g><path d="M0 220L70 128l42 46 62-88 70 98 40-42 90 90v90H0z" fill="#1F4D3A"/><path d="M174 86l24 34-14 8-10-10-12 12-9-14z" fill="#F8F5EC"/><path d="M0 214c60-14 120 8 180 0s120-10 180 2v110H0z" fill="#0F2E22"/><path d="M36 232c50-8 100-6 130 2 20 6-40 16-86 14S0 240 36 232z" fill="#5FA3B5"/><path d="M212 174l66 86H146z" fill="#F2B632"/><path d="M212 174l66 86h-44z" fill="#D9952A"/><path d="M212 196l20 64h-40z" fill="#5A2E12"/><path d="M212 174l-4-10M212 174l5-10" stroke="#F8F5EC" stroke-width="3" stroke-linecap="round"/><path d="M52 262l14-46 14 46zM60 236l6-30 7 30zM300 254l12-46 13 46zM306 226l6-28 7 28z" fill="#143C2C"/></g></svg></div>
 </div>
@@ -108,6 +109,7 @@ Super Scout Study Guides</a>
 <li><button class="chip" type="button" data-filter="outdoors" aria-pressed="false">Outdoors</button></li>
 <li><button class="chip" type="button" data-filter="stem" aria-pressed="false">STEM</button></li>
 </ul>
+<p class="find-status"><strong id="badge-count" role="status">All 30 guides</strong> <button class="btn btn-outline btn-small" type="button" id="badge-clear" hidden>Clear filters</button></p>
 <div class="grid">
 <article class="card" data-card data-name="American Business" data-tags="business">
 <div class="card-top"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5L5.5 4h13L20 9.5M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12.5V20h13v-7.5M9.5 20v-4.5h5V20"/></svg></span><h3><a class="card-link" href="american-business.html">American Business</a></h3></div>
@@ -295,7 +297,7 @@ Super Scout Study Guides</a>
 <p class="facts">10 requirements · 13 activities</p>
 </article>
 </div>
-<p id="no-results" class="empty" role="status">No badges match yet. Try another word or filter.</p>
+<p id="no-results" hidden>No badges match yet. Try another word or filter.</p>
 </div>
 </section>
 
@@ -381,7 +383,7 @@ Super Scout Study Guides</a>
 </div>
 </footer>
 <script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
-<script src="assets/app.js?v=cc426100"></script>
+<script src="assets/app.js?v=41d4185a"></script>
 </body>
 </html>
 

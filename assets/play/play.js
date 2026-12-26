@@ -43,8 +43,8 @@
   SS.show = function (el) {
     setTimeout(function () {
       if (!el || !document.contains(el) || !el.scrollIntoView) return;
-      var r = el.getBoundingClientRect(), H = window.innerHeight || 800;
-      if (r.top < 0 || r.top > H * 0.72 || (r.bottom > H && r.top > H * 0.4)) el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+      var r = el.getBoundingClientRect(), H = window.innerHeight || 800, bar = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      if (r.top < Math.max(0, bar - 16) || r.top > H * 0.72 || (r.bottom > H && r.top > H * 0.4)) el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
     }, 60);
   };
   SS.clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
@@ -150,7 +150,7 @@
     host.setAttribute('aria-label', g.title);
     clear(host);
     host.appendChild(h('div.pl-head',
-      h('div', h('p.pl-kind', g.kind || 'Try it'), h('h3.pl-title', g.title)),
+      h('div', h('h3.pl-title', g.title), h('p.pl-kind', g.kind || 'Try it')),
       g.free ? null : stars));
     if (g.intro) host.appendChild(h('p.pl-intro', { html: g.intro }));
     host.appendChild(body);
@@ -315,11 +315,11 @@
       function draw() {
         clear(list);
         order.forEach(function (s, i) {
-          var grip = h('span.pl-grip', { 'aria-hidden': 'true' }, '\u2807'), li = h('li.pl-row', grip,
+          var grip = h('span.pl-grip', { 'aria-hidden': 'true' }), li = h('li.pl-row', grip,
             h('span.pl-rowt', { html: o.steps[s].t }),
             h('span.pl-moves',
-              h('button.up', { type: 'button', 'aria-label': 'Move up', disabled: i === 0, onclick: function () { move(i, i - 1, '.up'); } }, '\u2191'),
-              h('button.down', { type: 'button', 'aria-label': 'Move down', disabled: i === n - 1, onclick: function () { move(i, i + 1, '.down'); } }, '\u2193')));
+              h('button.up', { type: 'button', 'aria-label': 'Move up', disabled: i === 0, onclick: function () { move(i, i - 1, '.up'); } }),
+              h('button.down', { type: 'button', 'aria-label': 'Move down', disabled: i === n - 1, onclick: function () { move(i, i + 1, '.down'); } })));
           SS.drag(li, {
             handle: grip,
             targets: function () { return [].slice.call(list.children); },

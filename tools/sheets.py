@@ -291,7 +291,7 @@ def page(s):
             '<option value="%d" data-n="%s">%s</option>' % (i + 1, esc(c), esc(c)) for i, c in enumerate(s['copies'])))
     o.append('<div class="btns"><button class="btn" type="button" id="sheet-print">Print or save as PDF</button> <button class="btn btn-outline" type="button" id="sheet-blank">Print it blank</button> '
              '<button class="btn btn-outline" type="button" id="sheet-backup">Save a backup file</button> <button class="btn btn-outline" type="button" id="sheet-restore">Open a backup</button> '
-             '<button class="btn btn-outline" type="button" id="sheet-clear">Clear this sheet</button><input type="file" id="sheet-file" accept=".json,application/json" hidden></div>')
+             '<button class="btn btn-quiet" type="button" id="sheet-clear">Clear this sheet</button><input type="file" id="sheet-file" accept=".json,application/json" hidden></div>')
     o.append(KEEP)
     o.append('<p class="saved" id="sheet-status" role="status"></p><noscript><p class="notice">Turn on JavaScript to save what you type. The sheet still prints blank without it.</p></noscript><p class="privacy">%s</p></div></div>' % PRIVACY % 'Clear this sheet')
     tips = list(s.get('tips', [])) + (['This sheet prints sideways. If the preview shows it upright, choose landscape.'] if land else []) + [
@@ -321,7 +321,7 @@ def listing(sheets):
     order = lambda r: [int(x) if x.isdigit() else x for x in re.findall(r'\d+|[a-z]+', r[1] + ' ' + r[0])]
     o = [head('Sheets to print or fill in | ' + build.SITE, 'Logs, duty rosters, menus, budgets and plans for Scouts BSA ranks and merit badges, to print blank or fill in on screen.')]
     o.append('<main id="main">\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="../index.html">Home</a> <span aria-hidden="true">›</span> Sheets</p>')
-    o.append('<div class="guide-title"><div><p class="eyebrow">Logs, rosters, menus and plans</p>\n<h1>Sheets to print or fill in</h1></div></div>')
+    o.append('<div class="guide-title"><h1>Sheets to print or fill in</h1></div>')
     o.append('<p class="lead">When a requirement asks you to keep a log, make a duty roster, plan a menu or write a plan, there\'s a sheet for it here. Print it blank and use a pencil, or fill it in on screen and print it when you\'re done.</p>')
     o.append('<p class="meta"><span class="tag">%d sheets</span> <span class="tag tag-plain">US Letter paper</span></p></div></div>' % len(sheets))
     o.append('<section class="section"><div class="wrap two"><div><h2>How they work</h2><ul><li><strong>They\'re optional.</strong> A notebook, a spreadsheet or the pages in a pamphlet work too. Use what helps you.</li>'

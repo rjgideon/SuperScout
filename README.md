@@ -21,6 +21,16 @@ Markup notes are at the top of `tools/build.py`. The builder keeps page order an
 
 `@checked December 24, 2026` in a guide sets the date its Sources section shows. Change it when you check the guide again. When a requirement changes, fix the `@todo` line, `@notice` and `@version` too.
 
+## Look and layout
+The styles follow the design guidance in Impeccable (github.com/pbakaus/impeccable, read December 26, 2026). Keep to these when adding a page or a box:
+- **Sizes and colors** are named at the top of `assets/style.css`. Reuse them: 14 for tags, 16 for secondary text, 18 for reading, 20 and up for titles. Reading text stops at `--measure`, about 72 characters a line.
+- **No small label above a heading,** and no all-caps labels. Put that line under the heading, or leave it out.
+- **Boxes have a full border or a plain tint,** never a thick stripe down one side.
+- **Anything that opens with a tap** (`details.part`, `details.more`, `details.check`, the contents bar) uses the one arrow, `--go`. Icons are drawn, not typed characters like + or arrows.
+- **Contents:** each guide starts with its list of requirements. On a computer it's a side column. Under 980px it's a bar that stays at the top, names the requirement on screen and shows progress (`assets/app.js`). `--bar` is its height, so anything else that sticks to the top sits under it.
+- **Phones:** tap areas are at least 44px tall, tags go under a title and never beside it, and the menu is one row that slides sideways.
+- **Right and wrong** in an activity always show a check or a cross as well as a color.
+
 ## Long guides: a short version first
 First Aid opens every requirement with a short version and keeps the rest behind a tap. To do the same in another guide, add one `@more label` line inside an item. What's above it stays in view, and what's below it, with the item's sources, goes behind a bar that shows the label.
 - **In view:** the signs, the steps in order, the activity, when to call 911 and what never to do. Write those last two as `!911 for ...` and `!never ...` lines, which print as "Call 911 for ..." and "Never ..." in their own boxes. All the steps for anything life-threatening stay in view.

@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=c87505fa">
-<link rel="stylesheet" href="assets/play/play.css?v=1405c390">
+<link rel="stylesheet" href="assets/style.css?v=8aebfede">
+<link rel="stylesheet" href="assets/play/play.css?v=dadd5433">
 </head>
 <body data-guide="electronics">
 <a class="skip" href="#main">Skip to content</a>
@@ -36,18 +36,39 @@ Super Scout Study Guides</a>
 <div class="guide-head">
 <div class="wrap">
 <p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electronics</p>
-<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12h4M17.5 12h4M6.5 6.5v11l9-5.5zM15.5 6.5v11M17 4.5l2-2M20 6.5l2-2"/></svg></span><div>
-<p class="eyebrow">Merit badge</p>
-<h1>Electronics</h1></div></div>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12h4M17.5 12h4M6.5 6.5v11l9-5.5zM15.5 6.5v11M17 4.5l2-2M20 6.5l2-2"/></svg></span><h1>Electronics</h1></div>
 <p class="lead">Schematics, soldering, digital logic, binary numbers and Ohm's law, plus a circuit lab where you build working circuits right on the page.</p>
+<p class="version">Follows the requirements on scouting.org (checked Dec 23, 2026)</p>
 <div class="meta">
-<span class="tag">Follows the requirements on scouting.org (checked Dec 23, 2026)</span>
 <span class="tag tag-plain">Not Eagle-required</span>
 <a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/electronics/">Official requirements</a>
 </div>
 </div>
 </div>
 <div class="wrap guide-main">
+<div class="layout">
+<nav class="toc" aria-label="On this page"><details open>
+<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of 14 done</span></summary>
+<div class="toc-body">
+<h2>Jump to</h2>
+<ol>
+<li><a href="#req-1"><b>1</b> <span>Safety</span></a></li>
+<li><a href="#req-2"><b>2</b> <span>Schematics</span></a></li>
+<li><a href="#req-3"><b>3</b> <span>Soldering</span></a></li>
+<li><a href="#req-4"><b>4</b> <span>Control, logic and a project</span></a></li>
+<li><a href="#req-5"><b>5</b> <span>Measuring and the parts themselves</span></a></li>
+<li><a href="#req-6"><b>6</b> <span>Careers</span></a></li>
+</ol>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
+<div class="progress-box">
+<p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+</div>
+</div>
+</details></nav>
+<script>if(matchMedia("(max-width:979px)").matches)document.querySelector(".toc details").open=false</script>
+
+<div class="content">
 <p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.</p>
 <p>Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.</p>
 <nav class="handson" aria-labelledby="handson-h">
@@ -58,31 +79,12 @@ Super Scout Study Guides</a>
 <section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
 <script src="assets/circuit-lab.js?v=64c144bf" defer></script>
 <script src="assets/schematic.js?v=89bbf782" defer></script>
-<div class="layout">
-<nav class="toc" aria-label="On this page">
-<h2>Jump to</h2>
-<ol>
-<li><a href="#req-1">Safety</a></li>
-<li><a href="#req-2">Schematics</a></li>
-<li><a href="#req-3">Soldering</a></li>
-<li><a href="#req-4">Control, logic and a project</a></li>
-<li><a href="#req-5">Measuring and the parts themselves</a></li>
-<li><a href="#req-6">Careers</a></li>
-</ol>
-<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
-<div class="progress-box">
-<p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
-<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
-</div>
-</nav>
 
-<div class="content">
-
-<h2 id="req-1"><span class="reqno">Requirement 1</span> Safety</h2>
+<h2 id="req-1"><span class="reqno"><span class="sr-only">Requirement </span>1</span> <span>Safety</span></h2>
 <p class="short">Stay safe around electronics.</p>
 
 <details class="part" id="part-1">
-<summary><span class="itemno">1</span> <span>Safety precautions</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">1</span> <span class="part-head"><span class="part-title">Safety precautions</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: describe the safety precautions for using, building, changing or repairing electronic devices.</p>
 <h3>Key precautions</h3>
@@ -102,11 +104,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-2"><span class="reqno">Requirement 2</span> Schematics</h2>
+<h2 id="req-2"><span class="reqno"><span class="sr-only">Requirement </span>2</span> <span>Schematics</span></h2>
 <p class="short">Draw a circuit diagram and explain the parts.</p>
 
 <details class="part" id="part-2a">
-<summary><span class="itemno">2a</span> <span>Draw a schematic</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2a</span> <span class="part-head"><span class="part-title">Draw a schematic</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: draw a simple schematic diagram that includes resistors, capacitors and transistors or integrated circuits, using correct symbols and labeling every part.</p>
 <h3>Common symbols</h3>
@@ -120,7 +122,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-2b">
-<summary><span class="itemno">2b</span> <span>Explain each part</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">2b</span> <span class="part-head"><span class="part-title">Explain each part</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the purpose of each part in your schematic.</p>
 <ul>
@@ -137,11 +139,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-3"><span class="reqno">Requirement 3</span> Soldering</h2>
+<h2 id="req-3"><span class="reqno"><span class="sr-only">Requirement </span>3</span> <span>Soldering</span></h2>
 <p class="short">Join parts with solder, and take them apart cleanly.</p>
 
 <details class="part" id="part-3a">
-<summary><span class="itemno">3a</span> <span>Solder and desolder</span> <span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3a</span> <span class="part-head"><span class="part-title">Solder and desolder</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show the correct way to solder and desolder.</p>
 <h3>Soldering steps</h3>
@@ -174,7 +176,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3b">
-<summary><span class="itemno">3b</span> <span>Avoid heat damage</span> <span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3b</span> <span class="part-head"><span class="part-title">Avoid heat damage</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to avoid heat damage to electronic parts.</p>
 <figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" role="img" aria-label="An alligator clip clamped on a resistor lead between the joint and the resistor body"><rect width="560" height="230" fill="#FFFFFF"/><defs><marker id="f-heatsink-ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4531A"/></marker></defs><rect x="60" y="190" width="290" height="14" fill="#2E7D4F"/><rect x="158" y="187" width="34" height="4" fill="#C87533"/><rect x="268" y="187" width="34" height="4" fill="#C87533"/><path d="M175 192 V120 Q175 100 200 100 H260 Q285 100 285 120 V192" stroke="#9AA0A6" stroke-width="5" fill="none"/><rect x="200" y="86" width="60" height="28" rx="12" fill="#D9B38C" stroke="#8A5A2B"/><rect x="212" y="86" width="6" height="28" fill="#E8C21E"/><rect x="226" y="86" width="6" height="28" fill="#7A3FB0"/><rect x="240" y="86" width="6" height="28" fill="#7A4A1E"/><g transform="translate(178,145)"><path d="M0 0 L60 -12 L64 -4 L4 6 Z" fill="#B9BEC5" stroke="#555"/><path d="M0 0 L60 14 L64 6 L4 -4 Z" fill="#9AA0A6" stroke="#555"/><rect x="58" y="-16" width="40" height="30" rx="5" fill="#E5484D" stroke="#8A3E12"/></g><g transform="translate(176,190) rotate(-40) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><path d="M160 175 C150 160 160 150 172 147" stroke="#B4531A" stroke-width="2.5" fill="none" marker-end="url(#f-heatsink-ah)"/><text x="372" y="140" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">Clip on the lead,</text><text x="372" y="158" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">between the joint and</text><text x="372" y="176" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">the part. It soaks up</text><text x="372" y="194" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">heat before it reaches</text><text x="372" y="212" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">the part.</text></svg></div><figcaption>A clip works as a heat sink.</figcaption></figure>
@@ -192,7 +194,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-3c">
-<summary><span class="itemno">3c</span> <span>Printed circuit boards</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">3c</span> <span class="part-head"><span class="part-title">Printed circuit boards</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain what a printed circuit board does and the precautions to take when soldering one.</p>
 <p>A <strong>printed circuit board (PCB)</strong> holds parts in place and connects them with thin copper paths called traces, replacing loose wires. Precautions: don't overheat a pad (it can peel off the board), avoid solder "bridges" that connect neighboring pads, and check the part's orientation before soldering.</p>
@@ -200,11 +202,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-4"><span class="reqno">Requirement 4</span> Control, logic and a project</h2>
+<h2 id="req-4"><span class="reqno"><span class="sr-only">Requirement </span>4</span> <span>Control, logic and a project</span></h2>
 <p class="short">Discuss three areas, convert binary, and build one circuit.</p>
 
 <details class="part" id="part-4a">
-<summary><span class="itemno">4a</span> <span>Control, digital and analog electronics</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4a</span> <span class="part-head"><span class="part-title">Control, digital and analog electronics</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: discuss using electronics for control, the basic principles of digital logic, and three analog uses of electronics.</p>
 <h3>Control</h3>
@@ -228,7 +230,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4b">
-<summary><span class="itemno">4b</span> <span>Binary numbers</span> <span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4b</span> <span class="part-head"><span class="part-title">Binary numbers</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to change three decimal numbers to binary and three binary numbers to decimal.</p>
 <p>Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.</p>
@@ -260,7 +262,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-4c">
-<summary><span class="itemno">4c</span> <span>Build a circuit</span> <span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">4c</span> <span class="part-head"><span class="part-title">Build a circuit</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: do ONE: build a control device, a digital circuit or an analog circuit; find or create its schematic; and explain to your counselor how it works.</p>
 <p>Kits make this easy: a light-sensing night light (control), a logic gate or counter with a 7400-series chip (digital), or a small audio amplifier with an LM386 chip (analog). Explain the job of each part, using your schematic.</p>
@@ -276,11 +278,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-5"><span class="reqno">Requirement 5</span> Measuring and the parts themselves</h2>
+<h2 id="req-5"><span class="reqno"><span class="sr-only">Requirement </span>5</span> <span>Measuring and the parts themselves</span></h2>
 <p class="short">Ohm's law, test equipment, color codes and assembly types.</p>
 
 <details class="part" id="part-5a">
-<summary><span class="itemno">5a</span> <span>Ohm's law</span> <span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5a</span> <span class="part-head"><span class="part-title">Ohm's law</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: show how to solve a simple problem about current, voltage and resistance using Ohm's law.</p>
 <p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.</p>
@@ -303,7 +305,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5b">
-<summary><span class="itemno">5b</span> <span>Test equipment</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5b</span> <span class="part-head"><span class="part-title">Test equipment</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain why test equipment is needed, and name three types and how they work.</p>
 <p>You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.</p>
@@ -319,7 +321,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5c">
-<summary><span class="itemno">5c</span> <span>Resistor color codes</span> <span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5c</span> <span class="part-head"><span class="part-title">Resistor color codes</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: demonstrate to your counselor how to read a resistor's color bands to find its resistance.</p>
 <figure class="fig"><div class="fig-box small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" role="img" aria-label="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled"><rect width="540" height="230" fill="#FFFFFF"/><path d="M30 90 H120 M420 90 H510" stroke="#9AA0A6" stroke-width="6"/><rect x="115" y="55" width="310" height="70" rx="32" fill="#E3C9A0" stroke="#8A5A2B" stroke-width="2"/><rect x="160" y="55" width="20" height="70" fill="#E8C21E"/><path d="M170 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="170" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Yellow</text><text x="170" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">4</text><rect x="220" y="55" width="20" height="70" fill="#7A3FB0"/><path d="M230 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="230" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Violet</text><text x="230" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">7</text><rect x="280" y="55" width="20" height="70" fill="#7A4A1E"/><path d="M290 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="290" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Brown</text><text x="290" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">× 10</text><rect x="370" y="55" width="20" height="70" fill="#C9A227"/><path d="M380 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="380" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Gold</text><text x="380" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">± 5%</text><text x="270" y="30" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">Start at the end away from the gold band</text><text x="270" y="214" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">4 and 7 make 47, then × 10 = 470 Ω</text></svg></div><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
@@ -353,7 +355,7 @@ Super Scout Study Guides</a>
 </details>
 
 <details class="part" id="part-5d">
-<summary><span class="itemno">5d</span> <span>Through-hole vs. surface mount</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">5d</span> <span class="part-head"><span class="part-title">Through-hole vs. surface mount</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: explain the differences between through-hole and surface-mount assembly, and give three advantages of each.</p>
 <p><strong>Through-hole</strong> parts have wire leads that go through holes in the board and are soldered on the other side. <strong>Surface-mount (SMT)</strong> parts are tiny and soldered directly onto pads on the board's surface.</p>
@@ -370,11 +372,11 @@ Super Scout Study Guides</a>
 </div>
 </details>
 
-<h2 id="req-6"><span class="reqno">Requirement 6</span> Careers</h2>
+<h2 id="req-6"><span class="reqno"><span class="sr-only">Requirement </span>6</span> <span>Careers</span></h2>
 <p class="short">Research electronics careers.</p>
 
 <details class="part" id="part-6">
-<summary><span class="itemno">6</span> <span>Careers in electronics</span> <span class="done-mark">Done</span></summary>
+<summary><span class="itemno">6</span> <span class="part-head"><span class="part-title">Careers in electronics</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
 <div class="part-body">
 <p class="todo">What you need to do: identify three careers that use electronics, research one (training, education, certification, costs, job outlook, starting pay, advancement) and discuss whether it interests you.</p>
 <p>Examples: electrical or electronics engineer, electronics technician, avionics technician, robotics engineer, biomedical equipment technician, audio engineer, embedded software developer. The Bureau of Labor Statistics Occupational Outlook Handbook has education and pay information.</p>
@@ -397,20 +399,20 @@ Super Scout Study Guides</a>
 <div class="table-box" style="margin-top:16px"><table class="tracker">
 <thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
 <tbody>
-<tr><td>1</td><td><a href="#part-1">Safety precautions</a></td><td><input type="checkbox" data-track="1" aria-label="1 done"></td></tr>
-<tr><td>2a</td><td><a href="#part-2a">Draw a schematic</a></td><td><input type="checkbox" data-track="2a" aria-label="2a done"></td></tr>
-<tr><td>2b</td><td><a href="#part-2b">Explain each part</a></td><td><input type="checkbox" data-track="2b" aria-label="2b done"></td></tr>
-<tr><td>3a</td><td><a href="#part-3a">Solder and desolder</a></td><td><input type="checkbox" data-track="3a" aria-label="3a done"></td></tr>
-<tr><td>3b</td><td><a href="#part-3b">Avoid heat damage</a></td><td><input type="checkbox" data-track="3b" aria-label="3b done"></td></tr>
-<tr><td>3c</td><td><a href="#part-3c">Printed circuit boards</a></td><td><input type="checkbox" data-track="3c" aria-label="3c done"></td></tr>
-<tr><td>4a</td><td><a href="#part-4a">Control, digital and analog electronics</a></td><td><input type="checkbox" data-track="4a" aria-label="4a done"></td></tr>
-<tr><td>4b</td><td><a href="#part-4b">Binary numbers</a></td><td><input type="checkbox" data-track="4b" aria-label="4b done"></td></tr>
-<tr><td>4c</td><td><a href="#part-4c">Build a circuit</a></td><td><input type="checkbox" data-track="4c" aria-label="4c done"></td></tr>
-<tr><td>5a</td><td><a href="#part-5a">Ohm's law</a></td><td><input type="checkbox" data-track="5a" aria-label="5a done"></td></tr>
-<tr><td>5b</td><td><a href="#part-5b">Test equipment</a></td><td><input type="checkbox" data-track="5b" aria-label="5b done"></td></tr>
-<tr><td>5c</td><td><a href="#part-5c">Resistor color codes</a></td><td><input type="checkbox" data-track="5c" aria-label="5c done"></td></tr>
-<tr><td>5d</td><td><a href="#part-5d">Through-hole vs. surface mount</a></td><td><input type="checkbox" data-track="5d" aria-label="5d done"></td></tr>
-<tr><td>6</td><td><a href="#part-6">Careers in electronics</a></td><td><input type="checkbox" data-track="6" aria-label="6 done"></td></tr>
+<tr><td>1</td><td><a href="#part-1">Safety precautions</a></td><td><label><input type="checkbox" data-track="1" aria-label="1 done"></label></td></tr>
+<tr><td>2a</td><td><a href="#part-2a">Draw a schematic</a></td><td><label><input type="checkbox" data-track="2a" aria-label="2a done"></label></td></tr>
+<tr><td>2b</td><td><a href="#part-2b">Explain each part</a></td><td><label><input type="checkbox" data-track="2b" aria-label="2b done"></label></td></tr>
+<tr><td>3a</td><td><a href="#part-3a">Solder and desolder</a></td><td><label><input type="checkbox" data-track="3a" aria-label="3a done"></label></td></tr>
+<tr><td>3b</td><td><a href="#part-3b">Avoid heat damage</a></td><td><label><input type="checkbox" data-track="3b" aria-label="3b done"></label></td></tr>
+<tr><td>3c</td><td><a href="#part-3c">Printed circuit boards</a></td><td><label><input type="checkbox" data-track="3c" aria-label="3c done"></label></td></tr>
+<tr><td>4a</td><td><a href="#part-4a">Control, digital and analog electronics</a></td><td><label><input type="checkbox" data-track="4a" aria-label="4a done"></label></td></tr>
+<tr><td>4b</td><td><a href="#part-4b">Binary numbers</a></td><td><label><input type="checkbox" data-track="4b" aria-label="4b done"></label></td></tr>
+<tr><td>4c</td><td><a href="#part-4c">Build a circuit</a></td><td><label><input type="checkbox" data-track="4c" aria-label="4c done"></label></td></tr>
+<tr><td>5a</td><td><a href="#part-5a">Ohm's law</a></td><td><label><input type="checkbox" data-track="5a" aria-label="5a done"></label></td></tr>
+<tr><td>5b</td><td><a href="#part-5b">Test equipment</a></td><td><label><input type="checkbox" data-track="5b" aria-label="5b done"></label></td></tr>
+<tr><td>5c</td><td><a href="#part-5c">Resistor color codes</a></td><td><label><input type="checkbox" data-track="5c" aria-label="5c done"></label></td></tr>
+<tr><td>5d</td><td><a href="#part-5d">Through-hole vs. surface mount</a></td><td><label><input type="checkbox" data-track="5d" aria-label="5d done"></label></td></tr>
+<tr><td>6</td><td><a href="#part-6">Careers in electronics</a></td><td><label><input type="checkbox" data-track="6" aria-label="6 done"></label></td></tr>
 </tbody></table></div>
 <button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
 <nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="electricity.html">Previous: Electricity</a><a class="btn btn-small" href="emergency-preparedness.html">Next: Emergency Preparedness</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
@@ -426,8 +428,8 @@ Super Scout Study Guides</a>
 </div>
 </footer>
 <script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
-<script src="assets/app.js?v=cc426100"></script>
-<script src="assets/play/play.js?v=369f9726" defer></script>
+<script src="assets/app.js?v=41d4185a"></script>
+<script src="assets/play/play.js?v=e3f27a8c" defer></script>
 <script src="assets/play/electronics.js?v=38bc605e" defer></script>
 <script src="assets/play/art.js?v=bbb53bb9" defer></script>
 <script src="assets/play/practice.js?v=ab348f84" defer></script>
