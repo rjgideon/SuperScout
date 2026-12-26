@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronics Merit Badge Study Guide | Super Scout</title>
+<meta name="description" content="A plain-language study guide for the Electronics merit badge in Scouts BSA, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=75da0a63">
+<link rel="stylesheet" href="assets/play/play.css?v=8054744c">
+</head>
+<body data-guide="electronics">
+<a class="skip" href="#main">Skip to content</a>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this site is still being written and refined. Check each requirement against the official Scouting America page and your troop leader or counselor.</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>
+Super Scout Study Guides</a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#ranks">Ranks</a>
+<a href="index.html#badges" aria-current="true">Merit badges</a>
+<a href="activities.html">Activities</a>
+<a href="sheets/index.html">Sheets</a>
+<a href="index.html#counselors">For counselors</a>
+<a href="index.html#about">About</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<div class="guide-head">
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Merit badges</a> <span aria-hidden="true">›</span> Electronics</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12h4M17.5 12h4M6.5 6.5v11l9-5.5zM15.5 6.5v11M17 4.5l2-2M20 6.5l2-2"/></svg></span><h1>Electronics</h1></div>
+<p class="lead">Schematics, soldering, digital logic, binary numbers and Ohm's law, plus a circuit lab where you build working circuits right on the page.</p>
+<p class="version">Follows the requirements on scouting.org (checked Dec 23, 2026)</p>
+<div class="meta">
+<span class="tag tag-plain">Not Eagle-required</span>
+<a class="btn btn-outline btn-small" href="https://www.scouting.org/merit-badges/electronics/">Official requirements</a>
+</div>
+</div>
+</div>
+<div class="wrap guide-main">
+<div class="layout">
+<nav class="toc" aria-label="On this page"><details open>
+<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of 14 done</span></summary>
+<div class="toc-body">
+<h2>Jump to</h2>
+<ol>
+<li><a href="#req-1"><b>1</b> <span>Safety</span></a></li>
+<li><a href="#req-2"><b>2</b> <span>Schematics</span></a></li>
+<li><a href="#req-3"><b>3</b> <span>Soldering</span></a></li>
+<li><a href="#req-4"><b>4</b> <span>Control, logic and a project</span></a></li>
+<li><a href="#req-5"><b>5</b> <span>Measuring and the parts themselves</span></a></li>
+<li><a href="#req-6"><b>6</b> <span>Careers</span></a></li>
+</ol>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
+<div class="progress-box">
+<p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+</div>
+</div>
+</details></nav>
+<script>if(matchMedia("(max-width:979px)").matches)document.querySelector(".toc details").open=false</script>
+
+<div class="content">
+<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official requirements and with a registered merit badge counselor. Checked December 23, 2026 against Scouting America's Electronics page, which showed no 2025 or 2026 change. The Circuit Lab below is a practice tool. It doesn't replace building a real circuit for requirement 4c.</p>
+<p>Electronics is about controlling electricity to do useful work: light an LED, run a motor, store a number, play a sound. Start with the Circuit Lab below to get a feel for how current flows. Then work through the requirements, which ask you to draw circuits, solder, think in binary, use Ohm's law and build a real project.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-ex-parts">Parts bin</a></li><li><a href="#play-p-solder">Solder school</a></li><li><a href="#play-ex-gates">Gate lab</a></li><li><a href="#play-ex-binary">Binary light board</a></li><li><a href="#play-ex-ohm">Light the LED</a></li><li><a href="#play-ex-tools">Right tool, right test</a></li><li><a href="#play-ex-bands">Resistor trainer</a></li></ul>
+</nav>
+<section class="lab" aria-labelledby="lab-title"><h2 id="lab-title">Circuit Lab</h2><p>Build circuits by dragging parts onto the board. The meter shows the current, worked out with Ohm's law, just like a real circuit. Work through the challenges in order: they build up to the digital logic in requirement 4.</p><div id="circuit-lab"></div></section>
+<script src="assets/circuit-lab.js?v=64c144bf" defer></script>
+<script src="assets/schematic.js?v=89bbf782" defer></script>
+
+<h2 id="req-1"><span class="reqno"><span class="sr-only">Requirement </span>1</span> <span>Safety</span></h2>
+<p class="short">Stay safe around electronics.</p>
+
+<details class="part" id="part-1">
+<summary><span class="itemno">1</span> <span class="part-head"><span class="part-title">Safety precautions</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: describe the safety precautions for using, building, changing or repairing electronic devices.</p>
+<h3>Key precautions</h3>
+<ul>
+<li><strong>Unplug first.</strong> Never work on a device while it's plugged in or has batteries in it.</li>
+<li><strong>Capacitors can hold a charge</strong> after a device is unplugged. Large ones in power supplies, microwaves and old TVs can give a dangerous shock. Leave those to adults trained to discharge them.</li>
+<li><strong>Soldering irons run at about 620 to 750°F.</strong> Always return the iron to its stand, never touch the tip, and unplug it when done.</li>
+<li><strong>Wear safety glasses</strong> when soldering or clipping wire leads, which can fly.</li>
+<li><strong>Ventilate</strong> to avoid breathing flux fumes. Wash your hands after handling solder, especially solder with lead.</li>
+<li><strong>Static electricity</strong> can ruin chips. Touch a grounded metal object or wear an anti-static wrist strap before handling them.</li>
+<li><strong>Batteries:</strong> don't short them, puncture lithium batteries, or mix old and new cells.</li>
+<li>Never work on household wiring (120 V or 240 V). That's for licensed electricians.</li>
+</ul>
+<details class="check"><summary>Check yourself: You unplugged an old TV to look inside. Is it now safe to touch everything?</summary>
+<p>No. Capacitors in the power supply can stay charged for a long time and give a serious shock. Don't open high-voltage devices.</p></details>
+<label class="markdone"><input type="checkbox" data-track="1"> My counselor has signed off 1</label>
+</div>
+</details>
+
+<h2 id="req-2"><span class="reqno"><span class="sr-only">Requirement </span>2</span> <span>Schematics</span></h2>
+<p class="short">Draw a circuit diagram and explain the parts.</p>
+
+<details class="part" id="part-2a">
+<summary><span class="itemno">2a</span> <span class="part-head"><span class="part-title">Draw a schematic</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: draw a simple schematic diagram that includes resistors, capacitors and transistors or integrated circuits, using correct symbols and labeling every part.</p>
+<h3>Common symbols</h3>
+<div class="table-box"><table class="sym-table"><thead><tr><th>Part</th><th>Symbol</th><th>What to look for</th><th>Label</th></tr></thead><tbody><tr><td>Resistor</td><td><span class="sym" data-sym="resistor" role="img" aria-label="Resistor symbol"></span></td><td>Zigzag line (a small rectangle in European drawings)</td><td>R1, R2</td></tr><tr><td>Capacitor</td><td><span class="sym" data-sym="capacitor" role="img" aria-label="Capacitor symbol"></span></td><td>Two parallel plates</td><td>C1</td></tr><tr><td>Polarized capacitor</td><td><span class="sym" data-sym="polcap" role="img" aria-label="Polarized capacitor symbol"></span></td><td>One curved plate; the + side must face the higher voltage</td><td>C2</td></tr><tr><td>Battery</td><td><span class="sym" data-sym="battery" role="img" aria-label="Battery symbol"></span></td><td>Long line is +, short thick line is −</td><td>B1</td></tr><tr><td>LED</td><td><span class="sym" data-sym="led" role="img" aria-label="LED symbol"></span></td><td>Triangle points the way current flows; arrows show light coming out</td><td>D1</td></tr><tr><td>NPN transistor</td><td><span class="sym" data-sym="npn" role="img" aria-label="NPN transistor symbol"></span></td><td>Base on the left; the arrow on the emitter points out</td><td>Q1</td></tr><tr><td>Integrated circuit</td><td><span class="sym" data-sym="ic" role="img" aria-label="Integrated circuit symbol"></span></td><td>Box with numbered pins; pin 1 is next to the notch</td><td>U1</td></tr><tr><td>Switch</td><td><span class="sym" data-sym="switch" role="img" aria-label="Switch symbol"></span></td><td>A gap with a lever that closes it</td><td>S1</td></tr><tr><td>Ground</td><td><span class="sym" data-sym="ground" role="img" aria-label="Ground symbol"></span></td><td>Three shrinking lines: the 0 volt reference</td><td>GND</td></tr></tbody></table></div>
+<p>A good first project: an LED blinker using a 555 timer IC, resistors and a capacitor. It uses every kind of part this requirement asks for.</p>
+<h3>Draw it here</h3>
+<p>Use the workspace below to draw your schematic on this page. Add parts from the tray, switch to <strong>Draw wires</strong> to connect pins, and type a label and value for each part. Press <strong>Load the 555 blinker example</strong> to see a finished one. Your drawing saves in this browser only, and browsers can erase it, so download it as a picture or print it for your counselor.</p>
+<div id="schematic-pad" class="lab"></div>
+<label class="markdone"><input type="checkbox" data-track="2a"> My counselor has signed off 2a</label>
+</div>
+</details>
+
+<details class="part" id="part-2b">
+<summary><span class="itemno">2b</span> <span class="part-head"><span class="part-title">Explain each part</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain the purpose of each part in your schematic.</p>
+<ul>
+<li><strong>Resistor:</strong> limits current or divides voltage.</li>
+<li><strong>Capacitor:</strong> stores and releases charge, smooths voltage, or sets timing with a resistor.</li>
+<li><strong>Transistor:</strong> a switch or amplifier controlled by a small current (bipolar) or voltage (MOSFET).</li>
+<li><strong>Integrated circuit:</strong> many transistors and other parts on one chip that do a job, like a timer or a logic gate.</li>
+<li><strong>LED:</strong> lights up when current flows the right way through it.</li>
+</ul>
+<section data-play="ex-parts" id="play-ex-parts"><p class="notice"><strong>Activity: Parts bin.</strong> Turn on JavaScript to play it.</p></section>
+<details class="check"><summary>Check yourself: In a 555 blinker, which two parts set how fast it blinks?</summary>
+<p>A resistor and a capacitor. Bigger values make it blink more slowly.</p></details>
+<label class="markdone"><input type="checkbox" data-track="2b"> My counselor has signed off 2b</label>
+</div>
+</details>
+
+<h2 id="req-3"><span class="reqno"><span class="sr-only">Requirement </span>3</span> <span>Soldering</span></h2>
+<p class="short">Join parts with solder, and take them apart cleanly.</p>
+
+<details class="part" id="part-3a">
+<summary><span class="itemno">3a</span> <span class="part-head"><span class="part-title">Solder and desolder</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show the correct way to solder and desolder.</p>
+<h3>Soldering steps</h3>
+<figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 270" role="img" aria-label="Four soldering steps: tin the tip, heat the pad and lead, add solder, then remove solder and iron"><rect width="840" height="270" fill="#FFFFFF"/><rect x="6" y="6" width="198" height="258" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="105" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">1. Tin the tip</text><g transform="translate(95,160) rotate(-30) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><path d="M145 118 L101 156" stroke="#B9BEC5" stroke-width="5" stroke-linecap="round"/><ellipse cx="97" cy="160" rx="7" ry="4" fill="#B9BEC5"/><text x="105" y="238" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Melt a little solder on</text><text x="105" y="254" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">the tip so it shines</text><rect x="216" y="6" width="198" height="258" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="315" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">2. Heat pad and lead</text><rect x="240" y="200" width="150" height="16" fill="#2E7D4F"/><rect x="293.0" y="197" width="44" height="4" fill="#C87533"/><rect x="312.5" y="140" width="5" height="95" fill="#9AA0A6"/><g transform="translate(309,194) rotate(-40) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><text x="315" y="238" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Tip touches the pad and</text><text x="315" y="254" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">the lead for about 1 second</text><rect x="426" y="6" width="198" height="258" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="525" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">3. Add solder</text><rect x="450" y="200" width="150" height="16" fill="#2E7D4F"/><rect x="503.0" y="197" width="44" height="4" fill="#C87533"/><rect x="522.5" y="140" width="5" height="95" fill="#9AA0A6"/><g transform="translate(519,194) rotate(-40) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><path d="M583 130 L531 192" stroke="#B9BEC5" stroke-width="5" stroke-linecap="round"/><path d="M511 199 Q520 196 522 186 L528 186 Q530 196 539 199 Z" fill="#B9BEC5" stroke="#8E949C"/><text x="525" y="238" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Touch solder to the joint,</text><text x="525" y="254" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">on the side away from the iron</text><rect x="636" y="6" width="198" height="258" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="735" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">4. Remove and cool</text><rect x="660" y="200" width="150" height="16" fill="#2E7D4F"/><rect x="713.0" y="197" width="44" height="4" fill="#C87533"/><rect x="732.5" y="140" width="5" height="95" fill="#9AA0A6"/><path d="M715 199 Q730 196 732 174 L738 174 Q740 196 755 199 Z" fill="#B9BEC5" stroke="#8E949C"/><path d="M726 192 Q729 186 731 181" stroke="#fff" stroke-width="2" fill="none"/><text x="735" y="238" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Pull the solder away, then</text><text x="735" y="254" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">the iron. Volcano = good</text></svg></div><figcaption>The whole joint takes about 2 to 3 seconds.</figcaption></figure>
+<ul>
+<li>Clean the tip and coat it with a little solder ("tinning").</li>
+<li>Heat the <strong>joint</strong> (the pad and the lead together) for about a second.</li>
+<li>Feed solder into the joint, not onto the iron. It should flow around the lead.</li>
+<li>Remove the solder, then the iron. Total time: about 2 to 3 seconds.</li>
+<li>Don't move the joint while it cools. A good joint is smooth and shaped like a small volcano. Leaded solder dries shiny. Lead-free solder can look dull even when the joint is good, so go by the shape.</li>
+</ul>
+<figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 230" role="img" aria-label="A good, smooth volcano-shaped joint compared with too little solder, too much solder, a cold joint and a solder bridge"><rect width="850" height="230" fill="#FFFFFF"/><rect x="5" y="5" width="160" height="220" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="85" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">Good</text><g transform="translate(85,130) scale(1.25)"><rect x="-60" y="0" width="120" height="14" fill="#2E7D4F"/><rect x="-20" y="-3" width="40" height="4" fill="#C87533"/><rect x="-2.5" y="-60" width="5" height="64" fill="#9AA0A6"/><path d="M-20 -1 Q-5 -4 -3 -26 L3 -26 Q5 -4 20 -1 Z" fill="#B9BEC5" stroke="#8E949C"/><path d="M-9 -8 Q-6 -14 -4 -19" stroke="#fff" stroke-width="2" fill="none"/></g><text x="85" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Smooth volcano shape</text><text x="85" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#1F4D3A">Keep it</text><rect x="175" y="5" width="160" height="220" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="255" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#8A3E12">Too little</text><g transform="translate(255,130) scale(1.25)"><rect x="-60" y="0" width="120" height="14" fill="#2E7D4F"/><rect x="-20" y="-3" width="40" height="4" fill="#C87533"/><rect x="-2.5" y="-60" width="5" height="64" fill="#9AA0A6"/><path d="M-7 -1 Q-3 -3 -3 -9 L3 -9 Q3 -3 7 -1 Z" fill="#B9BEC5" stroke="#8E949C"/></g><text x="255" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Pad not covered</text><text x="255" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#8A3E12">Reheat and fix</text><rect x="345" y="5" width="160" height="220" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="425" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#8A3E12">Too much</text><g transform="translate(425,130) scale(1.25)"><rect x="-60" y="0" width="120" height="14" fill="#2E7D4F"/><rect x="-20" y="-3" width="40" height="4" fill="#C87533"/><rect x="-2.5" y="-60" width="5" height="64" fill="#9AA0A6"/><circle cx="0" cy="-17" r="20" fill="#B9BEC5" stroke="#8E949C"/><path d="M-10 -26 Q-6 -32 0 -33" stroke="#fff" stroke-width="2" fill="none"/></g><text x="425" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Ball hides the joint</text><text x="425" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#8A3E12">Reheat and fix</text><rect x="515" y="5" width="160" height="220" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="595" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#8A3E12">Cold joint</text><g transform="translate(595,130) scale(1.25)"><rect x="-60" y="0" width="120" height="14" fill="#2E7D4F"/><rect x="-20" y="-3" width="40" height="4" fill="#C87533"/><rect x="-2.5" y="-60" width="5" height="64" fill="#9AA0A6"/><path d="M-19 -1 Q-16 -12 -9 -10 Q-7 -23 0 -17 Q8 -25 10 -11 Q17 -13 19 -1 Z" fill="#9A9790" stroke="#77736B"/><circle cx="-6" cy="-8" r="1.5" fill="#6F6B63"/><circle cx="6" cy="-12" r="1.5" fill="#6F6B63"/></g><text x="595" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Lumpy or cracked</text><text x="595" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#8A3E12">Reheat and fix</text><rect x="685" y="5" width="160" height="220" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="765" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#8A3E12">Bridge</text><g transform="translate(759,130) scale(1.25)"><rect x="-60" y="0" width="120" height="14" fill="#2E7D4F"/><rect x="-20" y="-3" width="40" height="4" fill="#C87533"/><rect x="28" y="-3" width="30" height="4" fill="#C87533"/><rect x="-2.5" y="-60" width="5" height="64" fill="#9AA0A6"/><path d="M-20 -1 Q-4 -4 -3 -24 L3 -24 Q10 -12 54 -6 L56 -1 Z" fill="#B9BEC5" stroke="#8E949C"/></g><text x="765" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Touches the next pad</text><text x="765" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#8A3E12">Reheat and fix</text></svg></div><figcaption>What good and bad joints look like up close.</figcaption></figure>
+<h3>Desoldering</h3>
+<figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" role="img" aria-label="Desoldering braid pressed on a joint by the iron, and a solder sucker pulling up melted solder"><rect width="660" height="250" fill="#FFFFFF"/><rect x="6" y="6" width="318" height="238" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="165" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1B1F1D">Desoldering braid</text><rect x="60" y="180" width="210" height="14" fill="#2E7D4F"/><rect x="140" y="177" width="50" height="4" fill="#C87533"/><path d="M80 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M86 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M92 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M98 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M104 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M110 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M116 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M122 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M128 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M134 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M140 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M146 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M152 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M158 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M164 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M170 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M176 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M182 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M188 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M194 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M200 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M206 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M212 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M218 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M224 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M230 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M236 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><path d="M242 168 l6 6 l-6 6" stroke="#B87333" stroke-width="2.5" fill="none"/><rect x="76" y="166" width="176" height="14" fill="none" stroke="#8A5A2B" stroke-width="1.5"/><g transform="translate(170,166) rotate(-35) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><text x="165" y="216" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Copper braid on the joint, iron on top:</text><text x="165" y="232" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">melted solder soaks into the braid</text><rect x="336" y="6" width="318" height="238" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="495" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1B1F1D">Solder sucker (pump)</text><rect x="390" y="180" width="210" height="14" fill="#2E7D4F"/><rect x="470" y="177" width="50" height="4" fill="#C87533"/><circle cx="495" cy="173" r="7" fill="#B9BEC5"/><g transform="translate(508,160) rotate(25) scale(0.85)"><path d="M-4 0 L4 0 L7 -22 L-7 -22 Z" fill="#E7EFE9" stroke="#1B1F1D"/><rect x="-13" y="-120" width="26" height="98" rx="5" fill="#C7D3DC" stroke="#1B1F1D"/><rect x="-5" y="-140" width="10" height="20" fill="#1F4D3A"/><rect x="-10" y="-90" width="10" height="16" rx="2" fill="#B4531A"/></g><g transform="translate(480,168) rotate(-45) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><text x="495" y="216" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Melt the solder, then press the button:</text><text x="495" y="232" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">a spring snaps back and sucks it up</text></svg></div><figcaption>Two tools for removing solder.</figcaption></figure>
+<p>Use <strong>desoldering braid</strong> (copper wick that soaks up melted solder) or a <strong>solder sucker</strong> (a spring-loaded pump). Heat the joint, then remove the solder and lift the part out.</p>
+<section data-play="p-solder" id="play-p-solder"><p class="notice"><strong>Activity: Solder school.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Solder a few real joints on a practice board, then take one apart.</li>
+<li>Wear safety glasses, work in fresh air, and have an adult nearby.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: Your joint is lumpy, cracked or balled up on the pad. What probably happened?</summary>
+<p>It's likely a "cold joint": the joint wasn't hot enough or moved while cooling. Reheat it and add a little fresh solder.</p></details>
+<p class="src">Checked against: <a href="https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all">SparkFun: how to solder</a>; <a href="https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering">DigiKey: leaded vs. lead-free solder</a></p>
+<label class="markdone"><input type="checkbox" data-track="3a"> My counselor has signed off 3a</label>
+</div>
+</details>
+
+<details class="part" id="part-3b">
+<summary><span class="itemno">3b</span> <span class="part-head"><span class="part-title">Avoid heat damage</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show how to avoid heat damage to electronic parts.</p>
+<figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" role="img" aria-label="An alligator clip clamped on a resistor lead between the joint and the resistor body"><rect width="560" height="230" fill="#FFFFFF"/><defs><marker id="f-heatsink-ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B4531A"/></marker></defs><rect x="60" y="190" width="290" height="14" fill="#2E7D4F"/><rect x="158" y="187" width="34" height="4" fill="#C87533"/><rect x="268" y="187" width="34" height="4" fill="#C87533"/><path d="M175 192 V120 Q175 100 200 100 H260 Q285 100 285 120 V192" stroke="#9AA0A6" stroke-width="5" fill="none"/><rect x="200" y="86" width="60" height="28" rx="12" fill="#D9B38C" stroke="#8A5A2B"/><rect x="212" y="86" width="6" height="28" fill="#E8C21E"/><rect x="226" y="86" width="6" height="28" fill="#7A3FB0"/><rect x="240" y="86" width="6" height="28" fill="#7A4A1E"/><g transform="translate(178,145)"><path d="M0 0 L60 -12 L64 -4 L4 6 Z" fill="#B9BEC5" stroke="#555"/><path d="M0 0 L60 14 L64 6 L4 -4 Z" fill="#9AA0A6" stroke="#555"/><rect x="58" y="-16" width="40" height="30" rx="5" fill="#E5484D" stroke="#8A3E12"/></g><g transform="translate(176,190) rotate(-40) scale(0.7)"><path d="M0 0 L-6 -40 L6 -40 Z" fill="#6B7075"/><rect x="-9" y="-110" width="18" height="70" rx="4" fill="#3A3F44"/><rect x="-12" y="-170" width="24" height="62" rx="8" fill="#1F4D3A"/></g><path d="M160 175 C150 160 160 150 172 147" stroke="#B4531A" stroke-width="2.5" fill="none" marker-end="url(#f-heatsink-ah)"/><text x="372" y="140" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">Clip on the lead,</text><text x="372" y="158" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">between the joint and</text><text x="372" y="176" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">the part. It soaks up</text><text x="372" y="194" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">heat before it reaches</text><text x="372" y="212" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#1B1F1D">the part.</text></svg></div><figcaption>A clip works as a heat sink.</figcaption></figure>
+<p>Work quickly, and use a <strong>heat sink</strong>, like an alligator clip or tweezers clamped on the lead between the joint and the part's body, to draw heat away. Sensitive parts like transistors and ICs can go in sockets so you never solder the chip itself.</p>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Solder a real part with a clip on the lead, and explain where the heat goes.</li>
+<li>The "Beat the heat" part of the rehearsal under 3a walks you through it.</li>
+</ul>
+</div>
+<label class="markdone"><input type="checkbox" data-track="3b"> My counselor has signed off 3b</label>
+</div>
+</details>
+
+<details class="part" id="part-3c">
+<summary><span class="itemno">3c</span> <span class="part-head"><span class="part-title">Printed circuit boards</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain what a printed circuit board does and the precautions to take when soldering one.</p>
+<p>A <strong>printed circuit board (PCB)</strong> holds parts in place and connects them with thin copper paths called traces, replacing loose wires. Precautions: don't overheat a pad (it can peel off the board), avoid solder "bridges" that connect neighboring pads, and check the part's orientation before soldering.</p>
+<label class="markdone"><input type="checkbox" data-track="3c"> My counselor has signed off 3c</label>
+</div>
+</details>
+
+<h2 id="req-4"><span class="reqno"><span class="sr-only">Requirement </span>4</span> <span>Control, logic and a project</span></h2>
+<p class="short">Discuss three areas, convert binary, and build one circuit.</p>
+
+<details class="part" id="part-4a">
+<summary><span class="itemno">4a</span> <span class="part-head"><span class="part-title">Control, digital and analog electronics</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: discuss using electronics for control, the basic principles of digital logic, and three analog uses of electronics.</p>
+<h3>Control</h3>
+<p>Electronics can sense something and act on it: a night light that turns on in the dark, a thermostat, or a garage door that stops when something is in the way.</p>
+<h3>Digital logic</h3>
+<p>Digital circuits work with only two states: on (1) and off (0). Logic gates combine them:</p>
+<div class="table-box"><table>
+<thead><tr><th>Gate</th><th>Output is 1 when</th><th>Circuit Lab challenge</th></tr></thead>
+<tbody>
+<tr><td>AND</td><td>Both inputs are 1</td><td>Challenge 4, two switches in series</td></tr>
+<tr><td>OR</td><td>Either input is 1</td><td>Challenge 5, two switches in parallel</td></tr>
+<tr><td>NOT</td><td>The input is 0</td><td>Flips the input</td></tr>
+</tbody></table></div>
+<section data-play="ex-gates" id="play-ex-gates"><p class="notice"><strong>Activity: Gate lab.</strong> Turn on JavaScript to play it.</p></section>
+<h3>Analog</h3>
+<p>Analog circuits handle smoothly changing signals: an audio amplifier, a radio receiver, a dimmer or volume knob, and a temperature sensor.</p>
+<details class="check"><summary>Check yourself: You need a light that turns on only when it's dark AND someone is moving nearby. Which gate fits?</summary>
+<p>An AND gate: both conditions must be true.</p></details>
+<label class="markdone"><input type="checkbox" data-track="4a"> My counselor has signed off 4a</label>
+</div>
+</details>
+
+<details class="part" id="part-4b">
+<summary><span class="itemno">4b</span> <span class="part-head"><span class="part-title">Binary numbers</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show how to change three decimal numbers to binary and three binary numbers to decimal.</p>
+<p>Each binary place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128.</p>
+<figure class="fig"><div class="fig-box small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190" role="img" aria-label="Binary place value boxes showing 13 as 1101"><rect width="540" height="190" fill="#FFFFFF"/><text x="62" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">32</text><rect x="30" y="46" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#1F4D3A" stroke-width="2.5"/><text x="62" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">0</text><text x="142" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">16</text><rect x="110" y="46" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#1F4D3A" stroke-width="2.5"/><text x="142" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">0</text><text x="222" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">8</text><rect x="190" y="46" width="64" height="64" rx="8" fill="#F2C14E" stroke="#1F4D3A" stroke-width="2.5"/><text x="222" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">1</text><text x="222" y="134" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">+8</text><text x="302" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">4</text><rect x="270" y="46" width="64" height="64" rx="8" fill="#F2C14E" stroke="#1F4D3A" stroke-width="2.5"/><text x="302" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">1</text><text x="302" y="134" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">+4</text><text x="382" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">2</text><rect x="350" y="46" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#1F4D3A" stroke-width="2.5"/><text x="382" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">0</text><text x="462" y="34" font-family="'Source Sans 3', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3D4440">1</text><rect x="430" y="46" width="64" height="64" rx="8" fill="#F2C14E" stroke="#1F4D3A" stroke-width="2.5"/><text x="462" y="90" font-family="'Source Sans 3', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1B1F1D">1</text><text x="462" y="134" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">+1</text><text x="270" y="172" font-family="'Source Sans 3', Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#1B1F1D">8 + 4 + 1 = 13, so 13 in binary is 1101</text></svg></div><figcaption>Add the place values under each 1.</figcaption></figure>
+<div class="table-box"><table>
+<thead><tr><th>Place values</th><th>32</th><th>16</th><th>8</th><th>4</th><th>2</th><th>1</th></tr></thead>
+<tbody>
+<tr><td>13 = 001101</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>25 = 011001</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>42 = 101010</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+</tbody></table></div>
+<p><strong>Decimal to binary:</strong> find the biggest place value that fits, write 1, subtract, and keep going. 13 = 8 + 4 + 1, so 1101.</p>
+<p><strong>Binary to decimal:</strong> add the place values under each 1. 10110 = 16 + 4 + 2 = 22.</p>
+<section data-play="ex-binary" id="play-ex-binary"><p class="notice"><strong>Activity: Binary light board.</strong> Turn on JavaScript to play it.</p></section>
+<p class="notice">There are 10 kinds of people in the world: those who understand binary and those who don't.</p>
+<p>Get it? In binary, 10 means 2. Try it on your counselor.</p>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Work all six on paper in front of your counselor, saying each step.</li>
+<li>Let your counselor pick the numbers.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: What is 1111 in decimal, and what is 64 in binary?</summary>
+<p>1111 = 8 + 4 + 2 + 1 = 15. 64 = 1000000.</p></details>
+<label class="markdone"><input type="checkbox" data-track="4b"> My counselor has signed off 4b</label>
+</div>
+</details>
+
+<details class="part" id="part-4c">
+<summary><span class="itemno">4c</span> <span class="part-head"><span class="part-title">Build a circuit</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: do ONE: build a control device, a digital circuit or an analog circuit; find or create its schematic; and explain to your counselor how it works.</p>
+<p>Kits make this easy: a light-sensing night light (control), a logic gate or counter with a 7400-series chip (digital), or a small audio amplifier with an LM386 chip (analog). Explain the job of each part, using your schematic.</p>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Build the real circuit and bring it working, with its schematic.</li>
+<li>Trace the path of the current with your finger as you explain it.</li>
+</ul>
+</div>
+<label class="markdone"><input type="checkbox" data-track="4c"> My counselor has signed off 4c</label>
+</div>
+</details>
+
+<h2 id="req-5"><span class="reqno"><span class="sr-only">Requirement </span>5</span> <span>Measuring and the parts themselves</span></h2>
+<p class="short">Ohm's law, test equipment, color codes and assembly types.</p>
+
+<details class="part" id="part-5a">
+<summary><span class="itemno">5a</span> <span class="part-head"><span class="part-title">Ohm's law</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show how to solve a simple problem about current, voltage and resistance using Ohm's law.</p>
+<p><strong>V = I × R</strong>: voltage (volts) equals current (amps) times resistance (ohms). Rearranged: I = V ÷ R and R = V ÷ I. A handy trick: cover the letter you want in the triangle.</p>
+<figure class="fig"><div class="fig-box small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" role="img" aria-label="Ohm's law triangle with V on top, I and R on the bottom"><rect width="540" height="240" fill="#FFFFFF"/><path d="M150 20 L280 220 L20 220 Z" fill="#E7EFE9" stroke="#1F4D3A" stroke-width="3"/><path d="M70 140 H230 M150 140 V220" stroke="#1F4D3A" stroke-width="3"/><text x="150" y="115" font-family="'Source Sans 3', Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="#1B1F1D">V</text><text x="105" y="200" font-family="'Source Sans 3', Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#1B1F1D">I</text><text x="195" y="200" font-family="'Source Sans 3', Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#1B1F1D">R</text><text x="305" y="70" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#1B1F1D">Cover the one you want</text><text x="305" y="102" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#1B1F1D">V = I × R  (volts)</text><text x="305" y="130" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#1B1F1D">I = V ÷ R  (amps)</text><text x="305" y="158" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#1B1F1D">R = V ÷ I  (ohms)</text></svg></div><figcaption>Cover V and you see I × R; cover I and you see V ÷ R.</figcaption></figure>
+<h3>Worked example</h3>
+<p>A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor drops 9 − 2 = 7 V, so R = 7 ÷ 0.02 = 350 Ω. The nearest common size above it is 390 Ω or 470 Ω. Try this in Circuit Lab challenge 3.</p>
+<section data-play="ex-ohm" id="play-ex-ohm"><p class="notice"><strong>Activity: Light the LED.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Work the problem on paper and explain each step.</li>
+<li>Ask your counselor to make one up for you.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: A 12 V source pushes current through a 600 Ω resistor. What's the current?</summary>
+<p>I = 12 ÷ 600 = 0.02 A, or 20 mA.</p></details>
+<label class="markdone"><input type="checkbox" data-track="5a"> My counselor has signed off 5a</label>
+</div>
+</details>
+
+<details class="part" id="part-5b">
+<summary><span class="itemno">5b</span> <span class="part-head"><span class="part-title">Test equipment</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain why test equipment is needed, and name three types and how they work.</p>
+<p>You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.</p>
+<ul>
+<li><strong>Multimeter:</strong> measures voltage (probes across a part), current (in series with the circuit) and resistance (power off). The most useful tool to own.</li>
+<li><strong>Oscilloscope:</strong> draws a graph of voltage over time, so you can see signals that change quickly.</li>
+<li><strong>Logic probe:</strong> lights up to show whether a digital point is high (1) or low (0).</li>
+<li><strong>Bench power supply</strong> and <strong>function generator:</strong> provide steady voltage or test signals.</li>
+</ul>
+<section data-play="ex-tools" id="play-ex-tools"><p class="notice"><strong>Activity: Right tool, right test.</strong> Turn on JavaScript to play it.</p></section>
+<label class="markdone"><input type="checkbox" data-track="5b"> My counselor has signed off 5b</label>
+</div>
+</details>
+
+<details class="part" id="part-5c">
+<summary><span class="itemno">5c</span> <span class="part-head"><span class="part-title">Resistor color codes</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: demonstrate to your counselor how to read a resistor's color bands to find its resistance.</p>
+<figure class="fig"><div class="fig-box small"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" role="img" aria-label="A 470 ohm resistor with yellow, violet, brown and gold bands, each labeled"><rect width="540" height="230" fill="#FFFFFF"/><path d="M30 90 H120 M420 90 H510" stroke="#9AA0A6" stroke-width="6"/><rect x="115" y="55" width="310" height="70" rx="32" fill="#E3C9A0" stroke="#8A5A2B" stroke-width="2"/><rect x="160" y="55" width="20" height="70" fill="#E8C21E"/><path d="M170 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="170" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Yellow</text><text x="170" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">4</text><rect x="220" y="55" width="20" height="70" fill="#7A3FB0"/><path d="M230 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="230" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Violet</text><text x="230" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">7</text><rect x="280" y="55" width="20" height="70" fill="#7A4A1E"/><path d="M290 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="290" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Brown</text><text x="290" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">× 10</text><rect x="370" y="55" width="20" height="70" fill="#C9A227"/><path d="M380 128 V146" stroke="#3D4440" stroke-width="1.5"/><text x="380" y="164" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1B1F1D">Gold</text><text x="380" y="182" font-family="'Source Sans 3', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1B1F1D">± 5%</text><text x="270" y="30" font-family="'Source Sans 3', Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1B1F1D">Start at the end away from the gold band</text><text x="270" y="214" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1F4D3A">4 and 7 make 47, then × 10 = 470 Ω</text></svg></div><figcaption>Reading a 470 Ω resistor.</figcaption></figure>
+<div class="table-box"><table>
+<thead><tr><th>Color</th><th>Digit</th><th>Multiplier</th></tr></thead>
+<tbody>
+<tr><td>Black</td><td>0</td><td>×1</td></tr>
+<tr><td>Brown</td><td>1</td><td>×10</td></tr>
+<tr><td>Red</td><td>2</td><td>×100</td></tr>
+<tr><td>Orange</td><td>3</td><td>×1,000</td></tr>
+<tr><td>Yellow</td><td>4</td><td>×10,000</td></tr>
+<tr><td>Green</td><td>5</td><td>×100,000</td></tr>
+<tr><td>Blue</td><td>6</td><td>×1,000,000</td></tr>
+<tr><td>Violet</td><td>7</td><td></td></tr>
+<tr><td>Gray</td><td>8</td><td></td></tr>
+<tr><td>White</td><td>9</td><td></td></tr>
+</tbody></table></div>
+<p>On a four-band resistor, the first two bands are digits, the third is the multiplier and the fourth is tolerance (gold ±5%, silver ±10%). Start reading from the end away from the gold or silver band.</p>
+<section data-play="ex-bands" id="play-ex-bands"><p class="notice"><strong>Activity: Resistor trainer.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. <a href="https://filestore.scouting.org/filestore/pdf/gta-section-5.pdf">Scouting America's rules</a> say you have to physically do this one yourself. Ask your counselor how they want to see it. In person is best.</p>
+<ul>
+<li>Read real resistors from a parts drawer, then check them with a meter.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: What are the bands on a 470 Ω resistor?</summary>
+<p>Yellow (4), violet (7), brown (×10), then a tolerance band such as gold.</p></details>
+<label class="markdone"><input type="checkbox" data-track="5c"> My counselor has signed off 5c</label>
+</div>
+</details>
+
+<details class="part" id="part-5d">
+<summary><span class="itemno">5d</span> <span class="part-head"><span class="part-title">Through-hole vs. surface mount</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain the differences between through-hole and surface-mount assembly, and give three advantages of each.</p>
+<p><strong>Through-hole</strong> parts have wire leads that go through holes in the board and are soldered on the other side. <strong>Surface-mount (SMT)</strong> parts are tiny and soldered directly onto pads on the board's surface.</p>
+<figure class="fig"><div class="fig-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" role="img" aria-label="Side view of a through-hole resistor with leads through the board, and a surface-mount chip on pads"><rect width="660" height="220" fill="#FFFFFF"/><rect x="6" y="6" width="318" height="208" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="165" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1B1F1D">Through-hole</text><rect x="40" y="120" width="250" height="22" fill="#2E7D4F"/><rect x="98" y="117" width="24" height="4" fill="#C87533"/><rect x="98" y="141" width="24" height="4" fill="#C87533"/><path d="M110 75 V165" stroke="#9AA0A6" stroke-width="4"/><path d="M98 145 Q110 150 108 160 L112 160 Q110 150 122 145 Z" fill="#B9BEC5" stroke="#8E949C"/><rect x="208" y="117" width="24" height="4" fill="#C87533"/><rect x="208" y="141" width="24" height="4" fill="#C87533"/><path d="M220 75 V165" stroke="#9AA0A6" stroke-width="4"/><path d="M208 145 Q220 150 218 160 L222 160 Q220 150 232 145 Z" fill="#B9BEC5" stroke="#8E949C"/><path d="M110 76 H220" stroke="#9AA0A6" stroke-width="4"/><rect x="135" y="62" width="60" height="26" rx="11" fill="#E3C9A0" stroke="#8A5A2B"/><text x="165" y="190" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Leads go through holes and are</text><text x="165" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">soldered on the bottom</text><rect x="336" y="6" width="318" height="208" rx="10" fill="#F7F5EF" stroke="#D9D4C7"/><text x="495" y="32" font-family="'Source Sans 3', Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1B1F1D">Surface mount (SMT)</text><rect x="370" y="120" width="250" height="22" fill="#2E7D4F"/><rect x="452" y="116" width="18" height="5" fill="#C87533"/><rect x="520" y="116" width="18" height="5" fill="#C87533"/><rect x="462" y="104" width="66" height="14" rx="2" fill="#2B2B2B"/><path d="M454 117 L462 104 L466 117 Z" fill="#B9BEC5"/><path d="M536 117 L528 104 L524 117 Z" fill="#B9BEC5"/><text x="495" y="70" font-family="'Source Sans 3', Arial, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#3D4440">Actual size: about 2 mm long</text><text x="495" y="190" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">Tiny parts sit on pads on the</text><text x="495" y="206" font-family="'Source Sans 3', Arial, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1B1F1D">surface; no holes needed</text></svg></div><figcaption>Side views of the two kinds of assembly.</figcaption></figure>
+<div class="table-box"><table>
+<thead><tr><th>Through-hole advantages</th><th>Surface-mount advantages</th></tr></thead>
+<tbody>
+<tr><td>Easier to solder by hand</td><td>Much smaller, so devices can be tiny</td></tr>
+<tr><td>Stronger joints for big or stressed parts (connectors, switches)</td><td>Cheaper for machines to place by the thousands</td></tr>
+<tr><td>Easy to swap and prototype on breadboards</td><td>Parts can go on both sides of the board</td></tr>
+<tr><td></td><td>Better at high speeds because the leads are short</td></tr>
+</tbody></table></div>
+<label class="markdone"><input type="checkbox" data-track="5d"> My counselor has signed off 5d</label>
+</div>
+</details>
+
+<h2 id="req-6"><span class="reqno"><span class="sr-only">Requirement </span>6</span> <span>Careers</span></h2>
+<p class="short">Research electronics careers.</p>
+
+<details class="part" id="part-6">
+<summary><span class="itemno">6</span> <span class="part-head"><span class="part-title">Careers in electronics</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: identify three careers that use electronics, research one (training, education, certification, costs, job outlook, starting pay, advancement) and discuss whether it interests you.</p>
+<p>Examples: electrical or electronics engineer, electronics technician, avionics technician, robotics engineer, biomedical equipment technician, audio engineer, embedded software developer. The Bureau of Labor Statistics Occupational Outlook Handbook has education and pay information.</p>
+<label class="markdone"><input type="checkbox" data-track="6"> My counselor has signed off 6</label>
+</div>
+</details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on December 23, 2026. If you find something wrong, tell your counselor or leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouting.org/merit-badges/electronics/">Scouting America: official requirements</a></li>
+<li><a href="https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all">SparkFun: how to solder</a></li>
+<li><a href="https://www.digikey.com/es/maker/blogs/rohs-vs-non-rohs-soldering">DigiKey: leaded vs. lead-free solder</a></li>
+</ul>
+
+<h2 id="tracker">Progress tracker</h2>
+<p class="short">Tick each requirement once your counselor signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so Scoutbook and your blue card stay the official record.</p>
+<p class="progress-label">Your progress: <span data-progress-text>0 of 14 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
+<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="#part-1">Safety precautions</a></td><td><label><input type="checkbox" data-track="1" aria-label="1 done"></label></td></tr>
+<tr><td>2a</td><td><a href="#part-2a">Draw a schematic</a></td><td><label><input type="checkbox" data-track="2a" aria-label="2a done"></label></td></tr>
+<tr><td>2b</td><td><a href="#part-2b">Explain each part</a></td><td><label><input type="checkbox" data-track="2b" aria-label="2b done"></label></td></tr>
+<tr><td>3a</td><td><a href="#part-3a">Solder and desolder</a></td><td><label><input type="checkbox" data-track="3a" aria-label="3a done"></label></td></tr>
+<tr><td>3b</td><td><a href="#part-3b">Avoid heat damage</a></td><td><label><input type="checkbox" data-track="3b" aria-label="3b done"></label></td></tr>
+<tr><td>3c</td><td><a href="#part-3c">Printed circuit boards</a></td><td><label><input type="checkbox" data-track="3c" aria-label="3c done"></label></td></tr>
+<tr><td>4a</td><td><a href="#part-4a">Control, digital and analog electronics</a></td><td><label><input type="checkbox" data-track="4a" aria-label="4a done"></label></td></tr>
+<tr><td>4b</td><td><a href="#part-4b">Binary numbers</a></td><td><label><input type="checkbox" data-track="4b" aria-label="4b done"></label></td></tr>
+<tr><td>4c</td><td><a href="#part-4c">Build a circuit</a></td><td><label><input type="checkbox" data-track="4c" aria-label="4c done"></label></td></tr>
+<tr><td>5a</td><td><a href="#part-5a">Ohm's law</a></td><td><label><input type="checkbox" data-track="5a" aria-label="5a done"></label></td></tr>
+<tr><td>5b</td><td><a href="#part-5b">Test equipment</a></td><td><label><input type="checkbox" data-track="5b" aria-label="5b done"></label></td></tr>
+<tr><td>5c</td><td><a href="#part-5c">Resistor color codes</a></td><td><label><input type="checkbox" data-track="5c" aria-label="5c done"></label></td></tr>
+<tr><td>5d</td><td><a href="#part-5d">Through-hole vs. surface mount</a></td><td><label><input type="checkbox" data-track="5d" aria-label="5d done"></label></td></tr>
+<tr><td>6</td><td><a href="#part-6">Careers in electronics</a></td><td><label><input type="checkbox" data-track="6" aria-label="6 done"></label></td></tr>
+</tbody></table></div>
+<button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="electricity.html">Previous: Electricity</a><a class="btn btn-small" href="emergency-preparedness.html">Next: Emergency Preparedness</a><a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a></nav>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout Study Guides, rjgideon.github.io/SuperScout. <a href="index.html#sharing">Free to share, not for sale</a>.</p>
+<nav aria-label="Footer"><a href="index.html#ranks">Ranks</a><a href="index.html#badges">Merit badges</a><a href="activities.html">Activities</a><a href="sheets/index.html">Sheets</a><a href="index.html#counselors">For counselors</a><a href="index.html#about">About</a></nav>
+</div>
+</footer>
+<script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
+<script src="assets/app.js?v=41d4185a"></script>
+<script src="assets/play/play.js?v=e3f27a8c" defer></script>
+<script src="assets/play/electronics.js?v=38bc605e" defer></script>
+<script src="assets/play/art.js?v=bbb53bb9" defer></script>
+<script src="assets/play/practice.js?v=ab348f84" defer></script>
+<script src="assets/play/practice-badges.js?v=39a127c1" defer></script>
+</body>
+</html>
