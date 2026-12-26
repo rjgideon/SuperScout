@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Layout check</title>
+<style>body{margin:0;background:#777;font:13px/1.4 monospace}#f{display:flex;gap:12px;padding:8px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}pre{background:#fff;margin:0 8px;padding:8px;white-space:pre-wrap}</style></head><body><div id="f"></div><pre id="o">working</pre>
+<script>
+// Temporary page used to look at the site at phone widths. Not linked from anywhere.
+var q=JSON.parse(new URLSearchParams(location.search).get('q')||'{}'),W=q.w||390,H=q.h||844,S=q.s||1,box=document.getElementById('f'),out=document.getElementById('o'),left=q.f.length,log=[];
+function lum(c){c=c.map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function rgb(s){var m=s.match(/[\d.]+/g);return m?m.map(Number):[0,0,0,0]}
+function name(e){return e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(typeof e.className=='string'&&e.className?'.'+e.className.trim().split(/\s+/).join('.'):'')}
+function audit(w,label){
+ var d=w.document,de=d.documentElement,r={},add=function(k,v){r[k]=r[k]||{};r[k][v]=(r[k][v]||0)+1};
+ if(de.scrollWidth>de.clientWidth)d.querySelectorAll('body *').forEach(function(e){var b=e.getBoundingClientRect();if(b.right>de.clientWidth+1&&b.width&&!e.closest('svg')&&!e.closest('.table-box,.scroll,.fig-box'))add('OVERFLOW '+de.scrollWidth,name(e))});
+ d.querySelectorAll('a,button,input,select,summary,textarea').forEach(function(e){var b=e.getBoundingClientRect();if(!b.width||w.getComputedStyle(e).visibility=='hidden')return;var p=e.parentElement;if(e.tagName=='A'&&/^(P|LI|TD|DD|SPAN)$/.test(p.tagName)&&p.textContent.trim().length>e.textContent.trim().length+3)return;var after=w.getComputedStyle(e,'::after');if(after.position=='absolute'&&after.inset=='0px')return;if(b.height<44||b.width<24)add('SHORT TARGET',name(p)+' > '+name(e)+' '+Math.round(b.width)+'x'+Math.round(b.height))});
+ var tw=d.createTreeWalker(d.body,4),n;
+ while(n=tw.nextNode()){if(!n.data.trim())continue;var e=n.parentElement;if(e.closest('script,style,svg,.sr-only,.skip'))continue;var b=e.getBoundingClientRect();if(!b.width||!b.height)continue;var cs=w.getComputedStyle(e),fs=parseFloat(cs.fontSize);
+  add('FONT SIZES',fs+' '+(cs.fontFamily.split(',')[0]));
+  var bg=null,op=1;for(var x=e;x;x=x.parentElement){var c=w.getComputedStyle(x);op*=parseFloat(c.opacity);if(!bg){var y=rgb(c.backgroundColor);if(y.length<4||y[3]>.5)bg=y}}
+  bg=bg||[255,255,255];var f=rgb(cs.color);if(f.length>3)f=f.slice(0,3).map(function(v,i){return v*f[3]+bg[i]*(1-f[3])});if(op<1)f=f.slice(0,3).map(function(v,i){return v*op+bg[i]*(1-op)});
+  var a=lum(f),z=lum(bg),k=(Math.max(a,z)+.05)/(Math.min(a,z)+.05),big=fs>=24||(fs>=18.66&&cs.fontWeight>=700);if(k<(big?3:4.5))add('LOW CONTRAST',name(e)+' '+k.toFixed(2)+(op<1?' faded':''));
+  if(e.tagName=='P'||e.tagName=='LI'){var ch=Math.round(b.width/(fs*.46));if(ch>82&&n.data.length>90)add('LONG LINES',name(e)+(e.parentElement?' in '+name(e.parentElement):'')+' ~'+ch+'ch')}}
+ var hs=[].map.call(d.querySelectorAll('h1,h2,h3,h4'),function(h){return +h.tagName[1]});for(var i=1;i<hs.length;i++)if(hs[i]>hs[i-1]+1)add('HEADING SKIP',hs[i-1]+'>'+hs[i]);
+ var t='== '+label+' height '+de.scrollHeight+'\n';Object.keys(r).forEach(function(k){t+=k+'\n';Object.keys(r[k]).sort(function(a,b){return r[k][b]-r[k][a]}).slice(0,q.max||25).forEach(function(v){t+='   '+r[k][v]+' x '+v+'\n'})});return t}
+q.f.forEach(function(x){var i=document.createElement('iframe');i.width=x.w||W;i.height=x.h||H;if(S!=1){i.style.zoom=S}i.src=x.u;i.onload=function(){var w=i.contentWindow,d=w.document;setTimeout(function(){try{
+ if(x.open)d.querySelectorAll(x.open).forEach(function(e){for(var p=e;p;p=p.parentElement)if(p.tagName=='DETAILS')p.open=true});
+ (x.click||[]).forEach(function(s){var a=s.split('@@'),e=d.querySelectorAll(a[0])[+a[1]||0];if(e)e.click();else log.push('no '+s)});
+ if(x.css){var st=d.createElement('style');st.textContent=x.css;d.head.appendChild(st)}
+ setTimeout(function(){d.documentElement.style.scrollBehavior='auto';if(x.to){var e=d.querySelector(x.to);if(e)w.scrollTo(0,e.getBoundingClientRect().top+w.scrollY+(x.dy||0));else log.push('no '+x.to)}else w.scrollTo(0,x.y||0);
+  if(q.audit)log.push(audit(w,x.u));if(!--left)out.textContent=(log.join('\n')||'ready')+'\nDONE'},x.wait||500)}catch(e){log.push(String(e));if(!--left)out.textContent=log.join('\n')+'\nDONE'}},700)};box.appendChild(i)});
+</script></body></html>
