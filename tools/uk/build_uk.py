@@ -47,7 +47,7 @@ for f in sorted(os.listdir(UKPLAY)):
             sys.exit('activity id used twice: ' + gid)
         if not gid.startswith('uk-'):
             sys.exit('UK activity ids start with uk-: ' + gid)
-        B.GAMES[gid] = {'title': (t1 or t2).replace("\\'", "'"), 'kind': custom or B.KINDS.get(kind, 'Try it'), 'file': 'uk/' + f}
+        B.GAMES[gid] = {'title': re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m.group(1), 16)), (t1 or t2).replace("\\'", "'")), 'kind': custom or B.KINDS.get(kind, 'Try it'), 'file': 'uk/' + f}
 
 # ---------- emblem icons (24 x 24 line drawings, our own) ----------
 B.ICON.update({
@@ -144,6 +144,9 @@ SWAP = [
     ('once your counselor signs it off', 'once your leader has checked it'),
     ('so Scoutbook and your blue card stay the official record', 'so your leader\'s records stay the official record'),
     ('All merit badges', 'All activity badges'),
+    ('summarized in our own words', 'summarised in our own words'),
+    ('Checkmarks save on this device', 'Ticks save on this device'),
+    ('Clear my checkmarks', 'Clear my ticks'),
 ]
 LOOSE = [('<strong>Call 911</strong>', '<strong>Call 999</strong>'), ('Your best stars save on this device.', 'Your best stars save on this device.')]
 

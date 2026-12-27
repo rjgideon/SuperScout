@@ -78,3 +78,11 @@ Every printed page carries one small gray line: Super Scout Study Guides, the si
 The small-screen rules in `sheets/sheet.css` are for screens only (`@media screen and (max-width:700px)`). Without `screen`, phones print one box per row, and a two-page sheet becomes eighteen. Long logs can use `T(..., grid=True)` to stay a table on phones too. Keep sheets to two printed pages where the requirement allows it.
 
 Printing from an iPhone, measured from a real print preview (December 24, 2026): Safari lays the page out 590px wide and about 808px tall, then enlarges it, so everything prints about 18% bigger than on a computer. `sheet.css` sets `zoom:.82` for iPhones and iPads to undo that. Safari also cuts through grid and flex blocks at a page edge unless they say `break-inside:avoid`, and it doesn't keep a heading with what follows. `tools/sheets.py` therefore wraps each heading and its table in a `.sec` block, prints each line of fields as its own block, and has `FLOW()` for tables longer than a page.
+
+## UK Scouts section (uk/)
+A separate set of guides for UK Scouts activity and staged badges, in British English, built by `python3 tools/uk/build_uk.py` (run it after `tools/build.py`).
+- `tools/uk/badges/*.txt` - one file per badge, same markup as the US guides, plus `@icon` (our own 24 x 24 line icon) and `@staged 3-4` for staged badges
+- `tools/uk/index.html` - the UK home page; `assets/play/uk/*.js` - UK activities, ids start `uk-`
+- The builder swaps US wording (counselor, merit badge, 911) for UK wording and stops if any is left. `!911` lines print "Call 999"
+- Requirements are always in our own words, with a link to the official scouts.org.uk page. No Scout Association text, badge art or logos. The site says on every page that it's unofficial and not endorsed by The Scout Association or Scouting America
+- The same privacy rules apply: nothing a Scout does is sent anywhere, and never promise that ticks stay
