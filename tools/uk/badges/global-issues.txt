@@ -1,0 +1,121 @@
+@badge global-issues | Global Issues | Where your things are made, how people help after disasters, sport and peace, world health and the rights people have: five ways to look at the wider world with your Troop.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-2.6 2.4-3.8 5.2-3.8 8.5s1.2 6.1 3.8 8.5M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5"/>
+@version Follows the Global Issues badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world
+@card Trace where your clothes come from, plan disaster help, and compare rights at home and abroad.
+@official https://www.scouts.org.uk/scouts/activity-badges/global-issues/
+@notice **This badge is mostly talking and finding out.** Most parts happen in small groups or with your whole Troop. Your leader decides when each part is done.
+@intro **Big topics, no single right answer.** Several parts ask what you think. People in your Troop may come from different countries, faiths and backgrounds, and may see things differently. Listen, share your view, and back it up with what you found.
+@intro **Check your facts.** News moves fast. Use reputable sources, like charities, the NHS, the World Health Organization or GOV.UK, and say where each fact came from.
+@intro **Be kind about hard news.** Disasters and illnesses affect real people, maybe someone in your Troop or their family. If a topic upsets you, tell your leader. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | Where things are made | Labels, factories and the choices companies make.
+
+@item 1 | Where your things come from
+@todo look at where your clothes or other things were made, then talk with other Scouts about why companies make things in other countries, and the good and bad sides of that.
+## Be a label detective
+- Check the labels inside clothes, on shoes, on the bottom of a mug, the back of a phone charger or a toy box. Look for "Made in ...".
+- Make a list or mark the countries on a world map. Which country comes up most in your group?
+- Some labels show where the item was designed, not where it was made. Read carefully.
+## Why make things far away?
+Talk about it in your group. Some points people often raise:
+|Reasons companies give|Worries people raise|
+|Lower costs, so prices in shops can be lower|Jobs in the home country may be lost|
+|Factories and skills already there|Workers may be paid little or work in unsafe conditions in some places|
+|Jobs and income for people in that country|Shipping long distances adds pollution|
+|Materials grown or found nearby, like cotton|Harder to check how things were made|
+- There isn't one answer. Overseas factories can bring jobs to people who need them, and can also be run badly.
+- Some shoppers look for schemes like Fairtrade, which aim to help producers get fairer pay and safer conditions.
+!play uk-gi-label
+@discuss one thing you own. Who might have grown, made, packed and shipped it before it reached you?
+@q Should everything be made in the UK?
+@a There's no single right answer. Things made here can mean UK jobs and less shipping, but often cost more, and some materials don't grow here. Many people think the bigger question is how things are made and how workers are treated, wherever that is.
+@src Fairtrade: what Fairtrade is for | https://www.fairtrade.net/uk-en.html
+
+@section 2 | After a disaster | What people need, and how your Troop can help.
+
+@item 2a | Investigate a recent natural disaster
+@todo look into a recent natural disaster using photos, news articles or videos, then in a small group decide on five things people most needed afterwards.
+- Pick one disaster, like an earthquake, flood, storm, wildfire or drought. Find out where, when and who was affected.
+- Use reputable news and charity websites. Look at the date, so you know how recent it is.
+- In your group, list everything people might need, then agree your top five and why.
+Things groups often think about first: safe drinking water, shelter, food, medical care, and finding and contacting family. Later comes rebuilding homes, schools and jobs.
+!play uk-gi-need
+@show
+- In a small group, research one disaster, agree your top five needs, and explain your choices to your Troop or leader.
+@src Disasters Emergency Committee: how funds are spent | https://www.dec.org.uk/what-we-do-with-your-money
+
+@item 2b | How your Troop could help
+@todo decide as a Troop how you could best help when a natural disaster happens.
+In the UK, 15 large aid charities work together as the Disasters Emergency Committee (DEC) to raise money quickly after big disasters overseas.
+- **Money usually helps more than things.** The British Red Cross says giving money is the best thing you can do. Sending donated goods costs a lot to transport, they have to be sorted and cleaned, and they can block roads that aid workers need.
+- Money lets charities buy what's needed nearby, which is cheaper, faster and helps local shops and traders recover.
+- Your Troop could run a fundraiser, like a sponsored hike, bake sale or car wash, and give the money to a recognised charity appeal.
+- Only give through charities you can check, and never share bank details with someone who contacts you out of the blue.
+!play uk-gi-give
+@show
+- Help your Troop agree a plan for the next disaster appeal: what you'd do, who you'd give to, and how you'd check the charity is genuine.
+@src Disasters Emergency Committee | https://www.dec.org.uk/
+@src British Red Cross: emergency appeal questions | https://www.redcross.org.uk/get-involved/donate/donation-questions/emergency-appeals
+
+@section 3 | Sport and peace | Can a game bring the world closer?
+
+@item 3 | An international sporting event
+@todo find out about an international sporting event and talk with your Troop about how sport can help peace and understanding between countries.
+- Choose an event: the Olympic and Paralympic Games, a football or rugby World Cup, the Commonwealth Games, or another one you like.
+- Find out where it was held, how many countries took part, and any stories of athletes or fans from different countries getting along.
+## The Olympic Truce
+- In ancient Greece, three kings signed a treaty so athletes and spectators could travel safely to the ancient Olympic Games, even though their cities were often at war.
+- The International Olympic Committee revived the idea in the 1990s. Since 1993, the United Nations General Assembly has backed the Truce before each Olympic Games.
+## Talk about it
+- What can people learn about another country by watching or meeting its athletes?
+- Can sport ever cause arguments between countries? What helps keep it friendly?
+@discuss a time sport helped you get to know someone different from you.
+@src International Olympic Committee: Olympic Truce | https://www.olympics.com/ioc/olympic-truce
+
+@section 4 | World health | Learn about one illness, then teach your Troop in a creative way.
+
+@item 4 | An international health issue
+@todo in a small group, learn about a health issue that affects many countries, then share what you learnt with your Troop in a creative way.
+The official page suggests malaria, Ebola, HIV and AIDS. Here are starting facts from health organisations.
+|Issue|How it spreads|What helps|
+|Malaria|Bites from infected mosquitoes. It doesn't spread from person to person by everyday contact|Treated bed nets, insect spray, covering up, antimalarial medicine for travellers, and vaccines for young children in some areas|
+|Ebola|Contact with the blood or body fluids of someone who is ill or has died from it, or with infected animals|Fast care and fluids, careful infection control, and a vaccine used in outbreaks|
+|HIV|Through some body fluids, most often sex without a condom, or shared needles. Not by hugging, kissing, shaking hands or sharing cups|Treatment that keeps the virus so low it can't be passed on, so people can live long, healthy lives|
+## Some numbers
+- The World Health Organization estimates there were 287 million malaria cases and 634,000 deaths in 2025. About 94% of cases were in its African Region.
+- In past Ebola outbreaks, about half of the people who caught it died on average, though early care improves survival.
+## Ways to share it
+- A short play or puppet show, a poster, a comic strip, a quiz game, a podcast or a model of a mosquito net.
+- Keep it accurate, and be respectful. Illness is never anyone's fault.
+!play uk-gi-health
+@show
+- With your group, make and present your creative piece to the Troop. Say where your facts came from.
+@q Does someone with HIV need to be kept apart from others?
+@a No. HIV isn't passed on by everyday contact like hugging, sharing food or toilet seats. With treatment that makes the virus undetectable, it can't be passed on to anyone else.
+@src World Health Organization: malaria fact sheet | https://www.who.int/news-room/fact-sheets/detail/malaria
+@src NHS: malaria | https://www.nhs.uk/conditions/malaria/
+@src World Health Organization: Ebola disease fact sheet | https://www.who.int/news-room/fact-sheets/detail/ebola-disease
+@src NHS: HIV and AIDS | https://www.nhs.uk/conditions/hiv-and-aids/
+
+@section 5 | Rights | Your rights in the UK, and someone else's.
+
+@item 5 | Compare rights
+@todo think about the rights people have in the UK, such as voting, going to school and equal rights for everyone whatever their gender, then compare them with the rights a Scout might have in another country.
+## Some rights in the UK
+- **Voting.** You must be 18 to vote in UK Parliament elections. In Scotland, 16 and 17-year-olds can vote in Scottish Parliament and council elections. The UK Government has a Bill to lower the voting age to 16 for all UK elections. Check whether it has become law.
+- **Education.** Every child has the right to an education. In England you must stay in some kind of education or training until 18. The rules in Scotland, Wales and Northern Ireland differ.
+- **Equality.** The Equality Act 2010 makes it against the law to discriminate against people because of their age, disability, gender reassignment, marriage or civil partnership, pregnancy, race, religion or belief, sex or sexual orientation.
+- **Children's rights.** The UN Convention on the Rights of the Child came into force in the UK in 1992. It has 54 articles, including the right to an education, to relax and play, and to be heard.
+## Compare
+- Pick a country, maybe one where a Scout link, a JOTA-JOTI contact or someone in your Troop has family.
+- Find out about voting age, school, and equal rights there, from reputable sources.
+- Look for what's the same as well as what's different. Every country, including the UK, is still working on some rights.
+!play uk-gi-rights
+@discuss which right you'd least like to lose, and why.
+@src mygov.scot: who can vote in Scotland | https://www.mygov.scot/voting-in-elections-in-scotland
+@src GOV.UK: votes at 16 (Representation of the People Bill) | https://www.gov.uk/government/publications/representation-of-the-people-bill-policy-summaries/votes-at-16
+@src GOV.UK: when you can leave school | https://www.gov.uk/know-when-you-can-leave-school
+@src GOV.UK: discrimination, your rights | https://www.gov.uk/discrimination-your-rights
+@src UNICEF UK: the UN Convention on the Rights of the Child | https://www.unicef.org.uk/what-we-do/un-convention-child-rights/

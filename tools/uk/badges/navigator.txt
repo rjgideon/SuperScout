@@ -1,0 +1,208 @@
+@badge navigator | Navigator (stages 3 and 4) | Read an Ordnance Survey map properly: six-figure grid references, contours and the shape of the land, scale, setting the map, compass bearings, and two real walks of 5 km or more.
+@icon <circle cx="12" cy="12" r="9"/><path d="M12 5.5l2.2 6.5L12 18.5 9.8 12z"/><path d="M12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21"/>
+@version Follows the Navigator staged badge pages for stages 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card Six-figure grid references, contours, bearings, and walks of 5 km with a map and compass.
+@official https://www.scouts.org.uk/staged-badges/navigator/
+@staged 3-4
+@notice **Staged badges work differently.** You can do any stage you're ready for, in any section. This guide covers stages 3 and 4. Stage 4 repeats some of stage 3 at a harder level, so if you're working on stage 4, read both.
+@notice **What reading can't do for you.** The walks happen outdoors with your leaders, on a route they have checked, with the kit and permissions Scouts need for the trip.
+@intro **Get two real maps.** You need an OS Explorer map (1:25 000) and an OS Landranger map (1:50 000), ideally of the same area. Ask your leader: your group may have some. A compass with a clear baseplate and a romer scale makes stage 4 much easier.
+@intro **Learn at a table, then take it outside.** Every skill here is easier on a kitchen table first: grid references, contours, bearings. Then try it in a park, then on a walk.
+@intro **Talk to your leader.** They'll plan when the 5 km walks happen and check your kit. If you have a disability or a health condition, the official page says the badge can be adapted to suit you.
+
+@section s3 | Stage 3 | Grid references, contours, scale, symbols, a 5 km walk and the right kit.
+
+@item 3-1 | Read a six-figure grid reference
+@todo learn to read a six-figure grid reference.
+Every OS map is covered in blue grid lines 1 km apart. The lines running up the map are **eastings**, numbered along the bottom. The lines running across are **northings**, numbered up the side.
+## Four figures: which square
+- Find the bottom-left corner of the square your place is in.
+- Read the easting first: go **along the corridor**. Write down that two-figure number.
+- Then read the northing: go **up the stairs**. Write it after the first. That's a four-figure reference, and it names a 1 km square.
+## Six figures: where in the square
+- Imagine the square split into tenths, 10 across and 10 up.
+- Count how many tenths along your place is, and add that digit to the easting. Then count tenths up and add that digit to the northing.
+- So 62 33 becomes, for example, 625 333. A six-figure reference narrows things down to a 100 m square.
+- In an emergency, put the two letters of the 100 km square in front, like **NX 509582**, so nobody mixes it up with the same numbers somewhere else in Britain. They're printed in the corners of the map.
+!play uk-nv-grid
+@show
+- With your leader, find six places on an OS map from their six-figure grid references, and give the grid reference for three places they point to.
+- Practise at home: pick any feature, write its reference, and ask someone to find it.
+@q You've given 509 582. Why should you add the letters?
+@a The same six numbers repeat in every 100 km square in Britain. The two letters, like NX, say which square you mean.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src OS Maps: beginner's guide to grid references | https://osmaps.com/discover/guides/beginners-guide-to-grid-references/
+
+@item 3-2 | Understand contour lines
+@todo understand what contour lines on an OS map tell you.
+- A contour line joins points that are the same height above sea level. On OS maps they're thin orange or brown lines.
+- The height gap between neighbouring contours is the **contour interval**. It's usually 5 m or 10 m. The map key tells you which.
+- Some contours are printed thicker, with the height written on them. The numbers are printed so the top of the number points uphill.
+- **Close together means steep.** Far apart means gentle. No contours at all means flat.
+- A small ring of contours is a hilltop. Follow a line to a number to find its height.
+!play uk-nv-land
+@discuss a hill near you. Find it on the map and say which side has the steepest climb, just from the contours.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src OS Maps: understanding contour lines for beginners | https://osmaps.com/discover/guides/understanding-map-contour-lines-for-beginners/
+@src Ramblers: how to read a map | https://www.ramblers.org.uk/go-walking-hub/how-read-map
+
+@item 3-3 | Scale, setting the map and symbols
+@todo use a 1:50 000 and a 1:25 000 OS map to show you understand scale, can set the map to north, and know the usual map symbols.
+## Scale
+|Map|Scale|On the map|Good for|
+|OS Explorer|1:25 000|4 cm = 1 km, so 1 cm = 250 m|Walking: most paths and single buildings|
+|OS Landranger|1:50 000|2 cm = 1 km, so 1 cm = 500 m|A wider area: cycling, driving, planning|
+- On both maps a grid square is 1 km by 1 km. It just looks twice as big on the Explorer.
+## Setting the map
+Setting (or orientating) the map means turning it so it matches the land in front of you.
+- **Without a compass:** find where you are next to a clear landmark, like a church, a road junction or a stream, then turn the map until the things on the map line up with the real ones.
+- **With a compass:** turn the map until the blue grid lines running up the map point the same way as the red end of the needle.
+- Keep it set as you walk. If you turn left, the map turns too.
+## Symbols
+Every map has a key, and the symbols are simple pictures of the thing. A few to know:
+- Public footpaths are green on Explorer maps and magenta on Landranger maps. A black path isn't always a public right of way.
+- Woods are green with little tree shapes. Water is blue.
+- Buildings are small brown squares outlined in black. Churches and windmills have their own symbols.
+- Motorways are thick blue lines.
+@show
+- With both maps, show your leader how far 1 km is on each, set the map to north with and without a compass, and name ten symbols.
+- Practise by setting the map at your meeting place, using the building and the road outside.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src OS Maps: understanding map scales | https://osmaps.com/discover/guides/understanding-map-scales/
+
+@item 3-4 | Walk at least 5 km with a map
+@todo follow a route of at least 5 km, using a map to find your way for some of it. Your leader can plan the route, and your team navigates together or takes turns.
+- Before you go, look at the route on the map. Count the grid squares to estimate the distance.
+- Work out a rough time. An average walking speed is about 4 km an hour, so 100 m takes about a minute and a half. Add time for climbing and for breaks.
+- Use **tick-off features** on the way: a bridge, a junction, a wood corner. Tick each one as you pass it.
+- If you're not sure where you are, stop, set the map, and look for something you can match. Go back to the last place you were sure of if you need to.
+@show
+- Walk the 5 km route with your team, with the map in your hands for at least part of it, and say at each junction which way and why.
+- Practise on a shorter walk first, maybe a park or a local footpath.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+
+@item 3-5 | Dress right and carry the right kit
+@todo show you know what to wear and what kit you and your group need.
+- **Wear:** walking boots or shoes with grip, layers you can take off and put on, and a hat. In cold weather, gloves too.
+- **Carry:** a waterproof jacket and trousers, food and plenty of water, the map (in a map case if it's wet) and a compass, a watch and a pencil.
+- **Group kit:** a first aid kit with blister plasters and sun cream, a whistle, a charged phone, a head torch and spare batteries.
+- Check the weather forecast and the sunset time before you go, and tell someone your route and when you'll be back.
+!play uk-nv-kit
+@show
+- Before your walk, pack your own bag and show it to your leader. Explain what each thing is for.
+@src Ordnance Survey: map reading guide (what to take) | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+
+@section s4 | Stage 4 | The compass, the shape of the land, the romer, two compass walks and choosing a map.
+
+@item 4-1 | Compass skills
+@todo show you can convert between grid and magnetic bearings, use back bearings, estimate where you are with a compass, walk on a bearing and get round an obstacle (boxing), and read a six-figure grid reference.
+## Three norths
+- **Grid north** is the direction of the blue grid lines up the map.
+- **Magnetic north** is where the compass needle points. It's a few degrees away from grid north, and the gap changes slowly every year. In Great Britain it's only a few degrees.
+- You can ignore true north for walking with OS maps.
+## Taking a bearing from the map
+1. Lay the edge of the compass baseplate from where you are to where you're going, with the direction-of-travel arrow pointing the way you want to go.
+2. Hold the baseplate still and turn the dial until its orienting lines are parallel with the grid lines, with the N pointing to the top of the map. Ignore the needle for now.
+3. Read the number at the index line. That's a **grid bearing**.
+## Grid to magnetic, and back
+The map key tells you the difference, and which way it goes. Check it, because it changes year to year and place to place.
+- If magnetic north is **west** of grid north, **add** it to go from grid to magnetic. Subtract it to go from magnetic to grid.
+- If magnetic north is **east** of grid north, it's the other way round: subtract to go from grid to magnetic, add to go back.
+- Work it through once on paper: draw grid north straight up, magnetic north a few degrees off, and see which bearing gets bigger.
+## Walking on a bearing
+- Hold the compass flat in front of you and turn your whole body until the red needle sits inside the orienting arrow (**red in the shed**).
+- Look along the direction-of-travel arrow, pick a landmark on that line, walk to it, then check again.
+- Keep phones, knives and belt buckles away from the compass. Metal pulls the needle.
+## Back bearings
+A back bearing is the opposite direction: add 180 if your bearing is under 180, take away 180 if it's 180 or more. Use it to check you're still on the line (turn round and look back at where you came from), or to return to where you started.
+## Where am I? Estimating position with a compass
+- If you know which path you're on, take a bearing to a feature you can see and find on the map. Convert it to a grid bearing and draw the line on the map. Where it crosses your path is about where you are.
+- In open country, take bearings to three features, about 120 degrees apart. The three lines make a small triangle, and you're in it. If the triangle is big, start again.
+## Boxing round an obstacle
+A pond or a bog is in the way of your bearing. Instead of guessing:
+1. Turn 90 degrees and count your paces until you're clear of it.
+2. Turn back to your bearing and walk past the obstacle.
+3. Turn 90 degrees the other way and walk the same number of paces.
+4. Turn back to your bearing. You're on the original line again.
+To count paces, measure 100 m first. An average-height person takes about 65 double paces in 100 m (count each time the same foot lands), but slopes and rough ground change it.
+## Six-figure references
+Covered in 3-1. For stage 4 you also give them (see 4-2).
+!play uk-nv-bearing
+!play uk-nv-maths
+@show
+- With your leader, take a grid bearing from the map, convert it to magnetic, and walk it to a landmark. Then use the back bearing to check.
+- Box round an obstacle (it can be a bench or a parked car in a field) and finish on the same line.
+- Fix your position with bearings to three things you can see.
+- Practise in a park or field first. Measure your paces on a 100 m stretch.
+@q Your bearing is 250 degrees. What's the back bearing?
+@a 70 degrees. 250 is 180 or more, so take away 180.
+@src Scouts: navigation stations activity | https://scouts.org.uk/activities/navigation-stations
+@src OS Maps: beginner's guide to using a compass | https://osmaps.com/discover/guides/beginners-guide-to-using-a-compass/
+@src OS Maps: pinpointing your location | https://osmaps.com/discover/guides/navigation-pinpointing-your-location/
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src BMC: a few navigation techniques (boxing) | https://thebmc.co.uk/en/navigation-a-few-navigation-techniques
+
+@item 4-2 | The shape of the land, setting the map and the romer
+@todo using 1:50 000 and 1:25 000 OS maps: read the shape and steepness of the land from the contours, including valleys, ridges, spurs and cols; set a map with and without a compass; give and use six-figure grid references, using a romer to be more accurate.
+## Reading the land
+|Feature|What it is|What the contours look like|
+|Valley|Low ground between higher ground, often with a stream|Contours make V shapes that **point uphill**. Look for a blue stream in the bottom|
+|Spur|A tongue of high ground running down from a hill or ridge|Contours make V shapes that **point downhill**|
+|Ridge|A line of high ground joining higher points, falling away on one or both sides|High ground running in a line, with contours falling away on one or both sides|
+|Col|The low point on a ridge between two higher areas, also called a saddle|Contours bunch up on either side, with more widely spaced contours in between|
+- The trick with valleys and spurs: look at the height numbers or the streams to see which way is up. A stream always runs down a valley, never along a spur.
+- Close contours: steep. Contours so close they merge: very steep ground.
+## Setting the map
+Covered in 3-3: by landmarks without a compass, and by lining the grid lines up with the needle with one.
+## The romer
+A romer is a small scale for measuring tenths of a grid square. Many compasses have one printed on the baseplate, with a 1:25 000 scale and a 1:50 000 scale.
+- Use the romer that matches your map's scale.
+- Put the corner of the romer on the place you're measuring. The scale marks split the square into tenths, so you read off the extra digits instead of guessing.
+- The contour activity under 3-2 covers valleys, spurs, ridges and cols too.
+@show
+- Point to a valley, a ridge, a spur and a col on the map, and explain how the contours show each one. Then find them on the ground if you can see them.
+- Give your leader three six-figure references using the romer, on both the Explorer and the Landranger map.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src OS Maps: advanced guide to contours and relief | https://osmaps.com/discover/guides/advanced-contours-and-relief/
+@src Ask About Ireland: valleys, ridges and spurs | https://askaboutireland.ie/learning-zone/primary-students/5th-+-6th-class/geography/maps-and-map-reading/landscape-features/valleys-ridges-and-spurs
+@src Ordnance Survey: romer instructions | https://shop.osmaps.com/content/downloads/romer-instructions-small.pdf
+
+@item 4-3 | Walk two compass routes
+@todo walk two compass routes of at least 5 km each, marked out on a map. You choose the start and end of one. An adult chooses the other.
+- Break each route into legs between clear features. For each leg, write down the grid bearing, the magnetic bearing, the distance and the time it should take.
+- That list is a **route card**. Leave a copy with someone at home or at the meeting place.
+- Choose checkpoints about 500 m to 1 km apart, closer in tricky ground.
+- **Aiming off:** if you're heading for a bridge on a stream, aim a little to one side on purpose. When you hit the stream, you'll know which way to turn.
+- **Attack point:** head for a big, easy feature near a small target, then take a short, careful bearing from there.
+!911 if someone is badly hurt on the hill. Ask for the police, who call out mountain rescue. Give your six-figure grid reference with its two letters.
+!play uk-nv-plan
+@show
+- Plan and walk both routes with your team and leaders, using the compass for each leg and checking your position at each checkpoint.
+- Write a route card for each one and show your leader before you set off.
+@src Ordnance Survey: map reading guide (walking on a bearing, aiming off, timing) | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src Met Office: calling out mountain rescue | https://weather.metoffice.gov.uk/specialist-forecasts/mountain/mountaineering-routes-and-advice/calling-out-mountain-rescue
+
+@item 4-4 | Dress and kit for the walk
+@todo show you know what to wear for the walk and what kit you and your group need.
+See 3-5. For longer, wilder routes, think harder:
+- A spare warm layer, a hat and gloves, even in summer on high ground.
+- Enough food and water for the whole day, plus a bit extra.
+- The group carries a first aid kit, a whistle, a head torch, a charged phone and a paper map and compass. Don't rely only on a phone app: batteries run out and signal disappears.
+@show
+- Pack your kit for each compass walk and check it with your leader.
+@src Ordnance Survey: map reading guide (what to take) | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+@src Met Office: calling out mountain rescue (carry a map and compass) | https://weather.metoffice.gov.uk/specialist-forecasts/mountain/mountaineering-routes-and-advice/calling-out-mountain-rescue
+
+@item 4-5 | Choose the right map
+@todo pick the most suitable type of map for the journey you're making.
+|Journey|A good choice|Why|
+|A walk on footpaths and open country|OS Explorer, 1:25 000|Shows most paths and single buildings|
+|A long cycle ride or a drive|OS Landranger, 1:50 000|Covers a wider area on one sheet|
+|An orienteering course|The orienteering map from the event|Drawn for that area, with special colours and symbols|
+|Finding a street in a town|A town or street map|Shows street names|
+- A phone map app is useful, but carry the paper map and a compass too.
+@discuss your next Troop hike. Which map would you take, and why?
+@src OS Maps: understanding map scales | https://osmaps.com/discover/guides/understanding-map-scales/
+@src British Orienteering: orienteering maps | https://www.britishorienteering.org.uk/orienteeringmaps

@@ -1,0 +1,212 @@
+@badge fire-safety | Fire Safety | How fire starts and spreads, how to stop it starting at home and at camp, what to do if it does, and which extinguisher fits which fire.
+@icon <path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5.5 1 1.5 1.5 2.5 2.5 2.5C12 8 11 6 12 3z"/>
+@version Follows the Fire Safety badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills world
+@card Get out, stay out, call 999: plus smoke alarms, extinguishers, campfires and a home fire plan.
+@official https://www.scouts.org.uk/scouts/activity-badges/fire-safety/
+@notice **Never light a fire to test anything on this page.** Fire practice, like using an extinguisher, only happens with a trained adult, such as your local fire and rescue service. Never dial 999 to practise.
+@intro **The rule that matters most: get out, stay out, call 999.** Firefighters say it again and again because things can be replaced and people can't. Smoke can overcome you within a few minutes.
+@intro **Ask your local fire and rescue service.** Many fire services visit Scout groups or welcome visits to the station. A firefighter is the best person to check your work on this badge.
+@intro **Several parts happen at home.** Requirement 3 is about the dangers in your own home, and requirement 10 is a talk with the people you live with. If you have a disability or health condition, talk with your leader: the official page says the badge can be adapted.
+
+@section 1 | If fire breaks out | At home and at camp.
+
+@item 1 | What to do if you find a fire
+@todo explain what you'd do, and why, if you found a fire at home or at camp.
+## At home
+1. **Shout "Fire!"** to warn everyone. Don't stop to pick up things.
+2. **Get out** by your planned route. Close doors behind you to slow the fire down.
+3. Before opening a closed door, **feel it with the back of your hand**. If it's warm, don't open it: the fire may be on the other side. Use your second route.
+4. If there's smoke, **crawl low** where the air is clearer, and cover your nose and mouth if you can.
+5. Meet at your agreed place outside. In a block of flats, use the stairs, never the lift.
+6. **Call 999** once you're out and ask for the fire service. Don't assume someone else has called.
+7. **Stay out.** Never go back in for belongings, pets or people. Tell the firefighters if anyone is missing.
+## If you're trapped
+- Get everyone into one room, ideally with a window and a phone.
+- Block the gap under the door with bedding, towels or clothes to keep smoke out.
+- Call 999, open the window and shout "Help, fire!" Stay by the window so firefighters can see you.
+## At camp
+- Shout "Fire!" and get everyone away from the tent or area. Count heads with your leader.
+- Call 999 and ask for the fire service if it's more than a tiny fire a leader can safely deal with, or if it's spreading.
+- Tents and sleeping bags can burn very fast. Never go back into a burning tent.
+!play uk-fs-escape
+@show
+- With your family, walk your escape routes at home, including the second route, and agree your meeting place.
+@q Why close doors behind you?
+@a A closed door slows the fire and the smoke, giving everyone more time to get out and stopping it reaching more rooms.
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+@src Scottish Fire and Rescue Service: in an emergency | https://www.firescotland.gov.uk/at-home/in-an-emergency
+
+@section 2 | How fire works | The fire triangle, smoke and heat.
+
+@item 2 | Combustion, smoke and heat
+@todo explain how burning (combustion) works, find out what smoke and heat do to people, and how to act in smoke.
+## The fire triangle
+A fire needs three things: **heat**, **fuel** and **oxygen**. Take away any one and the fire goes out.
+|Side of the triangle|Take it away by|
+|Heat|Cooling with water (on the right kind of fire)|
+|Fuel|Turning off the gas, clearing away wood, letting it burn out|
+|Oxygen|Smothering: a fire blanket, a pan lid, stop, drop and roll|
+## Smoke and heat
+- Smoke and toxic gases can overcome you within a few minutes, often before the flames reach you.
+- The clearest air is low down, near the floor, under the smoke.
+- Anyone who has breathed in smoke should get medical attention.
+## Acting in smoke
+- Stay low and crawl.
+- Cover your nose and mouth if you can.
+- Feel doors with the back of your hand before opening them.
+- Keep moving towards your way out.
+!play uk-fs-triangle
+@q Why does putting a lid on a burning pan work?
+@a It cuts off the oxygen. Turn off the heat too, so the triangle loses two sides.
+@src Scouts: fuel, air, ignition activity (the fire triangle) | https://scouts.org.uk/activities/fuel-air-ignition
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+
+@section 3 | Dangers at home | Nine everyday fire risks, and the precautions for each.
+
+@item 3 | Fire precautions in the home
+@todo be aware of the fire dangers, and the precautions you'd take, for each of the nine things in the official list.
+|Danger|Precautions|
+|Oil heaters and open fires|Keep heaters secure and away from curtains and furniture. Use a fireguard on open fires. Get chimneys swept at least once a year for coal, twice for logs. Have a carbon monoxide alarm in rooms with a solid fuel, gas or paraffin heater|
+|Portable electric heaters|Keep them at least a metre from you, bedding, curtains and furniture. Switch off and let them cool before moving them|
+|Drying clothes|Never dry clothes on or near a heater or fire|
+|Electric wiring and fuses|Use the right fuse. One plug per socket, and don't overload extension leads. Look out for scorch marks, hot plugs and flickering lights|
+|Smoking things, especially matches|Never smoke in bed. Use a proper ashtray, never the bin. Keep matches and lighters away from children|
+|Household gas and gas fires|Only a Gas Safe registered engineer should fit, repair or service gas appliances. If you smell gas, follow the steps below|
+|Party decorations and candles|Candles in proper holders, away from curtains and decorations. Put them out when you leave the room. Keep fairy lights from touching paper or fabric and switch them off at night|
+|Closing doors and windows|Close inside doors at night. It slows a fire and keeps smoke out of bedrooms|
+|Barbecues|On flat ground, away from fences, sheds and anything that burns. Never leave one unattended. Keep water or sand nearby. Let disposable ones cool completely before binning them|
+## A bedtime check
+- Turn off and unplug things that don't need to stay on.
+- Don't run the washing machine, tumble dryer or dishwasher overnight.
+- Put out candles, check the cooker is off, and close inside doors.
+## If you smell gas
+- Don't touch light switches or any electrical switch: a spark could set it off. No flames, and no smoking.
+- Open doors and windows. Turn off the gas at the meter if you can, and don't go into a cellar.
+- Call the National Gas Emergency number on 0800 111 999.
+!play uk-fs-home
+@show
+- Walk round your home with someone you live with and find one example of each danger you can. Say what precaution you'd take.
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+@src London Fire Brigade: portable heaters, gas fires and open fires | https://www.london-fire.gov.uk/safety/the-home/portable-heaters-gas-fires-and-open-fires
+@src London Fire Brigade: Christmas trees and decorations | https://www.london-fire.gov.uk/safety/christmas-fire-safety/christmas-trees
+@src London Fire Brigade: grass fires (barbecues) | https://london-fire.gov.uk/safety/the-home/grass-fires
+@src SGN: what to do if you smell gas | https://sgn.co.uk/smellgas
+
+@section 4 | Smoke alarms | Why they save lives, and where they go.
+
+@item 4 | Smoke alarms
+@todo explain why fitting smoke alarms is worth it, and where the best places for them are.
+A smoke alarm gives everyone an early warning, even at night when you're asleep, so there's time to get out before smoke and toxic gases overcome you.
+- Fit **at least one on every level** of the home.
+- Put them **on the ceiling**, in the middle of a room or in a hallway or landing.
+- Not in kitchens or bathrooms, where cooking and steam set them off.
+- **Test them every month** by pressing the button. Change the battery as soon as it starts to beep.
+!play uk-fs-alarm
+@show
+- Test the smoke alarms in your home with someone you live with, and agree a day each month to do it again.
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+
+@section 5 | Campfires | Dangers, and the precautions that prevent them.
+
+@item 5 | Campfire dangers and precautions
+@todo learn the dangers of campfires and the precautions to take.
+|Danger|Precaution|
+|Sparks and embers blowing onto tents or dry grass|Choose the site with care, out of the wind and well away from tents. Never underestimate the wind|
+|Fire spreading underground through roots or peat|No fires on peat or above tree roots. Clear the ground or use a fire pit or tray|
+|Low branches catching|No overhanging branches|
+|Burns|Stay calm, and cook on embers rather than tall flames. Cool any burn under running water for 20 minutes|
+|Fire getting out of control|A bucket of water, a fire beater, or earth and a shovel right beside it. Add fuel a handful at a time|
+|Nobody watching|Never leave a fire unattended, even for a minute|
+!never use petrol, paraffin, meths or any other fuel to light or liven up a fire.
+- Only light a fire where the site allows it and your leader says yes.
+- Put it out properly: let it die down, spread the ashes, soak them with water until there's no steam, and check there's no heat.
+@show
+- At camp, help your leader set up a safe fire site: clear ground, no branches above, water ready. Then help put the fire out properly afterwards.
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+
+@section 6 | Heath and grass fires | How they start, and how they spread.
+
+@item 6 | Causes of heath and grass fires
+@todo find out what causes heath and grass fires.
+Dry grass and heather catch fire easily, and a grass fire can spread extremely fast, especially in wind.
+- **Cigarettes** that aren't put out properly, or thrown from car windows onto roadside grass.
+- **Disposable barbecues** dropped on the grass, left behind while still hot, or with embers blowing out.
+- **Campfires and barbecues left unattended** or not put out.
+- **Glass** left lying around, which can focus sunlight on dry grass.
+- Anything else burning that is dropped or left behind.
+!911 if you see dry grass smouldering or a grass fire starting. Report it straight away and move well away from it.
+@discuss why a summer heatwave makes grass and heath fires more likely, and what that means for your Troop's camp plans.
+@src London Fire Brigade: grass fires | https://london-fire.gov.uk/safety/the-home/grass-fires
+@src GOV.UK: the Countryside Code (fires) | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 7 | Calling the fire service | The 999 call.
+
+@item 7 | Making an emergency call for the fire service
+@todo learn how to make an emergency call for the fire service.
+1. Get out first. Call from a safe place outside.
+2. Dial **999** (or 112) and ask for the **fire service**.
+3. Give the **address**: house number, street, town, and postcode if you know it. At camp, the site's name and nearest road.
+4. Say what's on fire and whether anyone is still inside.
+5. Stay on the line until they tell you to hang up.
+- People who are deaf, hard of hearing or speech impaired can register for emergencySMS by texting "register" to 999.
+!play uk-fs-call
+@show
+- Do a pretend 999 call with a friend playing the operator. Never dial 999 to practise.
+@src Scottish Fire and Rescue Service: in an emergency | https://www.firescotland.gov.uk/at-home/in-an-emergency
+@src NHS: when to call 999 (what the call handler asks) | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+@src Relay UK: emergencySMS | https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html
+
+@section 8 | Extinguishers | Which one for which fire.
+
+@item 8 | Fire extinguisher types
+@todo identify water, dry powder, foam and carbon dioxide extinguishers, and explain which fires each one is for.
+Each extinguisher has a **coloured label or band** that shows what's inside.
+|Type|Label|Use on|Never use on|
+|Water|Red|Paper, wood, cloth|Electrical fires, burning fat or oil, flammable liquids|
+|Foam|Cream|Paper, wood, cloth, and flammable liquids like petrol and paint|Electrical fires, kitchen fat fires|
+|Dry powder|Blue|Paper, wood, liquids, gases and electrical fires|Cooking oil fires. The powder can be breathed in, and it's very messy|
+|Carbon dioxide (CO2)|Black|Electrical fires and flammable liquids|It doesn't cool much, so the fire can start again if things stay hot|
+|Wet chemical|Read the label|Kitchen fires with burning oil and deep fat fryers||
+!never throw water on burning fat or oil. Turn off the heat if it's safe, and let it cool, or use a fire blanket.
+- Fire blankets are for small fires, especially a pan of oil. They're not for big fires.
+- At home, the safest choice is almost always to get out and call 999. Leave fighting fires to firefighters.
+!play uk-fs-extinguish
+@show
+- Find the extinguishers at your meeting place, school or a public building and read their labels. Say which fires each is for.
+@src Surrey Fire and Rescue: extinguishers and fire blankets | https://www.surreycc.gov.uk/community/fire-and-rescue/businesses/equipment/extinguishers-and-fire-blankets
+@src Warwickshire Fire and Rescue: fire extinguishers | https://www.warwickshire.gov.uk/fireextinguishers
+@src GOV.UK: fire safety in the home (hot oil) | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+
+@section 9 | Clothes on fire | Stop, drop and roll.
+
+@item 9 | If someone's clothes catch fire
+@todo find out what to do if a person's clothes are on fire.
+- **Stop.** Don't run.
+- **Drop** to the ground.
+- **Roll** over and over to smother the flames. A heavy coat, rug or blanket wrapped round them helps.
+- Then cool any burns under cool running water for 20 minutes and call 999 for anything more than a small burn.
+!play uk-fs-clothes
+@show
+- Practise stop, drop and roll on a soft floor or grass, with your face covered by your hands.
+@src GOV.UK: fire safety in the home (stop, drop and roll) | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+
+@section 10 | Your home fire plan | Talk it through with the people you live with.
+
+@item 10 | Talk to your family about a fire at home
+@todo talk to the people you live with about what to do if there's a fire at home.
+Make an escape plan together:
+- The quickest way out from every room, and a **second route** in case the first is blocked.
+- Keep hallways and exits clear, and **keys** where everyone can find them, near the door they fit.
+- A **meeting place** outside.
+- Who will help anyone who needs it: a baby, someone with a disability, an older relative.
+- Practise it, at different times of day, and change it if your home changes.
+@show
+- Make your plan with the people you live with, and practise it once. Tell your leader what you agreed (not your address).
+@discuss what you found out when you walked through your plan. Was anything blocking a route?
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version

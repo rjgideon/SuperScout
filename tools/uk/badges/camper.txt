@@ -1,0 +1,213 @@
+@badge camper | Camper | Fifteen nights away with your Troop, and the camp skills that make them good ones: choosing the pitch, leading a tent crew, keeping camp clean and safe, gadgets, menus and cooking on a fire.
+@icon <path d="M12 4.5L3 19.5h18zM12 11l-4 8.5M12 11l4 8.5"/>
+@version Follows the Camper badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card Pick a good pitch, lead a tent crew, keep food safe and cook a meal over a fire.
+@official https://www.scouts.org.uk/scouts/activity-badges/camper/
+@notice **What reading can't do for you.** The nights, the tent, the gadgets and the fire all happen outdoors with your Troop. Follow your leaders, the campsite's rules and your leader's nights away permit.
+@intro **What takes longest: the 15 nights in part 1.** One week of summer camp is about 6 or 7 nights. The rest usually come from weekend camps. Keep a list from your first night as a Scout: the date, the place and where you slept.
+@intro **Talk to your leader before your next camp.** Several parts have to happen at a real camp: leading a tent crew, storing food, building gadgets, cooking on a fire and running the programme. If you plan ahead, one good weekend can cover a lot of them.
+@intro **Gear doesn't have to cost much.** Your group probably has tents, stoves and cooking kit. Ask before you buy anything. If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | Nights away | Fifteen nights as a Scout.
+
+@item 1 | Camp for 15 nights
+@todo camp as a Scout for at least 15 nights. A tent is the usual way, but the official page says hammocks, bivouacs and even indoor sleeping can count too.
+- Count nights, not days. A Friday to Sunday camp is 2 nights.
+- Nights only count while you're in the Scouts section. Ask your leader about nights from Cubs.
+- Your Nights Away staged badge counts nights too, so one list helps both badges.
+- Try at least one different kind of night if you can: a hammock, a bivvy under a tarp, or a night in a hut.
+@show
+- Sleep 15 nights away with your Troop, with your leaders there.
+- Keep a list: date, place, and what you slept in. Show it to your leader.
+@discuss which of your nights was hardest, and what you'd do differently next time.
+@src Scouts: Camper activity badge | https://www.scouts.org.uk/scouts/activity-badges/camper/
+@src Scouts: Nights Away staged badge | https://www.scouts.org.uk/staged-badges/nights-away/1-night-away/
+
+@section 2 | Lead a tent crew | Pitch it, strike it and pack it, with you in charge.
+
+@item 2 | Pitching, striking and packing a tent
+@todo lead a group of Scouts as they pitch, strike (take down) and pack away a tent for four to six people.
+Leading means you give the jobs, keep everyone busy and check the work. You don't have to do it all yourself.
+## Before you start
+- Unpack the bag on a groundsheet or clean grass and count the parts: inner, flysheet, poles, pegs, guy lines, mallet. Finding a missing pole now is better than at dusk.
+- Decide where the door goes. Point the back of the tent into the wind, so the door is sheltered.
+- Give each person a job: two on poles, two on pegs, one holding the flysheet, one checking.
+## Pitching
+- Peg the corners first, square and tight, with pegs at about 45 degrees and leaning away from the tent.
+- Put up the frame, then the flysheet. Keep the inner and flysheet apart, so rain doesn't soak through where they touch.
+- Peg out the guy lines in line with the seams and tension them evenly. Check every zip opens.
+## Striking and packing
+- Clear everyone's kit out first. Shake out grass and earth.
+- Dry it if you can. A tent packed wet will grow mould. If it has to go home wet, tell your leader so it gets dried.
+- Count the pegs back in and pull them out sideways with another peg or a peg puller, not by the guy line.
+- Fold it to the width of the bag, roll it towards the door so air can escape, and pack poles and pegs in their own bags.
+!play uk-ca-tent
+@show
+- Lead a real crew of Scouts as they pitch a four to six-person tent: give the jobs, then check the pegs, guys and zips.
+- Later, lead the same crew as they strike it, count the parts and pack it in its bag.
+- Practise first on a dry evening at your meeting place.
+@q Two pegs are missing and it's getting dark. What do you do?
+@a Use spare pegs from the stores, or a tent from the next crew, and tell your leader so they can be replaced. Never leave a corner or guy line unpegged in wind.
+@src Scout Adventures: tents factsheet | https://www.scoutadventures.org.uk/sites/default/files/2018-05/Tents%20-%20Factsheet_0.pdf
+
+@section 3 | Choosing the site | Where to camp, and where each tent goes.
+
+@item 3 | What makes a good campsite and pitch
+@todo find out what to look for when you choose a campsite, and how to decide the best place to pitch each tent.
+Scouts can't camp just anywhere. A campsite needs the landowner's permission, and your leaders will check that the site isn't on Scouts' list of banned or restricted sites.
+## The site
+|Look for|Why|
+|Level, well-drained ground|Clay, peat and hollows hold water. Avoid flood risk next to rivers and the sea|
+|Shelter from the usual wind|Hedges and slopes break the wind|
+|Safe drinking water nearby|Otherwise it must be filtered, boiled or treated|
+|Toilets and a place for rubbish|Or a plan for them on an open field|
+|Space for games and activities|Camp isn't only tents|
+## Each pitch
+- **Not under big trees.** Branches can fall, trees attract lightning, and they drip long after the rain stops.
+- **Not under cliffs** or where rocks could fall.
+- Sleeping tents at least **2 metres** apart, backs into the wind.
+- Cooking and kitchen tents at least **6 metres** from all other tents, near the water, where the smoke won't blow through camp.
+- Toilets close enough to use at night but downwind, with hand-washing between them and the tents.
+- First aid somewhere central and easy to find.
+!play uk-ca-pitch
+@discuss a campsite you've been to. What was good about it, and where would you move the tents next time?
+@src Scout Adventures: campsite factsheet | https://www.scoutadventures.org.uk/sites/default/files/2018-05/Campsite%20-%20Factsheet_0.pdf
+@src Scouts: camping activities and guidance | https://www.scouts.org.uk/activities/camping/
+
+@section 4 | Clean, safe and tidy | Why camp rules exist, and living by them.
+
+@item 4 | Hygiene, safety and tidiness
+@todo show that you understand the reasons for hygiene and for keeping camp safe and tidy, and that you act on them.
+## Hygiene
+- Wash your hands with soap after the toilet and before you touch food. Hand gel helps, but it doesn't clean muddy hands.
+- Keep washing-up water hot and soapy, and let dishes drain dry on a rack, not on a tea towel that everyone has used.
+- Air sleeping bags every morning if it's dry.
+## Safety
+!never cook or run a stove, barbecue, lamp or heater inside a tent, porch or anywhere people sleep. They give off carbon monoxide, a gas you can't see or smell that can kill.
+- Carbon monoxide can feel like flu or food poisoning: headache, dizziness, feeling sick, being tired or confused, but **no high temperature**. If you suspect it, get everyone into fresh air, tell a leader and call 999.
+- Stay warm with layers and a warmer sleeping bag, never a heater.
+- Keep guy lines visible and walkways clear, so nobody trips in the dark.
+- Torches in pockets, not candles. Keep fires and stoves well away from tents.
+## Tidiness
+- Kit inside the tent or in bags, not spread across the field. Wet things hung up, not in a pile.
+- A tidy camp is a safe camp: you can find the first aid kit, and nobody falls over a mallet.
+!play uk-ca-safe
+@show
+- At camp, keep your own space and your patrol's area tidy every day, wash hands at the right times and follow the stove rules.
+- Be ready to tell your leader why each rule matters.
+@q Your tent is freezing at 2 am. Your friend suggests bringing the gas stove into the porch for ten minutes. What do you say?
+@a No. Stoves in tents and porches can fill them with carbon monoxide. Put on more layers, a hat and dry socks, and tell a leader if you're still cold.
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+@src Scouts news: how to stay safe from carbon monoxide | https://scouts.org.uk/news/2023/november/how-to-stay-safe-from-carbon-monoxide
+
+@section 5 | Store food safely | Keep it cold, covered and away from animals.
+
+@item 5 | Storing food hygienically
+@todo show how you store food at camp so it stays safe to eat.
+Bacteria grow fastest in warm food. The UK rule for chilled food is **8°C or colder**, and a fridge set at **5°C or below** gives you room for warm days.
+- Keep meat, dairy and anything else from the fridge in a cool box with ice packs, in the shade, lid shut. Chilled food that has been out for more than 4 hours should be thrown away.
+- **Raw meat at the bottom**, sealed, so it can't drip onto food that won't be cooked.
+- Dry food in sealed boxes or a camp larder off the ground, away from mice, birds, wasps and foxes.
+- Separate chopping boards and knives for raw meat and for ready-to-eat food, or wash them well in between.
+- Cook meat until it's steaming hot all the way through, with no pink in chicken, pork, burgers or sausages.
+- Label leftovers and use them quickly, or throw them away. Reheat food only once.
+!play uk-ca-food
+@show
+- At camp, set up your patrol's food store: cool box in the shade, raw meat sealed at the bottom, dry food in sealed boxes off the ground.
+- Show your leader, and explain each choice.
+@src GOV.UK: chilling and freezing food | https://www.gov.uk/food-hygiene-businesses/chilling-and-freezing
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+
+@section 6 | Rubbish | Leave the site better than you found it.
+
+@item 6 | Dealing with rubbish
+@todo learn how to get rid of your rubbish safely and responsibly.
+- Find out the site's rules first: where the bins are, what's recycled and where food waste goes.
+- Bag it as you go and keep bags closed and off the ground, so animals don't rip them open.
+- On a field with no bins, take everything home.
+!never burn plastic, foil, cans or food packaging on a fire. They give off harmful smoke and leave litter in the ashes.
+- Wash cans and tins before recycling them, so they don't attract wasps.
+- Strain washing-up water through a grease trap or sieve. Put the bits in the rubbish, and get rid of the water where the site tells you.
+- Do a litter sweep in a line across your area before you leave.
+!play uk-ca-bin
+@discuss what happens to rubbish that's left at a campsite, and who has to deal with it.
+@src Scout Adventures: fire lighting guide (don't burn plastic or foil) | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 7 | Camp gadgets | Two things you build that make camp work better.
+
+@item 7 | Build two camp gadgets
+@todo build two gadgets that are useful at camp.
+The official page gives examples like a washing-up station, a food store and a flagpole. Other ideas: a grease trap, a camp gate, a pot stand, a shoe rack or an altar fire.
+|Gadget|What it does|What you need|
+|Washing-up station|Three bowls in a row: wash, rinse, drain|Poles, lashings, bowls|
+|Grease trap|Catches food bits and fat from washing-up water|A sieve or a container with bracken or grass in it, over a small pit or bucket|
+|Camp larder|Keeps dry food off the ground and in the shade|A tripod with a shelf, or a box with a lid|
+|Flagpole|Flies the flag at the centre of camp|Spars, lashings, guy lines|
+|Altar fire|Raises the fire to a comfortable height and protects the grass|Spars, lashings, a metal tray or turf and earth on top|
+- Use lashings you know, like the square lashing and the tripod lashing. Your leader or the Pioneer badge can teach you more.
+- Check every lashing is tight before you put weight on it.
+- Take it all down before you leave and coil the ropes.
+@show
+- Build two gadgets at camp and use them for the rest of the camp.
+- Show your leader how they work and how you made them safe.
+@src Scout Adventures: fire lighting guide (altar fires) | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 8 | Menu and fire cooking | Plan the food for a weekend, then cook on a fire.
+
+@item 8a | Plan a weekend menu
+@todo plan a complete menu for a weekend camp.
+- List every meal: Friday supper, Saturday breakfast, lunch and dinner, Sunday breakfast and lunch, plus snacks and drinks.
+- Ask about allergies, intolerances, religious and cultural needs, and vegetarian or vegan diets before you choose anything.
+- Plan for how you'll cook it: a stove, an open fire, or no cooking at all for a quick lunch.
+- Work out quantities for your patrol, then a shopping list and a budget.
+- Choose at least one meal that works well on a fire, such as a stew, foil-wrapped vegetables, or bread on a stick.
+!play uk-ca-menu
+@show
+- Write a full weekend menu for your patrol with quantities and a shopping list, and talk it through with your leader.
+
+@item 8b | Cook a meal over an open fire
+@todo cook at least one full meal over an open fire.
+## Light it safely
+- Only light a fire where the site allows it and your leader says yes.
+- Clear the ground to bare earth, or use a fire pit, altar fire or fire tray.
+- Have a bucket of water, or earth and a spade, right beside it.
+- Collect dead, dry wood in sizes: tinder, kindling the size of a pencil, then fuel as thick as your thumb and wrist.
+!never use petrol, paraffin, meths or any other fuel to light or liven a fire. Use natural tinder, matches or a fire steel.
+## Cook on it
+- Cook on hot embers, not tall flames. Flames burn the outside and leave the middle raw.
+- Use a pot stand or a grid, and keep the handle of the pan out of the flames.
+- Wash hands, keep raw and cooked food apart and check meat is cooked through.
+## Put it out
+- Let it burn down, spread the ashes, and soak them with water until they stop hissing.
+- Check with the back of your hand held above the ashes. If you feel heat, add more water.
+- Put back any turf and leave no trace.
+!play uk-ca-fire
+@show
+- Light a fire with your leader there, cook a full meal on it for yourself or your patrol, and put the fire out properly.
+- Practise lighting a small fire first with natural tinder.
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+
+@section 9 | The camp programme | What everyone does all weekend.
+
+@item 9 | Plan and run a weekend programme
+@todo work with others in your Troop to plan a programme of activities for a weekend camp, then carry it out.
+- Start with the times you can't move: arriving, meals, lights out, going home.
+- Mix busy and quiet things: a wide game, a hike, pioneering, a campfire, and some free time.
+- Plan for rain. Have an indoor or under-tarp plan for every outdoor activity.
+- Give each activity a person in charge, the kit list, and a safety check your leader can see.
+- After camp, ask what worked and what to change.
+|Time|Saturday example|
+|8:00|Breakfast and washing-up|
+|9:30|Tent inspection|
+|10:00|Pioneering challenge|
+|12:30|Lunch|
+|14:00|Hike or orienteering|
+|17:30|Cook dinner on fires|
+|20:00|Campfire|
+|22:00|Lights out|
+@show
+- With your patrol or Troop, write the weekend programme, agree it with your leaders, and help run it at camp.
+@discuss what you'd change in the programme if it rained all of Saturday.

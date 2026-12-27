@@ -1,0 +1,216 @@
+@badge quartermaster | Quartermaster | Look after your Troop's kit: tents, ropes, stoves, tools and adventure gear, kept clean, mended, counted out and counted back, either in the group store for three months or at a camp.
+@icon <path d="M3.5 8.5L12 4l8.5 4.5v11h-17z"/><path d="M3.5 8.5h17M8 19.5v-6h8v6M12 13.5v6"/>
+@version Follows the Quartermaster badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills outdoors
+@card Care for tents, ropes, stoves and tools, keep a kit log, and run a tidy store.
+@official https://www.scouts.org.uk/scouts/activity-badges/quartermaster/
+@notice **What reading can't do for you.** This badge is about doing the job for real, alongside your group's quartermaster or the adult in charge of kit, over three months or a camp of at least two days.
+@notice **Fuels and sharp tools are for adults to say yes to.** Handle gas, liquid fuels, axes and saws only when your leader says so and is there. Follow the rules of your group and the maker's instructions.
+@intro **Pick your option first.** There are two ways to earn this badge, and you only do one:
+@intro **Option 1, the store:** help your group's or Troop's quartermaster for at least three months. You show you can look after tents, ropes, fuels, stoves and cooking kit, games and training kit, and adventure kit; keep a record of what goes out and comes back; and keep the store tidy.
+@intro **Option 2, the camp:** be the equipment quartermaster on a nights away experience of at least two days. You show you can look after at least three of: tents, ropes, fuels, tools, and adventure kit. You also keep the kit records, keep a first aid kit stocked, choose a repair kit to take, and keep things tidy.
+@intro **Why it matters.** Scouts says a group should appoint a quartermaster where it can, someone who knows what the group owns, tracks who borrows what and keeps it in good order. The official page says the badge can be adapted to suit you.
+
+@section tents | Tents | Clean, dry, mended and counted.
+
+@item t | Care for, store and repair tents (option 1: 1.1a, option 2: 2.1a)
+@todo look after tents and store them properly, and do simple repairs. For option 2, that includes guy lines and small tears in the fabric.
+## Care
+- Don't walk on the flysheet or the inner when pitching or striking.
+- In rain, nothing should touch the inside of the tent, or water will come through the fabric.
+- Canvas shrinks when it's wet. Slacken the guy lines on canvas tents at night or when rain is coming, or they can pull out pegs, snap lines or tear the fabric.
+## Drying and storing
+- **Never store a tent damp.** Damp fabric and guy lines soon get mildew and start to rot. If a tent comes back wet, unpack it and dry it as soon as you can.
+- Scrape mud off pegs before they go in the bag.
+- Fold the inner and flysheet to the width of the bag and roll them round the poles to push the air out.
+- Fold shock-corded poles from the middle, so the cord inside isn't strained.
+- Fold guy lines in thirds and tie them in an overhand knot, so they run straight next time.
+## Count and label
+- Count the parts every time a tent comes back: inner, flysheet, poles, pegs, guy lines, bag.
+- Put a label or tag on anything missing or broken, so nobody takes it to camp by mistake.
+## Simple repairs
+- **Guy lines:** replace a frayed or snapped line with new cord, and whip or seal the ends (see the ropes section).
+- **Small tears:** follow the tent maker's instructions for repairs. Anything big goes to your leader.
+- **Pegs:** straighten bent metal pegs, and swap broken plastic ones from the spares box.
+!play uk-qm-tent
+@show
+- Check a tent that's come back from camp: dry it, count the parts, label what's missing, and pack it correctly.
+- Do one simple repair with your leader there, like replacing a guy line.
+@src Scout Adventures: tents factsheet | https://www.scoutadventures.org.uk/sites/default/files/2018-05/Tents%20-%20Factsheet_0.pdf
+
+@section ropes | Ropes and cordage | Whipping, splicing, hanking, coiling and checking.
+
+@item r | Care for and store ropes (option 1: 1.1b, option 2: 2.1b)
+@todo look after ropes and cord: whip and splice the ends, hank and coil them for storage, and check them for damage.
+## Check every rope
+- Look along its whole length for frayed ends, worn strands and snags before you store it.
+- Frayed or worn rope is harder to use and can snap under load.
+- If a rope is damaged in the middle, don't use it. It can be cut in two to make two shorter, usable ropes, with the new ends finished properly.
+## Finish the ends
+- **Whipping** binds the end with thin twine so it can't unravel. It lasts much longer than melting the end of a synthetic rope, which goes hard, cracks and can leave sharp edges.
+- **Splicing** weaves the rope's own strands back into it. A back splice finishes an end. Scouts calls whipping and splicing the preferred ways to repair a rope, and says whipping is the longer-lasting way to finish an end.
+- A marlinspike helps you open up the strands for splicing. Store it safely, like a knife.
+## Coil and hank for storage
+- Store ropes so the next person can grab one in a hurry without untangling it.
+- **Coiling:** loop the rope in even coils, giving each one a half twist in the same direction so they lie flat. Then bind the coil and hang it up.
+- **Hanking:** a quick way to bundle a shorter rope or cord so it doesn't tangle. Ask your leader to show you the hank your group uses.
+- Coil a wet rope loosely until it's dry, then coil it properly.
+- Hang ropes up, and store them away from chemicals.
+!play uk-qm-rope
+@show
+- Inspect a set of the group's ropes, put aside any that aren't safe, and tell your leader.
+- Whip one rope end, and make a back splice on another.
+- Coil and hank ropes and hang them in the store.
+- Practise whipping on a short offcut first.
+@src Scouts: Whipping into shape activity | https://scouts.org.uk/activities/whipping-into-shape
+@src Scouts: Rope spaghetti activity (coiling and checking rope) | https://scouts.org.uk/activities/rope-spaghetti
+@src The Conservation Volunteers: storing ropes | https://conservationhandbooks.com/toolcare-introduction/storage/ropes/
+
+@section fuels | Fuels | Gas and liquid fuels for stoves and lamps, stored and handled safely.
+
+@item f | Store and handle fuels safely (option 1: 1.1c, option 2: 2.1c)
+@todo show safe storage and handling of the fuels your group or camp uses, such as gas, methylated spirits, paraffin and petrol.
+These fuels are for the stoves and lamps they were made for. They're never for lighting or livening up a fire.
+!never use petrol, paraffin, meths or any other fuel to light or liven a fire, or keep any of them near a fire, a lit stove or a lamp.
+## Gas
+- Gas cylinders must stand **upright and steady**.
+- Keep them away from heat. At camp they stay outside the cooking tent, not under the cooking table.
+- **Never below ground level**, like in a ditch. Camping gas (LPG) is heavier than air, so leaks collect in low places.
+- Store gas somewhere secure and well ventilated, ideally an outdoor gas cage. Only a few small cartridges should be kept indoors.
+- Only a competent adult connects or disconnects regulators and appliances.
+## Liquid fuels
+- Keep each fuel sealed in a container made for that fuel whenever it isn't being used, and store it in the shade.
+- Refill a stove or lamp only when it's completely cold, outdoors or somewhere well ventilated, well away from flames.
+- **Never** fill or use a stove or lamp inside a sleeping tent.
+- Use only the fuel the stove or lamp was made for, and never mix fuels.
+- Wipe up spills straight away, and get rid of anything the fuel soaked into carefully.
+## In the store
+- Keep stoves and lamps **separate from their fuel**.
+- All fossil fuels carry a risk of carbon monoxide poisoning, so stoves and lamps are only ever used where there's plenty of fresh air.
+!play uk-qm-fuel
+@show
+- With your leader, show where and how your group stores its gas and other fuels, and explain each rule.
+- At camp, set up the fuel store and check it each day.
+@src Scouts: gas equipment, appliances, ventilation and cylinders | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/equipment-appliances-ventilation-and-cylinders/
+@src Scouts: petrol stoves and lamps | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/petrol-stoves-and-lamps
+@src Scouts: Fuel for thought activity | https://scouts.org.uk/activities/fuel-for-thought
+
+@section stoves | Stoves, cooking kit and tools | Option 1 covers stoves and pans. Option 2 covers axes, spades and saws.
+
+@item s | Care for stoves and cooking kit (option 1: 1.1d)
+@todo look after cooking stoves and utensils: simple repairs, cleaning and general maintenance.
+- **Before use:** look for damage, holes, grime and old food, and check seals and hoses for leaks.
+- **After use:** disconnect the fuel properly, let hot parts cool, and wipe away residue with a damp cloth.
+- **Store** stoves separately from their fuel.
+- Wash pans, kettles and utensils in hot, soapy water, dry them fully so they don't rust, and count them back into their boxes.
+- Label anything damaged and keep it out of use. Gas stoves and ovens may need servicing by a Gas Safe engineer who works with LPG, so tell your leader about faults rather than fixing gas parts yourself.
+- Scouts says well-looked-after equipment can last for decades.
+@show
+- After a meeting or camp, check, clean and pack the stoves and cooking boxes, and report any faults.
+@src Scouts: Fuel for thought activity | https://scouts.org.uk/activities/fuel-for-thought
+@src Scouts: equipment in your premises | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/managing-a-safe-scout-premises/general-information/general-information-on-managing-your-premises/equipment
+
+@item ax | Care for and store tools (option 2: 2.1d)
+@todo look after, maintain and store tools such as axes, spades and saws.
+- Every axe head and saw blade has a secure mask or sheath when it isn't being used. A split piece of hosepipe makes a saw mask.
+- Never leave an axe stuck in the ground.
+- Keep tools dry, never out overnight, and store axes and saws in a locked box in the stores tent.
+- Axes are sharpened regularly, ideally after use and before storing. Saw blades are usually replaced rather than sharpened.
+- A light coat of oil on axe heads and saw blades stops rust, and boiled linseed oil protects wooden handles.
+- Check handles for splits and loose heads before tools go out. Put aside anything damaged and tell your leader.
+@show
+- At camp, check the tools out and back in each day, clean and mask them, and store them locked away.
+@src Scouts: using axes and saws safely, good practice | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-axe-and-saws-safely/good-practice/
+
+@section games | Games, training and adventure kit | Easy to find, and safe to use.
+
+@item g | Store games and training equipment (option 1: 1.1e)
+@todo store your section's games and training kit so it's easy to get to.
+- Group things by use: games, first aid training, pioneering, crafts.
+- Clear, labelled boxes beat one big pile. Put a list of what's inside on each lid.
+- Heavy things low, light things high. Use racks rather than piles that can fall, and steps to reach high shelves.
+- The most-used boxes go nearest the door.
+@show
+- Sort and label your section's games and training kit with your leader, and show how someone else can find things.
+@src Scouts: equipment in your premises | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/managing-a-safe-scout-premises/general-information/general-information-on-managing-your-premises/equipment
+
+@item adv | Care for adventure kit (option 1: 1.1f, option 2: 2.1e)
+@todo look after and store equipment used for adventurous activities, like sailing kit, canoes and paddles, life jackets and buoyancy aids, go-karts and climbing ropes.
+Adventure kit keeps people safe, so its checks are set by the activity's leader and the maker. Your job is to help, follow their checks and never pass faulty kit as fine.
+## Buoyancy aids and life jackets
+- Check the material for tears and damage, and that every strap and buckle works.
+- After use in salt water, rinse them in clean water. Dry everything properly: hanging is best.
+- Store them somewhere cool and out of direct sunlight, which makes them last longer.
+- Each item has its own number or mark, and a record of when it was bought, repaired and inspected.
+- Anything damaged is marked and put where it can't be used, until a competent person has checked the repair.
+## Boats, paddles, go-karts and climbing ropes
+- Follow the maker's care and storage instructions, and the checks your activity leader gives you.
+- Climbing ropes keep people safe. Keep them away from chemicals and store them exactly as the activity leader tells you.
+@show
+- After a water or climbing session, rinse, dry and check the kit with the activity leader, and record anything damaged.
+@src Scouts: buoyancy aids and lifejackets | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/general-water-activities/water-safety-buoyancy-aids-and-lifejackets
+@src The Conservation Volunteers: storing ropes | https://conservationhandbooks.com/toolcare-introduction/storage/ropes/
+
+@section records | Records, first aid and repairs | Count it out, count it back.
+
+@item log | Keep a record of kit issued and returned (option 1: 1.2, option 2: 2.2)
+@todo keep a simple record of what equipment goes out and comes back.
+|Date out|Item and number|Taken by|Date back|Condition|
+|Fri 3 May|Tent 4 (6-person)|Otters patrol|Sun 5 May|Wet. Drying. 1 peg missing|
+|Fri 3 May|Stove 2 and gas cartridge|Kestrels patrol|Sun 5 May|Fine|
+- Give each big item its own number, so you know exactly which tent came back damaged.
+- Write it down when it goes out, not later.
+- Check it in properly: count the parts, look at its condition, and note what needs fixing.
+- Follow up anything missing straight away, while people still remember.
+!play uk-qm-log
+@show
+- Keep the kit log for three months, or for the whole camp, and show it to your leader.
+@src Scouts: equipment in your premises | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/managing-a-safe-scout-premises/general-information/general-information-on-managing-your-premises/equipment
+
+@item fa | Keep a portable first aid kit stocked (option 2: 2.3)
+@todo keep a portable first aid kit well stocked and in good order.
+St John Ambulance suggests these for an outdoor kit:
+- Plasters (waterproof ones and blister plasters), sterile dressings and a bandage
+- Disposable gloves, microporous tape, scissors
+- Saline solution, alcohol-free wipes and a foil blanket
+- A whistle can be useful too
+Your group's kit will have its own list. Keep it with the kit.
+- Replace anything used straight away.
+- Check dates, and replace anything out of date, especially sterile items.
+- Throw away and replace anything opened by accident or damaged.
+- Any medicines are for your leaders to manage. They aren't part of this job.
+!play uk-qm-first
+@show
+- At the start of camp, check the first aid kit against its list, and restock it after anything is used. Tell your leader what you replaced.
+@src Countryfile: what should be in a first aid kit, with St John Ambulance | https://www.countryfile.com/health/what-should-be-in-a-first-aid-kit
+@src St John Ambulance Cymru: what should be in a first aid kit | https://sjacymru.org.uk/en/blog/post/what-should-be-in-a-first-aid-kit-at-work
+
+@item rep | Choose a camp repair kit (option 2: 2.4)
+@todo choose the tools to take to camp so you can make emergency repairs to equipment.
+Think about what breaks at camp, then pack what fixes it:
+|Problem|What helps|
+|Snapped guy line|Spare cord, and whipping twine or a way to seal the ends|
+|Bent or lost pegs|Spare pegs, and a mallet|
+|Small tear in a tent|The repair items the tent maker recommends|
+|Loose screw or handle|A small screwdriver set|
+|Broken lashing|Spare sisal and a knife, kept masked or folded|
+|Everything else|Strong tape, cable ties, a needle and strong thread|
+- Keep it in one labelled box, and check it against a list before and after camp.
+@show
+- Pack the camp repair kit, explain each item to your leader, and use it for at least one repair at camp if something breaks.
+
+@section tidy | Tidiness | The secret of good quartermastering.
+
+@item tidy | Show why tidiness matters (option 1: 1.3, option 2: 2.5)
+@todo show you understand that tidiness is the secret of good quartermastering, and explain how you kept the store, or the camp, tidy.
+- **A place for everything.** If every item has a home, you can see straight away what's missing.
+- **Safe.** Racks and clear walkways mean nothing falls on anyone and nobody trips. Sharp tools are locked away.
+- **Fast.** Someone in a hurry can find the right thing first time.
+- **Kit lasts longer.** Dry, folded and hung up beats wet and in a heap.
+!play uk-qm-store
+@show
+- Tidy and organise the store, or the camp stores tent, and keep it that way. Then explain to your leader what you changed and why.
+@discuss the messiest kit cupboard you've seen. What three changes would fix it?
+@src Scouts: equipment in your premises | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/managing-a-safe-scout-premises/general-information/general-information-on-managing-your-premises/equipment
+@src Scouts: Rope spaghetti activity | https://scouts.org.uk/activities/rope-spaghetti

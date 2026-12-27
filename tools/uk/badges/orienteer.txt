@@ -1,0 +1,115 @@
+@badge orienteer | Orienteer | Find your way round a course of checkpoints as fast as you can choose: learn the sport, its special maps and colours, how to keep the map set, then run or walk three real courses.
+@icon <path d="M4 20L12 4l8 16z"/><path d="M12 4v16"/><path d="M4 20h16"/>
+@version Follows the Orienteer badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors active
+@card Orienteering maps and colours, keeping the map set, and three real courses.
+@official https://www.scouts.org.uk/scouts/activity-badges/orienteer/
+@notice **What reading can't do for you.** The three courses happen outdoors. Go with your Troop, or with a parent or carer at a local event, and tell your leader before you go.
+@notice **New requirements.** The official page says the badge changed in June 2026, and Scouts already working on the old version could carry on with it until December 2026. If you started before June, ask your leader which version you're on.
+@intro **The quickest way in: a local event.** British Orienteering lists events all over the country, and you don't have to join a club to take part. Beginner courses are short, with checkpoints on or near paths. You can usually hire the timing device and borrow a compass there.
+@intro **No event nearby?** Many parks have permanent courses: wooden posts with plaques that you can visit any time, with a map you download. Virtual courses use a phone or GPS watch instead of posts. Ask your leader whether those count for you.
+@intro **Everyone can orienteer.** There are formats for every ability, including trail and accessible orienteering. The official page says the badge can be adapted to suit you.
+
+@section 1 | The sport | What orienteering is, the kinds of event, the kit and how a course works.
+
+@item 1 | Find out about orienteering
+@todo find out about the sport: the different kinds of orienteering, the kit, and how you complete a course.
+## What it is
+Orienteering is a race between checkpoints, called **controls**, marked on a special map. There's no set route: you choose the best way between them. In a competition, the fastest time round the course wins. It can happen anywhere: woods, moorland, parks, city streets and university campuses.
+## Kinds of orienteering
+- **Colour-coded courses** at events, from easy to hard (see the table).
+- **Score events:** visit as many controls as you can, in any order, within a time limit. Good for beginners.
+- **Night orienteering** with a head torch, and **relays** for teams.
+- **Trail and accessible orienteering**, designed so more people can take part.
+- **Permanent courses** in parks, and **virtual courses** on a phone or GPS watch.
+- **String courses**, where young children follow a string through the woods.
+|Course colour|What it's like|
+|White|Easy and short, all on paths or tracks|
+|Yellow|A little harder and longer|
+|Orange|Not all on paths, and longer again|
+|Light green|Needs real navigation skills|
+|Green|The shortest of the technically hard courses|
+|Blue|Technically hard, medium length|
+|Brown|Technically hard and long|
+|Black|Even more so|
+White, yellow and orange are for beginners. British Orienteering says these are usually up to about 2.5 km, with controls on paths or visible from them. British Orienteering also says its event structure is under review, so check the event's own information.
+## Kit
+- Light clothes you can move in, and shoes with grip. Trainers are fine to start.
+- **Full leg cover is compulsory in woods and forests**. Shorts are allowed at most town events.
+- A **dibber** (also called an SI card): a small electronic timing device on your finger. You can usually hire one at the event.
+- A compass. You can usually borrow one at the event too.
+## How a course works
+1. Collect your map. The course is printed on it in red: a **triangle** is the start, numbered **circles** are the controls, and a **double circle** is the finish.
+2. You start on your own, at your start time. Dib the start box to start your clock.
+3. Visit the controls **in number order**. Each one is an orange and white flag. Check the **control code** on it matches the one on your control descriptions, then dib.
+4. Dib the finish, then **download** your dibber. British Orienteering says you must download whether or not you finished.
+!play uk-or-event
+@discuss which kind of orienteering you'd most like to try, and why.
+@src British Orienteering: what is orienteering? | https://www.britishorienteering.org.uk/newcomers_guide
+@src British Orienteering: orienteering jargon | https://www.britishorienteering.org.uk/orienteering_jargon
+@src OS Maps: beginner's guide to orienteering | https://osmaps.com/discover/guides/beginners-guide-to-orienteering/
+@src Go Orienteering: permanent and virtual courses | https://www.goorienteering.org.uk/
+
+@section 2 | Map colours and symbols | An orienteering map isn't an OS map.
+
+@item 2 | Learn the colours and common symbols
+@todo learn the colours and the common symbols on an orienteering map.
+On an orienteering map, the colours tell you how easy it is to get through the ground, not just what's there.
+|Colour|What it shows|
+|Yellow|Open ground with no trees. Bright yellow is grassy, like a playing field. Pale yellow is rougher open ground, like heather|
+|White|Woodland you can run through easily|
+|Green|Thicker woodland. The darker the green, the slower you'll be|
+|Blue|Water: lakes, ponds, marshes and streams|
+|Brown|The shape of the land: contours, gullies, pits and small hills (knolls)|
+|Black|Most man-made things, like buildings, paths and walls, plus rock: cliffs, crags and boulders|
+- White on an orienteering map means woodland you can run through, not empty open ground.
+- The map is drawn to **magnetic north**, not grid north, with north lines across it. So you can line it up straight with the compass needle.
+- The map key explains every symbol. Learn a few common ones first: paths, fences, walls, buildings, streams and boulders.
+- The **control descriptions** say exactly where the flag is, like "path end" or "fence corner".
+!play uk-or-colour
+@show
+- Look at a real orienteering map with your leader and name what each colour means, and at least ten symbols from the key.
+- Many clubs and permanent courses let you download maps, so you can practise at home.
+@src British Orienteering: orienteering maps | https://www.britishorienteering.org.uk/orienteeringmaps
+@src British Orienteering: what is orienteering? | https://www.britishorienteering.org.uk/newcomers_guide
+
+@section 3 | Set the map and thumb it | Keep the map turned to match the ground.
+
+@item 3 | Orientate the map and use basic map skills
+@todo find your way with the map kept set to the ground, thumbing it as you go and using the land around you.
+## Set the map
+- At the start, find where you are on the map. Match the things around you to the map, then turn the map until they line up.
+- Or use the compass: turn the map until its north lines point the same way as the red end of the needle.
+- **Keep it set.** When you turn a corner, the map turns in your hands, so it still matches what's in front of you. You turn round the map, not the map round you.
+## Thumb it
+- Fold the map small, so the bit you're using is on top.
+- Keep your **thumb** on the map just where you are. Move it along as you go. When you look down, you find yourself in a second.
+## Use the land
+- Follow **handrails**: long, easy things like paths, walls, fences and streams that you can follow towards a control.
+- Use the scale: path junctions come up sooner than you think. Before you set off, pick a feature on the map and see how far away it really is.
+- If you're unsure, stop, set the map, and match what you can see.
+!play uk-or-thumb
+@show
+- On a course or in a park, walk a short route with the map set and your thumb on your position, and talk your leader through what you're passing.
+- Practise in your meeting place or a park with a simple map you've drawn yourself.
+@src British Orienteering: top tips for beginners | https://www.britishorienteering.org.uk/tipsforbeginners
+@src OS Maps: beginner's guide to orienteering | https://osmaps.com/discover/guides/beginners-guide-to-orienteering/
+
+@section 4 | Three courses | Local permanent courses or events both count.
+
+@item 4 | Complete three different courses
+@todo complete three different orienteering courses. They can be local courses or courses at orienteering events.
+- Start with a white or yellow course, or a permanent course in a park, and move up when you're ready.
+- Go with your Troop, or with a friend or a parent or carer. Tell someone where you're going.
+- Before each leg, plan: where am I, where's the control, which way is best, and what will I see when I get close?
+- Always go to the finish and download, even if you give up.
+- Keep your results and maps. Your leader will want to see them.
+!play uk-or-story
+@show
+- Complete three different courses, and keep the map and your result or time for each.
+- Tell your leader what went well on each and what you'd do differently.
+@discuss the hardest control you found. What made it hard, and how did you find it?
+@src Scouts: Orienteer activity badge | https://www.scouts.org.uk/scouts/activity-badges/orienteer/
+@src British Orienteering: what is orienteering? | https://www.britishorienteering.org.uk/newcomers_guide
+@src Go Orienteering: permanent and virtual courses | https://www.goorienteering.org.uk/

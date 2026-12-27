@@ -1,0 +1,82 @@
+@badge craft | Craft | Plan, design and make something of your own, about six hours of real work, in any craft you like: weaving, woodwork, sewing, pottery, printing, carving, cake decorating and more.
+@icon <path d="M4 20l9.5-9.5M13.5 10.5l2-5 3 3-5 2"/><path d="M4 20l2.5-.5L5 18z"/><path d="M16 15c2 0 4 1.5 4 4"/>
+@version Follows the Craft badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative
+@card Design your own piece, plan it with a leader, and spend about six hours making it.
+@official https://www.scouts.org.uk/scouts/activity-badges/craft/
+@notice **What reading can't do for you.** The badge is the thing you make. This guide helps you pick, plan and design it, but the six hours happen with your hands.
+@intro **One project, about six hours.** There's only one requirement: make or decorate one or more things, using your own design ideas wherever you can. The official page says it should take around six hours, and that you talk it through with a member of your leadership team before you start.
+@intro **It doesn't have to cost much.** Many crafts use scrap wood, old fabric, string or things from the recycling. Ask your leader what tools and materials the group already has.
+@intro **Pick something you'll want to keep, or give away.** A present, something for camp, or something for your bedroom wall keeps you going through hour five. If you have a disability or a health condition, talk with your leader: the official page says the badge can be adapted to suit you.
+
+@section 1 | Choose your craft | The official page lists lots of ideas. You can do something else too.
+
+@item 1a | Pick a craft and a project
+@todo choose what you'll make or decorate. The official page gives a long list of ideas. Here they are, grouped:
+|Kind of project|Some of the crafts on the list|
+|A container|Basket making, woodturning, pottery, embroidery on plastic canvas, glass blowing, fibreglass|
+|A belt, bag, wall hanging, table mat or waistcoat|Weaving, macramé, beadwork, leatherwork|
+|Clothing or soft furnishings|Sewing or knitting. You may follow a pattern|
+|Decorating clothing or soft furnishings|Embroidery, tapestry, lace making, tie-dye, wax and dye (batik), fabric paints|
+|A picture|Mosaic, stained glass, quilting, calligraphy, pyrography, pressed flowers, fabric collage, printing with potato, lino, string, drypoint, aquatint or silkscreen|
+|Decorating wood, metal or glass|Engraving, etching, cold enamel on metal|
+|A decorative item|Candle making, flower arranging, carving wood, slate, stone or soap, fly tying, jewellery, pewter, copper or silver work, stone polishing, stonemasonry, sculpture|
+|Furniture|A small piece of furniture|
+|Food|Decorating a cake for a special occasion|
+## How to choose
+- **What can you get help with?** Someone in your group, family or community may already do pottery, woodwork or knitting. Learning from them makes a huge difference.
+- **What tools and space do you need?** A potter's wheel or a kiln is harder to find than a needle and thread.
+- **Can it be done in about six hours?** A cushion cover, yes. A full quilt, probably not. Pick something you can finish.
+- **Can you add your own design?** Even with a pattern, you choose the colours, the size, the decoration or the use.
+!play uk-cr-pick
+@discuss three crafts you'd like to try, and which one fits your time, tools and help best.
+@src Scouts: Craft activity badge | https://www.scouts.org.uk/scouts/activity-badges/craft/
+
+@section 2 | Plan and design | Your own idea, on paper first.
+
+@item 2a | Design it and talk it through with a leader
+@todo use your own design ideas where you can, and discuss the project with a member of your leadership team before you begin.
+The UK's Design Council describes design in four stages. They work for a craft project too:
+1. **Discover.** Look at lots of examples. What do you like? Who is it for, and what does it need to do?
+2. **Define.** Write one sentence: "I'm making a ___ for ___ that ___."
+3. **Develop.** Sketch three or more different ideas. Try colours. Borrow ideas from other crafts.
+4. **Deliver.** Test the tricky bit small first, like a sample of the stitch or a practice cut on scrap. Then make it, improving as you go.
+## Your plan for the leader
+- What you'll make, and a sketch with sizes.
+- What materials and tools you need, where they'll come from, and roughly what they cost.
+- Which bits are your own design.
+- The steps, and roughly how long each will take, adding up to about six hours.
+- Any tools that are sharp, hot or powered, and who will be there when you use them.
+!play uk-cr-design
+@show
+- Bring your sketches and plan to a leader and talk them through before you start.
+@src Design Council: the Double Diamond | https://www.designcouncil.org.uk/our-resources/the-double-diamond/
+@src Scouts: Craft activity badge | https://www.scouts.org.uk/scouts/activity-badges/craft/
+
+@section 3 | Make it | About six hours of making, safely.
+
+@item 3a | Make or decorate your piece
+@todo make or decorate your article or articles. It should take around six hours.
+## Working safely
+- Use sharp, hot and powered tools only with the adult who's helping you, and follow the instructions that come with them.
+- **Cutting:** know where your fingers are. Cut away from yourself and other people, in a clear space, and never with your holding hand in the path of the blade.
+- Put knives and blades away safely as soon as you finish with them. Pass a knife sheathed or closed.
+- Hot crafts, like pyrography, candle making and glass, need an adult with you the whole time and a clear, tidy space.
+- Read the label on paints, glues, dyes and varnishes, and use them where there's fresh air if the label says so.
+## Keep going
+- Break the six hours into sessions. Write down after each one what you did and what's next.
+- Take a photo at each stage. It helps you remember, and it shows your leader how you made it.
+- Mistakes are normal. Unpick it, sand it or paint over it, and note what you'd do differently.
+## Show it off
+When it's done, show it to your leader and explain:
+- what you made and why
+- which parts were your own design
+- what was hardest, and what you learned
+!play uk-cr-safe
+!play uk-cr-steps
+@show
+- Spend about six hours making or decorating your piece, with the help and supervision your plan needs.
+- Bring the finished piece (or photos, if it's big) and your plan to your leader, and talk them through it.
+@src Scouts: tips for safe knife use | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/scout-knife-safety-guidance/some-additional-tips-for-safe-knife-use
+@src Scouts: Craft activity badge | https://www.scouts.org.uk/scouts/activity-badges/craft/

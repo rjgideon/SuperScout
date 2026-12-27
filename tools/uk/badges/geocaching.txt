@@ -1,0 +1,203 @@
+@badge geocaching | Geocaching | Learn how GPS works, programme a handheld receiver, walk a 4 km route of your own, then find five caches and hide two of your own, safely and with permission.
+@icon <path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><path d="M9.5 9.5h5v3h-5z"/>
+@version Follows the Geocaching badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card How GPS works, grid references and latitude, a 4 km GPS route, five finds and two caches of your own.
+@official https://www.scouts.org.uk/scouts/activity-badges/geocaching/
+@notice **What reading can't do for you.** Programming the receiver, walking the route, finding caches and hiding your own all happen outdoors. Go with your leader or another adult, and tell someone your route.
+@intro **Eight parts, all to do.** Parts 1 and 3 are knowledge. Parts 2, 4 and 7 are out with a handheld GPS receiver. Parts 5 and 6 are about geocaching itself. Part 8 means hiding two caches with an adult's help.
+@intro **You need a handheld GPS receiver.** The requirements are written for one. Ask your leader whether your group or District has some to borrow. Phone apps can help you practise, but check with your leader whether they'll accept one for the badge.
+@intro **Signing up to a geocaching website** needs a parent or carer's agreement. Check the site's own age rules, and never put your full name, school or address in a username or a log.
+@intro If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | How GPS works | The system behind every find.
+
+@item 1 | Explain the Global Positioning System
+@todo show you know about GPS by explaining how it works, who owns and controls it, how it benefits people, and what affects its accuracy.
+## How it works
+GPS has three parts:
+|Segment|What it is|
+|Space|About 24 working satellites, each about 20,200 km up and going round the Earth twice a day. They broadcast signals with their position and the exact time|
+|Control|Ground stations that track the satellites, keep them in the right orbits, correct their clocks and send them updated navigation data|
+|User|Your receiver. It picks up the signals and works out where you are and the time|
+The satellites are spread so that from almost anywhere on Earth you can see at least four. Using the position and time signals from the satellites it can see, your receiver calculates where you are in three dimensions, and the time.
+## Who owns and controls it
+- GPS belongs to the United States. The **US Space Force** runs the satellites and the control stations.
+- The civilian service is **free** for anyone, anywhere. A separate military service is only for US and allied forces.
+- Other countries and groups run similar systems. The general name for all of them is GNSS.
+## Benefits to society
+GPS.gov describes GPS as a free utility for **positioning, navigation and timing**, trusted by millions of users round the world.
+- Think about who uses each of those three: walkers and drivers, ships and planes, emergency services, and anything that needs to know the exact time.
+## What affects its accuracy
+GPS.gov lists three things outside the government's control:
+- **Atmospheric effects** on the signals.
+- **Sky blockage**: anything between you and the satellites, like buildings, cliffs, steep valley sides or thick trees.
+- **The quality of the receiver.**
+!play uk-gc-gps
+@q Why does your receiver often say "acquiring satellites" in a deep, wooded valley?
+@a Trees and valley sides block much of the sky, so it can't see enough satellites. Move to open ground and give it a moment.
+@src GPS.gov: what is GPS? | https://www.gps.gov/gps
+@src GPS.gov: space segment | https://www.gps.gov/systems/gps/space
+@src GPS.gov: control segment | https://www.gps.gov/systems/gps/control
+@src GPS.gov: GPS accuracy | https://www.gps.gov/systems/gps/performance/accuracy/
+
+@section 2 | Programming the receiver | Your position, waypoints and bearings.
+
+@item 2 | Programme a handheld GPS receiver
+@todo use a handheld GPS to (a) find and record your location as a grid reference and as latitude and longitude, (b) enter the latitude and longitude of a nearby point and navigate to it, checking how accurate it is, (c) enter the grid reference of a local landmark and navigate to it, and (d) walk on a bearing using the GPS and a map.
+Every receiver's menus are different. Read the manual first, or ask the person you borrowed it from. The jobs are the same on all of them:
+## Before you start
+- **Set the position format.** For a grid reference, choose British National Grid (often written "BNG" or "OSGB"). For latitude and longitude, choose the same format as the coordinates you've been given, for example degrees and decimal minutes.
+- **Set the map datum** to match. WGS84 for latitude and longitude, OSGB for grid references.
+- Go outside, into the open, and wait until it has a good fix.
+## a. Record where you are
+- Read your position in both formats and write them down. Save it as a waypoint, then check it on your paper map.
+## b. Go to a latitude and longitude
+- Create a new waypoint, type in the coordinates, and choose "Go to". Follow the arrow and distance.
+- When it says you've arrived, check: does the place match what you expected? How far off was it?
+## c. Go to a grid reference
+- Find a landmark on the map, such as a church or a trig point. Work out its grid reference, type it in, and navigate to it.
+## d. Walk on a bearing
+- Take a bearing off the map with your compass, or use the GPS's bearing to a waypoint.
+- Pick an object on that line, walk to it, and repeat. Check progress on the GPS as you go.
+!play uk-gc-receiver
+@show
+- Do all four jobs outdoors with your leader: record your position in both formats, navigate to a coordinate and to a grid reference, and walk a bearing.
+- Practise at home by setting the formats and entering waypoints before you go out.
+@src Scouts: Geocaching activity badge | https://www.scouts.org.uk/scouts/activity-badges/geocaching/
+@src Ordnance Survey: a guide to coordinate systems in Great Britain | https://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf
+
+@section 3 | Two coordinate systems | Grid references and latitude and longitude.
+
+@item 3 | Ordnance Survey grid and latitude and longitude
+@todo show you know the difference between Ordnance Survey coordinates and latitude and longitude.
+|Ordnance Survey National Grid|Latitude and longitude|
+|Only for Great Britain|Works anywhere on Earth|
+|A flat grid of squares on a map projection|Angles on a curved model of the Earth|
+|Big squares 100 km across, each named by two letters, like SU|Degrees north or south of the Equator, and east or west of Greenwich|
+|Eastings (along) then northings (up)|Latitude first, then longitude|
+|Printed on OS maps as grid lines 1 km apart|Used by GPS, worldwide|
+|Example style: SU 123 456|Example style: N 51° 30.000' W 000° 07.000'|
+## Reading a six-figure grid reference
+- "Along the corridor, then up the stairs": eastings first, then northings.
+- The first three figures go along, the last three go up. The third figure of each splits the 1 km square into tenths, so six figures pins a spot to within about 100 m.
+## Why they don't quite match
+- GPS uses a model of the Earth called **WGS84**. The National Grid is based on an older model, **OSGB36**, using an ellipsoid defined by Sir George Airy in 1830.
+- Ordnance Survey says different latitude and longitude systems can disagree about the same point by **more than 200 metres**. So set the datum on your receiver to match the coordinates you're using.
+!play uk-gc-coords
+@q A geocache page gives N 51° 30.000'. Your receiver is set to British National Grid. What happens if you type it in?
+@a It won't fit. Switch the position format to latitude and longitude first, with the datum set to WGS84.
+@src Ordnance Survey: a guide to the National Grid | https://www.ordnancesurvey.co.uk/documents/resources/guide-to-nationalgrid.pdf
+@src Ordnance Survey: a guide to coordinate systems in Great Britain | https://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf
+
+@section 4 | A 4 km route | Plan it on a map, programme it, walk it.
+
+@item 4 | Plan and walk a route with at least 10 waypoints
+@todo use an Ordnance Survey map (1:25 000 or 1:50 000) to plan a route of at least 4 km with at least 10 waypoints. Talk about the features and challenges along it, programme it into a handheld GPS and walk it.
+1. **Choose the area** with your leader: public footpaths, bridleways or open access land.
+2. **Draw the route** on the map in pencil. Measure it: on a 1:25 000 map, 4 cm is 1 km; on 1:50 000, 2 cm is 1 km.
+3. **Pick 10 or more waypoints** at points you can recognise: path junctions, bridges, gates, trig points, a church.
+4. **Write a route card**: each waypoint's grid reference, the distance and bearing to the next, and what you'll see there.
+5. **Spot features and challenges**: steep contours, rivers and bridges, road crossings, places with no path, escape routes if the weather turns.
+6. **Enter the waypoints** into the GPS and link them into a route.
+7. **Walk it** with your group and leader, checking the map as well as the screen.
+## On roads
+- If there's no pavement, walk on the right-hand side, facing oncoming traffic, in single file on narrow roads.
+- Before a sharp right-hand bend, cross so oncoming drivers can see you, and cross back after.
+- Wear something bright or fluorescent in poor light, and reflective after dark.
+!play uk-gc-route
+@show
+- Plan the route with your leader, explain its features and challenges, programme it and walk it.
+- Carry the map and a compass too. Batteries run out, and screens are hard to read in rain.
+@src Ordnance Survey: a guide to the National Grid | https://www.ordnancesurvey.co.uk/documents/resources/guide-to-nationalgrid.pdf
+@src GOV.UK: The Highway Code, rules for pedestrians | https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35
+
+@section 5 | Geocaching | How the game works.
+
+@item 5 | Sign up, and understand finding and placing caches
+@todo sign up to a geocaching website, find out about geocaching, and show you understand what's involved in finding a geocache and in placing one.
+## Signing up
+- With a parent or carer's agreement, and following the site's age rules. Choose a username that doesn't give away your real name.
+## The main kinds of cache
+|Type|What you do|
+|Traditional|The container is at the coordinates on the website|
+|Multi-cache|Two or more stages. Each stage gives you clues to the next, leading to the final container|
+|Mystery or puzzle|Solve a puzzle, at home or on the spot, to work out the real coordinates|
+|EarthCache|No container. You visit a geological feature, learn about it and answer questions for the owner|
+## Finding one
+1. Read the cache page: size, difficulty, terrain, hints and recent logs.
+2. Navigate to the coordinates. In the last few metres, put the GPS away and look.
+3. Be discreet, so passers-by don't find and spoil it.
+4. Sign the logbook. If you trade an item, trade something as good or better. Don't keep "travelling" items meant to move on.
+5. Put it back exactly where and how you found it.
+6. Log your find online, without giving the hiding place away.
+## Placing one
+- It means permission from the landowner, a sensible container, a logbook, a good hiding spot and coordinates checked several times. The owner looks after it for as long as it's there. Part 8 has the details.
+@src GAGB: geocache types | https://www.gagb.org.uk/geocache-types.php
+@src GAGB: code of conduct | https://www.gagb.org.uk/code-conduct.php
+@src GAGB: hide a geocache | https://www.gagb.org.uk/hide-a-geocache.php
+
+@section 6 | Safe and responsible | The Highway Code, the Countryside Code and the GAGB guidelines.
+
+@item 6 | Safety and the environment
+@todo show you understand the safety and environmental side of geocaching, such as the Highway Code, the Countryside Code and the Geocaching Association of Great Britain (GAGB) guidelines.
+## Staying safe
+- Know your limits. Don't attempt anything beyond your abilities, and stay aware of what's round you.
+- Never go into private buildings, near railways, onto cliffs or into water to reach a cache.
+- On roads, follow the Highway Code: walk facing traffic where there's no pavement, and be seen.
+- Go with your leader or another adult, and tell someone where you're going.
+## The Countryside Code
+- **Respect everyone:** leave gates and property as you find them, follow signs and keep to paths, and don't block gateways.
+- **Protect the environment:** take your litter home, don't damage or disturb nature, and keep dogs under control.
+- **Enjoy the outdoors:** check your route and local conditions, and plan your adventure.
+## Geocaching responsibly
+- Leave no tracks to the cache, and don't damage the spot: lift, look, replace stones and logs.
+- Leave the area as you found it or better, for example by picking up litter.
+- Be kind to other cachers, and don't spoil the hunt by giving away the hiding place.
+!play uk-gc-code
+@src GOV.UK: The Countryside Code, advice for countryside visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+@src GOV.UK: The Highway Code, rules for pedestrians | https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35
+@src GAGB: code of conduct | https://www.gagb.org.uk/code-conduct.php
+
+@section 7 | Five finds | Three of them multi-caches.
+
+@item 7 | Find five geocaches
+@todo find five geocaches using a GPS. At least three must be multi-caches with at least two waypoints. Talk about how accurate the GPS information was.
+- Search the geocaching website for multi-caches near you with a low terrain and difficulty rating to start.
+- Keep a log: cache name, type, date, how close the GPS got you, and what made it easy or hard.
+- **Accuracy:** at each cache, note where the GPS said "zero metres" and where the cache actually was. Was it worse under trees or between buildings? Did waiting longer for a fix help?
+!play uk-gc-find
+@show
+- Find five caches outdoors with your leader or an adult, at least three of them multi-caches, and log them.
+- Talk your leader through your accuracy notes.
+@src GPS.gov: GPS accuracy | https://www.gps.gov/systems/gps/performance/accuracy/
+@src GAGB: code of conduct | https://www.gagb.org.uk/code-conduct.php
+
+@section 8 | Hide your own | Two caches, one a multi-cache, with an adult.
+
+@item 8 | Plan, make and hide two caches
+@todo with an adult's help, plan, put together and hide two caches, one of them a multi-cache. Check the place is suitable and that other cachers can get there properly. Then publish them on a geocaching website or give the details to other Scouts to find.
+## Permission first
+- You must have the **landowner's permission** before you place a cache. Some landowners have their own rules or forms, so ask early.
+- Extra care at Sites of Special Scientific Interest (SSSIs) and scheduled monuments: don't place a cache anywhere it could cause damage or disturbance.
+## Where not to hide one
+- Not **buried**, and not in animal burrows or runs.
+- Not right next to a school or playground.
+- Not inside the boundary of a Network Rail station, and not in culverts under roads or near electricity pylons.
+- Think about the seasons: flooding, autumn leaves, and brambles growing over it in summer.
+## The container
+- Waterproof, and not looking like litter or anything alarming.
+- **Clearly labelled** as a geocache, so anyone who finds it knows it's harmless, with contact details for the owner. For your Scout caches, use your Group's or leader's contact, not your own.
+- A logbook and pencil. Swap items only if they're safe and suitable for a child on their own to find.
+!never put food or drink of any kind in a cache.
+## Publishing or sharing
+- **Multi-cache:** the first stage gives the coordinates or a clue to the next, and so on to the final box. Check every stage's coordinates several times, on different days if you can.
+- Publish on a geocaching website, following its own rules, or give your patrol or another Troop a sheet with the coordinates.
+- As the owner, check your caches regularly and replace wet logbooks.
+!play uk-gc-hide
+@show
+- With an adult, get permission, make two caches (one a multi-cache), hide them and either publish them or give the details to other Scouts.
+- Test them: ask someone who didn't hide them to find them first.
+@src GAGB: geocache hiding guidelines | https://www.gagb.org.uk/geocache-guidelines.php
+@src GAGB: hide a geocache | https://www.gagb.org.uk/hide-a-geocache.php

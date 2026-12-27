@@ -1,0 +1,196 @@
+@badge photographer | Photographer | Take still photos or make short films, learn what the camera settings really do, edit your work, and share pictures of people safely and with their say-so.
+@icon <path d="M3.5 7.5h4l1.5-2.5h6l1.5 2.5h4v11h-17z"/><circle cx="12" cy="13" r="3.5"/>
+@version Follows the Photographer badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative
+@card Still photos or video: settings, editing, fixing faults, caring for your kit, and taking and sharing pictures of people safely.
+@official https://www.scouts.org.uk/scouts/activity-badges/photographer/
+@notice **What reading can't do for you.** The photos, the films, the editing and showing your camera skills all happen for real. Your leader checks your work.
+@notice **Pictures of people belong partly to them.** Ask before you photograph anyone, ask again before you share it, and never share a photo of another Scout online without checking with your leader first.
+@intro **Pick one of two options.** Option 1 is still photography: 12 photos using different techniques, or six black and white photos on a theme, plus camera settings, accessories, editing, fixing faults and camera care. Option 2 is video: two short films, the techniques behind them, and camera care or comparing cameras.
+@intro **Which camera?** The official page says you should use a camera that lets you change its settings and has an optical zoom. Most phone and tablet cameras can't do both, but if yours can, you can use it. Ask your leader whether your group or school can lend one.
+@intro If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section safe | Photographing people safely | For both options, before you start.
+
+@item consent | Consent, privacy and sharing online
+@todo learn how to take and share photos and videos of people safely. This isn't a separate requirement, but you'll need it for both options, and your leader will expect it.
+## Before you take it
+- **Ask first.** Tell people you're taking pictures and what they're for. If someone says no, respect it, every time.
+- **Never** take pictures in or near tents, sleeping areas, toilets or changing areas.
+- Choose pictures where people are dressed appropriately for what they're doing.
+## Before you share it
+- **Ask again.** If you've taken a picture or video of someone, get their permission before you post it online. For anything your Scout Group puts on its website or in a leaflet, the Group needs permission from the young person and their parent or carer.
+- **No full names** with pictures of other young people, and nothing that shows a name, like a name badge or a label on their work.
+- **No location clues.** Turn off location tagging, and remove the hidden location data that phones save in a photo before you upload it. Check the background for things that show where someone lives or goes to school.
+- **Think about the future.** Only share things you'd be happy for people to see years from now. Once a picture is online, others can copy or change it, including with AI.
+- **Check your privacy settings** so only people you trust can see your photos.
+## If something goes wrong
+- Taking or sharing nude pictures of anyone under 18, including yourself, is illegal.
+- If someone shares a picture of you that you don't want online, or asks you for pictures that make you uncomfortable, tell your leader, a parent or carer, or another adult you trust. Childline offers free, confidential support to young people under 19, online and by phone. Under 18s can report online sexual abuse to CEOP.
+!play uk-ph-consent
+@discuss a photo you've seen online that the people in it might not have wanted shared. What should the person who posted it have done?
+@src Scouts: photography and video recording at Scout events | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/supporting-young-people/digital-safeguarding/recording-at-scout-events
+@src CEOP Education (11-18): sharing pictures and videos | https://www.ceopeducation.co.uk/11_18/lets-talk-about/socialising-online/sharing-pictures-and-videos/
+@src NSPCC Learning: photography and sharing images | https://learning.nspcc.org.uk/safeguarding-child-protection/photography-and-sharing-images
+@src ICO: photos at school and data protection | https://ico.org.uk/for-the-public/schools/photos/
+
+@section opt1 | Option 1: still photography | Photos, settings, accessories, editing, faults and care.
+
+@item 1-1a | Twelve photos, two techniques
+@todo choose either this or 1-1b. Take 12 photographs that use at least two of these techniques: portrait, still life, landscape or seascape, sport or action, or timelapse.
+|Technique|What it is|A tip to try|
+|Portrait|A picture of a person, showing who they are|A wide aperture (small f-number) blurs the background so the face stands out|
+|Still life|Objects arranged on purpose|Use window light from the side, and a plain background|
+|Landscape or seascape|A wide view of land or sea|A narrow aperture (big f-number, like f/16) keeps more of the scene sharp|
+|Sport or action|Movement, frozen or blurred|Fast shutter speeds like 1/1000 second freeze fast action|
+|Timelapse|Many pictures over time, played as a film|Use a tripod so the camera doesn't move between frames|
+- Plan a few shots for each technique, then take lots and choose your best 12.
+- Portraits need consent: see the section above.
+@show
+- Take your 12 photographs and show them to your leader, saying which techniques you used and how.
+
+@item 1-1b | Six black and white photos on a theme
+@todo choose either this or 1-1a. Make six black and white photographs on a theme you choose. Explain how you made them and what difference black and white makes compared with colour. You can print them on photographic paper or show them on screen.
+- Pick a theme that suits black and white: textures, shadows, old buildings, weather, hands at work.
+- Without colour, the picture is all about light and dark, shapes, lines and texture. Look for strong contrast.
+- Shoot in colour and convert while editing, or use the camera's black and white mode. Try both and compare.
+- For each photo, say what black and white added or took away. Would a red jacket still stand out?
+@show
+- Show your six photographs to your leader and explain your steps and your choices.
+
+@item 1-2 | Camera settings
+@todo show you know the main settings on a digital or smartphone camera, including focus, exposure and flash, and explain how shutter speed and aperture change a picture.
+## The three that control exposure
+|Setting|What it controls|Turn it one way|Turn it the other|
+|Aperture (f-number)|How wide the lens opening is|Small number (f/1.8): more light, blurry background|Big number (f/16): less light, more of the scene sharp|
+|Shutter speed|How long light reaches the sensor|Fast (1/1000 s): freezes action|Slow (1 s): motion blur and light trails; needs a tripod|
+|ISO|How sensitive the sensor is|Low: best quality, needs more light|High: works in dim light, but adds grainy "noise"|
+## Focus and flash
+- **Focus:** autofocus picks a point for you. Learn to choose the focus point yourself, or tap the screen on a phone, so the right thing is sharp.
+- **Flash:** auto, on or off. Flash lights up nearby things but not a distant view. Turn it off where it isn't allowed or would disturb people or animals.
+!play uk-ph-settings
+@show
+- Show your leader how to change the focus point, the exposure and the flash on your camera.
+- Take the same scene at a fast and a slow shutter speed, and with a wide and a narrow aperture, and explain the differences.
+@src Canon UK: how to control exposure | https://www.canon.co.uk/get-inspired/tips-and-techniques/how-to-control-exposure/
+@src Canon UK: how to master shutter speed | https://www.canon.co.uk/get-inspired/tips-and-techniques/how-to-use-shutter-speed/
+
+@item 1-3 | Accessories
+@todo describe the accessories you can get for digital or smartphone cameras.
+|Accessory|What it's for|
+|Tripod|Holds the camera still for slow shutter speeds, timelapse and self-portraits|
+|Remote release or self-timer|Takes the picture without you touching the camera|
+|Extra lenses|Wide angle for big views, telephoto to get closer, macro for tiny things|
+|External flash or light|More light, and softer light than a built-in flash|
+|Spare batteries and memory cards|So you don't run out halfway through|
+|Lens cloth and blower|To clean the lens without scratching it|
+|Camera bag|Protects it from knocks, rain and dust|
+|Clip-on phone lenses and phone tripod mounts|Some of the same tricks for a phone|
+@show
+- Show or describe at least four accessories to your leader and say when you'd use each one.
+@src Canon UK: sharper photos (tripods, self-timer and remote release) | https://www.canon.co.uk/canon-club/sharper-photos/
+
+@item 1-4 | Edit your photos
+@todo edit a selection of your photos on a computer or a phone app, for example cropping, colour, contrast or brightness. Explain what you changed and why it's better.
+- **Crop** to remove distractions and put the subject in a strong place in the frame.
+- **Straighten** a wonky horizon.
+- **Brightness (exposure):** lift a dark photo or calm a bright one.
+- **Contrast:** more makes it punchy, less makes it soft.
+- **Colour:** fix a blue or orange tint, or turn it black and white.
+- Keep the original. Save your edit as a copy.
+- Before you share an edited photo of a person, check they're happy with it. Don't edit a photo of someone to change how they look in a way they didn't agree to.
+@show
+- Show your leader before and after versions of at least three photos, and explain each change.
+
+@item 1-5 | Find and fix faults
+@todo diagnose common faults at the shooting or editing stage, such as over or under exposure and high or low contrast. Explain how to reduce camera shake and what to do about a moving subject.
+|Fault|What it looks like|Fix it|
+|Over-exposed|Too bright, white areas with no detail|Faster shutter, narrower aperture, lower ISO, or turn exposure down|
+|Under-exposed|Too dark, shadows with no detail|Slower shutter, wider aperture, higher ISO, or turn exposure up|
+|High contrast|Bright sky white, shadows black|Move so the light is behind you, or reduce contrast when editing|
+|Low contrast|Flat and grey|Add contrast when editing, or look for stronger light|
+|Camera shake|The whole picture is blurred|See below|
+|Subject movement|The background is sharp but the moving thing is blurred|A faster shutter speed. Raising ISO can let you use one|
+## Stopping camera shake
+- A guide: use a shutter speed at least as fast as 1 divided by the lens's focal length. At 50 mm, 1/50 s or faster.
+- Stand with feet apart, elbows tucked against your chest, and press the button smoothly.
+- Use image stabilisation if your camera has it, or a tripod (and turn stabilisation off on a tripod).
+- Use the 2-second self-timer or a remote release so pressing the button doesn't jolt it.
+!play uk-ph-faults
+@show
+- Show your leader a photo with a fault, explain what went wrong, then take it again and fix it.
+@src Canon UK: sharper photos | https://www.canon.co.uk/canon-club/sharper-photos/
+@src Canon UK: how to master shutter speed | https://www.canon.co.uk/get-inspired/tips-and-techniques/how-to-use-shutter-speed/
+@src Canon UK: how to control exposure | https://www.canon.co.uk/get-inspired/tips-and-techniques/how-to-control-exposure/
+
+@item 1-6 | Look after your camera
+@todo show you know how to care for a digital or smartphone camera.
+- Use the strap, and keep it in a padded bag or case.
+- Clean the lens with a blower and a proper lens cloth, never your T-shirt.
+- Keep it out of rain, sand and hot cars.
+- Charge the battery before a trip and carry a spare.
+- Copy your photos off the memory card or phone regularly, to a second place, before you delete anything.
+- On a camera with interchangeable lenses, change lenses quickly, with the camera pointing down, out of the wind.
+> These are common-sense habits, not rules from one source. Your camera's own manual has the care advice for your model: check it.
+@show
+- Show your leader how you clean, charge, store and back up your camera.
+
+@section opt2 | Option 2: video | Two films, the techniques, and caring for or comparing cameras.
+
+@item 2-1 | Make two short films
+@todo make at least two short films from two of these categories: documentary, music video, drama, comedy, advertisement, training film. Make a storyboard and a script for each, and edit them on a computer or a phone app.
+## Plan
+- **Script:** who says what, and what happens.
+- **Storyboard:** a row of boxes, one drawing per shot, with notes on the type of shot, the camera move and the sound. Stick figures are fine.
+- **Shot list:** group the shots by location so you film efficiently.
+- Get permission from everyone who appears, and for any music you use. Don't film people who haven't agreed.
+## Film
+- Shoot more than you need, and hold each shot a few seconds before and after the action, so you have room to edit.
+- Get close for clear sound, or use a separate microphone.
+## Edit
+- Put your shots in order, trim them, add titles and sound, then watch it with fresh eyes.
+@show
+- Make both films, with a storyboard and script for each, and show them to your leader.
+
+@item 2-2 | Camera and production techniques
+@todo show you understand camera techniques such as panning, zooming, close-ups, long shots and extra lighting, and production techniques such as editing, avoiding jump cuts and keeping continuity.
+## Camera
+|Technique|What it does|
+|Long shot|Shows the whole person and where they are|
+|Close-up|Shows a face or detail, and feelings|
+|Pan|The camera turns sideways to follow action or show a view|
+|Zoom|Gets closer without moving the camera. Use it slowly and not too often|
+|Extra lighting|A light or reflector to fill shadows or set a mood|
+## Production
+- **Jump cut:** an edit within one shot that makes the action seem to leap forward in time. To avoid one you didn't mean, change the camera angle by at least 30 degrees between clips, or cut away to another shot.
+- **The 180-degree rule:** imagine a line between two people talking, and keep the camera on one side of it. Crossing it makes them seem to swap sides and confuses viewers.
+- **Continuity:** keep things matching between shots: the same clothes, props, drink level and lighting. Take a photo of the set before each break.
+!play uk-ph-video
+@show
+- Use at least four of these techniques in your films and point them out to your leader.
+@src Adobe: what is a jump cut? | https://www.adobe.com/uk/creativecloud/video/discover/jump-cut.html
+@src Adobe: what is the 180-degree rule? | https://www.adobe.com/za/creativecloud/video/discover/what-is-the-180-degree-rule.html
+
+@item 2-3a | Care for a video camera and accessories
+@todo choose either this or 2-3b. Show you know how to look after a video camera and its accessories, such as memory cards, batteries, microphones and lights.
+- **Memory cards:** copy your footage off and back it up before reusing a card, and keep cards in a case.
+- **Batteries:** charge before you go and carry a spare.
+- **Microphones:** use the foam or furry cover outdoors to cut wind noise, and don't pull them out by the cable.
+- **Lights:** some get very hot. Let them cool before packing.
+> General good practice. Check your camera's manual for your model.
+@show
+- Show your leader how you care for and pack your kit after a shoot.
+
+@item 2-3b | Compare video cameras, digital cameras and phones
+@todo choose either this or 2-3a. Discuss the differences between recording video on a video camera, a digital camera and a smartphone.
+|Question to compare|Video camera|Digital camera|Smartphone|
+|Zoom|Usually a long optical zoom|Depends on the lens|Mostly digital zoom, or a few fixed lenses|
+|Holding it steady for long clips|Designed for it|Often awkward|Light, but hard to hold still|
+|Sound|Often has a socket for a better microphone|Some do|Built-in mic, adapters available|
+|Changing settings|Lots of manual control|Lots of control|Varies by phone and app|
+|Always with you|No|Sometimes|Yes|
+> The table is a starting point for your discussion, not a list of facts about every model. Check the specifications of the cameras you can actually use.
+@show
+- Talk your leader through the differences, using cameras you've tried if you can.
+@src Scouts: Photographer activity badge | https://www.scouts.org.uk/scouts/activity-badges/photographer/

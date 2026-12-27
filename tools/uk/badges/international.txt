@@ -1,0 +1,82 @@
+@badge international | International | Scouting is worldwide: learn its story, try a craft from another country, say hello in another language and connect with Scouts abroad.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M4 9h16M4 15h16M12 3.5c-2.4 2.6-3.5 5.4-3.5 8.5s1.1 5.9 3.5 8.5c2.4-2.6 3.5-5.4 3.5-8.5S14.4 6.1 12 3.5z"/>
+@version Follows the International badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world
+@card Quiz on World Scouting, try a craft from another country, learn some phrases and join JOTA-JOTI or a link.
+@official https://www.scouts.org.uk/scouts/activity-badges/international/
+@notice **Part 4 is the one to plan early.** JOTA-JOTI happens once a year in October, international camps need booking, and a link with Scouts in another country takes time to set up. Talk to your leader.
+@intro **You may already know more than you think.** Scouts in your Troop may have family, languages or traditions from other countries. If they'd like to share, they can be great teachers. Nobody has to.
+@intro **Respect, not costume.** When you try a craft or tradition from somewhere else, find out what it means to the people it comes from, and treat it with respect. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | World Scouting | Where it started, and what it does now.
+
+@item 1 | The World Scout Movement
+@todo find out about the history of the World Scout Movement and what it does today, then take part in a team quiz in your Troop and talk about what World Scouting could do in the future.
+## Key dates
+|When|What|
+|1 to 8 August 1907|Robert Baden-Powell runs an experimental camp for 20 boys on Brownsea Island in Dorset, in four patrols|
+|1908|Scouting for Boys is published. It has since sold over 100 million copies|
+|1910|The Girl Guides start, led by Baden-Powell's sister Agnes|
+|1920|The first World Scout Jamboree is held in London, and the Boy Scouts International Bureau is set up there|
+|8 January 1941|Baden-Powell dies, aged 83. His last message asks Scouts to "try and leave this world a little better than you found it"|
+## World Scouting today
+- The World Organization of the Scout Movement (WOSM) links the national Scout organisations. Its World Scout Bureau has its central office in Geneva, Switzerland.
+- There are more than 50 million Scouts, young people and adults, in 216 countries and territories. 174 countries have a recognised national Scout organisation.
+- The World Scout Conference, Scouting's "general assembly", meets every three years.
+- World Scout Jamborees happen every four years. The 26th is in Gdańsk, Poland, from 30 July to 8 August 2027.
+!play uk-in-history
+!play uk-in-today
+@show
+- Take part in a team quiz on World Scouting with your Troop. You could write some of the questions.
+- Talk about what you think World Scouting could do in the future.
+@src Scouts: Brownsea Island, trialling Scouting | https://scouts.org.uk/about-us/our-history/our-online-exhibitions/the-early-days-of-scouting/brownsea-island-trialling-scouting
+@src World Scouting: Scouting's history | https://www.scout.org/node/4843
+@src Scouts: World Scouting (programme guidance) | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/world-scouting/world-scouting/
+@src 26th World Scout Jamboree: dates | https://www.jamboree2027.org/stories/jamboree-dates/
+
+@section 2 | A craft from another country | Make something, and learn its story.
+
+@item 2 | Traditional craft or creative activity
+@todo take part in a traditional craft or creative activity from another country.
+The official page gives ideas like hieroglyphics, Chinese calligraphy, traditional dress or masks, musical instruments, leatherwork, jewellery and accessories, or woodcraft.
+- Choose a country and a craft. Find out what it's used for, who traditionally makes it, and whether it has a special meaning.
+- Some things, like religious objects or sacred dress, aren't meant to be copied for fun. If you're not sure, ask someone from that culture, or choose something else.
+- Learn from a good source: a person who practises it, a museum, or a reputable cultural organisation.
+@show
+- Make or try the craft or creative activity with your Troop, and tell others where it comes from and what it means.
+@discuss what you learnt about the people behind the craft, not just how to make it.
+
+@section 3 | Another language | Introduce yourself and get by.
+
+@item 3 | Introduce yourself in another language
+@todo in a language that isn't your own, introduce yourself and say a few basic, useful everyday phrases.
+- Hello. My name is... I am ... years old. I live in... I'm a Scout.
+- Useful phrases: please, thank you, yes, no, where is...?, how much is it?, I don't understand, goodbye.
+- If someone in your Troop speaks another language, ask if they'd like to help. Learning a little of a classmate's or neighbour's language is a kind thing to do.
+- Practise out loud. Record yourself, or practise with a partner.
+!play uk-in-phrase
+@show
+- Introduce yourself and use your phrases in a real or role-played conversation, without reading them.
+
+@section 4 | Connect | JOTA-JOTI, an international camp, or a link abroad.
+
+@item 4 | Take part and report back
+@todo take part, on your own or with your Troop, in one of these, then tell other Scouts about it: JOTA-JOTI, an international camp in the UK or abroad, or a link with Scouts in another country.
+## JOTA-JOTI
+- Jamboree On The Air and Jamboree On The Internet is the world's largest digital and radio Scout event. It's free.
+- It's always on the third weekend in October. More than two million Scouts from over 170 countries take part.
+## International camp
+- Some camps in the UK welcome Scouts from many countries, and UK Scouts go to camps abroad, like World Scout Jamborees.
+## A link
+- Your Group could link with a Group in another country: swapping letters, videos, badges or video calls.
+## Staying safe
+- Follow your leader's online safety rules: share first names only, keep personal details private, and only use the platforms your leader has set up.
+- Report anything that makes you uncomfortable to your leader.
+## Report back
+- A short talk, slides, a display of badges and photos, or a video for your Troop.
+!play uk-in-joti
+@show
+- Take part in JOTA-JOTI, an international camp, or a link with Scouts abroad.
+- Report back to other Scouts about what you did and learnt.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/

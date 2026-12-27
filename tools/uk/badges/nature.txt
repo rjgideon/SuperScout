@@ -1,0 +1,150 @@
+@badge nature | Nature | Get outside, find and record the plants and animals that live there, dig deeper into one of them, share what you learn and think about how people help or harm wildlife.
+@icon <path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>
+@version Follows the Nature badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors world
+@card Explore a wild place, record what lives there, find out more about one thing and share it.
+@official https://www.scouts.org.uk/scouts/activity-badges/nature/
+@notice **What reading can't do for you.** The visit, the recording and the sharing are things you do. Go with your leader or Troop, to somewhere your leader has checked is safe.
+@notice **New requirements.** This guide follows the updated Nature badge. The official page says Scouts already working on the older requirements can carry on with them until the end of 2026. Check with your leader which set you're using.
+@intro **Pick your place.** A wood, a park, a nature reserve, a beach, a riverbank, a churchyard or even your meeting place's grounds can all work. You can do it in one day trip, over several visits, or as part of a hike or expedition.
+@intro **Take a notebook or a phone.** Writing or photographing what you find as you go is easier than trying to remember it later.
+@intro **Adapting the badge.** The official page says requirements can be adapted to suit each young person's abilities, including for additional needs and neurodiversity. Talk to your leader about what would work for you.
+
+@section 1 | Explore and record | Visit a wild place and record what lives there.
+
+@item 1 | Visit, identify and record
+@todo visit a suitable, safe place to explore nature. Identify different plants and animals there and keep a record of what you find.
+## Before you go
+- Agree the place and the plan with your leader. Check the weather, and tide times if you're on the coast.
+- Tell someone where you're going and when you'll be back. Phone signal can be poor in the countryside.
+- Take water, layers, a waterproof, and anything that helps you look: a hand lens, binoculars, a field guide or an ID app.
+## What a good record has
+The National Biodiversity Network says every wildlife record needs four things:
+|What|Example|
+|**What** you saw|Common frog|
+|**Where** you saw it|The pond at the north end of the park|
+|**When**|27 December 2026, about 2 pm|
+|**Who** recorded it|Your name, or your patrol's|
+Add extra detail if you can: how many, what it was doing, and a photo or sketch.
+## Ways to look
+- **Sit still for ten minutes** and list everything you see and hear. Birds come back when you're quiet.
+- **Look low:** under leaves, on tree bark, in long grass. Put logs and stones back the way you found them.
+- **Look high:** in the treetops and the sky.
+- **Use your ears:** birdsong, grasshoppers, running water.
+- Don't pick wild flowers or take animals away. Photograph or sketch them instead.
+You can share your records with iRecord or iNaturalist UK, where they can reach national recording schemes and local record centres. Ask a parent or carer before you set up an account.
+!play uk-na-record
+@show
+- Visit your chosen place with your Troop or leader, identify as many plants and animals as you can, and keep a record with what, where, when and who.
+- Practise making records in your local park or garden before the main visit.
+@src National Biodiversity Network: start recording wildlife | https://nbn.org.uk/record-share-explore-data/start-recording-wildlife/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 2 | Care for the place | Plan to protect, care for and respect it.
+
+@item 2 | Plan how you'll protect the environment
+@todo before your visit, plan how you'll protect, care for and respect the environment, avoid disturbing wildlife and the local community, and help look after the place.
+The Countryside Code is a good checklist. It has three parts: respect everyone, protect the environment, and enjoy the outdoors.
+## Respect everyone
+- Leave gates and property as you find them. Farmers open and close gates for a reason.
+- Don't block gateways or driveways, and leave room for emergency vehicles.
+- Stay on marked paths, even if they're muddy, unless there's wider access.
+## Protect the environment
+- Take your litter home and leave no trace. Dropping litter is a criminal offence.
+- Don't disturb wildlife, including birds that nest on the ground.
+- Give animals plenty of space and don't feed livestock, horses or wild animals.
+- Only have barbecues or fires where signs say you can. If you see an unattended fire, call 999.
+- Keep dogs under control and in sight, and bag and bin dog poo.
+## Help the place
+- Pick up litter you find (wear gloves, and leave anything sharp or dangerous for an adult).
+- Report damage or problems to the site's owner or ranger.
+- Join in with any work the site is doing, like a litter pick or path clearing.
+!play uk-na-code
+@show
+- Write a short plan with your patrol, covering how you'll avoid disturbing wildlife and people, and one way you'll help the place. Follow it on the visit.
+@discuss what would make local people glad to see your Troop arrive, and what might annoy them.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 3 | Find out more | Dig deeper into one thing you found.
+
+@item 3 | Research something you discovered
+@todo pick one plant, animal or other natural thing from your visit and find out more about it.
+It could be a plant, a bird, an insect, a fish or another animal, a type of habitat, or something like the soil, rocks or a waterfall. Choose something that made you curious.
+## Questions to answer
+- What is it called, and how can you tell it apart from things that look similar?
+- Where does it live, and what does it need: food, shelter, water, light?
+- What eats it, and what does it eat or rely on?
+- How does it change through the year?
+- Is it common or rare, and is it doing well or struggling?
+## Where to look
+- Field guides and ID apps.
+- Websites of trusted nature organisations, like the Woodland Trust, the RSPB, the Wildlife Trusts or the Natural History Museum.
+- People: a ranger, a local wildlife group, a librarian, or an adult who knows the subject.
+- Go back and watch it again. Your own observations count.
+Write down where each fact came from, so you can check it later.
+@show
+- Find out about your chosen thing, using at least two different sources, and make notes you can talk through with your leader.
+@discuss how you'd check whether a fact you found online is true.
+
+@section 4 | Share it | Tell someone else what you've found out.
+
+@item 4 | Share what you've learned
+@todo share what you discovered and learned with someone else.
+The official page gives lots of choices. Pick the one that suits you:
+|Way to share|Tips|
+|A short talk or presentation|Three main points, a picture, and a question for the audience|
+|Lead an activity or nature walk|Plan the route, the stops and what to look for at each|
+|Make some art|A drawing, painting, model or collage, with a label that explains it|
+|Record a video or podcast|Keep it short; check before filming anyone or anywhere|
+|Design a poster or leaflet|A big headline, a clear picture, a few facts|
+|Write a poem|Use what you saw, heard and felt|
+|Perform a short play|With your patrol, act out a food chain or a day in the life of an animal|
+Your audience could be your patrol, a younger section like Cubs or Beavers, your family or your school.
+@show
+- Share what you learned with someone else in the way you chose, and show your leader how you did it.
+@discuss what would make a group of Beavers excited about the thing you studied.
+
+@section 5 | People and wildlife | How what we do helps or harms nature.
+
+@item 5 | Explore how human activity affects wildlife
+@todo find out how people's actions or the way land is managed affect wildlife, at your chosen place or more widely.
+## The big picture
+The State of Nature 2023 report, from a group of UK wildlife organisations, found that:
+- UK wildlife has declined by **19% on average** since monitoring began in 1970.
+- About **1 in 6** of the species assessed are at risk of being lost from Great Britain.
+- Turning wild land into intensive farmland is the biggest cause of wildlife loss on land.
+## Things that can harm wildlife
+- Losing habitat to building, roads or farming.
+- Pollution in rivers, the sea and the air.
+- Litter, which can trap or be eaten by animals.
+- Disturbance, like trampling, dogs off leads in nesting season, or noise.
+- Wildfires, most of which are started by people.
+## Things that help
+- Protecting and joining up habitats, like hedges, ponds and woods.
+- Planting native trees and wildflowers.
+- Managing land for wildlife: leaving field edges, cutting hedges outside nesting season.
+- Local groups, charities and volunteers who survey, restore and protect places.
+## At your place
+Ask: who owns or looks after it? Is it managed for wildlife, people, farming, or all of them? What signs of people did you see, good and bad? Is there a local group that works there?
+!play uk-na-help
+@discuss one thing at your chosen place that helps wildlife, and one thing that harms it.
+@src Natural History Museum: one in six species at risk in Great Britain | https://www.nhm.ac.uk/discover/news/2023/september/one-in-six-species-at-risk-of-going-extinct-in-great-britain.html
+@src Forest Research: wildfire | https://www.forestresearch.gov.uk/climate-change/risks/wildfire/
+@src GOV.UK: hedgerow management rules for cutting and trimming | https://www.gov.uk/guidance/hedgerow-management-rules-cutting-and-trimming
+
+@section 6 | What next? | Think about your time in nature and choose your next step.
+
+@item 6 | Reflect and choose one thing to do next
+@todo think about what you thought and felt during your time in nature, then decide on one thing you'd like to do next.
+## Think back
+- What surprised you?
+- When did you feel most relaxed, excited or curious?
+- What would you like to see again, or in a different season?
+## Choose a next step
+- **Connect more:** grow plants from seed, start a nature diary, or spend time outdoors each week.
+- **Learn more:** take on another badge, learn birdsong or join a recording project.
+- **Help nature:** join a local conservation project, or start one with your patrol, like a bug hotel, a wildflower patch or a litter pick.
+Write your choice down with a date to start, and tell your leader.
+!play uk-na-next
+@discuss the one thing you'll do next, and who could do it with you.

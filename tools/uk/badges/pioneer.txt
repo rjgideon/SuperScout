@@ -1,0 +1,174 @@
+@badge pioneer | Pioneer | Rope, spars and teamwork: knots, lashings, whippings and splices, then building something real indoors and outdoors.
+@icon <path d="M5 20L12 4l7 16M7.5 14h9"/><path d="M10.5 7.5l3 1.5M10.5 9l3-1.5"/>
+@version Follows the Pioneer badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card Tie six knots and three lashings, whip and splice a rope, use levers, then build indoors and out.
+@official https://www.scouts.org.uk/scouts/activity-badges/pioneer/
+@notice **What reading can't do for you.** Knots, lashings, splices and structures are learned with real rope in your hands, and every structure is built and checked with your leaders. Never climb on or load a structure until a leader says it's safe.
+@intro **Three parts.** Part 1 is two group projects: one indoors and one outdoors. Part 2 is rope care and safety. Part 3 is six knots and three lashings you can name and tie.
+@intro **Learn the knots first.** The lashings start and finish with knots, and the projects use the lashings. Start with part 3, then part 2, then build.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person. If you have a disability or health condition, talk with your leader about which jobs on a project suit you.
+
+@section 1 | Two projects | One indoors, one outdoors, as part of a team.
+
+@item 1a | An indoor pioneering project
+@todo with your group, take part in an indoor pioneering project, such as a model catapult or a chariot.
+- A model project can use thin dowels or garden canes and string. The Scouts' lashing guide even suggests cardboard tubes for learning.
+- For a catapult, only launch soft things, like sponges or paper balls, and never aim at people.
+- For a chariot, check every lashing before anyone rides or pulls.
+@show
+- Help plan and build an indoor project with your group. Tie at least one of the lashings yourself, and explain to your leader how the structure works.
+
+@item 1b | An outdoor pioneering project
+@todo with your group, take part in an outdoor pioneering project, such as a monkey bridge, a raft or a parallel runway.
+- The official page gives a monkey bridge, a raft or a parallel runway as examples. The Scouts' pioneering guidance also mentions swings, camp gateways, tables and benches.
+- A raft is also a water activity, so your leaders plan the water safety side too.
+## Planning the build
+1. Draw it first and list every spar and rope.
+2. Check the poles are in good condition, free of damage and rot, and the ropes have no damage in the middle.
+3. Give everyone a job: lashing, holding, fetching, checking.
+4. Build on the ground where you can, then raise it together.
+5. Have a leader check it before anyone goes on it.
+6. Take it down carefully so no part falls or collapses, with plenty of people.
+!play uk-pi-safe
+@show
+- Help build an outdoor project with your group, tying lashings yourself, and help take it down safely afterwards.
+- Practise the lashings on short spars first.
+@src Scouts: pioneering guidance | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/safe-pioneering
+@src Scouts: pioneering safety tips | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/safe-pioneering/safety-tips/
+@src Scout Adventures: lashings guide | https://prod-cms.scouts.org.uk/media/2710/scout-adventures-lashings-guide.pdf
+
+@section 2a | Whipping or sealing | Stop the rope end fraying.
+
+@item 2a | A whipping or a safe rope sealing
+@todo show the right way to do a whipping, or to seal a rope end safely.
+A whipping binds the end of a rope with thin cord or thread so it can't unravel.
+- **Common or West Country whipping:** a good one to learn first. The West Country whipping is a row of half knots tied on alternate sides of the rope.
+- **Sailmaker's whipping:** the most secure, and easiest on three-strand rope.
+- Wrap a piece of masking tape round the rope where you want the whipping to finish, so you know when to stop.
+- Keep practice sessions short. Pulling whippings tight is hard on the hands.
+## Heat sealing
+- Only works on synthetic rope: the end is melted so the fibres fuse.
+- Done badly, it leaves a hard, sharp end that can cut a hand when a rope is pulled through it.
+- Sealed ends crack and break up with use, so whipping or splicing is usually better. Heat sealing's only real advantage is speed.
+- Only seal rope with a leader there, and let the end cool fully before touching it.
+!play uk-pi-rope
+@show
+- Whip the end of a real rope with a common or West Country whipping, and show your leader it doesn't slip off when you tug it.
+@src Scouts: Whipping into shape activity | https://scouts.org.uk/activities/whipping-into-shape
+@src Scouts: create a DIY survival kit (melted cord is hot) | https://www.scouts.org.uk/activities/create-a-diy-survival-kit/
+
+@section 2b | A splice | Weaving a rope into itself.
+
+@item 2b | Make a splice
+@todo show the right way to make a splice.
+Splices work on three-strand rope. The strands are unlaid (untwisted), then tucked back over and under the strands of the rope.
+## Back splice
+1. Unlay the end of the rope and keep hold of the strands.
+2. Tie a **crown knot**: each strand passes over its neighbour, turning the ends back towards the rope. Pull it tight.
+3. Tuck each strand over one strand of the rope and under the next. Do one strand at a time.
+4. Do about three full rounds of tucks. A back splice carries no load, so three is enough.
+5. Trim the ends and roll the splice under your foot to smooth it.
+- A back splice is quick and needs no tools, but it's bulky and won't run through pulleys. A whipping is the longer-term fix.
+## Eye splice
+A loop spliced into the end of a rope, tucked into the rope's own strands. Once you can do a back splice, ask your leader to show you this one.
+@show
+- Make a back splice on three-strand rope and show your leader that the strands are tucked over one, under one.
+@src Animated Knots: back splice | https://www.animatedknots.com/back-splice-knot
+@src Scouts: Whipping into shape activity (back and eye splices) | https://scouts.org.uk/activities/whipping-into-shape
+
+@section 2c | Coiling and storing | So the next person can use it.
+
+@item 2c | Coil and store a rope
+@todo show how to coil a rope and store it properly.
+- Coil or hank rope before you store it, so it doesn't tangle.
+- Long ropes can be wound onto a spool, "like a giant sewing thread". Harder to carry, but it won't tangle.
+- Check ropes as you coil them. Set aside a rope with a damaged end for whipping or splicing.
+- A rope damaged in the middle shouldn't be used. It can be cut in half and the new ends sealed.
+- Tidy ropes and spars away after use. Left lying around, they trip people up.
+@show
+- Coil a long rope neatly, tie it off so it holds, and put it away where it belongs. Show your leader how you checked it for damage.
+@src Scouts: Rope spaghetti activity | https://www.scouts.org.uk/activities/rope-spaghetti/
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@section 2d | Levers | Moving heavy things the smart way.
+
+@item 2d | Use levers to move heavy things
+@todo show how to use levers to pull out objects or move heavy weights.
+A lever turns on a **pivot** (also called a fulcrum). The force you put in is the **effort**. The force it gives out on the thing you're moving is the **load**. A lever can turn a small force into a bigger one.
+- Put the pivot close to the load and push on the far end of the lever. The longer your side, the less effort you need.
+- Use a strong, sound spar as the lever and a solid log or block as the pivot.
+## In pioneering
+- **Pulling a stake out:** put a block next to the stake, tie the stake to the lever near the block, and push down on the far end.
+- **Lifting a heavy log** to slide a roller or spar under it: pivot close to the log, lever under it, push down gently.
+!never lift or move heavy or awkward things alone. Get help, or break them into smaller parts. Keep feet and fingers out from under anything you're lifting.
+!play uk-pi-lever
+@show
+- With your leader, use a spar and a block to lift one end of a heavy log, or to pull out a stake, and explain where the pivot, effort and load are.
+@src Oak National Academy: levers lesson | https://www.thenational.academy/teachers/lessons/levers
+@src Scouts: Knot your average pioneer activity (lifting safety) | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@section 2e | Being safe | And why it matters.
+
+@item 2e | Safety in pioneering projects
+@todo show you can be safe in pioneering projects, and explain why it matters.
+Structures can carry people and heavy loads. When they fail, people fall or get hit.
+- Check spars are free of damage and rot, and ropes are in good condition.
+- Look up before building tall: trees and overhead cables.
+- Take care with long poles, especially sharp ends, and carry long or heavy spars with others.
+- Ropes stretch overnight and go slack. Check every lashing in the morning.
+- Every structure has a limit. One built for four people at a time could fail with 25 on it. No group photos on it.
+- Think about who's using it when it's left. Secure it or take it down.
+- Never leave a rope tied round a branch because the knot won't undo. It's a strangling hazard.
+- Ropes and spars at night are trip hazards. Mark them or move them.
+@show
+- On your outdoor project, run the safety check with your leader before anyone uses it, and explain each check.
+@discuss what could happen if a structure built for four held the whole Troop for a photo.
+@src Scouts: pioneering safety tips | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/safe-pioneering/safety-tips/
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@section 3 | Knots and lashings | At least six knots and three lashings.
+
+@item 3a | Six pioneering knots
+@todo name and tie at least six knots that are useful in pioneering.
+|Knot|What it's for|
+|Clove hitch|Fixes a rope to a pole. Often starts a lashing. It can slip, so don't rely on it alone|
+|Timber hitch|Starts some lashings, and drags or lifts a log. Holds well under strain|
+|Round turn and two half hitches|Fixes a rope to a pole or ring, such as a guy line or an anchor|
+|Reef knot|Joins two ends of the same size rope. Not for joining ropes under strain|
+|Sheet bend|Joins two ropes of different thickness|
+|Figure of eight|A stopper knot that won't jam. Doubled, it makes a loop|
+|Bowline|A loop that won't slip. Important in rescue|
+|Highwayman's hitch|Holds when you pull the standing end, and releases when you pull the working end|
+|Midshipman's hitch|An adjustable hitch for guy lines|
+!play uk-pi-knots
+@show
+- Tie six of these knots from memory in front of your leader, and say what each is for.
+@src Scout Adventures: simple knots guide | https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@item 3b | Three pioneering lashings
+@todo name and tie at least three lashings that are useful in pioneering.
+|Lashing|What it does|
+|Square|Holds two spars that cross at an angle, so they don't slide over each other|
+|Diagonal|Pulls two crossing spars together so they don't spring apart, like the cross-brace of a frame|
+|Sheer|Joins two spars into a longer one, or makes sheer legs (an upside-down V)|
+|Figure of eight (round or tripod)|Brings three spars together for a tripod|
+|West Country|Fixes two overlapping spars firmly, such as a flagpole|
+|Floor|Makes a tabletop or raft floor without lashing every pole separately|
+## Diagonal lashing
+1. Start with a timber hitch around both spars, across the diagonal.
+2. Wrap at least three turns around both spars, the same way as the timber hitch.
+3. Wrap at least three more turns the other way, so the turns cross in an X.
+4. Frap: take the rope round between the spars three or four times to pull the joint tight.
+5. Finish with a clove hitch on the handiest spar.
+## Tips for every lashing
+- Start with a clove hitch or timber hitch, and finish with a hitch that can't slip round the spar.
+- Frapping turns go between the spars and pull everything tight.
+- For tripods and sheer legs, leave enough play for the legs to spread into a solid base.
+!play uk-pi-diag
+@show
+- Tie three different lashings on real spars, check them with your leader, and say where you'd use each in a project.
+@src Scout Adventures: lashings guide | https://prod-cms.scouts.org.uk/media/2710/scout-adventures-lashings-guide.pdf
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer

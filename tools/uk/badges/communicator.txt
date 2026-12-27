@@ -1,0 +1,166 @@
+@badge communicator | Communicator | Present something you care about, listen well, send messages over a distance, try accessible communication, and pick three more ways to get your message across.
+@icon <path d="M4 5.5h11a1.5 1.5 0 0 1 1.5 1.5v6a1.5 1.5 0 0 1-1.5 1.5H9l-3.5 3v-3H4A1.5 1.5 0 0 1 2.5 13V7A1.5 1.5 0 0 1 4 5.5z"/><path d="M19 9.5h1a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5h-.5V20l-3-2.5h-4"/>
+@version Follows the Communicator badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills creative
+@card Give a talk, practise active listening, signal over a distance and try BSL, Makaton or Braille.
+@official https://www.scouts.org.uk/scouts/activity-badges/communicator/
+@notice **These are the new requirements.** The official page says Scouts already working on the earlier version can carry on with it until 31 August 2027. Check with your leader which one you're doing.
+@intro **JOTA-JOTI is a great chance.** Jamboree On The Air and Jamboree On The Internet happen on the third weekend of October every year, and they can cover several parts at once.
+@intro **Communication looks different for everyone.** Some people talk, some sign, some type, some use symbols. The official page says active listening will look different for each person, and the badge can be adapted to suit each young person.
+
+@section 1 | Present | Share something you care about.
+
+@item 1 | Give a presentation
+@todo present something you're interested in or care about, in a way you choose, then think about what went well and what you'd change next time.
+## Choose how
+- A talk, a slide show, a video, a poster with a short talk, or a demonstration. Alone or with friends. You choose the audience.
+## Make it work
+1. Pick one main message. What should people remember?
+2. Plan a start that grabs attention, three or so key points, and a clear finish.
+3. Use pictures, objects or a short demo. Keep slides to a few words each.
+4. Include everyone: big clear text, captions on videos, describe pictures out loud, and face the audience so people can lip-read.
+5. Practise out loud, and time it.
+## Afterwards
+- What went well? What would you change? Ask a friend or your leader for one thing they liked and one tip.
+!play uk-co-talk
+@show
+- Give your presentation, talk or video to the audience you chose.
+- Afterwards, tell your leader what went well and what you'd change.
+
+@section 2 | Active listening | Show people you're really listening.
+
+@item 2 | Practise active listening
+@todo find out what active listening is and practise it in a game, activity or challenge.
+Active listening means paying full attention to someone and showing that you've understood.
+- Show you're listening in a way that works for you and them, like facing them or making eye contact. Not everyone finds eye contact comfortable, and that's fine.
+- Don't interrupt. Let them finish.
+- Ask questions about what they said.
+- Sum up what you heard: "So you're saying..." Then check you got it right.
+- Put your phone away.
+Try it in a debate, a forum, or while listening to a visitor or another Scout's talk.
+!play uk-co-listen
+@show
+- Take part in a listening game, debate or talk, and use at least three active listening skills. Afterwards, sum up what the speaker said.
+@src Scouts: how are you, times two (active listening activity) | https://scouts.org.uk/activities/how-are-you-times-two
+
+@section 3 | Messages over a distance | Radio, Morse, semaphore and more.
+
+@item 3 | Send and receive over a distance
+@todo use a traditional method, like radio, Morse code or semaphore, to send and receive messages over a distance. A wide game, scavenger hunt or hike works well.
+## Morse code
+- Letters and numbers are made of dots (short) and dashes (long). You can send them with a torch, a whistle, a buzzer, by tapping or clapping.
+- SOS, the best-known distress signal, is dot dot dot, dash dash dash, dot dot dot.
+## Semaphore
+- A signaller holds two flags, usually split diagonally into red and yellow halves. Each arm position spells a letter.
+- It needs daylight and a clear view. At night, swap the flags for torches or glow sticks.
+## Radio
+- Walkie-talkies make a good start. Say who you're calling and who you are, keep it short, say "over" when you've finished, and "out" at the end.
+- Spell tricky words with the phonetic alphabet (see part 5).
+!play uk-co-morse
+@show
+- Send a message to someone out of earshot using Morse, semaphore or radio, and receive one back. Check what was received matches what was sent.
+- Practise the letters in pairs at your meeting place first.
+@src Scouts: Inspector Morse code activity | https://scouts.org.uk/activities/inspector-morse-code
+@src Scouts: practise semaphore signalling | https://scouts.org.uk/activities/practice-semaphore-signalling
+
+@section 4 | Accessible communication | Ways more people can join in.
+
+@item 4 | Try accessible communication
+@todo learn about accessible communication and try out one method with some simple practical examples.
+|Method|What it is|Try|
+|British Sign Language (BSL)|A full language using hands, face and body. The law recognises it as a language of England, Wales and Scotland|Greetings, your name with the finger-spelling alphabet, thank you|
+|Makaton|Signs and symbols, used alone or alongside speech, by children and adults with communication or learning difficulties and the people around them|Your Promise in Makaton|
+|Braille|A code of raised dots read by touch, based on six dots in two columns of three|Write your name or a short word in Braille|
+|Easy Read|Short, simple sentences with a picture beside each one, in big, clear text|Turn your Troop's kit list or a camp notice into Easy Read|
+- Learn from a proper source: a deaf-led BSL class or video, the Makaton charity's resources, or the RNIB.
+- If someone in your Troop uses one of these, ask if they'd like to help teach it. Don't assume.
+!play uk-co-access
+@show
+- Use your chosen method for real: sign some greetings, say your Promise in Makaton, write words in Braille, or make an Easy Read sheet. Show your leader.
+@src legislation.gov.uk: British Sign Language Act 2022 | https://www.legislation.gov.uk/ukpga/2022/34
+@src Makaton: about Makaton | https://makaton.org/aboutMakaton
+@src RNIB: what is braille? | https://help.rnib.org.uk/help/daily-living/what-is-braille
+@src AbilityNet: what is Easy Read? | https://abilitynet.org.uk/factsheets/what-easy-read
+
+@section 5 | Choose three | Pick three of nine activities.
+
+@item 5a | A new language
+@todo learn some everyday phrases in a language you don't already speak, maybe one that would help at an international Scout event or trip.
+- Hello, goodbye, please, thank you, my name is..., where is the toilet?, I'm a Scout.
+- Ask someone who speaks it, or use a reputable course, to check how to say them.
+@show
+- Use your phrases in a real or role-played conversation.
+
+@item 5b | Amateur radio
+@todo find out about amateur radio. You could visit a local amateur radio station.
+- Anyone can listen to amateur radio, but you need a licence to transmit. It takes a short course and a simple exam, and the first level can be studied in a weekend.
+- The Radio Society of Great Britain runs the exams with radio clubs around the UK, so a local club is a good place to start.
+@src RSGB: getting started in amateur radio | https://rsgb.org/main/get-started-in-amateur-radio/getting-started-introduction
+
+@item 5c | JOTA-JOTI
+@todo take part in Jamboree On The Air (JOTA) or Jamboree On The Internet (JOTI).
+- It's run by the World Organization of the Scout Movement and is the world's largest digital and radio Scout event. More than two million Scouts take part each year.
+- It's always on the third weekend in October. In 2026 it ran from 16 to 18 October.
+- Follow your leader's online safety rules: share first names only, and never arrange to meet anyone.
+@show
+- Take part with your Troop and talk to Scouts in other places by radio or online.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+
+@item 5d | The phonetic alphabet
+@todo learn the ICAO/NATO phonetic alphabet, and find out why it's useful and who uses it.
+Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
+- On a crackly radio or phone, B, D, P and T sound alike. A whole word for each letter can't be mixed up.
+- It was agreed in 1956 by the body that runs world civil aviation (ICAO) and by NATO, and later adopted by the International Telecommunication Union. Pilots, armed forces and radio users around the world use it.
+!play uk-co-phonetic
+@show
+- Spell your name and your Scout Group's name using the phonetic alphabet, without looking.
+@src NATO: the phonetic alphabet | https://www.nato.int/cps/en/natohq/declassified_136216.htm
+
+@item 5e | Body language
+@todo explore how non-verbal communication, like body language, can help you communicate.
+- Facial expressions, gestures, posture and tone of voice all add meaning.
+- Try saying "That's great" in three different ways. How does the meaning change?
+- Gestures mean different things in different countries and cultures, and some people don't use or read body language in the usual ways. Ask rather than assume.
+@show
+- Play a miming game or act out a short scene without words, then talk about what helped people understand.
+
+@item 5f | Assistive technology
+@todo find out about a technology or tool that helps people communicate, like text-to-speech, hearing loops or symbol apps.
+- A **hearing loop** sends sound as a magnetic signal. A hearing aid on its "T" (telecoil) setting picks it up and turns it back into sound. Look for the blue sign with an ear and a T.
+- **Text-to-speech** reads text aloud. **Speech-to-text** turns spoken words into captions.
+- **Symbol communication apps** let someone tap pictures to build a sentence the device says aloud.
+- People with hearing or speech difficulties can register with emergencySMS to contact 999 by text.
+@src RNID: hearing loops | https://rnid.org.uk/information-and-support/technology-and-products/assistive-listening/hearing-loops/
+@src Ordnance Survey: mountain safety (emergencySMS) | https://osmaps.com/discover/guides/mountain-safety/
+
+@item 5g | Tracking signs
+@todo learn some common tracking signs and use them to follow a short trail or make one.
+- Common signs include straight ahead, turn left, turn right and don't go this way. Your leader will have the sign sheet your Troop uses.
+- Make signs from things like sticks, stones, leaves or chalk, and take them away afterwards.
+- Put signs where the next person will notice them, at every junction.
+@show
+- Lay a short trail with tracking signs for another patrol to follow, or follow theirs.
+@src YHA: tracking activity sheet | https://yha.org.uk/sites/default/files/media/document/tracking-activity-sheet.pdf
+@src Scouts: tracking activity | https://scouts.org.uk/activities/tracking
+
+@item 5h | Distress signals
+@todo find out about international distress signals.
+|Signal|Where|
+|Six long whistle blasts or torch flashes in a minute, then a minute's pause, repeated|Hills and mountains|
+|SOS in Morse: dot dot dot, dash dash dash, dot dot dot|Anywhere|
+|Mayday, on VHF channel 16|At sea, by radio|
+!911 or 112. In the hills, ask for the police, then Mountain Rescue. At the coast, ask for the Coastguard.
+- Know where you are. A grid reference helps rescuers find you.
+- Keep signalling until someone reaches you.
+!play uk-co-sos
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src British Mountaineering Council: mountain incidents, what to do | https://thebmc.co.uk/mountain-incidents-what-to-do
+@src RNLI: how to call for help at sea | https://rnli.org/safety/how-to-call-for-help-at-sea
+
+@item 5i | Write something
+@todo write a short piece: about something you've done, something you care about, or something creative.
+- A camp diary, a news report for your Group's newsletter, a poem, a story, a review or a letter.
+- Plan, write, then read it aloud to check it flows. Ask someone to read it and give you one tip.
+@show
+- Write your piece and share it with your leader or your Troop.

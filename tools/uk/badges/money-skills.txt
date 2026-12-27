@@ -1,0 +1,122 @@
+@badge money-skills | Money Skills | How money works online, how to budget and compare, how saving and borrowing work, and how to stay safe and feel OK about money.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M14.8 8.6c-.6-1-1.6-1.5-2.8-1.5-1.7 0-2.8 1-2.8 2.4v1.7c0 1.6-.6 3-1.8 3.9h8.4M8 12h5"/>
+@version Follows the Money Skills badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills world
+@card Budget smart, compare prices, learn saving and borrowing, and spot money scams.
+@official https://www.scouts.org.uk/scouts/activity-badges/money-skills/
+@notice **The official page suggests two activities for each part.** That gives you time to look at each topic from different angles. Ask your leader which activities your Troop will do.
+@intro **Money is personal.** Everyone's family has a different amount of money, and that's nothing to be embarrassed about. You never have to share how much you or your family have. Use made-up numbers in activities if you'd rather.
+@intro **UK facts, checked.** Money rules change. The facts here come from MoneyHelper (the government-backed money guidance service), the Bank of England, GOV.UK and other UK organisations, checked in December 2026.
+@intro **The badge was made with Young Enterprise,** a financial education charity, according to the official page. It can be adapted to suit each young person.
+
+@section 1 | Money online | Banking apps, digital money, staying safe and money in games.
+
+@item 1 | How money is used online
+@todo find out about online banking, digital money such as cryptocurrencies, how to keep your money safe, and how money works in games.
+## Online banking
+- A current account is an everyday account for money in and out. You can usually manage it online or in an app at any time.
+- Accounts for under-18s don't have an overdraft, and a parent or carer may need to give permission to open one or to unlock a debit card.
+## Cryptocurrencies
+- The Bank of England calls them cryptoassets rather than currencies, because they "can't really be considered a legitimate form of money".
+- There's no central bank or government to step in if something goes wrong. If yours are stolen or lost, nobody is responsible for helping you get them back.
+- Their value can swing wildly. Between 2015 and 2024, Bitcoin once rose 22% in a single day and on another day fell 26%. The pound never moved more than 10% in a day. A cryptoasset's value could even fall to zero.
+## Keeping your money safe
+- Your bank will never ask for your PIN or online banking password. If someone does, it's a scam.
+- Use strong passwords and don't share them, not even with friends.
+- Check a website address starts with https and shows a padlock before you type card details. That alone doesn't prove a site is genuine, but its absence is a warning.
+## Money in games
+- Games often use their own currency, like gems, coins or bucks. It feels like play money, but you paid real money for it.
+- Loot boxes are paid-for surprises. The chance of getting a rare item is very low, and experts compare them to gambling.
+- Agree a spending limit with your parent or carer, use gift cards rather than saved card details, and check PEGI ratings, which flag in-game purchases.
+!play uk-ms-online
+@discuss a game you play. How does it try to get players to spend, and would you change anything about it?
+@src MoneyHelper: current accounts | https://moneyhelper.org.uk/en/everyday-money/banking/current-account
+@src Bank of England: what are cryptoassets? | https://www.bankofengland.co.uk/explainers/what-are-cryptocurrencies
+@src MoneyHelper: seven signs you're being scammed | https://www.moneyhelper.org.uk/en/blog/scams-and-fraud/seven-signs-youre-being-scammed
+@src Internet Matters: in-game spending | https://www.internetmatters.org/advice/by-activity/online-money-management-guide/in-game-spending/
+
+@section 2 | Budgeting and choices | Make your money go further.
+
+@item 2 | Budget and make smart choices
+@todo learn how to budget and choose well with your money: look at what everyday things cost, compare products at different prices, or plan an adventure that gets the best value.
+## A simple budget
+1. Write down your money in: pocket money, birthday money, earnings from jobs.
+2. Write down what you spend it on, for a week or a month.
+3. Split spending into needs (things you must pay for) and wants (things that would be nice).
+4. Decide how much to save each time money comes in, before you spend.
+5. Check back. Did you stick to it? What would you change?
+## Comparing prices
+- Look at the **unit price** on supermarket shelf labels: the price per 100 g, per kilo or per litre. A bigger pack isn't always cheaper.
+- Compare own-brand and big-brand products. Try them: can you tell the difference?
+- A "deal" is only a deal if you wanted the thing anyway.
+## Plan an adventure on a budget
+- Pick a day trip or camp and give your patrol a budget.
+- Compare travel options, food costs and entry prices. Find group or young person's discounts.
+- Keep receipts and compare what you planned with what you spent.
+!play uk-ms-budget
+@show
+- Plan a real budget: your own for a month, or a patrol trip or camp. Show your leader how you compared prices and what you chose.
+@discuss a time you bought something and later wished you hadn't. What would have helped you decide?
+
+@section 3 | Saving and borrowing | Bank accounts, debit and credit, and why payday loans are risky.
+
+@item 3 | How saving and borrowing work
+@todo find out how saving and borrowing work: look at different kinds of bank account, the difference between credit and debit, or the risks of payday loans.
+## Kinds of account
+|Account|What it's for|
+|Current account|Everyday money in and out, with a debit card|
+|Children's account|A current account for under-18s with no overdraft|
+|Savings account|Money you put aside. The bank pays you interest|
+- **Interest** is what a bank pays you for saving, or what you pay a lender for borrowing.
+- Money in UK banks, building societies and credit unions is protected by the Financial Services Compensation Scheme (FSCS) up to £120,000 per person per banking firm, if the firm fails.
+## Debit or credit?
+|Debit card|Credit card|
+|You spend your own money, straight from your account|You borrow from the card company and pay it back later|
+|No interest unless you go overdrawn|Interest if you don't pay the full balance each month|
+|Comes with a current account|Paying it off in full each month can help your credit score|
+## Payday loans
+- Payday loans are short-term loans meant for emergencies, and MoneyHelper calls them a costly way to borrow.
+- UK rules cap them: interest at 0.8% a day, late fees at £15, and you never pay back more than twice what you borrowed. On £100, that's up to £200.
+- Missed payments add charges and mark your credit file. Borrowing more to pay off a loan makes things worse.
+- If someone is struggling with debt, free and confidential help is available. MoneyHelper can point to it.
+!play uk-ms-borrow
+@q Your friend says a credit card is free money. What do you say?
+@a It's borrowed money. You have to pay it back, and if you don't pay the full amount each month you pay interest on top.
+@src MoneyHelper: current accounts | https://moneyhelper.org.uk/en/everyday-money/banking/current-account
+@src Bank of England: what is the FSCS? | https://www.bankofengland.co.uk/explainers/what-is-the-financial-services-compensation-scheme
+@src HSBC UK: credit cards vs debit cards | https://www.hsbc.co.uk/credit-cards/credit-cards-vs-debit-cards/
+@src MoneyHelper: payday loans, what you need to know | https://www.moneyhelper.org.uk/en/everyday-money/credit/payday-loans-what-you-need-to-know
+
+@section 4 | Money and wellbeing | Scams, fake reviews, and feeling OK about money.
+
+@item 4 | Money, feelings and staying safe
+@todo explore how money can affect how you feel: learn to spot scams, find out why false claims harm businesses, and find ways to stay safe, happy and healthy with money.
+## Spot a scam
+MoneyHelper lists warning signs, including:
+- Someone contacts you out of the blue.
+- You're being rushed to decide or pay now.
+- They ask for your PIN, password or bank details. Banks never ask for your PIN or online banking password.
+- The message is full of spelling mistakes.
+- The website doesn't have a secure https address.
+## What to do
+- Don't click links, open attachments or reply until you're sure. Tell a parent, carer or leader.
+- Forward scam texts to **7726** (it's free) and scam emails to report@phishing.gov.uk.
+- If someone has lost money: in England, Wales and Northern Ireland, report it to Report Fraud at reportfraud.police.uk or 0300 123 2040. In Scotland, call Police Scotland on 101.
+## False claims hurt everyone
+- Fake reviews mislead shoppers into buying things that aren't as good as they look.
+- Honest businesses get undercut by rivals who cheat. Since 6 April 2025, fake reviews have been banned in the UK, and websites must take steps to stop them.
+## Feeling OK about money
+- Money worries can affect your mood, and how you feel can affect how you spend. Plan ahead and set limits.
+- Not everything on social media is real. You don't have to keep up with anyone.
+- Suggest free things to do with friends.
+- Talk to someone you trust if money worries you. Childline is free and confidential for under-19s on 0800 1111.
+!play uk-ms-scam
+!play uk-ms-feel
+@discuss how adverts or influencers try to make you want things. How can you tell when something is an advert?
+@src MoneyHelper: seven signs you're being scammed | https://www.moneyhelper.org.uk/en/blog/scams-and-fraud/seven-signs-youre-being-scammed
+@src GOV.UK: avoid and report internet scams and phishing | https://www.gov.uk/report-suspicious-emails-websites-phishing
+@src Report Fraud: service goes live | https://www.reportfraud.police.uk/news/report-fraud-service-goes-live/
+@src GOV.UK: fake reviews and hidden fees banned | https://www.gov.uk/government/news/fake-reviews-and-sneaky-hidden-fees-banned-once-and-for-all
+@src YoungMinds: money and mental health | https://www.youngminds.org.uk/young-person/coping-with-life/money-and-mental-health
+@src MoneyHelper: money and mental health | https://www.moneyhelper.org.uk/en/blog/everyday-money/money-and-mental-health

@@ -1,0 +1,94 @@
+@badge lifesaver | Lifesaver | Help someone in trouble in the water without becoming a second casualty: shout, reach, throw, wade, a Royal Life Saving Society UK award, and what to do when a person or a pet falls through ice.
+@icon <circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M9.2 4l1.2 4.2M14.8 4l-1.2 4.2M9.2 20l1.2-4.2M14.8 20l-1.2-4.2"/>
+@version Follows the Lifesaver badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active skills
+@card Shout, reach, throw: rescue from the bank, earn an RLSS UK award, and know what to do on ice.
+@official https://www.scouts.org.uk/scouts/activity-badges/lifesaver/
+@notice **In-water skills are taught by qualified instructors only.** This page covers rescues from land and what to say to your leader. Swimming rescues, and anything in the pool for the RLSS UK award, happen with a qualified lifesaving teacher. Never go into the water or onto ice to practise.
+@intro **The golden rule: don't become a second casualty.** Water safety groups and fire services all say the same thing: call 999 and help from the bank. You can't see the hidden dangers under the water, and one person is easier to rescue than two.
+@intro **Part 2 is an award from the Royal Life Saving Society UK (RLSS UK).** Ask your leader where you can do it. Many leisure centres run lifesaving classes, and some Scout groups invite an RLSS UK trainer.
+@intro **"If you can, show."** Parts 1 and 3 ask you to explain, and to show if you can. Practise throws and reaches on dry land, on a playing field or at your meeting place. If you have a disability or health condition, talk to your leader: the official page says the badge can be adapted.
+
+@section 1 | Shout, reach, throw, wade | Rescue methods, safest first.
+
+@item 1 | Rescue from the water
+@todo explain, and show if you can, how you'd rescue someone from the water by shouting, reaching, throwing a buoyant aid, throwing a rope, and wading.
+Work down this list. Start with the safest method, and only move on if it won't work.
+!911 first, or get someone else to call while you help. At the coast, ask for the **coastguard**. Inland, ask for the **fire service**. Give an exact location: a what3words address helps in remote places.
+## 1. Shout
+- Call to them: tell them to stay calm, lie back and float like a **starfish**, with their airway clear. Floating buys time.
+- Tell them where to swim or to try to stand, if it's safe. Point to the nearest way out.
+- Shout for help from anyone nearby.
+## 2. Reach
+- Lie down or crouch low on the bank so you can't be pulled in.
+- Hold out something long and rigid: a pole, a branch, a paddle, a towel or a jacket.
+- If you feel yourself being pulled in, **let go**.
+## 3. Throw a buoyant aid
+- Throw something that floats: a lifebuoy, a football, a cool box, an empty plastic bottle with the lid on.
+- Throw it so it lands close to them, not on them, and tell them to hold on to it.
+## 4. Throw a rope or throw line
+- Hold the end of the line in your other hand. **Never wrap it round your hand**, and keep a low stance with firm footing, well back from the edge.
+- Shout to get their attention, then throw so the line lands **across their body**, beyond them if you can.
+- Tell them to grab the line, not the bag, and hold it across their chest while lying on their back.
+- Stay low and pull them in hand over hand. If you miss, pull the line back in and throw again.
+- When they reach the side, help them hold on and wait for help rather than trying to lift them out on your own.
+## 5. Wade
+Wading means walking into shallow water to get closer, so you can reach further. It's the last of these methods, because you're in the water too. The water safety advice we checked says **not to go into the water to rescue**, so wading is something to learn only with your lifesaving instructor, and only to explain unless they say otherwise.
+!never jump or swim in after someone. One person in the water is easier to rescue than two.
+!play uk-ls-order
+!play uk-ls-kit
+@show
+- On dry land, practise reaching to a partner lying on the grass, staying low so they can't pull you over.
+- Practise throwing a throw line or a rope to land across a target 8 to 10 metres away, then coil it and throw again.
+- Explain to your leader why you'd try each method in that order.
+@q Why lie down to reach?
+@a Your weight is low and spread out, so a panicking person can't pull you into the water.
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+@src Cheshire Fire and Rescue: what to do in a water emergency | https://www.cheshirefire.gov.uk/your-safety/water-safety/what-to-do-in-a-water-emergency/
+@src RNLI: how to use a throw bag | https://rnli.org/magazine/magazine-featured-list/2017/june/be-someones-lifeline-know-how-to-use-a-throw-bag
+
+@section 2 | An RLSS UK award | Reach the standard of one lifesaving award.
+
+@item 2 | RLSS UK Rookie Lifeguard or Survive and Save
+@todo reach the standard of one of these Royal Life Saving Society UK awards: Rookie Lifeguard Gold Level 1, or Survive and Save Silver Medallion.
+These are taught and assessed by qualified RLSS UK instructors, usually at a swimming pool. This page doesn't teach them, and nothing here replaces the course.
+- Ask your leader which one suits you, and where it's taught near you.
+- Your leisure centre's swimming team can often tell you about lifesaving classes.
+- Bring any certificate or award card to show your leader.
+@show
+- Take part in the RLSS UK course with a qualified instructor until you reach the standard of one of the two awards.
+@src Scouts: Lifesaver activity badge | https://www.scouts.org.uk/scouts/activity-badges/lifesaver/
+
+@section 3 | Ice | When a person or a pet falls through.
+
+@item 3a | A person falls through ice
+@todo explain, and show if you can, what you'd do if a person fell through ice.
+!never walk or climb onto the ice to rescue them. If it broke under them, it can break under you.
+!911 straight away and shout for help from anyone nearby.
+1. Tell them to stay calm, keep still and keep their head out of the water.
+2. If you can reach them from the bank, **lie down** and hold out a branch, pole, rope or scarf.
+3. If you can't reach, slide something that floats across the ice to them, like a plastic bottle or a football.
+4. Talk them through getting out: spread their arms across the ice in front of them, kick their legs to slide forward onto it, then lie flat and pull themselves towards the bank. If they can't get out, they should keep as still as possible and keep their head clear.
+## Once they're out
+- Make sure an ambulance is coming and check they're breathing normally.
+- Get them under cover and keep them warm with blankets or dry clothes. Don't undress them until they're somewhere warm.
+- Don't rub their skin, use a hot water bottle or give alcohol.
+- They must go to hospital to be checked, even if they seem fine.
+!play uk-ls-ice
+@show
+- On dry land, lie flat and practise sliding a ball or bottle 5 metres across a smooth floor to a partner.
+- Talk your leader through what you'd shout to the person in the water.
+@src RLSS UK: the dangers of frozen water | https://www.rlss.org.uk/the-dangers-of-frozen-water
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia
+
+@item 3b | A pet falls through ice
+@todo explain, and show if you can, what you'd do if a pet fell through ice.
+This is the hard one: it's natural to want to run out to a frightened animal.
+!never go out onto the ice after an animal. Ice that holds a dog is unlikely to hold a person.
+!911 and ask for the fire service, then wait for them. They have the right kit.
+- If someone else is with you, stop them going out too.
+- Prevention: keep dogs on a lead near frozen water, and never throw a stick or ball onto the ice.
+!play uk-ls-dog
+@discuss why people risk their lives for a pet, and what you'd say to someone who was about to step onto the ice.
+@src Scottish Fire and Rescue Service: keep pets off frozen water | https://www.firescotland.gov.uk/news/dog-owners-urged-to-keep-beloved-pets-off-frozen-water-to-prevent-tragedies

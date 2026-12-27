@@ -1,0 +1,142 @@
+@badge chef | Chef | Plan, shop for, store, cook and clear up a two-course meal for a small group, without wasting food or making anyone ill.
+@icon <path d="M7 11a3.5 3.5 0 1 1 2.5-5.5 3.5 3.5 0 0 1 5 0A3.5 3.5 0 1 1 17 11v7H7z"/><path d="M7 15h10"/>
+@version Follows the Chef badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills outdoors
+@card Plan a weekend menu, shop and store food safely, cook two courses and clear up properly.
+@official https://www.scouts.org.uk/scouts/activity-badges/chef/
+@notice **What reading can't do for you.** The shopping, the storing, the cooking and the washing-up are all done for real, with your leader there. Follow your leader's kitchen or camp rules.
+@intro **One menu, five parts.** Everything in this badge hangs off the menu you plan in part 1. Pick meals you'd actually like to cook, because you'll cook at least one of them.
+@intro **You can earn it twice.** The official page says you can gain Chef once in an indoor kitchen and once outdoors, for example at camp on a fire or a stove.
+@intro **Talk about food needs first.** Before you choose anything, find out about allergies, intolerances, and religious, cultural, ethical and medical food needs in your group, so everyone can eat the meal. The official page says requirements can be adapted to suit each young person, so talk to your leader if anything makes a part hard for you.
+
+@section 1 | Plan a menu | A weekend menu for four to six people.
+
+@item 1 | Plan a weekend menu with quantities
+@todo plan a menu for a weekend event for four to six people. Include how much of each food you need, any food needs in the group, and how your choices can cut food waste.
+## Start with the people
+- Ask everyone about allergies, intolerances and diets before you plan. Write the answers down.
+- For an allergy, a tiny amount can cause a reaction. Picking the allergen off a plate is not enough. Keep that food separate the whole way through.
+- On packets, the 14 main allergens are shown in bold or another way in the ingredients list. "May contain" means there's a known risk of cross-contamination.
+## Then the meals
+- List every meal and snack from the first evening to the last lunch, plus drinks.
+- Match each meal to where you'll be. A hike lunch needs no cooking. A camp evening suits a one-pot stew.
+- Plan how each meal is cooked: kitchen, stove, or fire.
+## Quantities
+- Work out one portion, then multiply by the number of people.
+- A handy guide from Which?: a standard mug of dried rice cooks enough for about four adults.
+- Too much is waste, too little is hungry Scouts. A quarter of people who throw food away say they cooked or served too much (WRAP, quoted by Which?).
+## Cut the waste
+- Use the same ingredient in two meals: half an onion in Saturday's chilli, the rest in Sunday's wraps.
+- Buy loose fruit and vegetables so you buy only what you need.
+- Plan a leftovers meal, such as Sunday lunch, and keep tins and dried food, which last longer.
+!play uk-chf-menu
+@show
+- Write a full menu for a weekend for four to six people, with quantities, food needs and a shopping list.
+- Talk it through with your leader and say how each choice cuts waste.
+@q Two of your group are vegetarian and one has a nut allergy. How do you plan?
+@a Choose meals everyone can share where you can, such as a vegetable chilli, check every label for nuts and "may contain" warnings, and keep any nut foods out of the menu altogether if you can.
+@src GOV.UK: food allergy and intolerance advice | https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers/food-allergy-and-intolerance-advice-for-consumers
+@src Which?: 10 tips for reducing food waste at home | https://www.which.co.uk/news/article/10-tips-for-reducing-food-waste-at-home-azqAL1t50fes
+
+@section 2 | Shop and carry it | Where to buy and how to get it there safely.
+
+@item 2 | Shopping and transporting food
+@todo show how and where to shop for your menu, and the best way to carry the food back.
+## Where
+- A supermarket is easiest for a big shop. A market or greengrocer can be cheaper for loose fruit and vegetables.
+- Compare prices per kilogram, not per packet. The shelf label usually shows it.
+## How
+- Take your list and stick to it. Tick things off.
+- Check dates. **Use by** is about safety: don't eat food after it. **Best before** is about quality: food is usually fine after it, but may not taste its best.
+- Pick up chilled and frozen food last.
+## Carrying it
+- Pack chilled and frozen food straight into cool bags with ice or frozen gel packs.
+- In a car, the boot is shadier than the seats. Go straight back.
+- Keep raw meat sealed and apart from food that won't be cooked.
+- When you arrive, put chilled and frozen food away first.
+- In hot weather, food that should be in the fridge shouldn't be out for more than two hours.
+!play uk-chf-shop
+@show
+- Go shopping for your menu with your patrol and a leader. Use your list, check the dates and pack the cool bag properly.
+@src GOV.UK: food safety in a heatwave | https://www.gov.uk/government/publications/food-safety-in-a-heatwave-advice-for-consumers/food-safety-in-a-heatwave-advice-for-consumers
+@src Which?: use by and best before | https://www.which.co.uk/news/article/10-tips-for-reducing-food-waste-at-home-azqAL1t50fes
+
+@section 3 | Store it safely | Fresh for longer, and nobody gets food poisoning.
+
+@item 3 | Storing food hygienically, indoors and at camp
+@todo show how to store food so it stays safe and fresh, and think about what changes between an indoor kitchen and a camp kitchen.
+Bacteria multiply fastest between **8°C and 63°C**, the "danger zone". Keep cold food cold and hot food hot.
+|Indoor kitchen|Camp kitchen|
+|Fridge set between 0 and 5°C, checked with a fridge thermometer|Cool box with ice packs, in the shade, lid shut|
+|Freezer at about -18°C|Food packed frozen keeps the cool box colder for longer|
+|Raw meat sealed at the bottom, so it can't drip|Raw meat sealed at the bottom of the cool box|
+|Cupboards for dry food|Sealed boxes off the ground, away from animals and insects|
+- Cool cooked leftovers, then get them into the fridge within one to two hours. Split big batches so they cool faster.
+- Eat leftovers within 48 hours, or freeze them.
+- Thaw frozen food in the fridge, not on the side, and use it within 24 hours.
+- Keep an "eat me first" spot for food near its date.
+!play uk-chf-store
+@show
+- Store the food for your meal: chilled food in the fridge or a cool box, raw meat sealed at the bottom, dry food sealed and off the ground. Explain each choice to your leader.
+@src GOV.UK: how to chill, freeze and defrost food safely | https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+
+@section 4 | Cook and serve | At least two courses from your menu.
+
+@item 4 | Cook and serve a two-course meal
+@todo cook and serve at least one meal from your menu with at least two courses. It can be on an open fire at camp, on a stove or a trangia, or in a kitchen. Think about avoiding waste as you go.
+## Before you start
+- Tie back long hair, wash your hands with soap and warm water, and clear the worktop.
+- Use separate boards and knives for raw meat and for ready-to-eat food, or wash them well in between.
+- Never wash raw chicken or meat. It splashes bacteria round the kitchen, and cooking kills them anyway.
+## Cooking
+- Cook chicken, pork and minced meat until it's steaming hot all the way through, with no pink and clear juices. NHS inform gives 75°C in the middle for chicken and pork.
+- Time the courses so the main is ready when you want it. Write a timeline backwards from serving time.
+- Turn pan handles inward, away from the edge and the flames.
+- On a fire, cook on glowing embers, not tall flames, with water or earth and a spade close by. Never use petrol, paraffin or meths to light or liven a fire.
+!never leave a stove, pan or fire unattended.
+## Serving without waste
+- Serve smaller portions and offer seconds. Leftovers in the pot can be saved. Leftovers on a plate can't.
+- Peelings and trimmings can go to compost or food waste, or into a stock.
+## If someone gets burnt
+- Cool the burn under cool running water for 20 minutes, then cover it loosely with cling film.
+- No creams, butter or plasters, and don't burst blisters.
+!911 if a burn is large or deep, on the face, or caused by a chemical or electricity. Tell your leader straight away about any burn.
+!play uk-chf-cook
+@show
+1. Write your timeline and get the kit ready.
+2. Wash hands and set up raw and ready-to-eat areas.
+3. Cook both courses, checking meat is steaming hot with no pink.
+4. Serve the meal to your group, with your leader there.
+- Practise one of the dishes at home first, with a parent or carer.
+@q Your main course is ready 20 minutes early. What do you do?
+@a Keep it piping hot on a very low heat, or cool it quickly and reheat it once until it's steaming hot. Don't leave it lukewarm on the side.
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 5 | Clear up | Washing-up, leftovers and rubbish.
+
+@item 5 | Clear up and deal with leftovers
+@todo show how to clear up safely and responsibly: wash utensils, pots, pans and the cooking area, reuse, compost or recycle what you can, and get rid of waste so it doesn't attract vermin or spread disease.
+## Washing-up
+1. Scrape plates into the food waste or bin first.
+2. Wash the cleanest things first (glasses, cutlery), then plates, then greasy pans last.
+3. Use hot, soapy water and change it when it gets greasy or cold.
+4. Rinse, then let things drain dry on a rack.
+5. Wipe down worktops, the stove or the camp table.
+## Leftovers
+- Food left in the pot: cool it, cover it, and into the fridge or cool box within one to two hours. Eat within 48 hours, or freeze it.
+- Food left on plates: food waste or compost, not back in the pot.
+## Rubbish
+- Rinse jars, tins and bottles before recycling. Food left in packaging spoils a recycling load. Tear off greasy bits of pizza boxes.
+- Keep rubbish bags tied and off the ground, away from tents, so foxes, birds and rats can't get in.
+- At camp, waste water pits and toilets go well away from water sources and downhill from camp.
+!play uk-chf-clear
+@show
+- After your meal, lead the clear-up: washing-up in the right order, worktops wiped, leftovers stored or composted, recycling rinsed and rubbish bagged safely.
+@discuss what your group threw away after the meal, and how you'd plan it so there's less next time.
+@src Recycle Now: tips to reduce recycling contamination | https://www.recyclenow.com/how-to-recycle/recycling-contamination
+@src Scouts: Hygiene hijinks activity | https://scouts.org.uk/activities/hygiene-hijinks
+@src GOV.UK: how to chill, freeze and defrost food safely | https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely

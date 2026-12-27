@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronics Activity Badge Study Guide | Super Scout UK</title>
+<meta name="description" content="A plain-language study guide for the Electronics activity badge for Scouts (ages 10½ to 14) in the UK, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=b669bc00">
+<link rel="stylesheet" href="../assets/play/play.css?v=dadd5433">
+</head>
+<body data-guide="uk-electronics">
+<a class="skip" href="#main">Skip to content</a>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this UK section is new and still being written and checked. Always check the badge against the official page on scouts.org.uk and with your Scout leader.</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>
+Super Scout Study Guides <span class="uk-mark">UK</span></a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#badges" aria-current="true">Activity badges</a>
+<a href="activities.html">Activities</a>
+<a href="index.html#leaders">For leaders</a>
+<a href="index.html#about">About</a>
+<a href="../index.html">US guides</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<div class="guide-head">
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Activity badges</a> <span aria-hidden="true">›</span> Electronics</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l1.5-3 2 6 2-6 2 6 1.5-3h5"/><circle cx="3" cy="12" r="1"/><circle cx="21" cy="12" r="1"/></svg></span><h1>Electronics</h1></div>
+<p class="lead">Know the parts and their markings, read a circuit diagram, solder safely, measure with a multimeter, and build three circuits of your own.</p>
+<p class="version">Follows the Electronics badge page on scouts.org.uk (checked 27 December 2026)</p>
+<div class="meta">
+
+<span class="tag tag-plain">Activity badge</span>
+<a class="btn btn-outline btn-small" href="https://www.scouts.org.uk/scouts/activity-badges/electronics/">Official badge page</a>
+</div>
+</div>
+</div>
+<div class="wrap guide-main">
+<div class="layout">
+<nav class="toc" aria-label="On this page"><details open>
+<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of 10 done</span></summary>
+<div class="toc-body">
+<h2>Jump to</h2>
+<ol>
+<li><a href="#req-1"><b>1</b> <span>Common components</span></a></li>
+<li><a href="#req-2"><b>2</b> <span>Values and ratings</span></a></li>
+<li><a href="#req-3"><b>3</b> <span>Symbols and polarity</span></a></li>
+<li><a href="#req-4"><b>4</b> <span>Working safely</span></a></li>
+<li><a href="#req-5"><b>5</b> <span>Using a multimeter</span></a></li>
+<li><a href="#req-6"><b>6</b> <span>Digital and analogue</span></a></li>
+<li><a href="#req-7"><b>7</b> <span>Three circuits</span></a></li>
+<li><a href="#req-10"><b>10</b> <span>Everyday electronics</span></a></li>
+</ol>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
+<div class="progress-box">
+<p class="progress-label">Your progress: <span data-progress-text>0 of 10 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+</div>
+</div>
+</details></nav>
+<script>if(matchMedia("(max-width:979px)").matches)document.querySelector(".toc details").open=false</script>
+
+<div class="content">
+<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. Always work from the official badge page on scouts.org.uk, and with your Scout leaders, who decide when you've done each part. <strong>What reading can't do for you.</strong> Identifying real components, measuring with a meter, soldering and building three circuits all happen at a bench, with an adult who knows electronics.</p>
+<p><strong>Ten parts, all to do.</strong> Parts 1 to 6 are knowledge you show your leader with real parts and a meter. Parts 7 to 9 are your three circuits. Part 10 is a chat about electronics in everyday life.</p>
+<p><strong>Stay low voltage.</strong> Everything here runs from batteries or a small bench supply. Never open or experiment on anything that plugs into the mains.</p>
+<p><strong>Find a helper.</strong> If your leaders aren't into electronics, ask about a parent or carer, a local maker space or a STEM Ambassador. If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-uk-el-parts">Name that part</a></li><li><a href="#play-uk-el-code">Read the markings</a></li><li><a href="#play-uk-el-pins">Which way round?</a></li><li><a href="#play-uk-el-safe">Safe at the bench?</a></li><li><a href="#play-uk-el-ohm">Ohm\u2019s law workout</a></li><li><a href="#play-uk-el-life">Analogue or digital?</a></li><li><a href="#play-uk-el-joint">Make a good solder joint</a></li></ul>
+</nav>
+
+<h2 id="req-1"><span class="reqno"><span class="sr-only">Requirement </span>1</span> <span>Common components</span></h2>
+<p class="short">What they look like and what they do.</p>
+
+<details class="part" id="part-1">
+<summary><span class="itemno">1</span> <span class="part-head"><span class="part-title">Identify components and say what they do</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: name common electronic components when you're shown them, and explain simply what each one does in a circuit.</p>
+<div class="table-box"><table>
+<thead><tr><th>Component</th><th>What it looks like</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Resistor</td><td>A small tube with coloured bands</td><td>Limits the current. It doesn't supply any electricity of its own</td></tr>
+<tr><td>Capacitor</td><td>A small disc (ceramic) or a can (electrolytic)</td><td>Stores electric charge. Used for timing with a resistor, smoothing a power supply, and passing changing signals while blocking steady ones</td></tr>
+<tr><td>Diode</td><td>A small tube with a line at one end</td><td>Lets current flow in only one direction</td></tr>
+<tr><td>LED (light-emitting diode)</td><td>A coloured dome with two legs</td><td>A diode that gives out light. Always needs a resistor in series</td></tr>
+<tr><td>Transistor</td><td>A small black half-cylinder with three legs</td><td>A switch or an amplifier. Its legs are the base, collector and emitter</td></tr>
+<tr><td>Integrated circuit (IC)</td><td>A black block with rows of legs</td><td>A whole circuit squeezed into one chip, like the 555 timer</td></tr>
+<tr><td>Variable resistor</td><td>A knob or a small screw-adjusted part</td><td>A resistor you can adjust, like a volume control</td></tr>
+<tr><td>LDR (light-dependent resistor)</td><td>A small disc with two legs</td><td>Its resistance changes with the light</td></tr>
+</tbody></table></div>
+<section data-play="uk-el-parts" id="play-uk-el-parts"><p class="notice"><strong>Activity: Name that part.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Your leader shows you a tray of real components. Name each one and say what it does.</li>
+<li>Practise with a starter kit or a mixed bag: sort them into piles and name them out loud.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://electronicsclub.info/capacitors.htm">Electronics Club: capacitors</a>; <a href="https://electronicsclub.info/diodes.htm">Electronics Club: diodes</a>; <a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a>; <a href="https://electronicsclub.info/transistors.htm">Electronics Club: transistors</a>; <a href="https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/altformat-printable">Open University: an introduction to electronics (resistors are passive)</a></p>
+<label class="markdone"><input type="checkbox" data-track="1"> A leader has checked 1</label>
+</div>
+</details>
+
+<h2 id="req-2"><span class="reqno"><span class="sr-only">Requirement </span>2</span> <span>Values and ratings</span></h2>
+<p class="short">Read what's printed on a component.</p>
+
+<details class="part" id="part-2">
+<summary><span class="itemno">2</span> <span class="part-head"><span class="part-title">Read resistor and capacitor values, and know why ratings matter</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: describe how components are marked with their values, work out the values of resistors and capacitors from their markings, and explain why a component's rating matters.</p>
+<h3>Resistor colour code</h3>
+<div class="table-box"><table>
+<thead><tr><th>Colour</th><th>Number</th></tr></thead>
+<tbody>
+<tr><td>Black</td><td>0</td></tr>
+<tr><td>Brown</td><td>1</td></tr>
+<tr><td>Red</td><td>2</td></tr>
+<tr><td>Orange</td><td>3</td></tr>
+<tr><td>Yellow</td><td>4</td></tr>
+<tr><td>Green</td><td>5</td></tr>
+<tr><td>Blue</td><td>6</td></tr>
+<tr><td>Violet</td><td>7</td></tr>
+<tr><td>Grey</td><td>8</td></tr>
+<tr><td>White</td><td>9</td></tr>
+</tbody></table></div>
+<p>On a four-band resistor:</p>
+<ol>
+<li>Band 1 is the first digit.</li>
+<li>Band 2 is the second digit.</li>
+<li>Band 3 is how many zeros to add.</li>
+<li>Band 4 is the tolerance: gold ±5%, silver ±10%, red ±2%, brown ±1%. No fourth band means ±20%.</li>
+</ol>
+<p><strong>Example:</strong> yellow, violet, red, gold = 4, 7, two zeros = 4,700 Ω (4.7 kΩ), ±5%.</p>
+<p>On circuit diagrams and some parts, a letter takes the place of the decimal point: <strong>R</strong> means ohms, <strong>K</strong> thousands and <strong>M</strong> millions. So 4K7 is 4.7 kΩ, 560R is 560 Ω and 1M0 is 1 MΩ.</p>
+<h3>Capacitor codes</h3>
+<ul>
+<li>Capacitance is measured in farads, but real values are tiny: microfarads (µF), nanofarads (nF) and picofarads (pF). 1000 pF = 1 nF, and 1000 nF = 1 µF.</li>
+<li>Small ceramic capacitors use a three-digit code in pF: two digits, then the number of zeros. <strong>104</strong> = 10 followed by four zeros = 100,000 pF = <strong>100 nF</strong>. Ignore any letters.</li>
+<li>Electrolytic capacitors have their value printed in µF, plus a voltage.</li>
+</ul>
+<h3>Why ratings matter</h3>
+<ul>
+<li><strong>Voltage rating</strong> (capacitors): pick one rated above your supply voltage. For most battery circuits, 25 V is a sensible minimum.</li>
+<li><strong>Power rating</strong> (resistors): most small resistors are 0.25 W or 0.5 W, which suits most circuits. A resistor pushed past its power rating overheats.</li>
+<li><strong>Current rating</strong> (LEDs): a standard 5 mm LED has a maximum of about 20 mA, and 15 mA or less is a good working value. Without a series resistor it burns out almost at once.</li>
+</ul>
+<section data-play="uk-el-code" id="play-uk-el-code"><p class="notice"><strong>Activity: Read the markings.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Your leader hands you resistors and capacitors. Read their values from the bands and codes, then check a resistor with a multimeter.</li>
+<li>Practise by reading every resistor in a kit before you check its label.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: A capacitor says 103. What's its value?</summary>
+<p>10 with three zeros = 10,000 pF = 10 nF.</p></details>
+<p class="src">Checked against: <a href="https://electronicsclub.info/resistors.htm">Electronics Club: resistors</a>; <a href="https://electronicsclub.info/capacitors.htm">Electronics Club: capacitors</a>; <a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a>; <a href="https://learn.sparkfun.com/tutorials/resistors/all">SparkFun: resistors</a></p>
+<label class="markdone"><input type="checkbox" data-track="2"> A leader has checked 2</label>
+</div>
+</details>
+
+<h2 id="req-3"><span class="reqno"><span class="sr-only">Requirement </span>3</span> <span>Symbols and polarity</span></h2>
+<p class="short">Read a circuit diagram, and fit parts the right way round.</p>
+
+<details class="part" id="part-3">
+<summary><span class="itemno">3</span> <span class="part-head"><span class="part-title">Circuit symbols, diode polarity and IC pin numbers</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show you know the symbols for common components in circuit diagrams, how to tell which way round a diode goes, and how to find a particular pin on an integrated circuit.</p>
+<h3>Symbols to know</h3>
+<div class="table-box"><table>
+<thead><tr><th>Component</th><th>What the symbol looks like</th></tr></thead>
+<tbody>
+<tr><td>Resistor</td><td>A rectangle (UK style) or a zigzag (US style)</td></tr>
+<tr><td>Variable resistor</td><td>A resistor with an arrow through it</td></tr>
+<tr><td>Capacitor</td><td>Two parallel lines. Electrolytics show which side is +</td></tr>
+<tr><td>Diode</td><td>A triangle pointing at a bar. The arrow shows the way current can flow</td></tr>
+<tr><td>LED</td><td>A diode symbol with two small arrows pointing out (light leaving)</td></tr>
+<tr><td>Cell and battery</td><td>A long line (+) and a short line. A battery is several cells</td></tr>
+<tr><td>Switch</td><td>A line with a gap and a lever</td></tr>
+<tr><td>Transistor</td><td>A circle with three connections: base, collector and emitter</td></tr>
+</tbody></table></div>
+<p class="notice">Symbol styles vary between books. Your leader may use a slightly different set. Learn the ones in the diagrams you'll build from.</p>
+<h3>Which way round?</h3>
+<ul>
+<li><strong>Diode:</strong> the cathode is marked by a line painted on the body. Current flows towards the line.</li>
+<li><strong>LED:</strong> the cathode is the <strong>short</strong> leg, and round LEDs often have a slight flat on the body on that side. The longer leg is the anode (+).</li>
+<li><strong>Electrolytic capacitor:</strong> must go the correct way round. On the common upright type the longer leg is positive.</li>
+</ul>
+<h3>Finding a pin on an IC</h3>
+<ul>
+<li>Look for the <strong>notch or dot</strong> at one end.</li>
+<li>Pin 1 is next to it. The pins are numbered <strong>anticlockwise</strong> round the chip, starting near the notch or dot.</li>
+<li>Many ICs can be damaged by static. Keep them in their antistatic packaging until you need them, and touch something earthed, like a metal window frame, first.</li>
+</ul>
+<section data-play="uk-el-pins" id="play-uk-el-pins"><p class="notice"><strong>Activity: Which way round?.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Draw a simple circuit diagram using the right symbols, and name the symbols in a diagram your leader gives you.</li>
+<li>Point to the cathode of a real diode and LED, and point to pin 5 on an 8-pin IC.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://electronicsclub.info/diodes.htm">Electronics Club: diodes</a>; <a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a>; <a href="https://electronicsclub.info/capacitors.htm">Electronics Club: capacitors</a>; <a href="https://electronicsclub.info/ics.htm">Electronics Club: integrated circuits</a>; <a href="https://learn.sparkfun.com/tutorials/resistors/all">SparkFun: resistors (two symbol styles)</a></p>
+<label class="markdone"><input type="checkbox" data-track="3"> A leader has checked 3</label>
+</div>
+</details>
+
+<h2 id="req-4"><span class="reqno"><span class="sr-only">Requirement </span>4</span> <span>Working safely</span></h2>
+<p class="short">Components, boards and soldering.</p>
+
+<details class="part" id="part-4">
+<summary><span class="itemno">4</span> <span class="part-head"><span class="part-title">Safe working with components, boards and a soldering iron</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show you know the safe ways to handle components and circuit boards, and to solder.</p>
+<h3>Soldering</h3>
+<ul>
+<li>A soldering iron tip runs at about <strong>400°C</strong>. Never touch the tip or the element.</li>
+</ul>
+<p class="never"><strong>Never</strong> put the soldering iron down anywhere but its stand, even for a moment.</p>
+<ul>
+<li><strong>Fumes:</strong> the smoke from rosin flux is one of the most significant causes of work-related asthma in Britain, and the damage is permanent. Work with fume extraction or good ventilation, keep your head out of the smoke, and don't overheat the iron.</li>
+<li><strong>Lead:</strong> use lead-free solder. Whatever solder you use, wash your hands afterwards.</li>
+<li>Hold small parts with pliers, a clip or a helping-hands stand, not your fingers.</li>
+</ul>
+<h3>Components and boards</h3>
+<ul>
+<li>Keep ICs in antistatic packaging until you fit them, and earth yourself first.</li>
+<li>Check every component's polarity and rating before you connect the power.</li>
+<li>Disconnect the battery before you change anything in a circuit.</li>
+<li>Never connect an LED straight across a battery.</li>
+</ul>
+<section data-play="uk-el-safe" id="play-uk-el-safe"><p class="notice"><strong>Activity: Safe at the bench?.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Set up a safe soldering bench with your leader: iron in its stand, fume extraction or an open window, lead-free solder, a damp sponge, and somewhere to wash your hands.</li>
+<li>Talk your leader through each safety step before you start.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://hse.gov.uk/lung-disease/electronics-soldering.htm">HSE: electronics (soldering) and lung disease</a>; <a href="https://electronicsclub.info/soldering.htm">Electronics Club: soldering</a>; <a href="https://electronicsclub.info/ics.htm">Electronics Club: integrated circuits (static)</a></p>
+<label class="markdone"><input type="checkbox" data-track="4"> A leader has checked 4</label>
+</div>
+</details>
+
+<h2 id="req-5"><span class="reqno"><span class="sr-only">Requirement </span>5</span> <span>Using a multimeter</span></h2>
+<p class="short">Voltage, current and resistance, and how they're linked.</p>
+
+<details class="part" id="part-5">
+<summary><span class="itemno">5</span> <span class="part-head"><span class="part-title">Measure voltage, current and resistance</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: use a multimeter to measure the voltage, current and resistance in a simple circuit, and explain how the three are related.</p>
+<div class="table-box"><table>
+<thead><tr><th>To measure</th><th>Set the meter to</th><th>Connect it</th></tr></thead>
+<tbody>
+<tr><td>Voltage (V)</td><td>Volts (V)</td><td><strong>Across</strong> the part, in parallel. Black lead to 0 V (negative), red to the point you're testing</td></tr>
+<tr><td>Current (A)</td><td>Amps (A or mA)</td><td><strong>In series</strong>: break the circuit and put the meter in the gap, so the current flows through it</td></tr>
+<tr><td>Resistance (Ω)</td><td>Ohms (Ω)</td><td>Across the part, with the circuit switched off</td></tr>
+</tbody></table></div>
+<ul>
+<li>Start on a high range and turn down. A digital meter that's over its range shows a "1" on the left and little else.</li>
+<li>Get the leads the wrong way round on a digital meter and it just shows a minus sign.</li>
+</ul>
+<h3>Ohm's law</h3>
+<p><strong>Voltage = current × resistance</strong>, or V = I × R.</p>
+<ul>
+<li>If you know two of them you can work out the third: I = V ÷ R, R = V ÷ I.</li>
+<li><strong>Example:</strong> a 9 V battery and a 1 kΩ resistor. Current = 9 ÷ 1000 = 0.009 A = 9 mA.</li>
+<li>Double the resistance and the current halves. Double the voltage and the current doubles.</li>
+</ul>
+<section data-play="uk-el-ohm" id="play-uk-el-ohm"><p class="notice"><strong>Activity: Ohm\u2019s law workout.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Build a battery and resistor circuit. Measure the battery voltage, the current and the resistance, then show your leader that V = I × R comes out close.</li>
+<li>Practise on one resistor first, then two in series.</li>
+</ul>
+</div>
+<details class="check"><summary>Check yourself: You measured 9 V and 4.5 mA. What resistance should you find?</summary>
+<p>R = V ÷ I = 9 ÷ 0.0045 = 2,000 Ω, so 2 kΩ.</p></details>
+<p class="src">Checked against: <a href="https://electronicsclub.info/meters.htm">Electronics Club: meters</a>; <a href="https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/altformat-printable">Open University: an introduction to electronics (Ohm's law)</a></p>
+<label class="markdone"><input type="checkbox" data-track="5"> A leader has checked 5</label>
+</div>
+</details>
+
+<h2 id="req-6"><span class="reqno"><span class="sr-only">Requirement </span>6</span> <span>Digital and analogue</span></h2>
+<p class="short">Two ways circuits handle signals.</p>
+
+<details class="part" id="part-6">
+<summary><span class="itemno">6</span> <span class="part-head"><span class="part-title">How digital and analogue circuits differ</span> <span class="marks"><span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: talk about the main differences in how digital and analogue circuits work.</p>
+<div class="table-box"><table>
+<thead><tr><th>Analogue</th><th>Digital</th></tr></thead>
+<tbody>
+<tr><td>Signals can take any value, smooth and continuous</td><td>Signals have a set number of values, usually on or off, in steps</td></tr>
+<tr><td>A microphone's output is analogue</td><td>HDMI, and the signals between computer chips, are digital</td></tr>
+<tr><td>Built from parts like resistors, capacitors and op-amps</td><td>Built from logic gates, transistors used as switches and microcontrollers</td></tr>
+<tr><td>More easily upset by electrical noise</td><td>Less affected by noise, and often easier to design</td></tr>
+</tbody></table></div>
+<ul>
+<li>A transistor can work either way: as an amplifier (partly on, analogue) or as a switch (fully on or fully off, digital).</li>
+<li>Lots of gadgets do both: a phone turns your voice (analogue) into numbers (digital) and back again.</li>
+</ul>
+<section data-play="uk-el-life" id="play-uk-el-life"><p class="notice"><strong>Activity: Analogue or digital?.</strong> Turn on JavaScript to play it.</p></section>
+<p class="discuss"><strong>Be ready to discuss</strong> whether a dimmer light, a light switch, a volume knob and a phone touchscreen work in an analogue or a digital way.</p>
+<p class="src">Checked against: <a href="https://learn.sparkfun.com/tutorials/analog-vs-digital/all">SparkFun: analog vs digital</a>; <a href="https://electronicsclub.info/transistors.htm">Electronics Club: transistors</a></p>
+<label class="markdone"><input type="checkbox" data-track="6"> A leader has checked 6</label>
+</div>
+</details>
+
+<h2 id="req-7"><span class="reqno"><span class="sr-only">Requirement </span>7</span> <span>Three circuits</span></h2>
+<p class="short">Build them, explain them, and find uses for them.</p>
+
+<details class="part" id="part-7">
+<summary><span class="itemno">7</span> <span class="part-head"><span class="part-title">Build three simple circuits</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: build three simple circuits. At least one must be mainly digital. They can come from a book or magazine, or be your own design. If you can, solder at least one on stripboard or a printed circuit board.</p>
+<p>Some ideas that work with a starter kit:</p>
+<div class="table-box"><table>
+<thead><tr><th>Circuit</th><th>Main parts</th><th>Digital or analogue?</th></tr></thead>
+<tbody>
+<tr><td>LED with a current-limiting resistor and a switch</td><td>Battery, resistor, LED, switch</td><td>Simple on/off</td></tr>
+<tr><td>Night light that comes on in the dark</td><td>LDR, transistor, LED, resistors</td><td>Analogue sensing, switching output</td></tr>
+<tr><td>Flashing LED with a 555 timer in astable mode</td><td>555 IC, resistors, capacitor, LED</td><td>Digital: it makes a square wave</td></tr>
+<tr><td>One-shot timer with a 555 in monostable mode</td><td>555 IC, resistors, capacitor, push button, LED</td><td>Digital: one pulse each time it's triggered</td></tr>
+<tr><td>Logic gate tester</td><td>A logic gate IC, two switches, an LED</td><td>Digital</td></tr>
+</tbody></table></div>
+<ul>
+<li>Build on a breadboard first, test it, then solder it.</li>
+<li>On a soldered board, fit an IC socket and push the chip in after all the soldering is done.</li>
+<li>The 555 runs from 4.5 V to 15 V, so a 9 V battery is fine.</li>
+</ul>
+<h3>A good solder joint</h3>
+<ol>
+<li>Heat the joint: hold the iron on both the component leg and the copper track for a few seconds.</li>
+<li>Feed a little solder onto the joint, not onto the iron.</li>
+<li>It should flow round the leg in a shiny volcano shape. If it doesn't, reheat and add a little more.</li>
+</ol>
+<section data-play="uk-el-joint" id="play-uk-el-joint"><p class="notice"><strong>Activity: Make a good solder joint.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Build three working circuits, at least one mainly digital, and solder at least one if you can.</li>
+<li>Practise soldering on a scrap of stripboard with spare resistors before your real board.</li>
+</ul>
+</div>
+<label class="markdone"><input type="checkbox" data-track="7"> A leader has checked 7</label>
+</div>
+</details>
+
+<details class="part" id="part-8">
+<summary><span class="itemno">8</span> <span class="part-head"><span class="part-title">Explain how each circuit works</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain the principles behind each circuit, and the typical voltages and currents in it.</p>
+<ul>
+<li>For each circuit, say what goes in, what happens in the middle and what comes out.</li>
+<li>Measure it. Record the supply voltage, the voltage across the LED or output, and the current.</li>
+<li>Use Ohm's law to check your current-limiting resistor gives the LED about 15 mA or less.</li>
+<li>For a 555 circuit, explain how the resistors and capacitor set the speed of the flashing, and try a different capacitor to see it change.</li>
+</ul>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Explain each of your three circuits to your leader, with your measurements.</li>
+</ul>
+</div>
+<label class="markdone"><input type="checkbox" data-track="8"> A leader has checked 8</label>
+</div>
+</details>
+
+<details class="part" id="part-9">
+<summary><span class="itemno">9</span> <span class="part-head"><span class="part-title">Uses for your circuits</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: explain the possible uses of the three circuits you built.</p>
+<div class="table-box"><table>
+<thead><tr><th>Circuit</th><th>Where something like it is used</th></tr></thead>
+<tbody>
+<tr><td>LED and switch</td><td>Indicator lights, torches</td></tr>
+<tr><td>Dark-sensing light</td><td>Night lights and garden lights that turn on at dusk</td></tr>
+<tr><td>555 flasher</td><td>Warning lights, bike lights on flash mode</td></tr>
+<tr><td>One-shot timer</td><td>A light that stays on for a set time after a button press</td></tr>
+</tbody></table></div>
+<p class="notice">These uses are ideas to start a conversation, not facts about how any product is built. Real products often use a microcontroller instead.</p>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Tell your leader at least two possible uses for each of your circuits.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://electronicsclub.info/555timer.htm">Electronics Club: the 555 timer</a>; <a href="https://electronicsclub.info/soldering.htm">Electronics Club: soldering</a>; <a href="https://electronicsclub.info/ics.htm">Electronics Club: integrated circuits (sockets)</a>; <a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a></p>
+<label class="markdone"><input type="checkbox" data-track="9"> A leader has checked 9</label>
+</div>
+</details>
+
+<h2 id="req-10"><span class="reqno"><span class="sr-only">Requirement </span>10</span> <span>Everyday electronics</span></h2>
+<p class="short">How electronics improves lives.</p>
+
+<details class="part" id="part-10">
+<summary><span class="itemno">10</span> <span class="part-head"><span class="part-title">Electronics in everyday life</span> <span class="marks"><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: talk about the uses and benefits of electronics in everyday life, and how electronics can improve people's lives.</p>
+<p>Think about a normal day and count the electronics: an alarm, a phone, a cooker timer, traffic lights, a bus ticket reader, a games console. Then think bigger:</p>
+<ul>
+<li><strong>Health:</strong> hearing aids, heart monitors and pacemakers.</li>
+<li><strong>Getting around:</strong> satellite navigation, and accessible tech such as screen readers and switch controls for people who can't use a touchscreen.</li>
+<li><strong>Staying safe:</strong> smoke and carbon monoxide alarms.</li>
+<li><strong>Staying in touch:</strong> video calls with family far away.</li>
+<li><strong>The planet:</strong> smart meters and controls that save energy.</li>
+</ul>
+<p class="discuss"><strong>Be ready to discuss</strong> one piece of electronics your family couldn't do without, and one that someone you know relies on for their health or independence.</p>
+<p class="src">Checked against: <a href="https://www.scouts.org.uk/scouts/activity-badges/electronics/">Scouts: Electronics activity badge</a></p>
+<label class="markdone"><input type="checkbox" data-track="10"> A leader has checked 10</label>
+</div>
+</details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on 27 December 2026. If you find something wrong, tell your leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouts.org.uk/scouts/activity-badges/electronics/">The Scout Association: official badge page</a></li>
+<li><a href="https://electronicsclub.info/capacitors.htm">Electronics Club: capacitors</a></li>
+<li><a href="https://electronicsclub.info/diodes.htm">Electronics Club: diodes</a></li>
+<li><a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a></li>
+<li><a href="https://electronicsclub.info/transistors.htm">Electronics Club: transistors</a></li>
+<li><a href="https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/altformat-printable">Open University: an introduction to electronics (resistors are passive)</a></li>
+<li><a href="https://electronicsclub.info/resistors.htm">Electronics Club: resistors</a></li>
+<li><a href="https://learn.sparkfun.com/tutorials/resistors/all">SparkFun: resistors</a></li>
+<li><a href="https://electronicsclub.info/ics.htm">Electronics Club: integrated circuits</a></li>
+<li><a href="https://hse.gov.uk/lung-disease/electronics-soldering.htm">HSE: electronics (soldering) and lung disease</a></li>
+<li><a href="https://electronicsclub.info/soldering.htm">Electronics Club: soldering</a></li>
+<li><a href="https://electronicsclub.info/meters.htm">Electronics Club: meters</a></li>
+<li><a href="https://learn.sparkfun.com/tutorials/analog-vs-digital/all">SparkFun: analog vs digital</a></li>
+<li><a href="https://electronicsclub.info/555timer.htm">Electronics Club: the 555 timer</a></li>
+<li><a href="https://www.scouts.org.uk/scouts/activity-badges/electronics/">Scouts: Electronics activity badge</a></li>
+</ul>
+
+<h2 id="tracker">Progress tracker</h2>
+<p class="short">Tick each requirement once your leader has checked it. Checkmarks save on this device and browser only, and browsers can erase them, so your leader's records stay the official record.</p>
+<p class="progress-label">Your progress: <span data-progress-text>0 of 10 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
+<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="#part-1">Identify components and say what they do</a></td><td><label><input type="checkbox" data-track="1" aria-label="1 done"></label></td></tr>
+<tr><td>2</td><td><a href="#part-2">Read resistor and capacitor values, and know why ratings matter</a></td><td><label><input type="checkbox" data-track="2" aria-label="2 done"></label></td></tr>
+<tr><td>3</td><td><a href="#part-3">Circuit symbols, diode polarity and IC pin numbers</a></td><td><label><input type="checkbox" data-track="3" aria-label="3 done"></label></td></tr>
+<tr><td>4</td><td><a href="#part-4">Safe working with components, boards and a soldering iron</a></td><td><label><input type="checkbox" data-track="4" aria-label="4 done"></label></td></tr>
+<tr><td>5</td><td><a href="#part-5">Measure voltage, current and resistance</a></td><td><label><input type="checkbox" data-track="5" aria-label="5 done"></label></td></tr>
+<tr><td>6</td><td><a href="#part-6">How digital and analogue circuits differ</a></td><td><label><input type="checkbox" data-track="6" aria-label="6 done"></label></td></tr>
+<tr><td>7</td><td><a href="#part-7">Build three simple circuits</a></td><td><label><input type="checkbox" data-track="7" aria-label="7 done"></label></td></tr>
+<tr><td>8</td><td><a href="#part-8">Explain how each circuit works</a></td><td><label><input type="checkbox" data-track="8" aria-label="8 done"></label></td></tr>
+<tr><td>9</td><td><a href="#part-9">Uses for your circuits</a></td><td><label><input type="checkbox" data-track="9" aria-label="9 done"></label></td></tr>
+<tr><td>10</td><td><a href="#part-10">Electronics in everyday life</a></td><td><label><input type="checkbox" data-track="10" aria-label="10 done"></label></td></tr>
+</tbody></table></div>
+<button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my checkmarks</button>
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="cyclist.html">Previous: Cyclist</a><a class="btn btn-small" href="emergency-aid.html">Next: Emergency Aid</a><a class="btn btn-outline btn-small" href="index.html#badges">All activity badges</a></nav>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>Unofficial study guides, written independently. Not affiliated with, or endorsed by, The Scout Association (Scouts UK) or Scouting America. Always use the official badge requirements on scouts.org.uk and follow your Scout leaders.<br>Super Scout Study Guides, rjgideon.github.io/SuperScout. <a href="index.html#sharing">Free to share, not for sale</a>.</p>
+<nav aria-label="Footer"><a href="index.html#badges">Activity badges</a><a href="activities.html">Activities</a><a href="index.html#leaders">For leaders</a><a href="index.html#about">About</a><a href="../index.html">US guides</a></nav>
+</div>
+</footer>
+<script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
+<script src="../assets/app.js?v=41d4185a"></script>
+<script src="../assets/play/play.js?v=e3f27a8c" defer></script>
+<script src="../assets/play/uk/electronics.js?v=c4e64d16" defer></script>
+</body>
+</html>

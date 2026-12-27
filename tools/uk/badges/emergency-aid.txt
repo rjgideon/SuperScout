@@ -1,0 +1,244 @@
+@badge emergency-aid | Emergency Aid | Stages 3 and 4 of the staged badge: how to call 999, and what to do for someone who is unresponsive, not breathing, bleeding, burnt, too hot, too cold, choking, having an asthma or heart attack, or hurt in a fall.
+@icon <path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6z"/>
+@version Follows the Emergency Aid staged badge pages for stages 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills active
+@staged 3-4
+@card Call 999 well, then help someone who is unresponsive, bleeding, burnt, choking or hurt, until help arrives.
+@official https://www.scouts.org.uk/staged-badges/emergency-aid/
+@notice **This page is no substitute for first aid training.** Both stages need real training with an adult who knows first aid, and stage 4 needs a recognised provider. Practise the hands-on skills, like CPR and the recovery position, on a training manikin or a willing friend with your trainer there.
+@intro **Staged badges can be done in any section.** Most Scouts work on stage 3 or stage 4. Stage 4 covers everything in stage 3, plus six more conditions.
+@intro **Training comes first.** For stage 3, expect around two to three hours of training from an adult with relevant knowledge. For stage 4, expect around three to six hours, from a recognised first aid provider such as the British Red Cross or St John Ambulance, or someone qualified to teach First Response. If you already hold a first aid award that covers the same ground from a recognised provider, the official page says you get the badge.
+@intro **The badge asks you to explain.** You talk your leader or another adult through what you'd do. Use this page to prepare, and do the practice at your training session.
+@intro **First, keep yourself safe.** In every emergency, look for danger before you go near: traffic, fire, water, electricity, broken glass. You can't help anyone if you get hurt too. If you have a disability or health condition, talk to your leader: the official page says the requirements can be adapted.
+
+@section 1 | Calling 999 | Stages 3 and 4: what to say, and what happens next.
+
+@item 1 | How to call 999
+@todo explain to your leader or another adult how you would call 999.
+999 is the UK emergency number. **112** works too.
+1. Make sure you're safe. If you're alone with someone who is badly hurt, put your phone on speaker so your hands stay free.
+2. Dial 999. The operator asks which service you need: **ambulance, fire or police**. At the coast, ask for the coastguard. In the mountains, ask for the police and then mountain rescue.
+3. Say **where you are**. A postcode, a road name, a landmark or a grid reference all help. Look around for signs before you call.
+4. Say **what has happened**: how many people are hurt, and the main problem ("not breathing", "bleeding heavily").
+5. Give a **phone number** they can call back on.
+6. Do what the call handler tells you. They can talk you through first aid such as CPR. Don't hang up until they say so.
+- Send someone to meet the ambulance at the road or the gate if you can.
+- People who are deaf, hard of hearing or speech impaired can contact 999 by text using **emergencySMS**, but they must register their mobile first by texting "register" to 999. Relay UK users can dial 18000.
+- Not sure if it's an emergency? NHS 111 gives urgent medical advice.
+!play uk-ea-call
+@q You're at camp in a field. You don't know the address. What can you tell the operator?
+@a The campsite's name, the nearest road or village, a landmark, or a grid reference from your map. A leader may have the site's postcode. Send someone to the gate to guide the ambulance in.
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+@src RLSS UK: the water safety code (coastguard at the coast) | https://www.rlss.org.uk/the-water-safety-code
+@src Scottish Mountain Rescue: mountain biking (police, then mountain rescue) | https://www.scottishmountainrescue.org/mountain-safety-advice/mountain-biking/
+@src Relay UK: contact 999 using Relay UK and emergencySMS | https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html
+@src St John Ambulance: CPR (999 or 112, hands-free) | https://www.sja.org.uk/first-aid-advice/cpr/
+
+@section 2 | Stage 3: the eight emergencies | Stages 3 and 4 both need all of these.
+
+@item 2a | Unresponsive and breathing
+@todo explain how you would help someone who is unresponsive (won't wake up) but breathing.
+1. Check for danger, then check for a response: speak loudly and gently shake their shoulders. "Are you all right?"
+2. Open the airway: tilt the head back and lift the chin.
+3. Check breathing: look, listen and feel for normal breathing for up to 10 seconds.
+4. If they are breathing, put them in the **recovery position** so their airway stays clear and anything in their mouth can drain out.
+5. Call 999, or get someone else to.
+6. Stay with them and keep checking their breathing until help arrives. If they stop breathing normally, start CPR.
+## The recovery position
+1. Kneel beside them. Straighten their legs. Take out glasses or anything bulky from their pockets.
+2. Put the arm nearest you at a right angle to their body, elbow bent, palm up.
+3. Bring their far arm across the chest and hold the back of that hand against the cheek nearest you.
+4. With your other hand, pull up the far knee so the foot is flat on the floor.
+5. Keeping their hand against their cheek, pull on the far knee to roll them towards you onto their side.
+6. Bend the top leg at a right angle so they don't roll on.
+7. Tilt the head back and lift the chin so the airway stays open.
+- If they stay in the recovery position for 30 minutes, roll them onto the other side.
+- If you think they've hurt their neck or back but they can't keep their airway open, they still go in the recovery position. Keep the head and spine in line as you turn them, with a helper holding the head if you have one.
+!play uk-ea-recovery
+@show
+- At your training, put a partner in the recovery position, then roll them back and swap.
+- Say each step out loud as you do it, as if you're explaining it to your leader.
+@src British Red Cross: unresponsive and breathing | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing
+@src St John Ambulance: recovery position | https://www.sja.org.uk/first-aid-advice/recovery-position/
+
+@item 2b | Unresponsive and not breathing
+@todo explain how you would help someone who is unresponsive and not breathing normally.
+This is when you give **CPR** (cardiopulmonary resuscitation). Chest compressions push blood round the body to keep the brain alive until help arrives. Occasional gasps are not normal breathing.
+!911 straight away, or get someone to call. Put your phone on speaker if you're alone. Send someone to fetch a defibrillator (an AED) if there is one, but don't leave the person yourself.
+1. Kneel beside them. Put the heel of one hand in the **middle of the chest**, the other hand on top, fingers locked together.
+2. Keep your arms straight and your shoulders over your hands.
+3. Press down hard, about **5 to 6 cm**, then let the chest come back up.
+4. Go at **100 to 120 compressions a minute**. That's about 2 a second.
+5. If you are trained and willing, give 2 rescue breaths after every 30 compressions (**30:2**). If not, keep doing chest compressions without stopping.
+6. Keep going until help takes over, the person starts breathing normally, or you're too exhausted to carry on. Swap with a helper every one or two minutes if you can.
+## The defibrillator (AED)
+- Open it and switch it on. It talks you through every step.
+- Stick the pads on as the pictures show. It checks the heart and tells you to stand clear while it decides.
+- Carry on CPR whenever it tells you to.
+!play uk-ea-cpr
+@show
+- Practise chest compressions on a training manikin at your course. Never practise compressions on a real person.
+- Many training sessions have a practice AED that talks just like a real one. Try it.
+@q Does it matter if you push too hard and hurt them?
+@a Someone who isn't breathing will die without help. Push hard and fast. Trainers and the 999 call handler will tell you that doing CPR is always better than doing nothing.
+@src St John Ambulance: CPR | https://www.sja.org.uk/first-aid-advice/cpr/
+@src British Red Cross: unresponsive and not breathing | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-not-breathing
+
+@item 2c | Bleeding
+@todo explain how you would help someone who is bleeding heavily.
+1. Wear first aid gloves if you have them. A plastic bag over your hand works too. Or they can press on it with their own hand.
+2. Press firmly on the wound with whatever you have: a sterile dressing, a clean cloth, a T-shirt.
+!911 for heavy bleeding, or get someone else to.
+3. **Keep pressing** until help arrives. If blood soaks through, replace the pad with a fresh one and keep the pressure on.
+4. Once you have a dressing, bandage it firmly to hold the pressure, but not so tight it cuts off the blood. Press a fingernail beyond the bandage for 5 seconds: the colour should come back within 2 seconds.
+!never pull out an object stuck in a wound. It's helping plug the hole. Press around it instead.
+- Heavy bleeding can cause **shock**. Help them lie down, raise and support their legs, loosen tight clothing and keep them warm.
+@show
+- At training, practise pressing on a wound and putting on a dressing and bandage on a partner's arm or leg. Then check the circulation beyond it.
+@src British Red Cross: bleeding heavily | https://www.redcross.org.uk/first-aid/learn-first-aid/bleeding-heavily
+@src St John Ambulance: severe bleeding | https://www.sja.org.uk/first-aid-advice/severe-bleeding/
+
+@item 2d | Burns and scalds
+@todo explain how you would help someone who has a burn or scald.
+1. Stop the burning: get them away from the heat.
+2. **Cool it under cool or cold running water for 20 minutes.** Start as soon as you can. If there's no tap, use cool bottled water or a wet towel.
+3. Take off clothing or jewellery near the burn, but not anything stuck to it.
+4. When it's cooled, lay **cling film** over it, or a clean plastic bag. Don't wrap it round tightly.
+!never put creams, oils or butter on a burn. Don't use plasters or sticky dressings, and don't burst blisters.
+!911 or go to A&E for a large or deep burn, a burn on the face, genitals or bottom, or one from a chemical or electricity. Get medical advice for any burn on a child, or if you're not sure.
+@show
+- Talk a partner through the 20-minute cool, then practise laying cling film loosely over their arm.
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+@src British Red Cross: burns | https://www.redcross.org.uk/first-aid/learn-first-aid/burns
+
+@item 2e | Heat exhaustion
+@todo explain how you would help someone with heat exhaustion.
+Heat exhaustion happens when the body gets too hot, for example on a long hike on a hot day. Signs include a headache, dizziness, feeling sick, sweating a lot, cramps, feeling very thirsty, and being tired or irritable.
+1. Move them somewhere cool, in the shade.
+2. Take off extra layers like a jacket or socks.
+3. Give them plenty of water to drink. A sports drink or rehydration drink also helps.
+4. Cool their skin: spray or sponge it with cool water and fan them. Cold packs wrapped in cloth can go under the armpits or on the neck.
+5. Stay with them. They should start to feel better within 30 minutes.
+!911 if they are still unwell after 30 minutes, or if they have hot skin that isn't sweating, a fast heartbeat, fast breathing, confusion, a fit, or they become unresponsive. That's heatstroke, and it's an emergency.
+@src NHS: heat exhaustion and heatstroke | https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/
+
+@item 2f | Hypothermia
+@todo explain how you would help someone with hypothermia.
+Hypothermia is when the body gets too cold, often from wet clothes, wind and being tired outdoors. Signs include shivering, cold and dry skin that may look pale, slurred speech, slow breathing, and being very tired or confused. Go by what they tell you and what you feel: their skin is cold to touch.
+!911 if you think someone has hypothermia. In a remote place with no signal, send two people together to get help.
+1. Get them indoors, or into shelter out of the wind, as quickly as you can.
+2. Take off wet clothing and replace it with dry, and cover the head. Don't give away your own warm clothes: you need them.
+3. Insulate them from the ground and wrap them in a sleeping bag, blankets or a survival bag.
+4. If they are fully awake, give them a warm drink (no alcohol) and something sugary, like chocolate.
+5. Stay with them and keep them talking.
+!never use a hot bath, a hot water bottle or a heat lamp, and don't rub their arms and legs. Warm them gently.
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia
+@src St John Ambulance: hypothermia | https://www.sja.org.uk/first-aid-advice/hypothermia/
+
+@item 2g | Choking
+@todo explain how you would help someone (not a baby) who is choking.
+Someone with a mild blockage can usually cough, speak and breathe. Encourage them to keep coughing, and take out anything obvious from their mouth.
+If they can't cough, speak or breathe:
+1. **Five back blows.** Help them lean forward, support their chest with one hand, and give up to five sharp blows between the shoulder blades with the heel of your other hand. Check their mouth after each one.
+2. **Five abdominal thrusts.** Stand behind them, arms round their waist. Put a clenched fist between the belly button and the bottom of the chest, grab it with your other hand, and pull sharply in and up, up to five times. Check their mouth after each one.
+!911 if the blockage hasn't cleared.
+3. Keep repeating five back blows and five abdominal thrusts until help arrives.
+4. If they become unresponsive, start CPR.
+- Babies under one year are treated differently. Your training course will show you how.
+!play uk-ea-choke
+@show
+- Practise the position for back blows and abdominal thrusts on a partner at training, **without** hitting or thrusting for real. Your trainer may have a choking vest or manikin.
+@src St John Ambulance: choking adult | https://www.sja.org.uk/first-aid-advice/choking/
+
+@item 2h | Asthma attack
+@todo explain how you would help someone having an asthma attack.
+In an asthma attack, the airways tighten and it's hard to breathe. Signs include wheezing, coughing, being short of breath and a tight chest.
+1. Help them sit up straight, and stay calm yourself. That helps them stay calm too.
+2. Help them use **their own** reliever inhaler (usually blue), with a spacer if they have one: **1 puff every 30 to 60 seconds, up to 10 puffs**. If they have an asthma action plan with a different dose, follow that.
+!911 if they get worse at any point, don't get better after 10 puffs, or don't have their inhaler with them.
+- If the ambulance hasn't arrived after 10 minutes and they're still struggling, they can repeat the puffs.
+@src NHS: asthma attack | https://www.nhs.uk/conditions/asthma/asthma-attack/
+
+@section 3 | Stage 4: six more | For stage 4, also explain these.
+
+@item 3a | Heart attack
+@todo for stage 4, explain how you would help someone having a heart attack.
+Signs include chest pain that may feel like crushing or squeezing, pain spreading to the arm, neck or jaw, being short of breath, feeling sick, sweating, or feeling like bad indigestion. Some people's skin looks pale, grey or blue. That can be harder to see on darker skin tones, so listen to what they tell you.
+!911 straight away.
+1. Help them sit on the floor with their knees bent and their back supported, against a wall or a chair.
+2. The NHS says an adult having a heart attack who isn't allergic may be told to chew one 300 mg aspirin. That's a decision for them, an adult with them and the 999 call handler. As a Scout, never hand out medicine yourself.
+3. Stay with them and keep them calm. If they become unresponsive and stop breathing normally, start CPR and get an AED.
+@src NHS: heart attack | https://www.nhs.uk/conditions/heart-attack/
+
+@item 3b | Head injury
+@todo for stage 4, explain how you would help someone with a head injury.
+!911 if they were knocked out and haven't woken, can't stay awake, have a fit, fell from more than 1 metre or 5 stairs, hit their head at high speed (like a bike crash), or have new numbness or weakness. Also for problems seeing or hearing, clear fluid or blood from the ears or nose, or a change in how they behave.
+- For a minor bump: hold an ice pack or frozen peas wrapped in a tea towel on it for short spells.
+- They should rest, and an adult should stay with them for at least the first 24 hours.
+- If they are unresponsive but breathing, use the recovery position, keeping the head and neck in line.
+- Tell a leader about any head bump, even a small one.
+@src NHS: head injury and concussion | https://www.nhs.uk/conditions/head-injury-and-concussion/
+
+@item 3c | Suspected spinal injury
+@todo for stage 4, explain how you would help someone you think has hurt their neck or back.
+Signs include neck or back pain, a twist in the spine, tingling, burning or no feeling in arms or legs, weak arms or legs, and trouble breathing.
+!never move them or tell them to move, unless they're in immediate danger.
+!911 or get someone to call.
+1. Steady and support their head so the head, neck and spine stay in a straight line.
+2. Keep holding until the paramedics take over. Reassure them and tell them to keep still.
+3. If they can't keep their airway open, put them in the recovery position, keeping the head and spine in line, with a helper holding the head if you have one.
+@show
+- At training, practise holding a partner's head steady while they lie still, for a few minutes. It's harder than it looks.
+@src St John Ambulance: spinal injury | https://www.sja.org.uk/first-aid-advice/spinal-injury/
+@src St John Ambulance: recovery position (spinal injury) | https://www.sja.org.uk/first-aid-advice/recovery-position/
+
+@item 3d | Broken bones
+@todo for stage 4, explain how you would help someone with a broken bone.
+A broken bone may be very painful, swollen or bruised, or look the wrong shape.
+1. Tell them to keep still. Don't move the injury unless you have to.
+2. Support it with their hand, a cushion or rolled-up clothing so it can't move.
+3. Get them to hospital.
+!911 if they can't move by themselves, are in a lot of pain.
+4. Keep supporting the injury until medical help takes over.
+@show
+- At training, practise supporting an arm or leg with clothing or a sling on a partner.
+@src British Red Cross: broken bone | https://www.redcross.org.uk/first-aid/learn-first-aid/broken-bone
+
+@item 3e | Sprains and strains
+@todo for stage 4, explain how you would help someone with a sprain or strain.
+A sprain or strain is a stretched or torn ligament or muscle, often in an ankle, knee or wrist. It hurts, it swells or bruises, and it's hard to put weight on it.
+For the first 2 to 3 days:
+- **Rest:** stop the activity and keep weight off it.
+- **Ice:** a cold pack or frozen vegetables wrapped in a towel, for **up to 20 minutes every 2 to 3 hours**.
+- **Compression:** a bandage round it for support during the day.
+- **Elevation:** keep it raised on a pillow when you can.
+- Avoid heat and massage at first. They can make the swelling worse.
+!911 or go to A&E if they heard a crack, it's changed shape, it's numb or tingling, or the skin around it looks blue or grey or feels cold. It may be broken.
+@show
+- At training, put a support bandage on a partner's ankle or wrist, then check it isn't too tight.
+@src NHS: sprains and strains | https://www.nhs.uk/conditions/sprains-and-strains/
+
+@item 3f | Meningitis
+@todo for stage 4, explain what to look for if you think someone has meningitis, and what to do.
+Meningitis is an infection around the brain and spinal cord. It can get worse very quickly, so act fast. Symptoms come on suddenly and can include:
+- a high temperature, but very cold hands and feet
+- a stiff neck, and not liking bright lights
+- a severe headache that's getting worse
+- being sick, being confused, or very sleepy and hard to wake
+- a fit
+- spots or a rash that **doesn't fade** when you press a clear glass against it.
+**The glass test:** press the side of a clear glass firmly on the rash. If you can still see the spots through the glass, get help at once. On darker skin tones the rash can be harder to see: check paler areas like the palms, the soles of the feet, the roof of the mouth, and inside the eyelids.
+!911 or go to A&E if you think it might be meningitis.
+@src NHS: meningitis | https://www.nhs.uk/conditions/meningitis/
+
+@section 4 | Put it together | Practice that pulls the stages together.
+
+@item 4 | Practise the whole thing
+@todo run through a whole emergency, from danger to handover, so you're ready to explain it.
+!play uk-ea-scene
+!play uk-ea-match
+@show
+- With your patrol, act out an emergency with a "casualty" who has a card saying what's wrong. One Scout calls a pretend 999 (never dial it for practice), one gives first aid, one meets the "ambulance".
+- Swap jobs and go again.
+@discuss what would be hardest for you in a real emergency, and how training could help.

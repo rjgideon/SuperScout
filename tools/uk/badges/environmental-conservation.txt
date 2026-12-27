@@ -1,0 +1,100 @@
+@badge environmental-conservation | Environmental Conservation | Find a local environmental issue that matters, roll up your sleeves on a project to improve it, and then get others to take notice.
+@icon <path d="M12 20V10"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7zM12 11c0-4 2-7 6-7 0 4-2 7-6 7z"/><path d="M5 20h14"/>
+@version Follows the Environmental Conservation badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world outdoors
+@card Research a local environmental issue, work on a conservation project and run a campaign about it.
+@official https://www.scouts.org.uk/scouts/activity-badges/environmental-conservation/
+@notice **What reading can't do for you.** Parts 2 and 3 are things you do: the project and the campaign. Plan them with your leader.
+@notice **Check the requirements are current.** When we checked, the official page showed the line "December 2026" under the requirements without saying what it means. Ask your leader whether the requirements are changing.
+@intro **Start local.** The badge is about your community: your street, your town, your coast or your countryside. Big world problems often show up close to home, and local issues are the ones you can actually change.
+@intro **Time to plan.** Part 2 can happen over a weekend conservation camp or spread over at least five weekly sessions. Many conservation groups, councils and wildlife trusts run volunteer days that a Troop can join.
+@intro **Adapting the badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader about what works for you.
+
+@section 1 | Find an issue | Research something that matters to your community.
+
+@item 1 | Research a local environmental issue
+@todo find out about an environmental issue that's important to your local community.
+## Ideas from the official page
+- Recycling and conservation.
+- Energy efficiency at home or at your meeting place.
+- New housing and how local land is used.
+- Pollution of water, air or beaches, or light or heat pollution.
+- Coastal erosion.
+- How tourism affects the local environment.
+## How to find out
+- **Look and listen.** What do people complain about? Litter on the beach, traffic fumes outside school, a field about to be built on?
+- **Check your council's website.** Councils publish recycling rules, planning applications and local plans. Recycle Now's Recycling Locator shows what your council collects and where to take other things.
+- **Ask people.** A councillor, a park ranger, a local wildlife trust, a beach-clean group or a teacher.
+- **Find the facts.** Use trusted sources and note where each fact came from.
+## Questions to answer
+- What's the problem, and where exactly is it?
+- What causes it, and who is affected: people, wildlife, or both?
+- Who is responsible for fixing it, and is anyone already working on it?
+- What could your Troop realistically do?
+!play uk-ec-issue
+@show
+- Choose an issue, find out about it from at least two sources, and talk it through with your leader. Make notes or a short summary.
+@src Recycle Now: about the Recycling Locator | https://recyclenow.com/about-the-recycling-locator
+
+@section 2 | Do a project | Take part in work that improves local conservation.
+
+@item 2 | Take part in a conservation project
+@todo take part in an activity or project that improves conservation in your area, over a weekend conservation camp or at least five weekly sessions.
+## Possible focus areas
+|Focus|Project ideas|
+|Recycling|Set up recycling at your meeting place; run a swap shop for outgrown uniform and kit|
+|Energy|Do an energy check of your meeting place: lights left on, appliances on standby, draughts|
+|Habitats and wildlife|Plant native trees or a hedge; build a pond, bug hotel or bird boxes; clear invasive plants with a local group|
+|Pollution|Litter picks and beach cleans; record what you find to show where it comes from|
+|Erosion|Help repair footpaths or plant dune grass with a ranger|
+|Flooding|Plant trees, make a rain garden or help clear drains and ditches with a group that does it|
+## An energy check of your meeting place
+The Energy Saving Trust suggests easy wins at home that work at a meeting place too:
+- Switch appliances off instead of leaving them on standby.
+- Turn lights off when a room's empty, and switch to LED bulbs.
+- Boil only as much water as you need.
+- Use a bowl for washing up rather than a running tap.
+- Draught-proof doors, windows and unused chimneys.
+- Use heating controls: a thermostat, timer and radiator valves.
+## Doing it well
+- Work with the landowner or the group in charge, and follow their safety briefing.
+- Wear gloves and sturdy shoes. Never touch needles, broken glass or anything that looks dangerous. Tell an adult.
+- Take a "before" and "after" photo, and keep a record of what you did each session.
+!play uk-ec-energy
+@show
+1. Plan the project with your leader and any partner group.
+2. Take part over a weekend camp or at least five weekly sessions.
+3. Keep a log of each session and show your leader the difference you made.
+@src Energy Saving Trust: top tips for saving energy | https://www.energysavingtrust.org.uk/sites/default/files/BESW%20top%20tips%20v3.pdf
+@src Woodland Trust: how to plant trees | https://www.woodlandtrust.org.uk/plant-trees/advice/how
+
+@section 3 | Campaign | Get other people to notice the issue.
+
+@item 3 | Get involved in a campaign
+@todo take part in a campaign that makes other people aware of an environmental issue.
+The official page suggests writing to your MP and other local organisations, or speaking to a community group.
+## Writing to your MP
+- **Find the right MP.** MPs generally only act for people who live in their constituency, so look yours up in the directory of MPs on the UK Parliament website.
+- **Write rather than ring.** Parliament says writing is the best way. Letters go to House of Commons, London SW1A 0AA, or you can email using the address in the directory of MPs.
+- **Include your address**, so the MP can see you live in their area. Ask a parent or carer, or your leader, before you send any personal details.
+- **MPs represent everyone in their area**, whether or not those people voted for them.
+- **Follow up** if you haven't heard back after about two weeks.
+## A letter that works
+1. Say who you are: a Scout from your Troop, and where you live.
+2. Name the issue in one sentence.
+3. Give two or three facts, and say where they came from.
+4. Say what you've done about it yourself.
+5. Ask for one clear thing: a question answered, a visit, or a promise to raise it.
+6. Keep it polite and short, ideally one page.
+## Other ways to campaign
+- Give a talk to a community group, a parish or town council, or your school.
+- Make posters or a display for your meeting place, library or community centre.
+- Write to the local newspaper, or ask your leader about posting on the group's social media.
+- Run a stall at a group event with a petition, a quiz or a pledge board.
+!play uk-ec-letter
+!play uk-ec-camp
+@show
+- Take part in a campaign about your issue: write to your MP or another organisation, speak to a community group, or another way agreed with your leader. Keep a copy of what you sent or said, and any reply.
+@discuss which would make more difference for your issue: one well-written letter to the right person, or a hundred people signing a petition? Why?
+@src UK Parliament: contact your MP | https://webtest.parliament.uk/get-involved/contact-an-mp-or-lord/contact-your-mp

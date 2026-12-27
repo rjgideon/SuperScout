@@ -1,0 +1,128 @@
+@badge scientist | Scientist | Ask a question, test it fairly, change one thing and test again, then explain what you found and where that science turns up in real life.
+@icon <path d="M9.5 3.5h5M10.5 3.5v6L5 19.5h14l-5.5-10v-6M7.5 15h9"/>
+@version Follows the Scientist badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem
+@card Explore the science in Scouting, or run three experiments of your own and link one to the real world.
+@official https://www.scouts.org.uk/scouts/activity-badges/scientist/
+@notice **What reading can't do for you.** The experiments, the changes you make and the explaining all happen for real, with an adult checking your plan first.
+@intro **Pick one of two options.** Option 1 starts from Scouting: the science behind a campfire, a kayak, a compass or a hobby of yours. Option 2 starts from the experiments: three of them, each tried again with one thing changed. You only need to do one option.
+@intro **You can work alone, in your patrol or in a small group.** You can share what you found as a demonstration, a talk, an activity or a video. British Science Week in March is a good time to do it.
+@intro **Safety is part of science.** Get an adult to check every plan before you start, and check again before you change anything, because a change can make an experiment behave differently. If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section how | How scientists work | The method you'll use in either option.
+
+@item method | A fair test, step by step
+@todo learn the steps that every experiment in this badge needs, whichever option you pick.
+1. **Ask a question** you can test. "Does a bigger sail make the boat faster?" is testable. "Are boats cool?" isn't.
+2. **Predict** what will happen, and say why. Write it down before you start, so you can't change it later.
+3. **Plan** what you'll change, what you'll measure and what you'll keep the same.
+4. **Do it**, and write down what happens. Measure with a ruler, a timer or a scale where you can.
+5. **Repeat it.** One result can be luck. Three that agree are much stronger.
+6. **Explain it.** Was your prediction right? What science explains the result?
+## The three kinds of variable
+|Kind|What it means|Example: does the angle of a ramp change how far a toy car rolls?|
+|Independent|The one thing you change|The height of the ramp|
+|Dependent|What you measure|How far the car rolls|
+|Control|Everything you keep the same|The same car, same floor, same starting point|
+> Change only one thing at a time. If you change two, you can't tell which one made the difference.
+!play uk-sc-fair
+!play uk-sc-steps
+@discuss an experiment you did at school. What was the one thing you changed, and what did you keep the same?
+@src Scouts: Scientist activity badge | https://www.scouts.org.uk/scouts/activity-badges/scientist/
+
+@section opt1 | Option 1: the science of Scouting | Two activities or hobbies explained, then an experiment or a demonstration.
+
+@item 1-1 | Explore the science behind two Scouting activities or hobbies
+@todo pick two activities or hobbies, find out the science behind them, and talk it through with others.
+The official page suggests a campfire, a kayak or a compass, and says any Scouting activity or outside hobby works, like archery, climbing, cooking or swimming. Here are three to get you started.
+## Why a campfire burns
+A fire needs three things: **heat, oxygen and fuel**. Scientists call it the fire triangle. Take away any one and the fire goes out.
+- You build it small to big: tinder, then matchstick-thick kindling, then thumb-thick fuel, adding bigger pieces only once the fire is going. Small pieces catch from a small flame; big ones need the heat of an established fire.
+- Oxygen is a side of the triangle too. Blowing gently gives it more; piling wood on too early smothers it.
+- To put a fire out you take away at least one side of the triangle: water takes away the heat, and earth or sand cuts off the air.
+## Why a kayak floats
+The Greek scientist Archimedes worked out that anything in water is pushed up by a force equal to the weight of the water it pushes aside. A boat sinks into the water until it has pushed aside its own weight of water, then it floats. A heavy steel ship floats because its hollow shape pushes aside a lot of water.
+## How a compass works
+A compass needle is a small magnet that can turn freely. It swings to line up with the Earth's magnetic field, so its north end points roughly north. Other magnetic fields nearby, like electrical equipment or some kinds of rock, can pull it off line.
+> For how to use a compass on a map, your leader or the Navigator badge is the place to go.
+!play uk-sc-science
+@show
+- Explain the science behind two activities or hobbies to your patrol or your leader, using things you can show: sticks of different sizes, a boat that floats, a compass.
+- Practise with a family member first, and keep it short: what happens, and why.
+@q Why does a fire built as a tight pile of logs smoke and die?
+@a The gaps are too small for oxygen to get in. Spread the wood so air can move through, and start with thinner sticks that catch quickly.
+@src Scouts activity: Fuel, air, ignition (the fire triangle) | https://scouts.org.uk/activities/fuel-air-ignition
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src Better Planet Education: boats factsheet (Archimedes) | https://betterplaneteducation.org.uk/factsheets/boats-fact
+@src US Geological Survey: how does a compass work? | https://www.usgs.gov/media/audio/how-does-compass-work
+
+@item 1-2a | Plan and do your own experiment
+@todo choose either this or 1-2b. Plan an experiment that explores the science of one Scouting activity or hobby, carry it out, record what you find and explain it to others.
+Pick a question you really want answered. Some ideas:
+|Activity|A testable question|Change|Measure|
+|Fire lighting|Does thinner kindling catch faster?|Thickness of the sticks|Seconds until it burns by itself|
+|Canoeing|How much load can a foil boat carry?|Shape of the boat|Number of coins before it sinks|
+|Archery or catapult|Does pulling further back send it further?|Draw distance|Distance flown|
+|Cooking|Does a lid make water boil sooner?|Lid on or off|Minutes to boil|
+- Use the fair test steps above. Do each version at least three times.
+- Draw a simple table or a bar chart of your results.
+- Any experiment with fire, heat, sharp tools or launching things needs a leader there, and a plan they've checked.
+@show
+- Plan the experiment with an adult, carry it out, record your results and explain them to your patrol or leader.
+- Rehearse your explanation: your question, your prediction, what happened, and why.
+@src Scouts: Scientist activity badge | https://www.scouts.org.uk/scouts/activity-badges/scientist/
+
+@item 1-2b | Help others understand the science
+@todo choose either this or 1-2a. Plan and run an activity, a demonstration or a presentation that helps others understand the science behind a Scouting activity or hobby.
+- Know who you're teaching. Beavers need something they can touch; your Troop can handle a short talk and a challenge.
+- Start with a question or a surprise ("Why does this steel bowl float?"), then show it, then explain it.
+- Get your audience doing something: building a foil boat, sorting sticks into tinder, kindling and fuel.
+- The official page says a video or an animation is fine too.
+- Finish by asking them a question to see if it worked.
+@show
+- Run the activity, demonstration or presentation for a group, with your leader watching.
+- Do a practice run with one or two people first and time it.
+
+@section opt2 | Option 2: three experiments | Predict, test, change one thing, test again, then link it to real life.
+
+@item 2-1 | Plan and complete three experiments or activities
+@todo do three science experiments or activities. For each one: check your plan with an adult, predict the result, change one thing and try it again at least once, and show you understand the science.
+The official page suggests invisible ink, an eruption, a catapult or a simple battery. Here's the science for four that work well with kitchen things.
+## Invisible ink
+Write with lemon juice, let it dry, then warm the paper on a radiator. The carbon compounds in the juice break down with heat and turn brown, so the writing appears.
+- **Change one thing:** try milk or diluted juice instead, or a warmer radiator.
+## Fizzing eruption
+Bicarbonate of soda is an alkali. Mix it with lemon juice or vinegar (both acids) and they react to make carbon dioxide gas. A squirt of washing-up liquid traps the gas as froth.
+- **Change one thing:** more bicarbonate, warmer liquid, or a different acid. Predict which makes the biggest eruption first.
+## Potato battery
+Push a zinc-coated (galvanised) nail and a copper coin into a potato and join them with wires. The acid in the potato reacts with the two different metals and pushes electrons round the circuit. One potato is weak, so several joined in a chain may light a small bulb or LED.
+- **Change one thing:** the number of potatoes, or use a lemon instead.
+## Static electricity
+Rub a balloon on a woolly jumper and it picks up hair or bends a thin stream of tap water. Rubbing moves electrons from one material to the other, so they end up with opposite charges, and opposite charges attract.
+- **Change one thing:** rub it 5 times, then 20 times, and measure how far away the water starts to bend.
+!never eat or drink anything used in an experiment, or put chemicals near your eyes. Use a sharp knife only with a leader there, cutting on a board.
+!play uk-sc-predict
+@show
+- Do three experiments for real. For each, write your prediction, change one thing, try it again and explain the science to an adult.
+- Keep a simple record for each: question, prediction, what you changed, what happened.
+@q Your eruption was bigger the second time, but you used warmer vinegar and more bicarbonate. What went wrong with the test?
+@a You changed two things, so you can't tell which made it bigger. Change one thing at a time.
+@src Scouts news: top 8 science experiments to do at home | https://scouts.org.uk/news/2023/november/top-8-science-experiments-to-do-at-home-with-rolls-royce
+@src Scouts activity: make a lightbulb from a potato | https://scouts.org.uk/activities/make-a-lightbulb-from-a-potato
+@src Royal Society of Chemistry: irreversible changes (vinegar and bicarbonate make carbon dioxide) | https://edu.rsc.org/primary-science/irreversible-changes-and-the-freaky-hand/4013614.article
+
+@item 2-2 | Link one experiment to the real world
+@todo find out how one of your experiments connects to the real world, then explain it to others.
+The official page gives two examples: if you built a battery, find out what real batteries are made of; if you made an eruption, compare it with a real volcano.
+|Your experiment|A real-world question to research|
+|Potato battery|What two materials are inside a battery in a torch or a phone, and what makes them react?|
+|Fizzing eruption|What gas is in a real volcano's eruption, and what drives it?|
+|Invisible ink|Why does bread go brown when you toast it?|
+|Static balloon|Why do clothes cling together after a tumble dryer?|
+- Find out at least one fact from a good source, like a museum, a university or a science organisation, and say where you found it.
+- Share it any way you like: a poster, a two-minute talk, or a short video.
+@show
+- Explain the real-world link to your patrol, Troop or leader, and say where you found your facts.
+@discuss which of your experiments surprised you most, and why.
+@src Scouts: Scientist activity badge | https://www.scouts.org.uk/scouts/activity-badges/scientist/

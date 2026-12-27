@@ -25,6 +25,7 @@ a:hover{color:var(--green-dark);text-decoration-thickness:2px}
 .site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-top:10px;padding-bottom:10px}
 .brand{display:flex;align-items:center;gap:12px;min-height:44px;color:#fff;text-decoration:none;font-family:Bitter,Georgia,serif;font-weight:700;font-size:var(--t-xl)}
 .brand:hover{color:#fff}
+.uk-mark{display:inline-block;margin-left:2px;padding:1px 7px;border-radius:6px;background:#F2B632;color:#1B1F1D;font-family:"Source Sans 3",Arial,sans-serif;font-size:.62em;font-weight:700;vertical-align:middle}
 .site-nav{display:flex;gap:4px;font-weight:600;font-size:17px}
 .site-nav a{display:flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;padding:0 12px;border-radius:8px;white-space:nowrap}
 .site-nav a:hover{background:rgba(255,255,255,.14)}

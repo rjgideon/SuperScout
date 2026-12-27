@@ -1,0 +1,202 @@
+@badge hill-walker | Hill Walker | Five full days in the hills that you help plan and lead: routes on Ordnance Survey maps, the right kit, knowing the hazards and knowing how to call for help.
+@icon <path d="M2.5 19.5l6-10 4 6 3-4 6 8z"/><path d="M8.5 9.5l1.6 2.6"/>
+@version Follows the Hill Walker badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors active
+@card Plan five hill days on OS maps, carry the right kit, lead part of each walk and know how to get help.
+@official https://www.scouts.org.uk/scouts/activity-badges/hill-walker/
+@notice **What reading can't do for you.** The five journeys happen in real hills, with your leaders, and at least three of them with a leader who holds the right hillwalking permit. Nothing on this page replaces a map, a compass and a qualified leader.
+@intro **What takes longest: five days of at least 14 km in hilly country.** That's usually a few weekends or a hill camp. Talk to your leader early, because the walks need a permit holder and planning.
+@intro **You plan them with others.** This isn't a badge where an adult hands you a route. You and your group choose the routes, fill in the route cards and lead parts of each walk.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person. If you have a disability or health condition, talk with your leader about routes and distances that work for you.
+
+@section 1 | Plan five journeys | At least 14 km each, in hilly country.
+
+@item 1 | Plan five one-day hill journeys
+@todo with others, plan at least five one-day journeys of at least 14 km in hilly country. At least three must be in Terrain One and led by a leader with the right permit.
+## What Terrain One means
+Scouts sort walking country into three kinds. The definitions are in the Scouts' rules (POR). In short:
+|Terrain|Roughly|
+|Terrain Zero|Below 500 m, within 30 minutes of a road an ambulance can use or another way to get help, and no steep or rocky ground where a slip could mean a fall. Roads and roadside paths count too|
+|Terrain One|500 to 800 m above sea level, or between 30 minutes and three hours from help, with no steep or rocky ground where a slip could mean a fall|
+|Terrain Two|Over 800 m, or more than three hours from help, or steep or rocky ground where a slip could mean a fall|
+- Walks in Terrain One and Two need a leader with a hillwalking permit.
+- In Terrain One and Two, parties are between four and eight people.
+## How long will it take?
+The Scouts' hillwalking guidance works out times at **5 km an hour, plus one minute for every 10 metres you climb**.
+- 14 km on the flat: about 2 hours 48 minutes.
+- 14 km with 600 m of climbing: 2 hours 48 + 60 minutes = about 3 hours 48 minutes, before stops.
+- Add time for breaks, lunch, bad weather and slower walkers.
+!play uk-hw-terrain
+@show
+- Sit down with your group and leader and choose five routes of at least 14 km each, at least three in Terrain One.
+- Work out the time for each with the 5 km an hour rule plus the climbing.
+@src Scouts POR: land-based activities (terrain and party size) | https://scouts.org.uk/por/9-activities/912-land-based-activities
+@src Scouts: hillwalking guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/hillwalking
+
+@section 2 | Route cards on OS maps | Everything you need to know before you set off.
+
+@item 2 | Plan each route with Ordnance Survey maps
+@todo use Ordnance Survey maps to fill in all the information you need for each route.
+## Grid references
+- The blue lines on an OS map make a grid. On a 1:50 000 Landranger map the lines are 1 km apart.
+- **Eastings** are the lines that run up and down. Their numbers go up as you go east. **Northings** run across, and go up as you go north.
+- Read "along the corridor, then up the stairs": the easting first, then the northing.
+- A **4-figure** reference names a 1 km square, using its bottom-left corner. A **6-figure** reference splits that square into tenths each way, to pinpoint a spot within 100 m.
+- Put the two grid letters in front, such as SZ, when you give your position to someone else.
+## The route card
+|Leg|From (grid ref)|To (grid ref)|Distance|Height climbed|Time|What you'll see / escape route|
+|1|Car park|Stile at wood edge|2.1 km|80 m|33 min|Wall on left. Escape: back to car park|
+- Break the route into legs between clear features: a junction, a stream, a summit.
+- Add up distances and times, and mark at least one escape route for bad weather.
+- Leave a copy with a responsible person who isn't walking, with your start and finish, your expected time back and what to do if you're late. The Scouts' rules require a route plan to be left like this.
+!play uk-hw-grid
+@show
+- Fill in a full route card for each of your five journeys, on the right OS map, and check it with your leader.
+@src Ordnance Survey: beginner's guide to grid references | https://osmaps.com/discover/guides/beginners-guide-to-grid-references/
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src Scouts POR: land-based activities | https://scouts.org.uk/por/9-activities/912-land-based-activities
+
+@section 3 | Calling for help | 999, mountain rescue and your group's InTouch.
+
+@item 3 | Summoning help in an emergency
+@todo learn how to call for help in an emergency, and know which InTouch system your group is using.
+## InTouch
+The Scouts' rules say every party on a Scout activity must have an "InTouch" system. Before each walk, ask your leader how yours works: who the home contact is, how the group checks in, and what happens if you're late.
+## Calling 999 in the hills
+!911 or 112 and ask for the **Police**, then ask for **Mountain Rescue**.
+- Say what's wrong: an injury, someone lost, or someone too scared to move on.
+- Give your location. Best is the link Mountain Rescue may text you, which sends back your phone's position. Next is a grid reference. If you have neither, describe where you are as well as you can.
+- Have ready: who is hurt, their age, their injuries, how many are in the party and your mobile number.
+- Stay where you are until Mountain Rescue contacts you. Rescue can take hours.
+## No signal for a call?
+- You can text 999 from a mobile, but only if you've registered first. Register now: text **register** to 999 and follow the replies. It's free.
+- Blow **six long blasts** on a whistle in a minute, stop for a minute, and repeat. A torch can flash the same signal at night. Rescuers reply with three.
+!play uk-hw-call
+@show
+- Before your first walk, say out loud to your leader exactly what you'd say on a 999 call from a point on your route, including a 6-figure grid reference.
+- Find out your group's InTouch plan and tell your leader who the home contact is.
+@src BMC: what to do in a hill walking emergency | https://www.thebmc.co.uk/en/what-to-do-in-a-hill-walking-emergency
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src UKClimbing: a whistle might save your life | https://www.ukclimbing.com/articles/skills/simple_items_that_might_save_your_life_a_whistle-15021
+@src Scouts POR: communication (InTouch) | https://scouts.org.uk/por/7-emergency-procedures/71-communication
+
+@section 4 | Hazards | What can go wrong in the hills.
+
+@item 4 | Know the hazards
+@todo know the kinds of hazard you might meet, such as water, unstable ground and changing weather.
+|Hazard|What to do|
+|Rivers and streams after rain|They rise fast. Don't cross fast or deep water. Use a bridge or turn back|
+|Bogs and wet peat|Go round. Check the map for marsh symbols|
+|Scree, loose rock, steep slopes|Keep to the path, space out so nobody knocks rocks onto others|
+|Mist and low cloud|Navigate carefully leg by leg, or use your escape route|
+|Wind and cold on the tops|Tops are colder and windier than the valley. Put layers on before you're cold|
+|Heat and sun|Drink enough water and cover up|
+|Darkness|In winter it gets dark early. Carry a torch and a spare|
+- Check the forecast before you go: the Met Office has mountain forecasts, and MWIS covers the UK hills.
+- Be ready to turn back if conditions turn against you.
+## Getting too cold
+Hypothermia can start with shivering, pale, cold skin, slurred speech, slow breathing, tiredness or confusion. On darker skin tones, a blue or grey colour may be easier to see on the palms or soles.
+- Get them sheltered, swap wet clothes for dry ones, wrap them up including their head, and give a warm, non-alcoholic drink and something sugary if they're fully awake.
+- Don't rub their arms or legs.
+!911 if you think someone has hypothermia.
+!play uk-hw-hazard
+@discuss the most dangerous moment you can imagine on one of your planned routes, and what your escape route would be.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia/
+
+@section 5 | Kit | What to wear, what to carry and how to use it.
+
+@item 5 | List and explain your equipment
+@todo before setting out, list the equipment to take and explain how to use each piece, including spare food, safety and emergency kit, what to wear and what to carry.
+## Wear
+- Walking boots or sturdy shoes with grip, worn in before the trip.
+- Layers you can add or take off: a wicking base layer, a warm fleece, and waterproof jacket and trousers.
+- Spare clothes, a hat and gloves, even in summer.
+## Carry
+- Map in a waterproof case, and a compass.
+- Enough food and water for the whole day, plus spare food.
+- Whistle, torch and a spare head torch, and a charged phone, maybe with a power pack.
+- A first aid kit with any medicines you need.
+- At least one watch in the group.
+- Group kit your leader decides on, such as a group shelter.
+## Use it, don't just carry it
+- Put the waterproof on when the rain starts, not when you're soaked.
+- Know how your whistle signal goes, and where the torch is in your bag.
+!play uk-hw-kit
+@show
+- Before each walk, lay out your kit, show your leader, and explain what each item is for and how you'd use it.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section 6 | Do the walks | Lead part of each one, and keep a log.
+
+@item 6 | Complete the journeys and keep a log
+@todo complete your planned journeys, taking turns to lead the group for part of each, and keep a log.
+## Leading a leg
+- Know the leg before you start: where it goes, what you'll see, how long it should take.
+- Walk at the pace of the slowest person. Stop and wait at junctions.
+- Count the group at every stop.
+- Make the call to use the escape route if the weather or the group isn't right.
+## The log
+|Date|Route and grid refs|Distance|Time taken|Weather|Who led which legs|What went well / what to change|
+@show
+- Walk all five journeys with your group, each one at least 14 km in hilly country.
+- Lead at least one leg of each walk and keep a log entry for every day.
+@src Scouts: hillwalking guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/hillwalking
+
+@section 7 | Map and compass | On the hill, not just on the table.
+
+@item 7 | Use a map and compass during the walk
+@todo show during a journey how you use the map and the compass.
+## Set the map
+- Turn the map so the features on it line up with the real ones around you. Then left on the map is left in front of you.
+## Take a bearing
+1. Lay the compass edge from where you are to where you're going, with the direction-of-travel arrow pointing towards your target.
+2. Turn the dial until its orienting lines line up with the map's north-south grid lines and the N points to the top of the map. Ignore the needle for now.
+3. Lift the compass off and hold it flat in front of you. Turn your whole body until the red end of the needle sits in the orienting arrow: "red in the shed".
+4. Look along the travel arrow, pick a distant tree or rock, and walk to it. Then pick the next.
+- Keep the compass away from phones and metal, which pull the needle.
+- Ordnance Survey says that for most beginner walks in the UK you can ignore magnetic variation, which is small in Britain. Your map key gives the value.
+!play uk-hw-bearing
+@show
+- On each walk, set your map at junctions and take and follow at least one bearing to a feature, with your leader watching.
+- Practise first in a park or on a field.
+@src Ordnance Survey: beginner's guide to using a compass | https://osmaps.com/discover/guides/beginners-guide-to-using-a-compass/
+
+@section 8 | Look after the hills | Erosion, wildlife and the Countryside Code.
+
+@item 8 | Preserving the natural environment
+@todo show you know ways to look after the natural environment, such as avoiding erosion and protecting wildlife habitats.
+- Stay on the marked path, even when it's muddy. Every step off the path tramples the plants and soil beside it, which is how paths spread and erode.
+- Use gates and stiles rather than climbing walls and fences, and leave gates as you find them.
+- Leave rocks, plants and trees as you find them.
+- Give animals and livestock plenty of space, and don't disturb ground-nesting birds.
+- Take all your litter and food waste home.
+- Only have a barbecue or fire where signs allow it. Call 999 if you see an unattended fire.
+@show
+- On your walks, follow the Countryside Code and point out to your leader one place where you can see erosion and what's causing it.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 9 | Technology | GPS, digital maps and waterproof maps.
+
+@item 9 | Know about new navigation technology
+@todo show you know about technology such as GPS, digital mapping and waterproof maps.
+|Tool|Good for|Watch out for|
+|Phone GPS and mapping apps|Showing where you are and giving a grid reference in an emergency|Batteries run low, often late in the day when you're tired too|
+|Rescue location links|Mountain Rescue can text a link that sends your exact position|Needs signal and battery|
+|Waterproof or laminated maps|Rain, wind and mud|Cost more|
+|Paper map and compass|Never need charging|You need practice|
+- Ordnance Survey calls the paper map "the reliable option that doesn't need batteries or charge". Treat the phone as a backup, and keep one phone charged for emergencies.
+@discuss which piece of technology you'd most want on a misty day, and what you'd do if its battery died.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src BMC: what to do in a hill walking emergency | https://www.thebmc.co.uk/en/what-to-do-in-a-hill-walking-emergency
+
+@section 10 | Safety on Mountains | The BMC's handbook.
+
+@item 10 | Know the Safety on Mountains booklet
+@todo show you know Safety on Mountains, published by the British Mountaineering Council (BMC).
+- It's a hill-walking handbook for beginners and experienced walkers, in print for over thirty years.
+- It covers clothing and equipment, mountain weather, navigation and what to do if you're lost, winter walking, camping in the hills, access and conservation, emergency procedures and first aid.
+- You can buy it from the BMC shop. Your group or district may already have a copy to borrow.
+@discuss one thing in Safety on Mountains that you didn't know, and how it would change one of your planned walks.
+@src BMC: Safety on Mountains booklet | https://services.thebmc.co.uk/safety-on-mountains-booklet

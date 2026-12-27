@@ -1,0 +1,152 @@
+@badge space | Space | What weightlessness does to an astronaut, how far light travels, black holes, the machines that explore space, finding your way by the stars and planning a trip to another solar system.
+@icon <circle cx="12" cy="12" r="4.5"/><path d="M3 15.5c3 1.8 13.5-1.5 18-7"/><path d="M18.5 3.5v3M17 5h3M5 5.5v2M4 6.5h2"/>
+@version Follows the Space badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem
+@card Astronaut bodies, light years, black holes, space machines, star navigation and your own mission plan.
+@official https://www.scouts.org.uk/scouts/activity-badges/space/
+@notice **What reading can't do for you.** Part 5 means sharing something new with your group, and part 6 means finding stars yourself, under a real night sky if you can. Your leader checks each part.
+@intro **Seven parts, all to do.** Most are about finding things out and talking about them. Part 6 is the one to plan around: you need a clear, dark night, or a star map or app if the sky won't play.
+@intro **Go with an adult.** Away from street lights you'll see far more stars. Always go stargazing with a leader or another adult, and wrap up warm: clear nights are cold nights.
+@intro If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | Astronauts' bodies | What weightlessness does, and how astronauts stay fit.
+
+@item 1 | What happens to an astronaut's body in space
+@todo find out how the lack of gravity changes an astronaut's body, and what they do to stay fit.
+On the International Space Station everything is falling round the Earth together, so astronauts float. Their bodies notice straight away.
+|What changes|What happens|
+|Fluids|Blood and other fluids shift towards the head. Faces puff up, legs shrink by up to a litre in volume, and noses feel blocked ("space sniffles")|
+|Height|The spine stretches out, and astronauts usually grow by 5 to 8 cm. This can cause backache|
+|Balance|The inner ear sends confusing signals. Half or more of space travellers get space sickness, though it usually fades within a few days|
+|Muscles|They shrink, because they aren't working against gravity|
+|Bones|Bone is lost faster than it's rebuilt. Astronauts can lose up to about 1% of their bone mass each month without exercise|
+## Staying fit
+- NASA says crews exercise for about **two hours a day**.
+- A **treadmill**, with a harness that pulls them down onto it, so their legs take some weight.
+- A **cycling machine**.
+- A **resistance machine** called ARED, which lets them do squats and lifts like weight training.
+- Exercise slows muscle and bone loss but doesn't stop it completely, which matters for long missions like a trip to Mars.
+!play uk-sp-body
+@discuss which of these changes would bother you most, and what you'd do on a six-month mission to stay fit.
+@src ESA: living in space | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Living_in_space
+@src NASA: counteracting bone and muscle loss in microgravity | https://www.nasa.gov/missions/station/iss-research/counteracting-bone-and-muscle-loss-in-microgravity/
+@src Canadian Space Agency: what happens to bones in space? | https://www.asc-csa.gc.ca/eng/astronauts/space-medicine/bones.asp
+
+@section 2 | Light years | The speed of light, and why astronomers measure in years.
+
+@item 2 | The speed of light and the light year
+@todo learn how fast light travels, and how light years are used to measure distances in space.
+In space, light travels at **299,792 km every second**.
+A **light year** is a distance, not a time. It's how far light travels in one year.
+- Work it out: 299,792 km a second × 60 × 60 × 24 × 365.25 = about **9.5 million million km** (9.5 trillion km).
+- Numbers that big are hard to use, so astronomers say "4.2 light years" instead.
+|Object|How far away|What it means|
+|The Sun|8.3 light minutes|Sunlight left the Sun about 8 minutes ago|
+|Proxima Centauri, the nearest star after the Sun|4.2 light years|Its light left before you started at Scouts|
+|Polaris, the North Star|about 431 light years|The light you see left it hundreds of years ago|
+|The black hole at the centre of our galaxy|about 27,000 light years||
+> When you look at a star you're seeing the past: the light left it long ago.
+!play uk-sp-light
+@q If the Sun suddenly went out, how long before we'd notice?
+@a About 8 minutes, because that's how long its light takes to reach us.
+@src NASA: glossary (speed of light, light-year) | https://science.nasa.gov/learn/basics-of-space-flight/glossary/
+@src UK Association for Science and Discovery Centres: what is a light year? | https://www.sciencecentres.org.uk/documents/635/Lightyear_What_is_a_lightyear.pdf
+@src Royal Museums Greenwich: Ursa Minor and Polaris | https://rmg.co.uk/explore/ursa-minor-little-bear-and-polaris
+
+@section 3 | Space technology | The machines that help us explore.
+
+@item 3 | How space technology helps us explore
+@todo find out how different space technologies have helped us understand and explore the universe. The official page suggests rovers, space telescopes and robotic arms.
+## Space telescopes
+- **Hubble** was launched by the space shuttle in 1990 and orbits about 483 km up. Above the air it gets a clear view. It has made more than 1.7 million observations, found moons round Pluto and studied the atmospheres of planets round other stars.
+- **The James Webb Space Telescope** (Webb) launched on 25 December 2021. Its mirror is 6.5 metres across, and it works about 1.5 million km from Earth. It sees in infrared, which lets it study the first galaxies and planets round other stars.
+## Rovers
+- **Rosalind Franklin** is a European rover built by Airbus at Stevenage in the UK. It's planned to launch in 2028 and will drill up to 2 metres under the surface of Mars to search for signs of past or present life.
+## Robotic arms
+- **Canadarm2** is a 17-metre robotic arm on the International Space Station. It helped build the station, catches visiting cargo spacecraft, moves astronauts and equipment, and can "walk" end over end along the outside of the station.
+!play uk-sp-tech
+@discuss which of these you'd most like to work on, and what you'd want it to find.
+@src NASA: Hubble overview | https://science.nasa.gov/mission/hubble/overview/
+@src ESA: Webb factsheet | https://www.esa.int/Science_Exploration/Space_Science/Webb_factsheet
+@src ESA: Rosalind Franklin rover will have a European landing platform | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ExoMars_Rosalind_Franklin_rover_will_have_a_European_landing_platform
+@src Canadian Space Agency: about Canadarm2 | https://asc-csa.gc.ca/eng/iss/canadarm2/about.asp
+
+@section 4 | Black holes | What they are, how they form and how we find them.
+
+@item 4 | What a black hole is
+@todo find out what a black hole is, how one forms and how astronomers can tell where they are.
+A black hole is a huge amount of matter packed into a tiny space. Its gravity is so strong that close to it nothing can escape, not even light. The edge of that "no escape" zone is called the **event horizon**.
+## How they form
+- Some form when a very massive star runs out of fuel and explodes in a **supernova**, leaving a black hole behind.
+- **Supermassive** black holes sit at the centres of galaxies. Ours, called Sagittarius A* (say "Sagittarius A-star"), is about 4 million times the mass of the Sun.
+## How we find something you can't see
+|Clue|What astronomers look for|
+|X-rays|Gas swirling round a black hole gets so hot it glows, including in X-rays|
+|Orbiting stars|Stars whizzing round an empty-looking spot. Tracking stars round the centre of our galaxy won a Nobel Prize in 2020|
+|Gravitational waves|Ripples in space when black holes collide, picked up by detectors on Earth|
+|Bent light|Gravity bends light from things behind it, like a lens|
+|A picture|The Event Horizon Telescope joined radio telescopes round the world into one Earth-sized telescope. It photographed the shadow of a black hole in galaxy M87 in 2019, and of Sagittarius A* in 2022|
+!play uk-sp-black
+@q If light can't escape, how did anyone take a "picture" of a black hole?
+@a The picture shows glowing gas round the black hole, with the dark shadow of the black hole in the middle.
+@src NASA: black holes | https://science.nasa.gov/universe/black-holes/
+@src UCL: first image of the black hole at the centre of our galaxy | https://www.ucl.ac.uk/mathematical-physical-sciences/news/2022/may/first-image-black-hole-centre-our-galaxy-0
+
+@section 5 | Something new | Find out, then share it.
+
+@item 5 | Discover something new and share it
+@todo find out something new about the universe and share it with your group. The official page suggests planets, stars, galaxies or asteroids, or anything else that interests you.
+- Pick one thing you didn't know about. Narrow is good: "Why is Mars red?" beats "Mars".
+- Use good sources: ESA, NASA, the UK Space Agency, Royal Museums Greenwich, a university or a science magazine. Check a surprising fact in a second source.
+- Turn it into something people remember: a model, a quiz, a two-minute talk, or a poster with one big picture.
+- Say where your facts came from.
+@show
+- Share your discovery with your patrol or Troop, then answer their questions.
+- Practise once at home and keep it under three minutes.
+@src Scouts: Space activity badge | https://www.scouts.org.uk/scouts/activity-badges/space/
+
+@section 6 | Navigating by the stars | Find north with the Plough and Polaris.
+
+@item 6 | Use the stars to find your way
+@todo explore how to navigate using stars and constellations. The official page says you can use a telescope, a star map or a digital tool.
+A **constellation** is a group of stars that makes a pattern. Astronomers recognise 88 of them. Smaller patterns inside them, like the Plough, are called **asterisms**.
+## Find north: the Plough and the North Star
+1. Find **the Plough**: seven bright stars shaped like a saucepan, part of the constellation Ursa Major, the Great Bear.
+2. Find the two stars at the end of the saucepan's bowl, furthest from the handle. They're called the **pointers** (their names are Dubhe and Merak).
+3. Follow a line from Merak through Dubhe, out of the top of the bowl.
+4. The line leads to **Polaris**, the North Star, at the end of the tail of Ursa Minor, the Little Bear. It isn't very bright, because it's about 431 light years away.
+5. Face Polaris and you're facing north.
+## Why Polaris works
+- It sits almost directly above the North Pole, so it barely moves while the rest of the sky turns round it.
+- Its height above the horizon (as an angle) is roughly your latitude. Sailors used this with instruments called quadrants and astrolabes.
+## Orion in winter
+From December to April, look roughly south in the evening for **Orion**, with three stars in a row for his belt.
+!play uk-sp-north
+@show
+- On a clear night, with a leader, find the Plough, follow the pointers to Polaris, and point to north. Check it with a compass.
+- No clear sky? Practise with a star map or a stargazing app first, then try outside when you can.
+@q The Plough looks upside down tonight. Does the method still work?
+@a Yes. The Plough turns round Polaris through the night and the year, but the pointers always point to it.
+@src Royal Museums Greenwich: Ursa Minor and Polaris | https://rmg.co.uk/explore/ursa-minor-little-bear-and-polaris
+@src Royal Museums Greenwich: what are constellations? | https://www.rmg.co.uk/stories/space-astronomy/constellations
+@src Society for Popular Astronomy: finding Orion | https://www.popastro.com/blog/2026/02/01/finding-orion/
+
+@section 7 | Your mission | Plan an expedition to a distant solar system.
+
+@item 7 | Plan an expedition to another solar system
+@todo imagine you're planning an expedition to a distant solar system. Design how you'd travel there and what you'd need to take.
+The nearest star after the Sun is 4.2 light years away. Even at the speed of light, a trip would take over four years, and today's spacecraft are far slower than light. So your plan needs some big ideas.
+## Questions to answer
+- **Where?** Pick a real star or make one up. How far is it?
+- **How do you get there?** A ship that keeps the crew asleep? A giant ship where children are born on the way? A small robot probe instead of people?
+- **Keeping people well.** Remember part 1: what would you do about muscle and bone loss over years?
+- **What do you take?** Air, water, food, power, medicine, spare parts, and something to do. Can anything be recycled or grown on board?
+- **What could go wrong?** A broken part, a sick crew member, a message home that takes years to arrive.
+- **What will you do when you get there?**
+!play uk-sp-mission
+@show
+- Draw, build or present your mission plan to your patrol or leader: your ship, your route, your supplies and your answers to the questions above.
+@discuss how long a message from your ship would take to reach Earth if you were 4.2 light years away.
+@src Scouts: Space activity badge | https://www.scouts.org.uk/scouts/activity-badges/space/
+@src UK Association for Science and Discovery Centres: what is a light year? | https://www.sciencecentres.org.uk/documents/635/Lightyear_What_is_a_lightyear.pdf

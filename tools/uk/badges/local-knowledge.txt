@@ -1,0 +1,109 @@
+@badge local-knowledge | Local Knowledge | Know your patch: where the help, transport and places of interest are, how to give clear directions, or how to dig into and protect local heritage.
+@icon <path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>
+@version Follows the Local Knowledge badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world skills
+@card Map your local area, give clear directions, or research and help protect local heritage.
+@official https://www.scouts.org.uk/scouts/activity-badges/local-knowledge/
+@notice **Choose one option and do all of it.** Option 1 suits rural and suburban areas, option 2 suits towns and cities, and option 3 is about heritage. Agree your choice with your leader.
+@intro **Pick the option that fits where you live.** If you live in a village or on the edge of town, option 1. If you live in a city or large town, option 2. If history is your thing, option 3 works anywhere.
+@intro **Stay safe while you explore.** Go with a friend or an adult, tell someone where you're going, and use pavements and crossings. You can do a lot of the finding out with a paper map or an online map before you set off.
+@intro **Everyone can do this badge.** If getting around is hard for you, much of it works from maps, timetables and phone calls. The official page says the badge can be adapted to suit each young person.
+
+@section opt1 | Option 1: rural and suburban | Know what's within a few kilometres of home or your meeting place.
+
+@item 1-1 | Find the places that matter
+@todo show you know the area around your home or Scout meeting place, up to 2 km in a suburb or 5 km in the countryside, by finding as many useful places as you can.
+Make a list with your group, then mark them on a map. The official page names these kinds of places:
+|Type|Examples|
+|Health|Doctor's surgery, vet, dentist, hospital, ambulance station|
+|Emergency services|Fire station, police station|
+|Shops and services|Garages, shopping centres, retail parks, convenience stores|
+|Getting about|Main bus stops, railway stations, local bus and train routes|
+|Free time|Your Scout meeting place, parks, theatres, sports and leisure centres, cinemas|
+|Community|Places of worship of different faiths, museums, schools, colleges, council buildings|
+|Roads out|The routes to the nearest motorway or main national roads|
+- In an emergency, call 999 (112 works too). Knowing where the hospital and police station are helps in other situations, like giving directions to a visitor.
+- A public transport journey planner like Traveline can show you bus and train routes, stops and live departures in Great Britain.
+!play uk-lk-places
+@show
+- Walk, cycle or travel round your area with a friend or adult, and mark as many of the places as you can on a map.
+- Show your leader your map and talk them through it.
+@src Traveline: public transport journey planner for Great Britain | https://www.traveline.info/
+
+@item 1-2 | Use a street map
+@todo use a street map to point out six of the places you found, then show the quickest route from your home or meeting place to one of them.
+- Find north and line the map up with the real streets around you.
+- Find yourself first, then each place. Use the map's key for symbols like hospitals, churches, stations and car parks.
+- Plan the route: count the junctions and turnings, look for landmarks, and think about whether it's quicker on foot or by bus.
+- The quickest route isn't always the shortest. A busy main road, a footbridge or a park path can change it.
+@show
+- With a street map, point out six places to your leader, then trace the quickest route to one of them and explain why you chose it.
+- Practise by planning a route at home, then walking it with an adult to check.
+@src Ordnance Survey: beginner's guides to map reading | https://osmaps.com/discover/guides/beginners-guides-map-reading/
+
+@section opt2 | Option 2: urban | Transport hubs, maps, directions and the road network.
+
+@item 2-1 | Where can you get to from here?
+@todo find out roughly which parts of the country your local airport, main railway station and coach station serve.
+- Look at the departures boards or websites for your nearest airport, mainline station and coach station.
+- Make a quick map or list: which cities can you reach directly? Which need a change?
+!play uk-lk-hub
+@src Traveline: public transport journey planner for Great Britain | https://www.traveline.info/
+
+@item 2-2 | Getting to the hubs
+@todo find out how to get from your home or meeting place to the airport, main railway station, coach station and the main tourist attractions.
+- For each place, find at least one public transport route and roughly how long it takes.
+- Note where you'd change, and the bus numbers or train lines.
+- A journey planner like Traveline can help, and so can maps at bus stops and stations.
+
+@item 2-3 | Use a map of your district
+@todo show how to use a map of your district to point out six places of interest, and how to get to each from your home or meeting place.
+- Line the map up with the ground, find yourself, and use the key.
+- On an Ordnance Survey map, grid references pinpoint a place. Read along the bottom first, then up the side: "along the corridor, then up the stairs". A 4-figure reference gives a 1 km square, and a 6-figure one narrows it to 100 metres.
+@show
+- With a district map, point out six places of interest to your leader and explain how you'd get to each.
+- Practise by giving grid references for places you know, then checking with a friend.
+@src Ordnance Survey: beginner's guide to grid references | https://osmaps.com/discover/guides/beginners-guide-to-grid-references/
+
+@item 2-4 | Give clear directions
+@todo give clear directions to someone going to a place of interest about 8 km away, by car or by public transport.
+## Good directions
+1. Start by finding out how they're travelling and where they're starting from.
+2. Break the journey into a few clear steps, in order.
+3. Use landmarks they can't miss: "Turn left at the big roundabout with the fire station on it."
+4. Give road numbers, bus numbers or station names, and roughly how long each part takes.
+5. Say what they'll see when they've gone too far.
+6. Check they've understood: ask them to repeat it back, or write it down for them.
+!play uk-lk-directions
+@show
+- Give your leader, or a visitor, spoken or written directions to a place about 8 km away, by car or public transport.
+- Practise on a friend, then check the route on a map together.
+
+@item 2-5 | Motorways and A-roads
+@todo find out which major local roads link to the motorway and A-road network, and which main cities those roads lead to.
+- On UK direction signs, **blue** signs are for motorways, **green** for primary routes (the main A-roads), and **white** for other roads.
+- Look at a road atlas or online map. Which big road is nearest you? Follow it: which motorway does it join, and which cities does that lead to?
+@src GOV.UK: know your traffic signs, the signing system | https://www.gov.uk/government/publications/know-your-traffic-signs/the-signing-system
+
+@section opt3 | Option 3: heritage | Find out about the past, share it, and help protect it.
+
+@item 3-1 | Study some heritage
+@todo study part of national history, local history or your own family's heritage, then show or present what you found to other people.
+- Choose something that interests you: an old building in your area, a local industry, a war memorial, your Scout Group's own history, or your family's story.
+- Look for sources: a local museum or library, old maps and photos, people who remember, and reputable websites.
+- If you research your family, ask first, and respect anything people would rather keep private.
+- Share it in a way that suits you: a display, a talk, a short video, a walking tour or a booklet.
+!play uk-lk-sources
+@show
+- Present or exhibit what you found to your Troop, your family or another group.
+@discuss what surprised you most, and which of your sources you trusted most.
+
+@item 3-2 | Help protect heritage
+@todo over a period you agree with your leader, get involved in a project that helps look after some national or local heritage.
+- Ideas: helping tidy a churchyard or war memorial, guiding at a museum, recording older people's memories, or a conservation day at a historic site.
+- In England, Heritage Open Days happen every September, with free entry to places across the country and thousands of volunteers. Other parts of the UK have their own events: ask your leader.
+- Agree with your leader how long you'll help and what you'll do, then keep a short log.
+@show
+- Take part in a heritage project for the time you agreed with your leader, and talk to them about what you did.
+@src Heritage Open Days: about us | https://www.heritageopendays.org.uk/about-us.html

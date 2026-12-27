@@ -1,0 +1,297 @@
+@badge cyclist | Cyclist | Keep your own bike safe and in good order for six months, fix it yourself, then choose road riding with the Highway Code or off-road riding with the Countryside Code, and finish with an all-day ride.
+@icon <circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7M10 9l3 7h-7M14 6.5h2.5"/>
+@version Follows the Cyclist badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card An M check, brakes, gears and a puncture fix, then road or off-road skills and an all-day ride.
+@official https://www.scouts.org.uk/scouts/activity-badges/cyclist/
+@notice **Ride and fix bikes with an adult who knows what they're doing.** Practise on quiet, traffic-free places first. Scouts' own rules say a helmet must be worn for Scout cycling, with only a few exceptions agreed by your leader. If a repair is beyond you, a bike shop is the safe choice.
+@intro **How the badge works.** Everyone does the bike set-up, six months of care and the maintenance skills. Then you choose **Option A, road cycling**, or **Option B, off-road cycling**.
+@intro **Bikeability counts.** If you've done a Bikeability course, the official page says you'll have completed parts of this badge. Tell your leader.
+@intro **Distances are flexible.** The official page says the ride distances can be adapted to suit each Scout, and that the badge can be adapted for disabilities and health conditions. A trike, a hand cycle or a tandem can all be the bike for this badge: talk to your leader.
+
+@section 1 | Your bike | Properly equipped, and kept that way.
+
+@item 1 | A properly equipped bike
+@todo use a bike that has everything it needs for a safe and comfortable ride.
+Start with an **M check**: a set of checks that works round the bike from the front wheel to the back.
+|Check|What good looks like|
+|Front tyre|Firm when you squeeze it but still a bit of bounce. Tread not worn smooth, no cracks, lumps or bulges, nothing stuck in it|
+|Front wheel|Secure in the frame, spins freely, quick release fully closed or nuts tight, no loose or broken spokes|
+|Steering and handlebars|Bars tight on the stem and in line with the front wheel. No clicking or rocking|
+|Brakes|The wheel stops when the lever is pulled about two-thirds of the way. Pads have ridges, cables aren't frayed|
+|Frame|No cracks or dents|
+|Saddle|Doesn't wobble, and the seat post isn't above its limit mark|
+|Chain and gears|Turns smoothly, stays on, with a thin film of oil|
+|Pedals|Tight on the cranks, spin smoothly|
+|Back wheel and tyre|Same as the front|
+|Lights and reflectors|Working, not cracked, pointing at the ground just ahead of or behind the bike|
+## The law on lights
+At night your bike **must** have a white front light and a red rear light switched on, and a red rear reflector. Bikes made after October 1985 also need amber reflectors on the pedals.
+## Comfort
+- The right size frame, so you can stand over it.
+- A comfortable saddle at the right height (see part 3c).
+- A bell is useful for warning walkers. A lock keeps your bike yours.
+!play uk-cy-mcheck
+@show
+- Do a full M check on your own bike with your leader watching, and fix anything that fails.
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+@src GOV.UK: the Highway Code, rules for cyclists (59 to 82) | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+
+@item 2 | Six months of care
+@todo keep your bike in good working order for at least six months.
+- Do a quick M check before every ride.
+- Clean off mud, especially after wet or off-road rides, then dry the chain and give it a little oil.
+- Keep the tyres pumped to the pressure printed on the side.
+- Store it somewhere dry if you can.
+- Keep a simple log: the date, what you checked or fixed, and how far you rode. Show it to your leader.
+@show
+- Look after your bike for at least six months and keep a log of each check, clean and repair.
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+@src Bikeability: top tips for repairing a puncture (tyre pressure) | https://www.bikeability.org.uk/blog/top-tips-repairing-a-puncture/
+
+@section 3 | Maintenance and repairs | Six jobs to show you can do.
+
+@item 3a | Check and adjust the brakes
+@todo show you can check and adjust your brakes.
+- **Check:** pull each lever. The wheel should stop before the lever is about two-thirds of the way to the bar, and the lever must never touch the handlebar. Pads should be ridged, not smooth, and the cable shouldn't be frayed.
+- **Adjust** with the **barrel adjuster** where the cable meets the lever:
+1. Loosen the lock nut, the larger ring next to the adjuster.
+2. Wind the adjuster **out** to tighten the brake (shorter lever pull), or **in** to loosen it.
+3. Check the lever can't be pulled back to the handlebar.
+4. Tighten the lock nut to hold it.
+- If the pads are badly worn, or you have hydraulic brakes, ask a trained adult or a bike shop.
+@show
+- Check both brakes on your bike and adjust one with the barrel adjuster while your leader watches.
+@src Cycling UK: adjusting your gears and brakes (guide 4) | https://WWW.CYCLINGUK.ORG/sites/default/files/document/2019/06/guide_4_cycling_uk_bike_maintanence_adjusting_your_gears_abd_brakes.pdf
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+
+@item 3b | Check and adjust the gears
+@todo show you can check and adjust your gear change.
+- **Check:** lift the back wheel, turn the pedals and click through every gear. Each change should be quick and quiet.
+- **Adjust** with the barrel adjuster on the rear derailleur or the shifter, **a quarter turn at a time**:
+1. If it's noisy or slow to shift onto the bigger sprockets, turn the adjuster anticlockwise.
+2. If it's slow to shift back onto the smaller sprockets, turn it clockwise.
+3. After each quarter turn, click through the gears again while pedalling.
+4. Stop when every gear changes cleanly.
+- Front gears work the same way, but are trickier. Ask your leader or a bike shop before you start on them.
+@show
+- Put your bike on a stand, or have a friend lift the back, and adjust the rear gears until every change is clean.
+@src Cycling UK: adjusting your gears and brakes (guide 4) | https://WWW.CYCLINGUK.ORG/sites/default/files/document/2019/06/guide_4_cycling_uk_bike_maintanence_adjusting_your_gears_abd_brakes.pdf
+
+@item 3c | Saddle and handlebar height
+@todo show you can set the saddle and handlebars to the right height.
+- **Saddle:** sit on the bike with your heel on the pedal at its lowest point. Your leg should be straight. With the ball of your foot on the pedal, there should be a slight bend at the knee. If you rock side to side as you pedal, it's too high.
+- **Never raise the seat post past its minimum insertion mark.** If you need more height, you need a longer post or a bigger bike.
+- **Handlebars:** start with them at about the same height as the saddle. Higher is more upright and easier on your back. Check you can still reach the brake levers easily.
+- Tighten every bolt firmly before you ride.
+@show
+- Set your saddle height using the heel test, with a friend holding the bike steady, and check the insertion mark.
+@src Walk Wheel Cycle Trust: how to set up your bike | https://www.walkwheelcycletrust.org.uk/our-blog/get-active/how-to-set-up-your-bike-for-a-comfortable-ride/
+
+@item 3d | Remove a wheel and fix a puncture
+@todo show you can take off a wheel, find the puncture and repair it.
+1. Undo the quick release or wheel nuts. For the back wheel, change into the smallest sprocket first.
+2. Let all the air out. Starting opposite the valve, slide tyre levers under the edge of the tyre and lift it off the rim.
+3. Pull out the inner tube.
+4. Pump it up and find the hole: listen, feel for air on your cheek, or dip it in water and look for bubbles.
+5. Roughen the area round the hole with sandpaper.
+6. Glue and wait until it dries, then press the patch on firmly. Self-adhesive patches go straight on.
+7. **Run your fingers carefully round the inside of the tyre** to find and remove whatever caused it: glass, a thorn, a bit of wire.
+8. Put a little air in the tube, fit the valve first, then tuck the tube and tyre back on without pinching the tube.
+9. Pump it to the pressure printed on the tyre, refit the wheel, and tighten it. Spin it to check it runs straight.
+!play uk-cy-puncture
+@show
+- Take a wheel off your bike, fix a real or practice puncture, and put it back, while your leader watches.
+@src Bikeability: top tips for repairing a puncture | https://www.bikeability.org.uk/blog/top-tips-repairing-a-puncture/
+
+@item 3e | Check and adjust your helmet
+@todo show you can check and adjust your cycle helmet.
+- **Check it** before every ride for cracks, fading, and loose or broken parts. Replace it after any crash or hard knock, even if it looks fine.
+- **Front:** it should sit low, no more than a couple of fingers' width above your eyebrows.
+- **Straps:** the side straps meet in a **V just under your ears**.
+- **Chin strap:** snug, with room for only a finger or two underneath, and the loose end tucked in.
+- **Wiggle test:** with the strap undone, shake your head. If the helmet moves about, adjust the fit at the back.
+- Thick hair or a head covering may need a bigger size. Check the fit again with it on.
+- It should have a UKCA, CE or EN safety mark.
+- Scouts' rules let a Sikh Scout wearing a turban ride without a helmet.
+!play uk-cy-fix
+@show
+- Fit your helmet with your leader watching: two fingers above the eyebrows, V under the ears, a finger or two under the chin strap.
+@src Cycling UK: how to wear a cycle helmet | https://cyclinguk.org/cycle-magazine/knowhow-how-wear-cycle-helmet-if-you-choose
+@src Scouts: activity helmets | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/activity-helmets
+
+@item 3f | Look after your lights
+@todo show you can maintain a set of lights.
+- Charge rechargeable lights after rides, or carry spare batteries.
+- Check the front is white and the back is red, and both are bright.
+- Wipe mud off lights and reflectors. A dirty light is a dim light.
+- Check the mounts are tight and the lights point down at the road just ahead and behind, not into people's eyes.
+- Replace cracked lenses or reflectors.
+@show
+- Check, clean and charge your lights, and show your leader how they're fitted and aimed.
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+@src GOV.UK: the Highway Code, rule 60 | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+
+@section A | Option A: road cycling | If you choose road riding, do all of these.
+
+@item A1 | Dark and wet weather
+@todo explain the extra care you need when cycling in the dark or in the wet, and show you understand why motor vehicles take longer to stop when it's wet.
+## In the dark
+- Lights on: white at the front, red at the back. They're the law at night.
+- Wear something reflective. In daylight, bright or fluorescent clothing helps.
+- A steady front light is best where there are no street lights.
+## In the wet
+- Rain and spray make it harder for drivers to see you, and for you to see.
+## Why cars take longer to stop in the wet
+The Highway Code says that in wet weather a vehicle's stopping distance is **at least double** what it is on a dry road, because the **tyres have less grip**. On icy roads the gap needs to be up to ten times bigger. So a driver behind you may not be able to stop as quickly as you'd expect: leave room and make yourself easy to see.
+!play uk-cy-road
+@q A car is waiting to pull out of a side road on a rainy evening. What do you do?
+@a Make sure your lights are on, slow down, and be ready to stop. Watch the driver: don't assume they've seen you.
+@src GOV.UK: the Highway Code, rules for cyclists (59, 60) | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+@src GOV.UK: the Highway Code, driving in adverse weather (227) | https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
+@src GOV.UK: the Highway Code, general rules (126) | https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
+
+@item A2 | First aid and accidents
+@todo learn the basics of first aid and what to do if there's an accident.
+1. Stay calm and check you're safe. Get other riders off the road.
+2. Make the area safe: send two people to warn traffic if needed.
+3. Check the injured rider. Only move them if you really have to. If they hit their head or say their neck or back hurts, keep them still.
+4. Call 999 (or 112). Give your exact location and what's happened.
+5. Send someone to meet the ambulance if needed. Keep the rider warm and talk to them.
+6. Afterwards, tell your leader and help write down what happened.
+- Learn the basics: the recovery position, CPR, bleeding, burns and head injuries. The [Emergency Aid guide](emergency-aid.html) on this site covers them.
+- Carry a small first aid kit on longer rides.
+@show
+- Talk your leader through what you'd do if a rider in your group crashed on a road.
+@src Cycling UK: what to do if there's a crash on a group ride | https://www.cyclinguk.org/article/what-do-if-theres-crash-or-other-incident-group-ride
+@src St John Ambulance: spinal injury | https://www.sja.org.uk/first-aid-advice/spinal-injury/
+
+@item A3 | Map reading
+@todo develop a working knowledge of map reading: show you can orientate a map, with a compass or by using landmarks, and estimate distances and how long they'd take.
+## Setting (orientating) the map
+- **With landmarks:** find two things you can see, like a church and a road junction, and turn the map until they line up with the real ones.
+- **With a compass:** lay it on the map with its orienting lines along the map's north-south grid lines and the arrow pointing to the top. Then turn the map and compass together until the red needle sits in the orienting arrow.
+## Distance
+- On a 1:25 000 Ordnance Survey map, 4 cm is 1 km, and each grid square is 1 km across.
+- Lay a piece of string along your route, straighten it, and measure it against the scale bar.
+## Time
+- Work out your own riding speed on a short test ride, on the flat, then divide the distance by it. Add time for hills, stops and a slower group.
+- Example: 24 km at an average of 12 km an hour is 2 hours of riding, plus breaks.
+!play uk-cy-map
+@show
+- On a ride, set your map using landmarks and then with a compass.
+- Measure a route on the map, estimate the time, then ride it and see how close you were.
+@src Ordnance Survey: map reading made easy | https://www.ordnancesurvey.co.uk/documents/resources/map-reading-made-easy.pdf
+@src OS: a beginner's guide to using a compass | https://osmaps.com/discover/guides/a-beginners-guide-to-using-a-compass/
+
+@item A4 | An all-day ride
+@todo plan and carry out an all-day cycle ride, aiming for at least 25 miles (40 km).
+- Plan the route on quiet roads and cycle paths, with your leader. Mark places to stop, eat, find toilets and fill water bottles.
+- Check the weather forecast and the time of sunset.
+- Pack: water, food, waterproof, a warm layer, lights, puncture kit, pump, tyre levers, a basic tool, a first aid kit and a phone.
+- Leave your route and expected return time with someone at home.
+- M check every bike before you set off.
+@show
+- Plan the route, then ride it with your group and leaders. Keep a note of the distance and time.
+@src Scottish Mountain Rescue: mountain biking (what to carry, times) | https://www.scottishmountainrescue.org/mountain-safety-advice/mountain-biking/
+
+@item A5 | Slalom or the Highway Code
+@todo do one of these: show you can control your bike round a slalom course, or show you understand the Highway Code, including traffic signs and helmets.
+## Slalom
+- Set out cones or bottles in a line, about two bike lengths apart, on a flat, traffic-free space.
+- Weave through them, looking ahead to the next gap rather than at your front wheel. Go slowly at first, then faster.
+## The Highway Code for cyclists
+- You **must** obey all traffic signs and traffic lights, and must not cross the stop line on red.
+- You **must not** cycle on the pavement. Use cycle lanes and tracks where they make your trip safer.
+- Look all around before you move off, turn or overtake, and **give a clear arm signal**.
+- Ride in the centre of your lane on quiet roads, in slow traffic and near junctions, so drivers don't squeeze past. On busier roads, let faster traffic pass when it's safe, at least half a metre from the kerb.
+- Don't ride on the inside of a lorry or car that's turning left.
+- You can ride two abreast, but let drivers pass when it's safe.
+- Wear a helmet that fits and is fastened, and clothes that won't catch in the chain.
+- Learn the signs: red circles mostly tell you what you must not do, blue circles mostly tell you what you must do, warning signs are mostly triangles, and direction and information signs are rectangles.
+!play uk-cy-road
+@show
+- Either ride a slalom course for your leader, or talk your leader through the cycling rules and identify traffic signs.
+@src GOV.UK: the Highway Code, rules for cyclists (59 to 82) | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+@src GOV.UK: the Highway Code, traffic signs | https://www.gov.uk/guidance/the-highway-code/traffic-signs
+
+@section B | Option B: off-road cycling | If you choose off-road riding, do all of these.
+
+@item B1 | Good practice off-road
+@todo show you understand good practice for off-road cycling, including the Countryside Code or the Scottish Outdoor Access Code.
+The Countryside Code (England and Wales) has three parts: **respect everyone**, **protect the environment**, **enjoy the outdoors**.
+- You can ride on **bridleways** (blue arrows) but not on **footpaths** (yellow arrows).
+- **Give way to walkers and horse riders.** Slow down or stop for horses, walkers and farm animals and give them plenty of room. Let them know you're coming early.
+- Leave gates as you find them, or as signs tell you.
+- Stay on the paths. Take all your litter home.
+- In Scotland, under the Scottish Outdoor Access Code: get off and walk where a narrow path gets busy, warn others early, don't alarm farm animals, horses or wildlife, and keep off soft, wet ground where you'd churn it up.
+!play uk-cy-trail
+@show
+- On an off-road ride, show your leader how you pass walkers and horse riders, and how you handle gates.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+@src NatureScot: Scottish Outdoor Access Code, cycling | https://outdooraccess-scotland.scot/practical-guide-all/cycling
+
+@item B2 | Different terrain
+@todo show you can control your bike over different kinds of ground.
+- Practise on grass, gravel tracks, mud, roots and gentle slopes, with your leader picking safe places.
+- Learning proper technique from a qualified coach builds confidence. Scouts suggests local British Cycling Go-Ride sessions or centres with qualified instructors.
+- Common coaching tips: look ahead to where you want to go, change into an easier gear before a climb, and do your braking before the rough bit.
+- If it's beyond you, get off and walk. That's good riding, not giving up.
+@show
+- Ride a route your leader chooses with at least three kinds of ground, and show smooth control on each.
+@src NatureScot: Scottish Outdoor Access Code, cycling (dismount and walk) | https://outdooraccess-scotland.scot/practical-guide-all/cycling
+@src Scouts: mountain biking activity | https://scouts.org.uk/activities/mountain-biking
+
+@item B3 | Damage from careless riding
+@todo show you know the damage careless cycling can do to the countryside.
+- **Churning up soft, wet ground** makes ruts and mud that spread wider every time people go round them. Keep off soft paths in wet weather.
+- **Riding off the marked path** damages the ground and plants beside it, and can disturb wildlife.
+- **Scaring animals**: farm animals and horses can panic and get hurt, or hurt someone.
+- **Litter**, including inner tubes and gel wrappers.
+@discuss a trail you know. Where has it been worn away, and what could riders do differently?
+@src NatureScot: Scottish Outdoor Access Code, cycling | https://outdooraccess-scotland.scot/practical-guide-all/cycling
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item B4 | First aid, hypothermia and accidents
+@todo learn basic first aid, including treating hypothermia, and find out what to do if there's an accident.
+## Hypothermia
+Off-road, you can get cold fast: wet, windy, and slow if someone's hurt or the bike breaks. Signs include shivering, cold skin, slurred speech, slow breathing, tiredness and confusion.
+!911 if you think someone has hypothermia. In the hills or mountains, ask for the police and then mountain rescue. With no signal, send two people together.
+1. Get them into shelter out of the wind.
+2. Swap wet clothing for dry, cover the head, insulate them from the ground and wrap them in a survival bag or sleeping bag.
+3. If they're fully awake, give a warm drink (no alcohol) and something sugary.
+!never use a hot bath or hot water bottle, and don't rub their arms and legs.
+## If there's an accident
+- Make it safe, check the rider, and only move them if you must.
+- Call 999 with an exact location: a grid reference or what3words address.
+- Keep the casualty warm: carry a spare layer and a survival bag on every off-road ride.
+- See the [Emergency Aid guide](emergency-aid.html) for more first aid.
+@show
+- Talk your leader through what you'd do if a rider crashed and got cold on a remote trail.
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia
+@src St John Ambulance: hypothermia | https://www.sja.org.uk/first-aid-advice/hypothermia/
+@src Scottish Mountain Rescue: mountain biking | https://www.scottishmountainrescue.org/mountain-safety-advice/mountain-biking/
+@src Cycling UK: what to do if there's a crash on a group ride | https://www.cyclinguk.org/article/what-do-if-theres-crash-or-other-incident-group-ride
+
+@item B5 | Map reading
+@todo develop a working knowledge of map reading: show you can orientate a map, with a compass or by using landmarks, and estimate distances and how long they'd take.
+Everything in Option A part 3 applies. Off-road, add:
+- Rough ground and climbs are slower. Allow more time than on a road.
+- Look for bridleways (on OS maps, they're marked as rights of way) and check you're allowed to ride on every section.
+!play uk-cy-map
+@show
+- On an off-road ride, set the map at two junctions and estimate the time to the next one.
+@src Ordnance Survey: map reading made easy | https://www.ordnancesurvey.co.uk/documents/resources/map-reading-made-easy.pdf
+@src GOV.UK: the Countryside Code (bridleways and footpaths) | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item B6 | An all-day off-road ride
+@todo plan and carry out an all-day ride, aiming for at least 20 miles (30 km).
+- Plan it with your leader on bridleways, byways and forest tracks where cycling is allowed.
+- Check the forecast and sunset. Forests get dark sooner than open hillside.
+- Pack: water, food, waterproof, a spare warm layer and hat, a survival bag, lights, puncture kit, pump, tools, a first aid kit and a charged phone.
+- Ask yourself: could we fix the bike with what we're carrying?
+- Plan checkpoints and a return time, and leave them with someone at home.
+@show
+- Plan and ride the route with your group and leaders. Keep a note of the distance and time.
+@src Scottish Mountain Rescue: mountain biking | https://www.scottishmountainrescue.org/mountain-safety-advice/mountain-biking/

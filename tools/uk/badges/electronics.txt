@@ -1,0 +1,232 @@
+@badge electronics | Electronics | Know the parts and their markings, read a circuit diagram, solder safely, measure with a multimeter, and build three circuits of your own.
+@icon <path d="M3 12h4l1.5-3 2 6 2-6 2 6 1.5-3h5"/><circle cx="3" cy="12" r="1"/><circle cx="21" cy="12" r="1"/>
+@version Follows the Electronics badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem
+@card Components, colour codes, symbols, safe soldering, a multimeter and three circuits you build.
+@official https://www.scouts.org.uk/scouts/activity-badges/electronics/
+@notice **What reading can't do for you.** Identifying real components, measuring with a meter, soldering and building three circuits all happen at a bench, with an adult who knows electronics.
+@intro **Ten parts, all to do.** Parts 1 to 6 are knowledge you show your leader with real parts and a meter. Parts 7 to 9 are your three circuits. Part 10 is a chat about electronics in everyday life.
+@intro **Stay low voltage.** Everything here runs from batteries or a small bench supply. Never open or experiment on anything that plugs into the mains.
+@intro **Find a helper.** If your leaders aren't into electronics, ask about a parent or carer, a local maker space or a STEM Ambassador. If you have a disability or a health condition, talk with your leader. The official page says the badge can be adapted to suit each young person.
+
+@section 1 | Common components | What they look like and what they do.
+
+@item 1 | Identify components and say what they do
+@todo name common electronic components when you're shown them, and explain simply what each one does in a circuit.
+|Component|What it looks like|What it does|
+|Resistor|A small tube with coloured bands|Limits the current. It doesn't supply any electricity of its own|
+|Capacitor|A small disc (ceramic) or a can (electrolytic)|Stores electric charge. Used for timing with a resistor, smoothing a power supply, and passing changing signals while blocking steady ones|
+|Diode|A small tube with a line at one end|Lets current flow in only one direction|
+|LED (light-emitting diode)|A coloured dome with two legs|A diode that gives out light. Always needs a resistor in series|
+|Transistor|A small black half-cylinder with three legs|A switch or an amplifier. Its legs are the base, collector and emitter|
+|Integrated circuit (IC)|A black block with rows of legs|A whole circuit squeezed into one chip, like the 555 timer|
+|Variable resistor|A knob or a small screw-adjusted part|A resistor you can adjust, like a volume control|
+|LDR (light-dependent resistor)|A small disc with two legs|Its resistance changes with the light|
+!play uk-el-parts
+@show
+- Your leader shows you a tray of real components. Name each one and say what it does.
+- Practise with a starter kit or a mixed bag: sort them into piles and name them out loud.
+@src Electronics Club: capacitors | https://electronicsclub.info/capacitors.htm
+@src Electronics Club: diodes | https://electronicsclub.info/diodes.htm
+@src Electronics Club: LEDs | https://electronicsclub.info/leds.htm
+@src Electronics Club: transistors | https://electronicsclub.info/transistors.htm
+@src Open University: an introduction to electronics (resistors are passive) | https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/altformat-printable
+
+@section 2 | Values and ratings | Read what's printed on a component.
+
+@item 2 | Read resistor and capacitor values, and know why ratings matter
+@todo describe how components are marked with their values, work out the values of resistors and capacitors from their markings, and explain why a component's rating matters.
+## Resistor colour code
+|Colour|Number|
+|Black|0|
+|Brown|1|
+|Red|2|
+|Orange|3|
+|Yellow|4|
+|Green|5|
+|Blue|6|
+|Violet|7|
+|Grey|8|
+|White|9|
+On a four-band resistor:
+1. Band 1 is the first digit.
+2. Band 2 is the second digit.
+3. Band 3 is how many zeros to add.
+4. Band 4 is the tolerance: gold ±5%, silver ±10%, red ±2%, brown ±1%. No fourth band means ±20%.
+**Example:** yellow, violet, red, gold = 4, 7, two zeros = 4,700 Ω (4.7 kΩ), ±5%.
+On circuit diagrams and some parts, a letter takes the place of the decimal point: **R** means ohms, **K** thousands and **M** millions. So 4K7 is 4.7 kΩ, 560R is 560 Ω and 1M0 is 1 MΩ.
+## Capacitor codes
+- Capacitance is measured in farads, but real values are tiny: microfarads (µF), nanofarads (nF) and picofarads (pF). 1000 pF = 1 nF, and 1000 nF = 1 µF.
+- Small ceramic capacitors use a three-digit code in pF: two digits, then the number of zeros. **104** = 10 followed by four zeros = 100,000 pF = **100 nF**. Ignore any letters.
+- Electrolytic capacitors have their value printed in µF, plus a voltage.
+## Why ratings matter
+- **Voltage rating** (capacitors): pick one rated above your supply voltage. For most battery circuits, 25 V is a sensible minimum.
+- **Power rating** (resistors): most small resistors are 0.25 W or 0.5 W, which suits most circuits. A resistor pushed past its power rating overheats.
+- **Current rating** (LEDs): a standard 5 mm LED has a maximum of about 20 mA, and 15 mA or less is a good working value. Without a series resistor it burns out almost at once.
+!play uk-el-code
+@show
+- Your leader hands you resistors and capacitors. Read their values from the bands and codes, then check a resistor with a multimeter.
+- Practise by reading every resistor in a kit before you check its label.
+@q A capacitor says 103. What's its value?
+@a 10 with three zeros = 10,000 pF = 10 nF.
+@src Electronics Club: resistors | https://electronicsclub.info/resistors.htm
+@src Electronics Club: capacitors | https://electronicsclub.info/capacitors.htm
+@src Electronics Club: LEDs | https://electronicsclub.info/leds.htm
+@src SparkFun: resistors | https://learn.sparkfun.com/tutorials/resistors/all
+
+@section 3 | Symbols and polarity | Read a circuit diagram, and fit parts the right way round.
+
+@item 3 | Circuit symbols, diode polarity and IC pin numbers
+@todo show you know the symbols for common components in circuit diagrams, how to tell which way round a diode goes, and how to find a particular pin on an integrated circuit.
+## Symbols to know
+|Component|What the symbol looks like|
+|Resistor|A rectangle (UK style) or a zigzag (US style)|
+|Variable resistor|A resistor with an arrow through it|
+|Capacitor|Two parallel lines. Electrolytics show which side is +|
+|Diode|A triangle pointing at a bar. The arrow shows the way current can flow|
+|LED|A diode symbol with two small arrows pointing out (light leaving)|
+|Cell and battery|A long line (+) and a short line. A battery is several cells|
+|Switch|A line with a gap and a lever|
+|Transistor|A circle with three connections: base, collector and emitter|
+> Symbol styles vary between books. Your leader may use a slightly different set. Learn the ones in the diagrams you'll build from.
+## Which way round?
+- **Diode:** the cathode is marked by a line painted on the body. Current flows towards the line.
+- **LED:** the cathode is the **short** leg, and round LEDs often have a slight flat on the body on that side. The longer leg is the anode (+).
+- **Electrolytic capacitor:** must go the correct way round. On the common upright type the longer leg is positive.
+## Finding a pin on an IC
+- Look for the **notch or dot** at one end.
+- Pin 1 is next to it. The pins are numbered **anticlockwise** round the chip, starting near the notch or dot.
+- Many ICs can be damaged by static. Keep them in their antistatic packaging until you need them, and touch something earthed, like a metal window frame, first.
+!play uk-el-pins
+@show
+- Draw a simple circuit diagram using the right symbols, and name the symbols in a diagram your leader gives you.
+- Point to the cathode of a real diode and LED, and point to pin 5 on an 8-pin IC.
+@src Electronics Club: diodes | https://electronicsclub.info/diodes.htm
+@src Electronics Club: LEDs | https://electronicsclub.info/leds.htm
+@src Electronics Club: capacitors | https://electronicsclub.info/capacitors.htm
+@src Electronics Club: integrated circuits | https://electronicsclub.info/ics.htm
+@src SparkFun: resistors (two symbol styles) | https://learn.sparkfun.com/tutorials/resistors/all
+
+@section 4 | Working safely | Components, boards and soldering.
+
+@item 4 | Safe working with components, boards and a soldering iron
+@todo show you know the safe ways to handle components and circuit boards, and to solder.
+## Soldering
+- A soldering iron tip runs at about **400°C**. Never touch the tip or the element.
+!never put the soldering iron down anywhere but its stand, even for a moment.
+- **Fumes:** the smoke from rosin flux is one of the most significant causes of work-related asthma in Britain, and the damage is permanent. Work with fume extraction or good ventilation, keep your head out of the smoke, and don't overheat the iron.
+- **Lead:** use lead-free solder. Whatever solder you use, wash your hands afterwards.
+- Hold small parts with pliers, a clip or a helping-hands stand, not your fingers.
+## Components and boards
+- Keep ICs in antistatic packaging until you fit them, and earth yourself first.
+- Check every component's polarity and rating before you connect the power.
+- Disconnect the battery before you change anything in a circuit.
+- Never connect an LED straight across a battery.
+!play uk-el-safe
+@show
+- Set up a safe soldering bench with your leader: iron in its stand, fume extraction or an open window, lead-free solder, a damp sponge, and somewhere to wash your hands.
+- Talk your leader through each safety step before you start.
+@src HSE: electronics (soldering) and lung disease | https://hse.gov.uk/lung-disease/electronics-soldering.htm
+@src Electronics Club: soldering | https://electronicsclub.info/soldering.htm
+@src Electronics Club: integrated circuits (static) | https://electronicsclub.info/ics.htm
+
+@section 5 | Using a multimeter | Voltage, current and resistance, and how they're linked.
+
+@item 5 | Measure voltage, current and resistance
+@todo use a multimeter to measure the voltage, current and resistance in a simple circuit, and explain how the three are related.
+|To measure|Set the meter to|Connect it|
+|Voltage (V)|Volts (V)|**Across** the part, in parallel. Black lead to 0 V (negative), red to the point you're testing|
+|Current (A)|Amps (A or mA)|**In series**: break the circuit and put the meter in the gap, so the current flows through it|
+|Resistance (Ω)|Ohms (Ω)|Across the part, with the circuit switched off|
+- Start on a high range and turn down. A digital meter that's over its range shows a "1" on the left and little else.
+- Get the leads the wrong way round on a digital meter and it just shows a minus sign.
+## Ohm's law
+**Voltage = current × resistance**, or V = I × R.
+- If you know two of them you can work out the third: I = V ÷ R, R = V ÷ I.
+- **Example:** a 9 V battery and a 1 kΩ resistor. Current = 9 ÷ 1000 = 0.009 A = 9 mA.
+- Double the resistance and the current halves. Double the voltage and the current doubles.
+!play uk-el-ohm
+@show
+- Build a battery and resistor circuit. Measure the battery voltage, the current and the resistance, then show your leader that V = I × R comes out close.
+- Practise on one resistor first, then two in series.
+@q You measured 9 V and 4.5 mA. What resistance should you find?
+@a R = V ÷ I = 9 ÷ 0.0045 = 2,000 Ω, so 2 kΩ.
+@src Electronics Club: meters | https://electronicsclub.info/meters.htm
+@src Open University: an introduction to electronics (Ohm's law) | https://www.open.edu/openlearn/science-maths-technology/an-introduction-electronics/altformat-printable
+
+@section 6 | Digital and analogue | Two ways circuits handle signals.
+
+@item 6 | How digital and analogue circuits differ
+@todo talk about the main differences in how digital and analogue circuits work.
+|Analogue|Digital|
+|Signals can take any value, smooth and continuous|Signals have a set number of values, usually on or off, in steps|
+|A microphone's output is analogue|HDMI, and the signals between computer chips, are digital|
+|Built from parts like resistors, capacitors and op-amps|Built from logic gates, transistors used as switches and microcontrollers|
+|More easily upset by electrical noise|Less affected by noise, and often easier to design|
+- A transistor can work either way: as an amplifier (partly on, analogue) or as a switch (fully on or fully off, digital).
+- Lots of gadgets do both: a phone turns your voice (analogue) into numbers (digital) and back again.
+!play uk-el-life
+@discuss whether a dimmer light, a light switch, a volume knob and a phone touchscreen work in an analogue or a digital way.
+@src SparkFun: analog vs digital | https://learn.sparkfun.com/tutorials/analog-vs-digital/all
+@src Electronics Club: transistors | https://electronicsclub.info/transistors.htm
+
+@section 7 | Three circuits | Build them, explain them, and find uses for them.
+
+@item 7 | Build three simple circuits
+@todo build three simple circuits. At least one must be mainly digital. They can come from a book or magazine, or be your own design. If you can, solder at least one on stripboard or a printed circuit board.
+Some ideas that work with a starter kit:
+|Circuit|Main parts|Digital or analogue?|
+|LED with a current-limiting resistor and a switch|Battery, resistor, LED, switch|Simple on/off|
+|Night light that comes on in the dark|LDR, transistor, LED, resistors|Analogue sensing, switching output|
+|Flashing LED with a 555 timer in astable mode|555 IC, resistors, capacitor, LED|Digital: it makes a square wave|
+|One-shot timer with a 555 in monostable mode|555 IC, resistors, capacitor, push button, LED|Digital: one pulse each time it's triggered|
+|Logic gate tester|A logic gate IC, two switches, an LED|Digital|
+- Build on a breadboard first, test it, then solder it.
+- On a soldered board, fit an IC socket and push the chip in after all the soldering is done.
+- The 555 runs from 4.5 V to 15 V, so a 9 V battery is fine.
+## A good solder joint
+1. Heat the joint: hold the iron on both the component leg and the copper track for a few seconds.
+2. Feed a little solder onto the joint, not onto the iron.
+3. It should flow round the leg in a shiny volcano shape. If it doesn't, reheat and add a little more.
+!play uk-el-joint
+@show
+- Build three working circuits, at least one mainly digital, and solder at least one if you can.
+- Practise soldering on a scrap of stripboard with spare resistors before your real board.
+
+@item 8 | Explain how each circuit works
+@todo explain the principles behind each circuit, and the typical voltages and currents in it.
+- For each circuit, say what goes in, what happens in the middle and what comes out.
+- Measure it. Record the supply voltage, the voltage across the LED or output, and the current.
+- Use Ohm's law to check your current-limiting resistor gives the LED about 15 mA or less.
+- For a 555 circuit, explain how the resistors and capacitor set the speed of the flashing, and try a different capacitor to see it change.
+@show
+- Explain each of your three circuits to your leader, with your measurements.
+
+@item 9 | Uses for your circuits
+@todo explain the possible uses of the three circuits you built.
+|Circuit|Where something like it is used|
+|LED and switch|Indicator lights, torches|
+|Dark-sensing light|Night lights and garden lights that turn on at dusk|
+|555 flasher|Warning lights, bike lights on flash mode|
+|One-shot timer|A light that stays on for a set time after a button press|
+> These uses are ideas to start a conversation, not facts about how any product is built. Real products often use a microcontroller instead.
+@show
+- Tell your leader at least two possible uses for each of your circuits.
+@src Electronics Club: the 555 timer | https://electronicsclub.info/555timer.htm
+@src Electronics Club: soldering | https://electronicsclub.info/soldering.htm
+@src Electronics Club: integrated circuits (sockets) | https://electronicsclub.info/ics.htm
+@src Electronics Club: LEDs | https://electronicsclub.info/leds.htm
+
+@section 10 | Everyday electronics | How electronics improves lives.
+
+@item 10 | Electronics in everyday life
+@todo talk about the uses and benefits of electronics in everyday life, and how electronics can improve people's lives.
+Think about a normal day and count the electronics: an alarm, a phone, a cooker timer, traffic lights, a bus ticket reader, a games console. Then think bigger:
+- **Health:** hearing aids, heart monitors and pacemakers.
+- **Getting around:** satellite navigation, and accessible tech such as screen readers and switch controls for people who can't use a touchscreen.
+- **Staying safe:** smoke and carbon monoxide alarms.
+- **Staying in touch:** video calls with family far away.
+- **The planet:** smart meters and controls that save energy.
+@discuss one piece of electronics your family couldn't do without, and one that someone you know relies on for their health or independence.
+@src Scouts: Electronics activity badge | https://www.scouts.org.uk/scouts/activity-badges/electronics/

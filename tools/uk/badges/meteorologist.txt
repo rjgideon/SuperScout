@@ -1,0 +1,160 @@
+@badge meteorologist | Meteorologist | Measure the weather, keep your own weather record, name the clouds, learn what air masses do to the UK, and read a forecaster's weather chart.
+@icon <path d="M7 17h10a4 4 0 0 0 0-8 5 5 0 0 0-9.6-1.2A4 4 0 0 0 7 17z"/><path d="M9 20l-1 2M13 20l-1 2M17 20l-1 2"/>
+@version Follows the Meteorologist badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem outdoors
+@card Measure wind, cloud, temperature, pressure, rain and humidity, keep a weather diary and read a synoptic chart.
+@official https://www.scouts.org.uk/scouts/activity-badges/meteorologist/
+@notice **What reading can't do for you.** Part 2 is your own weather record, kept over two weeks or three months. Start it early. Your leader will want to see it.
+@intro **Start the record first.** Every other part can be learned while your weather record (part 2) builds up. Decide now: every day for two weeks, or once a week for three months.
+@intro **You don't need expensive kit.** A thermometer, a home-made rain gauge, a compass for wind direction and your own eyes for clouds will do. The Met Office's free website has charts, forecasts and learning pages.
+@intro **Adapting the badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader if you need a different way to take part.
+
+@section 1 | Measuring the weather | Six things forecasters measure, and how.
+
+@item 1 | How each is measured
+@todo explain how each of these is measured: wind force and direction, cloud type and amount, temperature, pressure, rainfall and humidity.
+|What|Instrument or method|Key facts|
+|**Wind force**|Anemometer (spinning cups, or a sonar anemometer); by eye with the Beaufort scale|Official anemometers sit 10 m above the ground|
+|**Wind direction**|Weather vane or sonar anemometer|Named by where the wind comes **from**. A north wind blows from the north|
+|**Cloud type**|Observers look and identify it|Still hard for machines, so people do it|
+|**Cloud amount**|Count in oktas (eighths of the sky); laser cloud-base recorders also measure height|0 oktas is clear, 8 oktas is full cover. 9 means the sky can't be seen, for example in fog|
+|**Temperature**|Thermometer inside a Stevenson screen|The screen is a white box with slats so air flows through, facing north. Mercury thermometers are no longer used|
+|**Pressure**|Barometer|Measured in hectopascals (hPa). Pressure drops about 1 hPa for every 10 m you go up, so stations convert to sea-level pressure|
+|**Rainfall**|Rain gauge, or a tipping-bucket gauge that also measures how hard it's raining|Measured in millimetres. A tipping bucket logs every 0.2 mm|
+|**Humidity**|Wet and dry bulb thermometers|Given as a percentage. The wet bulb reads lower because evaporation cools it; the gap between the two works out the humidity|
+## The Beaufort scale
+The Beaufort scale gives a number to the wind's force. These speeds are from the Met Office.
+|Force|Name|Speed (mph)|
+|0|Calm|less than 1|
+|2|Light breeze|4 to 7|
+|4|Moderate breeze|13 to 18|
+|6|Strong breeze|25 to 31|
+|8|Gale|39 to 46|
+|10|Storm|55 to 63|
+|12|Hurricane|73 or more|
+## What pressure tells you
+High pressure usually brings clear skies and light winds. Low pressure usually brings wet and windy weather.
+!play uk-me-tools
+!play uk-me-beaufort
+@discuss which of the six you could measure at home with no special kit, and how.
+@src Met Office: how to measure the weather | https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather
+@src Met Office: how we measure sunshine, cloud, visibility and pressure | https://www.metoffice.gov.uk/blog/2025/how-does-the-met-office-measure-sunshine-visibility-pressure-and-radiation
+@src Met Office: Beaufort wind force scale | https://metoffice.gov.uk/guide/weather/marine/beaufort-scale
+@src Met Office: how we measure rainfall | https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall
+
+@section 2 | Your weather record | Two weeks every day, or three months once a week.
+
+@item 2 | Record the weather
+@todo record the weather every day for two weeks, or once a week for three months, using equipment like a rain gauge or an outdoor thermometer.
+## Set up
+- **Thermometer:** outdoors, in the shade, out of direct sun and away from warm walls. The Met Office uses a ventilated white box for this reason.
+- **Rain gauge:** a straight-sided clear container in an open spot, away from trees and roofs. Measure the depth of water in millimetres with a ruler, then empty it.
+- **Wind direction:** use a compass, and watch which way smoke, flags or trees are moving. Remember it's named by where it comes from.
+- **Wind force:** estimate it from what you see, using the Beaufort scale.
+- **Cloud:** name the main type and count the oktas.
+- **Pressure:** a home barometer, or the reading from a nearby official station on the Met Office website.
+## Keep it the same
+- Read at the **same time** every time, in the **same place**.
+- Use the same columns every day: date, time, temperature, rain, wind direction, wind force, cloud type, cloud cover, pressure and a note ("drizzle all morning").
+- Don't skip bad weather. It's the most interesting data.
+|Date|Time|Temp (°C)|Rain (mm)|Wind from|Force|Cloud|Oktas|Notes|
+|Mon 3 Feb|8:00|4|2|SW|3|Stratocumulus|7|Light rain overnight|
+At the end, look for patterns. What happened before the rainy days? Did the wind change direction?
+@show
+- Keep your own weather record for two weeks (every day) or three months (once a week), and show it to your leader. Explain one pattern you noticed.
+- Practise reading and recording at the same time for a few days first.
+@src Met Office: how to measure the weather | https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather
+
+@section 3 | Clouds | Name them, and know how they form.
+
+@item 3 | Identify clouds and how they form
+@todo identify different types of cloud and describe how they form.
+## How clouds form
+When air rises, it cools. Cool air can't hold as much water vapour, so some of it condenses into droplets about a hundredth of a millimetre across, clinging to specks of dust. Billions of them make a cloud. High up, where it's very cold, clouds are made of ice crystals instead.
+## What makes air rise
+- **The sun** heats the ground, which warms the air above it, and warm air rises.
+- **Hills and mountains** force air upwards.
+- **Weather fronts**, where warm air rises over cold air.
+- **Convergence**, where streams of air meet and are pushed up.
+- **Turbulence** from changes in wind speed high up.
+## The ten main types
+|Level (base height in the UK)|Clouds|
+|Low (usually below 6,500 ft)|Cumulus, stratocumulus, stratus, cumulonimbus|
+|Medium (6,500 to 20,000 ft)|Altocumulus, altostratus, nimbostratus|
+|High (20,000 ft and above)|Cirrus, cirrocumulus, cirrostratus|
+## Names that help you
+- **Cumulus** means heaped up and puffy, like cauliflower.
+- **Stratus** means flat, layered and smooth.
+- **Cirrus** means high up and wispy.
+- **Nimbus or nimbo** means rain-bearing. Nimbostratus can bring rain; cumulonimbus is the towering shower and thunderstorm cloud.
+- **Alto** marks medium-level clouds.
+!play uk-me-clouds
+@show
+- On a few different days, look at the sky and name the clouds you see. Explain to your leader how one of them formed.
+@src Met Office: clouds | https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds
+@src Met Office: cloud names and classifications | https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds/cloud-names-classifications
+
+@section 4 | Air masses | What warm and cold air do to your weather.
+
+@item 4 | Warm and cold air masses in summer and winter
+@todo find out what warm and cold air masses do to the usual weather in your area in summer and in winter, and how they affect land and sea.
+An air mass is a huge body of air that has sat over one region long enough to take on the temperature and moisture of the surface below. Air from the oceans is moist; air from big land areas like the Sahara or Siberia is dry. Warm surfaces make warm air masses and cold surfaces make cold ones. Different air masses reach the UK from different directions.
+|Air mass|Comes from|Summer|Winter|
+|**Polar maritime** (the most common)|Greenland and the Arctic, over the Atlantic|Showers, heaviest over eastern England because the land is warmer than the sea|Frequent showers, with hail and thunder in the west and north|
+|**Arctic maritime**|The Arctic|Uncommon; heavy showers and unusually cold|Snow or hail showers, mostly in Scotland and on north-facing coasts|
+|**Polar continental**|Eastern Europe and Russia|(Usually a winter air mass)|Very cold. Clear skies and hard frosts, or snow showers on the east coast after crossing the North Sea|
+|**Tropical maritime**|The Atlantic near the Azores|Low cloud and drizzle, with sunny breaks away from the hills|Mild, with low cloud, drizzle and fog on coasts and hills|
+|**Tropical continental**|North Africa and the Sahara|Most common June to August. The hottest days, over 30°C; hazy, sometimes with Saharan dust in the rain|Can happen, but it's mainly a summer air mass|
+## Land and sea
+- Air that crosses the sea picks up moisture, so maritime air brings more cloud, rain and drizzle. Continental air is drier.
+- In summer the land is warmer than the sea, so showers grow over land, especially inland and in the east.
+- Cold air crossing a stretch of sea, like the North Sea, can pick up enough moisture to bring snow showers to the coast it reaches.
+- Tropical maritime air brings fog to windward coasts and hills.
+@discuss which air mass you think brought your coldest and warmest days during your weather record.
+@src Met Office: air mass types | https://metoffice.gov.uk/learning/atmosphere/air-masses/types
+@src Met Office: air mass source regions | https://www.metoffice.gov.uk/learning/atmosphere/air-masses/source-regions
+
+@section 5 | Forecasts | How the Met Office makes them.
+
+@item 5 | How weather forecasts are created
+@todo explain how weather forecasts are made.
+1. **Observe.** Millions of observations are collected around the world every day, from satellites, weather stations on land and at sea, instruments that measure the upper air, radar and lightning detectors.
+2. **Fill the gaps.** Observations are blended with the computer's last forecast to fill in places nobody measured, like remote oceans. This is called data assimilation.
+3. **Run the models.** A supercomputer works through huge numbers of maths equations about how the atmosphere behaves, to predict how it will change, from a few hours to many days ahead.
+4. **Forecasters check it.** Meteorologists watch the results around the clock, add local knowledge and adjust the forecast. Weather services around the world share their data.
+5. **Tell people.** Forecasts go out on websites, apps, TV and radio, and as warnings when the weather could be dangerous.
+!play uk-me-forecast
+@discuss why a forecast for tomorrow is usually more accurate than one for next week.
+@src Met Office: how weather forecasts are created | https://weather.metoffice.gov.uk/learn-about/how-forecasts-are-made
+
+@section 6 | Weather charts | Read a synoptic chart, fronts and isobars included.
+
+@item 6 | Understand a synoptic chart
+@todo show you understand a synoptic weather chart, including fronts and isobars, and explain how the measurements from part 1 show up on it.
+A synoptic chart shows the weather pattern over a large area at one moment.
+## Isobars
+- Lines joining places with the same air pressure, labelled in hPa.
+- **Close together means strong winds.** Far apart means light winds.
+- Around **high pressure** the wind goes **clockwise**; around **low pressure** it goes **anticlockwise**.
+## Fronts
+|Front|How it's drawn|Weather it often brings|
+|Warm front|Red line with semicircles|A long spell of rain or drizzle, then warmer, more humid air with cloud|
+|Cold front|Blue line with triangles|A band of rain, then clearer, cooler weather|
+|Occluded front|Purple line with both|A mix of both|
+The shapes point the way the front is moving. Where a cold front catches up with a warm front, it lifts the warm air off the ground and makes an occlusion.
+## Linking it to your measurements
+|Your measurement|Where it shows on the chart|
+|Pressure|The isobars and the H and L centres|
+|Wind force|How close the isobars are|
+|Wind direction|Which way the air circles the highs and lows|
+|Cloud and rain|Fronts and lows bring more cloud and rain; highs usually mean clearer skies|
+|Temperature|Which side of a front you're on, and which air mass is over you|
+|Humidity|More humid air after a warm front passes; clearer, cooler air after a cold front|
+!play uk-me-chart
+@show
+- Using a real Met Office surface pressure chart, point out a high, a low, a warm front and a cold front, and say what weather they'd bring to your area. Explain how your part 1 measurements fit the chart.
+- Practise with a new chart each day for a week, and compare it with what actually happened.
+@src Met Office: synoptic weather charts | https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/synoptic-weather-chart
+@src Met Office: weather fronts | https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/weather-fronts
+@src Met Office blog: what are weather fronts? | https://www.metoffice.gov.uk/blog/2025/what-are-weather-fronts

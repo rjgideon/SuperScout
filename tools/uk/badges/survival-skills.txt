@@ -1,0 +1,217 @@
+@badge survival-skills | Survival Skills | Shelter, fire, water, first aid, signals and a knife used safely, then a night with your patrol in a shelter you built, cooking everything on a fire.
+@icon <path d="M3 20L12 5l9 15z"/><path d="M9 20c0-2 1.2-3 3-5 1.8 2 3 3 3 5"/>
+@version Follows the Survival Skills badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card Build a shelter, light a fire without matches-and-firelighter shortcuts, signal for help and survive a night out with your patrol.
+@official https://www.scouts.org.uk/scouts/activity-badges/survival-skills/
+@notice **What reading can't do for you.** The shelter, the fire, the knife work and the night out all happen for real, with your leaders, on a site where they're allowed. Survival here means practising skills safely, never being left on your own.
+@intro **Three parts.** Part 1 is knowing the skills. Part 2 is making your own survival kit. Part 3 is a survival exercise with at least three Scouts: build a shelter, sleep in it, and cook every meal on an open fire without pots or pans.
+@intro **Your leader plans the exercise.** They choose the site, get the landowner's permission, check fires and shelters are allowed and decide the food. Talk to them early.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person, and for the kit you could show it another way, such as a list, pictures or a digital version. Talk to your leader if any part is hard for you.
+
+@section 1a | First aid with what you've got | When the first aid kit is small, or far away.
+
+@item 1a | First aid on a survival event
+@todo show you know the first aid you might need on a survival event, when you may have limited kit.
+The first job never changes: get help. Your leader and the group's InTouch plan come first.
+## Bleeding
+1. Press firmly on the wound with a clean dressing, or a clean, non-fluffy cloth such as a T-shirt.
+2. Ask someone to call 999 or 112 for serious bleeding.
+3. Don't pull out anything stuck in the wound. Press either side of it.
+4. Bandage it to keep the pressure on, using a scarf or neckerchief if you have no bandage, but not so tight it stops circulation.
+5. If they look pale and faint, lie them down, raise and support their legs and keep them warm.
+## Burns
+- Cool under cool running water for 20 minutes. With no tap, use cool bottled water or a wet towel.
+- Cover loosely with cling film or a clean plastic bag. No creams, butter or plasters.
+## Getting cold
+- Signs of hypothermia: shivering, pale, cold skin, slurred speech, slow breathing, tiredness or confusion. On darker skin tones a blue or grey colour can be easier to see on the palms or soles.
+- Shelter, swap wet clothes for dry, wrap them up including their head, and give a warm, non-alcoholic drink and something sugary if they're fully awake. Don't rub their arms or legs.
+!911 for serious bleeding, a large or deep burn, or anyone you think has hypothermia.
+@show
+- Practise with your patrol: treat a pretend bleeding wound using only what's in your pockets and packs, and cool and cover a pretend burn.
+- Tell your leader what you'd use from your survival kit for each.
+@src St John Ambulance: severe bleeding | https://www.sja.org.uk/get-advice/first-aid-advice/bleeding/severe-bleeding/
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia/
+
+@section 1b | Shelter | Out of the wind and rain, off the cold ground.
+
+@item 1b | Building different kinds of shelter
+@todo show you know how to build different kinds of shelter.
+## Use what's there first
+- Overhanging rocks, fallen trees and dense, low branches give you a head start.
+- A few rocks, a mound or stacked logs on the windward side cut the draught a lot.
+- In dry weather, ground insulation matters more than a roof. You lose heat into the ground, so pile up dry grass, leaves, branches or spare clothes to lie on.
+## A natural lean-to or A-frame shelter
+1. Find a long, straight ridgepole and two strong forked sticks.
+2. Push the forked sticks into the ground, using a sharpened stick to make holes, and lock the ridgepole into the forks.
+3. Lean wall sticks against it. Don't use rotten wood.
+4. Clear the ground underneath of stones, sticks and prickly plants.
+5. Cover the frame with bark, twigs and leafy branches, then leaf litter from the bottom up. In rain or wind you want at least 30 cm of it.
+6. Lie under it to check your feet are clear of the ridgepole. If you don't fit, fix it now.
+## A tarp shelter
+- Decide where the door goes, thinking about the wind direction.
+- Peg the back corners, then the front corners a little way in, and prop the middle on a pole about 2.5 cm thick, such as hazel.
+- No loops on the corners? Wrap a pebble in the corner and tie your line round it.
+!play uk-sv-shelter
+@show
+- Build a natural shelter and a tarp shelter with your patrol, then lie in each and say what you'd improve.
+@src Scouts: survival shelters activity | https://scouts.org.uk/activities/survival-shelters
+@src Scouts: Make Do Share, sharing survival skills | https://cms.scouts.org.uk/media/3600/make-do-share-sharing-survival-skills.pdf
+
+@section 1c | Fire | Natural materials only.
+
+@item 1c | Building and lighting a fire
+@todo show you know how to build a fire and use basic lighting methods. The official page says no man-made materials such as paper or firelighters.
+## Safe place first
+- Only where the site allows it and your leader says yes.
+- Never on peat, over underground roots or under low branches. Hot, dry weather can make any fire too risky.
+- Keep a bucket of water, fire beaters, or earth and a spade right beside it. Tie back long hair.
+!never use petrol, paraffin, meths, lighter fluid or anything similar to light or liven a fire.
+## Gather and sort
+|Size|What|Example|
+|Tinder|Catches a spark or small flame|Birch bark, which works even when damp, or other fine, dry natural material|
+|Kindling|Matchstick-thick|Dead, dry twigs|
+|Fuel|Thumb-thick and up|Dead, dry sticks|
+- Gather dead, dry wood that isn't lying on the ground. After rain, look under bushes and trees.
+- Gather all of it before you light anything. You can't leave a fire to find more.
+## Lay and light
+- A small-stick fire: kindling in a V over a base of dry sticks, tinder packed inside the V.
+- Light the tinder with a match or a fire steel's sparks, shield it from wind, and blow gently.
+- Feed kindling, then fuel, a little at a time.
+## Out
+- Let it die down, spread the ashes and soak them, keeping clear of the steam.
+- Without water, cover the ashes thoroughly with earth, but not after dry weather, on peat or over roots.
+- Return the site to how you found it.
+!play uk-sv-fire
+@show
+- With your leader there, gather and sort natural tinder, kindling and fuel, light a fire with a fire steel or a match, keep it going, then put it out properly.
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 1d | Hygiene | Staying well when there's no bathroom.
+
+@item 1d | Hygiene in a survival situation
+@todo show you know how to keep clean and healthy in a survival situation.
+- **Water.** Filtering through cloth or sand only removes the dirt you can see. Germs you can't see stay in. Bring filtered water to a rolling boil and keep it boiling for at least five minutes before drinking.
+- **Toilets.** Dig toilets and washing-up water pits well away from water sources and downhill from camp, so waste can't seep into drinking water.
+- **Hands.** Wash after the toilet and before food. Boiled water that has cooled works if there's no tap.
+- **Food.** Keep raw and cooked food apart, and cook meat and fish until steaming hot through.
+- **Plants.** Never put a plant or berry in your mouth unless you're completely sure what it is. If in doubt, leave it out.
+@show
+- On your survival exercise, filter and boil your water, wash hands at the right times and use the toilet area your leader sets up.
+@src Scouts: Hygiene hijinks activity | https://scouts.org.uk/activities/hygiene-hijinks
+@src Scouts: Foraged filters activity | https://www.scouts.org.uk/activities/foraged-filters/
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+
+@section 1e | Knife or multi-tool | Safe use, sharpening and care.
+
+@item 1e | Basic knife and multi-tool skills
+@todo show you know basic knife or multi-tool skills, including safety, sharpening and looking after it.
+## The law
+- It's illegal to carry most knives in public without a good reason. The exception is a folding pocketknife with a cutting edge of 3 inches or less that doesn't lock.
+- Shops can't sell most knives to anyone under 18.
+- Your leader looks after knives at Scouts and gives them out for the activity.
+## Using it safely
+- Space around you, hair and loose clothes tied back, and a first aider nearby.
+- Cut away from yourself and others. Never cut with your holding hand in the path of the blade.
+- When carving sitting down, keep the wood and knife well away from your body.
+- Pass a knife slowly and carefully, never open in a busy place. If in doubt, close it or sheath it first.
+- When you're not using it, close it or put it back in its sheath.
+## Sharpening and care
+- Victorinox, which makes Swiss Army Knives, says to hold a pocket knife at **15 to 20 degrees** to the sharpener.
+- Move the blade towards the cutting edge, from the base to the tip, not back and forth. Then repeat on the other side.
+- Wipe and dry the blade after use to stop rust, and keep it in its sheath or closed.
+!play uk-sv-knife
+@show
+- With your leader, show how you open, use, pass, close and carry your knife or multi-tool, then sharpen and clean it.
+- Practise in a small group of three or four Scouts with one leader.
+@src Scouts: some additional tips for safe knife use | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/scout-knife-safety-guidance/some-additional-tips-for-safe-knife-use
+@src Scouts: running a knife skills session | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/scout-knife-safety-guidance/advice-for-running-a-knife-skills-session-with-your-scout-section/
+@src GOV.UK: buying and carrying knives | https://www.gov.uk/buying-carrying-knives
+@src Victorinox: how to sharpen a pocket knife | https://www.victorinox.com/en-GB/How-to-sharpen-a-pocket-knife/cms/how-to-sharpen-a-pocket-knife/
+
+@section 1f | Distress signals | Whistle, torch, mirror and markers.
+
+@item 1f | International distress signals
+@todo show you know how to use distress signals with a whistle, torch, mirror or markers.
+|Tool|Signal|
+|Whistle|Six long blasts in a minute, then a minute's pause, then repeat. Rescuers answer with three|
+|Torch|The same: six flashes, pause, repeat. Charge it or use a wind-up torch|
+|Mirror|On a sunny day, flash sunlight towards an aircraft. Foil, a foil blanket or a shiny bottle also work. Never flash it into anyone's eyes|
+|Ground markers|Symbols as big as you can make them, about 3 m wide and 10 m long, from rocks, logs, rucksacks or groundsheets heavy enough not to blow away in a helicopter's downdraught|
+- A torch or mirror can also send short messages in Morse code.
+- Of course, if you have signal, call 999 or 112 first and ask for the Police, then Mountain Rescue, in the hills.
+!play uk-sv-signal
+@show
+- Practise the whistle and torch signals outdoors, then lay out a ground marker with your patrol.
+@src UKClimbing: a whistle might save your life | https://www.ukclimbing.com/articles/skills/simple_items_that_might_save_your_life_a_whistle-15021
+@src Scouts: Signal and survive activity | https://scouts.org.uk/activities/signal-and-survive
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section 1g | Waiting for rescue | Stay safe, and help them find you.
+
+@item 1g | What to do while you wait
+@todo show you know some basic actions while waiting for rescue that keep you and your group safe and help rescuers find you.
+## The rule of three
+The Scouts use a rough "rule of three" to decide what matters first: you can last around **three hours without shelter** from extreme weather and **three days without water**. These are limits, not targets. People would be very unwell by then.
+## Do
+- **Stay where you are** once help knows about you. Rescuers search where you said you'd be. Don't move until they contact you.
+- **Stay together**, and agree a plan as a group so everyone has a say and a job.
+- **Shelter and warmth first**, then water.
+- **Make yourself easy to find**: a ground marker, bright kit spread out, the whistle signal every so often, and a torch at night.
+- **Save your phone's battery** for calls and for rescuers to reach you.
+- If you must move, leave a trail of marks such as arrows of sticks or stones, so people can follow.
+!play uk-sv-wait
+@discuss what you'd do first if your patrol was stuck in mist on a hillside at 4 pm in November.
+@src Scouts: Signal and survive activity | https://scouts.org.uk/activities/signal-and-survive
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section 2 | Your survival kit | Small, light and actually useful.
+
+@item 2 | Put together a personal survival kit
+@todo put together your own survival kit. The official page says you could also show it another way, such as a list, pictures or a digital version.
+A small tin about 10 cm square is a good size. A takeaway tub works too.
+|Item|Why|
+|Foil glued inside the lid|A signalling mirror|
+|Whistle|The six-blast distress signal|
+|Small torch|Signalling and seeing at night|
+|Foil blanket|Warmth, and a shiny signal|
+|Small compass|Finding your way|
+|Paracord, ends sealed|Shelter lines, repairs|
+|Stormproof matches or a fire steel and striker|Only if your leader agrees it suits your group|
+|Plasters and a small dressing|Small cuts|
+|A card with useful numbers and tips|When you can't think straight|
+- A knife sealed in a tin can't be used without opening it, and knife law still applies. Ask your leader before adding one.
+- Seal the tin with tape so it stays dry, and check it every few months.
+!play uk-sv-kit
+@show
+- Make your kit and show it to your leader, explaining what each item is for, or show it as a list, pictures or a digital version.
+@src Scouts: create a DIY survival kit | https://www.scouts.org.uk/activities/create-a-diy-survival-kit/
+
+@section 3 | The survival exercise | Shelter, sleep and fire cooking with your patrol.
+
+@item 3 | Take part in a survival exercise
+@todo with at least three Scouts, build a shelter from natural or salvaged materials and sleep in it, prepare a meal from raw ingredients that could have been found or caught, cook all your meals on an open fire, and cook without utensils (a knife is allowed).
+## Planning with your leader
+- Your leader chooses the site, gets permission for shelters and fires and checks the forecast.
+- They'll decide what food is provided. Ingredients "that could have been found or caught" doesn't mean picking wild plants you don't know. Never eat anything unless your leader is sure what it is.
+## Cooking without utensils
+- Cook on hot embers, not flames.
+- Ask your leader to show you ways to cook without pans, such as food on a stick held over the embers.
+- Cook meat and fish until steaming hot all the way through.
+- Wash hands before you touch food, even out here.
+## The night
+- Build your shelter early, while there's daylight. It always takes longer than you think.
+- Make the floor thick and dry before you worry about the roof.
+- Keep your torch and whistle where you can find them in the dark.
+@show
+1. Build your patrol's shelter from natural or salvaged materials and sleep in it.
+2. Light the fire with natural tinder and cook every meal on it, without pans or plates.
+3. Prepare at least one meal from raw ingredients that could have been found or caught.
+4. Leave no trace: fire out and site cleared.
+- Practise the shelter and fire on a day trip before the night out.
+@discuss what was hardest about the night, and what you'd put in your survival kit next time.
+@src Scouts: survival shelters activity | https://scouts.org.uk/activities/survival-shelters
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src Scouts: Hygiene hijinks activity | https://scouts.org.uk/activities/hygiene-hijinks
