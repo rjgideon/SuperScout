@@ -89,7 +89,7 @@
   }
   // ---------- tie an improved clinch knot, step by step ----------
   function kpic(step) {
-    var B = "#2F6FA8", R = "#C8453A", D = "#33404A", s = '<svg viewBox="0 0 150 64" width="150" height="64" style="display:block;margin:0 0 6px" aria-hidden="true"><rect width="150" height="64" rx="6" fill="#F4F6F8"/>';
+    var B = "#2F6FA8", R = "#C8453A", D = "#33404A", s = '<svg viewBox="0 0 150 64" width="220" height="94" style="display:block;max-width:100%;height:auto;margin:0 0 6px" aria-hidden="true"><rect width="150" height="64" rx="6" fill="#F4F6F8"/>';
     s += '<path d="M0 50 Q8 50 14 40" fill="none" stroke="' + D + '" stroke-width="4"/><circle cx="22" cy="32" r="8" fill="none" stroke="' + D + '" stroke-width="4"/>';
     var tight = step >= 5, x0 = tight ? 34 : 42, gap = tight ? 4 : 9;
     s += '<path d="M22 32 H146" stroke="' + B + '" stroke-width="3"/>';
