@@ -19,8 +19,15 @@
     s += '<path d="M150 170H112" stroke="#C8453A" stroke-width="3" stroke-dasharray="6 5"/><path d="M106 170l11 -6v12z" fill="#C8453A"/>';
     // open pocketknife at the table edge, blade out
     s += '<g transform="translate(360 280) rotate(-4)"><rect x="-50" y="-9" width="60" height="18" rx="9" fill="#33404A" stroke="#1B1F1D" stroke-width="2"/><path d="M10 -6l50 2-48 8z" fill="#C9D2DA" stroke="#4A535C" stroke-width="2"/></g>';
-    // knife prying a paint can lid
-    s += '<circle cx="380" cy="70" r="40" fill="#B7BFC6" stroke="#4A535C" stroke-width="3"/><circle cx="380" cy="70" r="33" fill="#6F8FB0"/><g transform="translate(346 46) rotate(-40)"><rect x="-6" y="-48" width="12" height="40" rx="5" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -8h8v34h-8z" fill="#C9D2DA" stroke="#4A535C"/></g>';
+    // knife prying the lid off a paint can (can seen from the side, lid levered up on the left)
+    s += '<path d="M352 52V112Q392 124 432 112V52" fill="#B7BFC6" stroke="#4A535C" stroke-width="2.5"/><path d="M352 70Q392 82 432 70V98Q392 110 352 98Z" fill="#3A8FD0"/>';
+    s += '<text x="392" y="94" font-family="Arial" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">PAINT</text><path d="M366 98v14" stroke="#3A8FD0" stroke-width="4" stroke-linecap="round"/>';
+    s += '<ellipse cx="392" cy="52" rx="40" ry="11" fill="#3A8FD0" stroke="#4A535C" stroke-width="2.5"/>';
+    s += '<g transform="rotate(-24 430 50)"><ellipse cx="392" cy="44" rx="40" ry="10" fill="#9AA5AE" stroke="#4A535C" stroke-width="2.5"/><ellipse cx="392" cy="43" rx="30" ry="6" fill="none" stroke="#7F8C96" stroke-width="2"/></g>';
+    s += '<path d="M368 34L328 70" stroke="#C9D2DA" stroke-width="7" stroke-linecap="round"/><path d="M368 34L328 70" stroke="#4A535C" stroke-width="1.2"/>';
+    s += '<g transform="translate(328 70) rotate(-42)"><rect x="-46" y="-7" width="46" height="14" rx="6" fill="#A0673F" stroke="#4A3523" stroke-width="2"/></g>';
+    s += A.handAt(sk, 306, 102, 48, 0.24, { pose: "grip" });
+    s += '<path d="M352 30l-6 -8M360 26l0 -10M368 30l6 -8" stroke="#C8453A" stroke-width="2.5" stroke-linecap="round"/>';
     // rusty, chipped knife
     s += '<g transform="translate(330 222) rotate(8)"><rect x="-56" y="-8" width="52" height="16" rx="6" fill="#C8453A" stroke="#7A2A22" stroke-width="2"/><circle cx="-44" cy="0" r="2" fill="#E9EEF2"/><circle cx="-16" cy="0" r="2" fill="#E9EEF2"/>' +
       '<path d="M-4 -6H48L58 0L52 6L46 3L42 6L36 2L30 6L24 3L18 6H-4Z" fill="#B8C0C6" stroke="#4A535C" stroke-width="2" stroke-linejoin="round"/>' +
@@ -38,7 +45,7 @@
     spots: [
       { x: 120, y: 200, r: 52, ok: true, name: "Carving toward a hand", why: "The knife is being pulled along the stick straight at the hand holding it. If the blade slips or the wood gives way, it goes into that hand. Push the blade away from you, or hold the work so your hand is beside or behind the cut, never in front of it." },
       { x: 368, y: 278, r: 40, ok: true, name: "Open knife at the edge", why: "Close a folding knife the moment you put it down, and keep tools back from the edge so nothing falls onto feet or gets grabbed by the blade." },
-      { x: 368, y: 60, r: 46, ok: true, name: "Knife used as a pry bar", why: "Never use a knife as a screwdriver or pry bar. The blade can snap or slip. Use a paint can opener." },
+      { x: 360, y: 64, r: 48, ok: true, name: "Knife used as a pry bar", why: "The knife is jammed under a paint can lid, levering it up. Never use a knife as a pry bar or screwdriver: the blade can snap or slip into your hand. Use a paint can opener or a flat screwdriver." },
       { x: 342, y: 224, r: 40, ok: true, name: "Rusty, chipped blade", why: "Sharp is safe, dull is dangerous. A dull, rusty edge needs force, and force makes blades slip. Sharpen it or retire it." },
       { x: 92, y: 64, r: 40, ok: false, name: "Bench hook", why: "A bench hook holds the block against its stop, so your other hand can stay well away." },
       { x: 260, y: 58, r: 30, ok: false, name: "Stone in a cradle", why: "A sharpening stone held in a cradle won't slide while you work." },
