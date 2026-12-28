@@ -182,7 +182,7 @@
       what: { head: "“What happened?”", text: "Keep it short.", choices: [
         { t: "“They fell about six feet onto rocks. Their lower leg is swollen and bent, and they’re awake and talking.”", ok: true, to: "num", fb: "What happened, what’s injured, and whether they’re awake and breathing." },
         { t: "Tell the whole story of the hike so far", fb: "Give the facts they need first. The story can wait." }] },
-      num: { head: "“Is anyone else hurt? What have you done so far?”", text: "", choices: [
+      num: { head: "“Is anyone else hurt? What have you done so far?”", text: "Answer each part.", choices: [
         { t: "“Just one person. We kept them still, put a jacket over them and padded the leg.”", ok: true, to: "end1", fb: "How many people, their condition, and the care you’ve given." },
         { t: "“We’re going to try to walk them out.”", fb: "Tell them, but don’t do it. Moving a badly hurt leg can make it much worse." }] },
       end1: { head: "“Help is on the way.”", text: "What do you do with the phone?", choices: [

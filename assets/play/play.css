@@ -189,3 +189,5 @@
 @media (max-width:720px){.pl-loose{display:contents}.pl-stick,.pl-sim .pl-simart{position:sticky;top:var(--bar,0px);z-index:3;background:#fff}.pl-stick svg,.pl-simart .pl-patient svg{max-height:34vh}}
 @media (max-width:720px) and (max-height:560px){.pl-stick,.pl-sim .pl-simart{position:static}}
 .pl-notes{margin:12px 0 0;padding:12px 16px 12px 34px;border-radius:12px;background:#FFFBEF;border:1px solid #E3C56B}.pl-notes:empty{display:none}.pl-notes li{margin:0 0 5px}
+/* picture hotspots: a bigger touch area on phones without changing the drawn circle */
+@media (pointer:coarse){.pl-hot::after{content:"";position:absolute;inset:-7px;border-radius:50%}}
