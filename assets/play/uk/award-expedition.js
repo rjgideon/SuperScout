@@ -41,7 +41,6 @@
       { t: 'Tent', bin: 'team', why: 'Split between tent-mates: one takes the flysheet, another the poles.' },
       { t: 'Stove and pans', bin: 'team', why: 'One set per cooking group.' },
       { t: 'Team first aid kit', bin: 'team', why: 'One good kit, and everyone knows who has it.' },
-      { t: 'Map and compass', bin: ['me', 'team'], why: 'The team needs them, and it\u2019s good for everyone to have their own to keep track.' },
       { t: 'Your water bottle', bin: 'me', why: 'Everyone needs their own drink.' },
       { t: 'Camera for the task', bin: 'team', why: 'One camera, or phone, can record the task for everyone.' }
     ]
