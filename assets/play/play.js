@@ -304,7 +304,7 @@
         if (good === n) {
           var pts = Math.max(0, 4 - tries);
           clear(body);
-          api.finish(pts >= 3 ? 10 : pts === 2 ? 7 : 1, 1, h('ol.pl-recap', o.steps.map(function (s) { return h('li', { html: '<strong>' + s.t + '</strong>' + (s.why ? ' ' + s.why : '') }); })), tries === 1 ? 'Right on the first check!' : 'You got it in ' + tries + ' checks.');
+          api.finish(pts >= 3 ? 10 : pts === 2 ? 7 : 1, 10, h('ol.pl-recap', o.steps.map(function (s) { return h('li', { html: '<strong>' + s.t + '</strong>' + (s.why ? ' ' + s.why : '') }); })), tries === 1 ? 'Right on the first check!' : 'You got it in ' + tries + ' checks.', true);
         } else fb.say(null, good + ' of ' + n + ' are in the right spot. Move the ones without a check mark, then check again.');
       });
       function move(from, to, focus) {
