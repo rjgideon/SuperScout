@@ -1,0 +1,148 @@
+@badge fishing | Fishing | Safety and first aid, hook removal, rods and reels, five knots, lures and baits, Leave No Trace and catch and release, fishing rules and sportsmanship, and catching, cleaning and cooking a fish.
+@version Follows the 2021 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Decide which hooks come out at the lake and which go to the doctor, match five knots to their jobs and release a fish the way it deserves.
+@official https://www.scouting.org/merit-badges/fishing/
+@notice Checked December 28, 2026 against Scouting America's Fishing page and Scoutmaster Bucky's copy of the 2021 requirements, which agree. Check your own state's fishing rules before you go. Most states require a fishing license from the early or middle teens, and the age differs by state.
+@intro Fishing is part patience, part puzzle: where are the fish, what are they eating and how do you get a hook in front of them? You'll learn to stay safe on the bank, set up your gear, tie five knots, pick lures and bait, and follow the rules that keep fishing good for everyone. Then you'll catch a fish, name it, and clean and cook one.
+
+@section 1 | Safety and first aid | Hazards, injuries and hooks.
+
+@item 1a | Hazards
+@todo discuss with your counselor the hazards you are most likely to encounter while participating in fishing activities, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.
+|Hazard|Prevent it|
+|Flying hooks|Look behind you before you cast, and keep friends out of your casting zone. Wear sunglasses and a hat|
+|Falling in|Life jacket on in a boat, near swift or deep water, and on docks if you can't swim well. Watch slippery rocks and steep banks|
+|Lightning|Off the water at the first thunder. A fishing rod is a long, thin conductor|
+|Sun and heat|Hat, sunscreen, sunglasses, water|
+|Cold water and weather|Dress in layers, and stay off thin ice|
+|Sharp things|Hooks, fillet knives and fish spines: handle them slowly, with pliers and a fish grip|
+@src Take Me Fishing (Recreational Boating and Fishing Foundation): how to release a fish | https://www.takemefishing.org/how-to-fish/how-to-catch-fish/how-to-release-a-fish/
+
+@item 1b | Injuries and illnesses
+@todo discuss the prevention of and treatment for health concerns that could occur while fishing, including cuts and scratches, puncture wounds, insect bites, hypothermia, dehydration, heat exhaustion, heatstroke and sunburn.
+|Problem|Prevent it|First aid|
+|Cuts and scratches|Pliers and a fish grip; a sharp fillet knife cutting away from you|Clean, press to stop bleeding, cover|
+|Puncture wounds|Watch for spines and hooks|Let it bleed a little, wash, cover, check for tetanus|
+|Insect bites|Long sleeves, repellent|Wash, cool, watch for allergy signs|
+|Hypothermia|Layers, rain gear, stay dry|Get them dry, warm and out of the wind; get help|
+|Dehydration|Drink often|Rest in shade and sip water|
+|Heat exhaustion|Breaks in the shade|Cool them, sip water, rest|
+|Heatstroke|Watch for hot skin and confusion|Call 911 and cool them fast|
+|Sunburn|Hat, sleeves, sunscreen|Cool water, soothing lotion, stay out of the sun|
+!play fi-aid
+
+@item 1c | A hook in the skin
+@todo explain how to remove a hook that has lodged in your arm.
+!html <figure class="fig"><img src="assets/fig/fishhook.svg" alt="A fishhook with its parts labeled: eye, shank, bend, point and barb, and a second hook in the skin past the barb" loading="lazy"><figcaption>The barb is what makes a hook hard to back out.</figcaption></figure>
+**First decide whether to remove it at all.** Leave it in and get medical care if it's deep, in or near an eye, in a joint or tendon, or near a large blood vessel. For a hook in or near an eye, cover the eye with a cup that doesn't touch the hook, and go to the emergency room.
+**If the barb didn't go in,** back the hook out the way it went in.
+**If the barb is in but the hook is shallow,** a trained adult can remove it:
+- **String method:** loop strong fishing line around the bend, press the eye of the hook down against the skin to free the barb, and give the line a quick, firm pull along the shank. Everyone stands clear of the line, and wears glasses.
+- **Push-through method:** push the point on through the skin, cut it off behind the barb with wire cutters, then back the rest of the hook out.
+Afterward, wash the wound, cover it and watch for infection. Check that the person's tetanus shot is up to date.
+!play fi-hook
+@src MedlinePlus (U.S. National Library of Medicine): fishhook removal | https://medlineplus.gov/ency/article/000055.htm
+@src American Academy of Family Physicians: fishhook removal | https://www.aafp.org/pubs/afp/issues/2001/0601/p2231.html
+
+@item 1d | Five safety practices
+@todo name and explain five safety practices you should always follow while fishing.
+1. **Look behind you before every cast.**
+2. **Wear a life jacket** on a boat or near deep or fast water.
+3. **Fish with a buddy**, and tell someone where you're going.
+4. **Handle hooks, knives and fish carefully**: use pliers to remove hooks, and a fish grip.
+5. **Get off the water at the first thunder**, and stay off until 30 minutes after the last.
+Also: wear sunglasses and a hat, carry a first aid kit, and keep the bank clear of loose line and hooks.
+!play fi-safe
+
+@section 2 | Gear | Outfits, rods and reels.
+
+@item 2 | Fishing outfits
+@todo explain the difference between two types of fishing outfits; point out and identify the parts of several types of rods and reels; explain how and when each would be used; review how to care for this equipment.
+!html <figure class="fig"><img src="assets/fig/fishing-outfits.svg" alt="A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, bail, spool and drag knob; and pictures of a spincast reel, a baitcasting reel and a fly reel" loading="lazy"><figcaption>Every rod has a handle, reel seat, guides and tip-top.</figcaption></figure>
+|Outfit|How it works|Good for|
+|Spincast|A closed reel on top of the rod. Push the button, cast, let go|The easiest to learn; light lures and bait|
+|Spinning|An open reel under the rod. Flip the bail, hold the line on a finger, cast|Light lures and bait, for nearly every fish|
+|Baitcasting|A revolving spool on top. Your thumb slows the spool, or the line tangles (a backlash)|Heavier lures and line, for bass and big fish; takes practice|
+|Fly|The heavy line carries a nearly weightless fly|Trout, panfish and bass on flies|
+**Care:** rinse after salt water, wipe it dry, check guides for chips that cut line, replace old line, loosen the drag when you store it, and keep the rod in a case or rack.
+!play fi-gear
+
+@item 3 | Use two outfits
+@todo demonstrate the proper use of two different types of fishing equipment.
+@show
+- Cast with two kinds of outfit, for example a spincast and a spinning reel, at a target on the water or on a lawn, with a practice plug instead of a hook.
+
+@section 3 | Knots | Five knots and when to use them.
+
+@item 4 | Five knots
+@todo demonstrate how to tie the following knots: improved clinch, Palomar, uni, uni to uni and arbor. Explain how and when each knot is used.
+|Knot|Use it to|How|
+|Arbor|Tie line onto the reel's spool|Loop around the spool, overhand knot around the line, a second overhand in the tag end, then snug it down|
+|Improved clinch|Tie a hook, lure or swivel to the line|Through the eye, five turns around the line, back through the first loop, then through the big loop; wet it and pull tight|
+|Palomar|Tie a hook or lure on; very strong, good with braided line|Double the line, push the loop through the eye, tie an overhand, pass the loop over the hook, wet and tighten|
+|Uni|Tie the line to a hook, lure or swivel; a knot for almost anything|Make a loop beside the line, wrap the tag through the loop several times, and pull it tight; slide it down to the eye|
+|Uni to uni|Join two lines, such as braid to a leader|Overlap the ends and tie a uni knot with each around the other line, then pull them together|
+Always wet a knot before you pull it tight, so the friction doesn't weaken the line. Trim the tag end, leaving a little.
+!play fi-knots
+!play fi-clinch
+@src Texas Parks and Wildlife: fishing knots | https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_k0700_0639_knots.pdf
+@src West Marine: how to tie a uni knot | https://www.westmarine.com/west-advisor/how-to-tie-a-uni-knot.html
+@show
+- Tie each knot on real line for your counselor, and say when you'd use it.
+
+@section 4 | Lures and bait | What to put on the end of the line.
+
+@item 5 | Lures and baits
+@todo name and identify five basic artificial lures and five natural baits and explain how to fish with them. Explain why baitfish should not be released.
+**Lures:**
+- **Spinner:** a blade that spins as you reel. Cast, and reel just fast enough to keep it spinning.
+- **Spoon:** a curved piece of metal that wobbles and flashes like a hurt minnow. Cast and reel, or let it flutter down.
+- **Crankbait:** a hard plastic or wooden minnow with a lip that makes it dive. Change your speed, and bump it off rocks and logs.
+- **Jig:** a weighted head with a hook, often with a soft tail. Let it sink, then hop it along the bottom.
+- **Soft plastic worm:** rigged so the point hides in the plastic, so it slides through weeds. Reel and twitch slowly.
+- **Topwater lure** such as a popper: it floats. Twitch it so it pops and splashes on the surface.
+**Natural baits:** worms and nightcrawlers, minnows, crickets and grasshoppers, leeches, and crayfish. Hook them so they stay on and look natural, under a bobber or on the bottom with a sinker.
+**Don't release leftover baitfish.** Bait may come from other waters and can carry diseases or become invasive, crowding out the fish that belong there. Give it to another angler, or throw it in the trash away from the water. In many states, releasing bait is against the law.
+!play fi-lures
+@src Missouri Department of Conservation: the lure of lures | https://mdc.mo.gov/magazines/xplor/2025-03/lure-lures
+@src Maryland Department of Natural Resources: live bait introductions | https://dnr.maryland.gov/Invasives/Pages/bait-bucket-dumps.aspx
+
+@section 5 | Fishing for the future | Leave No Trace, catch and release, rules and sportsmanship.
+
+@item 6a | Leave No Trace and the Outdoor Code
+@todo explain the importance of practicing Leave No Trace Seven Principles and the Outdoor Code, and how they affect fishing resources.
+The seven principles: plan ahead and prepare; travel and camp on durable surfaces; dispose of waste properly; leave what you find; minimize campfire impacts; respect wildlife; be considerate of other visitors. For anglers that means packing out all line and hooks (loose line traps and kills birds and turtles), staying on trails so banks don't wash away, and leaving the spot cleaner than you found it. The Outdoor Code asks you to be clean in your outdoor manners, careful with fire, considerate in the outdoors and conservation-minded.
+
+@item 6b | Catch and release
+@todo discuss the meaning and importance of catch and release. Describe how to properly release a fish safely to the water.
+**Catch and release** means letting fish go so they can grow, breed and be caught again. It keeps fish in waters where many people fish, and some rules require it for certain fish or sizes.
+To release a fish well: wet your hands (or use a rubber net), keep it in the water if you can, hold it level and gently, keep fingers away from the gills and eyes, back the hook out with pliers, and let it swim away head first into the water. If a hook is swallowed deep, cut the line close to the mouth instead of pulling.
+!play fi-release
+@src Take Me Fishing (Recreational Boating and Fishing Foundation): how to release a fish | https://www.takemefishing.org/how-to-fish/how-to-catch-fish/how-to-release-a-fish/
+
+@item 7 | Fishing regulations
+@todo obtain and review a copy of the regulations affecting game fishing where you live. Explain why they were adopted and what is accomplished by following them.
+Your state's fish and wildlife agency publishes the rules each year, usually as a free guide online. They set licenses, seasons, daily limits (how many you may keep), size limits (how big a fish must be to keep), and what gear and bait you may use. The goal is to keep fish populations healthy, protect fish while they spawn and share the catch fairly. License money pays for stocking, research and access.
+
+@item 8 | Sportsmanship
+@todo explain what good outdoor sportsmanship is and how it applies to anglers. Tell how the Leave No Trace Seven Principles and the Outdoor Code apply to outdoor sportsmanship, including littering, trespassing, courteous behavior and obeying fishing regulations.
+Good sportsmanship is following the rules when nobody's watching, respecting the fish and other people, and leaving the place better than you found it. Pack out trash and line, ask before crossing private land, give other anglers room, keep noise down, and follow every regulation.
+!play fi-sport
+
+@section 6 | Catch, clean and cook | The real thing.
+
+@item 9 | Catch a fish
+@todo catch one fish and identify it.
+@show
+- Catch a fish, and identify it with your state's fish guide or an app. Take a photo before you release it, or keep it if you'll cook it and the rules allow.
+
+@item 10 | Clean and cook
+@todo if regulations and health concerns permit, clean and cook a fish you have caught. Otherwise, acquire a fish and clean and cook it. You are not required to eat the fish.
+Check your state's fish advisories, which say which fish from which waters are safe to eat. Keep the fish cold until you clean it. Scale it or skin it, remove the guts, rinse it, and cook it until the flesh is opaque and flakes with a fork, or reaches 145°F. Clean the knife and board with hot, soapy water afterward.
+!never Never cut toward your hand. Use a sharp fillet knife on a stable board, with an adult.
+@src FoodSafety.gov: safe minimum internal temperatures | https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+@show
+- Clean and cook a fish with an adult.
