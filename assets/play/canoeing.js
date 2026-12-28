@@ -125,7 +125,7 @@
     return "The canoe " + bits.join(" and ") + ".";
   }
   var MOVES = [
-    { hint: "The bow is fine. The stern needs a stroke that drives ahead without swinging the bow left.", head: "Go straight to the far shore", text: "You're both paddling forward, and the bow keeps swinging left. Pick a stroke for each paddler to hold a straight line.", test: function (m) { return m.fwd > 1.5 && Math.abs(m.turn) < 0.3; }, ans: ["fwd", "j"], why: "The bow paddles forward, and the stern finishes each stroke with a J. Without the J, the stern's strokes on the right swing the bow left." },
+    { hint: "The bow is fine. The stern needs a stroke that drives ahead without swinging the bow left.", head: "Cross the lake in a straight line", text: "You're both paddling forward, and the bow keeps swinging left, off course. Pick a stroke for each paddler so the canoe goes straight to the far shore.", test: function (m) { return m.fwd > 1.5 && Math.abs(m.turn) < 0.3; }, ans: ["fwd", "j"], why: "The bow paddles forward, and the stern finishes each stroke with a J. Without the J, the stern's strokes on the right swing the bow left." },
     { hint: "Both ends need to move left, toward the dock, by the same amount.", head: "Slide left to the dock", text: "The dock is right beside you on the left, the bow paddler's side. Move the whole canoe sideways to it.", test: function (m) { return m.side < -1.5 && Math.abs(m.turn) < 0.5; }, ans: ["draw", "push"], why: "Both ends must move left together: the bow draws toward its paddle, and the stern pushes away from its paddle." },
     { hint: "Both ends need to move right, away from the log, by the same amount.", head: "Slide right, away from a log", text: "A log is right beside you on the left. Move the canoe sideways to the right.", test: function (m) { return m.side > 1.5 && Math.abs(m.turn) < 0.5; }, ans: ["push", "draw"], why: "The bow pushes away from its paddle and the stern draws toward its paddle, so both ends move right." },
     { hint: "The bow needs to go right while the stern goes left, without moving ahead.", head: "Spin right, in place", text: "You're stopped and want to face the other way, turning to the right.", test: function (m) { return m.turn > 1.5 && Math.abs(m.side) < 0.5 && Math.abs(m.fwd) < 0.5; }, ans: ["push", "push"], why: "To spin, the two ends go opposite ways: the bow to the right, the stern to the left. Pushaways both do it. So do a bow forward sweep and a stern reverse sweep." },
@@ -138,7 +138,7 @@
   function tag(x, y, t, c, a) { return '<text x="' + x + '" y="' + y + '" font-family="Arial" font-size="11" font-weight="700" fill="' + c + '" text-anchor="' + (a || "middle") + '" stroke="#BFE0EF" stroke-width="3" paint-order="stroke">' + t + '</text>'; }
   function goal(n) {
     var y0 = start(n).y, s = "";
-    if (n === 0) s += arrow("M0 " + (y0 - 70) + "V-88", GOAL, true) + tag(0, -98 + 22, "", GOAL) + arrow("M8 " + (y0 - 66) + "q-10 -18 -40 -16", WARN) + tag(-46, y0 - 90, "bow swings left", WARN, "middle");
+    if (n === 0) s += arrow("M0 " + (y0 - 70) + "V-88", GOAL, true) + tag(0, -98 + 22, "", GOAL) + arrow("M8 " + (y0 - 66) + "q-10 -18 -40 -16", WARN) + tag(-62, y0 - 84, "bow swings left", WARN, "middle");
     if (n === 1) s += arrow("M-24 " + (y0 - 30) + "H-80", GOAL, true) + arrow("M-24 " + (y0 + 34) + "H-80", GOAL, true) + tag(-55, y0 + 2, "slide left", GOAL);
     if (n === 2) s += arrow("M24 " + (y0 - 30) + "H80", GOAL, true) + arrow("M24 " + (y0 + 34) + "H80", GOAL, true) + tag(58, y0 + 2, "slide right", GOAL);
     if (n === 3) s += arrow("M30 " + (y0 - 56) + "A64 64 0 0 1 62 " + (y0 + 6), GOAL, true) + arrow("M-30 " + (y0 + 56) + "A64 64 0 0 1 -62 " + (y0 - 6), GOAL, true) + tag(72, y0 - 40, "spin right", GOAL, "middle");
@@ -164,7 +164,7 @@
     s += '<path d="M-6 -30l-22 -4" stroke="#4A535C" stroke-width="3"/><path d="M-28 -34l-6 -1" stroke="#3A8FD0" stroke-width="7" stroke-linecap="round"/>';
     s += '<path d="M6 34l22 -4" stroke="#4A535C" stroke-width="3"/><path d="M28 30l6 -1" stroke="#3A8FD0" stroke-width="7" stroke-linecap="round"/>';
     s += '<path d="M0 -62v-8" stroke="#1B1F1D" stroke-width="2"/>';
-    s += '<text x="10" y="-29" font-family="Arial" font-size="9" font-weight="700" fill="#1B1F1D">BOW</text><text x="-10" y="38" font-family="Arial" font-size="9" font-weight="700" fill="#1B1F1D" text-anchor="end">STERN</text></g>';
+    s += '<text x="22" y="-29" font-family="Arial" font-size="10" font-weight="700" fill="#1B1F1D" stroke="#BFE0EF" stroke-width="3" paint-order="stroke">BOW</text><text x="-22" y="36" font-family="Arial" font-size="10" font-weight="700" fill="#1B1F1D" text-anchor="end" stroke="#BFE0EF" stroke-width="3" paint-order="stroke">STERN</text></g>';
     return s + "</svg>";
   }
   function start(n) { return { x: 0, y: n === 0 || n >= 4 ? 30 : 10, a: 0 }; }
