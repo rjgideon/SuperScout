@@ -114,7 +114,7 @@ def surface(fn, nu, nv, m, name='surf', thick=0.0):
     return ob
 
 
-def hook(origin, size, m, rot=0.0, axis='z', barb=True, point_up=True, name='hook'):
+def hook(origin, size, m, rot=0.0, axis='z', barb=True, point_up=True, name='hook', eye=True):
     """A J hook: eye at origin, shank down -y, bend, point back up. Rotated about the shank's axis by rot."""
     o = Vector(origin)
     R = Matrix.Rotation(rot, 3, 'Y')
@@ -135,14 +135,14 @@ def hook(origin, size, m, rot=0.0, axis='z', barb=True, point_up=True, name='hoo
         pts.append(Vector((2 * br - 0.01 * s * k, cy + k / 5 * 0.38 * s, 0)))
     w = [o + R @ p for p in pts]
     obs = [tube(w, 0.022 * s, m, name)]
-    # eye ring
-    bpy.ops.mesh.primitive_torus_add(major_radius=eye_r, minor_radius=0.022 * s, location=o, rotation=(0, math.pi / 2 + rot, 0) if False else (0, 0, 0))
-    eye = bpy.context.active_object
-    eye.rotation_euler = (math.pi / 2, 0, 0)
-    eye.rotation_euler.rotate(Matrix.Rotation(rot, 3, 'Y'))
-    eye.data.materials.append(m)
-    bpy.ops.object.shade_smooth()
-    obs.append(eye)
+    # eye ring: in the same plane as the bend, so the shank runs straight up into it
+    if eye:
+        bpy.ops.mesh.primitive_torus_add(major_radius=eye_r, minor_radius=0.022 * s, location=o)
+        er = bpy.context.active_object
+        er.rotation_euler = (0, rot, 0)
+        er.data.materials.append(m)
+        bpy.ops.object.shade_smooth()
+        obs.append(er)
     # point tip and barb as cones
     tipb = w[-1]
     d = (w[-1] - w[-2]).normalized()
@@ -165,7 +165,7 @@ def treble(origin, size, m):
     """Treble hook hanging down from origin: shared shank and eye, three bends at 120 degrees."""
     obs = []
     for k in range(3):
-        obs += hook(origin, size, m, rot=k * 2 * math.pi / 3 + 0.5, barb=True, name='treble')
+        obs += hook(origin, size, m, rot=k * 2 * math.pi / 3 + 0.5, barb=True, name='treble', eye=(k == 0))
     return obs
 
 
@@ -555,24 +555,31 @@ def lure_popper():
 BLUE = lambda: mat('standing', '#2F6FA8', rough=0.3, coat=0.5)
 RED = lambda: mat('tag', '#C8453A', rough=0.3, coat=0.5)
 LR = 0.06   # line radius
-ER = 0.42   # eye radius
+ER = 0.32   # eye radius
 
 
 def knot_hook():
+    """A plain J hook lying flat: the eye ring at the origin, in the same plane as the bend (hole facing the camera),
+    the shank running straight left from it, the bend down and the point back up toward the eye."""
     m = mat('hookmetal', '#4A535C', metal=1.0, rough=0.3)
-    # eye ring: its hole faces along x, so the line runs straight through it
-    bpy.ops.mesh.primitive_torus_add(major_radius=ER, minor_radius=0.075, location=(0, 0, 0), rotation=(0, math.pi / 2, 0))
+    bpy.ops.mesh.primitive_torus_add(major_radius=ER, minor_radius=0.07, location=(0, 0, 0))
     e = bpy.context.active_object
     e.data.materials.append(m)
     bpy.ops.object.shade_smooth()
-    # shank runs left from the bottom of the eye, then bends down and back
-    pts = catmull([(0, -ER, 0), (-0.6, -ER, 0), (-1.3, -ER, 0), (-1.85, -ER - 0.12, 0), (-2.1, -ER - 0.6, 0), (-1.85, -ER - 1.05, 0), (-1.35, -ER - 1.0, 0), (-1.2, -ER - 0.75, 0)], 10)
-    tube(pts, 0.075, m, 'shank')
+    pts = catmull([(-ER, 0, 0), (-0.8, 0, 0), (-1.4, 0, 0), (-1.85, -0.12, 0), (-2.12, -0.55, 0), (-1.92, -1.0, 0),
+                   (-1.5, -1.13, 0), (-1.15, -0.98, 0), (-0.98, -0.78, 0)], 10)
+    tube(pts, 0.07, m, 'shank')
     d = (pts[-1] - pts[-2]).normalized()
-    bpy.ops.mesh.primitive_cone_add(radius1=0.08, radius2=0, depth=0.35, location=pts[-1] + d * 0.15)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.075, radius2=0, depth=0.32, location=pts[-1] + d * 0.14)
     c = bpy.context.active_object
     c.rotation_euler = d.to_track_quat('Z', 'Y').to_euler()
     c.data.materials.append(m)
+    # barb: a small spike pointing back down from just below the tip
+    bd = Vector((0.35, -1.0, 0)).normalized()
+    bpy.ops.mesh.primitive_cone_add(radius1=0.055, radius2=0, depth=0.22, location=pts[-4] + Vector((0.09, -0.02, 0)) + bd * 0.08)
+    bb = bpy.context.active_object
+    bb.rotation_euler = bd.to_track_quat('Z', 'Y').to_euler()
+    bb.data.materials.append(m)
 
 
 def helix(x0, x1, turns, r, phase=0.0, n=120):
@@ -585,38 +592,60 @@ def helix(x0, x1, turns, r, phase=0.0, n=120):
 
 
 def knot(step):
+    """The improved clinch knot. The line comes from the reel (right), passes through the eye toward the back,
+    and comes back out below as the tag end. The small loop is the opening between the standing line and the tag,
+    right beside the eye. Step 3: the tag goes through the small loop from front to back. Step 4: it comes forward
+    through the big loop it just made."""
     scene_reset()
     knot_hook()
     tight = step >= 5
-    # standing line from the eye to the reel (right)
-    sx0 = 0.0
-    tube([(sx0, 0, 0), (7.0, 0, 0)], LR, BLUE(), 'standing')
     red = RED()
-    if step == 1:
-        tube(catmull([(0, 0, 0), (-0.45, 0, 0), (-0.6, -0.15, 0.1), (-0.45, -0.32, 0.15), (0.3, -0.36, 0.12), (2.5, -0.38, 0.08), (4.6, -0.4, 0.0)], 10), LR, red, 'tag')
+    # standing line: from the reel, in front of the eye, through the hole at its centre
+    tube(catmull([(7.0, 0, 0), (1.0, 0, 0.04), (0.45, 0, 0.16), (0.12, 0, 0.1), (0.0, 0, 0.0)], 10), LR, BLUE(), 'standing')
+    # tag: out of the back of the eye, then forward again below the standing line
+    if tight:
+        lead0 = [(0.0, 0, 0.0), (-0.05, 0, -0.1), (0.12, -0.08, -0.16), (0.4, -0.2, -0.08), (0.62, -0.17, 0.0)]
     else:
-        x0, x1, hr = (0.55, 1.35, 0.13) if tight else (0.7, 3.2, 0.2)
-        H = helix(x0, x1, 5, hr, phase=-math.pi / 2)
-        lead = catmull([(0, 0, 0), (-0.45, 0, 0), (-0.6, -0.15, 0.1), (-0.35, -0.3, 0.15), (x0 - 0.25, -hr - 0.02, 0.05)], 8)
-        pts = lead + H
-        end = H[-1]
-        if step == 2:
-            pts += catmull([end, end + Vector((0.4, -0.25, 0)), end + Vector((1.1, -0.75, 0))], 8)[1:]
-        elif step in (3, 4):
-            back = [end, end + Vector((0.35, -0.3, 0.15)), Vector((x1 - 0.6, -0.75, 0.35)), Vector(((x0 + x1) / 2, -0.85, 0.4)), Vector((0.45, -0.55, 0.3)),
-                    Vector((0.32, -0.15, 0.25)), Vector((0.3, 0.15, -0.1)), Vector((0.32, 0.4, -0.25))]
-            if step == 4:
-                back += [Vector((0.8, 0.75, -0.05)), Vector(((x0 + x1) / 2, 0.75, 0.35)), Vector(((x0 + x1) / 2 + 0.2, 0.2, 0.55)), Vector(((x0 + x1) / 2 + 0.5, -0.25, 0.45))]
-            pts += catmull(back, 8)[1:]
+        lead0 = [(0.0, 0, 0.0), (-0.05, 0, -0.12), (0.2, -0.22, -0.15), (0.6, -0.62, -0.04), (1.0, -0.6, 0.0), (1.12, -0.3, -0.08)]
+    if step == 1:
+        tube(catmull(lead0[:4] + [(1.6, -0.62, 0), (3.0, -0.62, 0), (4.6, -0.62, 0)], 10), LR, red, 'tag')
+        setup((0.9, -0.55, 0), (0.12, 0.22, 1.0), 7.4, 660, 282, line=1.4)
+        render('clinch-%d' % step)
+        return
+    x0, x1, hr = (0.78, 1.55, 0.12) if tight else (1.3, 3.2, 0.2)
+    H = helix(x0, x1, 5, hr, phase=-math.pi / 2)
+    pts = catmull(lead0 + [(x0 - 0.1, -0.12, -hr * 0.8)], 10) + H[1:]
+    e = H[-1]
+    if step == 2:
+        pts += catmull([e, e + Vector((0.4, -0.3, 0)), e + Vector((1.0, -0.8, 0))], 8)[1:]
+    elif not tight:
+        sx = 0.72   # where the tag passes through the small loop
+        mid = (x0 + x1) / 2 + 0.1
+        back = [e, Vector((x1 + 0.35, -0.3, 0.25)), Vector((x1 - 0.1, -1.05, 0.45)), Vector((mid, -1.25, 0.5)),
+                Vector((sx + 0.45, -1.05, 0.5)), Vector((sx + 0.05, -0.62, 0.45)), Vector((sx, -0.32, 0.25)),
+                Vector((sx, -0.3, 0.0))]
+        if step == 3:
+            # through the small loop to the back, poking up behind the standing line
+            back += [Vector((sx - 0.05, -0.15, -0.35)), Vector((sx - 0.18, 0.18, -0.5)), Vector((sx - 0.3, 0.5, -0.55)), Vector((sx - 0.4, 0.75, -0.55))]
         else:
-            # tight knot: the tag tucked back out between eye and wraps
-            tail = 0.6 if step == 5 else 0.15
-            pts += catmull([end, Vector((x1 + 0.05, -0.1, 0.12)), Vector((0.42, -0.05, 0.16)), Vector((0.4, 0.12, 0.12)), Vector((0.4 + tail * 0.5, 0.12 + tail, 0.1))], 8)[1:]
-        tube(pts, LR, red, 'tag')
-        if step == 5:
-            for (x, y, z, s) in ((0.9, 0.45, 0.3, 0.07), (1.25, 0.55, 0.2, 0.05), (0.7, -0.4, 0.3, 0.05)):
-                prim('uv_sphere', mat('water', '#8CC6E8', rough=0.05, trans=0.8, alpha=0.8), loc=(x, y, z), scale=(s, s * 1.3, s))
-    setup((1.0, -0.5, 0), (0.35, 0.5, 1.0), 7.4, 660, 282, line=1.4)
+            # through the small loop to the back, then forward through the big loop and out over its bottom edge
+            back += [Vector((sx - 0.02, -0.25, -0.3)), Vector((sx + 0.3, -0.5, -0.55)), Vector((1.45, -0.72, -0.5)), Vector((1.9, -0.82, -0.1)),
+                     Vector((2.15, -0.95, 0.5)), Vector((2.5, -1.4, 0.85)), Vector((2.75, -1.78, 0.9))]
+        pts += catmull(back, 10)[1:]
+    else:
+        # pulled snug: the tag lies back along the wraps, through the small loop, and out through the big loop
+        tail = [Vector((1.15, -0.4, 0.3)), Vector((1.6, -0.62, 0.4))] if step == 5 else [Vector((0.95, -0.3, 0.2))]
+        back = [e, Vector((x1 + 0.12, -0.12, 0.12)), Vector((x1 - 0.2, -0.24, 0.17)), Vector((0.85, -0.24, 0.17)),
+                Vector((0.66, -0.1, 0.12)), Vector((0.64, -0.08, -0.12)), Vector((0.74, -0.22, -0.18)), Vector((0.84, -0.27, 0.05))] + tail
+        pts += catmull(back, 10)[1:]
+    tube(pts, LR, red, 'tag')
+    if step == 5:
+        for (x, y, z, sz) in ((1.05, 0.35, 0.3, 0.07), (1.4, 0.45, 0.2, 0.05), (0.7, 0.32, 0.3, 0.05)):
+            prim('uv_sphere', mat('water', '#8CC6E8', rough=0.05, trans=0.8, alpha=0.8), loc=(x, y, z), scale=(sz, sz * 1.3, sz))
+    if tight:
+        setup((0.1, -0.35, 0), (0.12, 0.22, 1.0), 5.0, 660, 282, line=1.4)
+    else:
+        setup((0.9, -0.55, 0), (0.12, 0.22, 1.0), 7.4, 660, 282, line=1.4)
     render('clinch-%d' % step)
 
 
