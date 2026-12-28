@@ -1,0 +1,149 @@
+@badge kayaking | Kayaking | Hazards, first aid and Safety Afloat, the swimmer test, life jackets and safety gear, kayaks and paddles, capsize and rescue, six strokes and the maneuvers that use them.
+@version Follows the 2020 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Steer a kayak with the right stroke on the right side, fit a life jacket, and put a kayak-over-kayak rescue in order.
+@official https://www.scouting.org/merit-badges/kayaking/
+@notice Checked December 28, 2026 against Scouting America's Kayaking page and Scoutmaster Bucky's copy of the 2020 requirements, which agree, and the 2025 printing of the Kayaking pamphlet. Everything on the water happens under Safety Afloat, with a qualified adult in charge and your life jacket on.
+@intro A kayak goes where you point it, almost silently, with one paddle and two blades. Most Scouts earn this badge at summer camp in a sit-on-top or recreational kayak on calm water. You'll learn the safety rules first, then the boat and paddle, how to get back in after a capsize, and the strokes that make the kayak go straight, turn, slide sideways and stop.
+
+@section 1 | Safety | Hazards, first aid and Safety Afloat.
+
+@item 1a | Hazards
+@todo explain to your counselor the hazards you are most likely to encounter while kayaking, including weather and water-related hazards, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.
+|Hazard|What to do|
+|Cold water|Dress for the water temperature, not the air. Cold water can make you gasp and breathe water in. Life jacket on, always|
+|Lightning|Off the water at the first thunder, and stay off until 30 minutes after the last|
+|Wind and waves|Check the forecast, stay near shore, and turn back early. Wind can push you farther than you can paddle back|
+|Moving water|Currents push boats into trees and rocks. Whitewater needs training, a helmet and the right kayak|
+|Sun and heat|Hat, sunglasses, sunscreen and plenty of water|
+|Other boats|Stay where they can see you, and out of channels|
+@src Scouting America: Kayaking merit badge pamphlet, 2025 printing (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/kayaking/kayaking-pamphlet.pdf
+
+@item 1b | First aid
+@todo review prevention, symptoms and first aid for these injuries or illnesses that can occur while kayaking: blisters, cold-water shock and hypothermia, heat-related illnesses, dehydration, sunburn, and sprains and strains.
+|Problem|Signs|Prevention and first aid|
+|Blisters|A sore, red spot, then a bubble on hands from the paddle|Relax your grip, wear paddling gloves; pad a hot spot with moleskin early|
+|Cold-water shock|A gasp and fast breathing in the first minute|Wear a life jacket so the gasp doesn't take you under. Float, calm your breathing, then get out|
+|Hypothermia|Shivering, clumsy hands, slurred speech, confusion|Dress for the water; get the person dry and warm, out of the wind, and get help|
+|Heat exhaustion and heatstroke|Heavy sweating, weakness and headache; hot skin and confusion is an emergency|Rest in shade, cool off and sip water. Heatstroke: call 911 and cool them fast|
+|Dehydration|Thirst, dark urine, headache|Drink often, before you're thirsty|
+|Sunburn|Red, sore skin|Sunscreen, hat and long sleeves; cool and soothe the skin|
+|Sprains and strains|Pain and swelling, often a wrist or shoulder|Warm up, use good form; rest, ice wrapped in a cloth, and support it|
+!play ky-aid
+
+@item 1c | Safety Afloat
+@todo review the Scouting America Safety Afloat policy. Explain to your counselor how this applies to kayaking.
+Safety Afloat has nine points. For a kayak outing they mean:
+1. **Qualified supervision:** a trained adult, 21 or older, in charge, with one adult for every 10 Scouts.
+2. **Personal health review:** your leaders know about any health conditions.
+3. **Swimming ability:** swimmers may paddle any kayak; others stay in more limited water with extra precautions.
+4. **Life jackets:** a properly fitted, approved life jacket worn by everyone, the whole time.
+5. **Buddy system:** a kayak is a solo boat, so it always has a buddy boat.
+6. **Skill proficiency:** instruction first, and no advanced water until you've learned the basics.
+7. **Planning:** a float plan, a weather check and a backup plan. Off the water until 30 minutes after the last thunder.
+8. **Equipment:** boats, paddles and gear that fit and work. Helmets on moving water of Class II or harder.
+9. **Discipline:** everyone knows the rules and follows them.
+!play ky-afloat
+@src Scouting America: Safety Afloat training guide | https://filestore.scouting.org/filestore/healthsafety/Safety-Afloat/Safety%20Afloat%20FG.pdf
+
+@section 2 | Swimmer test | Before you paddle for this badge.
+
+@item 2 | Swimmer test
+@todo before doing requirements 3 through 8, successfully complete the Scouting America swimmer test.
+Jump feetfirst into water over your head, level off and swim 75 yards with a strong stroke (sidestroke, breaststroke, trudgen or crawl), then 25 yards of easy backstroke, in one swim with at least one sharp turn. Then rest by floating. The Swimming guide on this site walks through it.
+@show
+- Pass the swimmer test with a qualified adult at a pool or a safe swimming area.
+
+@section 3 | Life jackets and gear | What you wear and what you carry.
+
+@item 3a | Life jackets
+@todo review the characteristics of life jackets most appropriate for kayaking and understand why one must always be worn while paddling; then demonstrate how to select and properly fit the correct size life jacket.
+Paddlers wear life jackets with big arm holes and a short, cut-away back or thin lower back, so you can swing your arms and sit against a seat back. It must be approved for your size and weight; check the label. Why always? A capsize happens in a second, and cold-water shock or a bump on the head can leave you unable to swim. You can't put a life jacket on in the water.
+**Fit test:** buckle and zip it, then tighten the straps from the bottom up. Have a buddy pull up on the shoulders. If it rides up to your ears, it's too loose. In calm, shallow water, lean back and relax: your chin should float well above the water.
+!play ky-pfd
+@show
+- Pick out a life jacket, fit it and show your counselor the fit test.
+
+@item 3b | Safety gear
+@todo review the importance of safety equipment such as a signal device, extra paddle, sponge, bilge pump, flotation bags and throw bag.
+- **Signal device:** a whistle on your life jacket, to call for help or signal your group.
+- **Extra paddle:** one per group, in case a paddle breaks or floats away.
+- **Sponge and bilge pump:** to get water out of the boat.
+- **Flotation bags:** air bags in the ends of a kayak, so it floats high when swamped.
+- **Throw bag:** a rope stuffed in a bag, to throw to a swimmer.
+
+@section 4 | The kayak | Parts, designs and care.
+
+@item 4a | Parts of a kayak
+@todo name and point out the major parts of a kayak.
+!html <figure class="fig"><img src="assets/fig/kayak-parts.svg" alt="A kayak seen from above and a kayak paddle, with their parts labeled: bow, stern, cockpit, seat, foot braces and grab loops; blade, power face, tip, throat and shaft" loading="lazy"><figcaption>Point to each part on a real kayak and paddle.</figcaption></figure>
+!play ky-parts
+@show
+- Point out the parts on a real kayak for your counselor.
+
+@item 4b | Kayak designs
+@todo describe how the length and shape of a kayak affect its performance, and compare recreational, whitewater and sea or touring kayaks: how length, width, stability and rocker figure into each.
+!html <figure class="fig"><img src="assets/fig/kayak-types.svg" alt="Side views of three kayaks: a short whitewater kayak with lots of rocker, a recreational kayak about 10 to 12 feet with a little rocker, and a long sea kayak 16 feet or more with little rocker" loading="lazy"><figcaption>Rocker is the curve of the hull from end to end.</figcaption></figure>
+- **Longer** kayaks are faster and track (go straight) better. **Shorter** ones turn more easily.
+- **Wider** kayaks feel steady when you sit still. **Narrower** ones are faster but feel tippier.
+- **More rocker** (a curved, banana-shaped hull) turns easily but tracks poorly. **Less rocker** tracks well.
+|Type|Shape|Best for|
+|Recreational|Usually under 12 feet, wide, a big cockpit|Calm lakes and slow rivers|
+|Whitewater|Under 10 feet, round hull, lots of rocker|Turning quickly in rapids|
+|Sea or touring|16 feet or more, narrow, hatches and bulkheads|Long trips and open water|
+!play ky-type
+
+@item 4c | Care of a kayak
+@todo explain how to care for, maintain and store a kayak.
+Carry a kayak, don't drag it. Rinse off sand and salt, look for cracks, and check the grab loops, seat and foot braces. Store it upside down or on its side on padded racks, out of the sun, which weakens plastic.
+
+@section 5 | The paddle | How to hold it and care for it.
+
+@item 5 | The paddle
+@todo discuss the correct way to use a kayak paddle; the parts of a paddle; and how to care for and maintain a paddle.
+**Hold it right:** hold the paddle over your head with your elbows bent at right angles. Your hands should be a little in from each throat. The concave **power face** faces you, and the knuckles of your control hand line up with the edge of that blade. Relax your grip.
+**Parts:** blade, power face and back face, tip, throat and shaft.
+**Care:** don't use it to push off rocks or the shore, rinse it after salt water, and store it where it won't be stepped on or warped.
+
+@section 6 | Capsize and rescue | In an open-cockpit, sit-on-top or inflatable kayak.
+
+@item 6 | Capsize, reentry and rescue
+@todo using a properly equipped kayak: (a) safely capsize and perform a wet exit; (b) reenter with the help of a buddy boat; (c) demonstrate a kayak-over-kayak rescue; (d) demonstrate the HELP position; (e) capsize, swim the kayak and paddle to shore, and empty the water out, with help if needed.
+- **Wet exit:** tuck forward, hold your breath, and when you're upside down slide out of the cockpit. Come up beside the boat and keep hold of it and your paddle.
+- **Kayak-over-kayak (T-rescue):** the rescuer lines up the upside-down boat at a right angle to their own, like a T, pulls it across their deck to drain it, flips it upright and slides it back. Then they hold it steady while you climb back in.
+- **HELP position:** the Heat Escape Lessening Posture. In your life jacket, pull your knees to your chest and hug them, to keep heat in your chest, armpits and groin.
+- **Swim it in:** keep hold of the boat and paddle, swim them to shore, and roll the boat to empty it.
+!play ky-rescue
+@show
+- With your instructor and a buddy boat, do the wet exit, reentry, T-rescue, HELP position and swim-in, in calm water.
+
+@section 7 | Strokes | Six strokes, solo.
+
+@item 7 | Strokes
+@todo as a solo paddler, demonstrate the forward stroke, backstroke, forward sweep, reverse sweep, draw stroke and stern draw.
+|Stroke|How|What it does|
+|Forward stroke|Blade in near your feet, turn your body to pull it back along the boat, out by your hip|Moves you ahead. Alternate sides|
+|Backstroke|Blade in near your hip, push it forward to your feet|Slows, stops or moves you backward|
+|Forward sweep|Blade in near your feet, sweep a wide arc out to the stern|Turns the bow **away** from the paddle side|
+|Reverse sweep|Blade in behind you, sweep a wide arc forward to the bow|Turns the bow **toward** the paddle side, and slows you|
+|Draw stroke|Reach out to the side, plant the blade, pull the boat to it|Moves you sideways toward the paddle side|
+|Stern draw|Blade near the stern, pull the stern toward it|Turns the bow away, to correct your course while moving|
+!play ky-strokes
+@show
+- Show each stroke to your instructor on the water.
+
+@section 8 | Maneuvers | Putting the strokes to work.
+
+@item 8 | Maneuvers
+@todo as a solo paddler: (a) paddle a straight line for 15 to 20 boat lengths, keeping the kayak trimmed and balanced; (b) from a stop, spin 180 degrees right and left, each within two boat lengths; (c) move abeam 10 feet right and left; (d) stop within one boat length; (e) while moving forward, turn 90 degrees right and left; (f) move backward three to four boat lengths; (g) paddle a buoyed figure-8 course with markers three to four boat lengths apart.
+- **Straight line:** short, even forward strokes. If the bow drifts, add a stern draw or a sweep on the side it's drifting toward.
+- **Spin:** forward sweep on one side, reverse sweep on the other, back and forth.
+- **Sideways (abeam):** draw strokes on the side you want to go.
+- **Stop:** quick backstrokes on alternate sides.
+- **Turn while moving:** forward sweeps on the side away from the turn.
+- **Backward:** backstrokes, looking over your shoulder.
+- **Figure 8:** sweeps around each buoy, forward strokes between.
+@show
+- Paddle each maneuver for your instructor.

@@ -540,3 +540,19 @@ wc-tools: crafts tools
 wc-cuts: crafts tools
 wc-sharp: crafts tools
 wc-wood: crafts nature
+# Kayaking
+ky-aid: aid water
+ky-afloat: water
+ky-pfd: water
+ky-parts: water
+ky-type: water
+ky-rescue: water emergency
+ky-strokes: water
+# Canoeing
+ca-aid: aid water
+ca-afloat: water
+ca-parts: water
+ca-shape: water
+ca-launch: water
+ca-throw: water emergency
+ca-strokes: water
