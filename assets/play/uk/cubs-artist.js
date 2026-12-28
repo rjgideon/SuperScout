@@ -30,7 +30,7 @@
     steps: [
       { t: '💡 Pick a subject you like', why: 'You\u2019ll make a better video about something you enjoy.' },
       { t: '📝 Plan the beginning, middle and end', why: 'A plan tells you what to film.' },
-      { t: '🙋 Ask anyone you film if that\u2019s OK', why: 'Always ask before you film a person.' },
+      { t: '✋ Ask anyone you film if that\u2019s OK', why: 'Always ask before you film a person.' },
       { t: '🎥 Film your shots', why: 'Hold the camera steady.' },
       { t: '✂️ Edit and add a title', why: 'Cut the bits you don\u2019t need.' },
       { t: '👀 Show a trusted adult before sharing', why: 'A grown-up checks it before it goes anywhere.' }

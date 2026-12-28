@@ -13,7 +13,7 @@
 
   SS.add('uk-cb-com-phone', SS.sort({
     title: 'Phone message: write it down?', intro: 'Which details matter in a message?',
-    bins: [{ id: 'yes', label: '✏️ Write it down' }, { id: 'no', label: '🙅 Not needed' }],
+    bins: [{ id: 'yes', label: '✏️ Write it down' }, { id: 'no', label: '🚫 Not needed' }],
     cards: [
       { t: '<span class="pic">📞</span>Who called', bin: 'yes', why: 'Then the person knows who to call back.' },
       { t: '<span class="pic">💬</span>What the message is', bin: 'yes', why: 'That\u2019s the main point of the call.' },

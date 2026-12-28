@@ -3,7 +3,7 @@
   "use strict";
   SS.add('uk-cb-myfaith-find', SS.sort({
     title: 'Four things to find out', intro: 'Part 1 asks about four things. Which one is each card about?',
-    bins: [{ id: 'people', label: '🙋 People', hint: 'Who they are, what they do' }, { id: 'obj', label: '📖 Special objects' }, { id: 'fest', label: '🎉 Festivals and customs' }, { id: 'story', label: '📚 Stories and traditions' }],
+    bins: [{ id: 'people', label: '✋ People', hint: 'Who they are, what they do' }, { id: 'obj', label: '📖 Special objects' }, { id: 'fest', label: '🎉 Festivals and customs' }, { id: 'story', label: '📚 Stories and traditions' }],
     cards: [
       { t: '<span class="pic">🎤</span>Who leads worship', bin: 'people', why: 'Ask what they are called and what their job is.' },
       { t: '<span class="pic">🍲</span>Who cooks for everyone', bin: 'people', why: 'Volunteers help in many places of worship.' },

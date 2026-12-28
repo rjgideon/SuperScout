@@ -22,7 +22,7 @@
       { q: '<span class="pic">📸</span>You want a photo of your friend', a: ['Ask them first', 'Just take it'], why: 'Only photograph people if they say yes.' },
       { q: '<span class="pic">🏫</span>A photo shows your school badge', a: ['Ask a trusted adult before sharing it', 'Post it straight away'], why: 'A school uniform can show where you are.' },
       { q: '<span class="pic">🌐</span>You want to post your best photos online', a: ['Check with a trusted adult first', 'Post them all, it\u2019s fine'], why: 'Once a photo is online, you can\u2019t be sure who sees or shares it.' },
-      { q: '<span class="pic">🙅</span>Someone says no to a photo', a: ['Don\u2019t take it', 'Take it anyway'], why: 'No means no.' }
+      { q: '<span class="pic">🚫</span>Someone says no to a photo', a: ['Don\u2019t take it', 'Take it anyway'], why: 'No means no.' }
     ]
   }));
 

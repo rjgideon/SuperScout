@@ -8,7 +8,7 @@
       { t: '📞 Press the call button', why: 'The phone starts ringing.' },
       { t: '👋 Say hello and your name', why: 'Then they know who is calling.' },
       { t: '💬 Say why you are calling', why: 'Speak slowly and clearly.' },
-      { t: '🙋 Say goodbye', why: 'Then end the call.' }
+      { t: '✋ Say goodbye', why: 'Then end the call.' }
     ]
   }));
 
