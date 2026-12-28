@@ -1,0 +1,277 @@
+@badge air-activities | Air Activities | Stages 3 and 4 of the staged badge: how a wing makes lift and why it stalls, the controls, working out flight times, the airfield circuit, wind, trimming a glider, and a choice of drones, weather, radio, Morse and more.
+@icon <path d="M12 3c.9 0 1.4 1 1.4 2.4V10l7.6 4.4v2l-7.6-2.2v4.1l2.2 1.6v1.6L12 20.6l-3.6.9v-1.6l2.2-1.6v-4.1L3 16.4v-2L10.6 10V5.4C10.6 4 11.1 3 12 3z"/>
+@version Follows the Air Activities staged badge pages for stages 3 and 4 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem active
+@staged 3-4
+@card How wings lift and stall, the controls, flight-time sums, the circuit, wind, and a choice of drones, weather, radio and Morse.
+@official https://www.scouts.org.uk/staged-badges/air-activities/
+@notice **You learn to fly with qualified instructors, not on a screen.** Any real flight, gliding or flying experience is run by your leaders with a qualified instructor at a club, airfield or approved provider. This page helps with the knowledge, the decisions and the order of things. It can't teach you to fly.
+@intro **Staged badges can be done in any section.** Most Scouts work on stage 3 or stage 4. Stage 4 builds on stage 3, so start with stage 3 unless your leader says otherwise. This page covers both.
+@intro **Just starting?** Stages 1 and 2 (paper planes, kinds of aircraft, the parts of a plane and the four forces) are on the [Air Activities stages 1 and 2 page](air-activities-stages-1-2.html). This page assumes you know lift, weight, thrust and drag.
+@intro **Each stage has three set parts, then a choice of four from a list.** Your leader checks each part. The official pages say the requirements can be adapted to suit each young person, so talk to your leader if something won't work for you.
+
+@section 1 | Stage 3: how a plane flies | Lift, stalling and the controls.
+
+@item 1a | How a wing makes lift, and why it stalls
+@todo for stage 3, describe how a wing makes lift and what can make an aircraft stall.
+A wing is shaped and tilted so that air flowing past it is turned downwards, and the air pushes the wing up. That push is **lift**.
+- The tilt of the wing against the oncoming air is the **angle of attack**.
+- NASA says angle of attack has a large effect on lift: for small angles, more tilt gives more lift.
+- A curved (cambered) wing makes a little lift even at zero tilt, because of its shape.
+## The stall
+Tilt the wing too far and the air can no longer follow its top surface. The flow breaks away and the wing **suddenly loses lift**. That's a stall. It's about the angle, not about the engine stopping.
+- **Flying too slowly** means the pilot has to raise the nose more and more to keep enough lift, until the angle is too steep.
+- **Pulling up too sharply** raises the angle of attack fast.
+- **Ice** on the wings is one reason aircraft are de-iced before flying in freezing weather, as the Met Office explains.
+Pilots learn to recognise a stall coming and to recover: lower the nose so the angle of attack drops and the air flows smoothly again.
+!play uk-aa-stall
+@q Can a plane stall when it's flying fast?
+@a Yes. A stall is about the angle of attack, not the speed. A very sharp pull-up can tilt the wing past the stalling angle at any speed, though it's most likely when flying slowly.
+@src NASA Glenn: inclination effects on lift | https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/incline.html
+@src Met Office: why does the weather affect flights? | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/why-does-the-weather-affect-flights
+
+@item 1b | The main control surfaces
+@todo for stage 3, name the main control surfaces of an aeroplane and say how they work.
+Each control surface is a hinged flap. Moving it changes the force on that wing or tail, and the plane turns around its centre of gravity.
+| Surface | Where it is | What it does |
+| Ailerons | On the outer back edge of each wing | **Roll**: one goes up, the other down, tipping the wings side to side |
+| Elevators | On the back of the tailplane | **Pitch**: tail down and nose up, or the other way |
+| Rudder | On the back of the fin | **Yaw**: swings the nose left or right |
+| Flaps | On the inner back edge of each wing | Not a control as such: lowered for take-off and landing to give more lift at low speed |
+- To make a turn, the pilot mainly banks with the ailerons, and uses the rudder to keep the turn smooth.
+!play uk-aa-controls
+@show
+- Point to each control surface on a model, a picture or a real aircraft, and move it to show which way the plane would go.
+- Make paper control surfaces on a paper plane and test each one: bend the elevator tabs up, then one aileron, then the rudder.
+@src NASA Glenn: airplane parts and function | https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function
+@src NASA Glenn: elevator and pitch | https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/aptch.html
+
+@item 1c | Flight time sums
+@todo for stage 3, work out how long a 60 nautical mile flight at an airspeed of 90 knots takes with no wind, a 15 knot headwind and a 30 knot tailwind.
+A **knot** is one nautical mile per hour. The wind adds to or takes away from the plane's speed over the ground.
+- **Ground speed** = airspeed minus a headwind, or plus a tailwind.
+- **Time** = distance ÷ ground speed. That gives hours. Multiply by 60 for minutes.
+| Wind | Ground speed | Time |
+| None | 90 knots | 60 ÷ 90 = 0.67 hours, which is **40 minutes** |
+| 15 knot headwind | 90 − 15 = 75 knots | 60 ÷ 75 = 0.8 hours, which is **48 minutes** |
+| 30 knot tailwind | 90 + 30 = 120 knots | 60 ÷ 120 = 0.5 hours, which is **30 minutes** |
+- Pilots plan fuel for the slowest case, so a headwind matters for more than just being late.
+!play uk-aa-time
+@show
+- Work out the three answers on paper and explain each step to your leader.
+- Make up a route of your own, for example between two airfields on a map, and do the same sums.
+@src Scouts: Air Activities stage 3 | https://www.scouts.org.uk/staged-badges/air-activities/stage-3
+
+@section 2 | Stage 3: choose four | Pick any four of these seven.
+
+@item 2a | Airfield layout and rules
+@todo option a: draw or model an airfield, name its main features, and explain the rules for going onto an airfield.
+Features to include: runways (with their numbers), taxiways, the apron where aircraft park, hangars, the control tower or radio room, the windsock, fuel point, and the area for visitors.
+## Rules for visiting, from the Scouts guidance
+- Get permission from whoever runs the airfield before you go. The exceptions are a civil airport's spectator area and open days.
+- Use marked roads and paths, or follow directions from the airfield controller. If there's nobody to ask, keep near the edge. **Never cross the airfield directly.**
+- Aircraft can land or take off from any direction. Don't cross while one is taking off or landing, even if it looks like there's plenty of time.
+- Keep the group together, and watch for launch cables, tow ropes and parachutists.
+- A red flashing light means an engine is about to start. But no light doesn't mean the engine is off.
+!never touch a propeller, even when it isn't turning. Treat it as dangerous at all times.
+@show
+- Make your drawing or model and label each feature.
+- Explain the rules to your leader or patrol, as if briefing them before a visit.
+@src Scouts: access to airfields | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/access-to-airfields
+
+@item 2b | Drones
+@todo option b: find out about unmanned aircraft such as drones, why they're used, and the rules for flying them safely.
+Drones are used for filming and photography, surveying land and buildings, inspecting things like bridges, and helping search teams.
+## Some of the UK Drone Code (from the CAA)
+- Stay below **120 metres** (400 feet), and watch for low-flying aircraft like air ambulances.
+- Keep at least **50 metres** sideways from people who aren't part of your flight. Small drones under 250 g have more freedom here.
+- **Never** fly over crowds, whatever the drone's size.
+- Keep at least **150 metres** from built-up areas, unless your drone is one of the small classes allowed there.
+- **Don't enter an airport's flight restriction zone** without permission. Endangering an aircraft can mean up to five years in prison.
+- Check for restrictions before every flight, and stop at once near an emergency unless the emergency services say otherwise.
+- The Drone Code also says when you need IDs. Read it with a parent or carer before you fly.
+!play uk-aa-drone
+@src CAA: the Drone Code, where you can fly | https://www.caa.co.uk/drones/drone-code/where-you-can-fly/
+
+@item 2c | Try a flight simulator
+@todo option c: try a flight simulator, online, in an app, a game or a full simulator.
+The official page says a free online simulator is enough for stage 3. An aviation museum or gliding club may have one you can try.
+- Before you start, find the controls you learned in 1b.
+- Try a gentle turn, then a climb and a descent. Watch the speed when you climb.
+@show
+- Have a go and tell your leader what you found easy or hard.
+@src Scouts: Air Activities stage 3 | https://www.scouts.org.uk/staged-badges/air-activities/stage-3
+
+@item 2d | Weather for flying, and METARs
+@todo option d: look at an online forecast, see how wind, visibility and cloud affect flying, and find out how a forecast differs from a METAR.
+- **Wind**: strong winds and crosswinds make take-off and landing harder. The Met Office says crosswinds, fog, snow and ice mean controllers leave bigger gaps between landing planes.
+- **Visibility**: in fog, pilots can't see the runway or other aircraft as well.
+- **Cloud**: low cloud hides the ground and hills.
+- **Ice**: planes left out overnight in frost need de-icing before they fly.
+## Forecast or METAR?
+| | A normal forecast | A METAR |
+| What it is | What the weather will probably do | A coded report of the weather at an airfield **right now** |
+| Who it's for | Everyone | Pilots and air traffic staff |
+| What's in it | Plain words and symbols | Codes for wind, visibility, weather, cloud, temperature and pressure |
+- A **TAF** is the coded forecast for an airfield, up to 30 hours ahead.
+@src Met Office: METARs and TAFs | https://www.metoffice.gov.uk/services/transport/aviation/regulated/training-resources-for-aviation/metars-and-tafs
+@src Met Office: why does the weather affect flights? | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/why-does-the-weather-affect-flights
+
+@item 2e | The airfield marshal
+@todo option e: know what an airfield marshal does.
+A marshal guides aircraft on the ground with arm signals, for example into a parking space.
+- The marshal stands where the pilot can see their hands, facing the aircraft. For an aeroplane that's usually ahead on the left, where the pilot sits.
+- Before giving any signal, the marshal checks the space the aircraft will move into is clear of anything it could hit.
+- At night or in poor light the marshal's hands are lit, often with lighted wands.
+- Pilots have signals back, for example for brakes on and brakes off.
+@src CAA: marshalling signals (SERA appendix 1) | https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03830_4._MARSHALLING_SIGNALS.htm
+
+@item 2f | Visit somewhere about flying
+@todo option f: explore a place of aviation interest, such as an airfield, an air display, an aviation museum or a virtual tour.
+@show
+- Visit with your leaders, following the airfield rules in 2a if it's a working airfield.
+- Bring back three things you learned and share them with your patrol.
+@src Scouts: Air Activities stage 3 | https://www.scouts.org.uk/staged-badges/air-activities/stage-3
+
+@item 2g | The phonetic alphabet
+@todo option g: send and receive a message with the phonetic alphabet, and explain why aviation uses it.
+Letters like B, D, P and T sound alike over a crackly radio. A code word for each letter stops mistakes.
+| Letters | Code words |
+| A to G | Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf |
+| H to N | Hotel, India, Juliett, Kilo, Lima, Mike, November |
+| O to U | Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform |
+| V to Z | Victor, Whiskey, X-ray, Yankee, Zulu |
+- Note the spellings **Alfa** and **Juliett**. They help people who speak other languages say them right.
+@show
+- Spell out a message to a partner using the code words, then swap. Try it on walkie-talkies, or back to back so you can't lip-read.
+@src NATO: the phonetic alphabet | https://www.nato.int/cps/en/natohq/declassified_136216.htm
+
+@section 3 | Stage 4: trimming, the circuit and the wind | The three set parts of stage 4.
+
+@item 3a | Trim a glider
+@todo for stage 4, trim a paper plane or model glider so it glides, stalls and turns, then find out how trim, weight and balance affect an aircraft.
+A plane turns around its **centre of gravity**: its balance point. Where that point is changes how it flies.
+1. Find the balance point by resting the glider on a pencil. Mark it.
+2. Throw it gently and level. Does it dive, glide or swoop up and stall?
+3. **Swoops up and stalls?** Bend the back edges of the elevators down a little, or add a little weight at the nose, like a paper clip.
+4. **Dives?** Bend the elevators up a little. NASA's paper plane example: tabs up makes the tail go down and the nose go up.
+5. **Turn**: bend the rudder a little the way you want to go. Small bends only.
+6. Make one change at a time and test again. That's trimming.
+## In a real aircraft
+- **Trim** controls hold the aircraft steady without the pilot pushing or pulling all the time.
+- **Weight and balance**: the load (people, bags, fuel) must be within limits, and placed so the centre of gravity stays in the right range. Too far forward or back and the plane can be hard or impossible to control.
+@show
+1. Trim your glider until it glides smoothly across the room.
+2. Then trim it on purpose to stall, then to turn, and show your leader each one.
+3. Explain what you changed and why it worked.
+!never throw a glider towards anyone's face.
+@src NASA Glenn: elevator and pitch | https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/aptch.html
+@src NASA: X-1 glider activity (balance point and nose weight) | https://www.nasa.gov/wp-content/uploads/2009/08/58321main_x1glider1b.pdf
+@src NASA Glenn: centre of gravity activity | https://www.grc.nasa.gov/WWW/k-12/BGA/Monroe/center_of_gravity_2_act.htm
+
+@item 3b | The circuit
+@todo for stage 4, draw a runway and the circuit pattern planes follow, then explain how air traffic control uses it to keep planes safe and talk to pilots.
+Aircraft normally take off and land **into the wind**. Around an airfield they fly a set rectangle, the **circuit**, so everyone knows where to look.
+1. **Upwind** (or departure): straight ahead after take-off.
+2. **Crosswind**: a turn, flying across the wind.
+3. **Downwind**: flying parallel to the runway, the opposite way to landing.
+4. **Base**: a turn towards the line of the runway.
+5. **Final**: lined up with the runway, coming in to land.
+- Circuits can be left-hand or right-hand. The airfield tells pilots which.
+- Pilots report where they are: "downwind", "turning base", "final".
+- Controllers tell pilots where to join, who to follow and when to make the downwind leg longer to leave space. The base leg can't be stretched, but downwind can.
+!play uk-aa-circuit
+@show
+- Draw a runway with the five legs and four turns, and mark the wind direction.
+- Use the drawing to explain the radio calls a pilot makes and why controllers want them.
+@src SKYbrary: aerodrome traffic circuit | https://skybrary.aero/articles/aerodrome-traffic-circuit
+
+@item 3c | Measuring wind
+@todo for stage 4, find out how wind speed and direction are measured, and why they matter for take-off and landing.
+- The Met Office measures **speed** with a cup anemometer: cups that spin faster as the wind gets stronger.
+- **Direction** comes from a wind vane. Wind is named after where it comes **from**, so a westerly blows from the west, 270°.
+- Both sit on a 10 metre mast, and the reading is averaged over 10 minutes. **Gusts** are the strongest short bursts.
+- Airfields also have a **windsock**: it points the way the wind is going, and fills out more in stronger wind.
+## Why it matters
+- Taking off and landing into the wind means a lower ground speed for the same airspeed. Use the sums from 1c: a 15 knot headwind takes 15 knots off your ground speed. So the run along the runway is shorter.
+- Wind across the runway, a **crosswind**, makes it harder to stay lined up.
+- The runway in use is chosen by the wind, and it changes when the wind does.
+@show
+- Make a simple windsock or wind vane and record the wind direction for a few days.
+@src Met Office: how we measure wind | https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind
+@src SKYbrary: aerodrome traffic circuit | https://skybrary.aero/articles/aerodrome-traffic-circuit
+
+@section 4 | Stage 4: choose four | Pick any four of these seven.
+
+@item 4a | Try an air activity
+@todo option a: try an air-based activity and share what you learned.
+It could be something from the Scouts air activities list, a flight, or an activity you've agreed with your leader. Flying and gliding experiences are run by qualified instructors.
+@show
+- Take part, then share what you learned with your patrol in a short talk, poster or video.
+@src Scouts: Air Activities stage 4 | https://www.scouts.org.uk/staged-badges/air-activities/stage-4
+
+@item 4b | Flight crew
+@todo option b: find out what flight crew members do, such as pilots, co-pilots, engineers or cabin crew.
+Questions to research:
+- Who is in charge of the aircraft, and how do two pilots share the work?
+- What do cabin crew do for safety, not just for comfort?
+- Who checks and mends the aircraft between flights?
+- What training does each job take?
+@show
+- Present what you found. If you can, ask someone who does one of these jobs.
+@src Scouts: Air Activities stage 4 | https://www.scouts.org.uk/staged-badges/air-activities/stage-4
+
+@item 4c | Take off and land in a simulator
+@todo option c: use a flight simulator to take off and land.
+- Line up on the runway, check which way the wind is blowing, and take off into it.
+- Fly a circuit, using what you learned in 3b, and land.
+@show
+- Show your leader a take-off and a landing.
+@src Scouts: Air Activities stage 4 | https://www.scouts.org.uk/staged-badges/air-activities/stage-4
+
+@item 4d | Pre-flight checklists
+@todo option d: explain why pilots and other crew use a checklist before flying, and describe the main things checked.
+Even expert pilots use a written checklist, so nothing is missed when they're busy or distracted. Transport Canada's safety advice says to do checks carefully, without rushing, and to start again if you realise you've skipped an item.
+The CAA's Skyway Code has a pre-flight checklist for light aircraft pilots. It includes:
+- **Weather** checked and suitable, and checked again just before the flight.
+- **NOTAMs** (notices about airspace and airfields) checked for the route, the destination and the airfield you'd divert to.
+- **Fuel and oil** enough for the flight and any diversion, with a reserve on top.
+- **Weight, balance and performance** within the limits for the aircraft and the airfields (see 3a).
+- **Pre-flight inspection** of the aircraft complete.
+- Each aircraft's own handbook has the detailed checks for that type.
+@src Transport Canada: effective use of aircraft checklists | https://tc.canada.ca/en/aviation/publications/aviation-safety-letter/issue-1-2026/effective-use-aircraft-checklists
+@src CAA: the Skyway Code (CAP1535) | https://caa.co.uk/publication/download/16110
+
+@item 4e | Mayday and pan-pan
+@todo option e: find out about the different emergency radio calls in aviation, such as mayday and pan-pan.
+| Call | Means |
+| **MAYDAY** | Distress: grave and immediate danger, help needed now |
+| **PAN PAN** | Urgency: a serious problem about the safety of an aircraft or someone on board, but not immediate danger |
+- An example of pan-pan: a problem that means the plane must land soon, but doesn't need help straight away.
+- These are real calls. Never use them in play on a real radio.
+!play uk-aa-radio
+@src CAA: distress and urgency signals (SERA appendix 1) | https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03800_1._DISTRESS_AND_URGENCY_SIGNALS.htm
+
+@item 4f | Follow a flight path
+@todo option f: follow an aircraft's route on maps and satellite images, and see how landmarks help pilots find their way.
+- Pick two airfields and draw a straight line between them on a map, an Ordnance Survey map or an aviation chart.
+- Look along the line for things a pilot would spot from the air: coastlines, rivers, motorways, railway lines, lakes, big towns.
+- Work out the time with your sums from 1c.
+@show
+- Show your route to your leader and point out the landmarks you'd look for.
+@src Scouts: Air Activities stage 4 | https://www.scouts.org.uk/staged-badges/air-activities/stage-4
+
+@item 4g | Morse code beacons
+@todo option g: learn why navigation beacons still use Morse code, and recognise six three-letter sequences.
+Radio beacons on the ground send out their short name in Morse code, over and over. A pilot listens to check they've tuned in to the **right** beacon and that it's working, before trusting it.
+| Letters | Morse (· short, − long) |
+| A to G | A ·−   B −···   C −·−·   D −··   E ·   F ··−·   G −−· |
+| H to N | H ····   I ··   J ·−−−   K −·−   L ·−··   M −−   N −· |
+| O to U | O −−−   P ·−−·   Q −−·−   R ·−·   S ···   T −   U ··− |
+| V to Z | V ···−   W ·−−   X −··−   Y −·−−   Z −−·· |
+- Ask your leader for some real beacon names from an aviation chart, or make up practice ones.
+@show
+- Have a partner tap or flash six three-letter codes. Write down each one and check.
+@src SKYbrary: Morse code | https://skybrary.aero/articles/morse-code
+@src SKYbrary: non-directional beacon | https://skybrary.aero/articles/non-directional-beacon

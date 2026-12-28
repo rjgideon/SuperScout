@@ -1,0 +1,212 @@
+@badge snowsports | Snowsports (stages 3 and 4) | Stages 3 and 4 of the staged badge: mountain hazards, the slope code, accidents, cold and heat, piste maps, planning a half day, and skills you learn with your instructor.
+@icon <path d="M3 20h18"/><path d="M5 20l6-11 3 5 2-3 4 9"/><path d="M9.5 11.8l1.5 1 1.5-1"/><path d="M17 4l2 2M19 4l-2 2"/>
+@version Follows the Snowsports staged badge pages for stages 3 and 4 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active outdoors
+@staged 3-4
+@card The slope code, mountain hazards, cold and heat injuries, piste maps and planning, then the skills your instructor signs off.
+@official https://www.scouts.org.uk/staged-badges/snowsports/
+@notice **Skiing and snowboarding are learned on the slope, with a qualified instructor.** Turns, red and black runs, fresh snow and cross-country routes are all taught and checked by instructors. This page helps with the knowledge parts: hazards, the slope code, first aid, maps and planning. It never stands in for a lesson.
+@notice **Scouts rules apply.** Scouts need a snowsports permit for all snowsports except on artificial (dry or indoor) slopes and nursery slopes. Your leaders sort out who leads, the permits and the instructors.
+@intro **Staged badges can be done in any section.** Scouts who have skied or boarded before usually work on stage 3 or stage 4. If you're new, start with the [Snowsports stages 1 and 2](snowsports-stages-1-2.html) guide, which covers kinds of snowsports, kit, helmets, warming up, your first runs, turns, stopping, falling and lifts. This page doesn't repeat those.
+@intro **Stage 3 has two routes.** Either do the five stage 3 requirements, or gain a Personal Activity Permit for snowsports. Stage 4 has six requirements, and you finish stage 3 in your chosen discipline (skiing, snowboarding or cross-country) first.
+@intro **Real or dry slope?** The stage 4 page says you can do it on a natural or an artificial slope, and encourages trying both.
+@intro **Adapting it.** The official pages say requirements can be adapted to suit each young person. Talk to your leader.
+
+@section 3 | Stage 3 | Finish stage 2 first. Then do all five of these, or gain a Personal Activity Permit (the last item).
+
+@item 3a | Hazards of the mountains
+@todo name the hazards of the mountain environment.
+## Weather and light
+- **Wind** makes it feel far colder. The Met Office mountain forecast gives a "feels like" temperature, and says ridges and summits can be windier than its table shows.
+- **Low cloud, heavy snow and blizzards** cut how far you can see. In bad visibility you can't judge the slope or see other people.
+- **Strong sunlight and snow glare** are a hazard the mountain forecast rates too. Snow reflects sunlight into your eyes and onto your skin.
+- **Weather changes fast.** The Met Office says conditions can change sharply within an hour, or over a short distance.
+- **Freezing level**: above it, snow settles and the ground is frozen, so slopes can be icy.
+## The snow and the ground
+- **Avalanches** are the biggest danger off the marked runs. Slopes of 30 to 45 degrees are the most likely to slide, and fresh snow with wind or a quick warm-up raises the risk.
+- **Cornices**: overhanging lips of snow at the top of slopes. They can break off.
+- **Ice, rocks, cliffs, trees and other people** on or near the run.
+## Being far from help
+- Ski areas are big. High lifts often close first in bad weather, and help can take time to arrive.
+!play uk-sn-hazards
+@discuss which of these hazards you'd meet on an indoor slope, a dry slope and a mountain resort, and which only off the marked runs.
+@src Met Office: mountain forecast guide | https://weather.metoffice.gov.uk/guides/mountain/forecast
+@src BMC: avalanche awareness | https://services.thebmc.co.uk/hill-skills-avalanche-awareness
+@src Ski Club of Great Britain: piste maps | https://www.skiclub.co.uk/discover-snowsports/staying-safe/piste-maps/
+
+@item 3b | If there's an accident
+@todo show you know what to do if there's an accident on the slope.
+1. **Keep yourself safe.** Stop well to the side, above the injured person, where people can see you.
+2. **Protect the scene.** Cross your skis, or stand your snowboard upright in the snow, a little above the injured person so others go round. If you can, send someone further up the slope to warn people.
+3. **First aid.** Check they're breathing. Cover any wound and press firmly on bleeding. Keep them warm. Give them nothing to eat or drink.
+4. **Get help.** Call the resort's emergency number: it's usually on the piste map. Say the name of the run and the nearest marker, how many people are hurt and what the injuries are. At a UK slope, tell the staff.
+5. **Note what happened.** Names and contact details of the people involved and any witnesses, the time and place, and the snow and visibility.
+!911 or 112 if you're away from a resort, or can't reach its emergency service. In UK mountains, ask for the **Police**, then **Mountain Rescue**.
+- The slope code says everyone involved in an accident must help, and everyone, witnesses too, should swap names and addresses.
+- For the first aid itself, see the [Emergency Aid](emergency-aid.html) guide.
+!play uk-sn-accident
+@show
+- Talk your leader or instructor through what you'd do at an accident on the slope, and show where you'd put your skis or board to protect the scene.
+@src Ski Club of Great Britain: on piste safety | https://www.skiclub.co.uk/discover-snowsports/staying-safe/on-piste-safety/
+@src FIS: code of conduct for skiers and snowboarders | https://assets.fis-ski.com/f/252177/49280306c8/fis-code-of-conduct-for-skiers-and-snowboarders-en.pdf
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@item 3c | The slope code
+@todo show you know and understand the international skiing federation's (FIS) code for everyone on the slopes.
+The FIS code has ten rules, in our words:
+1. **Respect others.** Don't do anything that puts other people in danger.
+2. **Control your speed.** Ski or ride at a speed that suits your ability, the slope, the snow, the weather and how busy it is.
+3. **Choose your line.** If you're coming from behind, the people in front have priority. Pick a line that doesn't put them at risk.
+4. **Overtake with room.** You can pass above or below, left or right, but leave enough space for them to move.
+5. **Look before you go.** Look up and down the slope before you join a run, start off after stopping, or move uphill.
+6. **Stop in the right place.** Don't stop in narrow places or where people can't see you. If you fall there, move off the run as quickly as you can.
+7. **Walk at the side.** Climbing up or walking down, keep to the edge of the run.
+8. **Obey the signs and markings.**
+9. **Help at accidents.** Everyone has a duty to help.
+10. **Swap details.** After an accident, everyone involved, and witnesses, give their names and addresses.
+!play uk-sn-code
+@show
+- On the slope, show your instructor or leader that you follow the code: looking uphill before you set off, stopping at the side, and leaving room when you pass.
+@src FIS: code of conduct for skiers and snowboarders | https://assets.fis-ski.com/f/252177/49280306c8/fis-code-of-conduct-for-skiers-and-snowboarders-en.pdf
+@src Ski Club of Great Britain: on piste safety | https://www.skiclub.co.uk/discover-snowsports/staying-safe/on-piste-safety/
+
+@item 3d | Too cold, too hot, too dry
+@todo explain frostbite, hypothermia, heatstroke (sunstroke), heat exhaustion and dehydration: what they are, how to avoid them and what to do.
+## Frostbite
+- **What:** skin and the tissue under it freeze, most often fingers, toes, nose and ears. It can happen at 0°C or below.
+- **Signs:** cold, numb, stinging or painful skin that feels firm, and turns red or pale. Worse, it goes hard, white, blue or blotchy, swells and may blister. Colour changes are harder to see on darker skin tones, so go by firmness, numbness, swelling and what the person feels.
+- **Help:** get to shelter. Take off wet gloves and rings. Warm the part gently: tuck hands in armpits, or rest it in warm (not hot) water. Raise it. Don't rub it, and never warm it by a fire, radiator or hot water bottle.
+- **Avoid it:** loose layers, a waterproof outer, hat, neck warmer, gloves or mittens, thick socks. Eat and drink regularly.
+## Hypothermia
+- **What:** the body gets dangerously cold. It's an emergency.
+- **Signs:** shivering, pale cold skin, blue or grey lips, slurred speech, slow breathing, tiredness or confusion. On darker skin tones, check the palms and the soles of the feet for colour changes.
+- **Help:** get to shelter, swap wet clothes for dry, wrap them up with the head covered. If they're fully awake, give a warm drink (no alcohol) and sugary food. Keep talking to them. Don't rub them, and don't use hot water bottles or a hot bath.
+!911 if you think someone has hypothermia.
+## Heat exhaustion and heatstroke (sunstroke)
+- Yes, on snow too: spring sunshine, heavy clothes and hard work can overheat you.
+- **Heat exhaustion:** tired, dizzy, headache, feeling sick, sweating a lot with pale clammy skin, cramps, very thirsty. Move them somewhere cool, take off extra layers, give water and cool their skin. They should feel better within 30 minutes.
+- **Heatstroke** is an emergency: very hot skin that isn't sweating, fast breathing, confusion, a fit or collapse.
+!911 for heatstroke, or if they aren't better after 30 minutes of cooling and drinking.
+## Dehydration
+- **Signs:** thirst, headache, dizziness, tiredness, dry mouth, and dark, strong-smelling pee.
+- **Help and avoid it:** drink regularly through the day, not just when thirsty. Cold air dries you out and you may not feel hot.
+## Sun and glare
+- Snow reflects sunlight. Wear goggles or wraparound sunglasses, and sun cream of at least SPF 30 with 4-star UVA protection, topped up through the day.
+!play uk-sn-cold
+@q Your friend's cheek has gone pale and firm on a cold, windy chairlift. What do you do?
+@a Tell your instructor or leader. Get them inside, warm the cheek gently with a warm hand, not by rubbing, and cover up before going out again. Early frostbite caught quickly can recover.
+@src NHS: frostbite | https://www.nhs.uk/conditions/frostbite/
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia/
+@src NHS: heat exhaustion and heatstroke | https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/
+@src NHS: dehydration | https://www.nhs.uk/conditions/dehydration/
+@src NHS: sunscreen and sun safety | https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/
+
+@item 3e | Two skills on the snow
+@todo choose and complete two of these four, with your instructor.
+- **Ten linked turns**: a run of ten turns joined smoothly one after another.
+- **A free run down a red run** (moderate to hard), showing balance, control, a good choice of line and that you're watching out for other people.
+- **3 km of cross-country skiing on a prepared track.**
+- **500 m of cross-country skiing over varied ground**: ups, downs and turns.
+- Your instructor teaches these and tells you when you're ready. Reading can't teach turns.
+@show
+1. Pick your two with your instructor and leader.
+2. Practise them in lessons until your instructor says you're ready.
+3. Do them for real while your instructor or leader watches.
+!never ski or ride a run above your level to tick a box. Work up to it with your instructor.
+@src Scouts: Snowsports stage 3 | https://www.scouts.org.uk/staged-badges/snowsports/stage-3
+
+@item 3f | Or: gain a Personal Activity Permit
+@todo instead of 3a to 3e, gain a Personal Activity Permit for snowsports.
+- This is part of the Scouts Adventurous Activity Permit Scheme. An assessor checks your skills and safety knowledge and gives you a permit.
+- A personal permit is for under-18s. It lets you do the activity with others who also hold a permit. It doesn't let you go with people who don't.
+- Permits can be limited by place, kit or the grade of run.
+- Ask your leader whether this route makes sense for you.
+@src Scouts: Snowsports stage 3 | https://www.scouts.org.uk/staged-badges/snowsports/stage-3
+@src Scouts: snowsports activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/snowsports
+
+@section 4 | Stage 4 | Finish stage 3 in your chosen discipline first. Then all six.
+
+@item 4a | The right kit for the trip
+@todo show you know what kit to carry for two of these: a single lesson, a day on the hill, an expedition in the woods, an off-piste trip, or a snow park session.
+| Trip | What changes |
+| A single lesson | The basics: helmet, goggles or sunglasses, gloves, layers, sun cream, a drink and a snack, any medicines. The school has the slope kit. |
+| A day on the hill | Add a small rucksack, spare warm layer, more food and water, the piste map, a charged phone with the resort's emergency number, and lip and sun protection. |
+| An expedition in the woods (cross-country) | Add a map, compass, whistle, torch, first aid kit, a hot drink and spare gloves and hat. You can be far from lifts and buildings. |
+| Off-piste, with a qualified guide | Add an avalanche transceiver, shovel and probe, and know how to use them. Never go off-piste without a qualified guide and the right permits. |
+| A snow park session | Your helmet, plus the lesson basics. Know the park's rules and which features you'll use, and only try what your instructor says you're ready for. |
+!play uk-sn-kit
+@show
+- Before a trip, lay out your kit for two of these and talk your leader or instructor through why each thing is there.
+@src Scouts: Snowsports stage 4 | https://www.scouts.org.uk/staged-badges/snowsports/stage-4
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src BMC: avalanche awareness | https://services.thebmc.co.uk/hill-skills-avalanche-awareness
+@src NHS: sunscreen and sun safety | https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/
+
+@item 4b | Stuck on the mountain
+@todo show how you'd look after yourself and others if you couldn't get back down, or got stuck on a route.
+- **Tell someone early.** Call your leader. At a resort, call its emergency number from the piste map. Elsewhere in the UK, call 999 or 112, ask for the **Police**, then **Mountain Rescue**.
+- **Say where you are**: the run name and marker, or a grid reference, what's wrong, how many of you, and your phone number.
+- **Stay put** once you've called, unless you're in danger. Rescuers come to where you said you were.
+- **Keep warm**: get out of the wind, put on every spare layer, sit on your rucksack, huddle together, eat and drink.
+- **Watch each other** for signs of hypothermia and frostbite.
+- **Be seen and heard**: six long blasts on a whistle in a minute, then a minute's pause, then again. A torch flashes the same signal.
+- **Can't call?** If you have hearing or speech difficulties, register for emergencySMS before your trip.
+!play uk-sn-stranded
+@show
+- With your leader, talk through what you'd do if the lifts closed and your group was stuck, and show the whistle signal.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia/
+@src Ski Club of Great Britain: piste maps | https://www.skiclub.co.uk/discover-snowsports/staying-safe/piste-maps/
+
+@item 4c | Read a piste map
+@todo use a ski or resort map and find where you are on it.
+- **Run colours** in most of Europe: green for beginners, blue intermediate, red advanced, black expert. Austria and Switzerland start at blue. A blue at one resort can be harder than another's, so grades are a guide, not a promise.
+- **The map also shows** lifts, first aid points, ski patrol posts (marked with a cross), mountain restaurants, beginner areas, snow parks and the ski area's boundary.
+- **Find yourself** using the run you're on, the lift you just got off and landmarks you can see.
+- **The resort's emergency number** is usually printed on the map.
+- **High lifts often close first** in bad weather. Plan a way back down that doesn't need them.
+!play uk-sn-map
+@show
+- On a trip, show your leader or instructor where you are on the piste map, and plan your way back to the meeting point.
+@src Ski Club of Great Britain: piste maps | https://www.skiclub.co.uk/discover-snowsports/staying-safe/piste-maps/
+
+@item 4d | Plan a half day
+@todo plan a half day of snowsports, thinking about the place, the group, the kit and a plan B.
+| Think about | Questions to answer |
+| Location | Indoor, dry slope or mountain? Which runs or tracks suit everyone? Where are the toilets, first aid point and meeting point? |
+| Group size and ability | How many, and who is least experienced? Who's the instructor or permit holder? |
+| Equipment | What does each person need, what's hired and what's carried? |
+| Plan B | What if it's windy, foggy or icy, a lift shuts or someone gets hurt or cold? |
+- Check the forecast before you go, and plan for the slowest person.
+- Agree a meeting time and place, and how you'll keep in touch.
+@show
+- Write your plan, talk it through with your leader, and use it on a real trip if you can.
+@src Scouts: Snowsports stage 4 | https://www.scouts.org.uk/staged-badges/snowsports/stage-4
+@src Met Office: mountain forecast guide | https://weather.metoffice.gov.uk/guides/mountain/forecast
+
+@item 4e | Try a different snowsport
+@todo take part in a snowsport that's different from the one you used for the other requirements.
+- It can be completely new to you, or one you haven't done for a while.
+- The official page's examples include skiing, snowboarding, cross-country skiing, ski touring and slalom.
+@show
+- Book a lesson or session in your new snowsport with your leader, and take part with an instructor.
+@src Scouts: Snowsports stage 4 | https://www.scouts.org.uk/staged-badges/snowsports/stage-4
+@src Snowsport England: our disciplines | https://snowsportengland.org.uk/our-disciplines
+
+@item 4f | Two harder skills
+@todo choose and complete two of these four, with your instructor.
+- **A black run, descended safely.**
+- **Turns in fresh snow**, leaving an even set of tracks.
+- **A day's cross-country ski trip**, with the route planned before you go.
+- **A timed cross-country route**, then two more tries to beat your time.
+@show
+1. Choose two with your instructor and leader.
+2. Build up to them in lessons. Your instructor decides when you're ready.
+3. Do them for real while your instructor or leader watches.
+!never ski or ride off-piste without a qualified guide and your leaders' permission.
+@src Scouts: Snowsports stage 4 | https://www.scouts.org.uk/staged-badges/snowsports/stage-4
+
+@after
+- New to snowsports? Start with [Snowsports stages 1 and 2](snowsports-stages-1-2.html).
+- Hills in winter? The [Hill Walker](hill-walker.html) and [Navigator](navigator.html) guides cover maps, route cards and grid references.

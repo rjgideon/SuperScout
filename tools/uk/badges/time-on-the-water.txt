@@ -1,0 +1,116 @@
+@badge time-on-the-water | Time on the Water (5 to 100 sessions) | Count your sessions on the water, from 5 to 100: what counts, how long a Scout session lasts, and how to get ready and stay safe each time.
+@icon <path d="M3 18c2 0 2-1.5 4.5-1.5S10 18 12 18s2-1.5 4.5-1.5S19 18 21 18"/><path d="M5 14h14l-2 2H7z"/><path d="M12 14V4l5 8h-5"/>
+@version Follows the Time on the Water staged badge pages on scouts.org.uk, the stages for 5 to 100 sessions (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@staged 5 to 100 sessions
+@card Count 5, 10, 15, 20, 35, 50, 75 and 100 sessions on the water, and get ready well for every one.
+@official https://www.scouts.org.uk/staged-badges/time-on-the-water/
+@notice **Every session is real, and run by your leaders with a qualified instructor or approved provider.** Nothing on this page counts as a session. It helps you get ready, stay safe and keep count.
+@notice **Staged badges work differently.** You can earn any stage in any section. Time on the Water has ten stages, and the number on each badge is how many sessions on the water you've done.
+@intro **Which stages this page covers.** The badge's numbers are 1, 2, 5, 10, 15, 20, 35, 50, 75 and 100 sessions. The first two (1 and 2 sessions) are in the [Time on the Water stages 1 and 2](time-on-the-water-stages-1-2.html) guide. This page covers the rest: 5, 10, 15, 20, 35, 50, 75 and 100. On scouts.org.uk these are listed as stages 3 to 10, so "stage 3" there means 5 sessions, and "stage 10" means 100.
+@intro **Only the count changes.** Every stage has the same rule: complete that many sessions on the water. Sessions from earlier stages, and from earlier sections, count towards your total.
+@intro **Adapting it.** The official pages say requirements can be adapted to suit each young person. Talk to your leader about what works for you.
+
+@section counts | What counts | The activity and the length of the session.
+
+@item 1 | Know what counts as a session
+@todo know which water activities count, and how long a Scout session should be.
+## How long
+| Section | One session lasts |
+| Squirrels | at least 30 minutes |
+| Beavers | about 1 hour |
+| Cubs | about 1 to 2 hours |
+| Scouts and Explorers | about 2 to 3 hours |
+## Which activities count
+The official list:
+- **Paddling:** kayaking, canoeing, stand-up paddleboarding and paddleboarding
+- **Sailing**, windsurfing and kiteboarding
+- **Surfing**
+- **Boating with a motor:** powerboating, yachting, motorcruising and narrowboating
+- **Rowing:** pulling or rowing
+- **Rafting:** white water rafting and traditional (build-your-own) rafting
+- **Water-skiing**
+Swimming and snorkelling aren't on the list. Swimming has its own [Swimmer](swimmer.html) badge.
+!play uk-tw-counts
+!play uk-tw-stages
+@discuss which activities on the list you've never tried, and which your group could get to most easily.
+@src Scouts: Time on the Water staged badge | https://www.scouts.org.uk/staged-badges/time-on-the-water/
+@src Scouts: Time on the Water, 5 sessions | https://www.scouts.org.uk/staged-badges/time-on-the-water/stage-3
+@src Scouts: Time on the Water, 15 sessions | https://www.scouts.org.uk/staged-badges/time-on-the-water/stage-5
+@src Scouts: Time on the Water, 100 sessions | https://www.scouts.org.uk/staged-badges/time-on-the-water/stage-10
+
+@section ready | Get ready | Before every session.
+
+@item 2 | Wear your buoyancy aid, and fit it properly
+@todo wear the right buoyancy aid or lifejacket every time, done up and checked.
+- **Scouts rules:** everyone taking part in water activities wears an approved buoyancy aid or lifejacket that suits the activity, the weather and their size. Surfing, swimming, snorkelling, scuba and paddling are the exceptions, and so is being below decks on a bigger boat.
+- **Not a strong swimmer?** Tell your leader. Non-swimmers always wear one and are in the charge of an adult.
+- **Buoyancy aid:** foam, doesn't inflate. Used for kayaking, canoeing, dinghy sailing and when you're learning. It won't turn you face-up if you can't help yourself.
+- **Lifejacket:** usually inflates, and some are made to turn you onto your back. Used for bigger boats, the coast and rough water.
+- **Fit check:** fasten and adjust it, then have someone lift it by the shoulders. It shouldn't move. If it slides up, tighten it or try a smaller size. On a lifejacket, do up the crotch strap.
+!play uk-tw-aid
+@show
+- At each session, put on your buoyancy aid, do it up, and ask your instructor or a friend to do the shoulder-lift check.
+@src Scouts POR: lifejackets and buoyancy aids | https://scouts.org.uk/por/9-activities/rule-9132-life-jackets-and-buoyancy-aids/
+@src RNLI: lifejackets and buoyancy aids | https://rnli.org/safety/lifejackets
+
+@item 3 | Think before you go
+@todo before each session, think about the water, the weather and your group.
+- **Stop and think.** Look for dangers and read the local signs.
+- **Warm weather doesn't mean warm water.** Below 15°C, cold water shock can take your breath away. UK seas average about 12°C, and lakes and rivers can be colder, even in summer.
+- **Tides** at the coast change every day. Check the tide times, because the water can come in surprisingly quickly and cut you off.
+- **Stay together**, and make sure someone on land knows where you are and when you'll be back.
+- **Wear bright kit** so you're easy to see, and take a phone in a waterproof pouch if your instructor says to.
+@discuss a time the weather or the water changed your plans for a session.
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+@src RNLI: float to live | https://rnli.org/float
+@src RNLI: tides | https://rnli.org/safety/know-the-risks/tides
+
+@section safe | Stay safe on the water | If you fall in, or someone else does.
+
+@item 4 | If you end up in the water
+@todo know what to do if you capsize or fall in, and if you see someone else in trouble.
+## If you fall in
+1. **Don't panic, and don't try to swim straight away.** The first shock of cold water passes in less than a minute.
+2. **Float to live**: lean back, ears under the water, and relax.
+3. **Control your breathing.** Move your hands and legs gently to stay up. It's fine if your legs sink a bit.
+4. **Then** call for help, or swim to your boat or the shore, as your instructor taught you.
+## If someone else is in trouble
+- Don't go in after them. You could end up in trouble too.
+- Shout to them to float, and throw them something that floats.
+- Tell your instructor straight away.
+!911 and at the coast ask for the **Coastguard**.
+- Practise floating somewhere supervised, like a pool, so you know how you float. For more on helping people in water, see the [Lifesaver](lifesaver.html) guide.
+!play uk-tw-code
+!play uk-tw-story
+@show
+- At a pool session, practise the float with your leader or lifeguard watching.
+- When your instructor runs a capsize drill, take part and stay calm.
+@src RNLI: float to live | https://rnli.org/float
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+
+@section mix | Mix it up | Try different water activities as you go.
+
+@item 5 | Build your sessions
+@todo use your sessions to try new things and build your skills.
+- 100 sessions is a lot of time on the water. Mixing activities keeps it interesting, and each one has its own badge you can work on at the same time.
+- Our guides for these: [Paddle Sports](paddle-sports.html), [Sailing stages 1 and 2](sailing-stages-1-2.html), [Nautical Skills stages 1 and 2](nautical-skills-stages-1-2.html), [Power Coxswain](power-coxswain.html), [Pulling (Fixed Seat Rowing)](pulling-fixed-seat-rowing.html) and [Water Activities](water-activities.html).
+- Ask your leader which activities your group can get to, and which need a permit holder or an activity centre.
+@discuss which activity you'd like to get really good at, and what badge goes with it.
+@src Scouts: Time on the Water staged badge | https://www.scouts.org.uk/staged-badges/time-on-the-water/
+
+@section log | Count and log | Keep track of every session.
+
+@item 6 | Keep a session log
+@todo keep a record of every session so you and your leader can count them for each stage.
+|No.|Date|Where|Activity|How long|Instructor or leader|What I learnt|
+|1|...|...|...|...|...|...|
+- Start from your very first session, even from Cubs or Beavers. They all count.
+- Ask your leader to check each entry.
+@show
+- Keep the log going, and show it to your leader each time you reach the next number: 5, 10, 15, 20, 35, 50, 75 and 100.
+@src Scouts: Time on the Water, 5 sessions | https://www.scouts.org.uk/staged-badges/time-on-the-water/stage-3
+
+@after
+- Just starting? See [Time on the Water stages 1 and 2](time-on-the-water-stages-1-2.html).

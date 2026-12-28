@@ -1,0 +1,223 @@
+@badge sailing | Sailing | Stages 3 and 4 of the staged badge: launching and recovering, righting a capsize, picking up someone overboard, the five essentials, how a sail works, sailing words, setting up for the weather, the collision rules, the Beaufort scale, weather charts and tides.
+@icon <path d="M12 3v13M12 3.5l6.5 11H12M11 6.5l-5.5 8H11"/><path d="M4.5 17h15l-2 2.5h-11z"/><path d="M3 21.5c2 0 2-1 4.5-1s2.5 1 4.5 1 2-1 4.5-1 2.5 1 4.5 1"/>
+@version Follows the Sailing staged badge pages for stages 3 and 4 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@staged 3-4
+@card Launch in any wind, right a capsize, pick up someone overboard, read the wind and weather, and know the rules of the road.
+@official https://www.scouts.org.uk/staged-badges/sailing/
+@notice **You learn to sail on the water, with a qualified instructor.** Every session is run by your leaders with a qualified instructor at a club, centre or approved provider. This page helps with the theory, the safety steps and the decisions. It can't teach you to sail, and nothing here replaces time in a boat.
+@intro **Sailing has four stages.** Most Scouts work on stage 3 or stage 4. You must finish stage 2 before stage 3, and the stages build on each other. Stage 3 is about sailing well in moderate winds; stage 4 adds any wind direction, setting up the boat for the weather, and theory like the collision rules, weather charts and tides.
+@intro **Just starting?** Stages 1 and 2 (kinds of boat, kit, a taster, launching, steering, stopping, capsizing and mooring) are on the [Sailing stages 1 and 2 page](sailing-stages-1-2.html).
+@intro **There's more than one way to each stage.** For stage 3 you can do the badge requirements below, gain a Scouts Personal Activity Permit for dinghy sailing, or complete the RYA Youth Sailing Scheme Stage 3. For stage 4 you can do the requirements below or complete the RYA Youth Sailing Scheme Stage 4. Each RYA stage is about two days (16 hours) on the water.
+@intro **Keelboat sailors** don't need to do stage 3 parts 1a to 1c (launching, storing and righting a dinghy). The official pages say all requirements can be adapted to suit each young person, so talk to your leader if something won't work for you.
+
+@section 1 | Stage 3: boat handling | Launch, store, right a capsize and pick someone up.
+
+@item 1a | Launch and recover in an onshore wind
+@todo for stage 3, get your boat ready, launch it and bring it back in, with the wind blowing onto the shore.
+An onshore wind blows towards you from the water, so it pushes the boat back to the beach while you're trying to leave.
+- Rig the boat ashore, with your instructor checking it.
+- You'll usually need to get well clear of the shore before the boat can sail properly. Your instructor shows the way for your boat and your shore.
+- Coming back in, the wind brings you to the beach, so you need to slow down in good time.
+- Look out for swimmers, other boats and the launching trolley.
+@show
+- Launch and recover with your instructor in an onshore wind, as helm and as crew.
+@src Scouts: Sailing stage 3 | https://www.scouts.org.uk/staged-badges/sailing/stage-3
+@src RYA: Youth Sailing Scheme Stage 3 | https://www.rya.org.uk/course-finder/youth-sailing-scheme-start-sailing-stage-3/
+
+@item 1b | Store the boat ashore
+@todo for stage 3, show the right way to store your boat on land.
+Every club does this a little differently. Ask your instructor how they want boats left, and why each step matters: a dinghy left loose can be blown over or damaged by the wind.
+@show
+- Put a boat away the way your club does, and explain each step to your leader.
+@src Scouts: Sailing stage 3 | https://www.scouts.org.uk/staged-badges/sailing/stage-3
+
+@item 1c | Right a capsize
+@todo for stage 3, show you can right a capsized dinghy, as helm or crew.
+- Expect it. The RNLI says dinghy sailors should expect to capsize, and dress for it.
+- When you go in, float and get your breath back first. Cold water shock makes you gasp.
+- **Stay with the boat.** It floats and it's easy to see.
+- Check your crewmate is all right, then follow the righting drill your instructor taught you.
+!play uk-sl-capsize
+@show
+- Capsize and right the boat with your instructor close by, as helm and as crew.
+!never practise a capsize without your instructor there.
+@src RNLI: cold water shock | https://rnli.org/magazine/magazine-featured-list/2016/august/cold-water-shock-a-bolt-from-the-blue
+@src Paddle UK: Paddlesafer (stay with your craft) | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+
+@item 1d | Someone overboard
+@todo for stage 3, show you know how to recover someone who has gone overboard.
+1. **Shout** so everyone knows.
+2. **Keep looking** at them and point. Never lose sight of them.
+3. **Throw** something that floats if you can.
+4. **Come back** slowly and under control. Your instructor teaches the approach for your boat.
+5. **Recover** them over the side, then check they're all right and warm.
+@show
+- Practise picking up a float or dummy with your instructor, as helm and as crew.
+@src RYA: man overboard | https://www.rya.org.uk/water-safety/man-overboard
+@src RYA: Youth Sailing Scheme Stage 4 | https://www.rya.org.uk/course-finder/youth-sailing-scheme-start-sailing-stage-4/
+
+@section 2 | Stage 3: sailing well | The five essentials, close-up skills and the words.
+
+@item 2a | Show these skills
+@todo for stage 3, show you can manage sail setting, balance, trim, course made good and the centreboard, sail upwind, gybe from a training run, come alongside a moored boat, and pick up a mooring.
+## The five essentials
+| Essential | What it means |
+| **Sail setting** | Let the sail out until its front edge just starts to flutter, then pull it in just enough to stop the flutter |
+| **Balance** | Keep the boat upright. Heel away from the wind and it tries to turn into the wind |
+| **Trim** | Move your weight forwards or back to keep the boat level from front to back |
+| **Centreboard** | Down to stop the boat sliding sideways when sailing towards the wind; raise it going downwind |
+| **Course made good** | Take the shortest or quickest way to where you want to go |
+## Close-up skills
+- **Sailing upwind**: you can't sail straight into the wind, so zigzag, tacking through the wind each time.
+- **Gybing from a training run**: the wind is just to one side of straight behind you. Turn the stern through the wind so the boom crosses. Call it, and keep your head down.
+- **Coming alongside** a moored boat and **picking up a mooring** both mean arriving slowly and under control, so the boat stops just where you want it. Your instructor shows you how.
+!play uk-sl-five
+@show
+- Show each skill to your instructor on the water. Talk through what you're doing as you go.
+!never gybe without calling it first, so your crew can duck the boom.
+@src The Yacht Market: the five essentials of sailing | https://www.theyachtmarket.com/en/articles/sailing/sailing-five-essentials/
+@src RYA: do you know your points of sail? | https://www.rya.org.uk/blog/do-you-know-your-points-of-sail
+@src Scouts: Sailing stage 3 | https://www.scouts.org.uk/staged-badges/sailing/stage-3
+
+@item 2b | How a sail works
+@todo for stage 3, learn how a sail works and the basics of how air moves over it.
+A sail works much like a wing turned on its side.
+- Air flowing past the curved sail is turned, and the air pushes back on the sail. That push is a kind of **lift**.
+- The push is mostly sideways. The **centreboard** grips the water and stops the boat sliding sideways, so the boat moves forward instead.
+- If the sail is pulled in too tight, or the angle to the wind is wrong, the air can't flow smoothly round it and you lose power, like a wing stalling.
+- If the sail is let out too far, its front edge flaps and it stops working.
+- Going straight downwind, the wind mostly just pushes the sail along.
+- You can't sail closer than about 40 degrees to the wind. That's the **no-go zone**.
+!play uk-sl-points
+@q Why does a boat go forwards when the sail pushes it sideways?
+@a The centreboard (or keel) grips the water and stops most of the sideways slide. The only easy way left to go is forwards.
+@src NASA Glenn: inclination effects on lift | https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/incline.html
+@src The Yacht Market: the five essentials of sailing | https://www.theyachtmarket.com/en/articles/sailing/sailing-five-essentials/
+@src RYA: do you know your points of sail? | https://www.rya.org.uk/blog/do-you-know-your-points-of-sail
+
+@item 2c | Sailing words
+@todo for stage 3, show when sailing that you understand and use basic words like windward, leeward and bear away.
+| Word | Meaning |
+| **Windward** | The side of the boat nearer the wind |
+| **Leeward** | The side further from the wind |
+| **Bear away** | Turn away from the wind, and ease the sails out |
+| **Head up** (or luff up) | Turn towards the wind, and pull the sails in |
+| **Tack** | Turn the bow through the wind |
+| **Gybe** | Turn the stern through the wind |
+| **Port tack** | The wind is blowing from the port (left) side |
+| **Starboard tack** | The wind is blowing from the starboard (right) side |
+| **Close hauled** | Sailing as close to the wind as you can, sails pulled in tight |
+| **Beam reach** | Wind on the side of the boat. The fastest and easiest point of sail |
+| **Run** | Wind straight behind. The trickiest to steer |
+!play uk-sl-words
+@show
+- Use the words out loud while sailing: call "bearing away" or "ready about" so your crew knows.
+@src Scouts: play Captain's coming | https://www.scouts.org.uk/activities/play-captain-s-coming/
+@src RYA: do you know your points of sail? | https://www.rya.org.uk/blog/do-you-know-your-points-of-sail
+
+@item 2d | Or: a Personal Activity Permit
+@todo stage 3 option 2: gain a Scouts Personal Activity Permit for dinghy sailing.
+- A personal permit lets you sail for yourself, with other people who also hold personal permits. It doesn't let you lead anyone else.
+- There's no minimum age. A permit is based on your skills and whether you're suited to it.
+- Your leader can tell you how your district runs the Adventurous Activity Permit Scheme.
+@src Scouts: activity permits FAQs | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/activity-permit-scheme/activity-permits-faqs/
+
+@section 3 | Stage 4: any wind | Launching in any wind, rigging for the weather, and recovery.
+
+@item 3a | Launch and recover in any wind direction
+@todo for stage 4, launch and recover your boat whatever the wind direction.
+- Onshore (from the water), offshore (from the land) or along the shore: each needs a different plan.
+- An **offshore wind** blows you away from the land, so getting back is the hard part. Talk to your instructor about it before you go.
+@show
+- Launch and recover with your instructor in different wind directions, and explain your plan before each one.
+@src Scouts: Sailing stage 4 | https://www.scouts.org.uk/staged-badges/sailing/stage-4
+@src RYA: Youth Sailing Scheme Stage 4 | https://www.rya.org.uk/course-finder/youth-sailing-scheme-start-sailing-stage-4/
+
+@item 3b | Set up for the weather
+@todo for stage 4, set up your boat for the weather, using the sail and rig controls.
+- In **stronger wind**, flatten the sail to take power out of it: more kicker, more downhaul (cunningham). One club's advice for learners: if in doubt, depower and leave it depowered.
+- Each class of boat has its own controls and settings. Your instructor shows you yours.
+- And if it's too windy for you, the best setting is staying ashore.
+@show
+- Rig your boat for the day's conditions and explain each setting to your instructor.
+@src Chew Valley Sailing Club: kicker settings upwind | https://www.chewvalleysailing.org.uk/?p=2867
+@src Scouts: Sailing stage 4 | https://www.scouts.org.uk/staged-badges/sailing/stage-4
+
+@item 3c | Recover someone overboard
+@todo for stage 4, show that you're able to recover someone overboard.
+This is stage 3's drill (1d), done well as helm or crew, in more wind, until it's smooth.
+@show
+- Recover a float or dummy as helm, then as crew, with your instructor.
+@src Scouts: Sailing stage 4 | https://www.scouts.org.uk/staged-badges/sailing/stage-4
+@src RYA: man overboard | https://www.rya.org.uk/water-safety/man-overboard
+
+@section 4 | Stage 4: theory | The collision rules, wind, weather charts and tides.
+
+@item 4a | The collision rules (IRPCS)
+@todo for stage 4, show you know about the International Regulations for Preventing Collisions at Sea.
+- **Keep a proper lookout**, all the time, using everything you've got: eyes, ears, and any instruments.
+- **Opposite tacks**: the boat with the wind on its **port** side keeps clear of the other.
+- **Same tack**: the **windward** boat keeps clear of the leeward one.
+- **Overtaking**: the boat catching up keeps clear, until it's well past.
+- **Power and sail**: power boats keep clear of sailing boats. But sailing boats keep clear of boats fishing, boats that can't steer properly, and big ships in narrow channels.
+- **Head on** (power boats): both turn to starboard.
+- **Give-way boat**: act early and clearly. **Stand-on boat**: hold your course and speed, but still act if the other boat doesn't.
+!play uk-sl-rules
+@show
+- Talk your leader through each rule with two model boats, or with drawings.
+@src Legislation.gov.uk: steering and sailing rules (rules 12 to 18) | https://legislation.gov.uk/uksi/1989/1798/schedule/part/B./chapter/2/made
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+@src Scouts: rules of the nautical road | https://www.scouts.org.uk/activities/rules-of-the-nautical-road/
+
+@item 4b | The Beaufort scale
+@todo for stage 4, show you know about the Beaufort scale.
+Sailors and forecasts describe wind by force number.
+| Force | Name | Knots | Sea |
+| 0 | Calm | under 1 | Glassy |
+| 1 | Light air | 1 to 3 | Ripples |
+| 2 | Light breeze | 4 to 6 | Wavelets |
+| 3 | Gentle breeze | 7 to 10 | Slight |
+| 4 | Moderate breeze | 11 to 16 | Slight to moderate |
+| 5 | Fresh breeze | 17 to 21 | Moderate |
+| 6 | Strong breeze | 22 to 27 | Rough |
+| 7 | Near gale | 28 to 33 | Rough to very rough |
+| 8 | Gale | 34 to 40 | Very rough to high |
+- Knots × 1.15 gives miles per hour.
+- Wind direction is where it comes **from**. Gusts are short bursts stronger than the average.
+- What's safe depends on you, your boat and your water. Your instructor decides.
+@src Met Office: the Beaufort wind force scale | https://weather.metoffice.gov.uk/guides/coast-and-sea/beaufort-scale
+@src Met Office: how we measure wind | https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind
+
+@item 4c | Weather charts
+@todo for stage 4, show you know about synoptic charts.
+A synoptic chart is a weather map of air pressure.
+- **Isobars** are lines joining places with the same pressure.
+- **Close together** means strong wind. **Far apart** means light wind.
+- Air goes **anticlockwise** round a low and **clockwise** round a high, on the Met Office's UK charts.
+- **Warm front**: red line with semicircles. **Cold front**: blue line with triangles. **Occluded front**: purple, with both. Fronts usually bring more cloud and rain.
+!play uk-sl-chart
+@show
+- Find today's chart on the Met Office website and tell your leader what wind you'd expect where you sail.
+@src Met Office: synoptic weather charts | https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/synoptic-weather-chart
+
+@item 4d | Tides: ebb and flow, springs and neaps
+@todo for stage 4, show you know about tidal ebb and flow, and spring and neap tides.
+- Tides are caused mainly by the pull of the Moon and the Sun.
+- Most places get high water about every 12 hours 25 minutes, so the times move later each day. Some places, like Southampton, are unusual.
+- **Flood** (or flow): the incoming tide, as the water rises.
+- **Ebb**: the outgoing tide, as the water falls and flows away from the shore.
+- **Spring tides**: around new moon and full moon, when the Sun, Moon and Earth line up. The highest highs and the lowest lows.
+- **Neap tides**: around the first and last quarter moon, between springs. Smaller tides.
+- Springs come round about every two weeks. Nothing to do with the season.
+@q You launched at high water on a spring tide and stayed out three hours. What might be different when you get back?
+@a The water will have dropped a long way, so the slipway may be further out and there could be mud or rocks showing. Check the tide times before you go.
+@show
+- Look up the tide times for a harbour near you and work out whether it's springs or neaps this week.
+@src Met Office: tides | https://weather.metoffice.gov.uk/learn-about/weather/oceans/tides
+@src National Oceanography Centre: tides explained | https://www.noc.ac.uk/discover-the-ocean/oceans-explained/tides-explained
+
+@after
+- Learn about water safety with the RNLI, who offer free visits.
+- Find out about the RYA Youth Sailing Scheme on the RYA website.

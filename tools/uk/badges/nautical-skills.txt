@@ -1,0 +1,258 @@
+@badge nautical-skills | Nautical Skills | Stages 3 and 4 of the staged badge: two water activities, capsize and someone overboard, checking depth, three mooring knots, boat parts, clothing, buoyancy aids and lifejackets, throw lines, the steering rules, channel markers, and a choice of bosun's call, whipping or splicing.
+@icon <path d="M12 3v15M8.5 6.5h7"/><circle cx="12" cy="4.5" r="1.5"/><path d="M5 12.5c0 4.5 3.2 7.5 7 7.5s7-3 7-7.5M3.5 14l1.5-1.5 1.5 1.5M17.5 14l1.5-1.5 1.5 1.5"/>
+@version Follows the Nautical Skills staged badge pages for stages 3 and 4 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@staged 3-4
+@card Two water activities, capsize drills, depth, mooring knots, buoyancy aids and lifejackets, throw lines, steering rules and channel markers.
+@official https://www.scouts.org.uk/staged-badges/nautical-skills/
+@notice **Boat handling is learned on the water, with a qualified instructor.** Every water activity is run by your leaders with a qualified instructor, an approved provider or someone with the right activity permit. This page helps with the knowledge, the safety rules and the order of things. It's no substitute for time afloat.
+@intro **Staged badges can be done in any section.** Most Scouts work on stage 3 or stage 4. Stage 3 is about trying two activities and learning the basics. Stage 4 is about getting better at two activities, with a longer trip afloat.
+@intro **Just starting?** Stages 1 and 2 (taster sessions, kit, safety gear and a first knot) are on the [Nautical Skills stages 1 and 2 page](nautical-skills-stages-1-2.html).
+@intro **Pick your craft.** Canoeing and kayaking, pulling (rowing a big boat together), sailing, windsurfing and powered boating all count. In stage 4 you name the parts of a different watercraft from the one you used for stage 3.
+@intro **Everyone afloat wears a buoyancy aid or lifejacket**, fitted and checked each time. The Scouts rules also expect you to be able to stay afloat with your face out of the water for five minutes (a lifejacket can be worn for that test), and to stay calm and follow instructions if you capsize. Tell your leader if you're not confident in water. The official pages say the requirements can be adapted to suit each young person.
+
+@section 1 | Stage 3: on the water | Two activities, and what to do when things go wrong.
+
+@item 1a | Two taster sessions
+@todo for stage 3, take part in at least two one-hour sessions in two different water activities, and be able to control your craft by the end.
+- Try two different ones, such as canoeing, pulling, sailing, windsurfing or a powered boat.
+- "Controlling your craft" means you can get it to go where you want, at the speed you want, and stop.
+- Your instructor tells you when you've got there.
+@show
+- Do both sessions with your leaders and an instructor.
+- Tell your leader one thing that was easy and one that was hard in each.
+@src Scouts: Nautical Skills stage 3 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-3
+@src Scouts: water based activities rules | https://www.scouts.org.uk/por/9b-requirements-for-specific-activities/9b5-water-based-activities/
+
+@item 1b | Capsize and person overboard
+@todo for stage 3, show you know how to act safely if your craft capsizes or someone goes overboard in your chosen activity.
+## If you go in
+- Expect the gasp of **cold water shock**. Stay still, float, and get your breathing under control before you do anything else.
+- **Stay with your boat.** It floats and it's easier to spot than a head in the water. Paddle UK's advice is to use your craft for flotation and not get separated from it.
+- Follow the drill your instructor taught you for your craft.
+## If someone else goes in
+1. **Shout** "Person overboard!" so everyone knows.
+2. **Point and keep watching** them. One person's only job is to never lose sight of them.
+3. **Throw something that floats** to them.
+4. The person in charge brings the boat back and gets them out. On a powered boat, the engine goes into neutral or off near someone in the water.
+- At sea, the skipper may call for help with a MAYDAY on the radio.
+!play uk-ns-overboard
+@show
+- Tell your instructor what you'd do in each case, then practise the drills they set up in safe water.
+!never practise a capsize without your instructor there.
+@src RYA: man overboard | https://www.rya.org.uk/water-safety/man-overboard
+@src Paddle UK: Paddlesafer | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+@src RNLI: cold water shock | https://rnli.org/magazine/magazine-featured-list/2016/august/cold-water-shock-a-bolt-from-the-blue
+
+@item 1c | Check the depth
+@todo for stage 3, show how to check water depth, in a way that suits your activity, so you don't run aground.
+- **Before you go**: look at a chart or map, and in tidal water check the tide times. Water that was deep this morning may be shallow by the afternoon.
+- **On the water**: a sounding pole or a weighted line (a lead line) lowered over the side. A boathook marked in lengths works too.
+- **Bigger boats** have an echo sounder, but it often only tells you once you're already in shallow water.
+- Channels shift. A chart can be out of date, so keep checking.
+@show
+- Use the method your instructor shows you for your craft, and tell them the depth.
+@src Practical Boat Owner: techniques for boating in shallow water | https://www.pbo.co.uk/seamanship/techniques-for-boating-in-shallow-water-83447
+
+@section 2 | Stage 3: knots, boats and kit | Knowledge you can learn on land, then use afloat.
+
+@item 2a | Three knots
+@todo for stage 3, tie a clove hitch, a bowline, and a round turn and two half hitches, and say when you'd use each.
+| Knot | What it's for |
+| **Clove hitch** | Quickly fixing a rope to a post or rail. It's less secure than a round turn and two half hitches, and it starts many lashings |
+| **Bowline** | A loop at the end of a rope that won't slip, to drop over a post or ring. Useful in rescues. Don't tie or undo it under strain |
+| **Round turn and two half hitches** | Tying a boat to a post or ring. The turns take the strain, the hitches lock it |
+## The bowline
+Make a small loop in the rope (the hole), with the long part (the tree) below. Then: "the rabbit comes out of its hole, round the tree and down the hole again." Pull tight and leave a good long tail.
+## Round turn and two half hitches
+Take the rope twice round the post or ring. Then make two half hitches round the long part of the rope.
+## Clove hitch
+Take the rope round the post, cross over the top of itself, round the post again, and tuck the end under the last turn.
+!play uk-ns-knots
+@show
+- Tie each knot on a real post or ring in front of your leader.
+- Tie them with your eyes shut, then against the clock with your patrol.
+@src Scouts: simple knots guide | https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf
+@src Scouts: practise mooring a boat | https://www.scouts.org.uk/activities/practice-mooring-a-boat/
+
+@item 2b | Parts of a watercraft
+@todo for stage 3, name the parts of one type of watercraft.
+Words every boat has:
+- **Bow**: the front. **Stern**: the back.
+- **Port**: the left side when you face the bow. **Starboard**: the right side.
+- **Hull**: the body of the boat.
+Then learn the parts of your craft. For example, a pulling boat has a rudder at the stern for steering, blades (oars), oarlocks that hold the blades, footboards and fixed seats. A dinghy has a mast, a mainsail, a jib, a boom, a rudder and tiller and a centreboard.
+@show
+- Point to and name the parts of your craft for your instructor, on the water or on the bank.
+@src Scouts: play Captain's coming | https://www.scouts.org.uk/activities/play-captain-s-coming/
+@src Scouts: fixed seat knowing | https://www.scouts.org.uk/activities/fixed-seat-knowing/
+
+@item 2c | What to wear
+@todo for stage 3, show and explain what clothing suits your chosen activity.
+- **Expect to get wet** in a dinghy or kayak. A well-fitted wetsuit protects you if you go in. The RNLI says a drysuit is worth thinking about for colder water.
+- **Waterproofs** with a hood keep wind and spray off.
+- **Feet**: water shoes or old trainers. Not bare feet, not flip-flops.
+- **Head**: a cap and sun cream in summer, a warm hat when it's cold. Sun on the water is stronger than on land.
+- **Spare dry clothes** in a dry bag, for afterwards.
+- On top of it all: your buoyancy aid or lifejacket.
+@show
+- Come to a session dressed for it, and explain each layer to your leader.
+@src RYA: what to wear sailing | https://www.rya.org.uk/get-started/sailing/what-to-wear-sailing/
+@src RNLI: cold water shock | https://rnli.org/magazine/magazine-featured-list/2016/august/cold-water-shock-a-bolt-from-the-blue
+@src Paddle UK: Paddlesafer | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+
+@item 2d | Basic safety rules
+@todo for stage 3, explain the basic safety rules for your chosen activity.
+- Wear your buoyancy aid or lifejacket, done up, every time.
+- Check the weather and, at sea, the tides before going out.
+- Tell someone where you're going and when you'll be back.
+- Go in a group, never alone.
+- Check your boat and kit before you set off.
+- Carry a way of calling for help, kept in a waterproof case.
+- Know what to do if you capsize (see 1b).
+@src Paddle UK: Paddlesafer | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+@src Scouts: water based activities rules | https://www.scouts.org.uk/por/9b-requirements-for-specific-activities/9b5-water-based-activities/
+
+@item 2e | Buoyancy aid or lifejacket?
+@todo for stage 3, explain how a buoyancy aid and a lifejacket differ, when each is used and how each works, and show how they're worn.
+| | Buoyancy aid | Lifejacket |
+| How it floats | Foam, all the time | Usually inflates with gas, by hand or automatically when it gets wet |
+| What it does | Helps a conscious person float while they swim or tread water | Turns an unconscious person face up, keeping mouth and nose clear |
+| Used for | Dinghies, windsurfing, paddling: where you expect to go in and can help yourself | Yachts and motor boats: where you don't expect to go in |
+| Moving | Easy to swim and paddle in | Bulkier once inflated |
+- **Fit a buoyancy aid**: do up every zip, buckle and strap, then get someone to pull up on the shoulders. If it rides up more than about 5 cm (50 mm), it's too big or too loose.
+- **Fit a lifejacket**: snug over your clothes, waist strap tight, crotch straps done up so they can't catch on anything.
+- **Check it**: no rips, frayed straps or broken buckles. On a lifejacket, the gas bottle must be screwed in tight.
+!play uk-ns-float
+@show
+- Put on a buoyancy aid and a lifejacket in turn, fit them properly, and have your instructor check the fit.
+@src RYA: everything you need to know about lifejackets | https://www.rya.org.uk/water-safety/lifejacket-safety/everything-you-need-to-know-about-lifejackets/
+@src Scouts: water safety, buoyancy aids and lifejackets | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/general-activity-guidance-a-z/water-safety-buoyancy-aids-and-lifejackets/
+
+@section 3 | Stage 4: getting better | Two activities, drills, rescues and rules.
+
+@item 3a | Develop two activities
+@todo for stage 4, build your skills in two water activities: launching and recovering, manoeuvring, talking to your group, and knowing the safety rules.
+Your instructor looks at four things:
+- **Launch and recover** your craft safely.
+- **Manoeuvre**: forwards, backwards, turning and stopping where you mean to.
+- **Communicate**: call clearly to your crew or group, and use the agreed signals.
+- **Safety**: know and use the rules from 2d.
+@show
+- Keep a log of your sessions in both activities and ask your instructor what to work on next.
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+
+@item 3b | Capsize and recovery drill
+@todo for stage 4, take part in a capsize and recovery drill in both your craft.
+- Your instructor sets up the drill in safe water, explains each step and stays close.
+- Use what you learned in 1b: stay calm, float, stay with the boat, follow the drill.
+@show
+- Take part in the drill for each craft.
+!never practise a capsize without your instructor there.
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+@src Paddle UK: Paddlesafer | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+
+@item 3c | Throw a line six metres
+@todo for stage 4, use a throw bag or line to reach someone six metres away in the water.
+1. Check the bag is in good order and the rope is long enough.
+2. Stand on firm ground, low and braced. Check above you for branches or power lines.
+3. **Shout** to the person to get their attention, and tell them a line is coming.
+4. Hold the loose end in your other hand, and throw so the line lands **across** them. On moving water, aim a little ahead of them.
+5. Tell them to hold on and roll onto their back with the line over their shoulder.
+6. Brace before the rope goes tight, then pull them in hand over hand.
+- Underarm or overarm, whatever you can throw accurately. You might only get one go, so practise.
+- For practice, throw at a buoy or marker, not a person.
+!play uk-ns-throw
+@show
+- On dry land, coil or pack the bag and throw it to land across a target six metres away. Repeat until you hit it every time.
+- Then do it by the water with your instructor, at a marker or a volunteer they set up.
+!never wrap the rope round your hand or tie it to yourself.
+@src RNLI: how to throw a line | https://rnli.org/magazine/magazine-featured-list/2016/june/how-to-throw-a-line
+@src Scouts: throw bag grab | https://www.scouts.org.uk/activities/throw-bag-grab/
+
+@item 3d | Steering rules and channel markers
+@todo for stage 4, show you can use the steering rules for your craft, and recognise the main channel markers.
+## Who gives way
+- **Head on** (power boats): both turn to **starboard** and pass port side to port side.
+- **Overtaking**: the boat behind keeps clear of the boat ahead.
+- **Crossing** (power boats): the boat that has the other on its starboard side gives way.
+- **Power and sail**: power boats give way to sailing boats.
+- **Two sailing boats on opposite tacks**: the one with the wind on its port side gives way.
+- **Two sailing boats on the same tack**: the windward one (nearer the wind) gives way.
+- The boat that gives way acts **early and clearly**. The other holds its course, but must still act if a collision is coming.
+- Small boats mustn't get in the way of a big ship that can only use the deep channel.
+## Lateral marks (UK, IALA system A)
+| | Port hand mark | Starboard hand mark |
+| Colour | Red | Green |
+| Shape | Can (flat-topped cylinder) | Cone (pointed) |
+| Top mark | Red can | Green cone, point up |
+- Going in the direction of buoyage, keep red marks on your port side and green on your starboard. Ask your instructor which way buoyage runs on your water.
+- **Cardinal marks** are yellow and black and show where the safe water is by compass direction.
+!play uk-ns-rules
+@show
+- Point out the markers on your water to your instructor and say which side to pass them.
+- On the water, show you can keep clear of other boats using the rules.
+@src Legislation.gov.uk: steering and sailing rules (IRPCS rules 12 to 18) | https://legislation.gov.uk/uksi/1989/1798/schedule/part/B./chapter/2/made
+@src Scouts: rules of the nautical road | https://www.scouts.org.uk/activities/rules-of-the-nautical-road/
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+@src Trinity House: lateral mark buoys | https://www.trinityhouse.co.uk/commercial-services/our-services/buoy-services/buoy-rental/lateral-mark-buoys
+@src Trinity House: IALA buoyage system | https://www.trinityhouse.co.uk/mariners-information/navigation-buoys/iala-buoyage-system
+
+@item 3e | Moor a boat
+@todo for stage 4, moor a boat with a painter or mooring line, using a round turn and two half hitches, a bowline or a cleat, and say what to watch out for.
+- The **painter** is the rope at the bow used to tie the boat up.
+- **Cleat**: take the rope round the base, then across it diagonally, the way your instructor shows. Wound wrongly, it can slip undone or jam.
+- **Bowline**: good on a ring or post it can't slip off. Don't tie or undo it under strain.
+- **Round turn and two half hitches**: the turns take the strain while you tie the hitches. Add turns for a heavy boat.
+## What to watch out for
+- Ask your instructor how much slack to leave. On tidal water the level rises and falls (see 1c).
+- Don't let a rope under load run through your hands. Rope burns hurt.
+- The weather, the rope and the kind of mooring all change how you do it.
+@show
+- Moor your boat with each method your instructor shows you, then explain what you watched out for.
+@src Scouts: practise mooring a boat | https://www.scouts.org.uk/activities/practice-mooring-a-boat/
+
+@item 3f | Choose one: bosun's call, whipping or splicing
+@todo for stage 4, either pipe the "still" and "carry on" on a bosun's call, make two kinds of whipping and heat-seal a rope end, or make an eye or back splice and heat-seal a rope end.
+## Bosun's call
+Hold it in your right hand: the round **buoy** in your palm, the flat **keel** by your thumb joint, your thumb by the **shackle** and your first finger over the **gun**. Curl your other fingers over the buoy for a high note; lift them for a low one.
+- **Still**: hand closed, one high note for eight seconds, ending sharply with your tongue on the mouthpiece. Everyone stops and listens.
+- **Carry on**: one second high, then open your hand for one second low, ending sharply. Everyone goes back to what they were doing.
+## Whipping and splicing
+Both stop a rope's end from fraying. A whipping binds it with thin twine; a splice weaves the strands back into the rope, either into a loop (eye splice) or back along itself (back splice). Learn them from someone who can show you each step.
+- Heat-sealing melts the end of a synthetic rope. Do it only with an adult, using the tool they set up. Melted rope is very hot and sticky.
+@show
+- Pipe both calls for your leader, or make your whippings or splice and explain when each is used.
+@src Scouts: learn how to make the boatswain's call | https://www.scouts.org.uk/activities/learn-how-to-make-the-boatswain-s-call/
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+
+@item 3g | Another craft's parts
+@todo for stage 4, name the parts of your chosen watercraft. If you did stage 3, choose a different one this time.
+Use 2b to get started, then learn the words that belong to the new craft.
+@show
+- Name the parts for your instructor on the water or the bank.
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+
+@item 3h | A three-hour trip afloat
+@todo for stage 4, take part in a challenging three-hour expedition or exercise afloat.
+Your leaders and instructor plan and run it. You help with:
+- Packing spare warm clothes, food, water and sun cream in dry bags.
+- Checking the forecast and, at sea, the tides.
+- Knowing the plan: where you're going, where you can land, and what to do if the weather changes.
+!play uk-ns-trip
+@show
+- Take part, and afterwards tell your leader what went well and what you'd change.
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+@src Paddle UK: Paddlesafer | https://paddleuk.org.uk/shared-files/20933/Paddlesafer-V7-2024.pdf
+
+@item 3i | A competition or crew activity
+@todo for stage 4, take part in a competition or a crew activity in your chosen craft.
+- It could be a race, a regatta, a pulling crew session or a team challenge your instructor sets.
+@show
+- Take part, and tell your leader what your job in the crew was.
+@src Scouts: Nautical Skills stage 4 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-4
+
+@after
+- Learn about water safety with the RNLI, who offer free visits.
+- Ready for more? Stages 5 and 6 are on the [official Nautical Skills page](https://www.scouts.org.uk/staged-badges/nautical-skills/).
