@@ -525,3 +525,34 @@ lw-pick: crafts
 lw-tool: crafts tools
 lw-braid: crafts knots
 lw-vs: crafts
+# Rifle Shooting
+rs-rules: sports emergency
+rs-friend: sports emergency
+rs-parts: sports tools
+rs-five: sports
+rs-line: sports emergency
+rs-sight: sports
+# Wood Carving
+wc-bench: crafts tools
+wc-aid: aid crafts
+wc-tools: crafts tools
+wc-cuts: crafts tools
+wc-sharp: crafts tools
+wc-wood: crafts nature
+# Kayaking
+ky-aid: aid water
+ky-afloat: water
+ky-pfd: water
+ky-parts: water
+ky-type: water
+ky-rescue: water emergency
+ky-strokes: water
+# Fishing
+fi-aid: aid water
+fi-hook: aid water
+fi-safe: water
+fi-gear: water tools
+fi-knots: water knots
+fi-lures: water nature
+fi-release: water nature
+fi-sport: water nature
