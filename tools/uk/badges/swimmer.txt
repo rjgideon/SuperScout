@@ -1,0 +1,189 @@
+@badge swimmer | Swimmer | Stages 3, 4 and 5 of the staged badge: where it's safe to swim, the water safety code, warming up, getting in and out, the distances for each stage, treading water, sculling, swimming in clothes and helping someone in trouble from the side.
+@icon <path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2-1.5 4.5-1.5S19 17 21 17M3 20.5c2 0 2-1.5 4.5-1.5S10 20.5 12 20.5s2-1.5 4.5-1.5S19 20.5 21 20.5"/><circle cx="16.5" cy="6.5" r="2"/><path d="M5 13l4.5-4.5 3 2.5L15 9"/>
+@version Follows the Swimmer staged badge pages for stages 3, 4 and 5 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active skills
+@staged 3-5
+@card Know where it's safe to swim, what to do if you or someone else gets into trouble, and what each stage asks in the pool.
+@official https://www.scouts.org.uk/staged-badges/swimmer/
+@notice **You learn to swim in the water, not on a screen.** Strokes, treading water, sculling, diving and swimming in clothes are taught by a qualified swimming teacher or coach, at a pool with a lifeguard. This page helps with the water safety parts, the order of things, and the decisions. Never practise in open water on your own.
+@intro **Staged badges can be done in any section.** Most Scouts work on stage 3, 4 or 5. Each stage is a bigger step than the last: longer distances, more ways to get in, and more about rescue.
+@intro **You may already have it.** If you've passed a swimming award at the same level from Swim England, Swim Wales, Swim Ulster, Scottish Swimming or the STA, the official pages say that counts for the stage. The table in part 6 lists them. Take the printable stage sheet from the official page to your swimming teacher.
+@intro **Every stage starts on dry land.** Part 1 of each stage is about where to swim safely. That part you can learn here, then talk it through with your leader.
+@intro **Everyone floats differently.** If you have a disability or health condition, talk to your leader and your swimming teacher: the official pages say the requirements can be adapted to suit each young person.
+
+@section 1 | Where to swim safely | Stages 3, 4 and 5 all start here.
+
+@item 1a | Safe places, and the water safety code
+@todo for stage 3, find out where it's safe to swim in different places, and learn the four key water safety messages.
+A pool with a lifeguard is the safest place to swim. Outdoor water is very different from a pool and can catch strong swimmers out.
+## The water safety code
+1. **Stop and think.** Swim in a safe place. Look for dangers and read the signs before you go near the water.
+2. **Stay together.** Never swim alone. Go with an adult, and tell someone where you're going and when you'll be back.
+3. **Float.** If you fall in or get tired, stay calm and float on your back until your breathing settles. Then call for help or swim to safety.
+4. **Call 999.** If someone else is in trouble, call 999, or 112. At the coast ask for the Coastguard. At a lake or river ask for the fire service. At a pool, tell the lifeguard.
+## Different places, different dangers
+| Place | What to know |
+| Swimming pool | Lifeguards, marked depths and clear water. Never dive into the shallow end, and check the depth first. |
+| Beach | Swim at a lifeguarded beach, between the **red and yellow flags**. Never swim between the **black and white chequered flags**: that zone is for surfboards and kayaks. A **red flag** means don't go in at all. An **orange windsock** means no inflatables. |
+| Rivers and canals | Currents and river flows can be strong and hard to judge. Banks are often steep and slippery, so getting out can be hard. |
+| Lakes, reservoirs and flooded quarries | Murky water hides how deep it is and what's under the surface. The water stays cold, even in summer. |
+- **Cold water shock** can happen in UK water at any time of year. The RNLI says it starts in water colder than 15°C, and UK and Irish seas average about 12°C. It makes you gasp, so you can breathe in water. Floating gives your breathing time to settle.
+- Hidden dangers in open water include undercurrents, rubbish and objects under the surface, slippery rocks, and water that's dirty enough to make you ill.
+- Jumping or diving into open water from bridges, piers or cliffs is very dangerous. Rocks can be hidden, and the tide can make water shallower than it looks.
+!play uk-sw-where
+!play uk-sw-flags
+@discuss where people swim near you, and which of the dangers above you'd find there.
+@q You're at a beach with friends. The lifeguards have gone home for the day and it's warm. Do you go in?
+@a Not without a lifeguard. Swim between the red and yellow flags while lifeguards are on duty. Without them, there's nobody to help if a current takes you or the cold catches you.
+@src Swim England: the water safety code | https://swimming.org/learntoswim/water-safety-code
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+@src RNLI: beach flags and signs | https://rnli.org/safety/beach-safety/flags-and-signs
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src London Fire Brigade: swimming and diving | https://www.london-fire.gov.uk/safety/water-safety/activities-in-water/swimming-and-diving
+
+@item 1b | Float to live
+@todo know what to do if you fall in, or get tired or cold in the water.
+Your instinct is to swim hard for the side. The advice from the RNLI and RoSPA is to **float first**.
+1. Tilt your head back, with your ears under the water.
+2. Relax and try to breathe normally.
+3. Move your hands to help you stay up.
+4. Don't worry if your legs sink. Everyone floats differently.
+5. Spread your arms and legs to keep steady.
+- When your breathing is under control, shout or wave for help, or swim to safety.
+!play uk-sw-float
+@show
+- With your swimming teacher, practise floating on your back in the pool: head back, ears in, arms and legs spread.
+- Count how long you can float calmly. Try it at the deep end with a lifeguard watching.
+@src RNLI: respect the water (float to live) | https://rnli.org/safety/respect-the-water
+@src RoSPA: float to live | https://www.rospa.com/water-safety/float-to-live
+
+@item 1c | Rescue equipment
+@todo for stages 4 and 5, find out about rescue equipment: what it is, where you'd find it, and how it's used from the side.
+Most rescues are done from the bank or poolside, **without going in**. Many people drown trying to save someone else.
+- **Throw line or throw bag**: a bag of floating rope. Hold the end, aim to land the line across the person, and pull them in.
+- **Lifebuoy or ring buoy, and other floats**: anything that floats helps them stay up while help comes.
+- **Reaching poles**: pools have them, and outdoors a long branch or pole can do the same job.
+## Shout, reach, throw, don't go in
+1. **Call 999** and give a clear location. At the coast, ask for the Coastguard. Inland, ask for the fire service.
+2. **Shout** to the person: tell them to float on their back like a starfish.
+3. **Reach** with something long. Lie down or crouch so you can't be pulled in. If you feel yourself being pulled, let go.
+4. **Throw** something that floats, or a throw line. Keep hold of one end and aim beyond them, so the line lands across them.
+5. **Don't go in**, not even into the shallows. Wait for help before lifting someone out.
+- Never wrap a rope round your hand. Stand back from the edge, low and steady.
+- Anyone who has been pulled out of the water needs medical help, even if they say they feel fine.
+For much more on rescues from the side, see the [Lifesaver guide](lifesaver.html).
+!play uk-sw-rescue
+@q A friend has fallen into a canal and is splashing. There's a lifebuoy on a post nearby. What's your order?
+@a Shout to them to float, get someone to call 999 (or call yourself), and throw the lifebuoy, keeping well back from the edge. Don't jump in.
+@src Swim England: the water safety code | https://swimming.org/learntoswim/water-safety-code
+@src RNLI: how to use a throw bag | https://rnli.org/magazine/magazine-featured-list/2017/june/be-someones-lifeline-know-how-to-use-a-throw-bag
+@src Cheshire Fire and Rescue: what to do in a water emergency | https://www.cheshirefire.gov.uk/your-safety/water-safety/what-to-do-in-a-water-emergency/
+
+@section 2 | Before you swim | Stages 3, 4 and 5: warming up and getting in and out.
+
+@item 2a | Warm up
+@todo take part in a warm up before you get into the pool.
+Warming up gets your muscles and joints ready and helps prevent injury.
+- Start with something gentle that raises your heart rate, like brisk walking or marching on the spot, swinging your arms.
+- Loosen your joints: shoulder rolls, arm circles, knee lifts.
+- In the water, keep moving. The water cools you quickly, so allow longer when it's cold.
+- Start your first lengths easy. Hard, fast swimming straight away is hard on your shoulders.
+@show
+- Join in your session's warm up, on the poolside or in the water, the way your teacher leads it.
+- Try leading a short warm up for your patrol before a swim session.
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+@src Swim England: stretching and warming up | https://swimming.org/justswim/guide-stretching-warming
+
+@item 2b | Getting in and out safely
+@todo stage 3: get in and out of the pool safely without support. Stage 4: use two different ways in. Stage 5: use a variety of ways in, and show one diving technique followed by a 25 metre swim.
+- Walk on the poolside. Wet tiles are slippery.
+- Check the depth markings before you choose how to get in.
+- Ways in your teacher may teach: steps or a ladder, a seated slide-in from the edge, a step-in or jump into deep enough water, and for stage 5 a dive.
+- **Only dive where it's deep enough and the pool allows it.** Never into the shallow end, and never into open water you haven't checked.
+- To get out, use the steps, or put both hands on the edge and push up, bringing a knee onto the side.
+@show
+- Show your teacher each way in and out that your stage asks for.
+- For stage 5, dive in the way your teacher has taught, then swim 25 metres.
+!never dive into shallow water, or anywhere you haven't checked the depth.
+@src London Fire Brigade: swimming and diving | https://www.london-fire.gov.uk/safety/water-safety/activities-in-water/swimming-and-diving
+
+@section 3 | In the pool | What each stage asks, all done with your swimming teacher.
+
+@item 3a | Distances for each stage
+@todo swim the distances for your stage. Your swimming teacher checks your technique.
+| Skill | Stage 3 | Stage 4 | Stage 5 |
+| On your front | 15 m without support | 25 m without stopping | 50 m without stopping |
+| On your back | 15 m without support | 25 m without stopping | 50 m without stopping |
+| Breaststroke or butterfly | | 25 m, plus breaststroke legs holding the side | 50 m |
+| Any stroke | 25 m, with or without support | 100 m | 200 m |
+| Push and glide | Push and glide, then swim 5 m | | |
+- Pools aren't all the same length. Check yours so you can count the lengths you need.
+- Build up slowly. Swim a length, rest, then two lengths, and so on.
+@show
+- Swim each distance for your stage with your swimming teacher watching.
+- Keep a note of your best distances from each session.
+@src Scouts: Swimmer stage 3 | https://www.scouts.org.uk/staged-badges/swimmer/stage-3
+@src Scouts: Swimmer stage 4 | https://www.scouts.org.uk/staged-badges/swimmer/stage-4
+@src Scouts: Swimmer stage 5 | https://www.scouts.org.uk/staged-badges/swimmer/stage-5
+
+@item 3b | Staying up and moving about
+@todo stage 3: tread water for 15 seconds, stand up from floating on your front and on your back, and pick up an object from the pool floor. Stage 4: tread water for 30 seconds and scull for 5 metres. Stage 5: three different sculling techniques, and tread water with one hand raised to attract attention.
+- **Treading water** keeps you upright with your head out, using arms and legs. It's how you'd stay up while you wait for help.
+- **Sculling** uses small movements of your hands to hold you up or move you along.
+- **One hand up** is the signal for help. Practise it, so you could do it for real.
+- **Standing up from a float** stops a moment of panic in water you can stand in.
+@show
+- Tread water, scull and float for your stage, with your swimming teacher.
+- Practise the one hand up signal, and shout "Help!" at the same time.
+@src Scouts: Swimmer stage 3 | https://www.scouts.org.uk/staged-badges/swimmer/stage-3
+@src Scouts: Swimmer stage 4 | https://www.scouts.org.uk/staged-badges/swimmer/stage-4
+@src Scouts: Swimmer stage 5 | https://www.scouts.org.uk/staged-badges/swimmer/stage-5
+
+@item 3c | Swimming in clothes
+@todo stage 4: swim 10 metres in clothes. Stage 5: swim 25 metres in clothes.
+Most people who end up in water didn't plan to swim. They slipped, fell or got cut off, fully dressed. Clothes get heavy and drag. Feeling that in a pool, with a lifeguard, means it won't surprise you.
+- Your pool and teacher will tell you what clothes are allowed. Bring clean clothes kept just for the session.
+- If you fell in for real, you'd float first and get your breath back.
+@show
+- Swim your stage distance in clothes at a session your pool and teacher have set up.
+- Afterwards, talk about how it felt and what would help if it happened outdoors.
+@src Scouts: Swimmer stage 4 | https://www.scouts.org.uk/staged-badges/swimmer/stage-4
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+
+@section 4 | Rescues | Stage 5.
+
+@item 4 | Learn about rescues, and do one
+@todo for stage 5, learn about different kinds of rescue and perform one of them.
+The safest rescues keep you out of the water. In order of safety:
+1. **Shout** instructions and encouragement.
+2. **Reach** with a pole, a towel or a branch, lying down so you can't be pulled in.
+3. **Throw** a float or a throw line.
+4. **Swimming rescues** are only for people trained and qualified to do them.
+Pick a land-based rescue to perform, like a reach or a throw, and practise it at the pool with your swimming teacher or a lifesaving teacher.
+@show
+- Perform one rescue for your teacher, such as a reaching rescue with a pole or a throw with a throw bag.
+- Practise throwing a throw bag on dry land until you can land the line across a target every time.
+!never go into the water to rescue someone unless you're trained, and never practise rescues in open water.
+@src Cheshire Fire and Rescue: what to do in a water emergency | https://www.cheshirefire.gov.uk/your-safety/water-safety/what-to-do-in-a-water-emergency/
+@src RNLI: how to use a throw bag | https://rnli.org/magazine/magazine-featured-list/2017/june/be-someones-lifeline-know-how-to-use-a-throw-bag
+
+@section 5 | Put it together | A scenario to try.
+
+@item 5 | A day by the water
+@todo try the scenario, then talk it through with your leader.
+!play uk-sw-day
+@discuss which decision in the scenario was hardest, and why.
+
+@section 6 | Awards that count | If you already have one, the stage is yours.
+
+@item 6 | Equivalent swimming awards
+@todo check whether a swimming award you already have counts. Show it to your leader.
+| Stage | Swim England | Swim Wales | Swim Ulster | Scottish Swimming | STA |
+| 3 | Stage 5 | Wave 5 | Level 6 | Swim Skills 2 | Angelfish 2 |
+| 4 | Stage 7 | Wave 7 | Level 7 | Swim Skills 3 | Shark 3 |
+| 5 | Stage 9 | Advanced Swimming Skills Level 1 | (not listed) | Swim Skills 4 | Platinum Award |
+- The stage 5 page lists the Swim Wales award, but its wording links it to stage 4. Ask your leader if that's the award you have.
+@src Scouts: Swimmer stage 3 | https://www.scouts.org.uk/staged-badges/swimmer/stage-3
+@src Scouts: Swimmer stage 4 | https://www.scouts.org.uk/staged-badges/swimmer/stage-4
+@src Scouts: Swimmer stage 5 | https://www.scouts.org.uk/staged-badges/swimmer/stage-5

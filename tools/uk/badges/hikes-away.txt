@@ -1,0 +1,171 @@
+@badge hikes-away | Hikes Away (stages 1 to 100) | Count your hikes and journeys, from your first to your hundredth: each one at least four hours long with a purpose you agree with your leader, planned well and walked safely.
+@icon <path d="M4 20c3-1 4-4 7-5s5-3 6-7"/><path d="M15 4.5l3 1.5-1 3"/><circle cx="6" cy="20" r="1"/><circle cx="11.5" cy="14.8" r="1"/>
+@version Follows the Hikes Away staged badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors active
+@card Count your hikes and journeys from 1 to 100, and learn to plan them, pack for them and stay safe on them.
+@official https://www.scouts.org.uk/staged-badges/hikes-away/
+@staged 1 to 100 hikes
+@notice **Staged badges work differently.** You can earn any stage in any section. Hikes Away has ten stages, and the number on each one is how many hikes or journeys you've done. This guide covers all of them, because what changes is only the count.
+@notice **What reading can't do for you.** Every hike is real: outdoors, with your leaders, on a route and with the permissions Scouts need for the trip. Nothing on this page counts as a hike.
+@intro **The stages are 1, 2, 5, 10, 15, 20, 35, 50, 75 and 100.** The official page shows stage 1 as "complete 1 hike or journey", and the other stage numbers follow the same idea: they're the number of hikes or journeys you've completed. Ask your leader how your group keeps count, and whether hikes from an earlier section count.
+@intro **Keep a hike log from the start.** The date, where you went, how long it took, what the purpose was and who you were with. It makes counting easy, and it's lovely to look back on at 50.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person, and that hiking can be adapted for everyone, for example with easy access routes and wheelchair-accessible routes. Talk with your leader about routes that work for you.
+@intro **Doing hills?** The [Hill Walker](hill-walker.html) guide covers hill routes, route cards and Terrain One. The [Navigator](navigator.html) guide covers maps, grid references and compasses. This page links to them rather than repeating them.
+
+@section what | What counts as a hike | Four hours, a purpose, and your leader agreeing it.
+
+@item 1 | Know what counts
+@todo for Scouts, each hike or journey must be at least four hours of activity and have a purpose that you agree with your leader.
+## The two rules
+- **Time:** at least four hours of activity for Scouts. (Squirrels need one hour, Beavers two, Cubs three, Explorers five.)
+- **Purpose:** a reason for the trip, agreed with your leader. "Walk from A to B" isn't much of a purpose. "Find the source of the stream", "visit the old mill and find out how it worked" or "survey the birds along the canal" is.
+## It doesn't have to be on foot
+The official page gives Scout examples that include:
+- a dusk-to-dawn hike
+- exploring a bridleway on horseback
+- an overnight expedition on foot
+- a trip down a river in an open canoe
+- a cycle ride
+- any other similar activity.
+Each of those activities has its own Scouts rules and permits. Your leader sorts that out. For bikes, see the [Cyclist](cyclist.html) guide.
+!play uk-ha-counts
+@discuss three hike purposes you'd like to try near where you live, and which would be best in winter.
+@src Scouts: Hikes Away staged badge | https://www.scouts.org.uk/staged-badges/hikes-away/
+
+@section plan | Plan the route | Before you set off.
+
+@item 2 | Plan a route that fits the group
+@todo plan each hike with your leader and group: where you'll go, how long it will take and how you'd cut it short.
+## Choose the route
+- Pick a route that suits the **season**, the **ground** and the **slowest person** in the group, not the fastest.
+- Plan an **escape route** or a shortcut for if someone gets tired, hurt or the weather turns.
+- Winter days are short. Start early so you finish in daylight.
+- For hills, route cards, timing rules and grid references, use the [Hill Walker](hill-walker.html) and [Navigator](navigator.html) guides.
+## Signs on the ground
+The Countryside Code explains the waymarks you'll see on posts and stiles:
+|Arrow or sign|Means|
+|Yellow arrow|Footpath (walkers)|
+|Blue arrow|Bridleway (walkers, horse riders and cyclists)|
+|Purple arrow|Restricted byway|
+|Red arrow|Byway open to all traffic|
+|Acorn|A National Trail|
+|Round brown symbol|Open Access land, where you can explore away from paths|
+## Tell someone
+- Leave your route, your start and finish, your expected time back and what to do if you're late with someone who isn't coming.
+- Scouts call this your group's **InTouch** system. Every Scout activity has to have one. Ask your leader how yours works.
+- Phone signal is patchy in lots of the countryside, and you may not see anyone else for hours.
+!play uk-ha-plan
+@show
+- Help plan at least one of your hikes from start to finish: the route, the purpose, the timing and an escape route. Show your plan to your leader before you go.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src Scouts POR: communication (InTouch) | https://scouts.org.uk/por/7-emergency-procedures/71-communication
+
+@section weather | Check the weather | And be ready to change your plan.
+
+@item 3 | Read the forecast and act on it
+@todo check the forecast before each hike and decide what it means for your route and kit.
+- Check the forecast before every trip, even a last-minute one. The Met Office says to do this whether it's planned or spur-of-the-moment.
+- High ground is different. The Met Office mountain forecast treats 300 metres and above as mountain weather, where wind, cold and snow can be much worse than in the valley.
+- Wind makes it feel colder. The mountain forecast gives a "feels like" temperature for that.
+- Low cloud can cut how far you can see to 50 metres or less, which makes finding the way hard.
+- If it's wet, think about what the ground will be like: muddy paths, slippery rocks, swollen streams.
+- Don't be afraid to turn back. The Countryside Code says so, and so does Ordnance Survey: be ready to turn back even if it's disappointing.
+!play uk-ha-weather
+@discuss a hike where the forecast changed your plans. What did you change, and was it the right call?
+@src Met Office: mountain forecast guide | https://weather.metoffice.gov.uk/guides/mountain/forecast
+@src Met Office: tips for getting out and about in winter | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/out-and-about/tips-for-getting-out-and-about-during-winter
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section kit | Kit | What to wear and carry for a four-hour hike.
+
+@item 4 | Pack the right kit
+@todo pack for each hike: clothes for the weather, food and water, and safety kit.
+## Wear
+- Comfortable boots or shoes with grip, worn in before the hike.
+- Layers you can add or take off, and good waterproofs.
+- A hat and gloves, even in summer if you're going somewhere high.
+## Carry
+- Enough food and water for the whole hike, plus a bit extra.
+- A map in a waterproof case, and a compass. A paper map needs no battery or signal.
+- A torch and a spare, and a whistle.
+- A charged phone (one per group at least), and maybe a power pack.
+- A small first aid kit and any medicines you need.
+- A watch for at least one person.
+- Spare layers and a hat and gloves.
+!play uk-ha-kit
+@show
+- Before a hike, lay out your kit and talk your leader through what each item is for.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+@src Met Office: tips for getting out and about in winter | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/out-and-about/tips-for-getting-out-and-about-during-winter
+
+@section code | The Countryside Code | Respect, protect, enjoy.
+
+@item 5 | Follow the Countryside Code
+@todo follow the Countryside Code on every hike.
+## Respect everyone
+- Leave gates and property as you find them. Use gates and stiles rather than climbing walls or fences.
+- Stick to marked paths unless there's wider access.
+- Give livestock, horses and wildlife plenty of room, and don't feed them.
+- On roads with no pavement, walk facing the traffic.
+- Say hello and share the space.
+## Protect the environment
+- Take all your litter home.
+- Only have fires and barbecues where signs say you can. Call 999 if you see a fire nobody is looking after.
+- Don't disturb wildlife, including ground-nesting birds, plants, trees, rocks or old ruins.
+- If there's a dog with you: keep it under control, on a lead near livestock, and bag and bin its poo.
+## Enjoy the outdoors
+- Plan ahead, check the weather and tell someone where you're going.
+- At the coast, check tide times so you don't get cut off.
+!play uk-ha-code
+@show
+- On a hike, point out to your leader one place where you followed the Code: a gate you closed, a path you kept to, or litter you carried home.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section together | Stay together, stay safe | Walking as a group.
+
+@item 6 | Look after the group
+@todo walk as a team: keep together, set the pace for the slowest person and look out for each other.
+- **The slowest person sets the pace.** Put them near the front, not trailing at the back.
+- **Take extra care** of the youngest, least experienced or most tired, especially going downhill.
+- **Count at every stop**, and wait at every junction until everyone is there.
+- **Eat and drink regularly**, before anyone feels empty.
+- **Watch for getting too cold**: shivering, tiredness, confusion, pale skin, or numb hands and feet. Stop, add layers, eat something and tell a leader.
+@discuss a time when someone in your group was struggling on a walk. What helped them?
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section wrong | If something goes wrong | Lost, hurt or caught out.
+
+@item 7 | Know what to do in an emergency
+@todo know what to do if you get lost, someone is hurt or the weather turns.
+## Lost or caught out
+- Tell your leader straight away. Don't keep walking and hope.
+- Use your escape route or turn back if the weather or the group isn't right. Your leader decides.
+- If you can't find the way and need help, call for it and stay where you are.
+## Someone hurt
+- Keep them warm and safe, and send for or call your leader.
+!911 or 112 and ask for the **Police**, then ask for **Mountain Rescue**. The Police alert them.
+- Have ready: where you are (a grid reference is best), what's wrong, the person's name and age, how many in your group and your phone number.
+- Stay where you are until the rescue team contacts you.
+## No signal?
+- Six long blasts on a whistle in a minute, then a one-minute pause, then again. A torch flashes the same signal at night.
+- If you have hearing or speech difficulties, register for emergencySMS in advance by texting **register** to 999.
+For more on hill emergencies, see the [Hill Walker](hill-walker.html) guide.
+!play uk-ha-story
+@show
+- Before a hike, tell your leader what you'd say on a 999 call from a spot on your route, and show the whistle signal.
+@src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
+
+@section log | Count and log | Keep track of your hikes.
+
+@item 8 | Keep a hike log
+@todo keep a record of every hike so you and your leader can count them for each stage.
+|Hike no.|Date|Where|Hours|Purpose|Who with|What I learnt|
+|1|...|...|...|...|...|...|
+- Note the purpose you agreed with your leader before you went.
+- Ask your leader to check each entry.
+@show
+- Keep the log going, and show it to your leader each time you reach the next stage: 1, 2, 5, 10, 15, 20, 35, 50, 75 and 100.
+@src Scouts: Hikes Away staged badge | https://www.scouts.org.uk/staged-badges/hikes-away/

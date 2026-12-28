@@ -1,0 +1,124 @@
+@badge athletics | Athletics | Warm up and cool down properly, know the safety rules for throwing and jumping, take part in six events and beat your own best, then find where to do athletics near you.
+@icon <circle cx="14.5" cy="4.5" r="1.8"/><path d="M13.5 7.5l-3 5 3.5 2.5-1.5 5.5"/><path d="M10.5 12.5L6 14"/><path d="M12.5 8.5l4.5 2.5 2-2"/><path d="M14 15l-6 5"/>
+@version Follows the Athletics activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active
+@card Warm up, stay safe in throws and jumps, try six events and improve, and find athletics near you.
+@official https://www.scouts.org.uk/scouts/activity-badges/athletics/
+@notice **What reading can't do for you.** The warm-ups, the events and the improving all happen for real, on a track, field or hall, with your leaders. Throwing events always need an adult in charge.
+@intro **You're racing yourself.** The badge doesn't ask you to win. It asks you to improve your distance or time over a few tries. Write every attempt down.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. If you have a disability or health condition, talk with your leader about which events and adjustments suit you.
+@intro **Want more?** The [Athletics Plus](https://www.scouts.org.uk/scouts/activity-badges/athletics-plus/) badge is a harder one: you compete in three events and score points against a chart for your age.
+
+@section 1 | Warm up and cool down | Two routines, and why they matter.
+
+@item 1a | Lead a warm-up
+@todo run through a warm-up that works all the main muscle groups, and explain why it matters.
+## Why warm up
+- It raises your heart rate and blood flow, so more oxygen gets to your muscles.
+- It gets your nerves and muscles working together, so you move more smoothly.
+- Moving stretches during the warm-up help your joints move through their full range.
+- The NHS says a proper warm-up helps prevent injury and makes exercise more effective.
+## An NHS warm-up (at least 6 minutes)
+1. **March on the spot** for 3 minutes, arms pumping.
+2. **Heel digs**: 60 in 60 seconds, heels forward one at a time.
+3. **Knee lifts**: 30 in 30 seconds, each knee up towards the opposite hand.
+4. **Shoulder rolls**: 2 sets of 10, forwards and backwards, while marching.
+5. **Knee bends**: 10, feet shoulder-width apart, going down no more than about 10 cm.
+NHS inform suggests around 10 minutes for a warm-up, mixing light jogging-type activity with moving stretches for the event you're about to do. Warm up for longer if you feel you need it.
+!never keep going if something hurts or you feel unwell. Stop and tell your leader.
+!play uk-at-warm
+@show
+- Lead your group through a warm-up that works the legs, arms, shoulders and body, then say why each part helps.
+- Practise it at home first so you can do it without notes.
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@item 1b | Lead a warm-down
+@todo run through a warm-down (cool-down) and explain why it matters.
+## Why cool down
+- It lets your heart rate come down gradually instead of all at once.
+- It starts your body's recovery.
+## How
+1. Keep moving but slow right down: a jog becomes a walk.
+2. Gently stretch each main muscle group: calves, thighs (front and back), hips, back, shoulders and arms.
+3. Hold each stretch for **10 to 15 seconds**. No bouncing.
+!play uk-at-when
+@show
+- After an athletics session, lead your group through a cool-down and stretch, and explain why it helps.
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@section 2 | Safety and clothing | Especially for throwing and jumping.
+
+@item 2 | Know the safety rules
+@todo talk about the safety rules in athletics, especially for throwing and jumping events, and explain the best clothing to wear.
+## Throwing (discus, shot, javelin, cricket ball)
+- Only throw when a competent adult is supervising.
+- Check the landing area is clear before **every** throw, and warn anyone nearby.
+- Never throw towards people, and never stand in front of a thrower.
+- Never turn your back on a throwing area.
+- Don't go to collect until everyone has thrown and the adult in charge says so.
+- Javelin: walk to collect it, come at it from the side, pull it upright then straight out, and carry it upright with the point down.
+- Discus: wait your turn behind the cage, never in it with the thrower.
+- Don't throw discus or javelin in bad light or fog.
+## Jumping
+- Runways and run-ups must be dry and clear. Never leave anything on them.
+- Put your markers at the side of the runway, not on it.
+- Only try the high jump "flop" onto a proper landing bed, with a coach in charge.
+## On the track
+- Look both ways before crossing the track. Runners can't stop instantly.
+- Don't cross the middle of the field while throws are happening. Walk round.
+- Run through the finish line. Don't dive at it.
+## What to wear
+- Comfortable sports clothes you can move freely in, and shoes that suit the surface.
+- Take off jewellery, or cover it if it can't come off.
+- Check your kit before every race, jump or throw.
+!play uk-at-safe
+@discuss which athletics event you think is most dangerous for people watching, and what rule keeps them safe.
+@src Athletics Northern Ireland: track and field safety for athletes | https://athleticsni.org/download/files/Info-Athlete-TrackFieldSafety.pdf
+
+@section 3 | Six events | At least one field, one track and one team event.
+
+@item 3 | Take part in six events and improve
+@todo take part in six athletics events, at least one from each of the three groups below, and improve your distance or time over several tries.
+|Field events|Track events|Team events|
+|Discus|100 m|4 x 100 m relay|
+|Shot put|200 m|Team assault course|
+|Throwing a cricket ball|400 m|Assisted blindfold race|
+|Javelin|800 m| |
+|High jump|1500 m| |
+|Long jump|100 m hurdles| |
+|Standing jump| | |
+|Sargent jump| | |
+## The Sargent jump
+It measures how high you can jump from standing still.
+1. Chalk your fingertips. Stand side-on to a wall, feet flat, and reach as high as you can. Mark the wall.
+2. Jump as high as you can from standing and touch the wall at the top. That makes a second mark.
+3. A partner measures the gap between the marks. Do three jumps.
+## Keep a record
+|Event|Try 1|Try 2|Try 3|Best|
+|Long jump|...|...|...|...|
+- Use the same tape, the same stopwatch and the same start each time, so you're comparing fairly.
+- Think about one thing to change on each try, like your take-off foot or your start.
+!play uk-at-events
+!play uk-at-quiz
+@show
+1. Warm up first, every time.
+2. Take part in six events, with at least one field, one track and one team event.
+3. Have a few tries at each and record your distance or time for every try, so your leader can see you improved.
+@src Scouts: Athletics activity badge | https://www.scouts.org.uk/scouts/activity-badges/athletics/
+@src Brian Mac Sports Coach: Sargent jump test | https://brianmac.co.uk/sgtjump.htm
+
+@section 4 | Athletics near you | Clubs and events.
+
+@item 4 | Find out how to do athletics locally
+@todo find out how to take part in athletics in your area, and explain it to your leader.
+- **Athletics clubs.** England Athletics has a "Find a Club" search for affiliated running and athletics clubs. Affiliated clubs meet its Club Standards, which include safeguarding and coaching quality. Other UK nations have their own bodies, such as Athletics Northern Ireland.
+- **Things to ask a club:** when they train, what it costs, and how they keep in touch with members.
+- **junior parkrun.** Free, timed 2 km events on Sunday mornings for ages 4 to 14.
+- **School and local sports centres** may run clubs or sports days too.
+@show
+- Find one club or event near you, then tell your leader where and when it happens, who it's for, what it costs and how to join.
+@src England Athletics: why join an affiliated running or athletics club | https://www.englandathletics.org/clubs-and-facilities/why-join-an-affiliated-running-or-athletics-club/
+@src Sport in Herts: junior parkrun | https://sportinherts.org.uk/junior-parkrun
+@src Athletics Northern Ireland: track and field safety for athletes | https://athleticsni.org/download/files/Info-Athlete-TrackFieldSafety.pdf

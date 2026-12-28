@@ -1,0 +1,128 @@
+@badge nights-away | Nights Away | How the 16 stages of the staged badge count your nights, from 1 to 200, and the skills that make every night a good one: packing, staying warm and dry, sleeping well, homesickness and keeping safe.
+@icon <path d="M15.5 4a6.5 6.5 0 1 0 4.5 11.2A7.5 7.5 0 0 1 15.5 4z"/><path d="M3 20.5l5-8 5 8zM8 12.5v8"/>
+@version Follows the Nights Away staged badge pages on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@staged 1 to 200 nights
+@card Count your nights from 1 to 200, and learn to pack, keep warm, sleep well and handle homesickness.
+@official https://www.scouts.org.uk/staged-badges/nights-away/
+@notice **The nights themselves happen with your Scout group.** This page helps you get ready. Follow your leaders, your kit list and the rules of the place you're staying.
+@intro **Staged badges can be done in any section.** Nights Away is one of the simplest badges to understand and one of the longest to finish: you earn it by spending nights away at Scouting activities, and the stages go up as your total grows.
+@intro **A night away doesn't have to be in a tent.** The official page says you could sleep in your meeting place, in a lodge a bit further from home, or even in a museum.
+@intro **Keep a list from your first night.** Write down the date, the place and where you slept. It helps for this badge and for others that count nights, like the [Camper guide](camper.html).
+@intro **If something makes nights away harder for you,** like a health condition, a disability, bed-wetting, an allergy or worries about sleeping away, tell your leader before you go. The official page says the badge can be adapted to suit each young person, and leaders can plan things like who shares your tent.
+
+@section 1 | How the stages work | Sixteen stages, from 1 night to 200.
+
+@item 1 | Counting your nights
+@todo spend nights away at Scouting activities. Each stage is a total number of nights.
+| Stage | Nights away in total |
+| 1 | 1 |
+| 2 | 2 |
+| 3 | 3 |
+| 4 | 4 |
+| 5 | 5 |
+| 6 | 10 |
+| 7 | 15 |
+| 8 | 20 |
+| 9 | 35 |
+| 10 | 50 |
+| 11 | 75 |
+| 12 | 100 |
+| 13 | 125 |
+| 14 | 150 |
+| 15 | 175 |
+| 16 | 200 |
+- The official pages label each stage by its number of nights.
+- **Nights from earlier stages count towards your total.** You don't start again at zero.
+- Count nights, not days. A Friday to Sunday camp is 2 nights.
+- Nights count when they're at a Scouting activity. If you're not sure whether a night counts, ask your leader.
+!play uk-na-count
+@show
+- Spend your nights away with your Scout group, with your leaders there.
+- Keep your list up to date after every trip, and show it to your leader when you reach a new total.
+@src Scouts: Nights Away staged badge | https://www.scouts.org.uk/staged-badges/nights-away/
+@src Scouts: Nights Away stage 1 | https://www.scouts.org.uk/staged-badges/nights-away/stage-1
+@src Scouts: Nights Away stage 6 (earlier nights count) | https://www.scouts.org.uk/staged-badges/nights-away/stage-6
+
+@section 2 | Before you go | Packing well makes the whole trip easier.
+
+@item 2a | Packing your bag
+@todo pack your own kit for a night away, using your group's kit list.
+Pack it yourself, so you know where everything is. Your group's kit list comes first: use it and tick things off.
+## What a kit list usually has
+- A sleeping bag (or a duvet indoors) and a roll mat or sleeping mat.
+- Nightwear and warm socks for sleeping in.
+- A waterproof jacket and waterproof trousers.
+- Two pairs of trainers or shoes: one for muddy activities and one to stay dry.
+- A wash bag: soap, toothbrush, toothpaste, face cloth, comb or hairbrush.
+- A torch or head torch, with spare batteries.
+- A reusable water bottle, and eating kit in a cloth bag.
+- A labelled bin bag for wet or muddy clothes.
+## How to pack it
+- **Label everything** with your name.
+- Very few rucksacks are fully waterproof. Use a rucksack liner, dry bag or clean rubble sack inside.
+- Things you'll need least go at the bottom. Waterproofs go at the top, ready to grab.
+- Try it on before you go. If it's too heavy, take something out or move things round.
+## Leave at home
+- Phones, tablets, games consoles, jewellery and anything precious or expensive. They can get lost or broken.
+- Aerosols. They can set off asthma or smoke alarms.
+- Medicines from home like paracetamol. Any medicine you need goes to your leaders, labelled. They look after it.
+- Jeans for activities. They get heavy and cold when wet.
+!play uk-na-pack
+@show
+- Pack your own bag for your next night away, from the kit list, then check it against the list again.
+- Practise rolling up your sleeping mat and stuffing your sleeping bag back into its bag at home.
+@src Scouts: advice for writing a kit list | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
+@src Scouts: packing tips and kit guidance | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/packing-tips-kit-guidance-and-looking-after-equipment/
+@src Scouts: help young people prepare for their first camp | https://scouts.org.uk/news/2023/april/nights-away-prepare-your-child-for-their-first-camp
+
+@item 2b | Practise before you go
+@todo get ready for the things you'll do on your own.
+- Washing your face, brushing your teeth and hair, and getting dressed without help.
+- Rolling your mat and packing your sleeping bag away.
+- Putting up a tent: try it in a garden, a park or even a living room.
+- Ask what will happen: where you'll sleep, who with, and when meals are. Knowing makes it feel less strange.
+For pitching tents, choosing a pitch and camp cooking, see the [Camper guide](camper.html).
+@show
+- Do your morning routine on your own for a few days before the trip.
+- If you can, have a practice night away at a trusted relative's or friend's house.
+@src Scouts: help young people prepare for their first camp | https://scouts.org.uk/news/2023/april/nights-away-prepare-your-child-for-their-first-camp
+
+@section 3 | While you're away | Warm, dry, safe, and happy to be there.
+
+@item 3a | Staying warm and dry at night
+@todo know how to keep warm and dry through the night.
+- Bring **more spare layers for bed than you think you'll need.**
+- Sleep on a proper mat. Cold and damp come up from the ground. A yoga mat isn't enough for camping.
+- Use a sleeping bag made for the time of year. Bags are rated for different seasons and temperatures.
+- Wear dry nightwear and warm socks to bed. Keep wet clothes in their bin bag, out of your sleeping bag.
+- Leave wet boots and waterproofs in the porch, away from your sleeping bag.
+- **Never heat a tent with a stove, a barbecue or a gas heater.** They give off carbon monoxide, which can kill. Add layers or a warmer sleeping bag instead.
+!play uk-na-warm
+@src Scouts: packing tips and kit guidance | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/packing-tips-kit-guidance-and-looking-after-equipment/
+@src Scouts: advice for writing a kit list | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
+
+@item 3b | Homesickness
+@todo know what homesickness is and what helps.
+Homesickness means feeling sad to be away from home and your usual routine. It's different from feeling physically ill, and lots of people feel it, especially on their first trip.
+- **Talk to a leader.** That's what they're there for, day or night.
+- **Get stuck in.** Joining in the activities is the best way to enjoy it, and the trip is short.
+- Remember why you came, and what's next on the programme.
+- Look out for friends who seem quiet. A chat or an invitation to join in can make their night.
+!play uk-na-homesick
+@q It's your first night in a hut with your Troop. You can't sleep and you miss home. What can you do?
+@a Talk to a leader, even quietly in the night. Tell yourself it's normal and it passes. In the morning, get stuck into the activities.
+@src Scouts: help young people prepare for their first camp | https://scouts.org.uk/news/2023/april/nights-away-prepare-your-child-for-their-first-camp
+
+@item 3c | Keeping safe
+@todo know the safety habits that matter on every night away.
+- Keep your torch where you can find it in the dark.
+- Tell a leader if you feel unwell, get hurt, or anything worries you, at any time.
+- Hand any medicine to your leaders, labelled.
+- Know where the leaders sleep, where the first aid kit is, and what the fire plan is.
+- Never use a stove, heater or barbecue inside a tent.
+- If anyone feels unwell after a stove or heater has been used nearby, get everyone out into fresh air and wake a leader.
+!911 if anyone is seriously ill or hurt and a leader isn't with you.
+@src Scouts: packing tips and kit guidance (carbon monoxide) | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/packing-tips-kit-guidance-and-looking-after-equipment/
+@src Scouts: advice for writing a kit list (medicines) | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
