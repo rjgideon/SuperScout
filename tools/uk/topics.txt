@@ -177,6 +177,8 @@ explorers-problem-solver: science team
 explorers-sports-and-fitness: fitness
 explorers-try-new-things: team
 explorers-camper: camping food
+explorers-joining-in: world
+explorers-youshape: team
 explorers-earth-tribe: nature world
 explorers-explorer-belt: world hiking
 explorers-membership: world

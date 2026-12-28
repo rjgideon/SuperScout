@@ -1,0 +1,30 @@
+@badge explorers-youshape | YouShape Award | Pick one thing to change, improve or deliver for Explorers in your District, agree it with a leader, and make it happen.
+@uksection explorers
+@award other
+@icon <path d="M4 20l4-1 11-11-3-3L5 16zM14 7l3 3"/>
+@version Follows the Explorers YouShape Award central badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Choose one goal for Explorers in your District, then deliver it.
+@official https://scouts.org.uk/explorers/awards/youshape-award-central-badge
+@intro **YouShape is about Explorers shaping their own programme.** This guide covers the central badge, which is one goal agreed with a leader.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Your goal | Agree it, then deliver it.
+
+@item 1 | Agree a goal
+@todo with a leader, choose one thing to change, improve or deliver for Explorers in your District.
+The official page says the goal can be:
+- learning or teaching a new skill
+- building on a talent or interest you already have
+- changing something about how Explorers runs
+A good goal is specific, has a date, and other Explorers would notice it.
+!play uk-ex-ys-goal
+@src Scouts: Explorers YouShape Award central badge | https://scouts.org.uk/explorers/awards/youshape-award-central-badge
+
+@item 2 | Make it happen
+@todo deliver your goal.
+- Break it into steps, and check in with your leader as you go.
+@show
+- Deliver your goal and show your leader what changed.
+@src Scouts: Explorers YouShape Award central badge | https://scouts.org.uk/explorers/awards/youshape-award-central-badge

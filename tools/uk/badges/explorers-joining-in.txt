@@ -1,0 +1,20 @@
+@badge explorers-joining-in | Joining In Award | A numbered badge for every year you've been in Scouts, counted from the day you first joined.
+@uksection explorers
+@award other
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/>
+@version Follows the Explorers Joining In Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card A numbered badge for each year you've been in Scouts.
+@official https://www.scouts.org.uk/explorers/awards/joining-in/
+@intro **This award counts time, not tasks.** You get a new badge every 12 months from when you first joined Scouts, in any section.
+@intro **The numbers carry on.** If you were a Cub or a Scout before, your Explorer badges keep counting from your earlier ones. The badges belong to Scouts as a whole, not to one section.
+
+@section 1 | One part | Keep coming.
+
+@item 1 | A year of Scouting
+@todo be a member of Scouts for another 12 months, counted from when you first joined.
+- In Explorers you can get up to four of these, one for each year.
+- Tell your leader if you joined Scouts in an earlier section, so they number your badge correctly.
+!play uk-ex-join-count
+@src Scouts: Explorers Joining In Award | https://www.scouts.org.uk/explorers/awards/joining-in/
