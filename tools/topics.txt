@@ -571,3 +571,15 @@ ph-comp: crafts
 ph-click: crafts science
 ph-crop: crafts computers
 ph-story: crafts
+sg-rules: sports emergency
+sg-sports: sports
+sg-parts: sports tools
+sg-shell: sports
+sg-gauge: sports
+sg-fail: sports emergency
+sg-fund: sports
+ar-elements: crafts
+ar-color: crafts science
+ar-principles: crafts
+ar-focus: crafts
+ar-media: crafts

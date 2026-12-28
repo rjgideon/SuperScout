@@ -1,0 +1,92 @@
+@badge art | Art | What art is and why it matters, the seven elements of art, the six principles of design, color mixing, nine media, a project of your own, a visit to see art, and careers.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group life
+@card Mix paints on a color wheel, match pictures to the elements and principles of design, and place a subject where the eye goes first.
+@official https://www.scouting.org/merit-badges/art/
+@notice Checked December 28, 2026 against Scouting America's Art page and Scoutmaster Bucky's copy of the current requirements, which agree, and the 2025 printing of the Art pamphlet. Fixatives and oil-painting solvents give off fumes: use them outdoors or with plenty of fresh air, with an adult's OK.
+@intro Art is how people have shown what they see, feel and imagine since the first handprints on cave walls. You don't need to be “good at art” to earn this badge. You need to look closely, try things and talk about what you made. You'll learn the building blocks artists use, mix colors, try four different media, make something of your own and go see what other artists have made.
+
+@section 1 | What art is | Talk it over with your counselor.
+
+@item 1a-c | Art and you
+@todo discuss with your counselor (a) what art is, including the different forms art can take; (b) the importance of art to humankind; (c) what art means to you and how it can make you feel.
+**What art is:** something made to show an idea, a feeling or beauty. The **fine arts** include drawing, painting, sculpture, printmaking and photography. Architecture, furniture, pottery, weaving, fashion and product design are art too, where usefulness comes first.
+**Why it matters:** art records how people lived long before writing, and every culture makes it. It tells stories, honors people and places, sells products, and lets us see the world through someone else's eyes.
+**What it means to you:** think of a picture, building or design that made you feel something: calm, excited, sad or curious. Why did it? That's a good start for the talk.
+
+@section 2 | The elements of art | Seven building blocks.
+
+@item 2 | The seven elements
+@todo discuss with your counselor the elements of art (line, value, shape, form, space, color and texture), and show examples of each.
+|Element|What it is|
+|**Line**|A mark that moves: straight, curved, zigzag, thick or thin. A row of things can make an implied line your eye follows|
+|**Value**|How light or dark something is. Shading from light to dark makes things look round|
+|**Shape**|A flat area with length and width: geometric like a square, or free-form like a puddle|
+|**Form**|Something with depth too: a cube, sphere, cone, cylinder, pyramid or prism, real or drawn to look solid|
+|**Space**|The area in and around things. Positive space is the object; negative space is the empty part around it|
+|**Color**|Hue (red, blue), value (light or dark) and intensity (bright or dull)|
+|**Texture**|How a surface feels, or looks like it would feel: rough bark, smooth glass|
+**The color wheel:** the **primary** colors red, yellow and blue can't be mixed from other paints. Mix two primaries to get a **secondary**: orange, green or violet. Mix a primary with the secondary beside it for a **tertiary**, like red-orange. Add white for a **tint**, black for a **shade**. Colors straight across the wheel are **complements**: side by side they make each other pop, and mixed together they turn dull and grayish.
+!play ar-elements
+!play ar-color
+@show
+- Find or make an example of each element and show your counselor.
+
+@section 3 | The principles of design | How the elements are put together.
+
+@item 3 | The six principles
+@todo discuss with your counselor the principles of design (rhythm, balance, proportion, variety, emphasis and unity).
+|Principle|What it means|
+|**Rhythm**|Repeating something, like fence posts or waves, to make the eye move. Even spacing feels calm; uneven spacing feels lively|
+|**Balance**|How the visual weight is spread. Symmetrical balance mirrors both sides; asymmetrical balance evens out different things, like a big shape and a few small ones|
+|**Proportion**|The size of parts compared with each other and the whole. An adult is about seven and a half heads tall|
+|**Variety**|Differences that keep it interesting: one red dot among gray ones|
+|**Emphasis**|The part your eye goes to first, the focal point. Placing it on a third line, off center, often works best|
+|**Unity**|Everything belongs together and nothing looks out of place|
+!play ar-principles
+!play ar-focus
+
+@section 4 | Media | One subject, four ways.
+
+@item 4 | Four media
+@todo render a subject of your choice in FOUR of these ways: pen and ink, watercolors, pencil, pastels, oil paints, tempera, acrylics, charcoal, computer drawing or painting.
+|Medium|Good to know|
+|**Pen and ink**|Can't be erased, so sketch lightly in pencil first. Dip pens make thick and thin lines with pressure|
+|**Watercolor**|See-through paint. Work light to dark, and leave the paper white for the lightest parts. Colors dry lighter|
+|**Pencil**|H pencils are hard and light, B pencils soft and dark. HB is in the middle|
+|**Pastels**|Sticks of pure color that blend with a finger. Spray fixative, outdoors, to stop smudging|
+|**Oil paints**|Dry slowly, so you can keep working. Clean brushes with solvent, with lots of fresh air|
+|**Tempera**|Water-based poster paint that covers well and dries fast|
+|**Acrylics**|Dry fast and hard, and clean up with water while wet|
+|**Charcoal**|Soft and smudgy, great for dark values. A kneaded eraser lifts out highlights|
+|**Computer**|Drawing or painting apps, best with a stylus. Layers let you try things without ruining what's there|
+**Tip:** pick a simple subject you like, such as your hiking boot, a pinecone or a pet, and keep it the same for all four, so you can see what each medium does differently.
+!play ar-media
+@show
+- Make your four pictures and show them to your counselor.
+
+@section 5 | A project | Do ONE.
+
+@item 5a-c | Design, story or logo
+@todo do ONE of the following: (a) design something useful, make a sketch or model, and with your counselor's approval create a promotional piece for it using one or more pictures; (b) tell a story with one or more pictures, or with a 3-D rendering; (c) design a logo, share it with your counselor and explain its significance, then, with your parent's or guardian's permission and your counselor's approval, put it on Scout equipment, furniture, ceramics or fabric.
+- **Something useful:** a camp gadget, a better water bottle, a gear rack. Sketch it from a few angles, then make a poster or ad that shows why someone would want it.
+- **A story:** a comic strip, a single picture full of story, or a diorama.
+- **A logo:** for your patrol, troop or a pretend business. Simple logos work best: they should still read when tiny. Then paint it on a patrol box, print it on a shirt or put it on a mug.
+@show
+- Make your project and share it with your counselor.
+
+@section 6 | See some art | A visit.
+
+@item 6 | Visit
+@todo with your parent's or guardian's permission and your counselor's approval, visit a museum, art exhibit, art gallery, artists' co-op or artist's workshop. Find out about the art displayed or created there, and discuss what you learned with your counselor.
+**Questions to take along:** Which piece did you stop at first, and why? What did the artist use: which medium, which colors? Where does your eye go first? What do you think the artist wanted you to feel? Many museums are free on certain days, and many artists are happy to talk about their work.
+@show
+- Visit with your parent's or guardian's permission, and talk about it with your counselor.
+
+@section 7 | Careers | Where art leads.
+
+@item 7 | Careers
+@todo find out about three career opportunities in art. Pick one and find out the education, training and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
+Artists work as illustrators, graphic designers, animators, cartoonists, medical illustrators, architects, interior and industrial designers, game and film artists, art teachers, museum curators and fine artists who sell their own work. Many have a college art degree; others learn through art school programs, apprenticeships and building a portfolio of their best work.

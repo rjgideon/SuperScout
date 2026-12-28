@@ -60,7 +60,8 @@
   var RIFLE_STOCK = "M8 12L200 9Q218 7 230 5V4H356V5L560 7Q574 10 570 18Q565 25 550 25L322 34L264 38Q250 42 246 56Q241 74 242 84L216 88Q210 72 196 60L10 90Z";
   function rifle(hi) {
     function on(k, base) { return hi === k ? "#F2C14E" : base; }
-    var s = '<path d="' + RIFLE_STOCK + '" fill="' + on("stock", "#A0673F") + '" stroke="#1B1F1D" stroke-width="3" stroke-linejoin="round"/><path d="M2 11L10 11L12 90L3 90Z" fill="#2B3238"/>';
+    var s = hi === "action" ? '<rect x="206" y="-24" width="162" height="62" rx="16" fill="#F2C14E" opacity=".55"/>' : hi === "barrel" ? '<rect x="346" y="-26" width="360" height="40" rx="14" fill="#F2C14E" opacity=".55"/>' : "";
+    s += '<path d="' + RIFLE_STOCK + '" fill="' + on("stock", "#A0673F") + '" stroke="#1B1F1D" stroke-width="3" stroke-linejoin="round"/><path d="M2 11L10 11L12 90L3 90Z" fill="#2B3238"/>';
     s += '<rect x="216" y="-8" width="14" height="13" rx="4" fill="' + on("action", "#2B3238") + '" stroke="#1B1F1D" stroke-width="2"/>';
     s += '<rect x="228" y="-11" width="128" height="16" rx="7" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="3"/><path d="M300 -9h36v7h-36z" fill="#2B3238"/>';
     s += '<path d="M262 -2L272 22" stroke="' + on("action", "#56616B") + '" stroke-width="7" stroke-linecap="round"/><circle cx="273" cy="26" r="8" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="2"/>';

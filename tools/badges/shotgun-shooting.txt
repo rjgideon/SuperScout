@@ -1,0 +1,165 @@
+@badge shotgun-shooting | Shotgun Shooting | Safe gun handling, laws and hunting, shotgun sports, the parts of a shotgun and its shells, gauges, failures to fire, range commands, cleaning, and breaking clay targets.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Name a shotgun's parts and a shell's insides, rank the gauges by bore size, handle a dud the safe way and tell trap from skeet.
+@official https://www.scouting.org/merit-badges/shotgun-shooting/
+@notice Checked December 28, 2026 against Scouting America's Shotgun Shooting page and Scoutmaster Bucky's copy of the current requirements, which agree, and the 2025 printing of the Shotgun Shooting pamphlet. All shooting for requirement 2 happens at a nationally approved camp or a commercial range, under a certified NRA Shotgun Instructor and a certified range safety officer. Never practice any of it on your own.
+@intro A rifle shoots one bullet at a still target. A shotgun throws a cloud of small pellets at a target that flies: a clay disk sailing across the sky. You don't aim a shotgun so much as point it, with your eyes on the target and the gun moving with it. You'll learn the same safety rules every gun shares, then the shotgun, its shells and gauges, the range, and the fundamentals that break clays. Most Scouts earn this badge at summer camp.
+
+@section 1 | Safety, laws and sports | Required of everyone.
+
+@item 1a | Projectiles
+@todo explain what a projectile is, and why devices that shoot projectiles at high speed need care and respect and should be used only in approved locations.
+A **projectile** is anything sent flying through the air. A shotgun shell sends hundreds of small lead or steel **pellets** (shot) out at once, and they keep flying for a few hundred yards before they fall. Nobody can call a shot back. That's why shotguns are fired only on a range built for it, with a clear area downrange where the shot falls, someone in charge and everyone following the same commands.
+
+@item 1b | Safe gun handling
+@todo explain the basic safe gun-handling rules that apply to every firearm.
+Three rules hold every time, anywhere, with every kind of gun:
+1. **Always keep the gun pointed in a safe direction.** Safe means that if it fired, nobody would be hurt and nothing would be damaged.
+2. **Always keep your finger off the trigger until you're ready to shoot.** Rest it straight along the side of the receiver.
+3. **Always keep the gun unloaded until you're ready to use it.** Open the action and look into the chamber, and the magazine on a pump or semiautomatic.
+On a shotgun range, carry the gun with the action open, and a break-action gun broken open over your arm.
+!play sg-rules
+@src Scouting America: Shotgun Shooting merit badge pamphlet, 2025 printing (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/shotgun-shooting/shotgun-shooting-pamphlet.pdf
+
+@item 1c | A friend asks to see a gun
+@todo describe how you would react if a friend visiting your home asked to see your or your family's firearm.
+Say no, even if you know where one is. Guns at home should be locked away where visitors and children can't reach them, and only the adult who owns a gun decides when it comes out. If a friend keeps pushing, change the subject or go somewhere else, and tell an adult.
+If you ever find a gun where it shouldn't be: **don't touch it, leave the room and tell an adult right away.**
+!play rs-friend
+
+@item 1d | Eye and hearing protection
+@todo explain the need for, types of and use of eye and hearing protection.
+- **Eyes:** shooting glasses with shatter-resistant lenses, worn by everyone on the line. Bits of broken clay, unburned powder and pellets that bounce back can all reach your eyes.
+- **Ears:** a shotgun is loud enough to damage hearing for good, even outdoors. Use foam **ear plugs** rolled thin and pushed in, or **ear muffs**, or both.
+
+@item 1e | Gun laws where you live
+@todo explain the main points of the laws for owning and using guns in your community and state.
+Laws differ by state, county and city, so look up your own with your counselor. Things to check:
+- The minimum age to own, buy or carry a shotgun, and to use one with or without an adult.
+- How guns must be stored, and how they must be carried in a car.
+- Where shooting is allowed.
+Your state's wildlife agency and its hunter education course are good places to start.
+
+@item 1f | Hunting and wildlife
+@todo explain how hunting is related to the wise use of renewable wildlife resources.
+Wildlife is **renewable**: most game birds and animals have more young each year than the land can feed through winter. State wildlife agencies count populations and set seasons and limits so that hunters take part of that surplus and the population stays healthy. Money from hunting licenses, duck stamps and a federal tax on guns and ammunition pays for much of the habitat and research that help all wildlife, hunted or not.
+Not every Scout hunts, and this badge doesn't ask you to.
+@src U.S. Fish and Wildlife Service: Wildlife and Sport Fish Restoration Program | https://www.fws.gov/program/wildlife-and-sport-fish-restoration
+
+@item 1g | Hunter education and hunting laws
+@todo complete a state hunter education course, or obtain a copy of your state's hunting laws, then (1) explain the main points of your state's hunting laws, including any special laws on the use of guns and ammunition, and (2) list the kinds of wildlife that can be legally hunted in your state.
+Every state's wildlife agency publishes its hunting rules each year, usually as a free guide online. Look for:
+- Who needs a license, and when hunter education is required.
+- Seasons, bag limits and legal hours.
+- Shotgun rules: many states require **nontoxic shot** (like steel) for ducks and geese, and limit how many shells a gun may hold while hunting waterfowl.
+- Blaze orange clothing, and the list of game birds and animals.
+
+@item 1h | Shooting hygiene
+@todo explain to your counselor the proper hygiene guidelines to follow while shooting.
+Shot and primers contain **lead**, and lead dust gets on your hands, face and clothes. So:
+- Don't eat, drink or put your hands near your mouth while shooting.
+- Wash your hands and face afterward, before you eat.
+- After a long session, change your clothes and wash them separately.
+
+@item 1i | Shotgun sports
+@todo list and explain three shotgun sports. Identify places in your community where you could shoot these sports, and explain how you could join or take part in range and target activities.
+|Sport|How it works|
+|**Trap**|Five shooters stand in a row 16 yards or more behind one trap house. Targets fly away from you at different angles. Five shots from each station make a round of 25|
+|**Skeet**|Two houses, a high house and a low house, throw targets across a half circle of 8 stations. You shoot single targets and pairs (doubles), from different angles, 25 to a round|
+|**Sporting clays**|A walk through woods and fields, like golf with a shotgun. Each stand throws targets that copy game: rabbits rolling on the ground, birds flushing, ducks dropping. Usually 50 or 100 targets|
+Places to shoot: your council's camps, 4-H shooting sports, local gun clubs with youth programs, and the Scholastic Clay Target Program, a youth trap, skeet and sporting clays league.
+!play sg-sports
+
+@item 1j | Where to learn more
+@todo discuss with your counselor a list of sources you could contact for information on firearms and their use.
+Good sources include the NRA's training and youth programs, the Amateur Trapshooting Association, the National Skeet Shooting Association and National Sporting Clays Association, USA Shooting, 4-H Shooting Sports and your state's hunter education program.
+
+@section 2 | On the range | Complete ONE option, under a certified NRA Shotgun Instructor and range safety officer.
+
+@item A1-2 | The shotgun, storing and handling it
+@todo Option A, modern shotshell: (1) identify and explain the principal parts of a shotgun, the action types and how they function; (2) identify and demonstrate the rules for safely storing and handling a shotgun.
+!html <figure class="fig"><img src="assets/fig/shotgun-parts.svg" alt="A pump-action shotgun with its parts labeled: butt pad, stock, comb, grip, trigger and guard, safety, receiver, forearm, magazine tube, barrel, rib, bead and muzzle" loading="lazy"><figcaption>Every shotgun has a stock, an action and a barrel. This one is a pump.</figcaption></figure>
+|Action|How it works|
+|**Pump**|Slide the forearm back to open the action and throw out the empty shell, and forward to load the next one and close it|
+|**Hinge (break action)**|A lever lets the barrel tip down on a hinge to load. With two barrels, they sit side by side or one over the other (over-and-under)|
+|**Semiautomatic**|Gas from each shot works the action and loads the next shell, which softens the kick|
+**Storing:** unloaded, locked in a safe or cabinet or with a cable lock, with ammunition locked away separately.
+**Handling:** the three rules, plus: action open whenever you're not on the line ready to shoot, and look in the chamber and magazine before you hand it to anyone.
+!play sg-parts
+@show
+- On the range, point out the parts of the shotgun you'll shoot and show how to carry, store and hand it over safely.
+
+@item A3-4 | Shells and gauges
+@todo (3) identify the parts of a shotgun shell and their functions; (4) identify the various shotgun gauges and explain which one you would choose for a particular use and why.
+!html <figure class="fig"><img src="assets/fig/shotgun-shell.svg" alt="A shotgun shell cut in half showing the brass head, primer, powder, wad and shot inside the plastic hull, and the gauges from 10 to 28 and .410 drawn as circles to scale" loading="lazy"><figcaption>The smaller the gauge number, the bigger the bore. The .410 is measured a different way.</figcaption></figure>
+- **Case (hull):** plastic or paper with a brass-colored metal head, holding everything together.
+- **Primer:** in the middle of the base. The firing pin strikes it and it sparks.
+- **Powder:** burns into gas that pushes everything out.
+- **Wad:** a plastic cup that seals the gas behind the shot and keeps the shot together down the barrel.
+- **Shot:** the pellets, usually lead, or steel where the law requires it. Target loads use small shot, like size 7½ or 8.
+**Gauge** is an old way of measuring the bore: the number of lead balls the size of the bore it takes to make a pound. So a **12 gauge** bore fits a ball of 1/12 pound, and a **20 gauge** is smaller. The common gauges are 10, 12, 16, 20 and 28. The **.410** is the odd one out: it's measured in inches, 410 thousandths of an inch.
+**Choosing:** 12 gauge is the most common for trap, skeet and hunting. A 20 gauge kicks less and suits many young shooters. The .410 holds so little shot that it's actually harder to hit with.
+!play sg-shell
+!play sg-gauge
+
+@item A5 | Misfire, hangfire and squib
+@todo (5) identify the causes of a shotgun failing to fire; explain the procedures for a misfire, hangfire and squib fire, and demonstrate the preventive measures and responses for each.
+|Problem|What happens|What to do|
+|**Misfire**|You pull the trigger and nothing happens|Keep the muzzle downrange for at least **30 seconds**, then open the action carefully and raise your hand|
+|**Hangfire**|A delay, then it fires|The same: you can't tell a misfire from a hangfire until the wait is over, so always wait|
+|**Squib**|A weak pop and little kick. The wad or shot may be stuck in the barrel|Stop. Don't fire again. Unload, keep it pointed downrange and raise your hand. A stuck wad is pushed out from the muzzle end with a rod, never by looking down the barrel|
+**Prevent them:** use only factory ammunition of the right gauge and length for your gun, keep it dry, and keep the gun clean.
+!play sg-fail
+
+@item A6 | On the range
+@todo (6) demonstrate the knowledge, skills and attitude needed to safely shoot on a range, including following range procedures and commands.
+- Eye and ear protection on before you step to the line.
+- Carry the gun with the action open, and load only at your station, only when told.
+- Load only when told, usually **one shell at a time**, when it's your turn to shoot.
+- Call **“Pull!”** when you're ready, and the trapper throws the target.
+- Anyone who sees danger calls **“Cease fire!”** and everyone stops, unloads and opens their action.
+- Keep the muzzle pointed downrange and your finger off the trigger until the target is flying.
+!play sg-fund
+
+@item A7-8 | Cleaning
+@todo (7) explain the basic safety rules for cleaning a shotgun, and identify the materials needed; (8) demonstrate how to properly and safely clean a shotgun.
+**Safety first:** check that it's unloaded, twice, and keep ammunition out of the room. Clean in good light with fresh air.
+**Materials:** a cleaning rod and brush or a pull-through cord, cloth patches, bore solvent, light gun oil, a soft cloth and a small brush.
+**Steps:** scrub the bore with solvent, then push dry patches through until one comes out clean. Wipe the outside and the moving parts. Check that nothing is loose. Put a thin coat of oil on the metal, keeping it off the wood.
+@show
+- Clean a shotgun for your counselor.
+
+@item A9 | Choosing a shotgun
+@todo (9) discuss what you would consider when selecting a shotgun.
+- **What it's for:** trap, skeet, sporting clays or hunting.
+- **Fit:** the length of the stock should let you mount it smoothly to your cheek and shoulder. Youth models have shorter stocks.
+- **Gauge:** how much kick you can take, and the shells you'll need.
+- **Action:** a single-shot or over-and-under is simple to check and load; a semiautomatic softens recoil.
+- **Choke:** how tight the pattern is. Many guns take screw-in chokes so you can change it.
+
+@item A10 | Break some targets
+@todo (10) shoot a moving target using the four fundamentals of shotgun shooting (position, mount, vision and movement): hit at least 12 of 25 targets in each of two 25-target groups, with a minimum of 50 shots fired.
+|Fundamental|What it means|
+|**Position**|Feet about shoulder width, weight a little forward on the front foot, facing where you'll break the target|
+|**Mount**|Bring the gun up to your cheek and shoulder the same way every time, so your eye looks straight down the rib|
+|**Vision**|Eyes on the target, not the gun. Both eyes open if you can. This is the most important one|
+|**Movement**|Move the gun with the target, smoothly, and keep it moving after the shot (follow-through)|
+**Eye dominance:** hold your hands out together with a small gap and, with both eyes open, look at something far away through the gap. Bring your hands slowly to your face: the gap lands on your dominant eye. Shoot from that shoulder if you can.
+On a trap field you shoot from station 3 with straightaway targets; on skeet, from station 7 low house. Shells are factory loads in 12, 16 or 20 gauge.
+@show
+- Shoot two rounds of 25 with your instructor, breaking at least 12 in each.
+
+@item B | Option B: muzzleloading shotgun
+@todo Option B: muzzleloading shotgun history, parts, storage and handling, black powder grades and storage, loads and loading, failures to fire, range procedures, cleaning and selection, and hitting at least 5 of 15 targets in each of two groups of 15.
+A **muzzleloading shotgun** is loaded from the front: a measured charge of **black powder** (or an approved substitute) poured down the barrel, then over-powder wads, the shot and an over-shot card, each pushed down with a ramrod. A percussion cap on the nipple fires it. Black powder comes in grades by grain size, from coarse to fine, and only the grades your instructor names go in your gun. It's stored in its original container, away from heat and sparks. Your instructor teaches the loading steps, which are done exactly the same way every time, with the muzzle pointed safely away from you. Matchlocks, wheellocks and flintlocks aren't used for this badge.
+@show
+- Work through Option B with a certified muzzleloading shotgun instructor.
+
+@section 3 | Where it leads | A career or a hobby.
+
+@item 3 | Careers and hobbies
+@todo identify how you could apply the safe and responsible firearm skills and knowledge from this merit badge to a career or a personal hobby. Research the training, experience, expenses and organizations involved, discuss your findings with your counselor, and share your short-term and long-term goals.
+Careers that use these skills include shooting sports instructor or range officer, wildlife officer or biologist, gunsmith, hunting or fishing guide, and law enforcement. As a hobby, a youth trap or skeet league is a good start: think about the cost of shells, targets and range fees, and whether to borrow, rent or buy a gun.
