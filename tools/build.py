@@ -6,6 +6,7 @@ Run from the repository folder:  python3 tools/build.py
 Sources
   tools/ranks/*.txt    one file per rank (file names set the order)
   tools/badges/*.txt   one file per merit badge guide
+  tools/training/*.txt one file per leader training course (ILST); page training-<key>.html, listed under Leader training
   tools/index.html     home page template ({{HEAD}}, {{RANKS}}, {{BADGES}} and so on are filled in)
   tools/topics.txt     topics for each activity; tools/catalog.py works out the times
   assets/play/*.js     the activities; "!play id" in a text file puts one on the page
@@ -14,8 +15,11 @@ Page order is the same everywhere: ranks come before merit badges in menus, list
 title band, notice, activities list, requirements, More help, Sources, Progress tracker, next and previous links.
 
 Markup
-  @rank key | Title | lead            or    @badge key | Title | lead
-  @tags Tag one ; Tag two             (ranks)
+  @rank key | Title | lead            or    @badge key | Title | lead    or    @course key | Title | lead
+  @tags Tag one ; Tag two             (ranks and courses)
+  A course is a facilitator guide: sections are its parts, items are its sessions, @todo is the session's aim,
+  @discuss is a question to ask the group, and @version and @official describe the official syllabus it follows.
+  Hands-on items in a course get a "Do it for real" box that says the games happen in person (COURSE_RULE).
   @version text, @eagle yes|no, @official url, @checked date, @group words for the home page filters   (badges)
   @card one line for the home page card
   @notice extra sentence for the notice (may repeat)
@@ -92,11 +96,14 @@ ICON = {
  'cycling': '<circle cx="6" cy="16" r="3.800"/><circle cx="18" cy="16" r="3.800"/><path d="M6 16l3.500-7h6L18 16M9.500 9l3 7H6M12.500 16l3-7M8 6.500h3M15.500 9l-.8-3h2.300"/>',
  'family-life': '<circle cx="8" cy="7" r="2.800"/><circle cx="16.500" cy="8" r="2.300"/><circle cx="12.300" cy="14" r="1.900"/><path d="M3 20v-3.500a5 5 0 0 1 5-5M21 20v-3.500a4.500 4.500 0 0 0-4.500-4.500M8.800 21v-.8a3.500 3.500 0 0 1 7 0v.8"/>',
  'activities': '<path d="M8 5.5v13l11-6.5z"/>',
+ 'ilst': '<circle cx="12" cy="6.500" r="2.500"/><circle cx="5.500" cy="9.500" r="2"/><circle cx="18.500" cy="9.500" r="2"/><path d="M8 20.500V17a4 4 0 0 1 8 0v3.500M2.500 19.500v-2a3 3 0 0 1 4.600-2.500M21.500 19.500v-2a3 3 0 0 0-4.600-2.500"/>',
 }
 PLANNED = [('Entrepreneurship', 'entrepreneurship', 'business')]
 GROUPS = [('business', 'Business and careers'), ('citizenship', 'Citizenship'), ('life', 'Life skills'), ('outdoors', 'Outdoors'), ('stem', 'STEM')]
 LOGO = '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>'
 RANK_PAGE = 'https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/'
+COURSE_RULE = ('These games are played in the room, with your troop. The activity on screen is a warm-up for the Scouts, never a stand-in. '
+               'Run it with the people who will lead together.')
 RANK_NOTICE = ('Checked December 23, 2026: the current rank requirements took effect January 1, 2024. Scouting America\'s January 1, 2026 updates changed merit badges, not ranks. '
                'On February 27, 2026, Scouting America discontinued the Citizenship in Society merit badge, so Eagle now needs 13 Eagle-required badges and 8 electives.')
 
@@ -220,7 +227,7 @@ def parse(path):
         if ln.startswith('@'):
             tag, _, val = ln.partition(' ')
             val = val.strip()
-            if tag in ('@badge', '@rank'):
+            if tag in ('@badge', '@rank', '@course'):
                 r['kind'] = tag[1:]
                 r['key'], r['title'], r['lead'] = [x.strip() for x in val.split('|', 2)]
             elif tag == '@tags': r['tags'] = [x.strip() for x in val.split(';') if x.strip()]
@@ -288,7 +295,7 @@ def stamp(page):
 # ---------- shared page parts ----------
 def head(title, desc, guide='', here='', home=False):
     b = '' if home else 'index.html'
-    nav = [('ranks', b + '#ranks', 'Ranks'), ('badges', b + '#badges', 'Merit badges'), ('activities', 'activities.html', 'Activities'),
+    nav = [('ranks', b + '#ranks', 'Ranks'), ('badges', b + '#badges', 'Merit badges'), ('training', b + '#training', 'Training'), ('activities', 'activities.html', 'Activities'),
            ('sheets', 'sheets/index.html', 'Sheets'),
            ('counselors', b + '#counselors', 'For counselors'), ('about', b + '#about', 'About')]
     links = '\n'.join('<a href="%s"%s>%s</a>' % (u, ' aria-current="true"' if k == here else '', t) for k, u, t in nav)
@@ -329,14 +336,14 @@ def foot(js='', home=False):
 <footer class="site-footer">
 <div class="wrap">
 <p>Independent study guides. Not affiliated with or endorsed by Scouting America. Always use the official requirements and follow the guidance of your troop leaders and counselors.<br>Super Scout Study Guides, rjgideon.github.io/SuperScout. <a href="%s#sharing">Free to share, not for sale</a>.</p>
-<nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="activities.html">Activities</a><a href="sheets/index.html">Sheets</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
+<nav aria-label="Footer"><a href="%s#ranks">Ranks</a><a href="%s#badges">Merit badges</a><a href="%s#training">Training</a><a href="activities.html">Activities</a><a href="sheets/index.html">Sheets</a><a href="%s#counselors">For counselors</a><a href="%s#about">About</a></nav>
 </div>
 </footer>
 <script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
 <script src="assets/app.js"></script>
 %s</body>
 </html>
-''' % (b, b, b, b, b, js)
+''' % (b, b, b, b, b, b, js)
 
 
 def src_links(lst):
@@ -364,16 +371,17 @@ def do_real(it, rank, plays, brief=False):
 
 
 def guide(r, prev, nxt, num=None):
-    rank = r['kind'] == 'rank'
+    rank, course = r['kind'] == 'rank', r['kind'] == 'course'
     used = []
     n = sum(len(s['items']) for s in r['sections'])
-    signer = 'A leader has signed off' if rank else 'My counselor has signed off'
+    signer = 'A leader has signed off' if rank else 'We have run session' if course else 'My counselor has signed off'
+    word = 'session' if course else 'requirement'
     noun = 'rank' if rank else 'merit badge'
     top = body(r['top'], used)
     brief = any(it['more'] for s in r['sections'] for it in s['items'])
     secs = []
     for s in r['sections']:
-        o = ['\n<h2 id="req-%s"><span class="reqno"><span class="sr-only">Requirement </span>%s</span> <span>%s</span></h2>\n<p class="short">%s</p>' % (s['id'], s['id'], inline(s['head']), inline(s['short']))]
+        o = ['\n<h2 id="req-%s"><span class="reqno"><span class="sr-only">%s </span>%s</span> <span>%s</span></h2>\n<p class="short">%s</p>' % (s['id'], 'Part' if course else 'Requirement', s['id'], inline(s['head']), inline(s['short']))]
         for it in s['items']:
             k, before = it['key'], len(used)
             inner = body(it['body'], used)
@@ -385,15 +393,17 @@ def guide(r, prev, nxt, num=None):
                 mark = '<span class="real-mark">Hands-on</span> ' + mark
             o.append('\n<details class="part" id="part-%s">\n<summary><span class="itemno">%s</span> <span class="part-head"><span class="part-title">%s</span> <span class="marks">%s<span class="done-mark">Done</span></span></span></summary>\n<div class="part-body">' % (k, k, inline(it['title']), mark))
             if it['todo']:
-                o.append('<p class="todo">What you need to do: %s</p>' % inline(it['todo']))
+                o.append('<p class="todo">%s: %s</p>' % ('The aim' if course else 'What you need to do', inline(it['todo'])))
             o.append(inner)
             src = '<p class="src">Checked against: %s</p>' % src_links(it['src']) if it['src'] else ''
             if it['more']:
                 o.append(more(it['more'], rest + '\n' + src, k))
             if it['show']:
+                if course and not it['showrule']:
+                    it['showrule'] = COURSE_RULE
                 o.append(do_real(it, rank, len(used) - before, brief))
             if it['discuss']:
-                o.append('<p class="discuss"><strong>Be ready to discuss</strong> %s</p>' % inline(it['discuss']))
+                o.append('<p class="discuss"><strong>%s</strong> %s</p>' % ('Ask the group' if course else 'Be ready to discuss', inline(it['discuss'])))
             if it['q']:
                 o.append('<details class="check"><summary>Check yourself: %s</summary>\n%s</details>' % (inline(it['q']), '\n'.join('<p>%s</p>' % inline(a) for a in it['a'])))
             if src and not it['more']:
@@ -404,25 +414,30 @@ def guide(r, prev, nxt, num=None):
     r['used'], r['n'] = used, n
 
     h1 = r['title']
-    o = [head('%s %s Study Guide | %s' % (r['title'], 'Rank' if rank else 'Merit Badge', SITE),
-              'A plain-language study guide for the %s %s in Scouts BSA, with hands-on activities, self-checks and a progress tracker.' % (r['title'], noun),
-              ('rank-' if rank else '') + r['key'], 'ranks' if rank else 'badges')]
+    if course:
+        o = [head('%s Facilitator Guide | %s' % (r['title'], SITE),
+                  'Session-by-session help for youth trainers and adult leaders running %s in a Scouts BSA troop: timing, materials, discussion prompts and activities.' % r['title'],
+                  'training-' + r['key'], 'training')]
+    else:
+        o = [head('%s %s Study Guide | %s' % (r['title'], 'Rank' if rank else 'Merit Badge', SITE),
+                  'A plain-language study guide for the %s %s in Scouts BSA, with hands-on activities, self-checks and a progress tracker.' % (r['title'], noun),
+                  ('rank-' if rank else '') + r['key'], 'ranks' if rank else 'badges')]
     o.append('<main id="main">\n<div class="guide-head">\n<div class="wrap">')
-    o.append('<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#%s">%s</a> <span aria-hidden="true">›</span> %s</p>' % (('ranks', 'Ranks') if rank else ('badges', 'Merit badges')) .__add__((h1,)))
+    o.append('<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#%s">%s</a> <span aria-hidden="true">›</span> %s</p>' % (('ranks', 'Ranks') if rank else ('training', 'Leader training') if course else ('badges', 'Merit badges')) .__add__((h1,)))
     o.append('<div class="guide-title">%s<h1>%s</h1></div>\n<p class="lead">%s</p>\n<p class="version">%s</p>\n<div class="meta">' % (
         emblem(r['key'], num), h1, inline(r['lead']), 'Follows the 2024 requirements (still current, checked Dec 23, 2026)' if rank else inline(r['version'])))
-    if rank:
+    if rank or course:
         for t in r['tags']:
             o.append('<span class="tag tag-plain">%s</span>' % inline(t))
     else:
         o.append('<span class="tag %s">%s</span>' % (('tag-eagle', 'Eagle-required') if r['eagle'] else ('tag-plain', 'Not Eagle-required')))
-    o.append('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>\n</div>\n</div>\n</div>\n<div class="wrap guide-main">' % r['official'])
+    o.append('<a class="btn btn-outline btn-small" href="%s">%s</a>\n</div>\n</div>\n</div>\n<div class="wrap guide-main">' % (r['official'], 'Official facilitator guide (PDF)' if course else 'Official requirements'))
     srcs, seen = [], set()
     for x in [i for s in r['sections'] for it in s['items'] for i in it['src']] + r['sources']:
         if x[1] not in seen:
             seen.add(x[1]); srcs.append(x)
     # contents: app.js keeps the bar's label on the requirement being read (phones) and marks it in the list
-    o.append('<div class="layout">\n<nav class="toc" aria-label="On this page"><details open>\n<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of %d done</span></summary>\n<div class="toc-body">\n<h2>Jump to</h2>\n<ol>' % n)
+    o.append('<div class="layout">\n<nav class="toc" aria-label="On this page"><details open>\n<summary><span class="toc-now" data-toc-now>Jump to a %s</span><span class="toc-count" data-progress-text>0 of %d done</span></summary>\n<div class="toc-body">\n<h2>Jump to</h2>\n<ol>' % (word, n))
     for s in r['sections']:
         o.append('<li><a href="#req-%s"><b>%s</b> <span>%s</span></a></li>' % (s['id'], s['id'], inline(s['head'])))
     o.append('</ol>\n<ul>%s%s<li><a href="#tracker">Progress tracker</a></li></ul>' % ('<li><a href="#more">More help</a></li>' if after else '', '<li><a href="#sources">Sources</a></li>' if srcs else ''))
@@ -431,7 +446,11 @@ def guide(r, prev, nxt, num=None):
     who = ('Use the Scouts BSA Handbook or Scouting America\'s website for the exact wording, and work with your troop leaders, who sign off each requirement.' if rank
            else 'Always work from the official requirements and with a registered merit badge counselor.')
     extra = ' '.join(([RANK_NOTICE] if rank else []) + [inline(x) for x in r['notice']])
-    o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. %s %s</p>' % (who, extra))
+    if course:
+        o.append('<p class="notice"><strong>This is a helper for the course, not the official syllabus.</strong> It sums up Scouting America\'s facilitator guide in our own words and adds activities for the Scouts. '
+                 'Download the <a href="%s">official facilitator guide</a> and run the course with your Scoutmaster. %s</p>' % (r['official'], extra))
+    else:
+        o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. %s %s</p>' % (who, extra))
     for p in r['intro']:
         o.append('<p>%s</p>' % inline(p))
     if r['introlabel']:
@@ -447,16 +466,20 @@ def guide(r, prev, nxt, num=None):
     if after:
         o.append('\n<h2 id="more">More help</h2>\n' + after)
     if srcs:
-        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on %s. If you find something wrong, tell your counselor or leader and go by the official source.</p>' % r['checked'])
+        o.append('\n<h2 id="sources">Sources</h2>\n<p class="short">The facts in this guide were checked against these pages on %s. If you find something wrong, tell your %s and go by the official source.</p>' % (r['checked'], 'Scoutmaster' if course else 'counselor or leader'))
         lst = ['<ul class="sources">']
-        lst.append('<li><a href="%s">Scouting America: official requirements</a></li>' % r['official'])
+        lst.append('<li><a href="%s">Scouting America: %s</a></li>' % (r['official'], 'official facilitator guide' if course else 'official requirements'))
         for x in srcs:
             lst.append('<li><a href="%s">%s</a>%s</li>' % (html.escape(x[1]), inline(x[0]), ': ' + inline(x[2]) if len(x) > 2 else ''))
         lst = '\n'.join(lst + ['</ul>'])
         o.append(more('See all %d sources' % (len(srcs) + 1), lst) if brief else lst)
     rec = 'your handbook and Scoutbook' if rank else 'Scoutbook and your blue card'
-    o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
-    o.append(bar + '\n<div class="table-box" style="margin-top:16px"><table class="tracker">\n<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>\n<tbody>')
+    if course:
+        o.append('\n<h2 id="tracker">Session tracker</h2>\n<p class="short">Tick each session once your troop has run it. Checkmarks save on this device and browser only, and browsers can erase them. '
+                 'Ask your Scoutmaster how your troop records who has finished the course.</p>')
+    else:
+        o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
+    o.append(bar + '\n<div class="table-box" style="margin-top:16px"><table class="tracker">\n<thead><tr><th>%s</th><th>Topic</th><th>Done</th></tr></thead>\n<tbody>' % ('Part' if course else 'Req.'))
     for s in r['sections']:
         for it in s['items']:
             o.append('<tr><td>%s</td><td><a href="#part-%s">%s</a></td><td><label><input type="checkbox" data-track="%s" aria-label="%s done"></label></td></tr>' % (it['key'], it['key'], inline(it['title']), it['key'], it['key']))
@@ -464,7 +487,7 @@ def guide(r, prev, nxt, num=None):
     nav = []
     if prev: nav.append('<a class="btn btn-outline btn-small" href="%s">Previous: %s</a>' % (prev['file'], prev['title']))
     if nxt: nav.append('<a class="btn btn-small" href="%s">Next: %s</a>' % (nxt['file'], nxt['title']))
-    nav.append('<a class="btn btn-outline btn-small" href="index.html#%s">All %s</a>' % (('ranks', 'ranks') if rank else ('badges', 'merit badges')))
+    nav.append('<a class="btn btn-outline btn-small" href="index.html#%s">All %s</a>' % (('ranks', 'ranks') if rank else ('training', 'leader training') if course else ('badges', 'merit badges')))
     o.append('<nav class="pager" aria-label="More guides">%s</nav>\n</div>\n</div>\n</div>\n</main>' % ''.join(nav))
     o.append(foot(scripts(used)))
     return '\n'.join(o)
@@ -475,10 +498,11 @@ def plural(n, w, ws=None):
 
 
 def card(r, num=None):
-    rank = r['kind'] == 'rank'
+    rank = r['kind'] == 'rank' or r['kind'] == 'course'
     tags = '' if rank else '<div class="tags">%s%s</div>\n' % (
         ''.join('<span class="tag">%s</span>' % t for g, t in GROUPS if g in r['group'].split()), '<span class="tag tag-eagle">Eagle-required</span>' if r['eagle'] else '')
-    facts = plural(len(r['sections']), 'requirement') + (' · ' + plural(len(r['used']), 'activity', 'activities') if r['used'] else '')
+    facts = plural(r['n'], 'session') if r['kind'] == 'course' else plural(len(r['sections']), 'requirement')
+    facts += (' · ' + plural(len(r['used']), 'activity', 'activities') if r['used'] else '')
     data = '' if rank else ' data-card data-name="%s" data-tags="%s"' % (r['title'], r['group'] + (' eagle' if r['eagle'] else ''))
     return '<article class="card"%s>\n<div class="card-top">%s<h3><a class="card-link" href="%s">%s</a></h3></div>\n%s<p>%s</p>\n<p class="facts">%s</p>\n</article>' % (
         data, emblem(r['key'], num), r['file'], r['title'], tags, inline(r['card'] or r['lead']), facts)
@@ -523,10 +547,10 @@ def finder(data, topic_list, times, extra='', placeholder='Search, like bowline 
                       json.dumps(dict({'activities': data, 'topics': {k: n + ' ' + more for k, n, more in topic_list}}, **({'spell': spell} if spell else {})), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 
 
-def activities(ranks, badges):
+def activities(ranks, badges, training=()):
     """activities.html: the finder (assets/activities.js runs it), then every activity by guide."""
     data = {}
-    for r in ranks + badges:
+    for r in list(ranks) + list(badges) + list(training):
         for g in r['used']:
             data.setdefault(g, {'t': GAMES[g]['title'], 'k': GAMES[g]['kind'], 'm': INFO[g]['min'], 'p': INFO[g]['topics'], 'w': INFO[g]['words'], 'o': INFO[g]['often'], 'g': []})['g'].append([r['file'], r['title']])
     total = len(data)
@@ -535,8 +559,8 @@ def activities(ranks, badges):
     o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
     o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
     o.append(finder(data, TOPICS, TIMES))
-    for hd, gid, lst in (('Ranks', 'ranks', ranks), ('Merit badges', 'badges', badges)):
-        o.append('<section id="%s" class="section by-guide%s"><div class="wrap">\n<h2>%s</h2>\n<div class="act-groups">' % (gid, ' band' if gid == 'ranks' else '', hd))
+    for hd, gid, lst in (('Ranks', 'ranks', ranks), ('Merit badges', 'badges', badges), ('Leader training', 'training', training)):
+        o.append('<section id="%s" class="section by-guide%s"><div class="wrap">\n<h2>%s</h2>\n<div class="act-groups">' % (gid, ' band' if gid in ('ranks', 'training') else '', hd))
         for i, r in enumerate(lst):
             if r['used']:
                 o.append('<div class="act"><div class="card-top">%s<h3><a href="%s">%s</a></h3></div>\n<ul>%s</ul></div>' % (
@@ -550,25 +574,26 @@ def activities(ranks, badges):
 def main():
     def load(d):
         return [parse(os.path.join(TOOLS, d, f)) for f in sorted(os.listdir(os.path.join(TOOLS, d))) if f.endswith('.txt')]
-    ranks, badges = load('ranks'), sorted(load('badges'), key=lambda r: r['title'])
+    ranks, badges, training = load('ranks'), sorted(load('badges'), key=lambda r: r['title']), load('training')
     for r in ranks: r['file'] = 'rank-%s.html' % r['key']
     for r in badges: r['file'] = r['key'] + '.html'
-    for lst in (ranks, badges):
+    for r in training: r['file'] = 'training-%s.html' % r['key']
+    for lst in (ranks, badges, training):
         for i, r in enumerate(lst):
             page = guide(r, lst[i - 1] if i else None, lst[i + 1] if i + 1 < len(lst) else None, i + 1 if lst is ranks else None)
             open(os.path.join(ROOT, r['file']), 'w', encoding='utf-8').write(stamp(inline_figs(page)))
             print('%-34s %3d items %3d activities %3d sources' % (r['file'], r['n'], len(r['used']), len({x[1] for s in r['sections'] for it in s['items'] for x in it['src']} | {x[1] for x in r['sources']})))
     allb = sorted([(r['title'], card(r)) for r in badges] + [(p[0], planned(p)) for p in PLANNED])
-    total = len({g for r in ranks + badges for g in r['used']})
+    total = len({g for r in ranks + badges + training for g in r['used']})
     t = open(os.path.join(TOOLS, 'index.html'), encoding='utf-8').read()
     chips = '\n'.join('<li><button class="chip" type="button" data-filter="%s" aria-pressed="%s">%s</button></li>' % (g, 'true' if g == 'all' else 'false', n)
                       for g, n in [('all', 'All'), ('eagle', 'Eagle-required')] + GROUPS)
     for k, v in {'HEAD': head('Super Scout Study Guides', 'Independent, plain-language study guides for Scouts BSA ranks and merit badges, with hands-on activities for Scouts.', home=True),
-                 'FOOT': foot(home=True), 'RANKS': '\n'.join(card(r, i + 1) for i, r in enumerate(ranks)), 'BADGES': '\n'.join(c for _, c in allb), 'CHIPS': chips, 'NACT': str(total), 'NGUIDES': str(len(badges))}.items():
+                 'FOOT': foot(home=True), 'RANKS': '\n'.join(card(r, i + 1) for i, r in enumerate(ranks)), 'BADGES': '\n'.join(c for _, c in allb), 'TRAINING': '\n'.join(card(r) for r in training), 'CHIPS': chips, 'NACT': str(total), 'NGUIDES': str(len(badges))}.items():
         t = t.replace('{{%s}}' % k, v)
     open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(stamp(t))
-    open(os.path.join(ROOT, 'activities.html'), 'w', encoding='utf-8').write(stamp(activities(ranks, badges)))
-    unused = set(GAMES) - {g for r in ranks + badges for g in r['used']}
+    open(os.path.join(ROOT, 'activities.html'), 'w', encoding='utf-8').write(stamp(activities(ranks, badges, training)))
+    unused = set(GAMES) - {g for r in ranks + badges + training for g in r['used']}
     if unused: print('NOT PLACED:', ', '.join(sorted(unused)))
     print('total activities', total)
     sys.stdout.flush()

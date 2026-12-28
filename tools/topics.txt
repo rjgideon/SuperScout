@@ -472,3 +472,16 @@ ws-bear: nature camping
 ws-shelter: emergency camping
 p-fires: fire emergency
 p-signal: emergency
+
+# Leader training: ILST
+ilst-smart: leading
+ilst-who: leading basics
+ilst-balloons: leading
+ilst-styles: leading people
+ilst-clear: leading
+ilst-plan: leading
+ilst-edge: leading
+ilst-stages: leading
+ilst-include: leading people
+ilst-oath: leading basics
+ilst-tough: leading people

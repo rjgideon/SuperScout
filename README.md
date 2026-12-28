@@ -18,6 +18,14 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 - People: every person on the site comes from `assets/play/art.js`, in one simple storybook style. `A.who(i, {...})` picks one of ten people (hair, head covering, skin tone, glasses, hearing aid), and `A.doll`, `A.mug` (head and shoulders), `A.seated` (wheelchair), `A.sitting`, `A.kneeling`, `A.down` and others draw them. Someone wearing a hijab always gets long sleeves and long pants. Where a grip matters, use the realistic hands (`A.hand`, `A.handAt`, `A.reach`) in a close-up.
 - Backdrops: `tools/figures/scene.js` has the painted sky, hills, trees, water and boards used to draw the still pictures. No page loads it. In the activities, `paint()` in `play.js` turns the flat sky, water, ground and wall colors into soft gradients.
 
+## Leader training (ILST)
+`tools/training/*.txt` holds facilitator guides for leadership courses. `tools/training/ilst.txt` builds `training-ilst.html`, listed under Leader training on the home page and in the menu. It uses the same markup as a guide, with `@course` in place of `@rank` or `@badge`:
+- Sections are the course's parts (0 is getting ready, then one per official module), and items are sessions. `@todo` is the session's aim and `@discuss` is a question to ask the group.
+- Each session gives the time, who leads, what to bring, what to say in your own words, what to ask, and how to run the games. Summarize the official syllabus in our own words; never copy its text or pictures.
+- `@version` names the edition of the official syllabus the page follows. Today that's the ILST Facilitator Guide, No. 512-505, 2016 printing, posted on scouting.org in July 2018. When Scouting America posts a new one, check every session and change `@version` and `@checked`.
+- Games played in the room get an `@show` box. The builder fills in `COURSE_RULE` in `tools/build.py`, which says the screen activity is a warm-up, never a stand-in.
+- The Scouts' activities are in `assets/play/ilst.js`. ILST also reuses `r-jobs` from Star.
+
 ## Editing a guide
 Markup notes are at the top of `tools/build.py`. The builder keeps page order and headings the same everywhere: ranks come before merit badges, and every guide runs requirements, More help, Sources, Progress tracker.
 
