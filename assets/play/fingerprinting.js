@@ -179,7 +179,8 @@
         var lat = SS.svg(crop(data.prints[K.src], data.win, { latent: true, smudge: K.smudge, label: "The partial print from the scene, smudged in places" }));
         lat.style.maxWidth = "240px";
         var cmp = h("div", { "aria-live": "polite" }, h("p", "Pick a card to compare it with."));
-        stage.appendChild(h("div.pl-panel", h("div", h("p", h("strong", "From the scene")), lat), cmp));
+        cmp.style.cssText = "flex:1 1 140px;min-width:0"; lat.style.maxWidth = "100%";
+        stage.appendChild(h("div", { style: "display:flex;gap:10px;align-items:flex-start" }, h("div", { style: "flex:1 1 140px;min-width:0" }, h("p", h("strong", "From the scene")), lat), cmp));
         var cards = h("div.pl-choices");
         ["A", "B", "C", "D"].forEach(function (L, i) {
           var b = h("button.pl-choice", { type: "button", "data-i": i, onclick: function () { open(i); } }, "Card " + L);
@@ -190,8 +191,8 @@
         function open(i) {
           var L = "ABCD".charAt(i);
           SS.clear(cmp); seen[i] = 1;
-          var big = SS.svg(crop(data.prints[i], data.win, { label: "The same spot on card " + L })); big.style.maxWidth = "240px";
-          var small = SS.svg(whole(data.prints[i], data.win, "Card " + L + ", the whole print, with the dashed box")); small.style.maxWidth = "110px";
+          var big = SS.svg(crop(data.prints[i], data.win, { label: "The same spot on card " + L })); big.style.maxWidth = "100%";
+          var small = SS.svg(whole(data.prints[i], data.win, "Card " + L + ", the whole print, with the dashed box")); small.style.maxWidth = "90px";
           cmp.appendChild(h("p", h("strong", "Card " + L + ", same spot")));
           cmp.appendChild(big); cmp.appendChild(small);
           var row = h("p.pl-actions");
@@ -211,7 +212,7 @@
           total += 4; right += good;
           var L = "ABCD".charAt(K.src);
           fb.say(good === 4, good === 4 ? "Verified. A second examiner agrees: card " + L + " left this print, and the other three don’t match." : "A second examiner disagrees on " + (4 - good) + " card" + (4 - good > 1 ? "s" : "") + ". Card " + L + " is the match. Open it again and find two ridge endings that line up with the print from the scene.");
-          var big = SS.svg(crop(data.prints[K.src], data.win, { label: "The same spot on card " + L })); big.style.maxWidth = "240px";
+          var big = SS.svg(crop(data.prints[K.src], data.win, { label: "The same spot on card " + L })); big.style.maxWidth = "100%";
           SS.clear(cmp); cmp.appendChild(h("p", h("strong", "Card " + L + ", the match"))); cmp.appendChild(big);
           SS.clear(cards); SS.clear(out); ci++;
           var nb = SS.btn(ci === CASES.length ? "See how you did" : "Next case", caseView); out.appendChild(h("p.pl-actions", nb)); nb.focus({ preventScroll: true });
