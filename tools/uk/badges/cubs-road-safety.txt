@@ -31,6 +31,7 @@
 
 @item 2 | Use the Green Cross Code
 @todo show how to use the Green Cross Code.
+!html <figure class="fig"><img src="assets/fig/uk-green-cross.svg" alt="The Green Cross Code in five steps: find a safe place to cross, stop just before the kerb, look and listen all around, let traffic pass, then go straight across without running" loading="lazy"><figcaption>Say each step as you do it.</figcaption></figure>
 1. Find a safe place to cross.
 2. Stop just before the kerb.
 3. Look all around for traffic, and listen.

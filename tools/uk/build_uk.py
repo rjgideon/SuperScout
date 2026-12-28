@@ -170,8 +170,10 @@ def localise(page, path):
             page = page.replace(a, b)
     for a, b in LOOSE:
         page = page.replace(a, b)
+    # words people read or hear: text, plus alt, title, aria-label and meta content. Not figure coordinates, which can contain 911
+    words = re.sub(r'<[^>]+>', ' ', page) + ' '.join(re.findall(r'(?:alt|title|aria-label|content)="([^"]*)"', page))
     for bad in ('Scouts BSA', 'counselor', 'Scoutbook', 'blue card', '911', 'Eagle'):
-        if bad in page.replace('class="call911"', ''):
+        if bad in words:
             sys.exit('%s still says %r' % (path, bad))
     return page
 

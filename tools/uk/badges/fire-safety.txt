@@ -43,6 +43,7 @@
 
 @item 2 | Combustion, smoke and heat
 @todo explain how burning (combustion) works, find out what smoke and heat do to people, and how to act in smoke.
+!html <figure class="fig"><img src="assets/fig/uk-fire-triangle.svg" alt="The fire triangle of heat, fuel and oxygen. Cooling takes away heat, turning off the gas or clearing wood takes away fuel, and smothering takes away oxygen" loading="lazy"><figcaption>Every way of putting out a fire takes away one side.</figcaption></figure>
 ## The fire triangle
 A fire needs three things: **heat**, **fuel** and **oxygen**. Take away any one and the fire goes out.
 |Side of the triangle|Take it away by|
@@ -147,6 +148,7 @@ Dry grass and heather catch fire easily, and a grass fire can spread extremely f
 
 @item 7 | Making an emergency call for the fire service
 @todo learn how to make an emergency call for the fire service.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>Ask for the fire service.</figcaption></figure>
 1. Get out first. Call from a safe place outside.
 2. Dial **999** (or 112) and ask for the **fire service**.
 3. Give the **address**: house number, street, town, and postcode if you know it. At camp, the site's name and nearest road.

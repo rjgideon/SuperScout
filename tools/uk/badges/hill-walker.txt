@@ -38,6 +38,7 @@ The Scouts' hillwalking guidance works out times at **5 km an hour, plus one min
 
 @item 2 | Plan each route with Ordnance Survey maps
 @todo use Ordnance Survey maps to fill in all the information you need for each route.
+!html <figure class="fig"><img src="assets/fig/uk-naismith.svg" alt="Naismith’s rule: 5 km an hour plus one minute for every 10 metres of climbing, plus stops. A 10 km walk with 300 m of climbing takes 2 hours plus 30 minutes plus 30 minutes of stops, about 3 hours" loading="lazy"><figcaption>The Scouts’ hillwalking guidance uses 5 km an hour plus a minute for every 10 m of climb.</figcaption></figure>
 ## Grid references
 - The blue lines on an OS map make a grid. On a 1:50 000 Landranger map the lines are 1 km apart.
 - **Eastings** are the lines that run up and down. Their numbers go up as you go east. **Northings** run across, and go up as you go north.
@@ -61,6 +62,8 @@ The Scouts' hillwalking guidance works out times at **5 km an hour, plus one min
 
 @item 3 | Summoning help in an emergency
 @todo learn how to call for help in an emergency, and know which InTouch system your group is using.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>In the hills, ask for the police, then mountain rescue.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-distress.svg" alt="The mountain distress signal: six long whistle blasts or torch flashes in a minute, then a minute quiet, then repeat. The reply is three blasts in a minute" loading="lazy"><figcaption>No phone signal? Use your whistle or torch.</figcaption></figure>
 ## InTouch
 The Scouts' rules say every party on a Scout activity must have an "InTouch" system. Before each walk, ask your leader how yours works: who the home contact is, how the group checks in, and what happens if you're late.
 ## Calling 999 in the hills
@@ -109,6 +112,7 @@ Hypothermia can start with shivering, pale, cold skin, slurred speech, slow brea
 
 @item 5 | List and explain your equipment
 @todo before setting out, list the equipment to take and explain how to use each piece, including spare food, safety and emergency kit, what to wear and what to carry.
+!html <figure class="fig"><img src="assets/fig/uk-clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Layers you can change as you climb and stop.</figcaption></figure>
 ## Wear
 - Walking boots or sturdy shoes with grip, worn in before the trip.
 - Layers you can add or take off: a wicking base layer, a warm fleece, and waterproof jacket and trousers.
@@ -148,6 +152,8 @@ Hypothermia can start with shivering, pale, cold skin, slurred speech, slow brea
 
 @item 7 | Use a map and compass during the walk
 @todo show during a journey how you use the map and the compass.
+!html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Taking a bearing.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-norths.svg" alt="Grid north points up the blue grid lines and magnetic north is where the compass needle points. When magnetic north is west of grid north, add the angle to go from a grid bearing to a magnetic bearing. When it is east, take it away" loading="lazy"><figcaption>Grid and magnetic bearings. Check your map’s margin for the angle.</figcaption></figure>
 ## Set the map
 - Turn the map so the features on it line up with the real ones around you. Then left on the map is left in front of you.
 ## Take a bearing

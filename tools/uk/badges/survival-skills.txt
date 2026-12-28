@@ -39,6 +39,7 @@ The first job never changes: get help. Your leader and the group's InTouch plan 
 
 @item 1b | Building different kinds of shelter
 @todo show you know how to build different kinds of shelter.
+!html <figure class="fig"><img src="assets/fig/uk-survival-shelters.svg" alt="Four survival shelters. A debris hut: a ridgepole on a stump with stick ribs under a thick pile of leaves. A lean-to: a ridgepole on two forked sticks with poles and boughs leaning behind it. A tarp tent: a tarp over a line between two trees, held down by rocks. A tree-well shelter: a pit in the snow under evergreen branches, its floor lined with boughs." loading="lazy"><figcaption>Four shelters to try. Small is warmer.</figcaption></figure>
 ## Use what's there first
 - Overhanging rocks, fallen trees and dense, low branches give you a head start.
 - A few rocks, a mound or stacked logs on the windward side cut the draught a lot.
@@ -64,6 +65,7 @@ The first job never changes: get help. Your leader and the group's InTouch plan 
 
 @item 1c | Building and lighting a fire
 @todo show you know how to build a fire and use basic lighting methods. The official page says no man-made materials such as paper or firelighters.
+!html <figure class="fig"><img src="assets/fig/uk-fire-methods.svg" alt="A fire lay in three parts: a nest of tinder, a teepee of pencil-thick kindling, and a stack of wrist-thick fuel. Below, five ways to light it without matches: scraping a fire steel with the back of a knife, striking steel on flint over char cloth, focusing the sun with a lens, touching a 9-volt battery to steel wool, and spinning a bow drill." loading="lazy"><figcaption>Build the fire lay first, then light it. Never use fuel to start it.</figcaption></figure>
 ## Safe place first
 - Only where the site allows it and your leader says yes.
 - Never on peat, over underground roots or under low branches. Hot, dry weather can make any fire too risky.
@@ -108,6 +110,7 @@ The first job never changes: get help. Your leader and the group's InTouch plan 
 
 @item 1e | Basic knife and multi-tool skills
 @todo show you know basic knife or multi-tool skills, including safety, sharpening and looking after it.
+!html <figure class="fig"><img src="assets/fig/uk-knife-safety.svg" alt="A Scout sits on a log whittling inside a dashed circle that reaches an arm’s length all around, while a friend waits outside it. A close look shows one hand holding the stick behind the blade and the knife cutting away from it. Seven knife rules" loading="lazy"><figcaption>Knife safety. Only use a knife with your leader’s say-so.</figcaption></figure>
 ## The law
 - It's illegal to carry most knives in public without a good reason. The exception is a folding pocketknife with a cutting edge of 3 inches or less that doesn't lock.
 - Shops can't sell most knives to anyone under 18.
@@ -135,6 +138,8 @@ The first job never changes: get help. Your leader and the group's InTouch plan 
 
 @item 1f | International distress signals
 @todo show you know how to use distress signals with a whistle, torch, mirror or markers.
+!html <figure class="fig"><img src="assets/fig/uk-distress.svg" alt="The mountain distress signal: six long whistle blasts or torch flashes in a minute, then a minute quiet, then repeat. The reply is three blasts in a minute" loading="lazy"><figcaption>Six, then wait. Three is the reply.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-ground-air.svg" alt="Five ground-to-air signals: V need help, X need medical help, N no, Y yes, and an arrow for going this way" loading="lazy"><figcaption>Signals to lay out on the ground for aircraft.</figcaption></figure>
 |Tool|Signal|
 |Whistle|Six long blasts in a minute, then a minute's pause, then repeat. Rescuers answer with three|
 |Torch|The same: six flashes, pause, repeat. Charge it or use a wind-up torch|
@@ -153,6 +158,7 @@ The first job never changes: get help. Your leader and the group's InTouch plan 
 
 @item 1g | What to do while you wait
 @todo show you know some basic actions while waiting for rescue that keep you and your group safe and help rescuers find you.
+!html <figure class="fig"><img src="assets/fig/uk-survival-priorities.svg" alt="The seven survival priorities in order: STOP, first aid, shelter, fire, signal, water, food" loading="lazy"><figcaption>What to do first, most urgent at the top.</figcaption></figure>
 ## The rule of three
 The Scouts use a rough "rule of three" to decide what matters first: you can last around **three hours without shelter** from extreme weather and **three days without water**. These are limits, not targets. People would be very unwell by then.
 ## Do

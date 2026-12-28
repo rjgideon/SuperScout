@@ -59,6 +59,8 @@
 
 @item 2a | Three knots
 @todo for stage 3, tie a clove hitch, a bowline, and a round turn and two half hitches, and say when you'd use each.
+!html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>The bowline, step by step. Ignore the sheet bend for this badge.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>The clove hitch is on the right.</figcaption></figure>
 | Knot | What it's for |
 | **Clove hitch** | Quickly fixing a rope to a post or rail. It's less secure than a round turn and two half hitches, and it starts many lashings |
 | **Bowline** | A loop at the end of a rope that won't slip, to drop over a post or ring. Useful in rescues. Don't tie or undo it under strain |

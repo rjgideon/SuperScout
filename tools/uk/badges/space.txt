@@ -110,6 +110,7 @@ A black hole is a huge amount of matter packed into a tiny space. Its gravity is
 
 @item 6 | Use the stars to find your way
 @todo explore how to navigate using stars and constellations. The official page says you can use a telescope, a star map or a digital tool.
+!html <figure class="fig"><img src="assets/fig/uk-direction.svg" alt="Two ways to find direction. A stick in the ground, seen facing north with the sun behind you: the first mark at the tip of its shadow is west, the mark 15 minutes later is east, and north is 90 degrees to the left of east. At night: the two pointer stars at the end of the Plough lead to the North Star, about five times the gap between them away." loading="lazy"><figcaption>By day with a stick, by night with the Plough.</figcaption></figure>
 A **constellation** is a group of stars that makes a pattern. Astronomers recognise 88 of them. Smaller patterns inside them, like the Plough, are called **asterisms**.
 ## Find north: the Plough and the North Star
 1. Find **the Plough**: seven bright stars shaped like a saucepan, part of the constellation Ursa Major, the Great Bear.

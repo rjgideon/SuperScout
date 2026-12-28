@@ -40,6 +40,7 @@ At night your bike **must** have a white front light and a red rear light switch
 
 @item 2 | Six months of care
 @todo keep your bike in good working order for at least six months.
+!html <figure class="fig"><img src="assets/fig/uk-bike-parts.svg" alt="A bicycle with check points and lubrication points labeled" loading="lazy"><figcaption>Where to check, and where a drop of oil goes.</figcaption></figure>
 - Do a quick M check before every ride.
 - Clean off mud, especially after wet or off-road rides, then dry the chain and give it a little oil.
 - Keep the tyres pumped to the pressure printed on the side.
@@ -107,6 +108,7 @@ At night your bike **must** have a white front light and a red rear light switch
 
 @item 3e | Check and adjust your helmet
 @todo show you can check and adjust your cycle helmet.
+!html <figure class="fig"><img src="assets/fig/bk-helmet.svg" alt="Three helmets. A level helmet sits two fingers above the eyebrows with the straps in a V under the ear. A helmet tipped back leaves the forehead bare. Loose straps hang below the chin." loading="lazy"><figcaption>Level, two fingers above the eyebrows, straps snug.</figcaption></figure>
 - **Check it** before every ride for cracks, fading, and loose or broken parts. Replace it after any crash or hard knock, even if it looks fine.
 - **Front:** it should sit low, no more than a couple of fingers' width above your eyebrows.
 - **Straps:** the side straps meet in a **V just under your ears**.
@@ -198,6 +200,7 @@ The Highway Code says that in wet weather a vehicle's stopping distance is **at 
 
 @item A5 | Slalom or the Highway Code
 @todo do one of these: show you can control your bike round a slalom course, or show you understand the Highway Code, including traffic signs and helmets.
+!html <figure class="fig"><img src="assets/fig/uk-bike-signals.svg" alt="Two riders seen from behind. Left turn: left arm straight out. Right turn: right arm straight out." loading="lazy"><figcaption>Arm signals from the Highway Code.</figcaption></figure>
 ## Slalom
 - Set out cones or bottles in a line, about two bike lengths apart, on a flat, traffic-free space.
 - Weave through them, looking ahead to the next gap rather than at your front wheel. Go slowly at first, then faster.

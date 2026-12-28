@@ -46,6 +46,7 @@
 
 @item 2b | Cold water and falling in
 @todo learn what cold water does to your body, and what to do if you fall in.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>Float first. Swim later.</figcaption></figure>
 - **UK water is cold all year.** The RNLI says UK and Irish waters average about 12°C, and cold water shock can start below 15°C.
 - Cold water shock makes you gasp and breathe fast. It can steal the air from your lungs in seconds.
 - **Float to live**, the RNLI way:

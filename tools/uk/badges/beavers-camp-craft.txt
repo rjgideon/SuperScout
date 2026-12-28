@@ -52,6 +52,7 @@
 
 @item 4 | Tie a reef knot
 @todo learn to tie a reef knot.
+!html <figure class="fig"><img src="assets/fig/uk-knots-reef-granny.svg" alt="A reef knot and a granny knot side by side. In the reef knot, the blue loop passes over both red strands and each end lies flat beside its own rope. In the granny knot, the blue loop passes over one red strand and under the other, and both ends stick out to the side" loading="lazy"><figcaption>Right over left, then left over right. It lies flat when it’s right.</figcaption></figure>
 - A reef knot joins two ends of rope that are the same size.
 - Say it as you tie: "left over right and under, then right over left and under."
 - A good reef knot lies flat and looks neat.

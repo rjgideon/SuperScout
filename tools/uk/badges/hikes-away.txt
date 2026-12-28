@@ -37,6 +37,7 @@ Each of those activities has its own Scouts rules and permits. Your leader sorts
 
 @item 2 | Plan a route that fits the group
 @todo plan each hike with your leader and group: where you'll go, how long it will take and how you'd cut it short.
+!html <figure class="fig"><img src="assets/fig/uk-naismith.svg" alt="Naismith’s rule: 5 km an hour plus one minute for every 10 metres of climbing, plus stops. A 10 km walk with 300 m of climbing takes 2 hours plus 30 minutes plus 30 minutes of stops, about 3 hours" loading="lazy"><figcaption>A rough way to plan how long the hike will take.</figcaption></figure>
 ## Choose the route
 - Pick a route that suits the **season**, the **ground** and the **slowest person** in the group, not the fastest.
 - Plan an **escape route** or a shortcut for if someone gets tired, hurt or the weather turns.
@@ -66,6 +67,7 @@ The Countryside Code explains the waymarks you'll see on posts and stiles:
 
 @item 3 | Read the forecast and act on it
 @todo check the forecast before each hike and decide what it means for your route and kit.
+!html <figure class="fig"><img src="assets/fig/uk-clouds.svg" alt="Four kinds of cloud over a camp, from left to right. Cumulus: white heaps, fair weather. Cirrus: thin high wisps, change may be coming. Nimbostratus: a low grey sheet with steady rain. Cumulonimbus: a tall dark tower with a flat top, rain and lightning, thunderstorms." loading="lazy"><figcaption>Signs in the sky that the weather is turning.</figcaption></figure>
 - Check the forecast before every trip, even a last-minute one. The Met Office says to do this whether it's planned or spur-of-the-moment.
 - High ground is different. The Met Office mountain forecast treats 300 metres and above as mountain weather, where wind, cold and snow can be much worse than in the valley.
 - Wind makes it feel colder. The mountain forecast gives a "feels like" temperature for that.
@@ -83,6 +85,7 @@ The Countryside Code explains the waymarks you'll see on posts and stiles:
 
 @item 4 | Pack the right kit
 @todo pack for each hike: clothes for the weather, food and water, and safety kit.
+!html <figure class="fig"><img src="assets/fig/uk-clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Three layers, so you can add or take one off.</figcaption></figure>
 ## Wear
 - Comfortable boots or shoes with grip, worn in before the hike.
 - Layers you can add or take off, and good waterproofs.
@@ -142,6 +145,7 @@ The Countryside Code explains the waymarks you'll see on posts and stiles:
 
 @item 7 | Know what to do in an emergency
 @todo know what to do if you get lost, someone is hurt or the weather turns.
+!html <figure class="fig"><img src="assets/fig/uk-distress.svg" alt="The mountain distress signal: six long whistle blasts or torch flashes in a minute, then a minute quiet, then repeat. The reply is three blasts in a minute" loading="lazy"><figcaption>If you can’t phone, your whistle or torch can call for help.</figcaption></figure>
 ## Lost or caught out
 - Tell your leader straight away. Don't keep walking and hope.
 - Use your escape route or turn back if the weather or the group isn't right. Your leader decides.

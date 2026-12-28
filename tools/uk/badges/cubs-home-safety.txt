@@ -89,6 +89,7 @@
 
 @item 6 | Make a list of useful emergency numbers
 @todo make a list of numbers that could help in an emergency.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>Put 999 at the top of your list.</figcaption></figure>
 | Number | For |
 | 999 or 112 | Fire, police or ambulance: an emergency now, when a life is in danger |
 | 111 | NHS, when you need medical help fast but it's not an emergency |

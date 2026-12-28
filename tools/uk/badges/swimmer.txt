@@ -44,6 +44,7 @@ A pool with a lifeguard is the safest place to swim. Outdoor water is very diffe
 
 @item 1b | Float to live
 @todo know what to do if you fall in, or get tired or cold in the water.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>Float first. Swim later.</figcaption></figure>
 Your instinct is to swim hard for the side. The advice from the RNLI and RoSPA is to **float first**.
 1. Tilt your head back, with your ears under the water.
 2. Relax and try to breathe normally.
@@ -60,6 +61,7 @@ Your instinct is to swim hard for the side. The advice from the RNLI and RoSPA i
 
 @item 1c | Rescue equipment
 @todo for stages 4 and 5, find out about rescue equipment: what it is, where you'd find it, and how it's used from the side.
+!html <figure class="fig"><img src="assets/fig/uk-reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw. Don’t go in.</figcaption></figure>
 Most rescues are done from the bank or poolside, **without going in**. Many people drown trying to save someone else.
 - **Throw line or throw bag**: a bag of floating rope. Hold the end, aim to land the line across the person, and pull them in.
 - **Lifebuoy or ring buoy, and other floats**: anything that floats helps them stay up while help comes.

@@ -27,6 +27,7 @@
 
 @item 1b | Calling 999
 @todo tell a grown-up what you would say when you call 999.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>What you’ll be asked on a 999 call.</figcaption></figure>
 !911 when someone is badly hurt and needs help fast. 112 works too.
 - Say which service you need: ambulance, fire or police.
 - Say **where you are**. Look for a road sign or a big landmark.
@@ -39,6 +40,7 @@
 
 @item 1c | Someone who is unconscious
 @todo tell a grown-up how you would help someone who won't wake up.
+!html <figure class="fig"><img src="assets/fig/fam-recovery.svg" alt="A person lying on their side in the recovery position: lower arm stretched out with the head resting on it, the back of the other hand under the cheek, the top knee bent so they cannot roll, and the mouth tipped down so fluid can drain" loading="lazy"><figcaption>The recovery position.</figcaption></figure>
 - Gently shake their shoulders and shout, "Are you OK?"
 - Look, listen and feel: is their chest moving?
 - If they are breathing, roll them onto their side and tilt their head back.
@@ -85,6 +87,7 @@
 
 @item 2c | A burn
 @todo explain how to help someone who has a burn.
+!html <figure class="fig"><img src="assets/fig/uk-burns.svg" alt="Cross-sections of skin showing superficial, partial thickness and full thickness burns" loading="lazy"><figcaption>Cool every burn under cool running water for 20 minutes.</figcaption></figure>
 - Cool the burn under cold running water for **at least 20 minutes**.
 - Then cover it loosely with cling film or a clean plastic bag.
 - Don't pull off anything stuck to the burn.

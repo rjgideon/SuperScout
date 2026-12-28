@@ -132,6 +132,9 @@ Structures can carry people and heavy loads. When they fail, people fall or get 
 
 @item 3a | Six pioneering knots
 @todo name and tie at least six knots that are useful in pioneering.
+!html <figure class="fig"><img src="assets/fig/uk-knots-reef-granny.svg" alt="A reef knot and a granny knot side by side. In the reef knot, the blue loop passes over both red strands and each end lies flat beside its own rope. In the granny knot, the blue loop passes over one red strand and under the other, and both ends stick out to the side" loading="lazy"><figcaption>A reef knot lies flat. A granny knot twists and can slip.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>The bowline: the rabbit comes out of the hole, round the tree and back down. The sheet bend joins a thick rope and a thin one.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>The timber hitch and the clove hitch start most lashings.</figcaption></figure>
 |Knot|What it's for|
 |Clove hitch|Fixes a rope to a pole. Often starts a lashing. It can slip, so don't rely on it alone|
 |Timber hitch|Starts some lashings, and drags or lifts a log. Holds well under strain|
@@ -150,6 +153,7 @@ Structures can carry people and heavy loads. When they fail, people fall or get 
 
 @item 3b | Three pioneering lashings
 @todo name and tie at least three lashings that are useful in pioneering.
+!html <figure class="fig"><img src="assets/fig/uk-lashings.svg" alt="Square, sheer and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Square, sheer and diagonal lashings.</figcaption></figure>
 |Lashing|What it does|
 |Square|Holds two spars that cross at an angle, so they don't slide over each other|
 |Diagonal|Pulls two crossing spars together so they don't spring apart, like the cross-brace of a frame|

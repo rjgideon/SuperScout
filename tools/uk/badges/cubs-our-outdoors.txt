@@ -54,6 +54,7 @@
 
 @item 2c | Build a shelter and a pioneering project
 @todo build a shelter big enough for two Cubs, and make a simple pioneering project or camp gadget with bamboo canes, rubber bands or simple lashings.
+!html <figure class="fig"><img src="assets/fig/uk-survival-shelters.svg" alt="Four survival shelters. A debris hut: a ridgepole on a stump with stick ribs under a thick pile of leaves. A lean-to: a ridgepole on two forked sticks with poles and boughs leaning behind it. A tarp tent: a tarp over a line between two trees, held down by rocks. A tree-well shelter: a pit in the snow under evergreen branches, its floor lined with boughs." loading="lazy"><figcaption>Ideas for a shelter. Small is warmer.</figcaption></figure>
 - For a shelter, clear stones, sticks and prickly plants from the ground first.
 - Think about which way the wind blows before you choose where the front goes.
 - Don't use rotten sticks. Ask for help with heavy or long poles.

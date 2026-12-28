@@ -62,6 +62,7 @@
 
 @item 2b | If the boat tips over, or someone falls in
 @todo show you know what to do if the boat capsizes (tips over) or someone falls in.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>If you go in: float first.</figcaption></figure>
 - If you go in: stay calm. Float on your back and wait for help. Do what the instructor taught you.
 - If someone else falls in: shout for help, point at them and keep watching.
 - Your instructor may throw them a throw bag or lifebelt.

@@ -70,6 +70,7 @@ At the end, look for patterns. What happened before the rainy days? Did the wind
 
 @item 3 | Identify clouds and how they form
 @todo identify different types of cloud and describe how they form.
+!html <figure class="fig"><img src="assets/fig/uk-clouds.svg" alt="Four kinds of cloud over a camp, from left to right. Cumulus: white heaps, fair weather. Cirrus: thin high wisps, change may be coming. Nimbostratus: a low grey sheet with steady rain. Cumulonimbus: a tall dark tower with a flat top, rain and lightning, thunderstorms." loading="lazy"><figcaption>Four clouds to know first.</figcaption></figure>
 ## How clouds form
 When air rises, it cools. Cool air can't hold as much water vapour, so some of it condenses into droplets about a hundredth of a millimetre across, clinging to specks of dust. Billions of them make a cloud. High up, where it's very cold, clouds are made of ice crystals instead.
 ## What makes air rise

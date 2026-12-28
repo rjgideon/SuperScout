@@ -30,6 +30,7 @@
 
 @item 2 | A simple lashing
 @todo tie a simple lashing to join two poles or sticks.
+!html <figure class="fig"><img src="assets/fig/uk-lashings.svg" alt="Square, sheer and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Three lashings. A square lashing is a good first one.</figcaption></figure>
 - A lashing holds two poles tight where they cross.
 - Many lashings start and finish with a clove hitch.
 - Wrap the rope round the poles a few times, then wrap between them to pull it tight. These are called frapping turns.
@@ -44,6 +45,8 @@
 
 @item 3a | Tie three knots
 @todo show how to tie three different knots.
+!html <figure class="fig"><img src="assets/fig/uk-knots-reef-granny.svg" alt="A reef knot and a granny knot side by side. In the reef knot, the blue loop passes over both red strands and each end lies flat beside its own rope. In the granny knot, the blue loop passes over one red strand and under the other, and both ends stick out to the side" loading="lazy"><figcaption>Right over left, then left over right, makes a reef knot.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>The bowline and the sheet bend.</figcaption></figure>
 | Knot | What it's for |
 | Reef knot | Joining two ends of the same kind of rope |
 | Figure of eight | A stopper, so a rope won't slip through |
@@ -59,6 +62,7 @@
 
 @item 3b | Make one hitch
 @todo show how to tie one hitch.
+!html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>The clove hitch is on the right.</figcaption></figure>
 - A hitch ties a rope to something, like a post, pole or ring.
 - Clove hitch: quick to tie and used to start lashings, but it can slip.
 - Round turn and two half hitches: holds a rope to a post more firmly.

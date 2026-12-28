@@ -66,6 +66,7 @@
 
 @item 3 | Storing food hygienically, indoors and at camp
 @todo show how to store food so it stays safe and fresh, and think about what changes between an indoor kitchen and a camp kitchen.
+!html <figure class="fig"><img src="assets/fig/uk-food-temps.svg" alt="A thermometer: hot food stays at 63°C or hotter, germs grow fast between 8°C and 63°C, and a fridge runs at 0 to 5°C. Cook food until it is steaming hot all the way through, 75°C in the middle, and get leftovers cold within 2 hours" loading="lazy"><figcaption>Keep cold food cold, and hot food hot.</figcaption></figure>
 Bacteria multiply fastest between **8°C and 63°C**, the "danger zone". Keep cold food cold and hot food hot.
 |Indoor kitchen|Camp kitchen|
 |Fridge set between 0 and 5°C, checked with a fridge thermometer|Cool box with ice packs, in the shade, lid shut|

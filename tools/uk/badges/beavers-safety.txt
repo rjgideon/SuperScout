@@ -14,6 +14,7 @@
 
 @item 1 | Tell others about the Green Cross Code
 @todo tell others what the Green Cross Code is about.
+!html <figure class="fig"><img src="assets/fig/uk-green-cross.svg" alt="The Green Cross Code in five steps: find a safe place to cross, stop just before the kerb, look and listen all around, let traffic pass, then go straight across without running" loading="lazy"><figcaption>The Green Cross Code.</figcaption></figure>
 - Find a safe place to cross, like a crossing.
 - Stop before the kerb. Look all around and listen.
 - If traffic is coming, let it pass.
@@ -91,6 +92,7 @@
 
 @item 6 | How to call the emergency services
 @todo find out how to call the emergency services.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>What to say when you call 999.</figcaption></figure>
 !911 if someone is badly hurt, there's a fire, or someone is in danger.
 - Say which service you need: police, fire, ambulance or coastguard.
 - Stay calm, listen and answer the questions.

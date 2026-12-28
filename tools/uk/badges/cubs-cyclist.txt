@@ -14,6 +14,7 @@
 
 @item 1 | Ride often, with a helmet
 @todo ride a bike that's the right size for you regularly, and always wear a cycle helmet.
+!html <figure class="fig"><img src="assets/fig/bk-helmet.svg" alt="Three helmets. A level helmet sits two fingers above the eyebrows with the straps in a V under the ear. A helmet tipped back leaves the forehead bare. Loose straps hang below the chin." loading="lazy"><figcaption>Level, two fingers above the eyebrows, straps snug.</figcaption></figure>
 - You should be able to reach the ground and the brake levers easily.
 - Wear your helmet level, a couple of fingers above your eyebrows, with the side straps in a V under each ear.
 - Do the chin strap up so only one or two fingers fit under it.
@@ -29,6 +30,7 @@
 
 @item 2 | Clean, oil, pump and fix a puncture
 @todo show you can clean and oil a bike, pump up the tyres and mend a puncture.
+!html <figure class="fig"><img src="assets/fig/uk-bike-parts.svg" alt="A bicycle with check points and lubrication points labeled" loading="lazy"><figcaption>Where to check, and where a drop of oil goes.</figcaption></figure>
 - **Clean:** wipe off mud and dust. Blow off light dust from the chain, and wipe it if it's caked on.
 - **Oil:** drip a little oil on top of the chain and turn the pedals backwards to spread it.
 - **Pump:** pump to the pressure printed on the side of the tyre. Too much can burst the tube.
@@ -79,6 +81,7 @@
 
 @item 6a | Option A: road safety
 @todo get on and off properly, check your bike is ready, explain why lights and reflective clothes matter, and show an adult you can ride safely.
+!html <figure class="fig"><img src="assets/fig/uk-bike-signals.svg" alt="Two riders seen from behind. Left turn: left arm straight out. Right turn: right arm straight out." loading="lazy"><figcaption>Arm signals from the Highway Code.</figcaption></figure>
 - **Get on and off:** stay in control of the bike the whole time. Your leader will show you how.
 - **Ready to ride:** do an M check, from the front wheel round to the back: tyres, wheels, handlebars, brakes, chain, pedals, saddle and lights.
 - **Lights:** at night a bike must have a white front light and a red back light switched on, and a red back reflector.

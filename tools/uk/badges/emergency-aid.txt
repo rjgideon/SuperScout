@@ -16,6 +16,7 @@
 
 @item 1 | How to call 999
 @todo explain to your leader or another adult how you would call 999.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>The six things to do on a 999 call.</figcaption></figure>
 999 is the UK emergency number. **112** works too.
 1. Make sure you're safe. If you're alone with someone who is badly hurt, put your phone on speaker so your hands stay free.
 2. Dial 999. The operator asks which service you need: **ambulance, fire or police**. At the coast, ask for the coastguard. In the mountains, ask for the police and then mountain rescue.
@@ -39,6 +40,7 @@
 
 @item 2a | Unresponsive and breathing
 @todo explain how you would help someone who is unresponsive (won't wake up) but breathing.
+!html <figure class="fig"><img src="assets/fig/fam-recovery.svg" alt="A person lying on their side in the recovery position: lower arm stretched out with the head resting on it, the back of the other hand under the cheek, the top knee bent so they cannot roll, and the mouth tipped down so fluid can drain" loading="lazy"><figcaption>The recovery position. Keep checking their breathing.</figcaption></figure>
 1. Check for danger, then check for a response: speak loudly and gently shake their shoulders. "Are you all right?"
 2. Open the airway: tilt the head back and lift the chin.
 3. Check breathing: look, listen and feel for normal breathing for up to 10 seconds.
@@ -64,6 +66,7 @@
 
 @item 2b | Unresponsive and not breathing
 @todo explain how you would help someone who is unresponsive and not breathing normally.
+!html <figure class="fig"><img src="assets/fig/uk-cpr.svg" alt="Hands-only CPR: a rescuer kneels beside a person lying on their back, shoulders over their hands, arms straight, heel of one hand on the middle of the chest and the other hand on top. A close look at the hands, and six steps from tap and shout to keep going until help takes over" loading="lazy"><figcaption>Hands-only CPR. Practise only on a training manikin.</figcaption></figure>
 This is when you give **CPR** (cardiopulmonary resuscitation). Chest compressions push blood round the body to keep the brain alive until help arrives. Occasional gasps are not normal breathing.
 !911 straight away, or get someone to call. Put your phone on speaker if you're alone. Send someone to fetch a defibrillator (an AED) if there is one, but don't leave the person yourself.
 1. Kneel beside them. Put the heel of one hand in the **middle of the chest**, the other hand on top, fingers locked together.
@@ -101,6 +104,7 @@ This is when you give **CPR** (cardiopulmonary resuscitation). Chest compression
 
 @item 2d | Burns and scalds
 @todo explain how you would help someone who has a burn or scald.
+!html <figure class="fig"><img src="assets/fig/uk-burns.svg" alt="Cross-sections of skin showing superficial, partial thickness and full thickness burns" loading="lazy"><figcaption>How deep the burn is changes what you do next.</figcaption></figure>
 1. Stop the burning: get them away from the heat.
 2. **Cool it under cool or cold running water for 20 minutes.** Start as soon as you can. If there's no tap, use cool bottled water or a wet towel.
 3. Take off clothing or jewellery near the burn, but not anything stuck to it.
@@ -114,6 +118,7 @@ This is when you give **CPR** (cardiopulmonary resuscitation). Chest compression
 
 @item 2e | Heat exhaustion
 @todo explain how you would help someone with heat exhaustion.
+!html <figure class="fig"><img src="assets/fig/uk-heat.svg" alt="Two cards. Heat exhaustion: thinking clearly, sweaty, cool clammy skin, headache, weak. Move to shade, wet and fan, sip fluids. Heatstroke: confused, seizure or passed out. Call 999, then cool with cold water up to the neck, or soak, fan and use ice." loading="lazy"><figcaption>Heat exhaustion can turn into heatstroke. Know the difference.</figcaption></figure>
 Heat exhaustion happens when the body gets too hot, for example on a long hike on a hot day. Signs include a headache, dizziness, feeling sick, sweating a lot, cramps, feeling very thirsty, and being tired or irritable.
 1. Move them somewhere cool, in the shade.
 2. Take off extra layers like a jacket or socks.
@@ -138,6 +143,7 @@ Hypothermia is when the body gets too cold, often from wet clothes, wind and bei
 
 @item 2g | Choking
 @todo explain how you would help someone (not a baby) who is choking.
+!html <figure class="fig"><img src="assets/fig/uk-choking.svg" alt="Two panels. First, a helper stands to the side with one arm across the person's chest, bends them forward and strikes between the shoulder blades with the heel of the hand. Second, the helper stands behind with a fist just above the belly button and pulls in and up" loading="lazy"><figcaption>Practise the positions only. Never give real back blows or thrusts to a partner.</figcaption></figure>
 Someone with a mild blockage can usually cough, speak and breathe. Encourage them to keep coughing, and take out anything obvious from their mouth.
 If they can't cough, speak or breathe:
 1. **Five back blows.** Help them lean forward, support their chest with one hand, and give up to five sharp blows between the shoulder blades with the heel of your other hand. Check their mouth after each one.
@@ -195,6 +201,7 @@ Signs include neck or back pain, a twist in the spine, tingling, burning or no f
 
 @item 3d | Broken bones
 @todo for stage 4, explain how you would help someone with a broken bone.
+!html <figure class="fig"><img src="assets/fig/uk-sling.svg" alt="Three steps for an arm sling: lay a triangle with its point at the elbow and one end over the far shoulder, bring the bottom end up and tie it at the side of the neck, then add a wide band around the arm and chest" loading="lazy"><figcaption>A sling supports an injured arm.</figcaption></figure>
 A broken bone may be very painful, swollen or bruised, or look the wrong shape.
 1. Tell them to keep still. Don't move the injury unless you have to.
 2. Support it with their hand, a cushion or rolled-up clothing so it can't move.

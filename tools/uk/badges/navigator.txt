@@ -16,6 +16,7 @@
 
 @item 3-1 | Read a six-figure grid reference
 @todo learn to read a six-figure grid reference.
+!html <figure class="fig"><img src="assets/fig/uk-grid-ref.svg" alt="Grid references on an OS map. Read the number along the bottom first, then the number up the side, at the bottom-left corner of the square: 6233. Split that square into tenths: 5 along and 3 up makes the six-figure reference 625 333" loading="lazy"><figcaption>Four figures for the square, six for the place in it.</figcaption></figure>
 Every OS map is covered in blue grid lines 1 km apart. The lines running up the map are **eastings**, numbered along the bottom. The lines running across are **northings**, numbered up the side.
 ## Four figures: which square
 - Find the bottom-left corner of the square your place is in.
@@ -37,6 +38,7 @@ Every OS map is covered in blue grid lines 1 km apart. The lines running up the 
 
 @item 3-2 | Understand contour lines
 @todo understand what contour lines on an OS map tell you.
+!html <figure class="fig"><img src="assets/fig/contours.svg" alt="A hill in side view and as contour lines, plus map patterns for a hill, ridge, saddle, valley and depression" loading="lazy"><figcaption>Close lines are steep. On OS maps, contours are orange-brown.</figcaption></figure>
 - A contour line joins points that are the same height above sea level. On OS maps they're thin orange or brown lines.
 - The height gap between neighbouring contours is the **contour interval**. It's usually 5 m or 10 m. The map key tells you which.
 - Some contours are printed thicker, with the height written on them. The numbers are printed so the top of the number points uphill.
@@ -50,6 +52,7 @@ Every OS map is covered in blue grid lines 1 km apart. The lines running up the 
 
 @item 3-3 | Scale, setting the map and symbols
 @todo use a 1:50 000 and a 1:25 000 OS map to show you understand scale, can set the map to north, and know the usual map symbols.
+!html <figure class="fig"><img src="assets/fig/uk-map-key.svg" alt="How OS maps use colour: rights of way are green dashes on Explorer maps and red dashes on Landranger maps, with short dashes for footpaths and long dashes for bridleways. Contour lines are orange-brown, water is blue, woods are green, and short forms like PH mean pub" loading="lazy"><figcaption>Colours and lines on OS maps.</figcaption></figure>
 ## Scale
 |Map|Scale|On the map|Good for|
 |OS Explorer|1:25 000|4 cm = 1 km, so 1 cm = 250 m|Walking: most paths and single buildings|
@@ -85,6 +88,7 @@ Every map has a key, and the symbols are simple pictures of the thing. A few to 
 
 @item 3-5 | Dress right and carry the right kit
 @todo show you know what to wear and what kit you and your group need.
+!html <figure class="fig"><img src="assets/fig/uk-clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Three layers you can add or take off.</figcaption></figure>
 - **Wear:** walking boots or shoes with grip, layers you can take off and put on, and a hat. In cold weather, gloves too.
 - **Carry:** a waterproof jacket and trousers, food and plenty of water, the map (in a map case if it's wet) and a compass, a watch and a pencil.
 - **Group kit:** a first aid kit with blister plasters and sun cream, a whistle, a charged phone, a head torch and spare batteries.
@@ -98,6 +102,9 @@ Every map has a key, and the symbols are simple pictures of the thing. A few to 
 
 @item 4-1 | Compass skills
 @todo show you can convert between grid and magnetic bearings, use back bearings, estimate where you are with a compass, walk on a bearing and get round an obstacle (boxing), and read a six-figure grid reference.
+!html <figure class="fig"><img src="assets/fig/compass-parts.svg" alt="A baseplate orienteering compass with its direction-of-travel arrow, index line, rotating bezel, orienting arrow and lines, magnetic needle and ruler labeled" loading="lazy"><figcaption>The parts of a baseplate compass.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Taking a bearing from the ground in front of you.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-norths.svg" alt="Grid north points up the blue grid lines and magnetic north is where the compass needle points. When magnetic north is west of grid north, add the angle to go from a grid bearing to a magnetic bearing. When it is east, take it away" loading="lazy"><figcaption>Which way to convert depends on your map. Check its margin.</figcaption></figure>
 ## Three norths
 - **Grid north** is the direction of the blue grid lines up the map.
 - **Magnetic north** is where the compass needle points. It's a few degrees away from grid north, and the gap changes slowly every year. In Great Britain it's only a few degrees.

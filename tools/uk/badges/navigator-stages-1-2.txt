@@ -73,6 +73,7 @@
 
 @item 2a | Four-figure grid references
 @todo learn how to read a four-figure grid reference.
+!html <figure class="fig"><img src="assets/fig/uk-grid-ref.svg" alt="Grid references on an OS map. Read the number along the bottom first, then the number up the side, at the bottom-left corner of the square: 6233. Split that square into tenths: 5 along and 3 up makes the six-figure reference 625 333" loading="lazy"><figcaption>Along the corridor, then up the stairs. Stage 2 needs the four-figure part on the left.</figcaption></figure>
 - Maps have lines that make squares. Each line has a number.
 - A four-figure grid reference names one square.
 - Find the **bottom left corner** of the square.
@@ -86,6 +87,7 @@
 
 @item 2b | The map key
 @todo understand how to use the key of a map.
+!html <figure class="fig"><img src="assets/fig/uk-map-key.svg" alt="How OS maps use colour: rights of way are green dashes on Explorer maps and red dashes on Landranger maps, with short dashes for footpaths and long dashes for bridleways. Contour lines are orange-brown, water is blue, woods are green, and short forms like PH mean pub" loading="lazy"><figcaption>Your map’s own key shows the real symbols.</figcaption></figure>
 - The key (or legend) shows what every symbol on the map means.
 - Symbols are small and simple, and often look like the real thing.
 @show

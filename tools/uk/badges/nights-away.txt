@@ -93,6 +93,7 @@ For pitching tents, choosing a pitch and camp cooking, see the [Camper guide](ca
 
 @item 3a | Staying warm and dry at night
 @todo know how to keep warm and dry through the night.
+!html <figure class="fig"><img src="assets/fig/uk-sleep.svg" alt="A Scout sleeps on a pad and a groundsheet in a fluffy bag, wearing a hat. Labels say to wear a hat, keep the bag dry and fluffy, and never forget the pad. Below, a mummy bag is warmest for its weight, a semi-rectangular bag has more room, and a rectangular bag is roomy and cheap but bulky." loading="lazy"><figcaption>Most cold nights come from the ground. Don’t forget the mat.</figcaption></figure>
 - Bring **more spare layers for bed than you think you'll need.**
 - Sleep on a proper mat. Cold and damp come up from the ground. A yoga mat isn't enough for camping.
 - Use a sleeping bag made for the time of year. Bags are rated for different seasons and temperatures.

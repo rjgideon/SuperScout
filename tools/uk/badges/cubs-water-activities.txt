@@ -14,6 +14,7 @@
 
 @item 1 | The safety rules
 @todo explain the safety rules for all water activities.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>Float first. Swim later.</figcaption></figure>
 1. **Stop and think.** Look for dangers, and read the signs and advice.
 2. **Stay together.** Go with friends or family. Swim where there are lifeguards.
 3. **Call 999.** If someone is in trouble, don't go in after them. At the coast, ask for the Coastguard.

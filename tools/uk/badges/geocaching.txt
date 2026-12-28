@@ -72,6 +72,7 @@ Every receiver's menus are different. Read the manual first, or ask the person y
 
 @item 3 | Ordnance Survey grid and latitude and longitude
 @todo show you know the difference between Ordnance Survey coordinates and latitude and longitude.
+!html <figure class="fig"><img src="assets/fig/uk-grid-ref.svg" alt="Grid references on an OS map. Read the number along the bottom first, then the number up the side, at the bottom-left corner of the square: 6233. Split that square into tenths: 5 along and 3 up makes the six-figure reference 625 333" loading="lazy"><figcaption>OS grid references, read along then up.</figcaption></figure>
 |Ordnance Survey National Grid|Latitude and longitude|
 |Only for Great Britain|Works anywhere on Earth|
 |A flat grid of squares on a map projection|Angles on a curved model of the Earth|

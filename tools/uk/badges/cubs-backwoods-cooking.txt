@@ -14,6 +14,7 @@
 
 @item 1 | Show how to light a fire
 @todo show how a fire is lit, with a leader right beside you and in charge.
+!html <figure class="fig"><img src="assets/fig/uk-fire-methods.svg" alt="A fire lay in three parts: a nest of tinder, a teepee of pencil-thick kindling, and a stack of wrist-thick fuel. Below, five ways to light it without matches: scraping a fire steel with the back of a knife, striking steel on flint over char cloth, focusing the sun with a lens, touching a 9-volt battery to steel wool, and spinning a bow drill." loading="lazy"><figcaption>Build the fire lay first. Your leader shows you how to light it.</figcaption></figure>
 - Get ready first: long hair tied back, a bucket of water close by, and the ground cleared to bare earth.
 - Build up from small to big: tinder (fine, dry stuff like birch bark), then kindling (twigs as thin as a matchstick), then fuel wood (sticks as thick as your thumb).
 - Light the tinder only the way your leader shows you, with matches or a fire steel.

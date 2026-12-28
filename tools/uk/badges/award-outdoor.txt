@@ -97,6 +97,7 @@ Germs spread fast at camp, where lots of people share food and toilets. A tummy 
 
 @item 7 | Build a simple pioneering project or camp gadget
 @todo using knots you've learned, build a simple pioneering project, object or camp gadget.
+!html <figure class="fig"><img src="assets/fig/uk-lashings.svg" alt="Square, sheer and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Most gadgets need one of these three lashings.</figcaption></figure>
 Ideas: a pot stand, a washing-up rack, a flagpole, a shoe rack, a camp gate or a tripod.
 - Use knots and lashings you know, like a clove hitch and a square lashing. Our [Pioneer](pioneer.html) guide teaches them.
 - Check each lashing is tight before you load it.
@@ -133,6 +134,7 @@ Common ones: cuts from tools, burns from fires and stoves, trips over guy lines,
 
 @item 10 | Use an axe, saw or knife safely
 @todo show how to use an axe, saw or knife safely. You can choose one, two or all three.
+!html <figure class="fig"><img src="assets/fig/uk-knife-safety.svg" alt="A Scout sits on a log whittling inside a dashed circle that reaches an arm’s length all around, while a friend waits outside it. A close look shows one hand holding the stick behind the blade and the knife cutting away from it. Seven knife rules" loading="lazy"><figcaption>Knife safety. The same care goes for an axe or saw.</figcaption></figure>
 ## Knife
 - Cut away from yourself and others, in a clear space.
 - Keep your holding hand out of the line the blade will travel.

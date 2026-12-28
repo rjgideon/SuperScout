@@ -29,6 +29,7 @@
 
 @item 2 | Learn to tie three simple knots
 @todo learn three simple knots and tie them.
+!html <figure class="fig"><img src="assets/fig/uk-knots-reef-granny.svg" alt="A reef knot and a granny knot side by side. In the reef knot, the blue loop passes over both red strands and each end lies flat beside its own rope. In the granny knot, the blue loop passes over one red strand and under the other, and both ends stick out to the side" loading="lazy"><figcaption>A reef knot lies flat. If it twists, it’s a granny knot: try again.</figcaption></figure>
 - An **overhand knot** is the simplest knot of all.
 - A **figure of eight** stops a rope sliding through a hole.
 - A **reef knot** ties two ends together, like on a parcel. It can slip, so never use it for anything heavy.

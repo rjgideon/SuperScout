@@ -106,6 +106,7 @@ Scouts can't camp just anywhere. A campsite needs the landowner's permission, an
 
 @item 5 | Storing food hygienically
 @todo show how you store food at camp so it stays safe to eat.
+!html <figure class="fig"><img src="assets/fig/uk-food-temps.svg" alt="A thermometer: hot food stays at 63°C or hotter, germs grow fast between 8°C and 63°C, and a fridge runs at 0 to 5°C. Cook food until it is steaming hot all the way through, 75°C in the middle, and get leftovers cold within 2 hours" loading="lazy"><figcaption>Keep cold food cold, and hot food hot.</figcaption></figure>
 Bacteria grow fastest in warm food. The UK rule for chilled food is **8°C or colder**, and a fridge set at **5°C or below** gives you room for warm days.
 - Keep meat, dairy and anything else from the fridge in a cool box with ice packs, in the shade, lid shut. Chilled food that has been out for more than 4 hours should be thrown away.
 - **Raw meat at the bottom**, sealed, so it can't drip onto food that won't be cooked.
@@ -139,6 +140,7 @@ Bacteria grow fastest in warm food. The UK rule for chilled food is **8°C or co
 
 @item 7 | Build two camp gadgets
 @todo build two gadgets that are useful at camp.
+!html <figure class="fig"><img src="assets/fig/uk-lashings.svg" alt="Square, sheer and diagonal lashings joining wooden poles" loading="lazy"><figcaption>Most gadgets need one of these three lashings.</figcaption></figure>
 The official page gives examples like a washing-up station, a food store and a flagpole. Other ideas: a grease trap, a camp gate, a pot stand, a shoe rack or an altar fire.
 |Gadget|What it does|What you need|
 |Washing-up station|Three bowls in a row: wash, rinse, drain|Poles, lashings, bowls|

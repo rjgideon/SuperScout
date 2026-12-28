@@ -14,6 +14,7 @@
 
 @item 1 | Rescue from the water
 @todo explain, and show if you can, how you'd rescue someone from the water by shouting, reaching, throwing a buoyant aid, throwing a rope, and wading.
+!html <figure class="fig"><img src="assets/fig/uk-reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw before anything else.</figcaption></figure>
 Work down this list. Start with the safest method, and only move on if it won't work.
 !911 first, or get someone else to call while you help. At the coast, ask for the **coastguard**. Inland, ask for the **fire service**. Give an exact location: a what3words address helps in remote places.
 ## 1. Shout

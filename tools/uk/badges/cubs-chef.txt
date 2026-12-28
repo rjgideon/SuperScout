@@ -14,6 +14,7 @@
 
 @item 1 | Kitchen safety and hygiene
 @todo learn the main safety and hygiene rules in a kitchen, and say why each one matters.
+!html <figure class="fig"><img src="assets/fig/uk-food-temps.svg" alt="A thermometer: hot food stays at 63°C or hotter, germs grow fast between 8°C and 63°C, and a fridge runs at 0 to 5°C. Cook food until it is steaming hot all the way through, 75°C in the middle, and get leftovers cold within 2 hours" loading="lazy"><figcaption>Keep cold food cold, and hot food hot.</figcaption></figure>
 - Wash your hands with soap and warm water before and after touching food. It stops germs spreading.
 - Use one chopping board for raw meat and another for food you won't cook, or wash it well between. Raw meat has germs that cooking kills.
 - Don't wash raw chicken. It splashes germs around.

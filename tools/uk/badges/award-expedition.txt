@@ -63,6 +63,7 @@ The official page lists tents, stoves, rucksacks, walking gear, emergency and fi
 
 @item 2d | Emergencies
 @todo know what to do in an emergency.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>Know how to call for help before you set off.</figcaption></figure>
 - Have a clear plan for if things go wrong, and know how to contact your leader and, if needed, the emergency services.
 - Carry the team's emergency and first aid kit, and a way to call for help that your leader agrees.
 - If someone is hurt: keep the team together, make the area safe, give first aid you've been trained in, and get help.
