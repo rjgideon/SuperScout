@@ -17,6 +17,7 @@
 
 @item 1 | Discover: Coaching techniques
 @todo learn coaching techniques, like breaking a skill into steps or keeping a group motivated, show them to your Unit and share which works best.
+!html <figure class="fig"><img src="assets/fig/uk-i-do-we-do.svg" alt="Teaching a skill in three steps: I do, you show the skill while the group watches. We do, everyone does it together with you. You do, each person tries alone while you watch and help" loading="lazy"><figcaption>The teaching method from Scouts’ Young Leader module C.</figcaption></figure>
 **Discover** means to learn something new.
 - Scouts' Young Leader training uses **I do, we do, you do**: you show the skill, then everyone does it together with you, then each person tries it alone.
 - Showing and doing beats only listening. Small groups suit hands-on teaching.
@@ -28,6 +29,7 @@
 
 @item 2 | Experience: Teach a skill
 @todo run a session teaching a group a new skill towards a badge, then evaluate how you did, what you learned and your responsibility for safety.
+!html <figure class="fig"><img src="assets/fig/uk-i-do-we-do.svg" alt="Teaching a skill in three steps: I do, you show the skill while the group watches. We do, everyone does it together with you. You do, each person tries alone while you watch and help" loading="lazy"><figcaption>Use the same three steps for your session.</figcaption></figure>
 **Experience** means to try something out.
 @show
 - Run the session with a leader present.

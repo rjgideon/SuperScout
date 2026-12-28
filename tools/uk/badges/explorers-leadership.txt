@@ -17,6 +17,7 @@
 
 @item 1 | Discover: Leadership styles
 @todo learn about different leadership styles, find out which one is closest to yours, and discuss which styles suit which situations.
+!html <figure class="fig"><img src="assets/fig/uk-leadership-styles.svg" alt="Five leadership styles from Scouts Young Leader training. Formal or directive: firm, clear instructions. Informal or supportive: helping and encouraging. Democratic or team-based: everyone has a say. Organiser: planning so the result happens. Passive: stepping back and letting others lead when nobody is at risk" loading="lazy"><figcaption>The five styles from Scouts’ Young Leader training, drawn by us.</figcaption></figure>
 **Discover** means to learn something new.
 Scouts' Young Leader training describes five styles. In our own words:
 |Style|What it looks like|

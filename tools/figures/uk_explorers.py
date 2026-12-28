@@ -437,7 +437,83 @@ def expeditions():
     write(P('uk-expeditions.svg'), svg(800, 460, ''.join(p), 'Expeditions for the top awards. Platinum: training, then a final expedition of 2 days and 1 night. Diamond: training, a practice of 2 days and 2 nights, then a final of 3 days and 2 nights. King\u2019s Scout: training, a practice of 2 days and 2 nights, then a final of 4 days and 3 nights. All self-led, self-sufficient, with an aim'))
 
 
+# ---------- 14. leadership styles (Scouts: Young Leader delivery book, appendix D) ----------
+def person(x, y, col=BLUE, s=1.0):
+    return ('<g transform="translate(%s %s) scale(%s)"><circle cx="0" cy="-26" r="9" fill="%s"/>'
+            '<path d="M-12 8 C-12 -10 12 -10 12 8Z" fill="%s"/></g>') % (x, y, s, SKIN, col)
+
+
+def leadership_styles():
+    p = [arrow_defs(ORANGE, 'ah'), t(400, 28, 'Five leadership styles from Scouts\u2019 Young Leader training', 17, weight=700)]
+    styles = [('Formal or directive', ['You give firm, clear', 'instructions.']),
+              ('Informal or supportive', ['You help and', 'encourage. People may', 'not notice you\u2019re', 'leading.']),
+              ('Democratic or team-based', ['You lead a discussion,', 'and everyone has a', 'say in the decision.']),
+              ('Organiser', ['You plan and arrange', 'things so the result', 'you want happens.']),
+              ('Passive', ['You step back and let', 'others lead, only', 'when nobody\u2019s', 'safety is at risk.'])]
+    for i, (name, rows) in enumerate(styles):
+        x = 14 + i * 156
+        p.append(box(x, 48, 148, 300))
+        cx, cy = x + 74, 150
+        if i == 0:
+            p.append(person(cx, cy - 30, ORANGE, 1.2) + ''.join(person(cx - 40 + k * 40, cy + 40, BLUE) for k in range(3)))
+            p.append(arrow(cx, cy - 18, cx, cy + 0))
+        elif i == 1:
+            p.append(''.join(person(cx - 40 + k * 40, cy + 20, BLUE) for k in range(3)) + person(cx + 52, cy + 30, ORANGE, .9))
+            p.append('<path d="M%d %d q10 -18 22 -8" fill="none" stroke="%s" stroke-width="2.5"/>' % (cx + 26, cy - 14, ORANGE))
+        elif i == 2:
+            for k in range(5):
+                a = math.radians(-90 + k * 72)
+                p.append(person(round(cx + 44 * math.cos(a), 1), round(cy + 12 + 40 * math.sin(a), 1), ORANGE if k == 0 else BLUE, .8))
+            p.append('<circle cx="%d" cy="%d" r="14" fill="#FFFFFF" stroke="%s" stroke-width="2"/>' % (cx, cy + 6, GREY) + t(cx, cy + 11, '?', 15, weight=700, fill=GREY))
+        elif i == 3:
+            p.append('<rect x="%d" y="%d" width="64" height="80" rx="4" fill="#FFFFFF" stroke="%s" stroke-width="2"/>' % (cx - 32, cy - 50, DARK))
+            for k in range(4):
+                yy = cy - 30 + k * 18
+                p.append('<path d="M%d %d l4 4 l8 -9" fill="none" stroke="%s" stroke-width="2.5"/><path d="M%d %d H%d" stroke="%s" stroke-width="3"/>' % (cx - 22, yy, GRN, cx - 4, yy, cx + 22, LINE))
+            p.append(person(cx + 46, cy + 50, ORANGE, .9))
+        else:
+            p.append(''.join(person(cx - 36 + k * 36, cy + 10, BLUE) for k in range(3)) + person(cx + 50, cy + 52, ORANGE, .75))
+            p.append(arrow(cx - 36, cy - 30, cx + 20, cy - 30))
+        p.append(lines(x + 74, 246, name.replace(' or ', ' or|').split('|'), 14, 18, 'middle', 700))
+        p.append(lines(x + 74, 292, rows, 12, 16, 'middle'))
+    p.append(panel(14, 362, 772, 48))
+    p.append(t(400, 391, 'No style is always best. Good leaders switch to suit the people, the task and the time they have.', 14, weight=700))
+    write(P('uk-leadership-styles.svg'), svg(800, 424, ''.join(p), 'Five leadership styles from Scouts Young Leader training. Formal or directive: firm, clear instructions. Informal or supportive: helping and encouraging. Democratic or team-based: everyone has a say. Organiser: planning so the result happens. Passive: stepping back and letting others lead when nobody is at risk'))
+
+
+# ---------- 15. I do, we do, you do (Scouts: Young Leader module C) ----------
+def i_do_we_do():
+    p = [arrow_defs(ORANGE, 'ah'), t(400, 28, 'Teach a skill: I do, we do, you do', 17, weight=700)]
+    panels = [('I do', ['You show the skill,', 'slowly, while the group', 'watches.']),
+              ('We do', ['Everyone does it', 'together, step by step,', 'with you.']),
+              ('You do', ['Each person tries it', 'alone. You watch', 'and help.'])]
+    for i, (head, rows) in enumerate(panels):
+        x = 14 + i * 262
+        p.append(box(x, 48, 236, 300))
+        p.append(num(x + 30, 78, str(i + 1)) + t(x + 54, 85, head, 18, 'start', 700))
+        cx, cy = x + 118, 190
+        if i == 0:
+            p.append(person(cx, cy - 20, ORANGE, 1.3) + '<rect x="%d" y="%d" width="40" height="8" rx="3" fill="%s"/>' % (cx - 20, cy - 4, BROWNC if False else SOIL))
+            p.append(''.join(person(cx - 70 + k * 70, cy + 70, BLUE, .9) for k in range(3)))
+        elif i == 1:
+            for k in range(4):
+                xx = cx - 78 + k * 52
+                p.append(person(xx, cy + 30, ORANGE if k == 0 else BLUE, 1.0) + '<rect x="%d" y="%d" width="28" height="6" rx="3" fill="%s"/>' % (xx - 14, cy + 44, SOIL))
+        else:
+            for k in range(3):
+                xx = cx - 70 + k * 70
+                p.append(person(xx, cy + 30, BLUE, 1.0) + '<rect x="%d" y="%d" width="28" height="6" rx="3" fill="%s"/>' % (xx - 14, cy + 44, SOIL))
+            p.append(person(cx + 80, cy - 40, ORANGE, .8))
+        p.append(lines(x + 118, 288, rows, 14, 18, 'middle'))
+    for i in range(2):
+        p.append(arrow(14 + i * 262 + 238, 198, 14 + i * 262 + 258, 198))
+    p.append(panel(14, 362, 772, 64))
+    p.append(lines(400, 388, ['Small groups suit hands-on teaching. If people get bored, change your method.',
+                              'Finish with a quick review: did everyone learn it, and what would you change?'], 14, 21, 'middle'))
+    write(P('uk-i-do-we-do.svg'), svg(800, 440, ''.join(p), 'Teaching a skill in three steps: I do, you show the skill while the group watches. We do, everyone does it together with you. You do, each person tries alone while you watch and help'))
+
+
 if __name__ == '__main__':
-    for f in (principles, fast, anaphylaxis, colregs, nav_lights, mayday, terrain, caves, pacing, laundry, wing, gas_turbine, expeditions):
+    for f in (principles, fast, anaphylaxis, colregs, nav_lights, mayday, terrain, caves, pacing, laundry, wing, gas_turbine, expeditions, leadership_styles, i_do_we_do):
         f()
-    print('UK Explorer figures: 13')
+    print('UK Explorer figures: 15')
