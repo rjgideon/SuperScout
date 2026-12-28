@@ -56,13 +56,21 @@
   }));
 
   // ---------- parts ----------
-  function rifleArt(hi) {
+  // a single-shot bolt-action .22 youth rifle, right side, muzzle right; the same outline as tools/figures/rifle.py
+  var RIFLE_STOCK = "M8 12L200 9Q218 7 230 5V4H356V5L560 7Q574 10 570 18Q565 25 550 25L322 34L264 38Q250 42 246 56Q241 74 242 84L216 88Q210 72 196 60L10 90Z";
+  function rifle(hi) {
     function on(k, base) { return hi === k ? "#F2C14E" : base; }
-    var s = '<svg viewBox="0 0 220 64" width="220" height="64"><rect width="220" height="64" rx="6" fill="#F4F6F8"/>';
-    s += '<path d="M8 28L10 20Q40 18 84 22L100 24V34H160V38Q130 41 110 40Q102 50 94 49Q86 46 78 46L30 56Q14 58 9 56Z" fill="' + on("stock", "#A0673F") + '" stroke="#1B1F1D" stroke-width="1.5"/>';
-    s += '<rect x="96" y="20" width="56" height="14" rx="3" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="1.5"/>';
-    s += '<path d="M152 24h60v6h-60z" fill="' + on("barrel", "#2B3238") + '" stroke="#1B1F1D"/>';
-    return s + "</svg>";
+    var s = '<path d="' + RIFLE_STOCK + '" fill="' + on("stock", "#A0673F") + '" stroke="#1B1F1D" stroke-width="3" stroke-linejoin="round"/><path d="M2 11L10 11L12 90L3 90Z" fill="#2B3238"/>';
+    s += '<rect x="216" y="-8" width="14" height="13" rx="4" fill="' + on("action", "#2B3238") + '" stroke="#1B1F1D" stroke-width="2"/>';
+    s += '<rect x="228" y="-11" width="128" height="16" rx="7" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="3"/><path d="M300 -9h36v7h-36z" fill="#2B3238"/>';
+    s += '<path d="M262 -2L272 22" stroke="' + on("action", "#56616B") + '" stroke-width="7" stroke-linecap="round"/><circle cx="273" cy="26" r="8" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="2"/>';
+    s += '<path d="M264 38Q262 64 290 64Q316 64 320 34" fill="none" stroke="#2B3238" stroke-width="5"/><path d="M286 38Q292 50 285 58" fill="none" stroke="#2B3238" stroke-width="5" stroke-linecap="round"/>';
+    s += '<path d="M354 -7L700 -5V5L354 7Z" fill="' + on("barrel", "#2B3238") + '" stroke="#1B1F1D" stroke-width="3"/>';
+    s += '<path d="M410 -6h24v-4h-24zM413 -10v-7h18v7z" fill="#2B3238"/><path d="M664 -5L677 -12H690L693 -5Z" fill="#2B3238"/><rect x="683" y="-20" width="4" height="9" fill="#2B3238"/>';
+    return s;
+  }
+  function rifleArt(hi) {
+    return '<svg viewBox="0 0 220 64" width="220" height="64"><rect width="220" height="64" rx="6" fill="#F4F6F8"/><g transform="translate(8 24) scale(.29)">' + rifle(hi) + "</g></svg>";
   }
   function roundArt(hi) {
     function on(k, base) { return hi === k ? "#F2C14E" : base; }
@@ -96,6 +104,181 @@
       { t: "Trigger control", why: "Press straight back, smooth and slow, without moving the sights." },
       { t: "Follow-through", why: "Stay still after the shot and call it: where were the sights when it fired?" }
     ]
+  }));
+
+  // ---------- sight picture ----------
+  /* View units: the top of the rear notch is at 0,0 and y grows downward. post: where the front post's tip sits (0,0 when
+     aligned). bull: where the bullseye's center sits. Lined up, with a 6 o'clock hold, the bull sits on the post at 0,-24. */
+  var PICS = [
+    { kind: "open", head: "Post too high", text: "The front post is sticking up above the rear notch. Line it up, then put the bull on top of the post.", post: [0, -12], bull: [0, -36] },
+    { kind: "open", head: "Off to the side", text: "The post sits over to the right in the notch, and the bull has drifted left.", post: [12, 0], bull: [-24, -24] },
+    { kind: "open", head: "Low and left", text: "The post has sunk below the top of the notch and slid left. The bull is up and to the right.", post: [-8, 8], bull: [16, -48] },
+    { kind: "ring", head: "Aperture sights", text: "Peep sights: look through the small rear hole and center the bull inside the front ring. Your eye centers the hole for you.", bull: [24, 16] },
+    { kind: "ring", head: "Aperture, low", text: "The bull has slipped low and left in the ring.", bull: [-16, 24] }
+  ];
+  function picArt(t, post, bull, shot) {
+    var s = '<svg viewBox="-150 -120 300 220" role="img" aria-label="Looking along the sights at a target"><rect x="-150" y="-120" width="300" height="220" fill="#DCE8D2"/>';
+    s += '<g transform="translate(' + bull[0] + " " + bull[1] + ')"><rect x="-60" y="-60" width="120" height="120" fill="#F7F4EC" stroke="#C9C2AE"/><circle r="40" fill="none" stroke="#1B1F1D" stroke-width="1.5"/><circle r="22" fill="#1B1F1D"/>';
+    if (shot) s += '<circle cx="' + shot[0] + '" cy="' + shot[1] + '" r="4" fill="#C8453A" stroke="#fff" stroke-width="1.5"/>';
+    s += "</g>";
+    if (t.kind === "open") {
+      s += '<rect x="' + (post[0] - 6) + '" y="' + post[1] + '" width="12" height="140" fill="#1B1F1D"/>';
+      s += '<path d="M-150 0H-14V34H14V0H150V100H-150Z" fill="#2B3238" opacity=".93"/>';
+    } else {
+      s += '<path d="M-150 -120H150V100H-150ZM0 -88A88 88 0 1 0 0.1 -88Z" fill="#1B1F1D" fill-rule="evenodd" opacity=".9"/>';
+      s += '<circle r="30" fill="none" stroke="#2B3238" stroke-width="7"/><path d="M-150 -2H-30M30 -2H150" stroke="#2B3238" stroke-width="3" opacity=".5"/>';
+    }
+    return s + "</svg>";
+  }
+  function picShot(t, post, bull) {
+    // where the shot hits, relative to the bullseye's center: aim error, plus alignment error magnified
+    var aim = t.kind === "open" ? [0, -24] : [0, 0], err = t.kind === "open" ? post : [0, 0];
+    return [aim[0] - bull[0] + err[0] * 3, aim[1] - bull[1] + err[1] * 3];
+  }
+  function off(p, unit) {
+    var r = [];
+    if (p[1] < -unit) r.push("high"); if (p[1] > unit) r.push("low");
+    if (p[0] > unit) r.push("right"); if (p[0] < -unit) r.push("left");
+    return r.join(" and ");
+  }
+  SS.add("rs-picture", SS.custom({
+    title: "Line up the sights", kind: "Try it", intro: "Use the arrows to line up the sights, then fire and see where the shot goes. <strong>Front sight</strong> arrows move the post in the notch. <strong>Rifle</strong> arrows move the whole rifle, so the target slides the other way.",
+    mount: function (body, api) {
+      var n = 0, score = 0, stage = h("div"), fb = SS.feedback();
+      body.appendChild(stage); body.appendChild(fb);
+      function round() {
+        SS.clear(stage); fb.reset();
+        if (n === PICS.length) { api.finish(score, PICS.length, "<p>Alignment first: post centered, its top level with the notch. Then the picture: the bull sitting on the post, or centered in the ring. Keep your eye focused on the front sight.</p>"); return; }
+        var t = PICS[n], post = (t.post || [0, 0]).slice(), bull = t.bull.slice(), tries = 0;
+        var art = SS.svg(picArt(t, post, bull)); art.style.maxWidth = "360px"; art.style.margin = "0 auto";
+        function draw(shot) { art.innerHTML = picArt(t, post, bull, shot); }
+        function pad(label, key, fn) {
+          var g = h("div", { style: "display:grid;grid-template-columns:repeat(3,auto);gap:4px;justify-content:center;margin:.4rem" });
+          [["", 0, 0], ["↑", 0, -1, "up"], ["", 0, 0], ["←", -1, 0, "left"], ["", 0, 0], ["→", 1, 0, "right"], ["", 0, 0], ["↓", 0, 1, "down"], ["", 0, 0]].forEach(function (b) {
+            if (!b[0]) { g.appendChild(h("span")); return; }
+            g.appendChild(h("button.pl-choice", { type: "button", "data-k": key + b[3], "aria-label": label + " " + b[3], style: "min-width:3rem", onclick: function () { fn(b[1], b[2]); draw(); fb.reset(); } }, b[0]));
+          });
+          return h("div", { style: "text-align:center" }, h("p.pl-q", { style: "margin:.2rem 0" }, label), g);
+        }
+        var pads = h("div", { style: "display:flex;flex-wrap:wrap;justify-content:center;gap:1rem" });
+        if (t.kind === "open") pads.appendChild(pad("Front sight", "p", function (x, y) { post[0] += x * 4; post[1] += y * 4; }));
+        pads.appendChild(pad("Rifle", "r", function (x, y) { bull[0] -= x * 8; bull[1] -= y * 8; }));
+        var row = h("div.pl-choices");
+        var fire = SS.btn("Fire", function () {
+          tries++;
+          var shot = picShot(t, post, bull), d = Math.sqrt(shot[0] * shot[0] + shot[1] * shot[1]);
+          draw(shot);
+          var aligned = t.kind !== "open" || (!post[0] && !post[1]);
+          if (aligned && d < 9) {
+            if (tries === 1) score++;
+            fb.say(true, t.kind === "open" ? "Post centered and level with the notch, bull sitting on top: a 6 o'clock hold. Right in the middle." : "Bull centered in the ring. Right in the middle.");
+            SS.clear(row); var nb = SS.btn(n === PICS.length - 1 ? "See how you did" : "Next", function () { n++; round(); }); row.appendChild(nb); nb.focus({ preventScroll: true });
+          } else {
+            var why = !aligned ? "The front post isn't lined up in the notch: it's " + off(post, 0) + ", so the shot went " + off(shot, 8) + ". Fix the front sight first." :
+              "The sights are lined up, but the bull isn't " + (t.kind === "open" ? "sitting on top of the post" : "centered in the ring") + ". The shot went " + off(shot, 8) + ". Move the rifle.";
+            fb.say(false, why);
+          }
+        });
+        fire.setAttribute("data-k", "fire");
+        row.appendChild(fire);
+        stage.appendChild(h("p.pl-nodeh", (n + 1) + " of " + PICS.length + ": " + t.head)); stage.appendChild(h("p", t.text));
+        stage.appendChild(art); stage.appendChild(pads); stage.appendChild(row);
+      }
+      round();
+      api._play = function () {
+        for (var i = 0; i < PICS.length; i++) {
+          var t = PICS[i], p = t.post || [0, 0], b = [t.bull[0], t.bull[1] + (t.kind === "open" ? 24 : 0)];
+          function tap(k, times) { for (var j = 0; j < times; j++) body.querySelector('[data-k="' + k + '"]').click(); }
+          tap(p[0] > 0 ? "pleft" : "pright", Math.abs(p[0]) / 4); tap(p[1] > 0 ? "pup" : "pdown", Math.abs(p[1]) / 4);
+          tap(b[0] > 0 ? "rright" : "rleft", Math.abs(b[0]) / 8); tap(b[1] > 0 ? "rdown" : "rup", Math.abs(b[1]) / 8);
+          body.querySelector('[data-k="fire"]').click();
+          body.querySelector(".pl-choices .btn").click();
+        }
+      };
+    },
+    selftest: function (host, assert, api) {
+      assert(picShot(PICS[0], [0, -12], [0, -24])[1] < 0, "a post sticking up sends the shot high");
+      assert(picShot(PICS[1], [12, 0], [0, -24])[0] > 0, "a post off to the right sends the shot right");
+      api._play(); assert(SS.best("rs-picture") === 3, "perfect play earns three stars");
+    }
+  }));
+
+  // ---------- on the range: breathe, hold, squeeze ----------
+  /* The sights wobble. Breathing moves them up and down; breathing out and pausing calms them for about 8 seconds, then
+     the wobble grows until you breathe again. Holding the trigger button squeezes it, and the shot breaks by surprise. */
+  function rangeArt(aim, shots, ring) {
+    var s = '<svg viewBox="-120 -120 240 240" role="img" aria-label="Looking through aperture sights at a target"><rect x="-120" y="-120" width="240" height="240" fill="#DCE8D2"/>';
+    s += '<g transform="translate(' + (-aim[0]).toFixed(1) + " " + (-aim[1]).toFixed(1) + ')"><rect x="-110" y="-110" width="220" height="220" fill="#F7F4EC"/>';
+    for (var r = 100; r > 0; r -= 10) s += '<circle r="' + r + '" fill="' + (r <= 40 ? "#1B1F1D" : "#F7F4EC") + '" stroke="' + (r <= 40 ? "#F7F4EC" : "#1B1F1D") + '" stroke-width="1"/>';
+    shots.forEach(function (p, i) { s += '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="3.5" fill="' + (i === shots.length - 1 ? "#E8743B" : "#9AA5AE") + '" stroke="#fff" stroke-width="1.2"/>'; });
+    s += "</g>";
+    if (ring) s += '<path d="M-120 -120H120V120H-120ZM0 -104A104 104 0 1 0 0.1 -104Z" fill="#1B1F1D" fill-rule="evenodd" opacity=".88"/><circle r="50" fill="none" stroke="#2B3238" stroke-width="8"/>';
+    return s + "</svg>";
+  }
+  function ringScore(p) { var d = Math.sqrt(p[0] * p[0] + p[1] * p[1]); return Math.max(0, 10 - Math.floor(d / 10)); }
+  SS.add("rs-range", SS.custom({
+    title: "Five for score", kind: "Try it", intro: "Five shots at 50 feet through aperture sights. The sights never sit perfectly still. <strong>Breathe out</strong> to calm them, wait for them to settle, then <strong>press and hold Squeeze</strong>. The shot breaks on its own, a little by surprise. Hold your breath too long and the wobble comes back.",
+    mount: function (body, api) {
+      var shots = [], total = 0, state = "breathe", held = 0, pressure = 0, squeezing = false, t0 = Date.now(), last = t0, me = {};
+      var art = SS.svg(rangeArt([0, 0], shots, true)); art.style.maxWidth = "340px"; art.style.margin = "0 auto";
+      var info = h("p.pl-q", { style: "text-align:center" }), bar = h("div.pl-mbar", { role: "img", "aria-label": "Breath held" }, h("i", { style: { width: "0%" } }));
+      var tbar = h("div.pl-mbar", { role: "img", "aria-label": "Trigger pressure" }, h("i", { style: { width: "0%" } }));
+      var fb = SS.feedback(), row = h("div.pl-choices");
+      var breathe = SS.btn("Breathe out and hold", function () {
+        if (state === "breathe") { state = "hold"; held = 0; breathe.textContent = "Breathe again"; }
+        else { state = "breathe"; breathe.textContent = "Breathe out and hold"; }
+      });
+      var sq = h("button.btn.btn-small", { type: "button", "data-k": "squeeze" }, "Squeeze (press and hold)");
+      function down(e) { if (e) e.preventDefault(); if (shots.length < 5) squeezing = true; }
+      function up() { squeezing = false; pressure = 0; }
+      sq.addEventListener("pointerdown", down); sq.addEventListener("pointerup", up); sq.addEventListener("pointerleave", up);
+      sq.addEventListener("keydown", function (e) { if (e.key === " " || e.key === "Enter") down(e); });
+      sq.addEventListener("keyup", function (e) { if (e.key === " " || e.key === "Enter") up(); });
+      row.appendChild(breathe); row.appendChild(sq);
+      body.appendChild(art); body.appendChild(info);
+      body.appendChild(h("div.pl-meter", h("span", "Breath held"), bar)); body.appendChild(h("div.pl-meter", h("span", "Trigger"), tbar));
+      body.appendChild(row); body.appendChild(fb);
+      var breakAt = 0.8 + Math.random() * 0.2;
+      function wobble(now) {
+        var t = (now - t0) / 1000, amp, br;
+        if (state === "hold") { amp = held < 1.5 ? 22 - held * 11 : held < 8 ? 5 : Math.min(30, 5 + (held - 8) * 7); br = held < 1 ? 26 * (1 - held) : 0; }
+        else { amp = 20; br = 26; }
+        return [amp * (Math.sin(t * 1.3) * 0.6 + Math.sin(t * 2.9 + 1) * 0.4), amp * (Math.sin(t * 1.7 + 2) * 0.6 + Math.sin(t * 3.4) * 0.4) + br * Math.sin(t * 1.6)];
+      }
+      me.shoot = function (aim) {
+        var p = [aim[0] + (Math.random() - 0.5) * 3, aim[1] + (Math.random() - 0.5) * 3], sc = ringScore(p);
+        shots.push(p); total += sc; squeezing = false; pressure = 0; breakAt = 0.8 + Math.random() * 0.2;
+        state = "breathe"; breathe.textContent = "Breathe out and hold";
+        fb.say(sc >= 9 ? true : null, "Shot " + shots.length + ": " + sc + "." + (me.why ? " " + me.why : ""));
+        art.innerHTML = rangeArt([0, 0], shots, false);
+        if (shots.length === 5) {
+          me.done = true;
+          var end = function () { api.finish(total, 50, "<p>You scored " + total + " out of 50. Calm sights come from breathing out and pausing, a steady hold, and a smooth squeeze you keep pressing until the shot surprises you. On a real range, call each shot before you look.</p>"); };
+          if (api.fast) end(); else setTimeout(end, 1600);
+        }
+      };
+      (function tick() {
+        if (me.done || !document.contains(art)) return;
+        var now = Date.now(), dt = Math.min(0.1, (now - last) / 1000); last = now;
+        if (state === "hold") held += dt;
+        if (squeezing) pressure += dt / 1.4;
+        var aim = wobble(now);
+        bar.firstChild.style.width = Math.min(100, held / 10 * 100) + "%"; bar.className = "pl-mbar" + (state === "hold" && held > 8 ? " low" : "");
+        tbar.firstChild.style.width = Math.min(100, pressure / breakAt * 100) + "%";
+        info.textContent = shots.length >= 5 ? "" : state === "breathe" ? "Breathing: the sights rise and fall." : held < 1.5 ? "Breathing out. Let the sights settle." : held < 8 ? "Steady. Squeeze now." : "Too long. Breathe again.";
+        if (pressure >= breakAt) {
+          me.why = state === "breathe" ? "It broke while you were breathing, so the sights were moving up and down." : held > 8 ? "You held your breath too long, and the wobble came back." : held < 1.5 ? "The sights hadn't settled yet." : "";
+          me.shoot(aim);
+          if (me.done) return;
+        } else if (!me.done) art.innerHTML = rangeArt(aim, shots, true);
+        setTimeout(tick, 40);
+      })();
+      api._play = function () { api.fast = true; for (var i = 0; i < 5; i++) { me.why = ""; me.shoot([0, 0]); } };
+    },
+    selftest: function (host, assert, api) {
+      assert(ringScore([0, 0]) === 10 && ringScore([0, 95]) === 1 && ringScore([0, 120]) === 0, "ring scores count down from the center");
+      api._play(); assert(SS.best("rs-range") === 3, "five centered shots earn three stars");
+    }
   }));
 
   // ---------- on the firing line ----------

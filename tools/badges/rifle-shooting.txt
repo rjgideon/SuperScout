@@ -77,7 +77,7 @@ Good sources include the NRA's training and youth programs, USA Shooting (the na
 @item A1-3 | Parts of a rifle and its ammunition
 @todo for your option: identify the three main parts of a rifle or air rifle and tell how they function; identify the types of ammunition and their parts and how they function.
 > The numbers in this part follow Option A, the .22 rifle. Option B, the air rifle, has the same steps but no misfire step, so its numbers run one lower from B4 on: B4 is the five fundamentals, and B9 and B10 are the groups.
-!html <figure class="fig"><img src="assets/fig/rifle-parts.svg" alt="A bolt-action .22 rifle and a break-barrel air rifle with their three main parts labeled: stock, action and barrel, plus the trigger and the air rifle's hinge" loading="lazy"><figcaption>Every rifle and air rifle has a stock, an action and a barrel.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/rifle-parts.svg" alt="A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and hinge labeled" loading="lazy"><figcaption>Every rifle and air rifle has a stock, an action and a barrel.</figcaption></figure>
 - **Stock:** holds everything together, and is what you hold against your shoulder and cheek.
 - **Action:** the moving parts that load, fire and unload. It holds the bolt, trigger and safety.
 - **Barrel:** the tube the bullet or pellet travels through. Spiral grooves inside, called **rifling**, spin it so it flies straight.
@@ -110,7 +110,12 @@ A cartridge has four parts. The **case** holds them together. The **primer** spa
 |Hold control|Keep the aligned sights steady on the center. The pamphlet calls this the most important part|
 |Trigger control|Press straight back, smoothly and slowly, so the shot surprises you a little|
 |Follow-through|Keep everything still for a moment after the shot, and **call the shot**: say where the sights were when it fired|
+**Open sights:** center the front post in the rear notch, with the top of the post level with the top of the notch. That's sight alignment. Then put the bullseye right on top of the post, a “6 o'clock hold”, or behind its tip. Focus your eye on the front sight: it should look sharp, with the target a little blurry.
+**Aperture (peep) sights:** look through the small rear hole and center the front ring around the bullseye. Your eye centers the hole on its own.
+If the front post sits high in the notch, the shot goes high; if it sits left, the shot goes left. A small alignment error moves the shot more than a small error on the bullseye, so alignment comes first.
 !play rs-five
+!play rs-picture
+!play rs-range
 @show
 - Show each fundamental to your instructor on the firing line.
 
