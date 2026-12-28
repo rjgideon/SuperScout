@@ -110,22 +110,12 @@ def outfits():
     # other reels
     yy = 330
     s.append('<path d="M30 %gH770" stroke="#E2E6EA"/>' % (yy - 40))
-    # spincast: closed cone on top of the rod
-    x = 140
-    s.append('<path d="M%g %gH%g" stroke="%s" stroke-width="5"/>' % (x - 90, yy + 30, x + 90, DARK))
-    s.append('<path d="M%g %g Q%g %g %g %g L%g %g Q%g %g %g %g Z" fill="#5E6B75" stroke="%s" stroke-width="2"/>' % (x - 40, yy + 24, x - 40, yy - 12, x, yy - 12, x + 44, yy + 4, x + 44, yy + 20, x, yy + 24, INK))
-    s.append('<rect x="%g" y="%g" width="14" height="8" rx="3" fill="#C8453A"/>' % (x - 52, yy + 14))
-    s.append(text(x, yy + 64, 'Spincast', 'middle', 16, True) + text(x, yy + 84, 'Closed, on top. Push the', 'middle', 14) + text(x, yy + 102, 'button to cast. Easiest.', 'middle', 14))
-    # baitcasting
-    x = 400
-    s.append('<path d="M%g %gH%g" stroke="%s" stroke-width="5"/>' % (x - 90, yy + 30, x + 90, DARK))
-    s.append('<rect x="%g" y="%g" width="80" height="34" rx="14" fill="#2F6FA8" stroke="%s" stroke-width="2"/><rect x="%g" y="%g" width="44" height="22" rx="4" fill="#9AA5AE" stroke="%s"/>' % (x - 40, yy - 8, INK, x - 22, yy - 2, INK))
-    s.append(text(x, yy + 64, 'Baitcasting', 'middle', 16, True) + text(x, yy + 84, 'On top; your thumb slows', 'middle', 14) + text(x, yy + 102, 'the spool. Takes practice.', 'middle', 14))
-    # fly reel at the end of the handle
-    x = 660
-    s.append('<path d="M%g %gH%g" stroke="%s" stroke-width="5"/>' % (x - 90, yy - 4, x + 90, DARK))
-    s.append('<circle cx="%g" cy="%g" r="26" fill="#4A535C" stroke="%s" stroke-width="2"/><circle cx="%g" cy="%g" r="10" fill="#9AA5AE"/>' % (x - 40, yy + 26, INK, x - 40, yy + 26))
-    s.append(text(x, yy + 64, 'Fly', 'middle', 16, True) + text(x, yy + 84, 'Below, at the very end.', 'middle', 14) + text(x, yy + 102, 'The heavy line does the cast.', 'middle', 14))
+    # the other three reels, rendered in 3D by tools/figures/fishing3d (the WebPs sit beside this figure)
+    for x, img, name, l1, l2 in [(140, 'fishing-reel-spincast.webp', 'Spincast', 'Closed, on top. Push the', 'button to cast. Easiest.'),
+                                 (400, 'fishing-reel-baitcast.webp', 'Baitcasting', 'On top; your thumb slows', 'the spool. Takes practice.'),
+                                 (660, 'fishing-reel-fly.webp', 'Fly', 'Below, at the very end.', 'The heavy line does the cast.')]:
+        s.append('<image x="%g" y="%g" width="234" height="82" href="%s" preserveAspectRatio="xMidYMid meet"/>' % (x - 117, yy - 34, img))
+        s.append(text(x, yy + 64, name, 'middle', 16, True) + text(x, yy + 84, l1, 'middle', 14) + text(x, yy + 102, l2, 'middle', 14))
     return svg(800, 446, 'A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, reel foot, bail, spool, drag knob and reel handle. Below it, a spincast reel, a baitcasting reel and a fly reel.', ''.join(s))
 
 

@@ -44,21 +44,19 @@
     ]
   }));
 
+  // ---------- pictures rendered in Blender (tools/figures/fishing3d) ----------
+  var FIG = ((document.currentScript && document.currentScript.src) || "").replace(/assets\/play\/[^\/]*$/, "") + "assets/fig/fishing-";
+  function pic(name, w, h, alt) { return '<img src="' + FIG + name + '.webp" width="' + w + '" height="' + h + '" alt="' + (alt || "") + '" style="display:block;max-width:100%;height:auto;margin:0 auto" loading="lazy">'; }
+
   // ---------- gear ----------
-  function reel(kind) {
-    var s = '<svg viewBox="0 0 200 70" width="200" height="70"><rect width="200" height="70" rx="6" fill="#F4F6F8"/>';
-    if (kind === "spincast") s += '<path d="M10 44H190" stroke="#33404A" stroke-width="4"/><path d="M70 40Q70 14 100 14L142 28V38Q100 42 70 40Z" fill="#5E6B75" stroke="#1B1F1D" stroke-width="1.5"/><rect x="58" y="32" width="12" height="7" rx="3" fill="#C8453A"/>';
-    if (kind === "spinning") s += '<path d="M10 20H190" stroke="#33404A" stroke-width="4"/><path d="M96 20v12" stroke="#33404A" stroke-width="4"/><ellipse cx="96" cy="46" rx="22" ry="16" fill="#33404A"/><rect x="116" y="36" width="18" height="22" rx="3" fill="#9AA5AE" stroke="#1B1F1D"/><path d="M114 38q20 -20 40 0" fill="none" stroke="#C9D2DA" stroke-width="3"/>';
-    if (kind === "bait") s += '<path d="M10 44H190" stroke="#33404A" stroke-width="4"/><rect x="66" y="16" width="70" height="28" rx="12" fill="#2F6FA8" stroke="#1B1F1D" stroke-width="1.5"/><rect x="82" y="22" width="38" height="16" rx="3" fill="#9AA5AE"/>';
-    if (kind === "fly") s += '<path d="M10 20H190" stroke="#33404A" stroke-width="4"/><circle cx="30" cy="40" r="20" fill="#4A535C" stroke="#1B1F1D" stroke-width="1.5"/><circle cx="30" cy="40" r="7" fill="#9AA5AE"/><path d="M60 46q60 -30 120 0" fill="none" stroke="#E8743B" stroke-width="3"/>';
-    return s + "</svg>";
-  }
+  var REEL_ALT = { spincast: "A closed, cone-shaped reel on top of the rod, with a button at the back", spinning: "An open reel hanging under the rod, with a wire bail over the spool", baitcast: "A low reel on top of the rod, with an open spool and a handle with two knobs", fly: "A wide, flat reel at the very end of the handle, under the rod" };
+  function reel(kind) { return pic("reel-" + kind, 200, 70, REEL_ALT[kind]); }
   SS.add("fi-gear", SS.match({
     title: "Name the outfit", intro: "Match each reel to its name and what it's good for.", left: "Reel", right: "Outfit", take: 4,
     pairs: [
       [reel("spincast"), "Spincast: push the button to cast", "A closed reel on top of the rod. The easiest to learn on."],
       [reel("spinning"), "Spinning: flip the bail, then cast", "An open reel hanging under the rod. Light lures and bait, for almost any fish."],
-      [reel("bait"), "Baitcasting: your thumb controls the spool", "A revolving spool on top. Heavier lures and line, but it tangles if you don't slow it."],
+      [reel("baitcast"), "Baitcasting: your thumb controls the spool", "A revolving spool on top. Heavier lures and line, but it tangles if you don't slow it."],
       [reel("fly"), "Fly: the heavy line carries the fly", "The reel sits at the very end of the handle, under the rod."]
     ]
   }));
@@ -76,36 +74,10 @@
   }));
 
   // ---------- lures ----------
-  function lure(kind) {
-    var s = '<svg viewBox="0 0 200 70" width="200" height="70"><rect width="200" height="70" rx="6" fill="#DCEBF5"/>';
-    var hook = function (x, y) { return '<path d="M' + x + " " + y + "v12q0 8 -7 8t-7 -8" + '" fill="none" stroke="#33404A" stroke-width="2"/>'; };
-    if (kind === "spinner") s += '<path d="M30 35H150" stroke="#4A535C" stroke-width="2"/><ellipse cx="70" cy="28" rx="16" ry="8" fill="#C9D2DA" stroke="#4A535C" stroke-width="1.5" transform="rotate(-20 70 28)"/><circle cx="96" cy="35" r="5" fill="#C8453A"/><circle cx="108" cy="35" r="5" fill="#C8453A"/><path d="M118 35h20" stroke="#E8743B" stroke-width="6"/>' + hook(148, 35);
-    if (kind === "spoon") s += '<path d="M40 35Q80 14 140 30Q80 52 40 35Z" fill="#E0B451" stroke="#8A6A20" stroke-width="2"/><path d="M60 34Q90 26 120 31" stroke="#C8453A" stroke-width="4" fill="none"/>' + hook(148, 34);
-    if (kind === "crank") s += '<path d="M44 34Q60 18 110 20Q140 24 140 34Q140 46 110 48Q60 50 44 34Z" fill="#6FA04B" stroke="#2F5A1E" stroke-width="2"/><path d="M44 34L24 44L30 30Z" fill="#E8EDF1" stroke="#4A535C"/><circle cx="58" cy="30" r="4" fill="#1B1F1D"/>' + hook(90, 48) + hook(130, 46);
-    if (kind === "jig") s += '<circle cx="60" cy="35" r="12" fill="#2B3238"/><circle cx="56" cy="32" r="3" fill="#F2C14E"/><path d="M70 35Q110 22 150 38Q110 30 72 40Z" fill="#8E44AD"/><path d="M72 36Q110 46 152 32" stroke="#8E44AD" stroke-width="4" fill="none"/>' + '<path d="M60 23v-8" stroke="#33404A" stroke-width="2"/>';
-    if (kind === "worm") s += '<path d="M30 40Q50 20 80 36T130 34Q150 30 170 40" stroke="#5B3A8E" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M28 38h10" stroke="#33404A" stroke-width="2"/>';
-    if (kind === "popper") s += '<path d="M150 34Q140 18 90 20Q50 22 44 34Q50 46 90 48Q140 50 150 34Z" fill="#F2C14E" stroke="#8A6A20" stroke-width="2"/><ellipse cx="46" cy="34" rx="4" ry="11" fill="#C8453A"/><circle cx="60" cy="29" r="4" fill="#1B1F1D"/><path d="M10 38h30" stroke="#fff" stroke-width="3"/>' + hook(110, 48);
-    return s + "</svg>";
-  }
+  var LURE_ALT = { spinner: "A wire lure with a spinning metal blade, red beads and a treble hook", spoon: "A curved gold metal lure with a treble hook", crank: "A fish-shaped plastic lure with a clear lip and two treble hooks", jig: "A heavy round head with a purple soft curly tail", worm: "A long purple soft plastic worm with the hook tucked into it", popper: "A yellow floating lure with a flat front face and two treble hooks" };
+  function lure(kind) { return pic("lure-" + kind, 200, 70, LURE_ALT[kind]); }
   // ---------- tie an improved clinch knot, step by step ----------
-  function kpic(step) {
-    var B = "#2F6FA8", R = "#C8453A", D = "#33404A", s = '<svg viewBox="0 0 150 64" width="220" height="94" style="display:block;max-width:100%;height:auto;margin:0 0 6px" aria-hidden="true"><rect width="150" height="64" rx="6" fill="#F4F6F8"/>';
-    s += '<path d="M0 50 Q8 50 14 40" fill="none" stroke="' + D + '" stroke-width="4"/><circle cx="22" cy="32" r="8" fill="none" stroke="' + D + '" stroke-width="4"/>';
-    var tight = step >= 5, x0 = tight ? 34 : 42, gap = tight ? 4 : 9;
-    s += '<path d="M22 32 H146" stroke="' + B + '" stroke-width="3"/>';
-    if (step === 1) s += '<path d="M22 32 Q20 42 34 42 H112" fill="none" stroke="' + R + '" stroke-width="3"/>';
-    if (step >= 2) {
-      s += '<path d="M22 32 Q22 41 ' + x0 + ' 41" fill="none" stroke="' + R + '" stroke-width="3"/>';
-      for (var i = 0; i < 5; i++) s += '<ellipse cx="' + (x0 + i * gap) + '" cy="32" rx="' + (tight ? 2.4 : 3.5) + '" ry="9" fill="none" stroke="' + R + '" stroke-width="2.6"/>';
-      var end = x0 + 4 * gap + 4;
-      if (step === 2) s += '<path d="M' + end + ' 38 Q' + (end + 14) + ' 46 ' + (end + 26) + ' 52" fill="none" stroke="' + R + '" stroke-width="3"/>';
-      if (step === 3) s += '<path d="M' + end + ' 38 Q' + (end + 22) + ' 58 70 58 Q40 58 31 40 L31 28" fill="none" stroke="' + R + '" stroke-width="3"/>';
-      if (step === 4) s += '<path d="M' + end + ' 38 Q' + (end + 22) + ' 58 70 58 Q40 58 31 40 L31 26 Q44 10 80 12" fill="none" stroke="' + R + '" stroke-width="3"/>';
-      if (step === 5) s += '<path d="M30 26 Q34 14 52 14" fill="none" stroke="' + R + '" stroke-width="3"/><path d="M118 22 l14 10 -14 10" fill="none" stroke="' + D + '" stroke-width="2.5"/><path d="M60 10 q6 -6 10 0 q4 6 10 0" fill="none" stroke="#5FA8D8" stroke-width="2"/>';
-      if (step === 6) s += '<path d="M30 26 L34 22" stroke="' + R + '" stroke-width="3"/><path d="M40 12 l8 8 M48 12 l-8 8" stroke="' + D + '" stroke-width="2"/>';
-    }
-    return s + "</svg>";
-  }
+  function kpic(step) { return '<span style="display:block;margin:0 0 6px">' + pic("clinch-" + step, 220, 94, "") + "</span>"; }
   SS.add("fi-clinch", SS.sequence({
     title: "Tie an improved clinch knot", intro: "The blue line goes to the reel, and the red end is the tag end you tie with. Put the pictures in order, then tie it for real.",
     steps: [
