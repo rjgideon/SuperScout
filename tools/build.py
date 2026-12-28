@@ -447,7 +447,7 @@ def guide(r, prev, nxt, num=None):
            else 'Always work from the official requirements and with a registered merit badge counselor.')
     extra = ' '.join(([RANK_NOTICE] if rank else []) + [inline(x) for x in r['notice']])
     if course:
-        o.append('<p class="notice"><strong>This is a helper for the course, not the official syllabus.</strong> It sums up Scouting America\'s facilitator guide in our own words and adds activities for the Scouts. '
+        o.append('<p class="notice"><strong>This is a helper for the course, not the official syllabus.</strong> It sums up Scouting America\'s facilitator guide and adds activities for the Scouts. '
                  'Download the <a href="%s">official facilitator guide</a> and run the course with your Scoutmaster. %s</p>' % (r['official'], extra))
     else:
         o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. %s %s</p>' % (who, extra))

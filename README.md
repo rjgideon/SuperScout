@@ -21,7 +21,7 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 ## Leader training (ILST)
 `tools/training/*.txt` holds facilitator guides for leadership courses. `tools/training/ilst.txt` builds `training-ilst.html`, listed under Leader training on the home page and in the menu. It uses the same markup as a guide, with `@course` in place of `@rank` or `@badge`:
 - Sections are the course's parts (0 is getting ready, then one per official module), and items are sessions. `@todo` is the session's aim and `@discuss` is a question to ask the group.
-- Each session gives the time, who leads, what to bring, what to say in your own words, what to ask, and how to run the games. Summarize the official syllabus in our own words; never copy its text or pictures.
+- Each session gives the time, who leads, what to bring, what to say in your own words, what to ask, and how to run the games. Summarize the official syllabus; never copy its text or pictures.
 - `@version` names the edition of the official syllabus the page follows. Today that's the ILST Facilitator Guide, No. 512-505, 2016 printing, posted on scouting.org in July 2018. When Scouting America posts a new one, check every session and change `@version` and `@checked`.
 - Games played in the room get an `@show` box. The builder fills in `COURSE_RULE` in `tools/build.py`, which says the screen activity is a warm-up, never a stand-in.
 - The Scouts' activities are in `assets/play/ilst.js`. ILST also reuses `r-jobs` from Star.
