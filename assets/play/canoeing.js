@@ -38,19 +38,17 @@
     if (hi === "stern") s += '<path d="M50 20Q24 26 10 37Q24 48 50 54Z" fill="#F2C14E" stroke="#1B1F1D" stroke-width="1.5"/>';
     s += '<rect x="44" y="22" width="16" height="30" rx="3" fill="' + on("seat", "#8C6A48") + '" stroke="#1B1F1D"/><rect x="158" y="24" width="16" height="26" rx="3" fill="' + on("seat", "#8C6A48") + '" stroke="#1B1F1D"/>';
     s += '<rect x="106" y="16" width="8" height="42" fill="' + on("thwart", "#8C6A48") + '" stroke="#1B1F1D"/>';
-    s += '<path d="M10 37Q8 37 4 30" fill="none" stroke="' + (hi === "painter" ? "#C8453A" : "#4A535C") + '" stroke-width="' + (hi === "painter" ? 4 : 2) + '"/>';
     s += '<path d="M200 37l-10 -7v14z" fill="' + on("deck", "#1E5A40") + '"/><path d="M20 37l10 -7v14z" fill="' + on("deck", "#1E5A40") + '"/>';
     return s + "</svg>";
   }
   SS.add("ca-parts", SS.match({
-    title: "Point to the parts", intro: "Match the yellow or red part to its name.", left: "Part", right: "Name", take: 7,
+    title: "Point to the parts", intro: "Match the yellow part to its name.", left: "Part", right: "Name", take: 7,
     pairs: [
       [canoe("bow"), "Bow", "The front of the canoe. The bow paddler sits here."],
       [canoe("stern"), "Stern", "The back. The stern paddler sits here and does most of the steering."],
       [canoe("gunwale"), "Gunwale", "Say “gunnel”. The rail along the top edge on each side, which stiffens the canoe."],
       [canoe("thwart"), "Thwart", "A crossbar that holds the sides apart. Some canoes have a curved one in the middle for carrying."],
       [canoe("seat"), "Seats", "Kneeling, you lean back against the front edge of the seat."],
-      [canoe("painter"), "Painter", "A rope tied to the bow or stern, for tying up, lining and towing."],
       [canoe("deck"), "Deck plates", "The small triangles at each end, joining the gunwales."],
       [canoe("hull"), "Hull", "The body of the canoe, everything below the gunwales."]
     ]
@@ -107,8 +105,8 @@
   // ---------- tandem strokes ----------
   /* The bow paddler works on the left, the stern paddler on the right, and they don't switch sides.
      Each stroke pushes its end of the canoe sideways (+ to the right) and the canoe forward. */
-  var BOW = [["fwd", "Forward stroke"], ["back", "Backstroke"], ["draw", "Draw"], ["push", "Pushaway"], ["fsweep", "Forward sweep"], ["rsweep", "Reverse sweep"]];
-  var STERN = BOW.concat([["j", "J-stroke"]]);
+  var BOW = [["fwd", "Forward stroke", "Moves the canoe ahead"], ["back", "Backstroke", "Slows the canoe or backs it up"], ["draw", "Draw", "Pulls the bow left, toward the paddle"], ["push", "Pushaway", "Pushes the bow right, away from the paddle"], ["fsweep", "Forward sweep", "Swings the bow right, and moves ahead a little"], ["rsweep", "Reverse sweep", "Swings the bow left, and slows"]];
+  var STERN = [["fwd", "Forward stroke", "Moves ahead, but swings the bow left"], ["j", "J-stroke", "Moves ahead and keeps the bow straight"], ["back", "Backstroke", "Slows or backs up, and swings the bow right"], ["draw", "Draw", "Pulls the stern right, so the bow turns left"], ["push", "Pushaway", "Pushes the stern left, so the bow turns right"], ["fsweep", "Forward sweep", "Swings the stern right, so the bow turns left"], ["rsweep", "Reverse sweep", "Swings the stern left, so the bow turns right"]];
   // bow on the left (side -1): draw pulls the bow left, pushaway and forward sweep push it right
   var BE = { fwd: [0, 1], back: [0, -1], draw: [-1, 0], push: [1, 0], fsweep: [1, 0.3], rsweep: [-1, -0.3] };
   // stern on the right (side +1): draw pulls the stern right; a forward sweep or a forward stroke swings the stern toward the paddle
@@ -127,28 +125,46 @@
     return "The canoe " + bits.join(" and ") + ".";
   }
   var MOVES = [
-    { head: "Go straight to the far shore", text: "You're both paddling forward, and the bow keeps swinging left. Pick a stroke for each paddler to hold a straight line.", test: function (m) { return m.fwd > 1.5 && Math.abs(m.turn) < 0.3; }, ans: ["fwd", "j"], why: "The bow paddles forward, and the stern finishes each stroke with a J. Without the J, the stern's strokes on the right swing the bow left." },
-    { head: "Slide left to the dock", text: "The dock is right beside you on the left, the bow paddler's side. Move the whole canoe sideways to it.", test: function (m) { return m.side < -1.5 && Math.abs(m.turn) < 0.5; }, ans: ["draw", "push"], why: "Both ends must move left together: the bow draws toward its paddle, and the stern pushes away from its paddle." },
-    { head: "Slide right, away from a log", text: "A log is right beside you on the left. Move the canoe sideways to the right.", test: function (m) { return m.side > 1.5 && Math.abs(m.turn) < 0.5; }, ans: ["push", "draw"], why: "The bow pushes away from its paddle and the stern draws toward its paddle, so both ends move right." },
-    { head: "Spin right, in place", text: "You're stopped and want to face the other way, turning to the right.", test: function (m) { return m.turn > 1.5 && Math.abs(m.side) < 0.5 && Math.abs(m.fwd) < 0.5; }, ans: ["push", "push"], why: "To spin, the two ends go opposite ways: the bow to the right, the stern to the left. Pushaways both do it. So do a bow forward sweep and a stern reverse sweep." },
-    { head: "Stop before the rocks", text: "You're gliding toward rocks. Stop the canoe within two boat lengths.", test: function (m) { return m.fwd < -1.5; }, ans: ["back", "back"], why: "Both paddlers backstroke together." },
-    { head: "Turn left around the buoy", text: "You're moving forward and need to make a wide turn to the left. The stern paddler keeps paddling forward. What does the bow do?", stern: "fwd", test: function (m) { return m.turn < -0.8 && m.fwd > 0.8; }, ans: ["draw", "fwd"], why: "The bow draws on the left, pulling the bow toward the turn, while the stern keeps the canoe moving." },
-    { head: "Turn right around the buoy", text: "Now a wide turn to the right while moving. The stern keeps paddling forward. What does the bow do?", stern: "fwd", test: function (m) { return m.turn > 0.4 && m.fwd > 0.8; }, ans: ["fsweep", "fwd"], why: "The bow sweeps wide on the left, pushing the bow away from its paddle, to the right." }
+    { hint: "The bow is fine. The stern needs a stroke that drives ahead without swinging the bow left.", head: "Go straight to the far shore", text: "You're both paddling forward, and the bow keeps swinging left. Pick a stroke for each paddler to hold a straight line.", test: function (m) { return m.fwd > 1.5 && Math.abs(m.turn) < 0.3; }, ans: ["fwd", "j"], why: "The bow paddles forward, and the stern finishes each stroke with a J. Without the J, the stern's strokes on the right swing the bow left." },
+    { hint: "Both ends need to move left, toward the dock, by the same amount.", head: "Slide left to the dock", text: "The dock is right beside you on the left, the bow paddler's side. Move the whole canoe sideways to it.", test: function (m) { return m.side < -1.5 && Math.abs(m.turn) < 0.5; }, ans: ["draw", "push"], why: "Both ends must move left together: the bow draws toward its paddle, and the stern pushes away from its paddle." },
+    { hint: "Both ends need to move right, away from the log, by the same amount.", head: "Slide right, away from a log", text: "A log is right beside you on the left. Move the canoe sideways to the right.", test: function (m) { return m.side > 1.5 && Math.abs(m.turn) < 0.5; }, ans: ["push", "draw"], why: "The bow pushes away from its paddle and the stern draws toward its paddle, so both ends move right." },
+    { hint: "The bow needs to go right while the stern goes left, without moving ahead.", head: "Spin right, in place", text: "You're stopped and want to face the other way, turning to the right.", test: function (m) { return m.turn > 1.5 && Math.abs(m.side) < 0.5 && Math.abs(m.fwd) < 0.5; }, ans: ["push", "push"], why: "To spin, the two ends go opposite ways: the bow to the right, the stern to the left. Pushaways both do it. So do a bow forward sweep and a stern reverse sweep." },
+    { hint: "Both paddlers need to push the canoe backward.", head: "Stop before the rocks", text: "You're gliding toward rocks. Stop the canoe within two boat lengths.", test: function (m) { return m.fwd < -1.5; }, ans: ["back", "back"], why: "Both paddlers backstroke together." },
+    { hint: "The stern keeps you moving ahead. The bow needs to pull the front of the canoe to the left.", head: "Turn left around the buoy", text: "You're moving forward and need to make a wide turn to the left. The stern paddler keeps paddling forward. What does the bow do?", stern: "fwd", test: function (m) { return m.turn < -0.8 && m.fwd > 0.8; }, ans: ["draw", "fwd"], why: "The bow draws on the left, pulling the bow toward the turn, while the stern keeps the canoe moving." },
+    { hint: "The stern keeps you moving ahead. The bow needs to swing the front of the canoe to the right.", head: "Turn right around the buoy", text: "Now a wide turn to the right while moving. The stern keeps paddling forward. What does the bow do?", stern: "fwd", test: function (m) { return m.turn > 0.4 && m.fwd > 0.8; }, ans: ["fsweep", "fwd"], why: "The bow sweeps wide on the left, pushing the bow away from its paddle, to the right." }
   ];
+  var GOAL = "#1E7A4C", WARN = "#C8453A";
+  function arrow(d, c, dash) { return '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="3.5"' + (dash ? ' stroke-dasharray="7 5"' : '') + ' marker-end="url(#ca-ah-' + (c === WARN ? "r" : "g") + ')"/>'; }
+  function tag(x, y, t, c, a) { return '<text x="' + x + '" y="' + y + '" font-family="Arial" font-size="11" font-weight="700" fill="' + c + '" text-anchor="' + (a || "middle") + '" stroke="#BFE0EF" stroke-width="3" paint-order="stroke">' + t + '</text>'; }
+  function goal(n) {
+    var y0 = start(n).y, s = "";
+    if (n === 0) s += arrow("M0 " + (y0 - 70) + "V-88", GOAL, true) + tag(0, -98 + 22, "", GOAL) + arrow("M8 " + (y0 - 66) + "q-10 -18 -40 -16", WARN) + tag(-46, y0 - 90, "bow swings left", WARN, "middle");
+    if (n === 1) s += arrow("M-24 " + (y0 - 30) + "H-80", GOAL, true) + arrow("M-24 " + (y0 + 34) + "H-80", GOAL, true) + tag(-55, y0 + 2, "slide left", GOAL);
+    if (n === 2) s += arrow("M24 " + (y0 - 30) + "H80", GOAL, true) + arrow("M24 " + (y0 + 34) + "H80", GOAL, true) + tag(58, y0 + 2, "slide right", GOAL);
+    if (n === 3) s += arrow("M30 " + (y0 - 56) + "A64 64 0 0 1 62 " + (y0 + 6), GOAL, true) + arrow("M-30 " + (y0 + 56) + "A64 64 0 0 1 -62 " + (y0 - 6), GOAL, true) + tag(72, y0 - 40, "spin right", GOAL, "middle");
+    if (n === 4) s += '<path d="M-60 -66H60" stroke="' + WARN + '" stroke-width="3" stroke-dasharray="6 4"/>' + tag(0, -72, "stop before this line", WARN);
+    if (n === 5) s += arrow("M0 " + (y0 - 70) + "Q0 -86 -48 -74", GOAL, true) + tag(-70, -78 + 36, "turn left", GOAL);
+    if (n === 6) s += arrow("M0 " + (y0 - 70) + "Q0 -86 48 -74", GOAL, true) + tag(70, -78 + 36, "turn right", GOAL);
+    return s;
+  }
   function lake(n, pose) {
-    var s = '<svg viewBox="-120 -110 240 220" role="img" aria-label="A canoe seen from above, bow paddler on the left, stern paddler on the right"><rect x="-120" y="-110" width="240" height="220" fill="#BFE0EF"/>';
+    var s = '<svg viewBox="-120 -110 240 220" role="img" aria-label="A canoe seen from above, bow paddler on the left, stern paddler on the right"><defs><marker id="ca-ah-g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="' + GOAL + '"/></marker><marker id="ca-ah-r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="' + WARN + '"/></marker></defs><rect x="-120" y="-110" width="240" height="220" fill="#BFE0EF"/>';
     for (var i = -100; i < 110; i += 26) s += '<path d="M-120 ' + i + 'q30 -5 60 0t60 0 60 0 60 0" fill="none" stroke="#A6D0E4" stroke-width="2"/>';
     if (n === 0) s += '<rect x="-120" y="-110" width="240" height="14" fill="#7FA36B"/>';
     if (n === 1) s += '<rect x="-112" y="-70" width="26" height="150" fill="#8C6A48"/>';
     if (n === 2) s += '<rect x="-108" y="-80" width="18" height="160" rx="8" fill="#6E5236"/>';
     if (n === 4) s += '<path d="M-40 -96q20 -14 40 -4q24 -10 40 4l-6 12h-70z" fill="#7F8C96" stroke="#4A535C" stroke-width="2"/>';
     if (n >= 5) s += '<circle cx="' + (n === 5 ? -70 : 70) + '" cy="-60" r="9" fill="#E8743B" stroke="#1B1F1D" stroke-width="2"/>';
+    var st = start(n);
+    if (pose.x !== st.x || pose.y !== st.y || pose.a !== st.a) s += '<path transform="translate(' + st.x + ' ' + st.y + ')" d="M0 -62Q20 -30 20 0Q20 30 0 62Q-20 30 -20 0Q-20 -30 0 -62Z" fill="none" stroke="#5E7F92" stroke-width="1.5" stroke-dasharray="4 4"/>';
+    else s += goal(n);
     s += '<g transform="translate(' + pose.x.toFixed(1) + " " + pose.y.toFixed(1) + ") rotate(" + pose.a.toFixed(1) + ')">';
     s += '<path d="M0 -62Q20 -30 20 0Q20 30 0 62Q-20 30 -20 0Q-20 -30 0 -62Z" fill="#2F7D5B" stroke="#1B1F1D" stroke-width="2"/><path d="M0 -54Q15 -26 15 0Q15 26 0 54Q-15 26 -15 0Q-15 -26 0 -54Z" fill="#C9D9CF"/>';
     s += '<circle cx="0" cy="-32" r="7" fill="#E0AC7E"/><circle cx="0" cy="32" r="7" fill="#8D5A3B"/>';
     s += '<path d="M-6 -30l-22 -4" stroke="#4A535C" stroke-width="3"/><path d="M-28 -34l-6 -1" stroke="#3A8FD0" stroke-width="7" stroke-linecap="round"/>';
     s += '<path d="M6 34l22 -4" stroke="#4A535C" stroke-width="3"/><path d="M28 30l6 -1" stroke="#3A8FD0" stroke-width="7" stroke-linecap="round"/>';
-    s += '<path d="M0 -62v-8" stroke="#1B1F1D" stroke-width="2"/></g>';
+    s += '<path d="M0 -62v-8" stroke="#1B1F1D" stroke-width="2"/>';
+    s += '<text x="10" y="-29" font-family="Arial" font-size="9" font-weight="700" fill="#1B1F1D">BOW</text><text x="-10" y="38" font-family="Arial" font-size="9" font-weight="700" fill="#1B1F1D" text-anchor="end">STERN</text></g>';
     return s + "</svg>";
   }
   function start(n) { return { x: 0, y: n === 0 || n >= 4 ? 30 : 10, a: 0 }; }
@@ -165,34 +181,35 @@
         var art = SS.svg(lake(n, pose)); art.style.maxWidth = "280px"; art.style.margin = "0 auto";
         var ch = h("div.pl-choices"), q = h("p.pl-q");
         stage.appendChild(h("p.pl-nodeh", (n + 1) + " of " + MOVES.length + ": " + t.head)); stage.appendChild(h("p", t.text));
-        stage.appendChild(art); stage.appendChild(q); stage.appendChild(ch);
+        var hb = h("button.pl-hintb", { type: "button", onclick: function () { fb.say(null, "<strong>Hint:</strong> " + t.hint); } }, "Need a hint?");
+        stage.appendChild(art); stage.appendChild(q); stage.appendChild(ch); stage.appendChild(hb);
         function askBow() {
-          SS.clear(ch); q.textContent = "Bow paddler (left side):";
-          BOW.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "b-" + s[0], onclick: function () { bow = s[0]; if (t.stern) go(t.stern); else askStern(); } }, s[1])); });
+          SS.clear(ch); q.textContent = t.stern ? "The stern keeps paddling forward. Bow paddler (left side):" : "First, the bow paddler (front, left side):";
+          BOW.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "b-" + s[0], onclick: function () { bow = s[0]; if (t.stern) go(t.stern); else askStern(); } }, h("strong", s[1]), h("span", { style: "display:block;font-size:.9em;color:#4A535C" }, s[2]))); });
         }
         function askStern() {
-          SS.clear(ch); q.textContent = "Bow: " + name(BOW, bow).toLowerCase() + ". Stern paddler (right side):";
-          STERN.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "s-" + s[0], onclick: function () { go(s[0]); } }, s[1])); });
+          SS.clear(ch); q.textContent = "Bow: " + name(BOW, bow).toLowerCase() + ". Now the stern paddler (back, right side):";
+          STERN.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "s-" + s[0], onclick: function () { go(s[0]); } }, h("strong", s[1]), h("span", { style: "display:block;font-size:.9em;color:#4A535C" }, s[2]))); });
         }
         function go(st) {
           tries++;
-          var m = move(bow, st), steps = 3, k = 0;
+          var m = move(bow, st), steps = 6, k = 0;
           pose = start(n);
           (function tick() {
-            var rad = pose.a * Math.PI / 180, f = m.fwd * 14, sd = m.side * 12;
-            pose.a += m.turn * 14;
+            var rad = pose.a * Math.PI / 180, f = m.fwd * 7, sd = m.side * 6;
+            pose.a += m.turn * 7;
             pose.x += sd * Math.cos(rad) + f * Math.sin(rad); pose.y += sd * Math.sin(rad) - f * Math.cos(rad);
             pose.x = Math.max(-80, Math.min(80, pose.x)); pose.y = Math.max(-40, Math.min(60, pose.y));
             art.innerHTML = lake(n, pose);
-            if (++k < steps && !api.fast) setTimeout(tick, 220); else if (k < steps) tick();
+            if (++k < steps && !api.fast) setTimeout(tick, 160); else if (k < steps) tick();
           })();
           var ok = t.test(m), what = "Bow " + name(BOW, bow).toLowerCase() + ", stern " + name(STERN, st).toLowerCase() + ". " + tell(m);
           if (ok) {
             if (tries === 1) score++;
             fb.say(true, what + " " + t.why);
-            SS.clear(ch); q.textContent = ""; var nb = SS.btn(n === MOVES.length - 1 ? "See how you did" : "Next", function () { n++; round(); }); ch.appendChild(nb); nb.focus({ preventScroll: true });
+            SS.clear(ch); hb.remove(); q.textContent = ""; var nb = SS.btn(n === MOVES.length - 1 ? "See how you did" : "Next", function () { n++; round(); }); ch.appendChild(nb); nb.focus({ preventScroll: true });
           } else {
-            fb.say(false, what + " That's not what this moment needs. Try again.");
+            fb.say(false, what + " That's not what this moment needs. <strong>Hint:</strong> " + t.hint + " Try again.");
             askBow();
           }
         }

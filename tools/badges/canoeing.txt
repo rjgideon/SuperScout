@@ -61,7 +61,7 @@ Jump feetfirst into water over your head, level off and swim 75 yards with a str
 
 @item 3a | Parts of a canoe
 @todo name and point out the major parts of a canoe.
-!html <figure class="fig"><img src="assets/fig/canoe-parts.svg" alt="A canoe seen from above and from the side, with its parts labeled: bow, stern, gunwales, thwarts, seats, deck plates, painter, hull, keel line, beam, freeboard, waterline and draft" loading="lazy"><figcaption>Point to each part on a real canoe.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/canoe-parts.svg" alt="A canoe seen from above and from the side, with its parts labeled: bow, stern, gunwales, thwarts, seats, deck plates, hull, keel line, beam, freeboard, waterline and draft" loading="lazy"><figcaption>Point to each part on a real canoe.</figcaption></figure>
 !play ca-parts
 @show
 - Point out the parts on a real canoe for your counselor.
@@ -112,7 +112,7 @@ Paddlers wear life jackets with big arm holes, so you can reach and swing the pa
 - **Extra paddle:** in case one breaks or floats away.
 - **Sponge, bailer and bilge pump:** to get water out. A bailer can be a cut-down plastic jug.
 - **Rescue sling:** a loop of strap that hangs over the side as a foot step, to help a swimmer climb back in.
-- **Ropes:** painters on the ends, for tying up and towing. Floating polypropylene rope.
+- **Ropes:** a line you can tie to the bow or stern for tying up or towing. Floating polypropylene rope is best.
 - **Throw bag:** a floating rope stuffed in a bag, to throw to a swimmer from shore or a boat.
 
 @section 6 | Care | Canoes, paddles and gear.

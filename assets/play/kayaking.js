@@ -109,7 +109,7 @@
   }));
 
   // ---------- steer with strokes ----------
-  var STROKES = [["fwd", "Forward stroke"], ["back", "Backstroke"], ["fsweep", "Forward sweep"], ["rsweep", "Reverse sweep"], ["draw", "Draw stroke"], ["stern", "Stern draw"]];
+  var STROKES = [["fwd", "Forward stroke", "Moves you ahead, on alternate sides"], ["back", "Backstroke", "Slows you, stops you or backs you up"], ["fsweep", "Forward sweep", "Turns the bow away from the side you sweep on"], ["rsweep", "Reverse sweep", "Turns the bow toward the side you sweep on, and slows you"], ["draw", "Draw stroke", "Pulls the kayak sideways, toward the paddle"], ["stern", "Stern draw", "Swings the bow away from the paddle side while you keep moving"]];
   var SIDED = { fsweep: 1, rsweep: 1, draw: 1, stern: 1 };
   // what one stroke does: sideways (+ right), forward, turn (+ to the right)
   function effect(k, side) {
@@ -117,26 +117,43 @@
     return { fwd: [0, 36, 0], back: [0, -36, 0], fsweep: [0, 8, -50 * r], rsweep: [0, -6, 50 * r], draw: [30 * r, 0, 0], stern: [0, 10, -20 * r] }[k];
   }
   var TASKS = [
-    { head: "Head for the far dock", text: "The dock is straight ahead.", ok: ["fwd"], goal: [0, -1] },
-    { head: "Turn right while you're moving", text: "You're gliding forward and need to turn right around the buoy.", ok: ["fsweep:left", "stern:left"], goal: [1, 0] },
-    { head: "Slide sideways to the dock", text: "You're stopped beside the dock, which is an arm's length to your right. Get alongside it without moving forward.", ok: ["draw:right"], goal: [1, 0] },
-    { head: "Stop before the rocks", text: "Rocks are just ahead and you're moving. Stop the boat.", ok: ["back"], goal: [0, 0] },
-    { head: "Spin left in place", text: "You're stopped and want to face the other way, turning left.", ok: ["fsweep:right", "rsweep:left"], goal: [-1, 0] },
-    { head: "The bow keeps drifting left", text: "You're paddling forward, but the wind keeps pushing your bow to the left. Correct it without stopping.", ok: ["stern:left", "fsweep:left"], goal: [0, -1] }
+    { hint: "You only need to go straight ahead.", head: "Head for the far dock", text: "The dock is straight ahead.", ok: ["fwd"], goal: [0, -1] },
+    { hint: "To turn right, the bow has to swing right. Which strokes swing the bow away from the paddle side?", head: "Turn right while you're moving", text: "You're gliding forward and need to turn right around the buoy.", ok: ["fsweep:left", "stern:left"], goal: [1, 0] },
+    { hint: "The dock is on your right. Which stroke pulls the whole kayak sideways toward the paddle?", head: "Slide sideways to the dock", text: "You're stopped beside the dock, which is an arm's length to your right. Get alongside it without moving forward.", ok: ["draw:right"], goal: [1, 0] },
+    { hint: "You need to slow down and stop, not turn.", head: "Stop before the rocks", text: "Rocks are just ahead and you're moving. Stop the boat.", ok: ["back"], goal: [0, 0] },
+    { hint: "To spin left, the bow has to swing left without moving ahead much. A sweep on one side, or a reverse sweep on the other, does it.", head: "Spin left in place", text: "You're stopped and want to face the other way, turning left.", ok: ["fsweep:right", "rsweep:left"], goal: [-1, 0] },
+    { hint: "The bow needs to swing back to the right while you keep moving. Which side should you work on?", head: "The bow keeps drifting left", text: "You're paddling forward, but the wind keeps pushing your bow to the left, off course. Swing it back to the right without stopping.", ok: ["stern:left", "fsweep:left"], goal: [0, -1] }
   ];
   var WHY = {
     fwd: "Forward strokes on alternate sides drive you ahead.", back: "Backstrokes slow and stop the boat, and move it backward.",
     fsweep: "A forward sweep turns the bow away from the side you sweep on.", rsweep: "A reverse sweep turns the bow toward the side you sweep on, and slows you.",
     draw: "A draw stroke pulls the boat sideways, toward your paddle.", stern: "A stern draw pulls the stern toward the paddle, so the bow swings the other way."
   };
+  var GOAL = "#1E7A4C", WARN = "#C8453A";
+  function kstart(t) { return { x: 0, y: t === 0 || t === 5 || t === 3 ? 40 : 10, a: t === 5 ? -22 : 0 }; }
+  function arrow(d, c) { return '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="3.5" stroke-dasharray="7 5" marker-end="url(#ky-ah-' + (c === WARN ? "r" : "g") + ')"/>'; }
+  function tag(x, y, t, c) { return '<text x="' + x + '" y="' + y + '" font-family="Arial" font-size="11" font-weight="700" fill="' + c + '" text-anchor="middle" stroke="#BFE0EF" stroke-width="3" paint-order="stroke">' + t + '</text>'; }
+  function goal(t) {
+    var y0 = kstart(t).y;
+    if (t === 0) return arrow("M0 " + (y0 - 56) + "V-86", GOAL) + tag(30, -60, "straight", GOAL);
+    if (t === 1) return arrow("M0 " + (y0 - 56) + "Q0 -66 40 -62", GOAL) + tag(-30, -50, "turn right", GOAL);
+    if (t === 2) return arrow("M18 " + (y0 - 20) + "H38", GOAL) + arrow("M18 " + (y0 + 24) + "H38", GOAL) + tag(-46, y0 + 2, "slide right", GOAL);
+    if (t === 3) return '<path d="M-60 -66H60" stroke="' + WARN + '" stroke-width="3" stroke-dasharray="6 4"/>' + tag(0, -72, "stop before this line", WARN);
+    if (t === 4) return arrow("M-26 " + (y0 - 44) + "A56 56 0 0 0 -54 " + (y0 + 10), GOAL) + tag(-64, y0 - 46, "spin left", GOAL);
+    if (t === 5) return arrow("M-18 -16Q-16 -48 4 -58", GOAL) + tag(-52, -30, "swing back right", GOAL);
+    return "";
+  }
   function pond(t, pose) {
-    var s = '<svg viewBox="-120 -110 240 220" role="img" aria-label="A kayak seen from above on a pond"><rect x="-120" y="-110" width="240" height="220" fill="#BFE0EF"/>';
+    var s = '<svg viewBox="-120 -110 240 220" role="img" aria-label="A kayak seen from above on a pond"><defs><marker id="ky-ah-g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="' + GOAL + '"/></marker><marker id="ky-ah-r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="' + WARN + '"/></marker></defs><rect x="-120" y="-110" width="240" height="220" fill="#BFE0EF"/>';
     for (var i = -100; i < 110; i += 26) s += '<path d="M-120 ' + i + 'q30 -5 60 0t60 0 60 0 60 0" fill="none" stroke="#A6D0E4" stroke-width="2"/>';
     if (t === 0) s += '<rect x="-30" y="-108" width="60" height="16" fill="#8C6A48"/>';
     if (t === 1) s += '<circle cx="60" cy="-60" r="9" fill="#E8743B" stroke="#1B1F1D" stroke-width="2"/>';
     if (t === 2) s += '<rect x="44" y="-80" width="24" height="160" fill="#8C6A48"/>';
     if (t === 3) s += '<path d="M-40 -96q20 -14 40 -4q24 -10 40 4l-6 12h-70z" fill="#7F8C96" stroke="#4A535C" stroke-width="2"/>';
     if (t === 5) s += '<path d="M90 -80h-40M90 -60h-30M90 -40h-40" stroke="#4A535C" stroke-width="3" stroke-linecap="round"/><path d="M50 -80l8 -5v10zM60 -60l8 -5v10zM50 -40l8 -5v10z" fill="#4A535C"/>';
+    var st = kstart(t);
+    if (pose.x !== st.x || pose.y !== st.y || pose.a !== st.a) s += '<path transform="translate(' + st.x + ' ' + st.y + ') rotate(' + st.a + ')" d="M0 -48Q14 -20 14 0Q14 26 0 46Q-14 26 -14 0Q-14 -20 0 -48Z" fill="none" stroke="#5E7F92" stroke-width="1.5" stroke-dasharray="4 4"/>';
+    else s += goal(t);
     s += '<g transform="translate(' + pose.x.toFixed(1) + " " + pose.y.toFixed(1) + ") rotate(" + pose.a.toFixed(1) + ')"><path d="M0 -48Q14 -20 14 0Q14 26 0 46Q-14 26 -14 0Q-14 -20 0 -48Z" fill="#F29A62" stroke="#1B1F1D" stroke-width="2"/><ellipse cx="0" cy="4" rx="8" ry="14" fill="#33404A"/><circle cx="0" cy="4" r="5" fill="#E0AC7E"/><path d="M0 -48v-6" stroke="#1B1F1D" stroke-width="2"/></g>';
     return s + "</svg>";
   }
@@ -148,36 +165,40 @@
       function round() {
         SS.clear(stage); fb.reset();
         if (n === TASKS.length) { api.finish(score, TASKS.length, "<p>Sweeps turn the bow away from the paddle, reverse sweeps toward it, and draws pull the boat to the paddle. Try each one on the water with your instructor.</p>"); return; }
-        var t = TASKS[n], pose = { x: 0, y: n === 0 || n === 5 ? 40 : 10, a: 0 }, tries = 0;
+        var t = TASKS[n], pose = kstart(n), tries = 0, reset = null;
         var art = SS.svg(pond(n, pose)); art.style.maxWidth = "280px"; art.style.margin = "0 auto";
         var ch = h("div.pl-choices"), q = h("p.pl-q", "Which stroke?");
         stage.appendChild(h("p.pl-nodeh", (n + 1) + " of " + TASKS.length + ": " + t.head)); stage.appendChild(h("p", t.text));
-        stage.appendChild(art); stage.appendChild(q); stage.appendChild(ch);
+        var hb = h("button.pl-hintb", { type: "button", onclick: function () { fb.say(null, "<strong>Hint:</strong> " + t.hint); } }, "Need a hint?");
+        stage.appendChild(art); stage.appendChild(q); stage.appendChild(ch); stage.appendChild(hb);
         function pick() {
           SS.clear(ch); q.textContent = "Which stroke?";
-          STROKES.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": s[0], onclick: function () { if (SIDED[s[0]]) side(s[0]); else go(s[0], ""); } }, s[1])); });
+          STROKES.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": s[0], onclick: function () { if (SIDED[s[0]]) side(s[0]); else go(s[0], ""); } }, h("strong", s[1]), h("span", { style: "display:block;font-size:.9em;color:#4A535C" }, s[2]))); });
         }
         function side(k) {
-          SS.clear(ch); q.textContent = "On which side?";
+          SS.clear(ch); q.textContent = STROKES.filter(function (x) { return x[0] === k; })[0][1] + ", on which side?";
           ["left", "right"].forEach(function (sd) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": sd, onclick: function () { go(k, sd); } }, sd === "left" ? "Left side" : "Right side")); });
         }
         function go(k, sd) {
           tries++;
-          var e = effect(k, sd), rad = pose.a * Math.PI / 180;
-          for (var i = 0; i < 2; i++) {
-            pose.a += e[2] / 2;
-            pose.x += (e[0] * Math.cos(rad) + e[1] * Math.sin(rad)) / 2; pose.y += (e[0] * Math.sin(rad) - e[1] * Math.cos(rad)) / 2;
-          }
-          pose.x = Math.max(-80, Math.min(80, pose.x)); pose.y = Math.max(-60, Math.min(70, pose.y));
-          art.innerHTML = pond(n, pose);
+          clearTimeout(reset); var e = effect(k, sd), K = 6, i = 0;
+          pose = kstart(n);
+          (function tick() {
+            var rad = pose.a * Math.PI / 180;
+            pose.a += e[2] / K;
+            pose.x += (e[0] * Math.cos(rad) + e[1] * Math.sin(rad)) / K; pose.y += (e[0] * Math.sin(rad) - e[1] * Math.cos(rad)) / K;
+            pose.x = Math.max(-80, Math.min(80, pose.x)); pose.y = Math.max(-60, Math.min(70, pose.y));
+            art.innerHTML = pond(n, pose);
+            if (++i < K) { if (api.fast) tick(); else setTimeout(tick, 140); }
+          })();
           var ok = t.ok.indexOf(k + (sd ? ":" + sd : "")) >= 0;
           if (ok) {
             if (tries === 1) score++;
             fb.say(true, WHY[k] + (t.ok.length > 1 ? " Another stroke works too: " + t.ok.filter(function (x) { return x !== k + (sd ? ":" + sd : ""); }).map(function (x) { var p = x.split(":"); return STROKES.filter(function (s) { return s[0] === p[0]; })[0][1].toLowerCase() + (p[1] ? " on the " + p[1] : ""); }).join(", ") + "." : ""));
-            SS.clear(ch); q.textContent = ""; var nb = SS.btn(n === TASKS.length - 1 ? "See how you did" : "Next", function () { n++; round(); }); ch.appendChild(nb); nb.focus({ preventScroll: true });
+            SS.clear(ch); hb.remove(); q.textContent = ""; var nb = SS.btn(n === TASKS.length - 1 ? "See how you did" : "Next", function () { n++; round(); }); ch.appendChild(nb); nb.focus({ preventScroll: true });
           } else {
-            fb.say(false, WHY[k] + " That's not what this moment needs. Try again.");
-            pose = { x: 0, y: n === 0 || n === 5 ? 40 : 10, a: 0 }; setTimeout(function () { art.innerHTML = pond(n, pose); }, 900);
+            fb.say(false, WHY[k] + " That's not what this moment needs. <strong>Hint:</strong> " + t.hint + " Try again.");
+            reset = setTimeout(function () { pose = kstart(n); art.innerHTML = pond(n, pose); }, 1800);
             pick();
           }
         }
@@ -185,6 +206,7 @@
       }
       round();
       api._play = function () {
+        api.fast = true;
         for (var i = 0; i < TASKS.length; i++) {
           var p = TASKS[i].ok[0].split(":");
           body.querySelector('[data-k="' + p[0] + '"]').click();

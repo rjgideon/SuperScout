@@ -37,7 +37,6 @@ def parts():
     s.append('<rect x="588" y="%g" width="34" height="70" rx="4" fill="%s" stroke="%s" stroke-width="2"/>' % (cy - 35, WOOD, INK))  # bow seat
     s.append('<path d="M396 %g Q408 %g 396 %g" fill="none" stroke="%s" stroke-width="14"/>' % (cy - 50, cy, cy + 50, WOOD))  # center thwart
     s.append('<rect x="300" y="%g" width="10" height="100" fill="%s" stroke="%s"/><rect x="494" y="%g" width="10" height="100" fill="%s" stroke="%s"/>' % (cy - 50, WOOD, INK, cy - 50, WOOD, INK))
-    s.append('<path d="M70 %g q-30 4 -40 26" fill="none" stroke="#4A535C" stroke-width="3"/>' % cy)  # painter
     s.append(label(680, cy, 790, 64, 'Bow (front)', 'end'))
     s.append(label(120, cy, 120, 64, 'Stern (back)', 'end'))
     s.append(label(560, cy - 50, 560, 64, 'Gunwale', 'start'))
@@ -46,7 +45,6 @@ def parts():
     s.append(label(605, cy + 20, 640, 246, 'Bow seat', 'start'))
     s.append(label(207, cy + 25, 240, 246, 'Stern seat', 'start'))
     s.append(label(700, cy, 780, 200, 'Deck plate', 'end'))
-    s.append(label(36, cy + 24, 40, 246, 'Painter', 'start'))
     # side view
     sy = 330
     s.append('<path d="M0 %gH800" stroke="#7FB5D1" stroke-width="2"/><rect x="0" y="%g" width="800" height="70" fill="#E3F1F8"/>' % (sy + 28, sy + 28))
@@ -62,7 +60,7 @@ def parts():
     s.append(label(250, sy + 40, 200, sy + 84, 'Draft: how deep it sits', 'end'))
     s.append(label(560, sy + 40, 560, sy + 84, 'Keel line', 'start'))
     s.append(label(700, sy - 30, 640, sy - 60, 'Rocker: the ends curve up', 'end'))
-    return svg(800, 440, 'A canoe seen from above with the bow, stern, gunwales, thwarts, seats, deck plates and painter labeled, and from the side with the gunwale, freeboard, waterline, draft, keel line and rocker labeled', ''.join(s))
+    return svg(800, 440, 'A canoe seen from above with the bow, stern, gunwales, thwarts, seats, and deck plates labeled, and from the side with the gunwale, freeboard, waterline, draft, keel line and rocker labeled', ''.join(s))
 
 
 def paddle():
