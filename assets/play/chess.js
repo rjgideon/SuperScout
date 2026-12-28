@@ -42,7 +42,7 @@
       ".ch-board .ch-pick{box-shadow:inset 0 0 0 4px #2F6FA8}.ch-board .ch-good{box-shadow:inset 0 0 0 4px #1E7145}.ch-board .ch-bad{box-shadow:inset 0 0 0 4px #C0392B}" +
       ".ch-board .ch-dot::after{content:'';position:absolute;left:36%;top:36%;width:28%;height:28%;border-radius:50%;background:rgba(23,64,107,.5)}" +
       ".ch-board .ch-f,.ch-board .ch-r{position:absolute;font:700 10px/1 Arial,sans-serif;color:#3D2A1C;pointer-events:none}.ch-board .ch-f{right:2px;bottom:2px}.ch-board .ch-r{left:2px;top:2px}" +
-      ".ch-ask{font-weight:700;font-size:1.15rem;text-align:center;margin:.25rem 0}.ch-log{font-family:monospace;font-size:1rem;margin:.25rem 0;min-height:1.4em}"));
+      ".ch-ask{font-weight:700;font-size:1.15rem;text-align:center;margin:.25rem 0}.ch-log{font-size:1rem;margin:.25rem 0;min-height:1.4em}"));
   }
   function Board(onTap) {
     addCss();

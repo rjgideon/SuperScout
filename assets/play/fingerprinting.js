@@ -86,7 +86,7 @@
     var A = SS.art, sk = A.skins[n % A.skins.length], t = A.tips[0];
     var s = '<svg viewBox="0 0 360 300" role="img" aria-label="' + (right ? "Your right hand, palm toward you, thumb on the left" : "Your left hand, palm toward you, thumb on the right") + '"><g transform="' + (right ? "" : "translate(360 0) scale(-1 1)") + '">';
     s += A.palm(sk) + '<circle cx="' + t[0] + '" cy="' + t[1] + '" r="24" fill="none" stroke="#C0392B" stroke-width="5"/></g>';
-    s += '<text x="' + (right ? 40 : 320) + '" y="292" font-family="Arial" font-size="20" font-weight="700" text-anchor="middle" fill="#1B1F1D">' + (right ? "Right hand" : "Left hand") + "</text></svg>";
+    s += '<text x="180" y="296" font-family="Arial" font-size="26" font-weight="700" text-anchor="middle" fill="#1B1F1D">' + (right ? "Right hand" : "Left hand") + "</text></svg>";
     return s;
   }
   var NAMES = { arch: "Plain arch", tented: "Tented arch", radial: "Radial loop", ulnar: "Ulnar loop", whorl: "Plain whorl", pocket: "Central pocket loop", double: "Double loop" };
@@ -110,9 +110,10 @@
         SS.clear(stage); fb.reset();
         if (n === ROUNDS.length) { api.finish(score, ROUNDS.length * 2, "<p>Arches have no delta, loops have one and whorls have two. Now try it with your own fingers and a magnifying glass. Press a fingertip on a pencil-shaded square of paper first, so the ridges show.</p>"); return; }
         var r = ROUNDS[n], art = SS.svg(fingerArt(r[0], r[1], false)), want = FP.prints[r[0]].deltas.length;
-        art.style.maxWidth = "260px";
+        art.style.cssText = "flex:1 1 160px;max-width:230px";
+        var hand = SS.svg(handArt(r[2], n)); hand.style.maxWidth = "150px";
         stage.appendChild(h("p.pl-nodeh", "Print " + (n + 1) + " of " + ROUNDS.length));
-        stage.appendChild(h("div.pl-panel", art, h("div", SS.svg(handArt(r[2], n)), h("p", (r[2] ? "Your right hand, palm toward you. Your thumb is on the left." : "Your left hand, palm toward you. Your thumb is on the right.")))));
+        stage.appendChild(h("div", { style: "display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center" }, art, h("div", { style: "flex:0 1 160px" }, hand, h("p", { style: "font-size:16px;margin:.25rem 0 0" }, r[2] ? "Your right hand, palm toward you. The thumb is on the left." : "Your left hand, palm toward you. The thumb is on the right."))));
         var q = h("p.pl-q", "How many deltas do you see?"), ch = h("div.pl-choices");
         stage.appendChild(q); stage.appendChild(ch);
         [0, 1, 2].forEach(function (k) {
