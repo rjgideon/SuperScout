@@ -20,11 +20,12 @@ Static site: plain HTML, CSS and JavaScript. No accounts, no tracking. GitHub Pa
 
 ## Leader training (ILST)
 `tools/training/*.txt` holds facilitator guides for leadership courses. `tools/training/ilst.txt` builds `training-ilst.html`, listed under Leader training on the home page and in the menu. It uses the same markup as a guide, with `@course` in place of `@rank` or `@badge`:
-- Sections are the course's parts (0 is getting ready, then one per official module), and items are sessions. `@todo` is the session's aim and `@discuss` is a question to ask the group.
-- Each session gives the time, who leads, what to bring, what to say in your own words, what to ask, and how to run the games. Summarize the official syllabus; never copy its text or pictures.
+- Sections are the course's parts (0 is getting ready, then one per official module), and items are lessons. `@todo` is the lesson's aim and `@discuss` is a question to ask the group.
+- Each lesson gives the big idea, original activities and a question to talk over. Summarize the official syllabus; never copy its text or pictures.
+- **Don't reuse official activities or games** (US or UK), here or in any guide, unless a requirement asks a Scout to demonstrate that particular skill. Write new ones that are fun with a purpose.
 - `@version` names the edition of the official syllabus the page follows. Today that's the ILST Facilitator Guide, No. 512-505, 2016 printing, posted on scouting.org in July 2018. When Scouting America posts a new one, check every session and change `@version` and `@checked`.
-- Games played in the room get an `@show` box. The builder fills in `COURSE_RULE` in `tools/build.py`, which says the screen activity is a warm-up, never a stand-in.
-- The Scouts' activities are in `assets/play/ilst.js`. ILST also reuses `r-jobs` from Star.
+- If a course item ever gets an `@show` box, the builder fills in `COURSE_RULE` in `tools/build.py`.
+- The activities are in `assets/play/ilst.js`. ILST also reuses `r-jobs` from Star.
 
 ## Editing a guide
 Markup notes are at the top of `tools/build.py`. The builder keeps page order and headings the same everywhere: ranks come before merit badges, and every guide runs requirements, More help, Sources, Progress tracker.

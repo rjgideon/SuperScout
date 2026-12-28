@@ -374,8 +374,8 @@ def guide(r, prev, nxt, num=None):
     rank, course = r['kind'] == 'rank', r['kind'] == 'course'
     used = []
     n = sum(len(s['items']) for s in r['sections'])
-    signer = 'A leader has signed off' if rank else 'We have run session' if course else 'My counselor has signed off'
-    word = 'session' if course else 'requirement'
+    signer = 'A leader has signed off' if rank else 'We have run lesson' if course else 'My counselor has signed off'
+    word = 'lesson' if course else 'requirement'
     noun = 'rank' if rank else 'merit badge'
     top = body(r['top'], used)
     brief = any(it['more'] for s in r['sections'] for it in s['items'])
@@ -416,7 +416,7 @@ def guide(r, prev, nxt, num=None):
     h1 = r['title']
     if course:
         o = [head('%s Facilitator Guide | %s' % (r['title'], SITE),
-                  'Session-by-session help for youth trainers and adult leaders running %s in a Scouts BSA troop: timing, materials, discussion prompts and activities.' % r['title'],
+                  'Original activities and discussion questions for every lesson of %s, for youth trainers and adult leaders in a Scouts BSA troop.' % r['title'],
                   'training-' + r['key'], 'training')]
     else:
         o = [head('%s %s Study Guide | %s' % (r['title'], 'Rank' if rank else 'Merit Badge', SITE),
@@ -475,7 +475,7 @@ def guide(r, prev, nxt, num=None):
         o.append(more('See all %d sources' % (len(srcs) + 1), lst) if brief else lst)
     rec = 'your handbook and Scoutbook' if rank else 'Scoutbook and your blue card'
     if course:
-        o.append('\n<h2 id="tracker">Session tracker</h2>\n<p class="short">Tick each session once your troop has run it. Checkmarks save on this device and browser only, and browsers can erase them. '
+        o.append('\n<h2 id="tracker">Lesson tracker</h2>\n<p class="short">Tick each lesson once your troop has run it. Checkmarks save on this device and browser only, and browsers can erase them. '
                  'Ask your Scoutmaster how your troop records who has finished the course.</p>')
     else:
         o.append('\n<h2 id="tracker">Progress tracker</h2>\n<p class="short">Tick each requirement once your %s signs it off. Checkmarks save on this device and browser only, and browsers can erase them, so %s stay the official record.</p>' % ('leader' if rank else 'counselor', rec))
@@ -501,7 +501,7 @@ def card(r, num=None):
     rank = r['kind'] == 'rank' or r['kind'] == 'course'
     tags = '' if rank else '<div class="tags">%s%s</div>\n' % (
         ''.join('<span class="tag">%s</span>' % t for g, t in GROUPS if g in r['group'].split()), '<span class="tag tag-eagle">Eagle-required</span>' if r['eagle'] else '')
-    facts = plural(r['n'], 'session') if r['kind'] == 'course' else plural(len(r['sections']), 'requirement')
+    facts = plural(r['n'], 'lesson') if r['kind'] == 'course' else plural(len(r['sections']), 'requirement')
     facts += (' · ' + plural(len(r['used']), 'activity', 'activities') if r['used'] else '')
     data = '' if rank else ' data-card data-name="%s" data-tags="%s"' % (r['title'], r['group'] + (' eagle' if r['eagle'] else ''))
     return '<article class="card"%s>\n<div class="card-top">%s<h3><a class="card-link" href="%s">%s</a></h3></div>\n%s<p>%s</p>\n<p class="facts">%s</p>\n</article>' % (

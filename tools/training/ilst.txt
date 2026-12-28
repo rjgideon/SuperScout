@@ -1,33 +1,27 @@
-@course ilst | ILST: Introduction to Leadership Skills for Troops | Session-by-session help for the senior patrol leader, troop guides and adult leaders who run ILST: what each session is for, how long it takes, what to bring, what to say and ask, and activities that get Scouts thinking.
-@tags For youth trainers and adult leaders ; Three modules, 60 to 90 minutes each ; Needed before NYLT and NAYLE
-@version Follows Scouting America's ILST Facilitator Guide, No. 512-505, 2016 printing (the version on scouting.org since July 2018). Checked Dec 28, 2026.
+@course ilst | ILST: Introduction to Leadership Skills for Troops | Original activities that help the senior patrol leader, troop guides and adult leaders teach every ILST lesson. Each lesson has the big idea, activities that get Scouts thinking, and a question to talk over.
+@tags For youth trainers and adult leaders ; Original activities for every lesson ; Needed before NYLT and NAYLE
+@version Lessons follow Scouting America's ILST Facilitator Guide, No. 512-505, 2016 printing (the version on scouting.org since July 2018). The activities are original to Super Scout. Checked Dec 28, 2026.
 @official https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 @checked December 28, 2026
-@card For the SPL and adult leaders who run ILST: timing, materials, prompts and activities for all three modules.
+@card Original activities for every ILST lesson, for the SPL and adult leaders who run the course.
 @notice ILST is for every Scout in a troop leadership position. Adults help teach it, but they don't take it.
 @intro ILST is the first course in Scouting America's leadership training for Scouts. It helps every Scout in a troop position understand the job and practice the skills to do it. The Scoutmaster and the senior patrol leader (SPL) run it together, ideally soon after each election, so the new leadership team trains as a team.
-@intro Use this page to plan and run the course. Part 0 is getting ready. Parts 1 to 3 follow the three official modules in order. Each session says what it's for, how long it takes, what to bring, what to say in your own words, what to ask, and how to run the games. The activities are for the Scouts: play them as a warm-up before a session, or as a review afterward.
+@intro This page doesn't repeat the official course. It gives every ILST lesson something new: original activities that make Scouts choose, sort, plan and see what happens. Part 0 is getting ready. Parts 1 to 3 follow the three official modules, one lesson at a time. Use the activities to open a lesson, to practice it or to review it at the next meeting.
 
-@section 0 | Getting ready | Pick a format, build the teaching team and gather what you need.
+@section 0 | Getting ready | Pick a format, build the teaching team and plan how to use the activities.
 
 @item 0a | Pick a format and a date
 @todo choose when and how your troop will run all three modules, soon after your troop elects its leaders.
-**Who plans:** the Scoutmaster and the SPL. **Time:** one planning meeting.
-## Three ways to run it
 | Format | How it works | Good for |
 | Three meetings | One module before or during three troop meetings | Troops that meet weekly |
-| One day | All three modules in one day, with breaks between them | A Saturday at your meeting place |
-| A weekend | Modules between meals, camping and other activities | A leadership campout with more time for games and questions |
-## Plan it so it works
+| One day | All three modules in one day, with breaks | A Saturday at your meeting place |
+| A weekend | Modules between meals, camping and other activities | A leadership campout |
+- Each official module takes 60 to 90 minutes.
 - **Set the date before elections,** so every Scout who runs for a position knows they'll take the course.
 - **Run it soon after the new leaders start.** If the course is more than a few weeks away, the Scoutmaster can hold a short leaders' orientation in the meantime.
 - **Aim for six or more Scouts.** A small troop can team up with a nearby troop.
 - **Train every leader, every term.** Returning leaders learn again and help teach.
-- **District or council help is a backup.** If your troop can't run it, your district or council may offer a mentor or a shared course. Your whole leadership team still trains together.
-## Why it matters
-- Every Scout in a troop leadership position takes it, elected or appointed.
-- Scouts who finish can wear the **Trained** emblem under their position patch.
-- ILST comes before National Youth Leadership Training (NYLT) and the National Advanced Youth Leadership Experience (NAYLE).
+- Every Scout in a troop leadership position takes ILST, elected or appointed. Scouts who finish can wear the **Trained** emblem, and ILST comes before National Youth Leadership Training (NYLT) and the National Advanced Youth Leadership Experience (NAYLE).
 @discuss Which format fits our troop's calendar this term, and what date gets everyone there?
 @src ILST Facilitator Guide, front pages | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 @src Scouting Magazine blog: All about ILST (2017, updated 2024) | https://onscouting.org/2017/02/07/what-is-the-introduction-to-leadership-skills-for-troops-or-ilst/
@@ -35,361 +29,171 @@
 @src Scouting America: youth leadership training | https://www.scouting.org/training/youth/
 
 @item 0b | Build the teaching team
-@todo decide who teaches each session, so youth lead and adults coach.
-**Who:** the Scoutmaster, the SPL, Scouts who have taken ILST or NYLT, and trained adults.
+@todo decide who leads each lesson, so youth lead and adults coach.
 - **The SPL and Scoutmaster team-teach.** The Scoutmaster is part of the team being built, not just the teacher.
-- **Scouts who have done the course run the games.** Teaching others is the best way to learn it again.
+- **Scouts who have done the course lead lessons.** Teaching others is the best way to learn it again.
 - **Adults coach.** They keep everyone safe, give advice and let Scouts learn from small mistakes.
-## The Scoutmaster and SPL planning meeting
-Before the course, the Scoutmaster and SPL meet to plan it and to talk about the SPL's job:
-1. Lead by example.
-2. Share the work instead of doing it all.
-3. Run the patrol leaders' council (PLC).
-4. Help every Scout move ahead in rank.
-5. Agree how the Scoutmaster will back the SPL up.
-## Split the sessions
-Make a list of every session on this page and write a name next to each one. Give each new teacher time to practice once before the course.
-@discuss Who on our team has taken ILST or NYLT before, and which game would they be good at running?
+- Write a name next to each lesson on this page, and give each new teacher time to try the activities first.
 @src ILST Facilitator Guide, front pages | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 0c | Gather the materials
-@todo have everything ready before each module starts, so the sessions keep moving.
-| Module | What to bring |
-| 1 | Patrol Leader Handbook (one per patrol leader if you can), position description cards, your troop's organization chart, 10 to 20 balloons, a wide marker, a light stick about 6 to 8 feet long (a tent pole or a hula hoop works), a whiteboard (optional) |
-| 2 | About 10 small cones per patrol and blindfolds for the night crossing game, a meeting plan sheet and a project planning sheet for each Scout, supplies to teach one simple skill, a marker, a whiteboard (optional), a screen for the official videos or their printed scripts |
-| 3 | A whiteboard or easel pad, one rock or potato per Scout, and two small treats per Scout plus a few extra |
-- The meeting plan sheet, the project planning sheet, the video scripts and the troop organization charts are in the back of the official facilitator guide.
-- Ask about food allergies before you buy treats for Module 3. Stickers or tokens work just as well.
-- Get a copy of the Senior Patrol Leader Handbook for Module 3. Its common leadership situations are used in the role-play session.
-@src ILST Facilitator Guide, materials lists for each module | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
+@item 0c | How to use the activities
+@todo plan how Scouts will play the activities and talk about them.
+- **Play together on one screen.** Put an activity on a TV or projector. Patrols talk it over and vote before anyone taps an answer. The arguing is where the learning happens.
+- **Or play in pairs.** Two Scouts share a phone or tablet, then compare stars with another pair.
+- **Talk after every activity.** Ask what surprised them, and where they've seen it happen in your troop. Each lesson ends with a question to start that talk.
+- **Keep it moving.** Most activities take 2 to 6 minutes. Times are on the [Activities page](activities.html#topic=leading).
+- **Nothing is collected.** Stars save on the device that played them, and nothing anyone chooses is sent anywhere.
+- **Bring the official guide too.** Download the [ILST Facilitator Guide](https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf) for the full syllabus. This page adds to it and doesn't replace it.
 
-@item 0d | Run sessions that stick
-@todo learn the habits that make a short session work.
-- **Talk less, do more.** Every module has games. The talk is there to help Scouts see what the game taught.
-- **Reflect after every game.** Ask what happened, why, and what it means for our troop. Let Scouts answer before you do.
-- **Use the official guide as a menu, not a script.** Say things in your own words, and use stories from your own troop.
-- **Keep to time.** Each module takes 60 to 90 minutes. If you run short, skip a game, not the reflection.
-- **Make every game fit every Scout.** Change any game so that every Scout in the room can take a real part. Never make a Scout's body, voice or background the joke.
-- **Safety first.** Clear the floor for blindfold games, use spotters for anything that leans or falls, and stop a game the moment someone is uncomfortable.
-- **Teach the way the course teaches.** Explain, demonstrate, guide, then enable. Module 2 shows how.
-@discuss What made the best training you ever went to work, and how can we do the same?
-@src ILST Facilitator Guide, about this course | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
+@section 1 | Module One: Troop Organization | Vision and goals, how the troop is organized, sharing the work and servant leadership.
 
-@section 1 | Module One: Troop Organization | 65 to 90 minutes. Vision, how the troop is organized, the team-based troop and servant leadership.
-
-@item 1a | Open the course
-@todo help Scouts see what the course is for and what leadership really means.
-**Time:** 5 minutes. **Who leads:** the SPL, with the Scoutmaster.
-## Say it in your own words
-- A leadership position is an honor and a responsibility. It isn't a title or a spot at the front of the room.
-- Good leaders think about the team before themselves.
-- This course gives you tools to make the troop work, and you'll practice them together.
-## Do
-1. Welcome everyone and say what the three modules cover.
-2. Give the dates, times and places for Modules Two and Three.
-3. Ask each Scout to say their position and one thing they hope the troop does well this term.
-@src ILST Facilitator Guide, Module One | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
-
-@item 1b | Vision and goals
-@todo each Scout writes a short vision for their role and the troop, and one goal that moves toward it.
-**Time:** 10 to 15 minutes. **You need:** paper, pencils and a whiteboard.
-## Say it in your own words
-- A **vision** is a clear picture of what success looks like at the end of your term.
+@item 1a | Vision and goals
+@todo each Scout writes a short vision for their role and turns it into a goal they can check off.
+## The big idea
+- A **vision** is a clear picture of success at the end of your term.
 - You reach a vision one **goal** at a time. Good goals are SMART: **specific, measurable, attainable, relevant** and **timely**.
-- Share Scouting America's own vision statement and talk about what it means for your troop.
-## Do
-1. Ask: "Picture our troop at the end of this term. What do you see?"
-2. Each Scout writes a one-sentence vision for their position and one for the troop. The SPL Handbook has a vision form you can use.
-3. Each Scout turns their vision into one SMART goal.
-4. Pairs check each other's goal against the five SMART letters.
+- A goal moves only when someone owns the next step and a date to check on it.
 !play ilst-smart
-@discuss What would you see, hear or count at our troop meetings if your vision came true?
+!play ilst-ladder
+@discuss Picture our troop at the end of this term. What would you see, hear or count if your vision came true?
 @q What makes "Have better campouts" a weak goal?
 @a It isn't specific or measurable, and it has no deadline. "Every patrol cooks its own meals on the March campout, with menus done by the February PLC" is a SMART version.
 @src ILST Facilitator Guide, Module One: Introduction to vision | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 1c | How the troop is organized
+@item 1b | How the troop is organized
 @todo Scouts see how every position connects, and what youth leaders and adult leaders each do.
-**Time:** 15 to 25 minutes. **You need:** your troop's organization chart, position description cards and Patrol Leader Handbooks.
-## Say it in your own words
-- Scouting is led by youth. Adults keep everyone safe, train the youth leaders, give them resources and mentor every Scout.
-- Many youth positions have an adult partner. The two work together.
+## The big idea
+- Scouting is led by youth. Adults keep everyone safe, train the youth leaders, find resources and mentor every Scout.
 - Some leaders lead other leaders. The SPL leads the patrol leaders, and the patrol leaders lead their patrols.
-- The troop works like a small democracy: Scouts elect leaders, and those leaders appoint others to help.
-## Do
-1. Show your troop's organization chart, drawn the way your troop really works. The official guide has a small-troop and a large-troop example.
-2. Hand each Scout the description card for their position.
-3. Ask Scouts to find the jobs every position shares, such as setting a good example and wearing the uniform correctly.
-4. Then ask what's different about each position, and who each leader works with most.
+- Scouts elect leaders, and those leaders appoint others to help.
+- The patrol leaders' council (PLC) is the SPL, the assistant SPLs, the patrol leaders, the troop guide and the scribe. It usually meets monthly to plan meetings and outings, with adults there to coach.
 !play ilst-who
 !play r-jobs
 @discuss Who do you go to for help in your position, and who comes to you?
 @src ILST Facilitator Guide, Module One: Troop organization | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 1d | The team-based troop
-@todo Scouts learn by doing why leaders share the work, how the PLC works and why the team needs every member.
-**Time:** 25 to 30 minutes. **You need:** balloons, a marker, a clear space, a light stick and a deck of cards or slips of paper.
-## Game 1: Too many balloons
-1. The SPL stands in the middle. Name a troop job, write it on a balloon and hand it to the SPL: plan the meeting, run the PLC, check the gear, call the parents, and so on.
-2. Keep adding balloons until the SPL can't hold them all, then ask them to keep every balloon in the air.
-3. Now the SPL hands balloons to other leaders until everyone has one.
-4. Harder: take one leader out, as if they were sick on the day, and see how the team covers it.
-**Reflect:** How well could one person handle every job? Why should every Scout have a role? What happens when someone is missing?
-## Game 2: Everyone leads
-1. Mark a winding path about 4 feet wide and 50 to 60 feet long with chairs, tables or tape, with one spot to step over.
-2. Each Scout draws a card that sets a limit for the game, such as no talking, eyes closed, or not using their hands.
-3. The whole group gets everyone to the end of the path together.
-**Reflect:** Who led? Did leaders step up when they were needed? Why does Scouting want youth to lead?
-> Make this game work for your group. Let Scouts choose a card or swap one, keep it about teamwork and not about pretending, and if a Scout in your group has a disability, ask them first how they'd like to take part. The official guide's back pages have two other games, Everybody Up and Blindfold Walk, that teach the same lesson.
-## Talk: the patrol leaders' council
-- The PLC is the SPL, the assistant SPLs, every patrol leader, the troop guide and the scribe.
-- It usually meets once a month to plan the next meetings and outings. The SPL runs it, and adults come as coaches.
-## Game 3: Helium stick
-1. Scouts stand in two lines facing each other and hold out one index finger each, at chest height.
-2. Lay the light stick across all the fingers. Every finger must touch the stick, and nobody may hook or grip it.
-3. The goal is to lower the stick to the ground together. If a finger loses touch, start again.
-4. The stick usually rises at first, because everyone pushes up a little to stay in touch.
-**Reflect:** Why did the stick go up? Who took charge, and what did they say that helped? How are our PLC meetings like this? Do leaders come prepared?
-## Talk: tips that make a team work
-Ask the Scouts to name their own tips first. Then add any they missed: keep your word, be fair, listen, accept other ideas, be organized, share the work and check on it without taking over, set the example, praise in public and correct in private, ask for help, and have fun.
-## Game 4: Willow in the wind (optional)
-Scouts stand shoulder to shoulder in a tight circle. One Scout in the middle keeps their body stiff and leans a little. The circle catches them gently and passes them around. Everyone who wants a turn gets one.
-!play ilst-balloons
-@show
-- Play the balloon game with real balloons and your real list of troop jobs.
-- Lay out a real path for Everyone leads, and walk it once yourself before the Scouts arrive.
-- Practice the helium stick with two or three adults first, so you know how it feels when the stick rises.
-!never let anyone fall more than a small lean in Willow in the wind, and keep the circle tight, with every Scout ready to catch.
-@discuss What does our troop already let youth lead, and what could youth lead that adults do now?
+@item 1c | Sharing the work
+@todo Scouts see why leaders share jobs, follow up and give feedback the right way.
+## The big idea
+- One leader can't do every job. Sharing the work keeps leaders fresh and gives every Scout a real part.
+- Give every job an owner and a date to check in. Then check in, without taking the job back.
+- Praise in public. Correct in private.
+!play ilst-overload
+!play ilst-praise
+@discuss What job does one person always end up doing in our troop? Who else could own it?
 @src ILST Facilitator Guide, Module One: The team-based troop | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 1e | Servant leadership
+@item 1d | Servant leadership
 @todo Scouts understand why Scouting asks leaders to serve their team, and spot styles that don't work.
-**Time:** 10 to 15 minutes. **You need:** a whiteboard.
-## Say it in your own words
+## The big idea
 - A **servant leader** leads by giving to the team. They care whether each member succeeds, and they clear problems out of the way.
-- Servant leaders still set direction, make hard calls and hold people to what they promised. Their team respects them, and that respect is what makes them a leader.
-## Styles that don't work well
-- **Doing it all yourself.** The team isn't involved, so it isn't really leading.
-- **Controlling everything.** Ideas get ignored, and when the leader misses something, nobody catches it. It can help for a moment in an emergency.
-- **Scaring people.** Yelling and threats get a job done once and drive people away.
-- **Needing everyone to like you.** Trying to please everyone can stop you from doing anything.
+- Servant leaders still set direction, make hard calls and hold people to their promises.
+- Styles that don't work well: doing it all yourself, controlling everything, scaring people, and needing everyone to like you.
 !play ilst-styles
 @discuss Who is a servant leader you know, in Scouting or anywhere else? What do they do that makes people follow them?
 @src ILST Facilitator Guide, Module One: Leadership styles | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@section 2 | Module Two: Tools of Leadership | 60 to 90 minutes. Communicating, planning and teaching.
+@section 2 | Module Two: Tools of Leadership | Communicating, planning and teaching.
 
-@item 2a | Open the module
-@todo Scouts know the three tools they'll practice today.
-**Time:** 5 minutes.
-- Leaders grow their skills over time. Three tools come first: **communicating, planning and teaching.**
-- Ask: "Think of a time a meeting or campout went badly. Was the problem talking, planning or teaching?"
-@src ILST Facilitator Guide, Module Two | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
-
-@item 2b | Communicating
-@todo Scouts see that a message only works when it is received and understood, and practice sending and listening.
-**Time:** 20 to 30 minutes. **You need:** a sentence for the telephone game, cones and blindfolds.
-## Say it in your own words
-- Every message has a **sender**, the **message** itself and a **receiver**. That's true for talking, texting, signals and teaching.
-- The message only counts if the receiver gets it and understands it.
-## Game 1: Telephone
-1. Make teams of 6 to 10 in lines. Whisper the same sentence to the first Scout in each line.
-2. Each Scout whispers it once to the next. No repeats.
-3. The last Scout says it out loud. Compare it with the real sentence.
-4. Play again, but this time each listener may ask for it once more.
-**Reflect:** Where did the message change? What helped the second time?
-## Listening well
-- Look at the speaker and put distractions away.
-- Don't interrupt.
-- Say back what you heard to check it.
-- Watch faces and body language too.
-- Ask questions. Listen about twice as much as you talk.
-## Game 2: Night crossing
-1. Set up about 10 cones in an uneven path for each patrol.
-2. Everyone but the patrol leader puts on a blindfold.
-3. The patrol leader stays outside the path and talks each Scout through it. A Scout who touches a cone starts again.
-**Reflect:** What made an instruction clear? What did the walkers need to say back?
-## Tips for sending a message to the troop
-- Plan what you'll say before you say it.
-- Gather everyone away from distractions and get quiet with the Scout sign.
-- Speak clearly and look at people.
-- Stop for questions after each point.
-- Say dates and times twice, and have the scribe write them down.
+@item 2a | Communicating
+@todo Scouts see that a message only works when it is received and understood.
+## The big idea
+- Every message has a **sender**, the **message** itself and a **receiver**. It only counts if the receiver gets it and understands it.
+- Good listeners focus, don't interrupt, say back what they heard and ask questions.
+- Good senders plan what to say, get attention first, speak clearly, invite questions and put dates and times in writing.
+!play ilst-announce
 !play ilst-clear
-@show
-- Play telephone and night crossing in person with your patrol leaders.
-- Before the course, walk a night crossing path yourself with a blindfold on, so you know what clear directions feel like.
-!never run a blindfold game near stairs, furniture edges or traffic, and keep a sighted spotter beside each walker.
 @discuss What's one announcement at our troop that people always miss? How could we send it so it lands?
 @src ILST Facilitator Guide, Module Two: Communications | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 2c | Planning
-@todo Scouts learn how the troop plans its meetings and how to plan any project on one page.
-**Time:** 20 to 30 minutes. **You need:** a meeting plan sheet and a project planning sheet for each Scout, and the official videos or their scripts.
-## Say it in your own words
-- Good meetings and outings don't just happen. Someone thought ahead about what Scouts will do, what's needed, who gets it ready and who leads.
-- The troop's year starts at the **annual planning conference**. Each month the **PLC** fills in the details of the next meetings.
-- Scouting America's **program features** give dozens of monthly themes to choose from, outdoor, sports, health and safety, citizenship, STEM, and arts and hobbies.
-## Do
-1. Hand out the meeting plan sheet. Show the official meeting video, or read its script, and ask who did what to plan it.
-2. Show the PLC video, or read its script. Ask who brought ideas and how the jobs got shared.
-3. Show the program features video. Ask which themes would excite your troop.
-4. Hand out the project planning sheet and talk through each part: the goal, why it's needed, who, when, where, what you need, how, and how you'll know it went well.
-## Leaders' tips
-- Never assume something will get done. Give every job an owner, then check on it.
-- When fewer Scouts come to meetings, it's often a sign the program isn't fun enough. Change the plan quickly.
+@item 2b | Planning
+@todo Scouts learn how the troop plans and how to plan any project on one page.
+## The big idea
+- The troop's year starts at the **annual planning conference**. Each month the PLC fills in the details of the next meetings.
+- Every plan answers the same questions: the goal, why it's needed, who, when, where, what you need, how, and how you'll know it went well.
+- Never assume something will get done. Give it an owner and check on it.
+- When fewer Scouts come to meetings, the program may not be fun enough. Change the plan quickly.
 !play ilst-plan
 @discuss Which part of planning does our troop skip most often, and what happens when we do?
-@src ILST Facilitator Guide, Module Two: Planning, and its planning sheets | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
+@src ILST Facilitator Guide, Module Two: Planning | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 2d | Teaching EDGE
-@todo Scouts learn and see the four steps the course uses to teach any skill.
-**Time:** 15 to 25 minutes. **You need:** enough supplies for every Scout to try one simple skill.
-## The four steps
+@item 2c | Teaching with EDGE
+@todo Scouts learn the four steps for teaching any skill.
+## The big idea
 1. **Explain:** say how the skill is done.
-2. **Demonstrate:** do it while you explain it again, so learners see what success looks like.
-3. **Guide:** learners try it while you watch and coach right away.
+2. **Demonstrate:** do it while you explain again, so learners see what success looks like.
+3. **Guide:** learners try it while you coach right away.
 4. **Enable:** learners do it on their own while you clear problems out of the way.
-## Do
-1. A Scout who knows EDGE well, ideally one who has been to NYLT, teaches a simple skill and names each step out loud as they go: folding a paper airplane, folding a flag, tying a knot, lacing a boot or tossing a ball into a can.
-2. Make sure every Scout has supplies, so everyone practices during Guide and Enable.
-**Reflect:** Which step did you need most? Can two steps ever happen at once? How do you know a learner is ready to go on?
-## Wrap up the module
-Communicating, planning and teaching all depend on each other. Planning holds everything up, and communicating lets the team act on the plan.
 !play ilst-edge
-@show
-- Teach a real skill to the group with EDGE, naming each step as you go.
-- Practice the demonstration once at home with a family member before the course.
 @discuss What skill will you teach first this term, and to whom?
 @src ILST Facilitator Guide, Module Two: The Teaching EDGE | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@section 3 | Module Three: Leadership and Teamwork | 60 to 90 minutes. Teams, how they grow, including everyone, vision and the values of a leader.
+@section 3 | Module Three: Leadership and Teamwork | Teams, how they grow, including everyone and the values of a leader.
 
-@item 3a | Set out the treats, then open
-@todo start a quiet test of honesty, then open the module.
-**Time:** 3 minutes, plus setup before Scouts arrive.
-## Before Scouts arrive
-Count the Scouts. Set out two treats for each one, plus one to four extra. When everyone is there, say only this: "You may each take two at any time." Say nothing more about them until session 3f.
-## Open
-- A **team** is any group working toward the same goal, for a day or for years.
-- Calling a group a team doesn't make it one. Strong teams have energy, back each other up and get things done.
-@src ILST Facilitator Guide, Module Three | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
-
-@item 3b | What makes a team
-@todo Scouts name the teams in the troop and what makes a strong one.
-**Time:** 5 to 10 minutes. **You need:** a whiteboard.
-## Do
-1. Ask: "What teams are there in our troop?" Patrols, the PLC, a group on an outing, the leadership team.
-2. Ask: "What makes a team strong?" Write every answer on the board.
-3. Fill in what they missed:
-- **A shared goal** that fits each member's goals too.
-- **Everyone needs everyone.** The team wins only if each member does their part.
-- **Clear jobs and ways of working,** with quick feedback.
-- **Leadership and skill:** members know how, and someone leads.
-- **A good feel:** open, respectful and willing to hear different opinions.
-- **High standards,** and honest looks at how to do better.
-- **Clear limits:** everyone knows the task, how big it is and how to do it.
-@discuss Which of these does your patrol have already? Which one would you work on first?
+@item 3a | What makes a team
+@todo Scouts name the teams in the troop and the signs of a strong one.
+## The big idea
+- A **team** is any group working toward the same goal. Patrols, the PLC and a group on an outing are all teams.
+- Strong teams share a goal, need every member, have clear jobs, keep high standards, respect different opinions and know what the task is.
+!play ilst-signs
+@discuss Which sign of a strong team does your patrol show already? Which would you work on first?
 @src ILST Facilitator Guide, Module Three: Teams and team characteristics | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 3c | How teams grow
+@item 3b | How teams grow
 @todo Scouts learn the four stages a team goes through and how a leader's style changes with each.
-**Time:** 10 to 15 minutes. **You need:** a whiteboard.
-## Say it in your own words
-- As a team works together, **skill** usually climbs steadily. **Excitement** starts high, dips when things get hard, then climbs again as the team succeeds.
+## The big idea
 | Stage | What it looks like | The leader's move |
 | Forming | Excited, but not skilled yet | **Explain:** get everyone on the same page |
-| Storming | Frustrated, arguing, low energy | **Demonstrate:** show the way and the direction |
+| Storming | Frustrated, arguing, low energy | **Demonstrate:** show the way |
 | Norming | Getting better, still some bumps | **Guide:** coach members to take charge |
 | Performing | Skilled and excited | **Enable:** step back and let the team run |
-- These are the same four steps as the Teaching EDGE. Used this way, they're called the **Leading EDGE**.
-- Teams can move fast or slow, skip a stage, or slide back when someone joins or leaves or the task changes. A brand-new leadership team starts over at forming.
-## Do
-Draw the two lines, skill and excitement, on the board. Ask Scouts where their patrol is right now, and why.
+- These are the four EDGE steps again, used to lead a team.
+- Teams can skip a stage or slide back when someone joins or leaves or the task changes. A new leadership team starts at forming.
 !play ilst-stages
-@discuss What stage is our troop's leadership team in today? What should the SPL do because of that?
+@discuss What stage is our leadership team in today? What should the SPL do because of that?
 @src ILST Facilitator Guide, Module Three: Stages of team development | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 3d | Including the whole team
+@item 3c | Including everyone
 @todo Scouts see that every member brings something different, and leaders look for it.
-**Time:** 10 minutes. **You need:** one rock or potato per Scout.
-## Game: The rock game
-1. Hand each Scout a rock with great ceremony. It helps if the rocks have different shapes and marks.
-2. Each Scout studies their rock and introduces it to the group: its name, its features, what makes it special.
-3. Collect the rocks, mix them up and hand them out again at random.
-4. Everyone finds their own rock again.
-**Reflect:** How did you find your rock? Rocks look alike at first, but each has something of its own. People do too.
-## Say it in your own words
+## The big idea
 - Leaders look for what every member does well, not just their friends or the oldest Scouts.
 - When leaders only use the same few people, they miss talent, and newer Scouts feel they don't matter.
-- Ask which rock would be best for a foundation, a countertop or a garden path. Different strengths fit different jobs.
 !play ilst-include
-@show
-- Run the rock game in person. Gather the rocks or potatoes a few days before.
 @discuss Who in our troop has a skill the rest of us haven't used yet?
 @src ILST Facilitator Guide, Module Three: Including the whole team | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 3e | Vision, again
-@todo Scouts connect what they learned to the visions they wrote in Module One.
-**Time:** 5 minutes.
-1. Ask the SPL to read the troop vision from Module One.
-2. Ask: "Which tool from this course will help most to make it real?"
-3. Each Scout writes or updates a vision for their patrol or position, with the first goals to get there. The Patrol Leader Handbook has pages to help.
-@discuss What's the first step toward your vision that you can take this week?
-@src ILST Facilitator Guide, Module Three: Vision revisited | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
-
-@item 3f | The values of a leader
-@todo Scouts talk about what the Scout Oath and Scout Law ask of them as leaders, then see how the treat test came out.
-**Time:** 15 to 25 minutes.
-## Do
-1. Go through the Scout Oath one phrase at a time. For each one, ask: "What does this mean for you **as a leader**?"
-2. Do the same with as many points of the Scout Law as you have time for.
-3. Go deeper with a troop that's doing well. Spend more time here if your troop has been having behavior problems.
-## Ideas to draw out
-- **On my honor:** people watch whether a leader is honest, and a leader speaks up when others aren't.
-- **I will do my best:** don't cut corners, and hold yourself to your own high bar, not to what others get away with.
-- **To do my duty:** step up even when you'd rather not.
-- **To God and my country:** respect other people's beliefs, follow the law and help your community.
-- **To help other people at all times:** help your team, other patrols, the leaders above and below you, and the whole troop.
-- **Physically strong:** set the example with sleep, food, exercise and staying away from harmful substances.
-- **Mentally awake:** keep learning your job, and help your team learn.
-- **Morally straight:** be honest and fair, and never lead or allow bullying.
-## Away from the troop
-Whenever Scouts are out in public, at a campsite, a rest stop or a restaurant, people see all of Scouting in them. Ask: "Do we show Scouting at its best?"
-## The treat test
-1. Thank everyone, then count the treats left. First ask the group how many should be left.
-2. Talk about the result without naming anyone. Your values show most when nobody is watching.
-3. If the count is off, talk about how a team of leaders could do better, and move on kindly.
-4. Congratulate everyone on their new roles, and remind them that the adults and senior leaders are there to help.
+@item 3d | The values of a leader
+@todo Scouts connect the Scout Oath and Scout Law to how they lead.
+## The big idea
+- Your team watches what you do more than what you say.
+- Living the Oath and Law matters most when nobody is watching.
+- Out in public, people see all of Scouting in your troop.
 !play ilst-oath
 @discuss Which point of the Scout Law is hardest to live as a leader, and why?
 @src ILST Facilitator Guide, Module Three: Leadership ethics and values | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 3g | Role-play tough situations
+@item 3e | Tough calls
 @todo Scouts practice what to do in real leadership situations.
-**Time:** 15 to 20 minutes. **You need:** the Senior Patrol Leader Handbook.
-1. Pick four or five of the common leadership situations in the Senior Patrol Leader Handbook, or write a few from your own troop.
-2. Read one out. Ask the Scouts what they would do, or have two Scouts act it out.
-3. Compare their ideas with the handbook's answer. Another answer may fit your troop better, and that's fine.
+## The big idea
+- Most leadership problems are small when you deal with them early, kindly and in private.
+- Never allow bullying, and keep adults informed when something is serious.
 !play ilst-tough
 @discuss Which situation are you most likely to face this term? What will you do first?
 @src ILST Facilitator Guide, Module Three: Role playing | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 
-@item 3h | Close the course
-@todo end on a high note and point Scouts to what comes next.
-**Time:** 2 minutes, plus any ceremony your troop adds.
-- Thank the Scouts, and present the **Trained** emblem to those who finished all three modules.
-- Remind them the adults and senior leaders are there to help.
-- Tell them about **NYLT**, the next course, which ILST prepares them for.
-- Ask each Scout to keep their vision somewhere they'll see it, and check it at each PLC.
+@item 3f | After the course
+@todo connect the course to each Scout's vision and point them to what comes next.
+- Ask each Scout to look again at the vision from lesson 1a and name the tool from this course that will help most.
+- Present the **Trained** emblem to Scouts who finished all three modules.
+- Tell them about **NYLT**, the next course.
+- Play the activities again at a PLC later in the term to see what stuck.
 @discuss What's one thing you'll do differently at the next troop meeting because of this course?
-@src ILST Facilitator Guide, Module Three: Wrap up | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
+@src ILST Facilitator Guide, Module Three: Vision revisited and wrap up | https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf
 @src Scouting America: youth leadership training | https://www.scouting.org/training/youth/
 
 @after
 ## Where to find the official course
-- [ILST Facilitator Guide (PDF)](https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf) on scouting.org. It has the full syllabus, the troop organization charts, the meeting and project planning sheets, the video scripts and the alternative games.
+- [ILST Facilitator Guide (PDF)](https://www.scouting.org/wp-content/uploads/2018/07/721-07218-ILST-Facil-Training_WEB.pdf) on scouting.org, with the full syllabus and planning sheets.
 - [Youth leadership training](https://www.scouting.org/training/youth/) on scouting.org, for NYLT and NAYLE.
 - The Senior Patrol Leader Handbook and Patrol Leader Handbook, from your Scout shop or troop library.
 ## Running it with a Venturing crew or Sea Scout ship?

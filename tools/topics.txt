@@ -476,7 +476,11 @@ p-signal: emergency
 # Leader training: ILST
 ilst-smart: leading
 ilst-who: leading basics
-ilst-balloons: leading
+ilst-overload: leading
+ilst-ladder: leading
+ilst-praise: leading people
+ilst-announce: leading
+ilst-signs: leading people
 ilst-styles: leading people
 ilst-clear: leading
 ilst-plan: leading

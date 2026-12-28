@@ -38,13 +38,13 @@
     ], take: 8, note: "Every troop is a little different. Ask your Scoutmaster how jobs are shared in yours."
   }));
 
-  SS.add("ilst-balloons", SS.story({
-    title: "Too many balloons", kind: "You lead", intro: "You’re the new senior patrol leader. The troop’s first campout of the term is in three weeks, and every job seems to land on you.",
+  SS.add("ilst-overload", SS.story({
+    title: "Too much on your plate", kind: "You lead", intro: "You’re the new senior patrol leader. The troop’s first campout of the term is in three weeks, and every job seems to land on you.",
     meters: [{ id: "you", label: "Your energy", start: 70 }, { id: "team", label: "Team spirit", start: 60 }],
     nodes: {
       start: { head: "The to-do list", text: "Menus, gear check, the duty roster, rides, the campfire program and the PLC meeting. What do you do first?", choices: [
         { t: "Bring the list to the PLC and ask each patrol leader to own part of it", ok: true, to: "plc", set: { you: 10, team: 15 }, fb: "Sharing the work keeps you fresh and gives every leader a real job." },
-        { t: "Do it all yourself, so it gets done right", set: { you: -25, team: -10 }, fb: "That’s a lot of balloons to keep in the air, and the others don’t learn anything. Try again." },
+        { t: "Do it all yourself, so it gets done right", set: { you: -25, team: -10 }, fb: "That’s too much for one person, and the others don’t learn anything. Try again." },
         { t: "Wait and see who offers to help", set: { team: -10 }, fb: "Some will, but most people wait to be asked. A leader asks." }] },
       plc: { head: "At the PLC", text: "The quartermaster says the gear check is “no problem.” How do you follow up?", choices: [
         { t: "Agree on a date to check the gear together, and write it in the plan", ok: true, to: "sick", set: { team: 10 }, fb: "Every job gets an owner and a check-in. That’s following up without taking over." },
@@ -53,11 +53,11 @@
       sick: { head: "The week before", text: "The patrol leader in charge of the campfire program is sick and can’t come. What now?", choices: [
         { t: "Ask that patrol’s assistant patrol leader to step up, and offer to help them plan", ok: true, to: "camp", set: { team: 10 }, fb: "A team with clear roles can cover for someone who’s missing." },
         { t: "Cancel the campfire", set: { team: -15 }, fb: "One missing person shouldn’t sink the plan. Who else could lead it?" },
-        { t: "Run it yourself on top of everything else", set: { you: -15 }, fb: "It works once, but it piles the balloons back on you. Hand it to someone and coach them." }] },
+        { t: "Run it yourself on top of everything else", set: { you: -15 }, fb: "It works once, but it piles the work back on you. Hand it to someone and coach them." }] },
       camp: { head: "Saturday night", text: "The campfire goes well, and a new Scout leads a song for the first time. What do you say?", choices: [
         { t: "Thank them by name in front of everyone", ok: true, to: "end", set: { team: 10 }, fb: "Praise in public. It makes people want to lead again." },
         { t: "Nothing. It was their job", set: { team: -10 }, fb: "A word of thanks costs nothing and builds the team." }] },
-      end: { end: true, win: true, headline: "Everyone held a balloon.", text: "Share the work, give every job an owner, check in without taking over, and thank people in public." }
+      end: { end: true, win: true, headline: "Everyone had a real job.", text: "Share the work, give every job an owner, check in without taking over, and thank people in public." }
     }
   }));
 
@@ -82,7 +82,7 @@
   SS.add("ilst-clear", SS.quiz({
     title: "Which message lands?", intro: "Pick the clearest way to send each message.",
     qs: [
-      { q: "You’re guiding a blindfolded Scout through cones.", a: ["“Take two small steps forward, then stop.”", "“Go over there a bit.”", "“Keep going, keep going, no, not that way!”"], why: "Exact, short instructions they can act on. “Over there” means nothing to someone who can’t see." },
+      { q: "The campout’s meeting time changed. How do you tell your patrol?", a: ["Text the new time and place to everyone, then ask each Scout to reply “got it”", "Tell the one Scout you see at school", "Post “time changed!” and nothing else"], why: "Send the full details to everyone, in writing, and check that each person got it." },
       { q: "You need to tell the troop about the campout.", a: ["Get everyone quiet with the Scout sign, give the date and time twice, and have the scribe write it down", "Shout it once while patrols are packing up", "Tell one patrol leader and hope it spreads"], why: "Gather people, say it clearly, repeat dates and times, and keep a record." },
       { q: "A patrol member says, “I think we leave at 7.”", a: ["“Let me check: we meet at the church at 7:00 Saturday morning. Right?”", "“Sure.”", "Nod and keep scrolling on your phone"], why: "Saying it back checks that you both understood the same thing." },
       { q: "You just explained how to pitch the new tents.", a: ["“What questions do you have?” and wait", "“Got it? Good.” and walk away", "Explain it again, louder"], why: "Senders invite questions, then really wait for them." },
@@ -150,7 +150,7 @@
       idea: { head: "A different idea", text: "Jordan suggests painting the feeders in colors birds can see best. One friend laughs at the idea. What do you do?", choices: [
         { t: "Say it’s worth checking, and ask Jordan to find out what colors work", ok: true, to: "end", fb: "Respecting different ideas makes people want to share more." },
         { t: "Laugh along. It’s only a joke", fb: "Laughing at someone’s idea teaches the whole patrol to stay quiet." }] },
-      end: { end: true, win: true, headline: "Everyone found a place on the team.", text: "Like the rocks, every Scout has something of their own. Leaders go looking for it." }
+      end: { end: true, win: true, headline: "Everyone found a place on the team.", text: "Every Scout has something of their own to give. Leaders go looking for it." }
     }
   }));
 
@@ -184,5 +184,70 @@
         { t: "Sign it. They’re your friend", fb: "Being fair to all means friends get the same rules as everyone else." }] },
       end: { end: true, win: true, headline: "A good month of leading.", text: "Correct in private, never allow bullying, and live the Oath and Law even when nobody is watching. The Senior Patrol Leader Handbook has more situations to talk through." }
     }
+  }));
+  SS.add("ilst-ladder", SS.sequence({
+    title: "From vision to first step", intro: "Your vision: every patrol cooks its own meals by summer camp. Put the steps in order, from the big picture down to what happens this week.",
+    steps: [
+      { t: "Picture success: by summer camp, every patrol plans and cooks its own meals", why: "The vision comes first. It says where you’re going." },
+      { t: "Set a SMART goal: each patrol cooks one full meal on the April campout", why: "A goal is a piece of the vision you can measure, with a date." },
+      { t: "Break it into steps: menu, shopping list, cooking gear, practice night", why: "Big goals happen as small jobs." },
+      { t: "Give each step an owner: the patrol leader assigns who does what", why: "No owner, no progress." },
+      { t: "Set check-in dates: the menu is due at the March PLC", why: "A date to check keeps the plan honest." },
+      { t: "Take the first step this week: each patrol picks its meal at the next meeting", why: "The vision starts moving the day someone acts." }
+    ]
+  }));
+
+  SS.add("ilst-praise", SS.sort({
+    title: "Say it to the group, or one-on-one?", intro: "Good leaders praise in public and correct in private. Where does each comment belong?",
+    bins: [{ id: "g", label: "Say it to the group" }, { id: "p", label: "Say it one-on-one" }],
+    cards: [
+      c("A new Scout lit the stove safely for the first time", "g", "Praise in public. It builds confidence and shows everyone what good looks like."),
+      c("A patrol leader forgot to bring the menu they promised", "p", "Correct in private. Ask what happened and agree on a fix."),
+      c("The quartermaster had every tent dry and packed before anyone asked", "g", "Thanking them in front of the troop makes others want to do the same."),
+      c("A Scout keeps talking over others at the PLC", "p", "Talk with them alone. Embarrassing them in front of everyone rarely helps."),
+      c("The whole patrol finished the service project early", "g", "Celebrate team wins with the team."),
+      c("A Scout left trash at the campsite", "p", "A quiet word fixes it without shaming anyone."),
+      c("The scribe’s notes saved the PLC from a scheduling mix-up", "g", "Name the good work out loud."),
+      c("Your assistant patrol leader seems upset and isn’t doing their jobs", "p", "Start with a private, kind question. Something else may be going on.")
+    ]
+  }));
+
+  SS.add("ilst-announce", SS.story({
+    title: "Make it land", kind: "You lead", intro: "You’re the SPL. You need the whole troop to know about Saturday’s service project: meet at the park pavilion at 8:00, bring work gloves and a water bottle.",
+    nodes: {
+      start: { head: "When?", text: "When do you make the announcement?", choices: [
+        { t: "At the closing, when everyone is together and quiet", ok: true, to: "quiet", fb: "Pick a moment when people can listen." },
+        { t: "During the game, while everyone is running around", fb: "Nobody hears an announcement in the middle of a game." },
+        { t: "After the meeting, as parents are picking Scouts up", fb: "Half the troop is already gone." }] },
+      quiet: { head: "Getting attention", text: "A few Scouts are still talking. What now?", choices: [
+        { t: "Raise the Scout sign and wait until it’s quiet", ok: true, to: "say", fb: "Wait for quiet before you start. It saves repeating yourself." },
+        { t: "Start talking louder over them", fb: "Some will miss it, and it teaches the troop to talk over leaders." }] },
+      say: { head: "What do you say?", text: "Pick the clearest version.", choices: [
+        { t: "“Saturday at 8:00 at the park pavilion. Bring work gloves and a water bottle. Again: Saturday, 8:00, pavilion.”", ok: true, to: "check", fb: "Short, complete, and the key facts said twice." },
+        { t: "“So, this weekend there’s a thing, the service thing, at the park, kind of early, bring stuff.”", fb: "Which day? What time? What stuff? Plan the facts before you speak." },
+        { t: "Explain the whole history of the project first", fb: "Give the facts people need. The story can wait." }] },
+      check: { head: "Did it land?", text: "How do you check that people got it?", choices: [
+        { t: "Ask “What time do we meet?” and let a Scout answer", ok: true, to: "write", fb: "Asking someone to say it back shows whether the message landed." },
+        { t: "Assume everyone heard", fb: "Senders check. Receivers can hear something different from what you meant." }] },
+      write: { head: "After the meeting", text: "One more step?", choices: [
+        { t: "Have the scribe send the details in writing to every Scout and family", ok: true, to: "end", fb: "Writing it down catches anyone who missed it." },
+        { t: "Done. You said it twice", fb: "Someone was absent. Put it in writing too." }] },
+      end: { end: true, win: true, headline: "Everyone showed up at 8:00 with gloves.", text: "Pick the moment, get quiet, say the key facts clearly, check they landed, and put it in writing." }
+    }
+  }));
+
+  SS.add("ilst-signs", SS.sort({
+    title: "Strong team or warning sign?", intro: "Sort each thing you notice about a patrol.",
+    bins: [{ id: "s", label: "Sign of a strong team" }, { id: "w", label: "Warning sign" }],
+    cards: [
+      c("Everyone knows the patrol is aiming to win the cooking contest at camp", "s", "A shared goal pulls a team together."),
+      c("The same two Scouts do all the work while others watch", "w", "Strong teams need every member to do their part."),
+      c("Nobody is sure who is bringing the stove", "w", "Clear jobs prevent this. Every job needs an owner."),
+      c("After the hike, the patrol talks about what to do better next time", "s", "High standards and honest looks back keep a team improving."),
+      c("A Scout’s idea gets laughed at, so they stop sharing ideas", "w", "Strong teams respect different opinions."),
+      c("When one member is sick, the others cover their job without being asked", "s", "Members who need each other look out for each other."),
+      c("The patrol spends the meeting arguing about what the task even is", "w", "Everyone should understand the task and how big it is."),
+      c("The patrol leader asks quiet members what they think", "s", "Good leadership brings every voice in.")
+    ]
   }));
 })();
