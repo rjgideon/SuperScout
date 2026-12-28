@@ -17,6 +17,7 @@
 
 @item 1 | Two journeys in Terrain Two
 @todo complete at least two journeys in Terrain Two, led or supervised by someone with the right qualification. Each journey needs a purpose, like reaching a summit or finishing a trail, not just covering distance.
+!html <figure class="fig"><img src="assets/fig/uk-terrain.svg" alt="Scouts terrain types. Terrain Zero: below 500 metres and within 30 minutes of a road, with no steep or rocky ground. Terrain One: 500 to 800 metres, or 30 minutes to 3 hours from a road. Terrain Two: over 800 metres, over 3 hours from a road, or steep rocky ground where a slip could mean a fall" loading="lazy"><figcaption>From the Scouts’ rules (POR). Your two journeys here are in Terrain Two.</figcaption></figure>
 |Terrain|What Scouts means by it|
 |Terrain Zero|Under 500 m, within 30 minutes of a road or help, no steep or rocky ground|
 |Terrain One|500 to 800 m, or 30 minutes to 3 hours from help, no steep or rocky ground|
@@ -33,6 +34,7 @@
 
 @item 2a | Discover: Prepare for a multi-day walk
 @todo find out how to prepare for a multi-day hillwalking expedition in Terrain One or Two: kit, route planning and what to do in an emergency.
+!html <figure class="fig"><img src="assets/fig/hi-blister.svg" alt="Three cross-sections of a heel. Standing still, the bone, skin and sock line up. With every step the bone slides while the skin sticks to the damp sock. After thousands of steps the skin layers tear and fluid fills the gap." loading="lazy"><figcaption>On a multi-day walk, look after your feet before they hurt.</figcaption></figure>
 **Discover** means to learn something new.
 - Visit an outdoor shop, or talk to a mountain rescue volunteer.
 - Learn how to read a mountain weather forecast, including wind and cloud base.
@@ -61,6 +63,7 @@
 
 @item 2d | Solve: Practise emergencies
 @todo act out realistic hill emergencies, such as an injury, a lost group member or a sudden change in weather, using the right kit, and review how your group did.
+!html <figure class="fig"><img src="assets/fig/uk-distress.svg" alt="The mountain distress signal: six long whistle blasts or torch flashes in a minute, then a minute quiet, then repeat. The reply is three blasts in a minute" loading="lazy"><figcaption>The mountain distress signal.</figcaption></figure>
 **Solve** means to fix a problem.
 - Practise putting someone in a group shelter, keeping a casualty warm, and giving a clear grid reference.
 - Know the signs of hypothermia: shivering, confusion, clumsiness and slurred speech.
@@ -74,6 +77,7 @@
 
 @item 2e | Create: Plan a challenging walk
 @todo make a detailed walk plan and a terrain model for a challenging hill walk, with contours, timings, escape routes and risk assessments.
+!html <figure class="fig"><img src="assets/fig/uk-naismith.svg" alt="Naismith’s rule: 5 km an hour plus one minute for every 10 metres of climbing, plus stops. A 10 km walk with 300 m of climbing takes 2 hours plus 30 minutes plus 30 minutes of stops, about 3 hours" loading="lazy"><figcaption>Time each leg of a challenging walk this way.</figcaption></figure>
 **Create** means to make something that didn’t exist before.
 - Build the model from card layers, clay or a 3D printing tool, so contours make sense.
 - Work out timings with a pace that allows for climbing as well as distance.

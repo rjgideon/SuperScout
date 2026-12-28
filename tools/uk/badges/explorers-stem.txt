@@ -16,6 +16,7 @@
 
 @item 1 | Discover: Gas turbines
 @todo research gas turbines in everyday life, such as in aircraft or power stations: how they're used, why they're efficient and what effects they have.
+!html <figure class="fig"><img src="assets/fig/uk-gas-turbine.svg" alt="Inside a gas turbine: air is pulled in, a compressor squeezes it, fuel burns in it, the hot gas spins a turbine that also turns the compressor, and the gas rushes out of the back. In a power station the turbine turns a generator" loading="lazy"><figcaption>Simplified. Real engines have many more rows of blades.</figcaption></figure>
 **Discover** means to learn something new.
 - A gas turbine sucks in air, squeezes it, burns fuel in it, and the hot gas spins turbine blades. That can push a plane or turn a generator.
 !play uk-ex-stem-turbine
@@ -23,6 +24,7 @@
 
 @item 2 | Experience: Look after an engine
 @todo examine an engine, name the main parts and what they do, see how they work together, and do a simple maintenance job like checking the oil or cleaning a filter.
+!html <figure class="fig"><img src="assets/fig/uk-four-stroke.svg" alt="Intake, compression, power and exhaust strokes of a petrol engine" loading="lazy"><figcaption>Most car, lawnmower and generator engines work like this.</figcaption></figure>
 **Experience** means to try something out.
 - Only work on an engine that's off and cool, with an adult who knows it.
 @show
@@ -37,6 +39,7 @@
 
 @item 4 | Solve: Power a campsite
 @todo estimate how much energy a campsite needs for a night for lighting, cooking and charging, and decide whether batteries, solar panels or a generator would cover it.
+!html <figure class="fig"><img src="assets/fig/uk-energy-sources.svg" alt="Non-renewable energy sources: a pile of coal, a gas burner, an oil pump, and a nuclear plant with cooling towers. Renewable sources: solar panels, wind turbines, a dam, and a geothermal plant drawing heat from below the ground." loading="lazy"><figcaption>Which of these could power a campsite?</figcaption></figure>
 **Solve** means to fix a problem.
 - Energy in watt-hours = power in watts × hours of use.
 - Example: a 5 W lamp for 4 hours uses 20 Wh.

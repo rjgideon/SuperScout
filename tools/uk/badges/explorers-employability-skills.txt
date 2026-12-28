@@ -42,6 +42,7 @@
 
 @item 4 | Solve: Handling conflict
 @todo set up scenarios of conflicts you might face in Scouts, school, college or work, act them out to test ways of resolving them, and evaluate as a group.
+!html <figure class="fig"><img src="assets/fig/fl-i-message.svg" alt="You never do the dishes, you're so lazy: starts a fight. Below, the same problem in four parts: I feel worn out, when the sink is full at 8:00, because I start work at 9:00, can we pick nights?" loading="lazy"><figcaption>One way to raise a problem without starting a row.</figcaption></figure>
 **Solve** means to fix a problem.
 - Try: stay calm, listen, say what you see without blaming, look for something both sides want, and agree a next step.
 @src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/

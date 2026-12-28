@@ -31,6 +31,7 @@
 
 @item 3 | Mobilise: Rights of way
 @todo research public rights of way near you and any access issues or campaigns, then join or work with a local group that looks after paths.
+!html <figure class="fig"><img src="assets/fig/uk-map-key.svg" alt="How OS maps use colour: rights of way are green dashes on Explorer maps and red dashes on Landranger maps, with short dashes for footpaths and long dashes for bridleways. Contour lines are orange-brown, water is blue, woods are green, and short forms like PH mean pub" loading="lazy"><figcaption>Rights of way on OS maps.</figcaption></figure>
 **Mobilise** means to bring other people together.
 |Waymark colour|Path|Who can use it|
 |Yellow|Footpath|Walkers|
@@ -46,6 +47,7 @@
 
 @item 4 | Solve: Plan an expedition
 @todo write a detailed plan for an expedition somewhere remote or hard to reach, covering transport, safety, kit, budget and team roles, as if you were really going.
+!html <figure class="fig"><img src="assets/fig/uk-naismith.svg" alt="Naismith’s rule: 5 km an hour plus one minute for every 10 metres of climbing, plus stops. A 10 km walk with 300 m of climbing takes 2 hours plus 30 minutes plus 30 minutes of stops, about 3 hours" loading="lazy"><figcaption>Work out how long each day of your expedition will take.</figcaption></figure>
 **Solve** means to fix a problem.
 - Include a plan B and an emergency plan.
 @src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/

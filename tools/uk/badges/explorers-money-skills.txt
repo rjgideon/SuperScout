@@ -17,6 +17,7 @@
 
 @item 1 | Discover: How money works
 @todo learn how money works and what affects how people use it: spending habits, managing money, and whether pay differences between jobs are fair.
+!html <figure class="fig"><img src="assets/fig/uk-compound.svg" alt="Simple and compound interest on 100 pounds over 30 years" loading="lazy"><figcaption>Interest earning interest is why starting early helps.</figcaption></figure>
 **Discover** means to learn something new.
 - Think about interest, inflation (prices rising over time) and why some jobs pay more.
 @src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
@@ -35,6 +36,7 @@
 
 @item 4 | Solve: Plan for a goal
 @todo take on a challenge that builds money skills for the future, like budgeting for a holiday, saving for a goal or making a savings plan.
+!html <figure class="fig"><img src="assets/fig/uk-budget.svg" alt="A sample week of income split into five jobs" loading="lazy"><figcaption>Put money for your goal aside first, before the fun.</figcaption></figure>
 **Solve** means to fix a problem.
 - Work out the total, the date, and how much to save each week.
 !play uk-ex-mon-goal

@@ -37,6 +37,7 @@
 
 @item 2b | Experience: Cook on three stoves
 @todo cook a meal on three different kinds of camping stove, and think about which suits your camping and how to keep people and the environment safe with each.
+!html <figure class="fig"><img src="assets/fig/uk-stoves.svg" alt="Three stoves. A canister stove is light, small and quick, but weak below freezing, and empty canisters go home with you. A liquid fuel stove works in deep cold and has a refillable bottle, but it is heavier and needs pumping and practice. A two-burner propane stove is steady and big enough for griddles, but far too heavy to carry." loading="lazy"><figcaption>A meths (spirit) burner is another common one: simple and quiet, but its flame is hard to see in daylight.</figcaption></figure>
 **Experience** means to try something out.
 - Common types: a gas canister stove, a meths (spirit) burner and a liquid-fuel stove. Your Group may also have a large two-ring gas stove.
 - For each: how you light it, how stable it is, how you put it out, and what could go wrong.

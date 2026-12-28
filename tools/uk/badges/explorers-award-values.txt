@@ -37,6 +37,7 @@ Good challenges are ones you care about, a bit of a stretch, and small enough to
 
 @item 2 | Plan using the Experience Principles
 @todo plan your challenge so you do at least one thing under each of the six Experience Principles.
+!html <figure class="fig"><img src="assets/fig/uk-principles.svg" alt="The six Experience Principles around your challenge: Discover, learn something new. Experience, try something out. Mobilise, bring other people together. Solve, fix a problem. Create, make something that did not exist before. Reflect, understand and look after yourself. Challenge awards use all six; activity badges use three of the first five" loading="lazy"><figcaption>Plan at least one thing under each of the six principles.</figcaption></figure>
 Here are the six, with ideas for a challenge on the theme of values and beliefs. They're our ideas, not a set list.
 | Principle | What it means | Ideas |
 | **Discover** | Learn something new | Find out what different faiths and belief groups value, or what the Scout values mean |

@@ -47,6 +47,8 @@
 
 @item 2d | Solve: Rescues
 @todo think about what could go wrong on the water, practise rescue techniques and learn how to keep each other safe.
+!html <figure class="fig"><img src="assets/fig/uk-reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw from a safe place. Don’t go in.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>The RNLI’s advice if you end up in cold water.</figcaption></figure>
 **Solve** means to fix a problem.
 - Cold water shock: water below 15°C can make you gasp and breathe fast. It passes within a minute, so float first, then call for help or swim.
 - Reach or throw, don't go: help from the bank with a paddle or throw line rather than jumping in.

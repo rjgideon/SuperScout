@@ -45,9 +45,16 @@ COPIES = {
     'bike-parts': ('bk-parts', [('>Tires<', '>Tyres<')]),
     'survival-priorities': ('survival-priorities', [('bright colors', 'bright colours')]),
     'sleep': ('ca-sleep', [('Ground cloth, tucked under the tent edges', 'Groundsheet, tucked under the tent edges'), ('a ground cloth', 'a groundsheet')]),
+    'stoves': ('ca-stoves', [('Empties are trash to', 'Empty canisters go'), ('pack out. Can be tippy.', 'home with you. Can tip.'),
+                              ('empties must be packed out', 'empty canisters go home with you'), ('near the van.', 'near the car.')]),
+    'four-stroke': ('four-stroke', [('gasoline engine', 'petrol engine')]),
+    'budget': ('pm-budget', [('$', '\u00a3'), ('Every dollar gets a job', 'Every pound gets a job'), ('wages, allowance', 'wages, pocket money'), ('bus fare, dues', 'bus fare, subs')]),
+    'compound': ('pm-compound', [('$', '\u00a3'), ('100 dollars', '100 pounds')]),
+    'energy-sources': ('energy-sources', [('Nonrenewable', 'Non-renewable'), ('>Petroleum<', '>Oil<')]),
+    'water-treatment': ('water-treatment', [('(3 minutes above 6,500 feet).', '(3 minutes above 2,000 m).')]),
 }
 
-US_WORDS = ('911', '°F', 'feet tall', 'inch', 'Totin', 'Big Dipper', ' pants', 'color', 'center', 'gray', 'Practice only', 'ring buoy', 'Tires')
+US_WORDS = ('911', '°F', 'feet tall', 'inch', 'Totin', 'Big Dipper', ' pants', 'color', 'center', 'gray', 'Practice only', 'ring buoy', 'Tires', '$', 'dollar', 'gasoline', 'trash', '6,500', 'allowance')
 
 for name, (src, swaps) in COPIES.items():
     s = open(os.path.join(out, src + '.svg'), encoding='utf-8').read()

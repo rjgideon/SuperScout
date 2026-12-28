@@ -85,6 +85,7 @@
 
 @item 8 | Expedition
 @todo complete expedition training, then a two-day, one-night self-led expedition with an aim.
+!html <figure class="fig"><img src="assets/fig/uk-expeditions.svg" alt="Expeditions for the top awards. Platinum: training, then a final expedition of 2 days and 1 night. Diamond: training, a practice of 2 days and 2 nights, then a final of 3 days and 2 nights. King’s Scout: training, a practice of 2 days and 2 nights, then a final of 4 days and 3 nights. All self-led, self-sufficient, with an aim" loading="lazy"><figcaption>How the three expeditions compare.</figcaption></figure>
 ## Training first
 You show you can handle all of these before the final expedition:
 - First aid (at least First Response) and what to do in an emergency

@@ -16,6 +16,8 @@
 
 @item 1 | Navigate six legs with map and compass
 @todo using a 1:25 000 OS map and a compass, navigate a course of at least six legs.
+!html <figure class="fig"><img src="assets/fig/uk-norths.svg" alt="Grid north points up the blue grid lines and magnetic north is where the compass needle points. When magnetic north is west of grid north, add the angle to go from a grid bearing to a magnetic bearing. When it is east, take it away" loading="lazy"><figcaption>Allow for the difference between grid and magnetic north on every leg.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/take-bearing.svg" alt="Three steps to take a compass bearing: point the travel arrow, turn the bezel to box the needle, read the bearing" loading="lazy"><figcaption>Taking a bearing from the map.</figcaption></figure>
 A leg is one stretch from one point to the next. At this level, the skill is choosing **how** to get there, not only which way.
 - **Plan each leg:** measure the distance, take the bearing, and look at the ground in between on the map.
 - **Pick an attack point:** an easy feature near a hard-to-find target. Navigate carefully only for the last short stretch.
@@ -28,6 +30,7 @@ A leg is one stretch from one point to the next. At this level, the skill is cho
 
 @item 2 | Four legs with compass and pacing only
 @todo using only a compass and pacing, navigate a course of at least four legs.
+!html <figure class="fig"><img src="assets/fig/uk-pacing.svg" alt="Pacing: count a double pace each time your left foot lands over a measured 100 metres. Write your counts for flat, uphill, downhill and rough ground on a card. For a 350 metre leg at 62 double paces per 100 metres, count about 217" loading="lazy"><figcaption>Measure your own pacing before you rely on it.</figcaption></figure>
 - **Know your pacing:** count double paces (every time your left foot lands) over a measured 100 m on flat ground, then on a slope. Most people take more paces uphill.
 - Follow the bearing by picking a mark on the line, walking to it, then picking the next.
 - Keep count with a tally, or by moving a bead or knot each 100 m.
@@ -36,6 +39,7 @@ A leg is one stretch from one point to the next. At this level, the skill is cho
 
 @item 3 | Four legs with a map only
 @todo using only a map, navigate a course of at least four legs.
+!html <figure class="fig"><img src="assets/fig/uk-map-key.svg" alt="How OS maps use colour: rights of way are green dashes on Explorer maps and red dashes on Landranger maps, with short dashes for footpaths and long dashes for bridleways. Contour lines are orange-brown, water is blue, woods are green, and short forms like PH mean pub" loading="lazy"><figcaption>With no compass, the map’s features do the work.</figcaption></figure>
 Without a compass, set the map by lining up features on the map with the real ones. Use handrails and the shape of the land to check you're on track.
 @discuss which features were most useful when you had no compass: paths, walls, streams or the shape of the land?
 
@@ -54,6 +58,7 @@ Orienteering events in Britain use colour-coded courses. Light Green and above n
 
 @item 6 | A route plan for 20 km
 @todo complete a full route plan for a 20 km hill walking route, set by an appropriate adult.
+!html <figure class="fig"><img src="assets/fig/uk-naismith.svg" alt="Naismith’s rule: 5 km an hour plus one minute for every 10 metres of climbing, plus stops. A 10 km walk with 300 m of climbing takes 2 hours plus 30 minutes plus 30 minutes of stops, about 3 hours" loading="lazy"><figcaption>Time each leg of your 20 km route this way.</figcaption></figure>
 The official page says the route should be in **Terrain One or Terrain Two**. Scouts' rules define Terrain One as ground between 500 m and 800 m above sea level, or more than 30 minutes but less than three hours from help. Terrain Two is over 800 m, more than three hours from help, or has steep or rocky ground where a slip could cause a fall.
 A good route plan, often called a route card, covers each leg:
 |Column|What goes in it|
@@ -70,6 +75,7 @@ A good route plan, often called a route card, covers each leg:
 
 @item 7 | The right clothing and kit
 @todo show you know the most appropriate clothing and equipment for your journey.
+!html <figure class="fig"><img src="assets/fig/uk-clothing-layers.svg" alt="Base, insulating and shell clothing layers, with what to wear in cold, wet and hot weather" loading="lazy"><figcaption>Layers you can add or take off as the weather changes.</figcaption></figure>
 Pack for the hill, not the car park. Typical kit is layers, a waterproof jacket and trousers, a hat and gloves, sturdy boots, food and water, a map and compass, a torch, a whistle, a first aid kit and a group shelter. Your leader will have a kit list for the route.
 !911 or 112 if someone is hurt or lost on the hill, and ask for the police, then mountain rescue. Give a grid reference.
 @src Scouts: hillwalking | https://scouts.org.uk/activities/hillwalking

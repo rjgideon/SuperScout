@@ -24,6 +24,7 @@ At a big international airport, all of these work together, with radar and separ
 
 @item 2 | Flaps, slots and slats
 @todo explain why aircraft have flaps, slots and slats, and how each works.
+!html <figure class="fig"><img src="assets/fig/uk-wing.svg" alt="A wing section cruising with everything tucked in, and the same wing for take-off and landing with a slat forward at the front edge, a slot behind it for air to flow through, and a flap out and down at the back edge" loading="lazy"><figcaption>Simplified. Real wings vary a lot.</figcaption></figure>
 These are **high-lift devices**. They let a wing make more lift at low speed, for take-off and landing, so the wing can be smaller and more efficient in the cruise.
 - **Flaps** are on the back (trailing) edge. They slide out and down, making the wing more curved and often bigger, which adds lift and drag.
 - **Slats** are on the front (leading) edge. They move forward, leaving a gap.

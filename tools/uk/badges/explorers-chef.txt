@@ -43,6 +43,7 @@
 
 @item 4 | Solve: Cook it somewhere new
 @todo plan a recipe or menu for your normal kitchen, then make it in a different setting, such as on camping stoves or a fire, improvising utensils and keeping it hygienic.
+!html <figure class="fig"><img src="assets/fig/uk-food-temps.svg" alt="A thermometer: hot food stays at 63°C or hotter, germs grow fast between 8°C and 63°C, and a fridge runs at 0 to 5°C. Cook food until it is steaming hot all the way through, 75°C in the middle, and get leftovers cold within 2 hours" loading="lazy"><figcaption>Keeping food safe gets harder away from a kitchen.</figcaption></figure>
 **Solve** means to fix a problem.
 - Work out what changes: heat control, water, washing up, keeping food cold.
 - Plan how you'll wash hands and keep raw meat apart from ready-to-eat food.

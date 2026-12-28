@@ -26,6 +26,7 @@
 
 @item 2a | Discover: How caves form
 @todo pick a cave system near you, or a famous one, and explain how it formed.
+!html <figure class="fig"><img src="assets/fig/uk-caves.svg" alt="Rain picks up carbon dioxide and becomes a weak acid. A stream sinks into limestone at a swallet, the acid widens cracks and layers into passages, and the water comes out at a spring. Older passages are left dry, and drips leave calcite as stalactites and stalagmites" loading="lazy"><figcaption>Based on the British Geological Survey’s explanation of Mendip caves.</figcaption></figure>
 **Discover** means to learn something new.
 - Most UK caves are in limestone. Rain picks up carbon dioxide and becomes a weak acid.
 - The acid slowly dissolves the limestone along cracks and layers, widening them into passages.

@@ -17,6 +17,8 @@
 
 @item 1 | Discover: Ways to light a fire
 @todo find out about and show different ways to build and light fires outdoors, the good and bad points of each, fire safety, and how the rules on fires change from place to place.
+!html <figure class="fig"><img src="assets/fig/uk-fire-triangle.svg" alt="The fire triangle of heat, fuel and oxygen. Cooling takes away heat, turning off the gas or clearing wood takes away fuel, and smothering takes away oxygen" loading="lazy"><figcaption>Take away heat, fuel or air and the fire goes out.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-fire-methods.svg" alt="A fire lay in three parts: a nest of tinder, a teepee of pencil-thick kindling, and a stack of wrist-thick fuel. Below, five ways to light it without matches: scraping a fire steel with the back of a knife, striking steel on flint over char cloth, focusing the sun with a lens, touching a 9-volt battery to steel wool, and spinning a bow drill." loading="lazy"><figcaption>Ways to light a fire without matches.</figcaption></figure>
 **Discover** means to learn something new.
 - Compare lay shapes: a tepee catches fast, a log cabin burns steady for cooking.
 - Compare lighting methods: matches, a ferro rod and steel, or a fire steel with cotton wool or birch bark.
@@ -30,6 +32,8 @@
 
 @item 2 | Experience: A survival camp
 @todo take part in a survival camp or outdoor challenge where you build a shelter, cook on a fire and carry what you need, with little kit and changing conditions.
+!html <figure class="fig"><img src="assets/fig/uk-survival-shelters.svg" alt="Four survival shelters. A debris hut: a ridgepole on a stump with stick ribs under a thick pile of leaves. A lean-to: a ridgepole on two forked sticks with poles and boughs leaning behind it. A tarp tent: a tarp over a line between two trees, held down by rocks. A tree-well shelter: a pit in the snow under evergreen branches, its floor lined with boughs." loading="lazy"><figcaption>Shelters you can build at a survival camp.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-water-treatment.svg" alt="Three ways to make water safe. Boil: a pot at a rolling boil on a camp stove. Filter: dirty water in a bag is squeezed through a filter into a clean bottle. Chemical: a tablet dissolving in a bottle of water." loading="lazy"><figcaption>Three ways to make water safe to drink.</figcaption></figure>
 **Experience** means to try something out.
 - Build your shelter before dark, out of the wind and off the wet ground.
 - Plan for the weather getting worse, and know when to call it off.
@@ -48,6 +52,8 @@
 
 @item 4 | Solve: Act out a survival situation
 @todo act out a realistic survival situation, like getting lost on a hike or being stranded after a storm, using only the kit you'd normally carry. Cover navigation, first aid, shelter and calling for help.
+!html <figure class="fig"><img src="assets/fig/uk-survival-priorities.svg" alt="The seven survival priorities in order: STOP, first aid, shelter, fire, signal, water, food" loading="lazy"><figcaption>What to do first in a survival situation.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/uk-ground-air.svg" alt="Five ground-to-air signals: V need help, X need medical help, N no, Y yes, and an arrow for going this way" loading="lazy"><figcaption>Signals that can be seen from the air.</figcaption></figure>
 **Solve** means to fix a problem.
 - In the UK, call 999 and ask for the police, then mountain rescue, if someone is lost or hurt in the hills.
 - If you're lost, stop, think, and stay together. Moving can make it worse.

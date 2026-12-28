@@ -17,6 +17,7 @@
 
 @item 1 | A large-scale build
 @todo take part in at least one large-scale pioneering project, built over a day.
+!html <figure class="fig"><img src="assets/fig/uk-lashings.svg" alt="Square, sheer and diagonal lashings joining wooden poles" loading="lazy"><figcaption>The lashings that hold a big build together.</figcaption></figure>
 - Examples: a tower, a monkey bridge, a raft or a gateway for camp.
 - Everyone wears gloves while handling ropes and poles, and helmets where things could fall.
 - An adult checks the finished structure before anyone goes on it.
@@ -36,6 +37,7 @@
 
 @item 2b | Experience: Build a structure
 @todo take part in a pioneering project: a big structure as a team, or a smaller one on your own.
+!html <figure class="fig"><img src="assets/fig/knots-timber-clove.svg" alt="A timber hitch around a log and a clove hitch around a pole" loading="lazy"><figcaption>Most lashings start and end with these hitches.</figcaption></figure>
 **Experience** means to try something out.
 - Know your lashings: a square lashing joins poles at right angles, a diagonal lashing pulls together poles that cross but don't touch, and a sheer lashing joins two poles for a sheer legs or an A-frame.
 !play uk-ex-pio-lash

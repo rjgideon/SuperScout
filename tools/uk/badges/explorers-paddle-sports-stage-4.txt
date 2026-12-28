@@ -16,6 +16,7 @@
 
 @item 1-1 | Paddle two disciplines
 @todo choose two disciplines and paddle at least 200 m in each.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>The RNLI’s advice if you end up in cold water.</figcaption></figure>
 The official list is: crew (boats for two or four, like K2, K4, C2 or OC2), flat water, white water, touring, short boat and ergo (a paddling machine).
 - Pick ones that stretch you. A crew boat teaches timing; white water teaches reading the river.
 !play uk-ex-ps4-match

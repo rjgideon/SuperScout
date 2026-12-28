@@ -19,11 +19,13 @@
 
 @item 5-2 | A simple rescue
 @todo show how you'd use your craft to recover someone from the water in a simple rescue exercise.
+!html <figure class="fig"><img src="assets/fig/uk-reach-throw.svg" alt="The order of water rescue: reach, throw, row, and go only if trained" loading="lazy"><figcaption>Reach or throw from a safe place. Don’t go in.</figcaption></figure>
 - Approach carefully, keep control of your own craft, and talk to the person all the time.
 !911 if anyone in the water is in trouble, and ask for the Coastguard at the coast.
 
 @item 5-3 | Pilotage, lights, sound signals, tides
 @todo show you know about pilotage, navigation lights, sound signals, tides, currents and eddies, as they apply to your local water.
+!html <figure class="fig"><img src="assets/fig/uk-nav-lights.svg" alt="Navigation lights seen from above: green on the starboard side and red on the port side, each from dead ahead to a little behind the side, a white stern light behind, and a white masthead light ahead on powered boats. Red and green together means the boat is heading at you; white only means you are behind it" loading="lazy"><figcaption>The light arcs come from the collision regulations. Learn your local marks with your instructor.</figcaption></figure>
 Basic sound signals with short blasts:
 |Signal|Means|
 |One short|I'm turning to starboard (right)|
@@ -36,6 +38,7 @@ Basic sound signals with short blasts:
 
 @item 5-4 | Knots
 @todo tie a figure of eight, clove hitch, and round turn and two half hitches, plus a sheet bend, rolling hitch and bowline, and describe their uses.
+!html <figure class="fig"><img src="assets/fig/knots-bowline-sheetbend.svg" alt="Four steps for tying a bowline, and a sheet bend joining a thick rope and a thin rope" loading="lazy"><figcaption>The bowline and sheet bend, two knots you’ll use afloat.</figcaption></figure>
 Most of these are in our [Nautical Skills guide](nautical-skills.html) and our knot pages.
 
 @item 5-5 | Ropes
@@ -62,10 +65,12 @@ Most of these are in our [Nautical Skills guide](nautical-skills.html) and our k
 
 @item 5-10 | Weather
 @todo learn where to get local forecasts, why they matter, and the signs of changing weather.
+!html <figure class="fig"><img src="assets/fig/uk-clouds.svg" alt="Four kinds of cloud over a camp, from left to right. Cumulus: white heaps, fair weather. Cirrus: thin high wisps, change may be coming. Nimbostratus: a low grey sheet with steady rain. Cumulonimbus: a tall dark tower with a flat top, rain and lightning, thunderstorms." loading="lazy"><figcaption>Building cloud is one sign the weather is changing.</figcaption></figure>
 - Look for the inshore waters forecast and any local forecasts your club uses. Watch for building cloud, a rising wind and changes in the sea state.
 
 @item 5-11 | Cold and hypothermia
 @todo learn how to protect against cold, and how to recognise and treat hypothermia.
+!html <figure class="fig"><img src="assets/fig/uk-float.svg" alt="Float to live. A person floats on their back with their head tipped back, ears under the water and face up, arms and legs spread out. Five steps: lean back, spread out, breathe slowly, let your legs sink if they do, then call for help or swim to safety." loading="lazy"><figcaption>The RNLI’s advice if you end up in cold water: float to live.</figcaption></figure>
 - Hypothermia is covered in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html).
 @src Scouts: Nautical Skills stage 5 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-5
 
@@ -76,6 +81,7 @@ Most of these are in our [Nautical Skills guide](nautical-skills.html) and our k
 
 @item 6-2 | Distress signals and VHF
 @todo learn about flares, distress signals and marine VHF radio, and when to use each.
+!html <figure class="fig"><img src="assets/fig/uk-mayday.svg" alt="A Mayday call on VHF channel 16: Mayday three times, this is and the boat name three times, call sign or MMSI, Mayday and the boat name, your position, what is wrong, the help you need, how many on board, anything else, over. Mayday is for grave and immediate danger; pan-pan for urgent problems with no immediate danger to life" loading="lazy"><figcaption>The voice call follows the Maritime and Coastguard Agency’s order. Practise it on a course, not on air.</figcaption></figure>
 - **Mayday** is for grave and immediate danger, such as fire, sinking or someone overboard. **Pan-pan** is for a serious problem with no immediate danger to life, such as a breakdown.
 - Channel 16 is the emergency channel on VHF, listened to by the Coastguard and nearby boats.
 - A Mayday call: "Mayday" three times, your boat's name, then your position, what's wrong and how many people are on board.
@@ -88,6 +94,7 @@ Most of these are in our [Nautical Skills guide](nautical-skills.html) and our k
 
 @item 6-4 | Rules of the road
 @todo learn about the nautical rules of the road: passing other craft, the International Regulations for Preventing Collisions at Sea, light and sound signals, and using channels.
+!html <figure class="fig"><img src="assets/fig/uk-colregs.svg" alt="Rules of the road on the water. Head-on: both boats turn to starboard and pass port side to port side. Crossing: the boat that has the other on its starboard side keeps clear. Overtaking: the boat coming up from behind keeps clear. Power gives way to sail" loading="lazy"><figcaption>Rules 13 to 15 of the collision regulations, drawn for two powered boats.</figcaption></figure>
 - Every boat must keep a proper **lookout**.
 - **Head-on:** two powered boats meeting head-on both turn to starboard, so they pass port side to port side.
 - **Crossing:** when two powered boats cross, the one that has the other on its starboard side keeps out of the way.

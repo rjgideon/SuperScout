@@ -17,6 +17,7 @@
 
 @item 1 | Discover: Laundry
 @todo learn to wash, dry and care for different clothes: read care labels, pick settings, compare detergents, treat stains, and think about how good habits save money and make clothes last.
+!html <figure class="fig"><img src="assets/fig/uk-laundry.svg" alt="Care label symbols: a washtub with a number is the highest wash temperature, a hand in the tub means hand wash, a triangle is bleach, a square with a circle is tumble drying with dots for heat, an iron with dots for heat, and a circle for dry cleaning. A cross means do not" loading="lazy"><figcaption>The shapes are the same on clothes sold across the UK and Europe.</figcaption></figure>
 **Discover** means to learn something new.
 - Care labels show a washtub (with a temperature or a hand), a triangle for bleach, a square for drying, an iron and a circle for dry cleaning. A cross means don't.
 - Separate darks, lights and colours, and check pockets first.
@@ -50,6 +51,7 @@
 
 @item 5 | Create: Monthly budget
 @todo design a one-month personal budget with income, savings and essential costs, in a spreadsheet or app, with tips for staying on track and avoiding debt.
+!html <figure class="fig"><img src="assets/fig/uk-budget.svg" alt="A sample week of income split into five jobs" loading="lazy"><figcaption>The same idea works for a month: give every pound a job.</figcaption></figure>
 **Create** means to make something that didn’t exist before.
 - List income first, then fixed costs, then savings, then what's left to spend.
 - MoneyHelper, from the government-backed Money and Pensions Service, has a free budget planner.

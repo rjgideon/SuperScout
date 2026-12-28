@@ -17,12 +17,14 @@
 
 @item 1 | Explain how to call 999
 @todo explain to your leader or another adult how you would call 999.
+!html <figure class="fig"><img src="assets/fig/uk-999.svg" alt="Calling 999 in six steps: stay safe, say which service, say where you are, say what happened, give a number to call back, and do what the call handler says. 112 works too" loading="lazy"><figcaption>What the call handler will ask, in order.</figcaption></figure>
 Say which service, **where you are**, **what has happened** and a number to call back on, then do what the call handler says. 112 works too. Our [stages 3 and 4 guide](emergency-aid.html) has the full six steps and a practice call.
 !911 if someone is badly hurt, won't wake up or can't breathe properly.
 @src Scouts: Emergency Aid stage 5 | https://www.scouts.org.uk/staged-badges/emergency-aid/stage-5
 
 @item 2a-2n | The fourteen conditions from stages 3 and 4
 @todo explain how to help someone who is unconscious, unconscious and not breathing, bleeding, burnt, has heat exhaustion or hypothermia, is choking, or is having an asthma attack or heart attack; and someone with a head injury, suspected spinal injury, broken bone, sprain or strain, or meningitis.
+!html <figure class="fig"><img src="assets/fig/uk-cpr.svg" alt="Hands-only CPR: a rescuer kneels beside a person lying on their back, shoulders over their hands, arms straight, heel of one hand on the middle of the chest and the other hand on top. A close look at the hands, and six steps from tap and shout to keep going until help takes over" loading="lazy"><figcaption>CPR from the stages 3 and 4 guide: worth practising again.</figcaption></figure>
 These are all in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html), with activities for CPR, choking and the recovery position. Revise them there, then come back for the four below.
 - At Explorer age you're more likely to be the first person on the scene on a hike or a night out, so practise saying each one out loud: what you'd see, and what you'd do first.
 @show
@@ -33,6 +35,7 @@ These are all in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html), w
 
 @item 2o | Someone having a stroke
 @todo explain how to help someone who is having a stroke.
+!html <figure class="fig"><img src="assets/fig/uk-fast.svg" alt="FAST for a stroke. Face: one side may droop. Arms: they may not be able to lift both arms. Speech: words may be slurred or muddled. Time: call 999 straight away, even if the signs go away" loading="lazy"><figcaption>The NHS says to call 999 for any one FAST sign, even if it passes.</figcaption></figure>
 A stroke is when the blood supply to part of the brain is cut off. Every minute counts. Use **FAST**:
 - **Face:** one side may droop, and they may not be able to smile.
 - **Arms:** they may not be able to lift both arms and keep them up.
@@ -63,6 +66,7 @@ The most common one you'll meet is **low blood sugar** (a "hypo"), in someone wi
 
 @item 2q | Someone having a severe allergic reaction
 @todo explain how to help someone who is having a severe allergic reaction.
+!html <figure class="fig"><img src="assets/fig/uk-anaphylaxis.svg" alt="What to do for anaphylaxis: use their adrenaline auto-injector, call 999 and say anaphylaxis, lie them down with legs raised, take out a sting, and use a second auto-injector if no better after 5 minutes. Do not let them stand or walk" loading="lazy"><figcaption>From the NHS anaphylaxis advice. Never let them stand or walk.</figcaption></figure>
 A severe allergic reaction is called **anaphylaxis**. It can follow a food, an insect sting or a medicine, and it can come on within minutes.
 - Signs can include swelling of the throat or tongue, fast or difficult breathing or wheezing, trouble swallowing, a hoarse voice, feeling faint or confused, pale or blue skin and lips, and a raised, itchy rash.
 1. If they have an adrenaline auto-injector, such as an EpiPen, help them use it, following the instructions on it.
@@ -79,6 +83,7 @@ A severe allergic reaction is called **anaphylaxis**. It can follow a food, an i
 
 @item 2r | Someone having a seizure
 @todo explain how to help someone who is having a seizure.
+!html <figure class="fig"><img src="assets/fig/fam-recovery.svg" alt="A person lying on their side in the recovery position: lower arm stretched out with the head resting on it, the back of the other hand under the cheek, the top knee bent so they cannot roll, and the mouth tipped down so fluid can drain" loading="lazy"><figcaption>When the shaking stops, put them in the recovery position.</figcaption></figure>
 In a seizure, a person may suddenly stiffen, fall and shake. It usually stops by itself.
 1. Stay calm. Only move them if they're in danger, such as near a road or a hot stove.
 2. Cushion their head and loosen anything tight around their neck.
