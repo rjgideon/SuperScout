@@ -139,8 +139,8 @@
   function goal(n) {
     var y0 = start(n).y, s = "";
     if (n === 0) s += arrow("M0 " + (y0 - 70) + "V-88", GOAL, true) + tag(0, -98 + 22, "", GOAL) + arrow("M8 " + (y0 - 66) + "q-10 -18 -40 -16", WARN) + tag(-62, y0 - 84, "bow swings left", WARN, "middle");
-    if (n === 1) s += arrow("M-24 " + (y0 - 30) + "H-80", GOAL, true) + arrow("M-24 " + (y0 + 34) + "H-80", GOAL, true) + tag(-55, y0 + 2, "slide left", GOAL);
-    if (n === 2) s += arrow("M24 " + (y0 - 30) + "H80", GOAL, true) + arrow("M24 " + (y0 + 34) + "H80", GOAL, true) + tag(58, y0 + 2, "slide right", GOAL);
+    if (n === 1) s += arrow("M-24 " + (y0 - 50) + "H-78", GOAL, true) + arrow("M-24 " + (y0 + 50) + "H-78", GOAL, true) + tag(-52, y0 + 4, "slide left", GOAL);
+    if (n === 2) s += arrow("M24 " + (y0 - 50) + "H80", GOAL, true) + arrow("M24 " + (y0 + 50) + "H80", GOAL, true) + tag(56, y0 + 4, "slide right", GOAL);
     if (n === 3) s += arrow("M30 " + (y0 - 56) + "A64 64 0 0 1 62 " + (y0 + 6), GOAL, true) + arrow("M-30 " + (y0 + 56) + "A64 64 0 0 1 -62 " + (y0 - 6), GOAL, true) + tag(72, y0 - 40, "spin right", GOAL, "middle");
     if (n === 4) s += '<path d="M-60 -66H60" stroke="' + WARN + '" stroke-width="3" stroke-dasharray="6 4"/>' + tag(0, -72, "stop before this line", WARN);
     if (n === 5) s += arrow("M0 " + (y0 - 70) + "Q0 -86 -48 -74", GOAL, true) + tag(-70, -78 + 36, "turn left", GOAL);
@@ -173,6 +173,7 @@
     mount: function (body, api) {
       var n = 0, score = 0, stage = h("div"), fb = SS.feedback();
       body.appendChild(stage); body.appendChild(fb);
+      function lc(x) { return x.charAt(0) === "J" ? x : x.toLowerCase(); }
       function name(list, k) { return list.filter(function (x) { return x[0] === k; })[0][1]; }
       function round() {
         SS.clear(stage); fb.reset();
@@ -188,7 +189,7 @@
           BOW.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "b-" + s[0], onclick: function () { bow = s[0]; if (t.stern) go(t.stern); else askStern(); } }, h("strong", s[1]), h("span", { style: "display:block;font-size:.9em;color:#4A535C" }, s[2]))); });
         }
         function askStern() {
-          SS.clear(ch); q.textContent = "Bow: " + name(BOW, bow).toLowerCase() + ". Now the stern paddler (back, right side):";
+          SS.clear(ch); q.textContent = "Bow: " + lc(name(BOW, bow)) + ". Now the stern paddler (back, right side):";
           STERN.forEach(function (s) { ch.appendChild(h("button.pl-choice", { type: "button", "data-k": "s-" + s[0], onclick: function () { go(s[0]); } }, h("strong", s[1]), h("span", { style: "display:block;font-size:.9em;color:#4A535C" }, s[2]))); });
         }
         function go(st) {
@@ -203,7 +204,7 @@
             art.innerHTML = lake(n, pose);
             if (++k < steps && !api.fast) setTimeout(tick, 160); else if (k < steps) tick();
           })();
-          var ok = t.test(m), what = "Bow " + name(BOW, bow).toLowerCase() + ", stern " + name(STERN, st).toLowerCase() + ". " + tell(m);
+          var ok = t.test(m), what = "Bow " + lc(name(BOW, bow)) + ", stern " + lc(name(STERN, st)) + ". " + tell(m);
           if (ok) {
             if (tries === 1) score++;
             fb.say(true, what + " " + t.why);
