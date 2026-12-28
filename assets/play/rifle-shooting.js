@@ -123,7 +123,7 @@
     s += "</g>";
     if (t.kind === "open") {
       s += '<rect x="' + (post[0] - 6) + '" y="' + post[1] + '" width="12" height="140" fill="#1B1F1D"/>';
-      s += '<path d="M-150 0H-14V34H14V0H150V100H-150Z" fill="#2B3238" opacity=".93"/>';
+      s += '<path d="M-150 0H-14V34H14V0H150V100H-150Z" fill="#2B3238"/>';
     } else {
       s += '<path d="M-150 -120H150V100H-150ZM0 -88A88 88 0 1 0 0.1 -88Z" fill="#1B1F1D" fill-rule="evenodd" opacity=".9"/>';
       s += '<circle r="30" fill="none" stroke="#2B3238" stroke-width="7"/><path d="M-150 -2H-30M30 -2H150" stroke="#2B3238" stroke-width="3" opacity=".5"/>';
@@ -247,7 +247,7 @@
       }
       me.shoot = function (aim) {
         var p = [aim[0] + (Math.random() - 0.5) * 3, aim[1] + (Math.random() - 0.5) * 3], sc = ringScore(p);
-        shots.push(p); total += sc; squeezing = false; pressure = 0; breakAt = 0.8 + Math.random() * 0.2;
+        shots.push(p); total += sc; squeezing = false; pressure = 0; held = 0; breakAt = 0.8 + Math.random() * 0.2; me.pause = Date.now() + 1500;
         state = "breathe"; breathe.textContent = "Breathe out and hold";
         fb.say(sc >= 9 ? true : null, "Shot " + shots.length + ": " + sc + "." + (me.why ? " " + me.why : ""));
         art.innerHTML = rangeArt([0, 0], shots, false);
@@ -266,6 +266,7 @@
         bar.firstChild.style.width = Math.min(100, held / 10 * 100) + "%"; bar.className = "pl-mbar" + (state === "hold" && held > 8 ? " low" : "");
         tbar.firstChild.style.width = Math.min(100, pressure / breakAt * 100) + "%";
         info.textContent = shots.length >= 5 ? "" : state === "breathe" ? "Breathing: the sights rise and fall." : held < 1.5 ? "Breathing out. Let the sights settle." : held < 8 ? "Steady. Squeeze now." : "Too long. Breathe again.";
+        if (me.pause && now < me.pause) { setTimeout(tick, 40); return; }
         if (pressure >= breakAt) {
           me.why = state === "breathe" ? "It broke while you were breathing, so the sights were moving up and down." : held > 8 ? "You held your breath too long, and the wobble came back." : held < 1.5 ? "The sights hadn't settled yet." : "";
           me.shoot(aim);
