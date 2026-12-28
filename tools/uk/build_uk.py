@@ -202,7 +202,10 @@ def guide(r, prev, nxt):
                             'Always work from the official badge page on scouts.org.uk, and with the %s leaders, who decide when each part is done.' % sec[1])
     if sec[0] == 'explorers':
         page = page.replace(' Merit Badge Study Guide | ', ' Explorers %s Study Guide | ' % ('Award' if ex.get('award') else 'Badge'), 1)
-        if not ex.get('award'):
+        if ex.get('staged'):
+            page = page.replace('merit badge in Scouts BSA', 'staged badge in the UK, at the level most Explorers work on', 1)
+            page = page.replace(' Explorers Badge Study Guide | ', ' Staged Badge Study Guide | ', 1)
+        elif not ex.get('award'):
             page = page.replace('merit badge in Scouts BSA', 'activity badge for Explorers (ages 14 to 18) in the UK', 1)
         page = page.replace('<a href="index.html#badges">Merit badges</a>', '<a href="explorers.html">Explorers</a>', 1)
         page = page.replace('<a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a>', '<a class="btn btn-outline btn-small" href="explorers.html">All Explorers guides</a>', 1)
@@ -322,7 +325,7 @@ def activities(badges, topics, info):
 
 def card(r):
     c = B.card(r)
-    if r['sec'] == 'explorers' and not EXTRA[r['key']].get('award') and any(len(s['items']) == 5 for s in r['sections']):
+    if r['sec'] == 'explorers' and not EXTRA[r['key']].get('award') and not EXTRA[r['key']].get('staged') and any(len(s['items']) == 5 for s in r['sections']):
         must = len(r['sections']) > 1
         c = re.sub(r'<p class="facts">\d+ requirements?', '<p class="facts">%s 3 of 5' % ('A must-do, then choose' if must else 'Choose'), c, count=1)
     elif r['sec'] == 'explorers':
@@ -352,7 +355,7 @@ SECTION_TEXT = {
 def section_page(sec, badges, staged):
     key, name, ages, page, one, group, official = sec
     allmine = [r for r in badges if r['sec'] == key]
-    mine = [r for r in allmine if not EXTRA[r['key']].get('award')]
+    mine = [r for r in allmine if not EXTRA[r['key']].get('award') and not EXTRA[r['key']].get('staged')]
     awards = [r for r in allmine if EXTRA[r['key']].get('award')]
     kid, adult = SECTION_TEXT[key]
     young = key in YOUNG
@@ -384,11 +387,11 @@ def section_page(sec, badges, staged):
     if awards:
         o.append('<h2 id="awards">%s awards</h2>\n<p class="sub">Challenge awards come from the things a %s does over time with the %s. Earning them, plus some activity badges, leads to the top award.</p>\n<div class="grid">\n%s\n</div>' % (name, one, group, '\n'.join(card(r) for r in sorted(awards, key=lambda r: (EXTRA[r['key']]['award'] != 'top', r['title'])))))
     if staged and key == 'explorers':
-        o.append('<h2 id="staged">Staged badges</h2>\n<p class="sub">Staged badges run across every section, and Explorers count towards them too. Our guides cover the earlier stages so far, up to stage 4 or 5. Start with the stage you\'ve reached, and check the later stages on scouts.org.uk.</p>\n<ul class="staged-list">%s</ul>' % (
-            ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">%s %s</span></li>' % (r['file'], r['title'], 'stage' if EXTRA[r['key']]['staged'].isdigit() else 'stages', EXTRA[r['key']]['staged']) for r in staged if not EXTRA[r['key']].get('young'))))
+        o.append('<h2 id="staged">Staged badges</h2>\n<p class="sub">Staged badges run across every section, and Explorers count towards them too. Most Explorers work on the later stages, so those come first. Each later-stage guide links back to the earlier stages it builds on.</p>\n<ul class="staged-list">%s</ul>' % (
+            ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">%s %s</span></li>' % (r['file'], r['title'], 'stage' if EXTRA[r['key']]['staged'].isdigit() else 'stages', EXTRA[r['key']]['staged']) for r in sorted([r for r in staged if not EXTRA[r['key']].get('young')], key=lambda r: (r['sec'] != 'explorers', r['title'])))))
     elif staged:
         o.append('<h2 id="staged">Staged badges</h2>\n<p class="sub">Staged badges run across every section, so a %s can earn the same badge as a Scout, starting at stage 1. These guides are written for older Scouts, so read them with your %s. Pick the stage that fits, not the section.</p>\n<ul class="staged-list">%s</ul>' % (
-            one, one, ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">%s %s</span></li>' % (r['file'], r['title'], 'stage' if EXTRA[r['key']]['staged'].isdigit() else 'stages', EXTRA[r['key']]['staged']) for r in staged)))
+            one, one, ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">%s %s</span></li>' % (r['file'], r['title'], 'stage' if EXTRA[r['key']]['staged'].isdigit() else 'stages', EXTRA[r['key']]['staged']) for r in staged if r['sec'] != 'explorers')))
     o.append('</div></section>\n</main>')
     o.append(foot())
     return '\n'.join(o)

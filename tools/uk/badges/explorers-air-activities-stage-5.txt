@@ -1,0 +1,48 @@
+@badge explorers-air-activities-stage-5 | Air Activities (stage 5) | The top stage of Air Activities: air traffic control, flaps, slots and slats, a model of part of an aircraft, and four topics of your choice.
+@uksection explorers
+@staged 5
+@icon <path d="M12 3c.9 0 1.4 1 1.4 2.4V10l7.6 4.4v2l-7.6-2.2v4.1l2.2 1.6v1.6L12 20.6l-3.6.9v-1.6l2.2-1.6v-4.1L3 16.4v-2L10.6 10V5.4C10.6 4 11.1 3 12 3z"/>
+@version Follows the Air Activities staged badge page for stage 5 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem outdoors
+@card Air traffic control, high-lift devices, a working model, and four choices from climate to runway lights.
+@official https://www.scouts.org.uk/staged-badges/air-activities/stage-5
+@intro **Build on stage 4.** This page assumes you know the four forces and the controls of an aircraft, from our [Air Activities stages 3 and 4 guide](air-activities.html).
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section 1 | Stage 5 | Four parts, the last one with choices.
+
+@item 1 | Air traffic control
+@todo find out about the types of air traffic control service at airfields and airports, and how a small local airfield differs from a large international airport.
+- **Aerodrome control** (the tower) looks after aircraft on and near the runway and in the circuit around the airfield.
+- **Approach control** handles aircraft climbing away and coming in to land.
+- **Area control**, also called en route, looks after aircraft in the cruise between airports. In the UK, NATS runs this.
+- **Flight information service** gives information, not instructions, mostly to pilots in uncontrolled airspace.
+At a big international airport, all of these work together, with radar and separate controllers. A small airfield may have no controllers at all: just a radio operator passing on information, or pilots telling each other where they are.
+!play uk-ex-air5-atc
+@src SKYbrary: how air traffic control works | https://skybrary.aero/articles/how-air-traffic-control-works
+
+@item 2 | Flaps, slots and slats
+@todo explain why aircraft have flaps, slots and slats, and how each works.
+These are **high-lift devices**. They let a wing make more lift at low speed, for take-off and landing, so the wing can be smaller and more efficient in the cruise.
+- **Flaps** are on the back (trailing) edge. They slide out and down, making the wing more curved and often bigger, which adds lift and drag.
+- **Slats** are on the front (leading) edge. They move forward, leaving a gap.
+- A **slot** is that gap. Air flows through it and over the top of the wing, keeping the airflow smooth at a higher angle of attack, so the wing stalls later.
+@q Why not keep the flaps out all the time?
+@a They add drag, which costs fuel in the cruise. They're used for take-off, approach and landing.
+@src SKYbrary: high lift devices | https://skybrary.aero/articles/high-lift-devices
+
+@item 3 | Build a model
+@todo design and build a model of part of an aircraft and explain how it helps the plane fly, such as a cockpit control panel or a wing with flaps.
+- A card wing with a moving flap, held in front of a fan, shows lift change as the flap moves.
+@show
+- Explain your model to your Unit in two minutes.
+
+@item 4 | Four of eight choices
+@todo complete any four of: aviation and climate change; a new aviation technology or your own invention; emergency procedures for one aircraft; a major flight path near you; a new air activity or skill in one you do; runway markings and light and pyrotechnic signals; types of airspace; or a team flight simulation.
+On airspace: UK controlled airspace is Classes A, C, D and E, where pilots usually need a clearance from air traffic control. Class G is uncontrolled. There are also danger areas, and prohibited and restricted areas.
+- For the team simulation, give everyone a role: pilot, co-pilot, air traffic control, air marshal and ground crew.
+- The official page lists RAF resources and Scout takeover days that can help.
+!never go near an airfield, runway or aircraft without a leader and permission from the airfield.
+@src UK Civil Aviation Authority: controlled airspace | https://infringements.caa.co.uk/tutorial/controlled-airspace/
+@src Scouts: Air Activities stage 5 | https://www.scouts.org.uk/staged-badges/air-activities/stage-5

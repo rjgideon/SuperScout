@@ -1,0 +1,98 @@
+@badge explorers-nautical-skills-stages-5-6 | Nautical Skills (stages 5 and 6) | The top stages of Nautical Skills: a water activity to a safe standard, rescue, rules of the road, knots and rope, expeditions afloat, weather, distress signals and caring for your craft.
+@uksection explorers
+@staged 5-6
+@icon <path d="M12 3v15M8.5 6.5h7"/><circle cx="12" cy="4.5" r="1.5"/><path d="M5 12.5c0 4.5 3.2 7.5 7 7.5s7-3 7-7.5M3.5 14l1.5-1.5 1.5 1.5M17.5 14l1.5-1.5 1.5 1.5"/>
+@version Follows the Nautical Skills staged badge pages for stages 5 and 6 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Safe on the water, rescue drills, rules of the road, knots, expeditions afloat, Mayday and maintenance.
+@official https://www.scouts.org.uk/staged-badges/nautical-skills/
+@notice **Learn this on the water with your leaders.** Every activity afloat needs a leader with the right permit, buoyancy aids and safety cover. This page helps you prepare.
+@notice **Check the stage 5 list.** When we checked, the stage 5 page showed one list of eleven parts without saying which stage they belong to. Ask your leader to confirm the stage 5 requirements before you start.
+@intro **Build on stages 3 and 4.** Our [Nautical Skills guide](nautical-skills.html) covers the earlier stages, including the knots.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section s5 | Stage 5 | Eleven parts, as shown on the stage 5 page.
+
+@item 5-1 | Skill in one water activity
+@todo develop skill in one water-based activity so you can handle the craft safely. A personal permit or a national governing body award can show this.
+
+@item 5-2 | A simple rescue
+@todo show how you'd use your craft to recover someone from the water in a simple rescue exercise.
+- Approach carefully, keep control of your own craft, and talk to the person all the time.
+!911 if anyone in the water is in trouble, and ask for the Coastguard at the coast.
+
+@item 5-3 | Pilotage, lights, sound signals, tides
+@todo show you know about pilotage, navigation lights, sound signals, tides, currents and eddies, as they apply to your local water.
+Basic sound signals with short blasts:
+|Signal|Means|
+|One short|I'm turning to starboard (right)|
+|Two short|I'm turning to port (left)|
+|Three short|My engines are going astern|
+|Five or more short|I'm not sure what you're doing|
+!play uk-ex-naut-rules
+
+@item 5-4 | Knots
+@todo tie a figure of eight, clove hitch, and round turn and two half hitches, plus a sheet bend, rolling hitch and bowline, and describe their uses.
+Most of these are in our [Nautical Skills guide](nautical-skills.html) and our knot pages.
+
+@item 5-5 | Ropes
+@todo explain the types of rope used in water activities, their pros and cons, and how to care for them.
+- Natural fibre ropes rot if stored wet. Most modern ropes are synthetic: nylon stretches, polyester stretches little, and polypropylene floats.
+- Rinse in fresh water after salt water, dry before storing, and keep out of strong sun.
+
+@item 5-6 | One extra skill
+@todo make a rope fender or decorative rope work, or show three Bosun's pipe calls other than the Still and Carry on, or hoist the colours for a ceremony.
+
+@item 5-7 | A day afloat
+@todo plan and take part in a one-day expedition or exercise afloat with others.
+
+@item 5-8 | Talking between boats
+@todo learn how different boats communicate with each other where you are.
+- Sound signals, hand signals, flags and marine VHF radio.
+
+@item 5-9 | Helm or cox
+@todo take the helm or cox role, or help prepare a team for a competition.
+
+@item 5-10 | Weather
+@todo learn where to get local forecasts, why they matter, and the signs of changing weather.
+- Look for the inshore waters forecast and any local forecasts your club uses. Watch for building cloud, a rising wind and changes in the sea state.
+
+@item 5-11 | Cold and hypothermia
+@todo learn how to protect against cold, and how to recognise and treat hypothermia.
+- Hypothermia is covered in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html).
+@src Scouts: Nautical Skills stage 5 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-5
+
+@section s6 | Stage 6 | Six parts, with an overnight expedition.
+
+@item 6-1 | A second water activity
+@todo build your skills in one water activity until you can handle the craft safely. If you did stage 5, choose a different activity.
+
+@item 6-2 | Distress signals and VHF
+@todo learn about flares, distress signals and marine VHF radio, and when to use each.
+- **Mayday** is for grave and immediate danger, such as fire, sinking or someone overboard. **Pan-pan** is for a serious problem with no immediate danger to life, such as a breakdown.
+- Channel 16 is the emergency channel on VHF, listened to by the Coastguard and nearby boats.
+- A Mayday call: "Mayday" three times, your boat's name, then your position, what's wrong and how many people are on board.
+- Using a VHF radio needs an operator's licence; learn on a course.
+!play uk-ex-naut-mayday
+@src RYA: Maydays and Pan-Pan | https://www.rya.org.uk/blog/maydays-and-pan-pan
+
+@item 6-3 | Access and mooring
+@todo learn about and explain access and mooring issues for your chosen activity.
+
+@item 6-4 | Rules of the road
+@todo learn about the nautical rules of the road: passing other craft, the International Regulations for Preventing Collisions at Sea, light and sound signals, and using channels.
+- Every boat must keep a proper **lookout**.
+- **Head-on:** both boats turn to starboard, so they pass port side to port side.
+- **Crossing:** a powered boat that has another on its starboard side gives way.
+- **Overtaking:** the boat overtaking keeps clear.
+- Power usually gives way to sail. Small boats must not get in the way of big ships that can only use a narrow channel.
+- Ask your instructor to go through the full rules: there are exceptions.
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+
+@item 6-5 | Maintenance
+@todo show you understand your craft's maintenance needs, and do simple repairs over three months.
+
+@item 6-6 | Overnight expedition
+@todo plan and take part in an overnight expedition afloat with others, with at least six hours underway.
+@src Scouts: Nautical Skills stage 6 | https://www.scouts.org.uk/staged-badges/nautical-skills/stage-6

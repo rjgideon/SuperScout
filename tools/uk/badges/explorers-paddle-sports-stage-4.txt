@@ -1,0 +1,37 @@
+@badge explorers-paddle-sports-stage-4 | Paddle Sports (stage 4) | The top stage of Paddle Sports: paddle two disciplines and try two new activities, or gain two British Canoeing Personal Performance Awards.
+@uksection explorers
+@staged 4
+@icon <path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2-1.5 4.5-1.5S19 17 21 17"/><path d="M5 13.5c3 1.5 11 1.5 14 0"/><path d="M15 4l-6 13M14 3.5l2 1-1.2 2.6-2-1zM8 17.5l2 1"/>
+@version Follows the Paddle Sports staged badge page for stage 4 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Two disciplines and two new activities, or two British Canoeing awards.
+@official https://www.scouts.org.uk/staged-badges/paddle-sports/stage-4
+@notice **On the water, always with a qualified leader.** Every session needs a leader with the right permit, a buoyancy aid and the right kit. This page helps you choose and prepare.
+@intro **Finish stage 3 first.** The official page says you need to have done all of stage 3. Our [Paddle Sports guide](paddle-sports.html) covers stages 1 to 3.
+@intro **There are two ways to do stage 4.** Choose one: option 1 is about range, option 2 is about British Canoeing awards.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section 1 | Option 1 | Two disciplines and two new activities.
+
+@item 1-1 | Paddle two disciplines
+@todo choose two disciplines and paddle at least 200 m in each.
+The official list is: crew (boats for two or four, like K2, K4, C2 or OC2), flat water, white water, touring, short boat and ergo (a paddling machine).
+- Pick ones that stretch you. A crew boat teaches timing; white water teaches reading the river.
+!play uk-ex-ps4-match
+
+@item 1-2 | Try two new activities
+@todo take part in at least two activities you haven't done before, from freestyle, marathon, polo, slalom, sprint, surf, time trial and wild water.
+- Ask your leader which can be run locally. Many clubs run taster sessions.
+@discuss which new activity surprised you most?
+
+@section 2 | Option 2 | Two British Canoeing awards.
+
+@item 2 | Gain two Personal Performance Awards
+@todo gain two British Canoeing Personal Performance Awards from the official list.
+The official list has twelve, including the Canoe, Touring, White Water, Sea Kayak, Surf Kayak and SUP Sheltered Water Awards, and Explore awards for polo, racing, slalom and wild water racing. Check the official page for the full list.
+- These are run by qualified coaches at clubs and centres, and usually involve training and an assessment day.
+- Talk to your leader first: they may know a club or centre that works with Scouts.
+!911 if someone is in trouble on the water, and ask for the Coastguard at the coast. Reach or throw, don't go in.
+@src British Canoeing Awarding Body: Personal Performance Awards | https://britishcanoeingawarding.org.uk/personal-performance-awards/
+@src Scouts: Paddle Sports stage 4 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-4

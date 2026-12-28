@@ -1,0 +1,40 @@
+@badge explorers-digital-maker-stage-5 | Digital Maker (stage 5) | The top stage of Digital Maker: find a real problem, then design, build, test and improve a digital solution, and share how others can make it.
+@uksection explorers
+@staged 5
+@icon <rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5M9.5 10.5l-2 1.5 2 1.5M14.5 10.5l2 1.5-2 1.5"/>
+@version Follows the Digital Maker staged badge page for stage 5 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem creative
+@card Solve a real problem with a digital project, then share a guide so others can build it too.
+@official https://www.scouts.org.uk/staged-badges/digital-maker/stage-5
+@intro **Stage 5 is one big project.** You bring together the coding, electronics and design skills from earlier stages to fix something real, near you or in the wider world. If you need a refresher, see our [Digital Maker stages 3 and 4 guide](digital-maker.html).
+@intro **Pick a problem you care about.** A real user makes the project better, because you can test with them.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section 1 | Make it | From problem to working solution.
+
+@item 1 | Find a real problem and solve it
+@todo identify a real problem, local or global, then design, build, test and improve a solution, choosing suitable software, devices, components and materials.
+## Find the problem
+- Ask people. A sports club, a care home, a teacher, your own Unit: what would make their day easier?
+- Write the problem in one sentence: who has it, and what goes wrong.
+## Design
+- Sketch ideas and pick one. Decide what it must do, and what would be nice to have.
+- Choose tools that fit: a micro:bit or Raspberry Pi, an app builder, a website, sensors, a 3D printed case.
+## Build, test, improve
+- Build the simplest version that works, then test it with the people who have the problem.
+- Write down what went wrong and fix it. Repeat. Two or three rounds is normal.
+!play uk-ex-dm5-cycle
+@show
+- Keep a project log with photos at each round: what you changed and why.
+@discuss what would you change if you had another month?
+@src Scouts: Digital Maker stage 5 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-5
+
+@item 2 | Share how to make it
+@todo create and share a digital resource that lets someone with little knowledge recreate your project, or meet people who could benefit and explain how you made it and how it helps them.
+The official page suggests a video or series of videos, an online document that can be printed, a tutorial site entry, or a blog post.
+- Write for a beginner: list parts and costs, then one step at a time, with a picture for each.
+- Ask someone to follow it without your help. Where they get stuck, rewrite that step.
+- Before you post anything online, check with your leader and parent or carer, and leave out personal details like your address or school.
+- The official page suggests entering **Coolest Projects**, run by the Raspberry Pi Foundation, which is free.
+@src Raspberry Pi Foundation: Coolest Projects | https://coolestprojects.org/

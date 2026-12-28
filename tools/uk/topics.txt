@@ -179,6 +179,13 @@ explorers-try-new-things: team
 explorers-camper: camping food
 explorers-joining-in: world
 explorers-youshape: team
+explorers-emergency-aid-stage-5: aid
+explorers-navigator-stage-5: maps hiking
+explorers-digital-maker-stage-5: digital science
+explorers-musician-stage-5: arts
+explorers-paddle-sports-stage-4: water
+explorers-air-activities-stage-5: air
+explorers-nautical-skills-stages-5-6: water knots
 explorers-earth-tribe: nature world
 explorers-explorer-belt: world hiking
 explorers-membership: world

@@ -1,0 +1,95 @@
+@badge explorers-emergency-aid-stage-5 | Emergency Aid (stage 5) | The top stage of Emergency Aid: everything from stages 3 and 4, plus how to help someone having a stroke, a diabetic emergency, a severe allergic reaction or a seizure.
+@uksection explorers
+@staged 5
+@icon <path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6z"/>
+@version Follows the Emergency Aid staged badge page for stage 5 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills active
+@card Eighteen emergencies, from calling 999 to stroke, anaphylaxis and seizures, after a proper first aid course.
+@official https://www.scouts.org.uk/staged-badges/emergency-aid/stage-5
+@notice **This page is no substitute for first aid training.** Stage 5 needs a formal first aid course from a recognised provider. Use this page to prepare and to revise afterwards, and practise the hands-on skills at the course.
+@intro **Stage 5 is the full set.** It has the same call-999 part and the fourteen conditions from stages 3 and 4, then adds four more: stroke, diabetic emergency, severe allergic reaction and seizure. The earlier fourteen are covered in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html), so this page points there and spends its time on the new four.
+@intro **Training comes first.** The official page asks for formal training from a recognised provider, such as the British Red Cross or St John Ambulance, lasting around six to eight hours. If you already hold a first aid award from a recognised provider that covers the same ground, you get the badge automatically.
+@intro **It counts twice.** The official page says stage 5 goes further than First Response, and Young Leaders can take it instead of Module K, the First Aid Master Class.
+@intro **First, keep yourself safe.** Look for danger before you go near anyone. If you have a disability or health condition, talk to your leader: the official page says the requirements can be adapted.
+
+@section 1 | The course and the first fourteen | Calling 999, and the conditions from stages 3 and 4.
+
+@item 1 | Explain how to call 999
+@todo explain to your leader or another adult how you would call 999.
+Say which service, **where you are**, **what has happened** and a number to call back on, then do what the call handler says. 112 works too. Our [stages 3 and 4 guide](emergency-aid.html) has the full six steps and a practice call.
+!911 if someone is badly hurt, won't wake up or can't breathe properly.
+@src Scouts: Emergency Aid stage 5 | https://www.scouts.org.uk/staged-badges/emergency-aid/stage-5
+
+@item 2a-2n | The fourteen conditions from stages 3 and 4
+@todo explain how to help someone who is unconscious, unconscious and not breathing, bleeding, burnt, has heat exhaustion or hypothermia, is choking, or is having an asthma attack or heart attack; and someone with a head injury, suspected spinal injury, broken bone, sprain or strain, or meningitis.
+These are all in our [Emergency Aid stages 3 and 4 guide](emergency-aid.html), with activities for CPR, choking and the recovery position. Revise them there, then come back for the four below.
+- At Explorer age you're more likely to be the first person on the scene on a hike or a night out, so practise saying each one out loud: what you'd see, and what you'd do first.
+@show
+- Ask a friend to read out a condition at random, and talk through what you'd do in under a minute.
+@src Scouts: Emergency Aid stage 5 | https://www.scouts.org.uk/staged-badges/emergency-aid/stage-5
+
+@section 2 | The four new conditions | Stroke, diabetic emergency, severe allergic reaction and seizure.
+
+@item 2o | Someone having a stroke
+@todo explain how to help someone who is having a stroke.
+A stroke is when the blood supply to part of the brain is cut off. Every minute counts. Use **FAST**:
+- **Face:** one side may droop, and they may not be able to smile.
+- **Arms:** they may not be able to lift both arms and keep them up.
+- **Speech:** their words may be slurred, or they may seem confused.
+- **Time:** call 999 straight away if you see any of these.
+1. Call 999 and say you think it's a stroke. Note the time the signs started: the hospital will want to know.
+2. Keep them comfortable and stay with them. Don't give them anything to eat or drink.
+3. If they become unresponsive, check their breathing and be ready to start CPR.
+- The NHS says to call 999 even if the signs go away after a few minutes.
+!911 at once if you notice any FAST sign, even if it seems to pass.
+!play uk-ex-ea5-match
+@q Grandad's face droops on one side, then looks normal again after two minutes. Call 999?
+@a Yes. The NHS says to call 999 even if the signs stop. It can be a warning of a bigger stroke.
+@src NHS: stroke symptoms | https://www.nhs.uk/conditions/stroke/symptoms/
+
+@item 2p | Someone having a diabetic emergency
+@todo explain how to help someone who is experiencing a diabetic emergency.
+The most common one you'll meet is **low blood sugar** (a "hypo"), in someone with diabetes. It can come on quickly, after exercise or a missed meal.
+- Signs can include sweating, clammy skin, feeling faint, and drowsiness or confusion. They may seem drunk or act out of character.
+1. Help them sit down and rest.
+2. Give them something sugary: a non-diet fizzy drink, fruit juice or sweets. Diet drinks have no sugar, so they won't help.
+3. Reassure them. If they get better, give them more sugary food. Many people with diabetes carry glucose tablets or a gel and know what they need: ask them.
+4. If they don't improve, call 999.
+- Never give food or drink to someone who isn't fully awake, as they could choke. If they become unresponsive, call 999 and put them in the recovery position if they're breathing.
+@q Your friend with diabetes goes pale and shaky after a long walk. She has a diet cola. Is it the right drink?
+@a No. Diet drinks have no sugar. Give a normal sugary drink, juice or sweets instead.
+@src British Red Cross: diabetic emergency | https://www.redcross.org.uk/first-aid/learn-first-aid/diabetic-emergency
+
+@item 2q | Someone having a severe allergic reaction
+@todo explain how to help someone who is having a severe allergic reaction.
+A severe allergic reaction is called **anaphylaxis**. It can follow a food, an insect sting or a medicine, and it can come on within minutes.
+- Signs can include swelling of the throat or tongue, fast or difficult breathing or wheezing, trouble swallowing, a hoarse voice, feeling faint or confused, pale or blue skin and lips, and a raised, itchy rash.
+1. If they have an adrenaline auto-injector, such as an EpiPen, help them use it, following the instructions on it.
+2. Call 999 and say you think it's anaphylaxis.
+3. Help them lie down with their legs raised. If breathing is hard, they can sit up slowly instead.
+4. If it was a sting and the sting is still in the skin, remove it.
+5. If they're no better after 5 minutes, use a second auto-injector if there is one.
+- Don't let them stand up or walk, even if they feel better.
+- If someone in your Unit carries an auto-injector, ask them or their parent to show you where they keep it before a trip.
+!911 for any suspected anaphylaxis, even after the auto-injector works.
+@q The adrenaline worked and Sam feels fine. Can he walk to the minibus?
+@a No. The NHS says not to stand or walk, even if they feel better. Keep him lying down and wait for the ambulance.
+@src NHS: anaphylaxis | https://www.nhs.uk/conditions/anaphylaxis/
+
+@item 2r | Someone having a seizure
+@todo explain how to help someone who is having a seizure.
+In a seizure, a person may suddenly stiffen, fall and shake. It usually stops by itself.
+1. Stay calm. Only move them if they're in danger, such as near a road or a hot stove.
+2. Cushion their head and loosen anything tight around their neck.
+3. Note the time it started.
+4. When the shaking stops, put them in the recovery position. Stay with them and talk calmly until they've fully recovered.
+- **Don't** put anything in their mouth, including your fingers, and don't hold them down.
+- **Don't** give them food or drink until they've fully recovered.
+- If they're in a wheelchair, put the brakes on, leave the seatbelt on, and support their head.
+Call 999 if it's their first seizure, it lasts longer than is usual for them or more than 5 minutes if you don't know, they don't come round, they have more seizures, they're badly hurt, or they have trouble breathing afterwards.
+@q Is it true that you should put something in someone's mouth so they don't swallow their tongue?
+@a No. That's a myth. Never put anything in their mouth: you could hurt them or get bitten.
+!play uk-ex-ea5-quiz
+@src NHS: what to do if someone has a seizure | https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit
+@src British Red Cross: find a first aid course | https://www.redcross.org.uk/first-aid

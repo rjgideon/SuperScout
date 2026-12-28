@@ -1,0 +1,41 @@
+@badge explorers-musician-stage-5 | Musician (stage 5) | The top stage of Musician: Grade 5 standard, a public performance of three types of piece, and knowing your instrument, its music and its musicians.
+@uksection explorers
+@staged 5
+@icon <path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M9 9.5l10-2"/>
+@version Follows the Musician staged badge page for stage 5 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Play or sing at Grade 5 standard, perform three types of piece in public, and talk about your music.
+@official https://www.scouts.org.uk/staged-badges/musician/stage-5
+@intro **Your voice counts as an instrument.** Everything here works for singers too.
+@intro **You don't need an exam certificate.** The official page asks for Grade 5 standard, set by ABRSM or a similar board. Your music teacher can say whether you're there. Earlier stages are in our [Musician guide](musician.html).
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section 1 | Stage 5 | Skill, performance, knowledge and interest.
+
+@item 1 | Skill: Grade 5 standard
+@todo reach Grade 5 standard on your instrument or voice, as set by ABRSM or a similar board.
+UK music grades run from 1 to 8. Grade 5 is a solid middle level. Other boards, like Trinity College London, have their own grades at a similar level.
+- If you plan to go beyond Grade 5 with ABRSM, note that ABRSM asks for Grade 5 Music Theory (or an accepted alternative) before Grade 6 practical exams.
+@src My Music Theory: ABRSM exams explained | https://mymusictheory.com/exam-boards/abrsm/
+
+@item 2 | Performance: three types, in public
+@todo sing or play three different types of song or tune in a public performance: one solo, and one with other musicians.
+- Pick three contrasting types, for example a classical piece, a folk tune and a pop song.
+- At least one must be a **solo**, and at least one with **other musicians**.
+- It must be public, such as a group show, school concert or a service.
+!play uk-ex-mus5-plan
+@show
+- Make a running order with timings, and rehearse it the whole way through at least once.
+
+@item 3 | Knowledge
+@todo show exercises you use to practise, talk about your instrument and why you enjoy it, and name well-known pieces and musicians linked to your instrument.
+- **Exercises:** scales, arpeggios, breathing or warm-ups. Show what each one helps with.
+- **Your instrument:** how it makes its sound, and why you chose it.
+- **Pieces and musicians:** name several famous pieces and players or singers for your instrument, from different times or styles.
+@discuss which musician for your instrument would you most like to see live, and why?
+
+@item 4 | Interest
+@todo talk about your own musical interests: what you listen to most, and how it compares with what you play or sing.
+@discuss is the music you listen to like the music you play? What would you love to learn to play?
+@src Scouts: Musician stage 5 | https://www.scouts.org.uk/staged-badges/musician/stage-5

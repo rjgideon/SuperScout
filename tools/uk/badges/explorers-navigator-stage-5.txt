@@ -1,0 +1,75 @@
+@badge explorers-navigator-stage-5 | Navigator (stage 5) | The top stage of Navigator: legs with map and compass, with compass alone and with map alone, two sketch maps, three orienteering courses, and a full route plan for a 20 km hill walk.
+@uksection explorers
+@staged 5
+@icon <circle cx="12" cy="12" r="9"/><path d="M12 5.5l2.2 6.5L12 18.5 9.8 12z"/><path d="M12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21"/>
+@version Follows the Navigator staged badge page for stage 5 on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Navigate legs by map and compass, compass only and map only, orienteer, and plan a 20 km hill route.
+@official https://www.scouts.org.uk/staged-badges/navigator/stage-5
+@notice **What reading can't do for you.** Every leg and course here happens on the ground, with an adult who has set and checked the course. Hill routes in Terrain One or Two need leaders with the right permits.
+@intro **Start from stage 4.** Stage 5 assumes you can take a bearing, set the map, read contours and use a romer. If any of that is shaky, go back to our [Navigator stages 3 and 4 guide](navigator.html).
+@intro **The standard is high.** The official page says the map and compass course should be done to the standard of Mountain Training's Hill and Moorland Leader award. You don't need the award, but its syllabus shows the level.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
+
+@section 1 | On the ground | Legs, sketch maps and orienteering.
+
+@item 1 | Navigate six legs with map and compass
+@todo using a 1:25 000 OS map and a compass, navigate a course of at least six legs.
+A leg is one stretch from one point to the next. At this level, the skill is choosing **how** to get there, not only which way.
+- **Plan each leg:** measure the distance, take the bearing, and look at the ground in between on the map.
+- **Pick an attack point:** an easy feature near a hard-to-find target. Navigate carefully only for the last short stretch.
+- **Use a handrail:** a wall, stream or path you can follow most of the way.
+- **Aim off:** if the target is on a line feature like a stream, aim deliberately to one side, so you know which way to turn when you hit it.
+- **Tick off features** as you pass them, so you always know where you are.
+!play uk-ex-nav5-skills
+@src Mountain Training: Hill and Moorland Leader | https://www.mountain-training.org/qualifications/walking/hill-and-moorland-leader
+@src Scouts: Navigator stage 5 | https://www.scouts.org.uk/staged-badges/navigator/stage-5
+
+@item 2 | Four legs with compass and pacing only
+@todo using only a compass and pacing, navigate a course of at least four legs.
+- **Know your pacing:** count double paces (every time your left foot lands) over a measured 100 m on flat ground, then on a slope. Most people take more paces uphill.
+- Follow the bearing by picking a mark on the line, walking to it, then picking the next.
+- Keep count with a tally, or by moving a bead or knot each 100 m.
+@show
+- Measure your double paces per 100 m on flat ground, uphill and downhill, and write them on a card in your compass case.
+
+@item 3 | Four legs with a map only
+@todo using only a map, navigate a course of at least four legs.
+Without a compass, set the map by lining up features on the map with the real ones. Use handrails and the shape of the land to check you're on track.
+@discuss which features were most useful when you had no compass: paths, walls, streams or the shape of the land?
+
+@item 4 | Two sketch maps
+@todo make two sketch maps, one of an urban and one of a rural setting, that would let a stranger travel between two points.
+- Show only what helps: the route, junctions, and landmarks that are easy to spot.
+- Add north, a rough scale or distances, and a key.
+- **Test it:** give it to someone who doesn't know the way and see if they get there.
+
+@item 5 | Three orienteering courses
+@todo complete at least three different orienteering courses in a reasonable time.
+Orienteering events in Britain use colour-coded courses. Light Green and above need you to read contours, and Brown or Black courses are for very fit, skilled navigators, usually 16 and over. Ask your leader which suits you, and try a local club event.
+@src Edinburgh Southern Orienteering Club: course lengths and difficulty | https://www.esoc.org.uk/info/course-lengths-and-difficulty
+
+@section 2 | Planning a hill day | The route plan, and what to wear and carry.
+
+@item 6 | A route plan for 20 km
+@todo complete a full route plan for a 20 km hill walking route, set by an appropriate adult.
+The official page says the route should be in **Terrain One or Terrain Two**. Scouts' rules define Terrain One as ground between 500 m and 800 m above sea level, or more than 30 minutes but less than three hours from help. Terrain Two is over 800 m, more than three hours from help, or has steep or rocky ground where a slip could cause a fall.
+A good route plan, often called a route card, covers each leg:
+|Column|What goes in it|
+|From and to|Six-figure grid references|
+|Bearing and distance|From the map|
+|Height gained|From the contours|
+|Time|Walking time plus extra for climbing|
+|Description|Handrails, features and escape routes|
+- Many walkers use **Naismith's rule**: about 5 km an hour on the flat, plus 10 minutes for every 100 m you climb. Adjust for your group, the weather and the ground.
+- Add **escape routes**: a quicker way down if the weather turns or someone is hurt.
+- Leave a copy with someone at base.
+!play uk-ex-nav5-plan
+@src Scouts: land based activities and terrain (Policy, Organisation and Rules) | https://www.scouts.org.uk/por/9b-requirements-for-specific-activities/9b4-land-based-activities/
+
+@item 7 | The right clothing and kit
+@todo show you know the most appropriate clothing and equipment for your journey.
+Pack for the hill, not the car park. Typical kit is layers, a waterproof jacket and trousers, a hat and gloves, sturdy boots, food and water, a map and compass, a torch, a whistle, a first aid kit and a group shelter. Your leader will have a kit list for the route.
+!911 or 112 if someone is hurt or lost on the hill, and ask for the police, then mountain rescue. Give a grid reference.
+@src Scouts: hillwalking | https://scouts.org.uk/activities/hillwalking
