@@ -153,6 +153,7 @@
       }
       function test() {
         var empty = o.full ? o.slots.filter(function (s) { return !o.cards.some(function (c) { return at[c.id] === s.id; }); }) : [];
+        if (!o.cards.some(function (c) { return at[c.id]; })) { SS.clear(fb); fb.appendChild(h('p.pl-count', 'Put some cards on the board first. This doesn\u2019t count as a try.')); return; }
         if (empty.length) { SS.clear(fb); fb.appendChild(h('p.pl-count', 'Still empty: ' + empty.map(function (s) { return s.label.replace(/<[^>]+>/g, ''); }).join(', ') + '. Fill ' + (empty.length === 1 ? 'it' : 'them') + ' first. This doesn\u2019t count as a try.')); return; }
         tries++;
         var r = check(at), good = r.filter(function (x) { return x.ok; }).length;

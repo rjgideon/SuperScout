@@ -180,7 +180,7 @@
       var LV = [
         { me: [150, 150], r: 62, things: [["Alex", 215, 170], ["Sam", 120, 235], ["tent", 390, 80], ["tree", 300, 230]] },
         { me: [300, 160], r: 62, things: [["Alex", 250, 120], ["Sam", 350, 215], ["Kai", 330, 95], ["tree", 110, 70], ["tent", 80, 240]] },
-        { me: [240, 150], r: 62, things: [["Alex", 170, 90], ["Sam", 205, 250], ["Kai", 330, 215], ["Rio", 420, 120], ["tree", 285, 60], ["tent", 70, 190]] }
+        { me: [205, 150], r: 62, things: [["Alex", 170, 90], ["Sam", 205, 250], ["Kai", 330, 215], ["Rio", 420, 120], ["tree", 285, 60], ["tent", 70, 190]] }
       ], lv = 0, me, fb = SS.feedback(), svgBox = SS.svg(""), how = h("p.pl-ask"), checks = 0;
       svgBox.style.touchAction = "none";
       var pad = h("p.pl-actions", [["←", -12, 0, "Move left"], ["→", 12, 0, "Move right"], ["↑", 0, -12, "Move up"], ["↓", 0, 12, "Move down"]].map(function (d) { var b = SS.btn(d[0], function () { mv(me[0] + d[1], me[1] + d[2]); }, "btn-outline"); b.setAttribute("aria-label", d[3]); return b; }),

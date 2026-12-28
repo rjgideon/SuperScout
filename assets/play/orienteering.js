@@ -49,6 +49,17 @@
       }
       function u(k) { seen[k] = 1; draw(); if (Object.keys(seen).length === 3) api.star(3); }
       [art, cap, SS.slider("How steep is the left side?", 0, 90, 5, steep, function (v) { return v < 25 ? "gentle" : v < 60 ? "steep" : "cliff"; }, function (v) { steep = v; u("s"); }), SS.slider("Water level", 0, 95, 5, wl, function (v) { return v + " m"; }, function (v) { wl = v; u("w"); }), SS.slider("Contour interval", 10, 50, 10, iv, function (v) { return "every " + v + " m"; }, function (v) { iv = v; u("i"); })].forEach(function (x) { body.appendChild(x); }); draw();
+    },
+    /* Moves each slider the way a Scout would: the star comes only after all three have been tried, and a cliff says its lines bunch up. */
+    selftest: function (host, assert) {
+      var s = [].slice.call(host.querySelectorAll("input[type=range]")), cap = host.querySelector(".pl-body > p");
+      function set(i, v) { s[i].value = v; s[i].dispatchEvent(new Event("input")); }
+      assert(s.length === 3, "three sliders");
+      set(0, 90); assert(/cliff/.test(cap.textContent) && /Close lines mean steep/.test(cap.textContent), "a cliff explains close lines");
+      set(0, 10); assert(/even/.test(cap.textContent), "gentle sides give even rings");
+      set(1, 40); assert(SS.best("or-contour") === 0, "no star before all three sliders are tried");
+      set(2, 10); assert(SS.best("or-contour") === 3, "three stars after trying all three sliders");
+      assert(host.querySelectorAll(".pl-art ellipse").length === 10, "every 10 m gives ten rings");
     }
   }));
 

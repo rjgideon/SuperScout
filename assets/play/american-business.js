@@ -75,14 +75,14 @@
   }));
 
   // ---- Snack stand: price, stock and advertise for five days, then read your own income statement ----
+  // the lemonade stand's money rules, shared by the game and its self-check
+  var STAND = { COST: 0.4, RENT: 5, demand: function (t, p, a) { return (18 + (t - 58) * 1.7) * SS.clamp(1.55 - 0.42 * p, 0.03, 1.4) * (a === 10 ? 1.3 : a === 5 ? 1.2 : 1); } };
   SS.add('ab-stand', SS.custom({
     title: 'Run the lemonade stand', kind: 'Business simulation', intro: 'You have five days and $40 to start. Read the forecast, set your price, decide how many cups to make and choose whether to advertise. Unsold lemonade gets poured out.',
     mount: function (body, api) {
-      var COST = 0.4, RENT = 5, day = 0, cash = 40, T = { rev: 0, sup: 0, ad: 0, rent: 0 }, bestTotal = 0, log = [];
+      var COST = STAND.COST, RENT = STAND.RENT, demand = STAND.demand, day = 0, cash = 40, T = { rev: 0, sup: 0, ad: 0, rent: 0 }, bestTotal = 0, log = [];
       var sky = [['Cool and cloudy', 64], ['Warm', 76], ['Hot and sunny', 88], ['Scorcher', 95], ['Rain likely', 60]];
       var week = SS.shuffle(sky), price = 1.5, cups = 40, ad = 0;
-      function base(t) { return 18 + (t - 58) * 1.7; }
-      function demand(t, p, a) { return base(t) * SS.clamp(1.55 - 0.42 * p, 0.03, 1.4) * (a === 10 ? 1.3 : a === 5 ? 1.2 : 1); }
       week.forEach(function (w) { var b = -99; [0, 5, 10].forEach(function (a) { for (var p = 0.5; p <= 4; p += 0.25) { var d = demand(w[1], p, a); b = Math.max(b, d * (p - COST) - a - RENT); } }); bestTotal += b; });
       var stage = h('div'); body.appendChild(stage);
       function money(n) { return (n < 0 ? '\u2212$' : '$') + Math.abs(n).toFixed(2); }
@@ -122,6 +122,32 @@
         api.finish(Math.max(0, Math.round(net / bestTotal * 115)), 100, h('div', h('p', 'Your profit margin was ' + m + '%: you kept ' + m + ' cents of every sales dollar.'), h('p', 'On these five days, near-perfect choices would have earned about ' + money(bestTotal) + '.')), msg || (net > 0 ? 'You made ' + money(net) + ' in five days.' : 'You lost ' + money(-net) + '. Every business owner learns this way.'), true);
       }
       show();
+    },
+    /* Plays the five days through the sliders and buttons: first with the starting choices (one star),
+       then with the best plan a careful Scout could work out from each forecast (three stars). */
+    selftest: function (host, assert) {
+      function q(s) { return [].slice.call(host.querySelectorAll(s)); }
+      function btn(re) { return q('button').filter(function (b) { return re.test(b.textContent) && !b.disabled; })[0]; }
+      function lit() { return (host.querySelector('.pl-endstars').innerHTML.match(/#F2B632/g) || []).length; }
+      function set(i, v) { var inp = q('input[type=range]')[i]; inp.value = v; inp.dispatchEvent(new Event('input')); }
+      function plan(t, cash) {
+        var best = -1e9, pick = null;
+        [0, 5, 10].forEach(function (a) { for (var p = 0.5; p <= 4; p += 0.25) for (var c = 0; c <= 100; c += 5) {
+          if (c * STAND.COST + a + STAND.RENT > cash) continue;
+          var ev = 0; for (var k = 0; k < 9; k++) ev += Math.min(Math.round(STAND.demand(t, p, a) * (0.92 + k / 8 * 0.16)), c) * p;
+          ev = ev / 9 - c * STAND.COST - a - STAND.RENT; if (ev > best) { best = ev; pick = [p, c, a]; } } });
+        return pick;
+      }
+      for (var d = 0; d < 5 && !host.querySelector('.pl-end'); d++) { btn(/^Open the stand/).click(); var n = btn(/^Next day/); if (n) n.click(); }
+      assert(host.querySelector('.pl-end') && lit() === 1, 'starting choices every day should end with one star');
+      btn(/^Play again/).click();
+      for (d = 0; d < 5 && !host.querySelector('.pl-end'); d++) {
+        var t = +host.querySelector('.pl-nodeh').textContent.match(/(\d+)\u00b0F/)[1];
+        var cash = +host.querySelector('.pl-body p[aria-live] strong:last-child').textContent.replace(/[^0-9.]/g, '');
+        var p = plan(t, cash); set(0, p[0]); set(1, p[1]); set(2, p[2]);
+        btn(/^Open the stand/).click(); n = btn(/^Next day/); if (n) n.click();
+      }
+      assert(host.querySelector('.pl-end') && lit() === 3, 'a careful plan should earn three stars');
     }
   }));
 })();
