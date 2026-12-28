@@ -1,0 +1,86 @@
+@badge cubs-backwoods-cooking | Backwoods Cooking | Help with a cooking fire, cook three ways on it and leave the place safe.
+@uksection cubs
+@icon <path d="M12 3c2 3 4 4.5 4 7.5a4 4 0 0 1-8 0C8 8 10 7 12 3zM4 20l16-3M4 17l16 3"/>
+@version Follows the Cubs Backwoods Cooking badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Fire safety, then cook in a billy can, in the embers and on a stick.
+@official https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@grownup This badge has six parts: showing how a fire is lit, helping prepare a cooking fire, cooking in a billy can, in the embers and on a stick, then putting the fire out and making the area safe. The leaders decide when each part is done.
+@grownup Fires are lit and run by the leaders, who stay with every fire and decide what each Cub does near it. No fuels, firelighting liquids or petroleum jelly are used. Please tie back long hair, send clothes that aren't loose or floaty, and tell the leaders about allergies and food needs.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Fire safety and lighting | Your leaders are in charge of every fire.
+
+@item 1 | Show how to light a fire
+@todo show how a fire is lit, with a leader right beside you and in charge.
+- Get ready first: long hair tied back, a bucket of water close by, and the ground cleared to bare earth.
+- Build up from small to big: tinder (fine, dry stuff like birch bark), then kindling (twigs as thin as a matchstick), then fuel wood (sticks as thick as your thumb).
+- Light the tinder only the way your leader shows you, with matches or a fire steel.
+- Add bigger sticks a few at a time as the fire grows.
+!never use petrol, paraffin, meths, lighter fluid or any other fuel on a fire.
+!play uk-cb-bwc-sizes
+@show
+- With your leader beside you, show how you set out tinder, kindling and fuel, and light the fire the way they show you.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@item 2 | Help prepare a cooking fire
+@todo help someone get a fire ready to cook on.
+- Collect dry sticks in the three sizes.
+- Keep the area tidy and safe to walk round.
+- Food is often cooked in the hot embers, so your leader lets the fire burn well first.
+- A fire is never left alone.
+@show
+- Help your leader collect wood and build the fire for cooking.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 2 | Cook three ways | A billy can, the embers and a stick.
+
+@item 3 | Cook in a billy can
+@todo cook something in a billy can.
+- A billy can is a metal pot with a handle for cooking on a fire.
+- You could boil vegetables, or heat water for a hot drink.
+- The handle and pot get very hot. Use gloves or a stick to lift it, as your leader shows.
+@show
+- Cook something in a billy can with your leader.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scouts: campfire cookbook | https://prod-cms.scouts.org.uk/media/7374/campfire-cookbook.pdf
+
+@item 4 | Cook in the embers
+@todo cook something in the hot embers of a fire.
+- Wrap it up first, for example a potato wrapped in foil.
+- A leader uses long tongs and heat-proof gloves to put it in and take it out.
+- Turn it now and then, and let it cool before you eat it.
+!play uk-cb-bwc-evening
+@show
+- Help wrap your food, then watch while your leader puts it in the embers and takes it out.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scouts: campfire cookbook | https://prod-cms.scouts.org.uk/media/7374/campfire-cookbook.pdf
+
+@item 5 | Cook on a stick
+@todo cook something on a stick, like damper bread twisted round it.
+- Use a fresh green stick long enough to keep your hands away from the fire.
+- Hold it where your leader shows you, over the hot embers, and keep turning it.
+- Check for allergies first. Some people need gluten-free flour.
+@show
+- Cook your food on a stick with your leader there.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scouts: damper snakes activity | https://scouts.org.uk/activities/damper-snakes
+
+@section 3 | Make it safe | Put the fire out and leave no trace.
+
+@item 6 | Put out the fire and make the area safe
+@todo show how to make the fire safe when you've finished, then help put it out and clear up.
+1. Stop adding wood and let the fire die down.
+2. Spread the embers out with a stick so they cool faster.
+3. Pour water over them and stir it through until the fire is completely out. Stand back from the steam.
+4. Clear up any unused wood and rubbish, and leave the place as you found it.
+!play uk-cb-bwc-out
+@show
+- With your leader, help put the fire out and make the area safe.
+@src Scouts: Cubs Backwoods Cooking badge | https://www.scouts.org.uk/cubs/activity-badges/backwoods-cooking/
+@src Scouts: damper snakes activity | https://scouts.org.uk/activities/damper-snakes
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/

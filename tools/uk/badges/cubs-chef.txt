@@ -1,0 +1,77 @@
+@badge cubs-chef | Chef | Learn kitchen safety and the food groups, then plan, cook, serve and clear up a two-course meal.
+@uksection cubs
+@icon <path d="M7 11a3.5 3.5 0 1 1 2.5-5.5 3.5 3.5 0 0 1 5 0A3.5 3.5 0 1 1 17 11v6H7z"/><path d="M7 14h10M7 20h10"/>
+@version Follows the Cubs Chef badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Kitchen safety, food groups and a two-course meal you cook for others.
+@official https://www.scouts.org.uk/cubs/activity-badges/chef/
+@grownup This badge has four parts: kitchen safety and hygiene, ways of cooking food, the main food groups and a healthy diet, then planning, cooking, serving and clearing away a two-course meal with vegetables for at least two people. The leaders decide when each part is done.
+@grownup An adult must supervise the meal. Please help with knives, hobs and ovens, and check allergies and food needs (health, faith, family or personal choice) of everyone being cooked for.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Safe and clean | Kitchen rules, and why they matter.
+
+@item 1 | Kitchen safety and hygiene
+@todo learn the main safety and hygiene rules in a kitchen, and say why each one matters.
+- Wash your hands with soap and warm water before and after touching food. It stops germs spreading.
+- Use one chopping board for raw meat and another for food you won't cook, or wash it well between. Raw meat has germs that cooking kills.
+- Don't wash raw chicken. It splashes germs around.
+- Clean worktops before and after.
+- Cook food until it's steaming hot in the middle.
+- Tie back long hair. Turn pan handles in, away from the edge.
+!play uk-cb-chef-clean
+@show
+- Tell your leader the rules and why they matter.
+@q Why turn pan handles in?
+@a So nobody knocks a hot pan off the hob as they walk past.
+@src Scouts: Cubs Chef badge | https://www.scouts.org.uk/cubs/activity-badges/chef/
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+
+@section 2 | Ways to cook | Boil, bake, grill and more.
+
+@item 2 | Ways of preparing and cooking food
+@todo talk to your leader about different ways to prepare and cook food.
+- Preparing: washing, peeling, chopping, grating, mixing.
+- Cooking: boiling, steaming, baking, roasting, grilling, frying, and in a microwave.
+- Some food needs no cooking at all, like a salad.
+!play uk-cb-chef-ways
+@discuss your favourite meal, and how each part of it is cooked.
+@src Scouts: Cubs Chef badge | https://www.scouts.org.uk/cubs/activity-badges/chef/
+
+@section 3 | Food groups | What goes into a healthy diet.
+
+@item 3 | The main food groups
+@todo learn the main food groups, and how they fit into a healthy diet.
+
+| Food group | How much |
+| 🥦 Fruit and vegetables | Just over a third. At least 5 portions a day |
+| 🍞 Starchy foods (bread, rice, pasta, potatoes) | Just over a third |
+| 🫘 Protein (beans, fish, eggs, meat) | Some |
+| 🧀 Dairy and alternatives | Some |
+| 🫒 Oils and spreads | A small amount |
+
+- Foods high in fat, salt and sugar, like sweets and crisps, are for less often and in small amounts.
+- Drink 6 to 8 cups or glasses a day. Water is great.
+!play uk-cb-chef-groups
+@src Scouts: Cubs Chef badge | https://www.scouts.org.uk/cubs/activity-badges/chef/
+@src NHS: the Eatwell Guide | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+
+@section 4 | Your meal | Two courses for at least two people.
+
+@item 4 | Plan, cook, serve and clear away a two-course meal
+@todo plan, cook, serve and clear away a two-course meal for at least two people, with vegetables you prepare and cook. An adult supervises.
+- Ask the people you're cooking for what they like, and about allergies and foods they don't eat.
+- Pick a main course and a starter or pudding. One course must have vegetables you prepare and cook.
+- Write a shopping list and a time plan. The slowest food starts first.
+- Clearing away is part of the badge: wash up, wipe down and put things back.
+!play uk-cb-chef-meal
+@show
+1. Talk about the menu with the people you're cooking for.
+2. Plan the meal and get the food.
+3. Cook both courses with an adult supervising.
+4. Serve it, then clear away and wash up.
+!never use a sharp knife, hob or oven unless the adult has shown you how and is right there.
+@src Scouts: Cubs Chef badge | https://www.scouts.org.uk/cubs/activity-badges/chef/
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely

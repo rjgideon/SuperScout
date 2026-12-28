@@ -1,0 +1,72 @@
+@badge cubs-my-faith | My Faith | Find out about your place of worship, share a prayer or reading you love and tell your Pack about a favourite festival.
+@uksection cubs
+@icon <path d="M12 3v4M10 5h4"/><path d="M5 21V12l7-5 7 5v9z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/>
+@version Follows the Cubs My Faith badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Your place of worship, a prayer or reading you love, and a favourite festival.
+@official https://www.scouts.org.uk/cubs/activity-badges/my-faith/
+@grownup This badge is about your Cub's own faith or beliefs. The official page says it is for Cubs "whether you have a religion you follow or not", so a Cub from a family with no religion can work on it too, with a reading, a reflection and a celebration that matters to them. The leaders decide when a part is done.
+@grownup Your help matters most in part 1: you may know the people at your place of worship, or be able to arrange a visit or a chat. Tell the leaders if your family would rather your child didn't join in with a particular prayer or reading shared by another Cub.
+@grownup The official page says requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@intro **Your faith, your words.** Faith means trusting in something that matters to you. Every Cub's answer is different, and no faith or belief is better than another. If your family doesn't follow a religion, talk to your leader about what you could do instead for each part.
+
+@section 1 | Your place of worship | People, special objects, festivals and stories.
+
+@item 1 | Find out about your place of worship
+@todo find out about your place of worship: the people there and what they do, the important or sacred objects, the festivals and customs, and the stories and traditions.
+- **People:** who leads worship, who teaches, who helps? What are they called?
+- **Objects:** what special things are there, and why do they matter? A holy book is a good start.
+- **Festivals and customs:** what happens there through the year?
+- **Stories and traditions:** find some in books, videos or by asking people.
+!play uk-cb-myfaith-find
+@show
+- Visit your place of worship with your family or your leaders, or talk to someone who goes there.
+- Ask about the four things above, and note or draw what you find out.
+- Share it with your Pack, a Six or a leader.
+@discuss which object or story surprised you, and why it matters to the people there.
+@src Scouts: Cubs My Faith badge | https://www.scouts.org.uk/cubs/activity-badges/my-faith/
+
+@section 2 | A prayer or reading | One you love, shared with the Pack.
+
+@item 2 | Choose and share a prayer or reading
+@todo choose a favourite prayer or reading, or write your own. Share it with the Pack at a good time for everyone, and say why you like it and what it means to you.
+- It could come from a holy book, a hymn, a poem or a saying your family uses.
+- You can write your own. A reflection (a quiet thought about something that matters) is fine too.
+- Ask your leader when to share it, like at the start or end of a meeting.
+- When others share, listen quietly. Nobody has to say words they don't believe.
+!play uk-cb-myfaith-share
+@show
+- Read or say your prayer or reading to the Pack, slowly and clearly.
+- Tell them in a few sentences why you chose it and what it means to you.
+@q Is there more than one Cub Promise?
+@a Yes. There are versions for different faiths, and one for Cubs who are atheist, Humanist or have no faith background. All of them start with doing your best.
+@src Scouts: Cubs My Faith badge | https://www.scouts.org.uk/cubs/activity-badges/my-faith/
+@src Scouts: the Scout Promise, versions for faiths and beliefs | https://www.scouts.org.uk/volunteers/inclusion-and-diversity/including-everyone/faiths-and-beliefs/the-scout-promise
+
+@section 3 | A favourite festival | What it means, and the food, clothes and customs.
+
+@item 3 | Tell the Pack about your festival
+@todo choose your favourite festival. Explain what it celebrates or means, and talk about its food, clothes and customs.
+- **What it means:** what or who does it remember or celebrate?
+- **Food:** is there a special meal or treat?
+- **Clothes:** do people dress up, or wear certain colours?
+- **Customs:** lights, gifts, songs, visits, giving to others?
+!play uk-cb-myfaith-fest
+@show
+- Tell your Pack about your festival. You could bring a picture, a card, a decoration or a recipe.
+- If you bring food to share, check with your leader first about allergies.
+@q Can two faiths celebrate at the same time?
+@a Yes. Many Hindus celebrate Diwali, and Sikhs mark Bandi Chhor Divas at the same time of year.
+@q What if my family has no religion?
+@a You could talk about a celebration your family loves. Many humanist families, for example, hold their own naming ceremonies, weddings and funerals.
+@src Scouts: Cubs My Faith badge | https://www.scouts.org.uk/cubs/activity-badges/my-faith/
+@src Westminster Abbey: Christmas, a short guide for primary | https://www.westminster-abbey.org/teaching-resources/christmas-a-short-guide-for-primary
+@src Oak National Academy: festivals, Christmas and Easter | https://teachers.thenational.academy/lessons/festivals-christmas-and-easter-c8tp8c
+@src Buckinghamshire SACRE: facts about Ramadan | https://schoolsweb.buckinghamshire.gov.uk/school-improvement-and-equalities/sacre/ramadan-guidance/facts-about-ramadan
+@src Telford and Wrekin: Hanukkah sheet | https://www.telford.gov.uk/media/anie2kk1/hanukkah.pdf
+@src Religion Media Centre: Vaisakhi factsheet | https://religionmediacentre.org.uk/factsheets/sikh-vaisakhi/
+@src Telford and Wrekin: Wesak festival sheet | https://www.telford.gov.uk/media/b3pnnhnm/wesak_festival.pdf
+@src Oak National Academy: Diwali in India and the UK | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks2/units/festivals-how-do-ancient-stories-influence-modern-celebrations/lessons/diwali-in-india-and-the-uk
+@src RE Online: non-religious worldview traditions | https://www.reonline.org.uk/worldviews-religions/non-religious-worldview-traditions/

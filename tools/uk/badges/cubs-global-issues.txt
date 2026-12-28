@@ -1,0 +1,78 @@
+@badge cubs-global-issues | Global Issues | Find out about an international charity, cut your Pack's waste, mark an awareness day and see how the world connects to you.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+@version Follows the Cubs Global Issues badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card An international charity, Pack waste, an awareness day, a disaster grab bag and things from far away.
+@official https://www.scouts.org.uk/cubs/activity-badges/global-issues/
+@grownup This badge is mostly done with the Pack. Part 4 asks Cubs to imagine losing their home in a flood or earthquake. Some children, including those who have had to leave a home, may find this upsetting, so leaders can keep it gentle or swap the activity.
+@grownup If your Cub looks up a charity online, a trusted adult should be with them.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | An international charity | What it does and why.
+
+@item 1 | Find out about a charity
+@todo find out about a charity that works around the world: what it does and why that matters.
+Charities might work on clean water, poverty, refugees or helping after disasters. For example, UNICEF works for children everywhere. One of its jobs is clean water:
+- Dirty water can spread illnesses like cholera and typhoid.
+- Children may miss school to fetch water from far away.
+- UNICEF helps bring safe water to homes, schools and health centres.
+!play uk-cb-glob-water
+@show
+- With a trusted adult, look up one international charity and tell your Six or Pack three things it does.
+@src UNICEF UK: access to clean water | https://www.unicef.org.uk/what-we-do/water-and-sanitation/access-to-clean-water/
+
+@section 2 | Pack waste | Reduce, reuse, recycle.
+
+@item 2 | Cut your Pack's waste
+@todo keep track of the rubbish your Pack makes, then plan how to reduce, reuse and recycle it.
+- **Reduce**: make less rubbish, like using a refillable bottle instead of buying drinks.
+- **Reuse**: use things again, like jam jars for craft pots.
+- **Recycle**: sort what's left. Rinse bottles and jars, and "if in doubt, leave it out".
+!play uk-cb-glob-rrr
+@show
+1. For a few meetings, count or weigh what goes in the bins.
+2. Make a plan with your Pack, with one idea each for reduce, reuse and recycle.
+3. Try it, then count again and see what changed.
+@src Recycle Now: tips to reduce recycling contamination | https://www.recyclenow.com/how-to-recycle/recycling-contamination
+@src Scouts: Cubs Global Issues badge | https://www.scouts.org.uk/cubs/activity-badges/global-issues/
+
+@section 3 | Awareness days | Join in with the world.
+
+@item 3 | Take part in an awareness day or week
+@todo take part in an international awareness day or week.
+|When|Day or week|
+|March|World Water Day|
+|June|Refugee Week, around World Refugee Day on 20 June|
+|June|World Environment Day|
+- Refugee Week celebrates what refugees bring, and their creativity and strength.
+@show
+- Take part in one of these with your Pack, for example by making a display, cooking, or a water challenge.
+@src Scouts: Cubs Global Issues badge | https://www.scouts.org.uk/cubs/activity-badges/global-issues/
+@src Refugee Week: about | https://refugeeweek.org/about/
+
+@section 4 | After a disaster | What would you need?
+
+@item 4 | Your five most important things
+@todo think about what you'd need if a flood or earthquake meant you had to leave home, pick your top five, and talk about them with your Pack.
+Councils tell families to keep a grab bag ready for emergencies. It might have:
+- drinking water and some food
+- warm clothes
+- a torch with spare batteries
+- a phone and charger, and any medicine someone needs
+- a first aid kit and important papers
+!play uk-cb-glob-bag
+@discuss which five things you picked, and why. Did your friends choose different things?
+@src North Northamptonshire Council: flood grab bag | https://www.northnorthants.gov.uk/flooding/what-do-if-flooding-occurs/grab-bag
+
+@section 5 | From around the world | Five things you own.
+
+@item 5 | Where did it come from?
+@todo find five things of yours that came from other countries, find those countries on a map, and talk about why they travelled so far.
+- Look at labels. Many say "Made in…" a country.
+- Food packets often say where the food was grown.
+@show
+- Find five things, mark their countries on a map, and tell your Pack what you found.
+@discuss why you think each thing travelled so far. Could it be made or grown here?
+@src Scouts: Cubs Global Issues badge | https://www.scouts.org.uk/cubs/activity-badges/global-issues/

@@ -1,0 +1,103 @@
+@badge cubs-equestrian | Equestrian | Dress safely, get to know a pony or horse and its tack, then learn to ride with a qualified instructor.
+@uksection cubs
+@icon <path d="M8 20v-6l-3-2 2-5 4-3 3 1 2 4v11M11 4l1-2M14 9h3M8 14h6"/>
+@version Follows the Cubs Equestrian badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Safe riding clothes, parts of a horse, saddle and bridle, and your first walk and trot.
+@official https://www.scouts.org.uk/cubs/activity-badges/equestrian/
+@grownup This badge is done at a riding centre or stables, with a qualified riding instructor teaching every riding part. This guide only helps your Cub learn the words and the safety rules; it can't teach riding. Your Cub's leaders decide when a part is done, with the instructor's view.
+@grownup Your Cub needs a riding hat that fits properly and meets a safety standard (most riding centres lend one; check when you book), boots with a small heel, and close-fitting clothes. Tell the centre about any health needs or allergies.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Dress safely | A hat and the right boots.
+
+@item 1 | What to wear
+@todo show you know how to dress safely for riding, and say why a hard hat and proper boots matter.
+- **A riding hat** that fits well and is done up. It protects your head if you fall. Most riding centres lend one.
+- **Boots with a small heel**, so your foot can't slip through the stirrup. Not trainers or wellies.
+- **Close-fitting clothes** you can move in, like leggings or tracksuit bottoms.
+- Gloves help stop blisters from the reins. Tie long hair back below your hat, and take off jewellery.
+- A hat that has been dropped or hit the ground in a fall may need replacing, even if it looks fine.
+!play uk-cb-eq-wear
+@show
+- Get dressed for riding and let your instructor check your hat, boots and clothes.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+@src British Horse Society: hats and helmets | https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/hats-and-helmets/
+@src Countryfile: what to wear horse riding | https://www.countryfile.com/animals/horses/what-to-wear-horse-riding
+
+@section 2 | Know the horse | Its body, its saddle and its bridle.
+
+@item 2 | Parts of a pony or horse
+@todo point out the main body parts of a pony or horse.
+- **Muzzle**: the nose, nostrils, mouth and chin.
+- **Forelock**: the hair on the forehead, between the ears. **Mane**: the long hair along the neck.
+- **Withers**: the highest point of the back, just above the shoulders.
+- **Back**: where the saddle sits. **Hindquarters**: the big muscles at the back.
+- **Knee** on the front legs, **hock** on the back legs, **fetlock** just above the hoof, and the **hoof** itself.
+!play uk-cb-eq-body
+@show
+- With your instructor, point to each part on a real pony or horse, or on a big picture first.
+@src Wikipedia: equine anatomy (points of the horse) | https://en.wikipedia.org/wiki/Equine_anatomy
+
+@item 3 | Saddle and bridle
+@todo point out the main parts of a saddle and a bridle.
+|Saddle|Bridle|
+|**Seat**: where you sit|**Headpiece**: goes behind the ears|
+|**Pommel**: the raised front|**Browband**: across the forehead|
+|**Cantle**: the raised back|**Cheekpieces**: hold the bit|
+|**Stirrups and stirrup leathers**: for your feet|**Noseband**: round the nose|
+|**Girth**: under the belly, holds the saddle on|**Reins**: what you hold to steer|
+!play uk-cb-eq-tack
+@show
+- At the stables, point to each part on a real saddle and bridle.
+@src Horse and Country: a beginner's guide to saddles | https://horseandcountry.tv/a-beginners-guide-to-saddles
+@src Your Horse: parts of a horse's bridle | https://www.yourhorse.co.uk/gear-advice/parts-of-a-horse-bridle/
+
+@section 3 | Getting started | Approach, get on and get off.
+
+@item 4 | Approach a horse
+@todo learn how to go up to a pony or horse the right way.
+- Ask your instructor about the horse first. Walk up calmly.
+- Go towards its shoulder, not its face or its back end.
+- Talk softly as you get closer, so it knows you're there.
+- Let it sniff your hand, held flat.
+- Keep your feet away from its hooves.
+!never walk up behind a horse.
+!play uk-cb-eq-approach
+@show
+- With your instructor beside you, walk up to a pony or horse the right way.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+
+@item 5 | Get on and off
+@todo learn to mount (get on) and dismount (get off) safely.
+- Your instructor shows you step by step, and holds the horse while you learn.
+- Getting off well is just as much a skill as getting on, so wait to be shown.
+@show
+- Mount and dismount with your instructor until you can do it safely.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+
+@section 4 | Riding | Sit, hold the reins, walk and trot.
+
+@item 6 | Sit and hold the reins
+@todo show how to sit in the saddle and hold the reins properly.
+- Your instructor shows you how to sit, how to put your feet in the stirrups and how to hold the reins.
+- Say if you feel nervous or uncomfortable. Ask questions.
+@show
+- Sit in the saddle and hold the reins the way your instructor taught you, and let them check.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+
+@item 7 | Walk and trot
+@todo show you can walk and trot safely in a closed-in area, without a leading rein.
+- A leading rein is a rope a helper holds. For this part you ride on your own.
+- It happens in a fenced school or arena, with your instructor watching.
+@show
+- Walk and trot safely in an enclosed area without a leading rein, when your instructor says you're ready.
+@src Scouts: Cubs Equestrian badge | https://www.scouts.org.uk/cubs/activity-badges/equestrian/
+
+@item 8 | Two more skills
+@todo show two of these: walking without stirrups, walking on a loose rein and shortening the reins, riding up and down a hill at a walk, cantering, or going over a single pole or very small jump.
+- Your instructor picks which ones you're ready for.
+@show
+- Do two of the skills with your instructor watching.
+@src Scouts: Cubs Equestrian badge | https://www.scouts.org.uk/cubs/activity-badges/equestrian/

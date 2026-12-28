@@ -1,0 +1,55 @@
+@badge cubs-martial-arts | Martial Arts | Train in a recognised martial art for three months, talk about its skills and rules, and take part in a display or competition.
+@uksection cubs
+@icon <path d="M4 12h16"/><path d="M9 12l-3 7M15 12l3 7"/><path d="M10 9.5h4v5h-4z"/>
+@version Follows the Cubs Martial Arts badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Three months of training, the skills and rules, and a display or competition.
+@official https://www.scouts.org.uk/cubs/activity-badges/martial-arts/
+@grownup This badge has three parts: training regularly in a martial art for at least three months and showing how your Cub has improved, talking with a leader about the skills and rules, and taking part in one exhibition (a display) or competition. The leaders decide when each part is done.
+@grownup The martial art should be one recognised by your nation's sports council. Scouts guidance says to use a club approved by that sport's national governing body, and not clubs without recognition. A note or a grading record from the instructor helps your Cub show their progress.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Train for three months | Keep going and get better.
+
+@item 1 | Take part regularly and show you've improved
+@todo go to a martial arts club regularly for at least three months, and show how you've got better.
+- Choose a martial art your nation's sports council recognises. The UK's sports councils (like Sport England and Sport Wales) decide this together.
+- Sport England's recognised martial arts include aikido, Brazilian ju jitsu, Chinese martial arts, judo, ju jitsu, karate, kendo, sombo, taekwondo and tang soo do.
+- Use a club approved by that sport's governing body. An adult can find one on the governing body's website.
+- Keep a training diary on paper: what you learned each week.
+!play uk-cb-mart-list
+@show
+- Train with your club for at least three months.
+- Show your leader how you've improved: a new belt or grade, a move you can now do, or a note from your instructor.
+@src Scouts: martial arts FAQs | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/martial-arts-faqs
+@src Sport Wales: recognition of sports and governing bodies | https://www.sport.wales/content-vault/recognition-of-sports-and-national-governing-bodies
+@src Scouts: Cubs Martial Arts badge | https://www.scouts.org.uk/cubs/activity-badges/martial-arts/
+
+@section 2 | Skills and rules | Talk it through with a leader.
+
+@item 2 | Discuss the skills and the rules
+@todo talk with a leader about the skills your martial art needs and the rules you follow.
+- Martial arts today are about self-discipline and self-defence, not hurting people on purpose.
+- Think about skills: balance, control, speed, flexibility, timing and focus.
+- Think about rules: how you start and end a session, how you treat your partner, what your instructor says about safety, and the rules in a competition.
+- Ask your instructor about any words from another language your club uses.
+!play uk-cb-mart-skills
+@show
+- Show your leader one or two skills, like a stance or a fall, in a safe space.
+- Explain your club's main rules and why each one keeps people safe.
+!never use a martial arts move on someone outside training. They're for the club, or to keep yourself safe.
+@src Scouts: martial arts FAQs | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/martial-arts-faqs
+@src Scouts: Cubs Martial Arts badge | https://www.scouts.org.uk/cubs/activity-badges/martial-arts/
+
+@section 3 | Show what you can do | A display or a competition.
+
+@item 3 | Take part in an exhibition or competition
+@todo take part in one display or competition for your martial art.
+- An exhibition is a display, like showing moves at your club, a fair or a Pack night.
+- A competition might be a match, or being judged on a set of moves.
+- Doing your best and being a good sport matter more than winning.
+!play uk-cb-mart-day
+@show
+- Take part in one exhibition or competition with your club, and tell your leader how it went.
+@src Scouts: Cubs Martial Arts badge | https://www.scouts.org.uk/cubs/activity-badges/martial-arts/

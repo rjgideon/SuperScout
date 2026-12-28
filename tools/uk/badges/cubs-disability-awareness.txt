@@ -1,0 +1,118 @@
+@badge cubs-disability-awareness | Disability Awareness | Find out about disabilities, helpful equipment, good ways to communicate and support, and how to remove barriers.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>
+@version Follows the Cubs Disability Awareness badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Two disabilities, helpful equipment, communicating well, and spotting and fixing barriers.
+@official https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/
+@grownup The badge has four parts: two different disabilities, equipment and accessible places, communication and support, and barriers in real places. The leaders decide when each part is done.
+@grownup The guide follows Scope's lead and talks about "disabled people" and the barriers that society can remove. Each person decides how they describe their own disability, so if a disabled person visits the Pack, let them share only what they're happy to share. Visits to local places need the usual adults and permissions.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@section 1 | Different disabilities | Some you can see, many you can't.
+
+@item 1a | Find out about two disabilities
+@todo choose two different disabilities and find out more about them.
+- A disability can affect how someone moves, sees, hears, learns, thinks or feels. It lasts a long time.
+- Some disabilities you can see. Many you can't, like autism or a long-term illness.
+- Some people with a non-visible disability choose to wear a sunflower lanyard so others know they may need help or more time.
+- Everyone is different. People describe their own disability in their own way.
+- Scope explains that people are often disabled by barriers, like steps with no ramp, more than by their condition.
+!play uk-cb-dis-barrier
+@show
+- With your leaders, find out about two disabilities: maybe one you can see and one you can't.
+@src Scouts: Cubs Disability Awareness badge | https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+@src GOV.UK: definition of disability under the Equality Act 2010 | https://www.gov.uk/definition-of-disability-under-equality-act-2010
+@src Hidden Disabilities Sunflower | https://hdsunflower.com/uk/
+
+@item 1b | Share what you found out
+@todo share what you learnt with someone else, in a way you choose.
+- You could make a poster, give a short talk, make a video or draw a comic.
+@show
+- Share what you found out with your Six, your Pack or your family.
+@src Scouts: Cubs Disability Awareness badge | https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/
+
+@section 2 | Equipment and adaptations | Things and places that help.
+
+@item 2a | At school or work
+@todo find out about a piece of equipment, technology or adaptation that disabled people can use at school or work.
+- A screen reader reads out what's on a screen. Phones and computers have them built in, like VoiceOver and Narrator.
+- A hearing aid makes sounds louder and clearer.
+- A white cane helps someone who is blind or partially sighted find kerbs and steps. Red stripes mean the person is deafblind.
+!play uk-cb-dis-kit
+@show
+- Find out how one piece of equipment works. If a disabled person is happy to, they could show your Pack something they use.
+@src AbilityNet: introduction to screen readers | https://abilitynet.org.uk/factsheets/introduction-screen-readers
+@src Sense: mobility canes | https://www.sense.org.uk/information-and-advice/technology/mobility-canes/
+
+@item 2b | For fun and hobbies
+@todo find out about a piece of equipment, technology or adaptation for hobbies or sport.
+- A hearing loop in a theatre sends sound straight to hearing aids. Look for the blue sign with an ear and a T.
+- Sports and games can be changed using STEP: the Space, the Task, the Equipment or the People.
+@show
+- Find out about one adaptation for a hobby or sport, and tell your Pack how it helps.
+@src RNID: hearing loops | https://rnid.org.uk/information-and-support/technology-and-products/assistive-listening/hearing-loops/
+@src Activity Alliance: STEP easy read guide | https://www.activityalliance.org.uk/assets/000/003/445/STEP_easy_read_guide_-_low_res_original.pdf
+
+@item 2c | A more accessible meeting place
+@todo look at how your meeting place, or another place, could be easier to use for people with different disabilities.
+- Think about getting in, moving around, toilets, signs, lighting and noise.
+- A ramp fixes a step. Clear signs, a quiet space and good lighting help too.
+@show
+- Draw your ideas, build models from craft materials, or help raise money to make a change real.
+@src Scouts: Cubs Disability Awareness badge | https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+
+@section 3 | Communication and support | Ask, listen and be patient.
+
+@item 3a | Good ways to communicate
+@todo find out the best ways to communicate with different disabled people.
+- Ask the person how they like to communicate. Everyone is different.
+- For someone who is deaf: get their attention with a wave, face them, and speak clearly without shouting.
+- Writing things down, or a phone screen, can help.
+- Some deaf people use British Sign Language (BSL) and an interpreter.
+!play uk-cb-dis-talk
+@show
+- Practise facing a friend and speaking clearly, and learn to sign "hello" in BSL from a good teacher or video.
+@src RNID: how to communicate with deaf people | https://rnid.org.uk/information-and-support/how-to-communicate-with-deaf-people-hearing-loss/
+@src RNID: British Sign Language | https://rnid.org.uk/information-and-support/deaf-awareness/british-sign-language/
+
+@item 3b | Supporting people
+@todo learn how you can support different disabled people at different times.
+- If you think someone might need help, ask. Let them tell you what help they want.
+- If they say no thanks, that's fine.
+- An autistic person may need time and space if things get too much. Keep calm, keep it quiet, don't stare, and give them time.
+!play uk-cb-dis-help
+@discuss how you'd offer help to someone, and what you'd do if they said no.
+@src RNIB: what you can do to help | https://rnib.org.uk/our-campaigns/see-the-person/what-you-can-do-to-help
+@src National Autistic Society: meltdowns | https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences
+
+@section 4 | Real world | Spot barriers and think of fixes.
+
+@item 4a | Your favourite activity
+@todo choose your favourite activity, hobby or sport and think of ways to make it more accessible.
+- Use STEP: change the Space, the Task, the Equipment or the People.
+- For example, play seated, use a bigger or softer ball, or play on a smoother floor.
+@show
+- Try your ideas out with your Six.
+@src Activity Alliance: STEP easy read guide | https://www.activityalliance.org.uk/assets/000/003/445/STEP_easy_read_guide_-_low_res_original.pdf
+
+@item 4b | Find barriers near you
+@todo find places near you that might have barriers for disabled people, for at least three or four different disabilities.
+- You could look at a car park, leisure centre, library, theatre or shopping centre.
+- Barriers can be things like steps, heavy doors, loud noise, or signs that are hard to read.
+- Barriers can also be attitudes, like thinking disabled people can't do things.
+@show
+- Visit a place with your Pack and make a list of barriers you spot.
+@src Scouts: Cubs Disability Awareness badge | https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+
+@item 4c | Fix one barrier
+@todo pick one barrier you found and think about how the place could be more accessible.
+- Who does it stop? What would fix it?
+- You could draw your idea or write to the place to suggest it, with your leader's help.
+@show
+- Share your idea with your Pack, and with the place if your leader agrees.
+@src Scouts: Cubs Disability Awareness badge | https://www.scouts.org.uk/cubs/activity-badges/disability-awareness/

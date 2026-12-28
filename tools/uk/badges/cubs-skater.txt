@@ -1,0 +1,77 @@
+@badge cubs-skater | Skater | Skate, board or scoot safely: start, stop, turn, fall well and show three moves.
+@uksection cubs
+@icon <path d="M4 15h16"/><circle cx="7" cy="18.5" r="1.5"/><circle cx="17" cy="18.5" r="1.5"/><path d="M3 15c0-1 .5-2 1.5-2M21 15c0-1-.5-2-1.5-2"/>
+@version Follows the Cubs Skater badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Skates, skateboard or scooter: safety kit, stopping, falling and three moves.
+@official https://www.scouts.org.uk/cubs/activity-badges/skater/
+@grownup Your Cub uses a skateboard, scooter, or inline, quad or ice skates at least three times, learns safety rules, and shows starting, stopping, turning, falling safely and three moves. The leaders decide when each part is done.
+@grownup A helmet that fits, plus wrist, elbow and knee pads, are worth wearing every time. Pick a skate park, rink or quiet traffic-free space, check the kit for loose or broken parts, and have an adult watching. Ice skating should be at a supervised rink.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Get skating | At least three times.
+
+@item 1 | Skate three times
+@todo use a skateboard, scooter, or inline, quad or ice skates, on at least three different days.
+- Pick one, or try a few.
+- Go somewhere made for it, like a skate park or a rink.
+- Start slow, and stay within what you can do.
+- Check your kit first: loose or broken parts, sharp edges, wheels in good shape.
+@show
+- Skate, board or scoot on at least three days.
+- Tell your leader where you went and what you practised.
+@src Scouts: Cubs Skater badge | https://www.scouts.org.uk/cubs/activity-badges/skater/
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+
+@section 2 | Safety rules and kit | Protect yourself and others.
+
+@item 2 | Rules and protective kit
+@todo learn some safety rules for skating in public places, and show what to wear.
+- Wear a helmet, plus wrist, elbow and knee pads. They don't stop every injury, but they make them fewer and less bad.
+- Never skate in the road.
+- One person per board or scooter.
+- Look out for other people, and give them space.
+- Never hold on to a car, bus or bike to get a ride.
+!play uk-cb-skt-kit
+@show
+- Put on your helmet and pads and show your leader they fit.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+@src Scouts: Cubs Skater badge | https://www.scouts.org.uk/cubs/activity-badges/skater/
+
+@section 3 | Start, stop and turn | Control first, speed later.
+
+@item 3 | Start, stop and turn safely
+@todo show how to start, stop and turn safely.
+- Ask your leader, a coach or rink staff to show you how for your kind of kit.
+- Start slowly, and stay within what you can do.
+- Look out for other people before you set off, stop or turn.
+@show
+- Show your leader a safe start, a stop and a turn each way.
+@src Scouts: Cubs Skater badge | https://www.scouts.org.uk/cubs/activity-badges/skater/
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+
+@section 4 | Fall safely | Everyone falls sometimes.
+
+@item 4 | Fall and get your balance back
+@todo show how to fall safely and get your balance back.
+- If you start to wobble, crouch down low so you have less far to fall.
+- Try to land on the soft, padded parts of your body and roll.
+- Try not to catch yourself with stiff, straight arms.
+!play uk-cb-skt-fall
+@show
+- On grass or a mat, with your pads on, practise crouching and rolling.
+- Then show your leader how you crouch to get your balance back.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+
+@section 5 | Three moves | Show off your skills.
+
+@item 5 | Three different moves
+@todo show three different moves.
+- You could go backwards, spin, jump or do a special turn.
+- Build up to harder tricks in steps, and practise in a place made for it.
+!play uk-cb-skt-moves
+@show
+- Show your leader three moves.
+@src Scouts: Cubs Skater badge | https://www.scouts.org.uk/cubs/activity-badges/skater/
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips

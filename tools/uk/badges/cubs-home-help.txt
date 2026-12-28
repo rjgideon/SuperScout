@@ -1,0 +1,127 @@
+@badge cubs-home-help | Home Help | Cook a meal, wash up, do the washing, iron, sew on a button and help keep your home clean and tidy.
+@uksection cubs
+@icon <path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>
+@version Follows the Cubs Home Help badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Cook a meal, wash up, laundry, ironing, a button and cleaning.
+@official https://www.scouts.org.uk/cubs/activity-badges/home-help/
+@grownup This badge has eight parts, and most of them happen at home with you: a simple meal, washing up, the washing machine, ironing two things, sewing on a button, tidying a living room, cleaning two items and changing a bed (then making it for a week). The leaders decide when each part is done, so tell them what your Cub did.
+@grownup Please stay right beside your Cub for the hob, oven, sharp knives and the iron, and choose the cleaning products they use yourself. Check for allergies before they cook for anyone.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work in your home.
+
+@section 1 | Cook a meal | Plan it, cook it, serve it.
+
+@item 1 | Plan, cook and serve a one-course meal
+@todo choose a simple meal, cook it with an adult nearby and serve it to your family or friends.
+- Plan: pick the meal, check who's eating and ask about allergies or foods they don't eat.
+- Make a list of what you need, then get it all out before you start.
+- Wash your hands with soap for about 20 seconds before you touch food.
+- Wipe the worktop first, and again after raw meat, fish or eggs.
+- Serve it nicely: lay the table, put the food on plates and say what it is.
+!play uk-cb-hhelp-meal
+@show
+1. Write your plan and a shopping list, and show it to the adult helping you.
+2. Cook the meal with the adult nearby for anything hot or sharp.
+3. Serve it, and ask everyone what they thought.
+!never use a hob, oven or sharp knife without an adult right beside you.
+@q Why ask about allergies before you plan?
+@a Some people get ill from even a tiny bit of a food, so you need to know before you choose the recipe.
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+@src Food Standards Scotland: cleaning in the kitchen | https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/cleaning
+
+@section 2 | Wash up | Pans, cutlery and glasses, or the dishwasher.
+
+@item 2 | Wash up afterwards
+@todo clean up after your meal: show how to wash a saucepan or other cooking things, cutlery and glasses. You can use a dishwasher, loading and unloading it.
+- Scrape leftover food into the bin first.
+- Use warm, soapy water. Change it when it gets greasy.
+- Wash the least dirty things first: cutlery, then glasses and cups, then plates and bowls. Pots and pans go last.
+- Rinse in clean water and leave things to dry on the rack.
+- Wash any knife or spoon that touched raw meat in hot, soapy water.
+!play uk-cb-hhelp-wash
+@show
+1. Wash up the things from your meal by hand, in a sensible order.
+2. Or load the dishwasher, run it with an adult, and put everything away after.
+@src Which?: are you really washing your dishes properly? | https://www.which.co.uk/news/article/are-you-really-washing-your-dishes-properly-aYWgR8o7mc5r
+@src Food Standards Scotland: cleaning in the kitchen | https://www.foodstandards.gov.scot/consumer-advice/food-safety/food-safety-in-the-kitchen/cleaning
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 3 | The washing | Sort it, load it, unload it.
+
+@item 3 | Help sort out the washing
+@todo help sort the washing, then load and unload the washing machine.
+- Check every pocket. Tissues and coins cause trouble in a machine.
+- Sort the clothes into piles, like whites, darks and colours, the way your family does it.
+- Look at the label inside each item. It shows how it should be washed.
+- An adult chooses the setting and the soap.
+@show
+1. Sort a basket of washing into piles.
+2. Load the machine, and unload it when it's finished.
+3. Hang the washing up or put it where it goes to dry.
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 4 | Ironing | Two items, with an adult beside you.
+
+@item 4 | Iron at least two things
+@todo iron two or more items, like pillowcases, T-shirts or trousers.
+- An iron gets very hot. An adult sets it up and stays with you the whole time.
+- Start with something flat and easy, like a pillowcase.
+- Keep your fingers away from the hot plate and the steam.
+- When you stop, stand the iron up and let an adult switch it off and put it away safely.
+@show
+- Iron two items with an adult beside you, then fold or hang them.
+!never leave a hot iron alone or where a little child could reach it or its flex.
+@src RoSPA: accidents to children (keep irons out of reach) | https://www.rospa.com/home-safety/accidents-to-children
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 5 | Sew on a button | Needle, thread and patience.
+
+@item 5 | Sew on a button
+@todo sew a button onto a piece of clothing or fabric.
+1. Thread the needle and tie a knot at the end of the thread.
+2. Push the needle up from the back of the fabric where the button goes.
+3. Go up through one hole of the button and down through the next, again and again.
+4. Finish at the back with a few small stitches, then tie it off and snip the thread.
+!play uk-cb-hhelp-button
+@show
+- Sew a button on with a needle and thread. Ask an adult to check it holds.
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 6 | Tidy the living room | Make it look great.
+
+@item 6 | Clean and tidy a living room
+@todo help clean and tidy the living room.
+- Put things back where they belong first. Then clean.
+- Dust from top to bottom, so dust falls onto places you haven't done yet.
+- Plump the cushions, fold any blankets, then vacuum the floor.
+!play uk-cb-hhelp-tidy
+@show
+- Tidy and clean a living room with your family. Ask them to check it.
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 7 | Clean two things | Shine something up.
+
+@item 7 | Clean at least two items
+@todo clean two or more things in your home, like a basin, a kitchen cupboard, silver or brass.
+- Use only the cleaner an adult gives you, and read the label together.
+- Wear gloves if the adult says to. Open a window if it smells strong.
+- Keep cleaning products in their own bottles, out of reach of young children.
+@show
+- Clean two items and show an adult the before and after.
+@src RoSPA: accidents to children (poisoning from household products) | https://www.rospa.com/home-safety/accidents-to-children
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/
+
+@section 8 | Change a bed | Then make your own bed for a week.
+
+@item 8 | Change the bed and make your own
+@todo take the sheets, pillowcases and duvet cover off a bed, help put clean ones on, then make your own bed every day for a week.
+- Strip everything off and put it in the washing basket.
+- Fitted sheet first: one corner at a time.
+- Pillowcases on, then the duvet cover. Turning the cover inside out first can help.
+- Each morning, straighten the sheet, shake the duvet and plump the pillow.
+@show
+1. Change a bed with an adult.
+2. Make your own bed each day for a week. Keep a tick chart on paper if it helps you remember.
+@src Scouts: Cubs Home Help badge | https://www.scouts.org.uk/cubs/activity-badges/home-help/

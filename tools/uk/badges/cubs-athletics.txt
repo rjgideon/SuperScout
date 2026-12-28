@@ -1,0 +1,81 @@
+@badge cubs-athletics | Athletics | Warm up, stay safe, then throw, run, jump and race as a team.
+@uksection cubs
+@icon <circle cx="14" cy="4.5" r="2"/><path d="M8 21l3-6 3 2v4M11 15l1-5 4 2 3-1M12 10l-4 1-2 3"/>
+@version Follows the Cubs Athletics badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Warm up, then throw, run, jump and race in a team.
+@official https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+@grownup This badge has six parts: a warm-up and cool-down, knowing what to wear and how to stay safe, then one throw, two runs, one team race and one jump. Cubs do their best; there are no target times. The leaders decide when each part is done.
+@grownup An adult, Young Leader or Scout must lead the warm-up and cool-down. Please make sure your Cub has suitable shoes and a water bottle, and tell the leaders about asthma or any health needs.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Warm up and cool down | Get your body ready, then help it rest.
+
+@item 1 | Warm-up and cool-down
+@todo take part in a warm-up and a cool-down that use all your main muscles.
+- A warm-up gets your heart going and your muscles ready. It might be gentle jogging and moving stretches.
+- A cool-down slows you down bit by bit. Then you gently stretch each main muscle for 10 to 15 seconds.
+- A grown-up, Young Leader or Scout leads it.
+!play uk-cb-ath-warm
+@show
+- Join in the warm-up before your athletics and the cool-down after.
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@section 2 | Dress and stay safe | What to wear, and the safety rules.
+
+@item 2 | Clothing and safety
+@todo tell your leader the best clothes to wear for athletics, and how to stay safe.
+- Wear clothes you can move in and proper sports shoes.
+- Take off jewellery, or cover it.
+- Before you throw, check nobody is in the way.
+- Never walk across the area where people are throwing.
+- Only throw when the person in charge says so.
+!play uk-cb-ath-safe
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+@src Athletics Northern Ireland: track and field safety for athletes | https://athleticsni.org/download/files/Info-Athlete-TrackFieldSafety.pdf
+
+@section 3 | Throw, run, team, jump | Do your best in each.
+
+@item 3 | Throwing
+@todo do one of these throws.
+- Throw a football as far as you can, once pushing from your chest and once over your head.
+- Throw three beanbags into a bucket, moving further back each time.
+- Throw a tennis or cricket ball as far as you can, once overarm and once underarm.
+@show
+- Do your throw when the leader says the area is clear.
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+
+@item 4 | Running
+@todo do two of these and try your best.
+- Shuttle run, 6 × 10 metres.
+- 50 metres skipping with a rope.
+- 50 metre sprint.
+- 25 metre sack race, or egg and spoon race.
+- 400 metre run.
+!play uk-cb-ath-events
+@show
+- Run your two events with your Pack.
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+
+@item 5 | Team race
+@todo do one of these with a team.
+- A 4 × 100 metre relay.
+- A team obstacle course.
+- A blindfold race where a teammate guides you.
+@show
+- Take part with your Six or Pack. Help each other.
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+
+@item 6 | Jumping
+@todo do one of these and go as far or as high as you can.
+- Sargent jump: mark how high you can reach standing, then jump and mark the wall again. The gap is your score.
+- Standing jump.
+- High jump.
+- Long jump.
+- Your leader will show you how each jump is done and measured.
+@show
+- Do your jump with a leader there to watch and measure.
+@src Scouts: Cubs Athletics badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-activity-badge/
+@src Brian Mac Sports Coach: Sargent jump test | https://brianmac.co.uk/sgtjump.htm

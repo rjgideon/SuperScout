@@ -1,0 +1,69 @@
+@badge cubs-sports-enthusiast | Sports Enthusiast | Follow a sport for three months and become an expert on its rules, teams and big events.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6c3 3 3 9 0 12M18 6c-3 3-3 9 0 12"/>
+@version Follows the Cubs Sports Enthusiast badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Follow a sport: rules, teams, kit, big events and how you keep up.
+@official https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+@grownup This badge is about following a sport, not playing it. Your Cub follows one sport for at least three months and learns its rules, teams or stars, equipment and big events. The leaders decide when each part is done.
+@grownup Your Cub doesn't need to go to a live event: explaining how they keep up counts. If they follow sport online, help them use child-friendly sites and apps, and be there for anything with comments or chat.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Follow your sport | Pick one and stick with it.
+
+@item 1 | Follow it for three months
+@todo choose a sport and follow it for at least three months.
+- Any sport counts: football, netball, cricket, wheelchair basketball, gymnastics, anything you like.
+- Watch it, read about it, listen to it, or go along to games.
+- Keep a sports diary: results, scores and things that surprised you.
+!play uk-cb-spt-follow
+@show
+- Keep a diary or scrapbook for three months, and show it to your leader.
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+
+@section 2 | Know your sport | Rules, people and kit.
+
+@item 2 | The rules
+@todo find out the rules of your sport and explain them to an adult.
+- How do you score? How do you win?
+- How many players are there?
+- What isn't allowed, and what happens if someone breaks a rule?
+@show
+- Explain the main rules to a grown-up. Can they follow it?
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+
+@item 3 | Teams and players
+@todo show you know about the teams or famous players in your sport.
+- Pick a few teams or players to follow.
+- Find out a little about them: where they're from and what they've won.
+@show
+- Tell your leader or your Six about two or three teams or players.
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+
+@item 4 | The equipment
+@todo explain what equipment is needed for your sport.
+- Think about kit players wear, things they play with, and the place they play.
+- Why does each thing matter? Is any of it for safety?
+@show
+- Draw or show the kit and say what each piece is for.
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+
+@section 3 | Big events | Where it all happens.
+
+@item 5 | Major events
+@todo list some major events for your sport.
+- Think about big competitions in your country and around the world.
+- When and where do they happen? How often?
+@show
+- Make a list or a calendar of the big events in your sport.
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/
+
+@item 6 | Events you've been to, or how you keep up
+@todo describe events you've been to, or explain how you keep up to date with your sport.
+- If you've been to a match or event, what was it like?
+- If not, how do you keep up? TV, radio, newspapers, a club, or websites with a grown-up?
+!play uk-cb-spt-keepup
+@show
+- Tell your leader about an event, or how you follow your sport.
+@src Scouts: Cubs Sports Enthusiast badge | https://www.scouts.org.uk/cubs/activity-badges/sports-enthusiast/

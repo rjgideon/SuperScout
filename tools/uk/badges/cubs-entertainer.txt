@@ -1,0 +1,98 @@
+@badge cubs-entertainer | Entertainer | Pick two ways to entertain people, like a play, a dance, magic tricks, puppets, songs or a story, and perform them.
+@uksection cubs
+@icon <path d="M4 4h16v6a8 8 0 0 1-16 0z"/><path d="M8 9h1M15 9h1M8.5 13a4 4 0 0 0 7 0"/>
+@version Follows the Cubs Entertainer badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Two performances: plays, dances, magic, puppets, songs, music or a story.
+@official https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+@grownup This badge has one part: your Cub chooses two of ten activities and performs them, for example a recorded story, a show, a dance, magic tricks, a mime or play, a puppet show, two songs, folk dancing, homemade instruments or telling a story. The leaders decide when it's done.
+@grownup Your Cub might need help finding music, props or a space to rehearse. If a performance is filmed or recorded, check who will see it and that everyone in it is happy to be recorded.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@intro **One part, your choice.** Pick any two of the ten activities below and perform them.
+@intro Practise lots before you perform. Speak or sing out so the back row can hear, and face your audience. Being nervous is normal: take a slow breath and start.
+@introplay uk-cb-ent-stage
+
+@section 1 | Choose two | Pick any two of these ten, and perform them.
+
+@item 1a | A recorded show
+@todo help plan and perform something recorded, like a video or an audio story.
+- Plan it first: who says what, and in what order.
+- Record somewhere quiet, and play it back to check.
+@show
+- Plan, record and share your video or audio story with your Pack.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1b | A show, concert or band
+@todo take part in a show, concert or band performance.
+- It could be a Pack show, a school concert or a band at a local event.
+@show
+- Rehearse and perform your part in front of an audience.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1c | Make up a dance
+@todo make up a dance to music you choose, and perform it.
+- Listen to the music and count the beats.
+- Make a few moves, then put them in an order that fits the music.
+@show
+- Perform your dance for your Six or Pack.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1d | Magic tricks
+@todo help plan and perform a few magic tricks.
+- Practise each trick until you can do it smoothly.
+- Talk to the audience while you do it. It keeps their eyes where you want.
+- A good magician keeps the secret.
+!play uk-cb-ent-need
+@show
+- Perform your tricks for an audience.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1e | A mime or a play
+@todo help make up a mime or a play, then perform it.
+- A mime tells a story with no words, just faces and actions.
+- A play needs a beginning, a middle and an end.
+@show
+- Rehearse and perform it with your Six.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1f | Puppets or shadows
+@todo make some puppets and use them to perform a play or a shadow show.
+- Sock, paper bag and card puppets are easy to make.
+- For shadows, shine a torch at a sheet and hold the puppets between.
+@show
+- Make your puppets and perform your play.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1g | Sing two songs
+@todo sing two songs.
+- You could sing alone, with a friend or with your Pack.
+@show
+- Sing two songs to an audience.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1h | Folk or traditional dances
+@todo perform some folk or traditional dances.
+- Every part of the world has its own traditional dances. You could learn one from your area or your family's.
+@show
+- Learn and perform the dances with others.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1i | Homemade instruments
+@todo make some simple rhythm instruments and play them in a music performance.
+- Shakers: dried rice or pasta in a sealed pot.
+- Drums: an upturned tub or box.
+!play uk-cb-ent-band
+@show
+- Make your instruments and play them with others in a performance.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/
+
+@item 1j | Tell a story
+@todo tell a story to an audience.
+- Change your voice for different characters.
+- Pause at exciting moments.
+!play uk-cb-ent-story
+@show
+- Tell your story to your Pack.
+@src Scouts: Cubs Entertainer badge | https://www.scouts.org.uk/cubs/activity-badges/entertainer/

@@ -1,0 +1,57 @@
+@badge cubs-hobbies | Hobbies | Stick with a hobby for three months, then show and tell your leader all about it and your plans.
+@uksection cubs
+@icon <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.1 9.5l6.1-.9z"/>
+@version Follows the Cubs Hobbies badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Three months of a hobby, the kit and safety rules, and where you'll take it next.
+@official https://www.scouts.org.uk/cubs/activity-badges/hobbies/
+@grownup Your Cub picks a hobby and keeps it up for three months, then talks to a leader or an Explorer Scout Young Leader about it. Almost anything counts: making, collecting, music, sport, games, reading, cooking or caring for a pet. The leaders decide when a part is done.
+@grownup A simple diary, photos or things your child made help show they kept going. If the hobby uses tools, heat, water or the internet, an adult sets the safety rules and stays nearby.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Do your hobby | Three months or more.
+
+@item 1 | Keep it going
+@todo do a hobby you choose, and keep doing it for three months.
+- A hobby is something you choose to do for fun, again and again.
+- It could be making things, collecting, music, a sport, a game, reading or looking after a pet.
+- Pick a time each week for it.
+- Keep a hobby diary: a picture, photo or sentence each week.
+- If it gets hard, keep trying, or ask someone to help.
+!play uk-cb-hob-kinds
+@show
+- Do your hobby for at least three months and keep your diary going.
+@src Scouts: Cubs Hobbies badge | https://www.scouts.org.uk/cubs/activity-badges/hobbies/
+
+@section 2 | Show and tell | Kit, facts and safety rules.
+
+@item 2 | Show what you use
+@todo show and explain to your leader or an Explorer Scout Young Leader the kit, materials and facts you've used, and any safety rules.
+- **Kit**: the things you use, like a football, paintbrushes or a magnifying glass.
+- **Materials**: what you use up, like paper, wool or glue.
+- **Background**: things you've found out, like who invented it, or the names of the moves or pieces.
+- **Safety rules**: how you stay safe, like shin pads, washing hands after touching a pet, or a grown-up with you online.
+!play uk-cb-hob-kit
+@show
+- Bring your kit, or photos of it, and show your leader how you use it safely.
+@src Scouts: Cubs Hobbies badge | https://www.scouts.org.uk/cubs/activity-badges/hobbies/
+
+@item 3 | Why you love it
+@todo talk about your hobby: why you chose it and what you enjoy.
+- How did you start?
+- What's the best bit?
+- What are you proudest of?
+@show
+- Tell your leader, your Six or your Pack about your hobby.
+@src Scouts: Cubs Hobbies badge | https://www.scouts.org.uk/cubs/activity-badges/hobbies/
+
+@section 3 | What's next | Your plan.
+
+@item 4 | Plan ahead
+@todo talk to your leader about how you'll get better at your hobby.
+- Set a goal, like learning a new song, finishing a set or getting a new move right.
+- Think about who could help: a club, a library, a family member or a friend.
+!play uk-cb-hob-next
+@discuss one thing you want to be able to do in your hobby by this time next year.
+@src Scouts: Cubs Hobbies badge | https://www.scouts.org.uk/cubs/activity-badges/hobbies/

@@ -1,0 +1,85 @@
+@badge cubs-gardener | Gardener | Find out when to grow food, use garden tools safely, grow something for two months, make plant labels and meet the minibeasts.
+@uksection cubs
+@icon <path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-3 2.5-5 6-5 0 3.5-2.5 5-6 5zM6 21h12"/>
+@version Follows the Cubs Gardener badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors stem
+@card Growing seasons, safe tools, two months of growing, plant labels and a bug hotel.
+@official https://www.scouts.org.uk/cubs/activity-badges/gardener/
+@grownup Your Cub grows at least one thing in a garden or allotment, or two things in pots indoors, for two months, so plan the timing: spring and summer are easiest. The leaders decide when a part is done.
+@grownup Show your child how to carry and use each tool, and stay close with anything sharp. The RHS advises gloves, good hand-washing, keeping soil away from cuts, up-to-date tetanus jabs, and knowing that some plants and bulbs, such as daffodils, are harmful if eaten.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Growing seasons | When to sow, and why.
+
+@item 1 | Six fruits and vegetables
+@todo find out the best seasons to grow six fruits or vegetables, and what makes those seasons right.
+|Crop|Sow or plant out|Pick|
+|🍅 Tomatoes|Sow indoors in spring, plant out later|July to October|
+|🥬 Lettuce|Start indoors from February, plant out in March|April to July|
+|🫛 Peas|Plant out or sow outside in April|June to August|
+|🥒 Courgettes|Sow indoors, plant out in April|June to August|
+|🫘 Runner beans|Sow indoors, plant out in May|August to October|
+|🥕 Carrots|Sow straight into the ground|July to October|
+- Most growing happens from spring to autumn, when days are longer and warmer.
+- Tender plants like tomatoes and courgettes can't take frost, so they start indoors and go out when it's warmer.
+- These times are for south-east England. Further north they can be a bit later. The seed packet tells you too.
+!play uk-cb-gard-season
+@discuss why seeds might not grow if you sowed them outside in January.
+@src RHS: vegetable seeds, sowing guide | https://www.rhs.org.uk/vegetables/seeds-sowing
+@src School Food Matters: sowing, planting and harvesting calendar | https://www.schoolfoodmatters.org/sites/default/files/2026-03/Sowing-planting-harvesting-calendar-guide.pdf
+
+@section 2 | Garden tools | Three tools, used safely.
+
+@item 2 | Tools and how to use them
+@todo learn what at least three garden tools are for, and show you can use them safely.
+- **Trowel**: digs small holes for plants. **Hand fork**: loosens soil and lifts weeds.
+- **Watering can**: waters gently. **Rake**: smooths soil. **Gloves**: protect your hands.
+- Carry tools the way your leader shows you. Put them back in the bucket, tray or wheelbarrow when you're not using them.
+- Clean tools with a brush at the end.
+- If a tool is broken, don't use it. Tell an adult.
+- Wash your hands after gardening.
+!play uk-cb-gard-safe
+@show
+- Use three tools in a garden with your leader watching, and show how you carry them and put them away.
+@src RHS School Gardening: tool safety | https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/tool-safety
+@src RHS School Gardening: health and safety in the garden | https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/health-and-safety-in-the-garden
+
+@section 3 | Grow it | Two months of looking after plants.
+
+@item 3 | Grow for two months
+@todo help look after at least one plant in a garden or allotment for two months, or grow two different fruits, vegetables or herbs in pots indoors.
+- You could grow herbs like basil or mint, vegetables like lettuce or runner beans, or fruit like tomatoes or strawberries.
+- Water when the soil feels dry. Give pots a sunny windowsill.
+- Pull out weeds with a grown-up.
+- Keep a diary: draw or photograph your plants each week.
+@show
+- Look after your plants for two months, and show your leader your diary or photos.
+@src Scouts: Cubs Gardener badge | https://www.scouts.org.uk/cubs/activity-badges/gardener/
+
+@item 4 | Plant labels
+@todo design labels for the plants you're growing.
+- Write the plant's name and the date you sowed or planted it.
+- Add a little picture so everyone knows what it is.
+- Use something that won't wash away in the rain, like a lolly stick and a pencil or waterproof pen.
+@show
+- Make a label for each of your plants and put them in.
+@src Scouts: Cubs Gardener badge | https://www.scouts.org.uk/cubs/activity-badges/gardener/
+
+@section 4 | Minibeasts | Small creatures, big helpers.
+
+@item 5 | Why minibeasts matter
+@todo find out what minibeasts are and why they're good for gardens, then visit a bug hotel and record what lives there.
+Minibeasts are small animals with no backbone, like insects, spiders, worms and woodlice.
+- Bees and butterflies help pollinate plants, so we get fruit and seeds.
+- Worms eat dead plants and put goodness back in the soil.
+- Some minibeasts eat the pests that damage crops.
+- Birds, bats and badgers eat bugs.
+- In a bug hotel, woodlice, beetles and spiders hide in logs and sticks. Solitary bees use hollow stems and bamboo. Ladybirds like dry leaves and pine cones.
+!play uk-cb-gard-bugs
+!play uk-cb-gard-help
+@show
+- Visit a bug hotel, look gently, and draw or list what you find. Put everything back as it was.
+- Wash your hands afterwards.
+@src Scouts: build a bug house | https://www.scouts.org.uk/activities/build-a-bug-house/
+@src RSPB: build a bug hotel | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/build-a-bug-hotel

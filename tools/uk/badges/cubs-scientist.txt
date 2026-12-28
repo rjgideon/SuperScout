@@ -1,0 +1,79 @@
+@badge cubs-scientist | Scientist | Do two experiments in each of three areas, then tell your leader what you found out.
+@uksection cubs
+@icon <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/>
+@version Follows the Cubs Scientist badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Two experiments each on reactions, energy and living things.
+@official https://www.scouts.org.uk/cubs/activity-badges/scientist/
+@grownup Your Cub does two activities from each of three areas (reactions, energy, living things) and explains or shows a leader what they did and found out. The leaders decide when each part is done, and can agree a different activity in each area.
+@grownup An adult handles anything hot, sharp or boiling (like making cabbage indicator), and reads the labels on any household product first. Wear goggles where it helps, never drink experiments, and check for latex and food allergies. Batteries for circuits should be small ordinary ones, never mains electricity.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+@intro For each area, pick **two** experiments. Before you start, guess what will happen. After, say what did happen and why you think it did. That's what scientists do.
+@introplay uk-cb-sci-method
+
+@section 1 | Reactions | What happens when things mix?
+
+@item 1 | Two reaction experiments
+@todo pick two reaction experiments, do them, and tell your leader what you found out.
+| Choose from | What to look for |
+| Salt in water | Where does the salt go? |
+| Vinegar with bicarbonate of soda, steel wool or old coins | Fizzing, bubbles, colour changes |
+| Liquids of different density | Which liquids float on others? |
+| A pH indicator | Which liquids are acids, which are alkalis? |
+| Grow crystals | How do they grow over days? |
+| Your own idea | Agree it with your leader |
+- Vinegar and bicarbonate of soda make a gas called carbon dioxide. You can't turn it back.
+- Red cabbage juice is purple. It changes colour in acids and alkalis. Bicarbonate of soda turns it blue.
+!play uk-cb-sci-react
+@show
+- Do two of the experiments with a leader.
+- Write or draw what you guessed, what happened and why.
+!never drink or taste an experiment, even if it's made from food.
+@src Scouts: Cubs Scientist badge | https://www.scouts.org.uk/cubs/activity-badges/scientist/
+@src Royal Society of Chemistry: irreversible changes and the freaky hand | https://edu.rsc.org/primary-science/irreversible-changes-and-the-freaky-hand/4013614.article
+@src Royal Society of Chemistry: red cabbage rainbows | https://edu.rsc.org/primary-science/red-cabbage-rainbows/4011608.article
+
+@section 2 | Interacting with energy | Heat, electricity, air and magnets.
+
+@item 2 | Two energy experiments
+@todo pick two energy experiments, do them, and tell your leader what you found out.
+| Choose from | What to look for |
+| Show that hot air rises | What moves upwards? |
+| A circuit with a battery, bulb and switch | What does the switch do? |
+| A balloon or water rocket | What makes it go further? |
+| A simple compass | What happens near metal and magnets? |
+| A spaghetti and marshmallow tower | How did you make it stronger? |
+| Your own idea | Agree it with your leader |
+- To make a compass, stroke a needle with a magnet, always the same way. Float it on a cork in a bowl of water. It turns to point north.
+- To make a rocket better, change one thing at a time, then test again.
+!play uk-cb-sci-energy
+@show
+- Do two of the experiments with a leader.
+- Show your leader how it works, and one change you tried.
+!never use mains electricity from a plug socket. Use a small battery.
+@src Scouts: Cubs Scientist badge | https://www.scouts.org.uk/cubs/activity-badges/scientist/
+@src Scouts: Compass crafting activity | https://scouts.org.uk/activities/compass-crafting
+@src Scouts: Reaction rockets activity | https://scouts.org.uk/activities/reaction-rockets
+
+@section 3 | Living things | Plants, animals and you.
+
+@item 3 | Two living things experiments
+@todo pick two living things experiments, do them, and tell your leader what you found out.
+| Choose from | What to look for |
+| A wormery or ant colony | What changes over three or four weeks? |
+| Your pulse before, during and after exercise | How fast does your heart beat? |
+| Grow cress, beans or peas | What if there's no light? No water? |
+| Show plants take up water through stems | Try a white flower in coloured water |
+| Make yoghurt | Which living things make it? |
+| Your own idea | Agree it with your leader |
+- To find your pulse, put your first two fingers (not your thumb) on the inside of your wrist, below your thumb. Count the beats for 30 seconds, then double it.
+- Plants kept in the dark are likely to grow patchy and pale. They need light to grow strong and green.
+- Put living things back where you found them when you're done.
+!play uk-cb-sci-living
+@show
+- Do two of the experiments, and keep a record with notes or drawings.
+- Tell your leader what you found out.
+@src Scouts: Cubs Scientist badge | https://www.scouts.org.uk/cubs/activity-badges/scientist/
+@src Scouts: To grow or not to grow activity | https://scouts.org.uk/activities/to-grow-or-not-to-grow
+@src British Heart Foundation: checking your pulse | https://www.bhf.org.uk/informationsupport/tests/checking-your-pulse

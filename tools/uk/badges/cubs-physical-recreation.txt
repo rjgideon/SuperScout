@@ -1,0 +1,69 @@
+@badge cubs-physical-recreation | Physical Recreation | Play fair, learn the rules, keep at a sport for three months, look after your kit and talk about your training.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="8"/><path d="M12 4v16M4.5 9c3 1.5 12 1.5 15 0M4.5 15c3-1.5 12-1.5 15 0"/>
+@version Follows the Cubs Physical Recreation badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Good sporting attitude, the rules of your sport, three months of practice, your kit and your training.
+@official https://www.scouts.org.uk/cubs/activity-badges/physical-recreation/
+@grownup Your Cub chooses one or more sports and takes part for at least three months. Any sport counts, at a club, at school or with family. If your child has a health condition, get medical advice about the right activity first.
+@grownup For part 4, help your Cub bring their clothing and equipment to a meeting, and show them how you look after it at home.
+@grownup The official page says requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@section 1 | A good sport | Play fair in every game.
+
+@item 1 | Show a good sporting attitude
+@todo show a good sporting attitude in all the games and sports you play.
+- Play by the rules and accept the referee's or leader's decision.
+- Shake hands or say "well played", win or lose.
+- Encourage your team, and include everyone.
+!play uk-cb-prec-sport
+@show
+- In Pack games and in your sport, show you play fair. Your leader watches over a few weeks.
+@src Scouts: Cubs Physical Recreation badge | https://www.scouts.org.uk/cubs/activity-badges/physical-recreation/
+
+@section 2 | Your sports | Tell your leader, and learn the rules.
+
+@item 2 | Tell your leader about your sports
+@todo tell your leader about the sports you do, and find out as much as you can about them, especially the rules.
+- How many players? How do you score? What's a foul?
+- Find the rules from your coach, club or the sport's governing body.
+@show
+- Tell your leader about your sport and explain three of its rules.
+@src Scouts: Cubs Physical Recreation badge | https://www.scouts.org.uk/cubs/activity-badges/physical-recreation/
+
+@section 3 | Three months of practice | Skill that grows over time.
+
+@item 3 | Take part for three months
+@todo show you're fairly skilled in your sport, and take part in at least one of your sports for three months or more.
+- Go regularly: weekly at a club, school or with family.
+- Keep a simple log of when you went and what you learned.
+- Children aged 5 to 18 should aim for at least 60 minutes of moderate or vigorous activity a day, across the week.
+!play uk-cb-prec-active
+@show
+- Take part for at least three months, and show your leader some of your skills.
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+
+@section 4 | Your kit | Bring it, and show how you look after it.
+
+@item 4 | Show your clothing and equipment
+@todo bring the clothing and equipment for your sport to a meeting, and show how to look after it.
+- Say what each item is for, especially safety kit like a helmet or shin pads.
+- Show how you clean it, dry it and store it.
+- Show how you check it is in good condition before you use it.
+@show
+- Bring your kit to a meeting and show your leader how you look after it.
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+
+@section 5 | Training | How and when you practise.
+
+@item 5 | Talk about your training
+@todo tell a leader about the training and preparation you do for your sport. How and when do you practise?
+- Start slowly and build up bit by bit.
+- Say what you practise: skills, fitness, or game play.
+- Say how you get ready: kit packed, safety gear on, ready on time.
+!play uk-cb-prec-train
+@show
+- Tell your leader what a training session looks like and how often you go.
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+@src Scouts: Cubs Physical Recreation badge | https://www.scouts.org.uk/cubs/activity-badges/physical-recreation/

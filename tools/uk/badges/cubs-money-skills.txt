@@ -1,0 +1,94 @@
+@badge cubs-money-skills | Money Skills | Change money like a visiting Scout, budget for an activity, find out what changes how people spend, and make a guide to beating scams and fake money.
+@uksection cubs
+@icon <rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9v.5M18 14.5v.5"/>
+@version Follows the Cubs Money Skills badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Foreign money, a budget, spending choices, giving and saving, and scams.
+@official https://www.scouts.org.uk/cubs/activity-badges/money-skills/
+@grownup This badge has five parts: how a visiting Scout would change their money, a budget for a Scouts activity, what affects people's spending, how people in different cultures earn, save and give (then trying one way), and a guide to spotting online scams and fake money. The leaders decide when each part is done.
+@grownup Your Cub doesn't need money of their own for this badge. For the scams part, please look at examples together: a child shouldn't click on suspicious links or messages to research them. Remind them to always tell you about any message asking for money or details.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Foreign money | A visiting Scout needs pounds.
+
+@item 1 | How a visiting Scout changes money
+@todo explain how a Scout from another country would change their money into pounds for a camp in the UK.
+- Each country has its own money, called its **currency**. The UK uses pounds and pence.
+- The **exchange rate** says how much of one currency you get for another. Rates change, so it's worth checking.
+- You can change money at places like the Post Office, online, or at the airport. Airports are usually the most expensive.
+- Some places charge a fee, called **commission**, on top. Comparing helps you get more pounds.
+!play uk-cb-money-swap
+@show
+- Act it out with a friend: one of you is the visiting Scout, one runs the money shop. Use toy money and a made-up exchange rate.
+@src Post Office: where to exchange money | https://www.postoffice.co.uk/travel-money/guides/where-to-exchange-money
+@src Scouts: Cubs Money Skills badge | https://www.scouts.org.uk/cubs/activity-badges/money-skills/
+
+@section 2 | Budget an activity | Money in, money out.
+
+@item 2 | Make a budget for a Scouts activity
+@todo show how you'd make a budget for a Scouts activity, thinking about value for money and other things that matter, like local shops, fair choices and the environment.
+- A budget lists the **money coming in** and the **money going out**, then shows what's left.
+- Coming in: the cost each Cub pays, or money raised.
+- Going out: food, travel, entry tickets, craft things.
+- Value for money means the best you can get for what you spend, not always the cheapest.
+- You might choose to pay a bit more to buy from a local shop, buy fair trade, or reuse things to help the planet.
+| Item | Cost |
+| Hot chocolate for 20 Cubs | £8 |
+| Craft kit | £12 |
+| Total going out | £20 |
+@show
+- Plan a budget on paper for a Pack night or trip with your Six, and talk it through with a leader.
+@src MoneyHelper: budget planner | https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner
+@src Scouts: Cubs Money Skills badge | https://www.scouts.org.uk/cubs/activity-badges/money-skills/
+
+@section 3 | Why we buy | What changes people's choices.
+
+@item 3 | Things that influence spending
+@todo find out what can change the way different people spend money, then make a list of what changes your own choices.
+- **Beliefs and faith**: some people don't buy certain foods, or give part of their money away.
+- **Adverts**: they are made to make you want things. In the UK, ads must not tell children directly to buy, or to nag adults to buy for them.
+- **Friends**: wanting what others have is called peer pressure.
+- **Family, fashion and what you care about**, like animals or the planet.
+!play uk-cb-money-why
+@show
+- Make your own list of what influences what you buy or ask for, and share one with your Six.
+@src ASA: children, targeting | https://www.asa.org.uk/advice-online/children-targeting.html
+@src Scouts: Cubs Money Skills badge | https://www.scouts.org.uk/cubs/activity-badges/money-skills/
+
+@section 4 | Earn, save and give | Ways from different cultures.
+
+@item 4 | How people earn, save and give
+@todo talk with your Pack about how people in different cultures earn, save and give away money, then choose one way to try.
+- Many faiths encourage giving. For Muslims, **zakat** is giving money or help to people in need, every year, by those who have enough.
+- For Sikhs, **dasvandh** means "a tenth part": giving a tenth of what you earn to help the community.
+- People also earn in many ways: jobs, selling things they make, or pocket money for chores in some families.
+- Saving can be a money box, a bank account, or saving up for something with your family.
+- Ask friends and family how they do it, if they'd like to share.
+@show
+- Choose one way to try, like saving a little each week or giving to a cause you care about, and tell your leader how it went.
+@src Oak National Academy: charity and generosity (zakat) | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks2/units/muslims-what-are-the-joys-and-challenges-of-being-muslim-in-britain/lessons/charity-and-generosity
+@src Encyclopaedia of Sikhism (Punjabi University): dasvandh | https://eos.learnpunjabi.org/DASVANDH.html
+@src Scouts: Cubs Money Skills badge | https://www.scouts.org.uk/cubs/activity-badges/money-skills/
+
+@section 5 | Scams and fake money | Make a guide for other young people.
+
+@item 5 | A guide to scams and counterfeit money
+@todo make a guide that helps young people spot and protect themselves from online scams and fake money.
+## Online scams
+- Too good to be true? It probably is: free game coins, prizes you didn't enter.
+- Rushing you, or asking for passwords, a PIN or your details, are warning signs.
+- Never click strange links. Tell a trusted adult straight away.
+## Fake banknotes
+- **Look** at the see-through window: a portrait and the note's value.
+- **Tilt** the hologram: the value changes to the word "Pounds".
+- **Feel** for raised print, like on "Bank of England".
+- If you think a note is fake, give it to an adult. They can take it to the police.
+!play uk-cb-money-scam
+!play uk-cb-money-note
+@show
+- Make a poster, leaflet or short video guide with a trusted adult, and share it with your Pack.
+- Look at a real note with an adult and find the window, the hologram and the raised print.
+@src Childnet: how to protect young people from online scams | https://www.childnet.com/blog/how-to-protect-young-people-from-online-scams
+@src MoneyHelper: seven signs you're being scammed | https://www.moneyhelper.org.uk/en/blog/scams-and-fraud/seven-signs-youre-being-scammed
+@src Bank of England: how to check your banknotes | https://www.bankofengland.co.uk/banknotes/counterfeit-banknotes/how-to-check-your-banknotes

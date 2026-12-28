@@ -1,0 +1,92 @@
+@badge cubs-space | Space | Find out about the Earth and Sun, astronauts, satellites, stars, asteroids and comets.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="3.5" transform="rotate(-20 12 12)"/><path d="M19 4.5v2M18 5.5h2"/>
+@version Follows the Cubs Space badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem outdoors
+@card Day and night, eclipses, astronauts, satellites, constellations and comets.
+@official https://www.scouts.org.uk/cubs/activity-badges/space/
+@grownup The badge has six parts: how the Earth moves round the Sun, an astronaut, an idea for future space travel, satellites, stars and constellations, and asteroids and comets. The leaders decide when each part is done.
+@grownup If your Cub goes stargazing, an adult goes too, somewhere safe and away from roads and water. Make sure no one looks at the Sun, with eyes, binoculars or a telescope, unless they use proper solar filters or eclipse glasses.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Earth, Sun and Moon | Day, night and eclipses.
+
+@item 1 | How the Earth moves
+@todo find out how the Earth moves round the Sun, and explain night and day and a solar eclipse.
+- The Earth spins on its axis. One full spin takes 24 hours.
+- The side facing the Sun has day. The side facing away has night.
+- The Earth takes one year to go all the way round the Sun.
+- A solar eclipse is when the Moon passes between the Sun and the Earth, and its shadow falls on us.
+- In a total eclipse the Moon covers the whole Sun. In a partial one it covers just part.
+!never look straight at the Sun, even in an eclipse, without proper eclipse glasses or filters.
+!play uk-cb-spc-earth
+@show
+- Use a torch as the Sun and a ball as the Earth. Turn the ball to show day and night.
+- Put a small ball (the Moon) between them to show an eclipse.
+@src Oak National Academy: why we have day and night | https://www.thenational.academy/pupils/lessons/why-we-have-day-and-night/video
+@src Royal Museums Greenwich: Solar System quick facts | https://www.rmg.co.uk/stories/space-astronomy/solar-system-quick-facts
+@src Royal Museums Greenwich: solar eclipses explained | https://www.rmg.co.uk/stories/space-astronomy/solar-eclipses-explained
+
+@section 2 | Astronauts | So much to learn.
+
+@item 2 | Find out about an astronaut
+@todo find out about an astronaut, and the skills they learned to become one.
+- Tim Peake is a British astronaut with the European Space Agency.
+- In training he learned Russian, practised spacewalks in huge water tanks, and did survival courses.
+- He also learned to use a robot arm, run experiments and fix things on the Space Station.
+- You can pick any astronaut you like.
+@show
+- Make a fact card, poster or short talk about your astronaut for your Pack.
+@src ESA: Tim's training | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Principia/Tim_s_training
+
+@section 3 | Space travel in the future | Your big idea.
+
+@item 3 | Imagine the future
+@todo think about what space travel might be like in the future, and share your idea.
+- Where would you go? How would you get there?
+- What would you need to eat, drink and breathe?
+- What would you do on the way?
+@show
+- Draw, build or write about your idea, and share it with someone.
+@src Scouts: Cubs Space badge | https://www.scouts.org.uk/cubs/activity-badges/space/
+
+@section 4 | Satellites | Helpers in the sky.
+
+@item 4 | What satellites do
+@todo learn what a satellite is, and how satellites help us study and protect our planet.
+- The satellites in this badge are machines people have sent into space, high above the Earth.
+- Weather satellites help make weather forecasts.
+- Others measure how warm the Earth is, and the gases in the air.
+- They watch snow, sea ice, plants, seas and sea level.
+- Some carry phone and TV signals, or help with maps and finding your way.
+!play uk-cb-spc-sats
+@discuss one interesting thing satellites have found out about the Earth.
+@src The Schools' Observatory: useful satellites | https://www.schoolsobservatory.org/learn/space-technology/satellites/useful
+
+@section 5 | Stars and constellations | Patterns in the night sky.
+
+@item 5 | Stars and constellations
+@todo find out about stars and constellations, and how we see them from Earth.
+- A constellation is a pattern of stars that's easy to remember. There are 88 official ones.
+- Look for Orion: three bright stars in a row make his belt.
+- The Plough is seven bright stars in a constellation called the Great Bear.
+- What you can see depends on where you are and the time of year.
+- A star wheel (planisphere) or an app can help you find them.
+@show
+- Look at the night sky with a grown-up, or at pictures of it.
+- Make a model, craft or drawing of a constellation.
+@src Royal Museums Greenwich: what are constellations? | https://www.rmg.co.uk/stories/space-astronomy/constellations
+
+@section 6 | Asteroids and comets | Rocks and dirty snowballs.
+
+@item 6 | Asteroids and comets
+@todo find out what asteroids and comets are, and how they have affected planets.
+- Asteroids are rocky bodies. Most are between Mars and Jupiter.
+- Comets are like giant dirty snowballs. Near the Sun, the ice melts and leaves a tail.
+- About 66 million years ago, an asteroid 10 to 15 km wide hit the Earth near Mexico.
+- It left a crater about 150 km across. About three quarters of the Earth's animals died out, including the dinosaurs.
+!play uk-cb-spc-rocks
+@discuss what you think it would look like if a comet flew near the Earth.
+@src Royal Museums Greenwich: Solar System quick facts | https://www.rmg.co.uk/stories/space-astronomy/solar-system-quick-facts
+@src Natural History Museum: how an asteroid caused the extinction of the dinosaurs | https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html

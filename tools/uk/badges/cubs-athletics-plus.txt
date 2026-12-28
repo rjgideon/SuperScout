@@ -1,0 +1,39 @@
+@badge cubs-athletics-plus | Athletics Plus | Try six athletics events, score points and add up your best four.
+@uksection cubs
+@icon <path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 12v5M8.5 20h7M10 17h4v3h-4z"/>
+@version Follows the Cubs Athletics Plus badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Six events, points for each, and eight points from your best four.
+@official https://www.scouts.org.uk/cubs/activity-badges/athletics-plus/
+@grownup Your Cub tries six events from a list of nine and scores up to 3 points in each. Their best four scores need to add up to 8 or more. The leaders time, measure and decide when it's done.
+@grownup Events need a safe space, a warm-up first and a leader in charge of throwing and jumping. Please send suitable shoes and water, and tell the leaders about any health needs.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Six events, best four | Score points, then add up your best four.
+
+@item 1 | Score 8 points or more
+@todo take part in six events from the table, then add up your best four scores. Eight or more and you've earned it.
+- Warm up first, and cool down after.
+- For runs, a lower time is better. For throws and jumps, further or higher is better.
+
+| Event | 3 points | 2 points | 1 point |
+| 50 m sprint | 9 seconds | 10 seconds | 11 seconds |
+| Cricket ball throw | 25 m | 22 m | 18 m |
+| High jump | 96 cm | 86 cm | 76 cm |
+| Long jump | 3 m | 2.5 m | 2 m |
+| Sargent jump | 35 cm | 30 cm | 25 cm |
+| Shuttle run 6 × 10 m | 18 seconds | 19 seconds | 20 seconds |
+| 50 m skip with a rope | 12 seconds | 13 seconds | 14 seconds |
+| 1,000 m run | 5 minutes | 6 minutes | 10 minutes |
+| 4 × 100 m relay | 70 seconds | 80 seconds | 90 seconds |
+
+!play uk-cb-athp-score
+!play uk-cb-athp-better
+@show
+- Do six events with a leader timing and measuring.
+- Write down your score for each, pick your best four and add them up.
+@q You scored 3, 2, 2, 1, 1 and 0. Have you earned it?
+@a Yes. Your best four are 3, 2, 2 and 1, which makes 8.
+@src Scouts: Cubs Athletics Plus badge | https://www.scouts.org.uk/cubs/activity-badges/athletics-plus/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities

@@ -1,0 +1,111 @@
+@badge cubs-fire-safety | Fire Safety | Meet firefighters, practise a fire drill, plan your way out at home and learn to stay safe near campfires, bonfires and fireworks.
+@uksection cubs
+@icon <path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5.5 1 1.5 1.5 2.5 2.5 2.5C12 8 11 6 12 3z"/>
+@version Follows the Cubs Fire Safety badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Firefighters, fire drills, a home escape plan, smoke alarms, campfires and fireworks.
+@official https://www.scouts.org.uk/cubs/activity-badges/fire-safety/
+@notice **Never light a fire, a match or a firework to practise anything on this page.** Never dial 999 to practise.
+@grownup Several parts happen at home: making an escape plan with your Cub, checking your smoke alarms together and spotting fire risks. Many local fire and rescue services offer free home fire safety visits and visit Cub Packs. The leaders decide when a part is done.
+@grownup An adult does all lighting of fires, candles and fireworks. Children under five should never be given sparklers, and older children need gloves and an adult right beside them.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Firefighters | Meet them, or find out what they do.
+
+@item 1 | What firefighters do
+@todo visit a fire station or have a firefighter visit your Pack, or find out about other things firefighters do.
+Firefighters do much more than put out fires. They:
+- rescue people from car crashes and road accidents
+- rescue people from water and high places
+- rescue animals that are stuck
+- give home fire safety visits and help people fit smoke alarms
+@show
+- Visit a fire station, or meet a firefighter at your meeting place, and ask them two questions.
+@src London Fire Brigade: respond to fires and other emergencies | https://www.london-fire.gov.uk/about-us/what-we-do/respond-to-emergencies/
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+
+@section 2 | Fire drill | What to do if a fire starts.
+
+@item 2 | Practise a fire drill
+@todo take part in a fire drill at your meeting place.
+- Shout "Fire!" to warn everyone.
+- Leave straight away. Don't stop for your things.
+- Close doors behind you to slow down the fire and smoke.
+- Go to the meeting point and wait for the leaders to count everyone.
+- If there's smoke, keep low, where the air is clearer.
+!911 once you're safely out. Don't think someone else has called.
+@show
+- Take part in a fire drill with your Pack, walking calmly to the meeting point.
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+
+@section 3 | Your home escape plan | Plan it with your family.
+
+@item 3 | Make an escape plan
+@todo make an emergency escape plan for your home.
+1. Walk round your home and find the quickest way out of every room.
+2. Find a second way out, in case the first one is blocked.
+3. Keep hallways and doors clear of clutter.
+4. Keep door and window keys near the door or window, where everyone knows.
+5. Pick a meeting place outside, like a lamppost.
+6. Practise it with everyone, sometimes in the dark.
+!never hide from firefighters, or go back inside for toys or pets. Get out, stay out.
+!play uk-cb-fire-plan
+@show
+- Draw a plan of your home with your family, mark the ways out and the meeting place, and practise it.
+@src GOV.UK Fire Kills: escape plan | https://firekills.campaign.gov.uk/escape
+
+@section 4 | Smoke and heat alarms | Early warning.
+
+@item 4 | Why alarms matter
+@todo find out why smoke and heat alarms are important, and how to check them and change batteries.
+- An alarm warns you early, even when you're asleep.
+- Every level of a home needs at least one smoke alarm, on the ceiling.
+- Kitchens get a heat alarm instead, because cooking smoke sets off smoke alarms.
+- **Test alarms at least once a month** by pressing the button.
+- Change a one-year battery every year. Some alarms have a sealed ten-year battery: then the whole alarm is changed after ten years.
+!play uk-cb-fire-alarm
+@show
+- Test the alarms at home with a grown-up. A grown-up uses the steps or ladder.
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+
+@section 5 | Fire dangers | Spot three.
+
+@item 5 | Three dangers
+@todo point out three things at home or your meeting place that could start a fire.
+- **Cooking** left alone. About half of home fires start in the kitchen.
+- **Candles** near curtains, or left burning in an empty room.
+- **Too many plugs** in one socket or extension lead.
+- **Heaters** near curtains or furniture, or used to dry clothes.
+- **Matches and lighters** where young children can reach them.
+!play uk-cb-fire-spot
+@show
+- Walk round your home or meeting place with an adult and point out three dangers. Say how to make each one safer.
+@src GOV.UK: fire safety in the home | https://www.gov.uk/government/publications/make-your-home-safe-from-fire/fire-safety-in-the-home-accessible-version
+
+@section 6 | Campfires | Safe for everyone.
+
+@item 6 | Campfire safety
+@todo find out how to keep a campfire safe for everyone.
+- Leaders choose the spot: bare earth, no low branches, not on peat or over tree roots.
+- A bucket of water or a pile of earth and a spade sits close by.
+- A fire is never left alone.
+- Tie long hair back. Stay calm and don't run near the fire.
+- Never put plastic or foil on a fire. Never use petrol or other fuels to light one.
+@show
+- At a campfire with your leaders, show where you sit and where the water is, and how you move around the fire safely.
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@section 7 | Bonfires and fireworks | Bonfire Night and other celebrations.
+
+@item 7 | Behave around bonfires and fireworks
+@todo explain how to behave around a bonfire and fireworks.
+- The safest place is an organised display.
+- Stand well back, behind the barrier. Bonfire barriers should keep people at least five metres away.
+- Adults light fireworks. Never go near a firework once it's lit, even if it didn't go off.
+- Sparklers: wear gloves, light one at a time, hold it at arm's length, and put it in a bucket of cold water when it's done.
+- Children under five should never have sparklers.
+!play uk-cb-fire-night
+@discuss what you'd do if a friend picked up a firework that hadn't gone off.
+@src Staffordshire Fire and Rescue: Bonfire Night safety | https://www.staffordshirefire.gov.uk/your-safety/safety-at-home/bonfire-night-safety/
+@src Essex County Fire and Rescue: bonfire and firework safety | https://www.essex-fire.gov.uk/bonfire-and-firework-safety

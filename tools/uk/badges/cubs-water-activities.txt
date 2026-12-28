@@ -1,0 +1,45 @@
+@badge cubs-water-activities | Water Activities | Learn the safety rules for the water, then try water sports with a qualified instructor.
+@uksection cubs
+@icon <path d="M3 15c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0M3 19c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/><path d="M12 4l5 8H7z"/>
+@version Follows the Cubs Water Activities badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active outdoors
+@card Water safety rules, then snorkelling, surfing, rafting and more.
+@official https://www.scouts.org.uk/cubs/activity-badges/water-activities/
+@grownup Your Cub explains the safety rules for water activities, then either reaches one of the listed beginner awards (snorkelling, scuba, water skiing or windsurfing) or takes part in two activities such as snorkelling, surfing or rafting. The leaders decide when each part is done.
+@grownup Every in-water activity must be run by a qualified instructor or an approved provider, with the right buoyancy aids and kit. This guide only covers the safety rules: the skills themselves are taught by the instructor. Tell the leaders about your Cub's swimming ability and any medical needs.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Water safety rules | Know them before you go in.
+
+@item 1 | The safety rules
+@todo explain the safety rules for all water activities.
+1. **Stop and think.** Look for dangers, and read the signs and advice.
+2. **Stay together.** Go with friends or family. Swim where there are lifeguards.
+3. **Call 999.** If someone is in trouble, don't go in after them. At the coast, ask for the Coastguard.
+4. **Float.** If you fall in, stay calm, float on your back and call for help.
+5. **Throw.** Throw something that floats to someone who has fallen in.
+- Water in the UK is often cold enough to take your breath away, even in summer.
+- Always listen to your instructor and wear the kit they give you.
+!911 and ask for the Coastguard if someone is in trouble at the coast. 112 works too.
+!play uk-cb-wtr-code
+!play uk-cb-wtr-flags
+@show
+- Tell your leader the five steps, and show the Float to Live position on dry land: lie back, arms and legs spread.
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src RNLI: flags and signs | https://rnli.org/safety/beach-safety/flags-and-signs
+
+@section 2 | Try water activities | With a qualified instructor.
+
+@item 2 | Reach an award, or try two activities
+@todo either reach one of the beginner awards, or take part in two water activities.
+- **Option A, an award:** BSAC Dolphin Snorkeller, PADI Bubble Maker or Seal Team, British Water Ski and Wakeboard Cutting Edge, or RYA Youth Windsurfing Stage 1.
+- **Option B, two activities:** pick from scuba diving, snorkelling, windsurfing, water skiing, surfing and rafting.
+- A qualified instructor teaches the skills and keeps you safe. Follow what they say.
+!play uk-cb-wtr-pick
+@show
+- Take part in your activities or award course with a qualified instructor.
+- Tell your leader what you did and one thing you learned.
+!never go in or on the water for these activities without your instructor or leader there.
+@src Scouts: Cubs Water Activities badge | https://www.scouts.org.uk/cubs/activity-badges/water-activities/

@@ -1,0 +1,62 @@
+@badge cubs-collector | Collector | Build up a collection over three months, show it off in a fun way, talk about it and look at someone else's.
+@uksection cubs
+@icon <rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 12h18M12 4v16"/><circle cx="7.5" cy="8" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/>
+@version Follows the Cubs Collector badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Three months of collecting, a great display and a look at another collection.
+@official https://www.scouts.org.uk/cubs/activity-badges/collector/
+@grownup This badge has four parts: building a collection of similar things over three months, displaying it, talking about it, and looking at someone else's collection. It doesn't need to cost money: stickers, postcards, badges or photos all count. The leaders decide when each part is done.
+@grownup Please help your Cub keep the collection safe and choose things that are fine to collect. In the countryside, the Countryside Code says to leave rocks, stones and plants as you find them, so photos are a good way to collect nature. Any online display should be shared only with people you agree to.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Build a collection | Three months of finding things that go together.
+
+@item 1 | Collect for three months
+@todo over three months, build up a collection of things that are alike.
+- Pick a theme you love. Scouts suggests things like sports stickers or cards, badges or medals, or postcards, magnets and keyrings from trips.
+- Things in a collection are alike in some way: the same kind, the same colour, or from the same kind of place.
+- Keep them safe in a box, folder or album so nothing gets lost or bent.
+- Nature collections: leave rocks, stones and plants where you find them, and take photos instead.
+!play uk-cb-col-fits
+@show
+- Collect things for at least three months.
+- Keep a simple note of when and where you got each one.
+@discuss why you chose your theme, and where you could find more.
+@src Scouts: Cubs Collector badge | https://www.scouts.org.uk/cubs/activity-badges/collector/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 2 | Show it off | Make people want to look.
+
+@item 2 | Display your collection
+@todo show your collection in an exciting and interesting way.
+- Sort it into groups first, like by colour, size, place or date.
+- Add short labels so people know what they are looking at.
+- You could use a board, a box with sections, a scrapbook, photos, or a slideshow on a computer or tablet.
+!play uk-cb-col-display
+@show
+- Make a display of your collection and set it up for your Pack to see.
+@src Scouts: Cubs Collector badge | https://www.scouts.org.uk/cubs/activity-badges/collector/
+
+@section 3 | Talk about it | Your favourites and why.
+
+@item 3 | Talk about your collection
+@todo talk about the things in your collection, and which ones interest you most.
+- Which item is your favourite? Why?
+- Which was hardest to find?
+- Is there a story behind any of them?
+@show
+- Tell your Six or Pack about your collection for a few minutes.
+@src Scouts: Cubs Collector badge | https://www.scouts.org.uk/cubs/activity-badges/collector/
+
+@section 4 | Look at another collection | What works and what doesn't?
+
+@item 4 | View someone else's collection
+@todo look at a collection made by someone else, and think about how it's shown.
+- It could be a friend's or family member's collection, or one in a museum.
+- What do you like about how it's laid out? What would you change?
+- Is it easy to read the labels? Can you see everything?
+!play uk-cb-col-look
+@show
+- Visit or look at another collection, and tell your leader one thing you liked about how it was shown and one thing you'd change.
+@src Scouts: Cubs Collector badge | https://www.scouts.org.uk/cubs/activity-badges/collector/

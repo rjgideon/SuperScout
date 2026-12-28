@@ -1,0 +1,77 @@
+@badge cubs-diy | DIY | Use tools safely, learn about different woods and boards, and help design and make something useful.
+@uksection cubs
+@icon <path d="M14.5 5.5a4 4 0 0 0-5 5L4 16l4 4 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/>
+@version Follows the Cubs DIY badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills creative
+@card Safe tools, hardwood and softwood, plywood and MDF, and a real project you make.
+@official https://www.scouts.org.uk/cubs/activity-badges/diy/
+@grownup This badge has four parts: using and caring for tools safely, talking about working safely (especially with electric tools), learning about kinds of wood and board, and helping design and make something useful. The leaders decide when each part is done.
+@grownup An adult must supervise all the making, as the official page says. Please make sure your Cub wears goggles and other safety kit the job needs, keeps fingers clear of blades, and only uses a drill, saw or glue gun with an adult right beside them. Cutting or sanding MDF makes fine dust, so wear a mask.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Tools | Use them safely and look after them.
+
+@item 1 | Use and care for tools
+@todo show how to use and look after some tools safely, like a hammer, saw, screwdriver, drill or glue gun.
+- Read the instructions for a tool before you use it.
+- Use the right tool for the job, and check it isn't broken first.
+- Wear the safety kit the job needs, like goggles and gloves.
+- Switch off and unplug electric tools before you clean or fix them.
+- A glue gun gets very hot. Keep fingers away from the tip and the hot glue.
+- Clean tools and put them away when you finish.
+!play uk-cb-diy-kit
+@show
+- With an adult, show how to use three or more tools safely, and how to clean and put them away.
+!never use a saw, drill or glue gun without an adult right beside you.
+@src Scouts: Cubs DIY badge | https://www.scouts.org.uk/cubs/activity-badges/diy/
+@src RoSPA: DIY safety factsheet | https://www.rospa.com/media/documents/campaigns-fundraising/campaigns/diy-safety-factsheet.pdf
+
+@section 2 | Working safely | Especially with electric tools.
+
+@item 2 | Talk about working safely
+@todo talk to your leader about how to work safely on your projects, especially with electric tools.
+- Keep your work area tidy, and tidy up after each job.
+- Keep tools, paints and chemicals away from little children and pets.
+- An RCD (a safety switch) is a good idea with power tools if the building doesn't have one.
+- Keep chemicals in their own containers, never unmarked ones.
+!play uk-cb-diy-safe
+@discuss what could go wrong on your project, and how you'll stop it.
+@src RoSPA: DIY safety factsheet | https://www.rospa.com/media/documents/campaigns-fundraising/campaigns/diy-safety-factsheet.pdf
+
+@section 3 | Woods and boards | What's the difference, and what's each one for?
+
+@item 3 | Hardwood, softwood and boards
+@todo learn the difference between hardwood, softwood, chipboard, plywood and MDF, and what each is best for.
+| Material | What it is | Good for |
+| Hardwood | Wood from broadleaved trees, like oak, ash and beech | Furniture, floors |
+| Softwood | Wood from conifers, like pine and spruce | Building, roofs, fencing |
+| Plywood | Thin layers of wood glued with the grain crossing | Cupboards, sheds, floors |
+| Chipboard | Wood chips and sawdust pressed together | Shelves, worktops. It swells if it gets wet |
+| MDF | Fine wood dust and glue pressed into a board | Furniture. It paints well |
+- Hardwood isn't always harder. Balsa is very soft, but it's a hardwood.
+!play uk-cb-diy-wood
+@show
+- Look at and feel a sample of each one with your leader, and say what you'd use it for.
+@src Forestry Commission: the difference between hardwood and softwood | https://forestrycommission.blog.gov.uk/2025/07/31/dont-get-stumped-by-timber-terms-understanding-the-differences-between-hardwood-and-softwood/
+@src British Woodworking Federation: hardwood and softwood handout | https://www.bwf.org.uk/wp-content/uploads/WIMT-Handout-18.pdf
+@src Glasgow schools design and technology: manufactured boards fact file | https://blogs.glowscotland.org.uk/gc/public/springburnacaddesignandtechnology/uploads/sites/6970/2016/09/wood_part_2_fact_file.pdf
+
+@section 4 | Make something | Plan it, build it, finish it.
+
+@item 4 | Design and make something useful
+@todo help design and make something useful, with an adult supervising.
+- Ideas: a bird box, a pencil holder, a shelf or a box with a lid.
+- Draw your design and write the sizes on it.
+- You'll need to measure, saw, join wood in two different ways, use a hammer, screwdriver and drill, and paint, stain or varnish it.
+- Two ways to join wood are nails and screws. Wood glue is another.
+- Sand the wood smooth before you paint or varnish it.
+!play uk-cb-diy-make
+@show
+1. Draw your design and measure and mark the wood.
+2. Saw the pieces, with an adult holding or clamping the wood.
+3. Join the pieces in two different ways, using a hammer, screwdriver and drill.
+4. Sand the surfaces, then stain, varnish or paint.
+!never put your fingers in front of a saw blade or drill bit.
+@src Scouts: Cubs DIY badge | https://www.scouts.org.uk/cubs/activity-badges/diy/
+@src RoSPA: DIY safety factsheet | https://www.rospa.com/media/documents/campaigns-fundraising/campaigns/diy-safety-factsheet.pdf

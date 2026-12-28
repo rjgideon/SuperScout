@@ -1,0 +1,139 @@
+@badge cubs-communicator | Communicator | Follow instructions, take a phone message, send a message, chat to an adult and pick three fun ways to communicate.
+@uksection cubs
+@icon <path d="M4 5h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2v3l-3-3h-5"/>
+@version Follows the Cubs Communicator badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Instructions, phone messages, texts and emails, codes, sign language and more.
+@official https://www.scouts.org.uk/cubs/activity-badges/communicator/
+@grownup This badge has five parts: following instructions, taking a phone message, sending an email or text, talking with an adult helper, and three choices from a list (codes, a local news report, how deaf or blind people communicate, another language, amateur radio, JOTA-JOTI, linking with another Pack, telling a story, or remembering a message). The leaders decide when each part is done.
+@grownup Please be the trusted adult for the email and text part: use a device and contacts you choose. Amateur radio contact needs a licensed operator, and messages with another Pack go through the leaders.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Follow instructions | Listen, check, then do.
+
+@item 1 | Directions or instructions
+@todo get someone to give you directions or instructions, check you understood, then follow them.
+- Listen to the whole thing before you start.
+- Say it back in your own words to check you've got it right.
+- Ask a question if something isn't clear.
+- Then do it, one step at a time.
+!play uk-cb-com-listen
+@show
+- Ask someone to give you directions to a place, or instructions to make or do something.
+- Repeat them back, then follow them while they watch.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@section 2 | Take a phone message | Get all the main details.
+
+@item 2 | Answer a call
+@todo have someone you know call you, and write down what they say with all the main details.
+- Have paper and a pen ready.
+- Write down who called, what the message is, and any times, places or numbers.
+- Read it back to them to check it's right.
+!play uk-cb-com-phone
+@show
+- Ask a family member or friend to call you with a short message.
+- Write it down and read it back to them.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@section 3 | Emails and texts | Send a message, safely.
+
+@item 3 | Send an email and a text
+@todo show you can send an email and a text message.
+- Put the right person in the "to" box, and check before you press send.
+- Give an email a short subject line, like "Pack trip".
+- Keep your personal information private, and tell a trusted adult if a message upsets you.
+!play uk-cb-com-safe
+@show
+- With a trusted adult, send an email and a text to someone they agree, like a relative.
+- You could also show how to send a message on a phone or tablet.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+@src Childnet: SMART rules | https://www.childnet.com/blog/smart-rules-quiz
+
+@section 4 | Meet an adult helper | Two minutes of chat.
+
+@item 4 | Introduce yourself
+@todo introduce yourself to an adult who helps your Pack, and talk to them for two minutes.
+- Say hello and tell them your name.
+- Talk about your life, school or hobbies.
+- Look at them, speak clearly, and ask them a question back.
+@show
+- Introduce yourself to a Pack helper and chat for two minutes.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@section 5 | Choose three | Pick three of these nine.
+
+@item 5a | Codes and secret messages
+@todo write three messages in a code, cipher, invisible ink or semaphore, and work out three from someone else.
+- In semaphore, you show each letter by where you hold two flags.
+- A simple code swaps each letter for another, like A for B and B for C.
+- Swap messages with a friend and crack each other's.
+!play uk-cb-com-code
+@show
+- Write and send three secret messages, and decode three you're given.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+@src Scouts: practise semaphore signalling | https://www.scouts.org.uk/activities/practice-semaphore-signalling
+
+@item 5b | Report on a local event
+@todo report on something that happened near you, now or in the past.
+- Say what happened, where, when and who was there.
+- Write it for a newsletter, or record it for people to listen to.
+@show
+- Write or record your report and share it with your Pack.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@item 5c | How deaf and blind people communicate
+@todo find out how people with a visual or hearing impairment communicate, and learn a simple phrase.
+- Braille is a code of raised dots, six in each cell, read with the fingertips.
+- British Sign Language (BSL) uses hands, face and body, and has its own grammar. It became an official language in Britain in 2022.
+- Learn from a good teacher, a video or a deaf or blind person who is happy to share.
+@show
+- Learn a simple phrase, like "hello, my name is…", in BSL or braille, and show it to your Pack.
+@src RNIB: what is braille? | https://help.rnib.org.uk/help/daily-living/what-is-braille
+@src RNID: British Sign Language | https://rnid.org.uk/information-and-support/deaf-awareness/british-sign-language/
+
+@item 5d | Another language
+@todo hold a simple conversation in another language.
+- Learn hello, goodbye, please, thank you and how to say your name.
+- Practise with someone who speaks the language.
+@show
+- Have a short chat in another language with someone who speaks it.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@item 5e | Amateur radio
+@todo pass a message to someone using amateur radio.
+- A licensed radio operator must be with you and look after the radio.
+@show
+- Send a short message over amateur radio with a licensed operator.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+
+@item 5f | JOTA or JOTI
+@todo take part in Jamboree On The Air or Jamboree On The Internet.
+- It's a free event where Scouts round the world talk by radio and online. It runs on the third weekend of October.
+@show
+- Take part with your Pack and talk to Scouts somewhere else.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+
+@item 5g | Link up with another Pack
+@todo make contact with another Pack and send them videos, letters or emails.
+- Your leader sets it up and decides how long it lasts.
+@show
+- Send and answer messages with another Pack for as long as your leader suggests.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@item 5h | Tell a story
+@todo tell a story about something you did with your leaders and other Cubs.
+- Have a start, a middle and an end.
+- Speak clearly, and check everyone is following.
+@show
+- Tell your story to your Six or Pack.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/
+
+@item 5i | Remember a message
+@todo get a message from an adult or Young Leader, remember it, and repeat it 10 minutes later.
+- Say it in your head a few times.
+- Spot the key words, like names, times and places.
+@show
+- Repeat the message back to them 10 minutes later.
+@src Scouts: Cubs Communicator badge | https://www.scouts.org.uk/cubs/activity-badges/communicator/

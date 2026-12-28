@@ -1,0 +1,96 @@
+@badge cubs-artist | Artist | Pick three art projects, from painting and clay to posters, models and videos.
+@uksection cubs
+@icon <path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>
+@version Follows the Cubs Artist badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Choose three: a gallery visit, painting, clay, a card, a poster, a video and more.
+@official https://www.scouts.org.uk/cubs/activity-badges/artist/
+@grownup Your Cub picks three of ten art activities. A leader or another adult must be with them for at least one. A computer can be used for the greetings card or the poster, but not both. The leaders decide when each part is done.
+@grownup Please help with messy or sharp tools (craft knives, glue guns, kilns) and check anything filmed or shared online: a trusted adult should agree what goes in a video and where it goes.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Choose three | Do any three of these. A leader or another adult must be with you for at least one.
+
+@item 1 | Visit an art gallery
+@todo visit an art gallery and look closely at some of the art.
+- Pick a favourite piece. What is it made of? How does it make you feel?
+- Galleries ask you to look but not touch.
+@show
+- Go with your Pack or a grown-up, then tell your leader about your favourite piece.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 2 | Design and build a model
+@todo plan a model on paper, then build it.
+- Draw it first, from the front and the side.
+- Junk like boxes and tubes works well.
+@show
+- Make a plan, build the model and show it to your leader.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 3 | Paint a still life or a landscape
+@todo draw or paint a still life or a landscape.
+- A still life shows things that don't move, like fruit, flowers or a jug.
+- A landscape shows natural scenery, like hills, trees or the sea.
+!play uk-cb-art-types
+@show
+- Set up some objects, or look out at a view, and draw or paint what you see.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+@src Tate: still life | https://tate.org.uk/art/art-terms/s/still-life
+@src Tate: genres | https://www.tate.org.uk/art/art-terms/g/genres
+
+@item 4 | Draw from your imagination
+@todo imagine an event, a character or a scene, then draw it with a pencil, brush, pen or crayon.
+- It could be a dragon, a space trip or your dream camp.
+@show
+- Draw your idea and tell your leader what is happening in it.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 5 | Make a greetings card
+@todo design and make a greetings card.
+- Think who it's for and what the day is.
+- You can use a computer for this or for the poster, but not both.
+@show
+- Make the card and give it to someone.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 6 | Make a clay model
+@todo make a model out of clay.
+- Keep the clay soft and damp while you work.
+- Wash your hands when you finish.
+@show
+- Shape your model and show it to your leader.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 7 | A photo display
+@todo make a display of photos about something you like.
+- Pick a subject, like your pet, the seasons or your Pack.
+- Ask before you take a photo of a person.
+@show
+- Take or collect the photos and set them out with labels.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 8 | A Scouting poster
+@todo make a poster for Scouting or a Cub event.
+- Say what it is, when and where, in big clear words.
+- One bold picture catches the eye.
+!play uk-cb-art-poster
+@show
+- Make the poster and show it to your leader.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 9 | A decorated book cover
+@todo design and make a decorated cover for a book.
+- Show the title and a picture that hints at what's inside.
+@show
+- Make the cover and wrap it round a book.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/
+
+@item 10 | Make a video
+@todo make a short video about something that interests you.
+- Plan it first: beginning, middle and end.
+- Ask before you film anyone. A trusted adult checks it before it is shared anywhere.
+!play uk-cb-art-video
+@show
+- Plan, film and show your video to your leader.
+@src Scouts: Cubs Artist badge | https://www.scouts.org.uk/cubs/activity-badges/artist/

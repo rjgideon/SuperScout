@@ -1,0 +1,113 @@
+@badge cubs-personal-safety | Personal Safety | Know the dangers of risky places, use a safety code, make your own, and know what to do with strangers, helplines and the internet.
+@uksection cubs
+@icon <path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>
+@version Follows the Cubs Personal Safety badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Dangerous places, safety codes, strangers, Childline, staying safe online and your address.
+@official https://www.scouts.org.uk/cubs/activity-badges/personal-safety/
+@grownup This badge covers risky places, safety codes, strangers, helplines, the internet, and knowing an address and phone number. The talks about strangers and the internet work best with you: agree family rules together, such as telling you where they're going, who with and when they'll be back.
+@grownup Online safety parts are done with a trusted adult. Childline (0800 1111) is free and open all day and night for children in the UK. You can help by showing your Cub that asking for help is always the right thing to do.
+@grownup The official page says requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@section 1 | Dangerous places | Pick two, and explain the dangers.
+
+@item 1 | Explain the dangers of two places
+@todo explain the dangers of playing on or near two of these: railways, busy roads, building sites, cliffs, canal banks, sand, gravel pits, farmyards, river banks, quarries, moorlands or lakes.
+- **Railways:** overhead lines carry 25,000 volts, and some lines have a live third rail. Never go on the tracks.
+- **Water (canals, rivers, lakes, gravel pits):** it can be very cold, deeper than it looks, with hidden rubbish and steep, slippery banks.
+- **Building sites, quarries and farmyards:** big machines, holes, falling things and animals. Places like these are for workers, not play.
+!911 if someone is hurt or in danger near a railway or water.
+!play uk-cb-psafe-places
+@show
+- Pick two places and explain to your leader or Six what makes each one dangerous and how to stay safe.
+!never play on or near a railway line. If someone is touching a live rail, don't pull them off.
+@src Scouts: Cubs Personal Safety badge | https://www.scouts.org.uk/cubs/activity-badges/personal-safety/
+@src Network Rail: trespass and electricity facts | https://safety.networkrail.co.uk/3060_tresspass_infographic_generic
+@src RoSPA: the Water Safety Code | https://www.rospa.com/leisure-water-safety/water/advice/water-safety-code
+
+@section 2 | Use a safety code | Water Safety, Bathing or Firework Code.
+
+@item 2 | Show you can use a code
+@todo show you can use at least one of these: the Water Safety Code, the Bathing Code or the Firework Code.
+## Water Safety Code
+1. **Stop and think:** spot the dangers.
+2. **Stay together:** never go near water alone.
+3. **Float:** if you fall in, float on your back until you can breathe calmly, then call for help or swim to safety.
+4. **Call 999** in an emergency.
+## Firework Code (for watchers)
+- Go to an organised display if you can. Only adults light fireworks.
+- Watch from a safe distance. Never go back to a lit firework.
+- Never put fireworks in your pocket or throw them.
+- Sparklers: wear gloves, hold at arm's length, one at a time, then drop it in a bucket of cold water.
+!play uk-cb-psafe-water
+@show
+- Explain your code to your leader, and show what you'd do, like spotting dangers on a walk by water or the safe way to hold a sparkler (unlit).
+!never go near water on your own.
+@src RoSPA: the Water Safety Code | https://www.rospa.com/leisure-water-safety/water/advice/water-safety-code
+@src Scouts: Codemakers water safety code | https://prod-cms.scouts.org.uk/media/2774/codemakers-water-safety-code.pdf
+@src RoSPA: fireworks safety | https://www.rospa.com/home-safety/fireworks-safety
+@src Scouts: Codemakers fireworks code | https://prod-cms.scouts.org.uk/media/2771/codemakers-fireworks-code.pdf
+
+@section 3 | Make your own code | Car, train, playground or your idea.
+
+@item 3 | Make up a safety code
+@todo make up a safety code of your own, for example for car passengers, train passengers or the playground.
+- Think of the dangers first, then a rule for each one.
+- Keep it short: four to six rules is plenty.
+- Make it catchy, like the Water Safety Code, so people remember it.
+@show
+- Write or draw your code as a poster, and show it to your Pack.
+@src Scouts: Cubs Personal Safety badge | https://www.scouts.org.uk/cubs/activity-badges/personal-safety/
+
+@section 4 | Strangers and going out | What to do, and what to tell your grown-ups.
+
+@item 4 | If a stranger talks to you
+@todo explain what you must do if a stranger starts talking to you, and what you must tell your parents or carers before you go out without them.
+- Don't go off with anyone you weren't expecting, even if they say they know your family.
+- If someone frightens you: **yell, run and tell** a trusted adult.
+- Safer strangers can help: police officers, shop staff, teachers. You can go into a shop, library or surgery and ask for help.
+- Before you go out, tell your grown-ups **where** you're going, **who** with, and **when** you'll be back.
+- If you're worried about anyone, even someone you know, tell a grown-up. If they don't help, tell another one.
+!play uk-cb-psafe-story
+@show
+- Tell your leader what you'd do if a stranger talked to you, and what you tell your grown-ups before going out.
+@src Just One Norfolk (NHS): staying safe around other people | https://justonenorfolk.nhs.uk/staying-safe/staying-safe-around-others/staying-safe-around-other-people
+
+@section 5 | Helplines | How and why to contact Childline.
+
+@item 5 | Find out about Childline
+@todo find out how and why you might contact a helpline like Childline.
+- Childline is free to call on **0800 1111**, day and night.
+- You can talk about anything. No problem is too big or too small.
+- You can also use 1-2-1 chat on the Childline website.
+- If you're in danger right now, call 999.
+@q Will a call to Childline show on the phone bill?
+@a Calls from most UK landlines and mobiles don't show on the bill.
+@src Childline: contacting Childline | https://childline.org.uk/get-support/contacting-childline/
+
+@section 6 | Safe online | Common sense rules, with a trusted adult.
+
+@item 6 | Stay safe online
+@todo explain the best ways to stay safe online, and write down some common sense rules. Do this with a trusted adult.
+- **S**afe: keep your private details to yourself.
+- **M**eet: never meet someone you only know online.
+- **A**ccept: think before opening files or accepting friend requests from people you don't know.
+- **R**eliable: not everything online is true.
+- **T**ell: if something online upsets you, tell a trusted adult.
+- Ask a trusted adult before you post any photo.
+!play uk-cb-psafe-smart
+@show
+- With a trusted adult, write your own list of online rules and show it to your leader.
+@src Childnet: SMART rules quiz | https://www.childnet.com/blog/smart-rules-quiz
+@src CEOP Education: younger children sharing pictures or videos online | https://www.ceopeducation.co.uk/parents/articles/Has-your-child-shared-a-picture-or-video-online-/
+
+@section 7 | Your address and number | Know them by heart.
+
+@item 7 | Memorise them
+@todo learn your address and your home phone number or a parent's or carer's mobile number by heart.
+- Say them out loud a few times a day until you know them.
+- If you get lost, stay where you are, or ask a shop worker or a parent with children for help.
+@show
+- Say your address and the phone number to your leader without looking.
+@src Just One Norfolk (NHS): staying safe around other people | https://justonenorfolk.nhs.uk/staying-safe/staying-safe-around-others/staying-safe-around-other-people

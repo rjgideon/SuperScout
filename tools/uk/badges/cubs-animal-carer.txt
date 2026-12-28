@@ -1,0 +1,97 @@
+@badge cubs-animal-carer | Animal Carer | Look after an animal for two months, then find out more about animals and the wild.
+@uksection cubs
+@icon <path d="M8 13c-2 1.5-3 3.5-2 5s3.5 1 6 1 5 .5 6-1-1-3.5-3-5-6-1.5-7 0z"/><circle cx="5.5" cy="9" r="1.8"/><circle cx="9.5" cy="5.5" r="1.8"/><circle cx="14.5" cy="5.5" r="1.8"/><circle cx="18.5" cy="9" r="1.8"/>
+@version Follows the Cubs Animal Carer badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Care for an animal for two months and find out how to help wildlife.
+@official https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+@grownup This badge has two parts: caring for a pet or farm animal for at least two months, then two choices from wildlife dangers, owning a pet, a visit, a three-month wildlife record or joining a wildlife society. Your Cub doesn't need a pet of their own: a family, friend's, school or shelter animal counts. The leaders decide when each part is done.
+@grownup Please help with hand-washing after animals, watch for allergies and bites, and check any visit, society or animal is suitable. Don't let your Cub handle wild animals.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Care for an animal | Do one of these for at least two months.
+
+@item 1a | Help care for a farm animal
+@todo help look after a farm animal for at least two months.
+- Find out the right food for it, and how much.
+- Learn the signs that it might be ill.
+- Find out what extra care it needs before and after it has babies.
+- A city farm or a farm near you might let you help.
+@show
+- Help care for the animal for at least two months, with the farmer or keeper.
+- Tell your leader what it eats, the signs it is ill and how it is cared for around a birth.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+
+@item 1b | Care for an animal
+@todo take care of an animal for at least two months.
+- It can be your pet, a family or friend's pet, or a school pet.
+- Give it the right food and clean water every day.
+- Learn its habits: when it sleeps, plays and eats.
+- Find out how to groom it, clean its home and give it exercise.
+- Wash your hands after touching animals, their food or their cages.
+!play uk-cb-anim-needs
+!play uk-cb-anim-food
+@show
+- Look after the animal for at least two months, with an adult.
+- Feed it, give it water, clean its home and groom or exercise it.
+- Tell your leader about its habits and how you cared for it.
+@discuss what your animal needs from you every day, and every week.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+@src PDSA: your pet's 5 welfare needs | https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/5-welfare-needs
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+@src Woodland Trust: what hedgehogs eat | https://www.woodlandtrust.org.uk/blog/2024/03/what-hedgehogs-eat
+
+@section 2 | Animals and the wild | Choose two of these.
+
+@item 2a | Dangers to wildlife
+@todo find out what puts wild animals in danger, then make a poster, collage or drawing, or tell other Cubs.
+- A big report on UK nature, called State of Nature, found about one in six species at risk of disappearing from Great Britain.
+- It says the two biggest causes on land are intensive farming and climate change.
+- Litter hurts animals. They get tangled in it or eat it. Old fishing line, tins and cans are some of the worst.
+- Hedges help. They give food, shelter and safe paths for animals to travel along.
+!play uk-cb-anim-help
+@show
+- Make a poster, collage or drawing, or tell your Six or Pack what you found.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+@src The Wildlife Trusts: landmark report shows UK wildlife's decline | https://www.wildlifetrusts.org/node/5665595
+@src RSPCA: the impact of rubbish on animals | https://www.rspca.org.uk/w/whatwedo/press/impact-of-rubbish-on-animals
+@src Woodland Trust: hedgerows | https://woodlandtrust.org.uk/trees-woods-and-wildlife/habitats/hedgerows/
+
+@item 2b | Owning a pet
+@todo find out what you need to think about before getting a pet.
+- A pet needs care every day for its whole life. That takes time and money.
+- Pets need the right food and water, a good home, the chance to play and behave naturally, the right company, and a vet when they are ill.
+- Some pets live a long time. Find out how long your chosen pet might live.
+@discuss which pet would suit your home, and who would look after it on holiday.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+@src PDSA: your pet's 5 welfare needs | https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/5-welfare-needs
+
+@item 2c | Visit animals
+@todo visit a zoo, wildlife park, animal sanctuary or rescue centre.
+- Pick some animals and find out what they eat.
+- Find out where they live in the wild.
+@show
+- Go on the visit with your Pack or a grown-up.
+- Tell your leader about two or three animals you saw, what they eat and their home in the wild.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+
+@item 2d | Keep a wildlife record
+@todo keep a record of birds, animals or insects near you for at least three months.
+- Look in your garden, local area or a park.
+- Use drawings, photos, sound recordings or a list.
+- Write the date each time, so you can see changes through the seasons.
+- Watch from a distance and don't touch wild animals.
+- Helping hedgehogs? Put out water in a shallow dish, never milk.
+@show
+- Keep your record for at least three months, then show it to your leader.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/
+@src Woodland Trust: what hedgehogs eat | https://www.woodlandtrust.org.uk/blog/2024/03/what-hedgehogs-eat
+
+@item 2e | Join a wildlife group
+@todo join an animal, bird or wildlife society and take part in something it does.
+- Ask a grown-up to help you find one that suits you.
+- You could go to one of their events or work on one of their awards.
+@show
+- Join with a grown-up's help, and take part in an activity or make progress in an award.
+@src Scouts: Cubs Animal Carer badge | https://www.scouts.org.uk/cubs/activity-badges/animal-carer/

@@ -1,0 +1,79 @@
+@badge cubs-world-faiths | World Faiths | Visit a place of worship, meet someone whose beliefs are different from yours, and find out about holy places and festivals.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16"/>
+@version Follows the Cubs World Faiths badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Visit a place of worship, meet someone with different beliefs, and learn about holy places and festivals.
+@official https://www.scouts.org.uk/cubs/activity-badges/world-faiths/
+@grownup This badge is about learning how other people live out their faith. It is open to every Cub, whatever your family believes, including no religion. Cubs learn about a faith; nobody is asked to take part in worship.
+@grownup For the visit and the meeting, the leaders arrange it and ask the hosts what visitors should do, such as taking off shoes or covering heads. The meeting should be with an adult the leaders have arranged, in a group or with a leader present. Tell the leaders if there's a visit you'd rather your child missed, and they can offer another way.
+@grownup The official page says requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@intro **Learning, not ranking.** Each faith is described here in the words its own followers use. No faith or belief is better than another. Pick one world religion to follow through all four parts, or a different one for each.
+
+@section 1 | Visit a place of worship | The building, what's inside, and how it's used.
+
+@item 1 | Visit and find out
+@todo visit a place of worship that is important to one of the world religions. Find out about the building, what's inside it and how it's used for worship.
+- Look at the outside first: shape, signs, doors.
+- Inside, look for the holy book, special objects, and where people gather.
+- Ask your host how people worship there and what happens on a special day.
+!play uk-cb-wfaith-visit
+@show
+- Visit with your leaders. Follow what the hosts ask, like taking off shoes.
+- Ask at least two questions about the building and how it's used.
+- Ask before you take any photos.
+@src Scouts: Cubs World Faiths badge | https://www.scouts.org.uk/cubs/activity-badges/world-faiths/
+
+@section 2 | Meet someone | Find out how they put their faith into practice.
+
+@item 2 | Meet and ask
+@todo meet someone who belongs to one of the world religions, or whose beliefs are different from yours. Find out how they put their faith into practice.
+- Your leaders arrange who you meet, and are there too.
+- Ask about everyday life: prayer, food, clothes, kind acts, special days.
+- Listen and say thank you. Their answers are about them, not about everyone in their faith.
+!play uk-cb-wfaith-ask
+@show
+- Meet the person with your Pack or a leader.
+- Ask your questions, and afterwards tell a leader one thing you learned.
+@src Scouts: Cubs World Faiths badge | https://www.scouts.org.uk/cubs/activity-badges/world-faiths/
+
+@section 3 | Holy places | Places that matter to a world religion.
+
+@item 3 | Find out about holy places
+@todo find out about the places of religious significance for one world religion.
+| Place | Who it matters to | Why |
+| Makkah | Muslims | The most holy place for Muslims. Many go on Hajj, and Muslims face the Ka’bah when they pray. |
+| Jerusalem | Jews, Christians and Muslims | For Jews, the site of the Temple. Christians believe Jesus died and rose there. |
+| Harmandir Sahib, Amritsar | Sikhs | The Guru Granth Sahib is kept there. Volunteers serve free food to everyone. |
+| River Ganges, Varanasi | Hindus | Most Hindus see the river as the goddess Ganga. Pilgrims bathe there. |
+| Bodh Gaya | Buddhists | Where Buddhists believe the Buddha reached enlightenment, under the Bodhi Tree. |
+!play uk-cb-wfaith-place
+@show
+- Make a poster, map or short talk about one holy place and share it with your Six or Pack.
+@src Oak National Academy: Hajj, a sacred duty for Muslims | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks2/units/pilgrimage-why-might-some-people-visit-jerusalem-karbala-or-makkah/lessons/hajj-a-sacred-duty-for-muslims
+@src Oak National Academy: pilgrimage to Jerusalem, Karbala or Makkah | https://www.thenational.academy/teachers/curriculum/religious-education-primary/units/pilgrimage-why-might-some-people-visit-jerusalem-karbala-or-makkah
+@src Incredible India: Sri Harmandir Sahib | https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple
+@src Oak National Academy: the River Ganges, a sacred Hindu pilgrimage site | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks2/units/pilgrimage-why-are-people-still-drawn-to-ancient-places/lessons/the-river-ganges-a-sacred-hindu-pilgrimage-site
+@src UNESCO: Mahabodhi Temple Complex at Bodh Gaya | https://whc.unesco.org/en/list/1056/
+
+@section 4 | Festivals and customs | What a world religion celebrates, and how.
+
+@item 4 | Find out about festivals and customs
+@todo find out about the religious festivals and customs linked to one world religion.
+- **Christians:** Christmas (the birth of Jesus) and Easter (Jesus rising from the dead), with church, carols and candles.
+- **Muslims:** fast in daylight in Ramadan, then celebrate Eid ul-Fitr with best clothes, gifts and charity.
+- **Jewish people:** Hanukkah lasts eight days, with a candle lit on the hanukiah each night.
+- **Sikhs:** at Vaisakhi, many join a nagar kirtan procession and share langar.
+- **Hindus:** Diwali is a festival of lights, with rangoli patterns.
+- **Buddhists:** at Wesak, people pour water over Buddha statues and hang lanterns.
+!play uk-cb-wfaith-fest
+@show
+- Tell your Pack about one festival: when it happens, what it means, and one custom.
+@src Oak National Academy: festivals, Christmas and Easter | https://teachers.thenational.academy/lessons/festivals-christmas-and-easter-c8tp8c
+@src Buckinghamshire SACRE: facts about Ramadan | https://schoolsweb.buckinghamshire.gov.uk/school-improvement-and-equalities/sacre/ramadan-guidance/facts-about-ramadan
+@src Telford and Wrekin: Hanukkah sheet | https://www.telford.gov.uk/media/anie2kk1/hanukkah.pdf
+@src Religion Media Centre: Vaisakhi factsheet | https://religionmediacentre.org.uk/factsheets/sikh-vaisakhi/
+@src Oak National Academy: Diwali in India and the UK | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks2/units/festivals-how-do-ancient-stories-influence-modern-celebrations/lessons/diwali-in-india-and-the-uk
+@src Telford and Wrekin: Wesak festival sheet | https://www.telford.gov.uk/media/b3pnnhnm/wesak_festival.pdf

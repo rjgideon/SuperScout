@@ -1,0 +1,111 @@
+@badge cubs-home-safety | Home Safety | Know what to do about a burst pipe, a gas leak or a power cut, stop accidents, keep your home safe from crime and know how to call for help.
+@uksection cubs
+@icon <path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 11v4M12 17.5v.5"/>
+@version Follows the Cubs Home Safety badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Burst pipes, gas and power cuts, stopping accidents, crime and emergency calls.
+@official https://www.scouts.org.uk/cubs/activity-badges/home-safety/
+@grownup This badge is about finding things out and talking: what to do in a home emergency, how accidents happen and are prevented, keeping your home secure, where the nearest phone box is, and a list of useful numbers. The leaders decide when each part is done.
+@grownup Please show your Cub where your stop tap, gas meter and fuse box are, and talk through what an adult does at each. A child shouldn't handle the gas or the fuse box on their own. When they make their list of numbers, help them choose what goes on it and where it's kept.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Home emergencies | Water, gas and electricity.
+
+@item 1 | A burst pipe, a gas leak or a power cut
+@todo find out what to do if a water pipe bursts, if you smell gas, or if the electricity goes off at home.
+| Problem | What to do |
+| 💧 Burst pipe | Tell an adult. They turn the water off at the **stop tap**, often under the kitchen sink. Don't touch anything electric that's got wet. |
+| 🔥 Smell of gas | Tell an adult. No flames, and don't switch lights on or off. Open doors and windows. The adult calls the gas emergency line on **0800 111 999**. |
+| 💡 Power cut | Use a torch. An adult calls **105** to report it. |
+- If water reaches electrics, an adult switches them off at the fuse box. Never touch them.
+- If anyone feels ill from gas, or there's a fire, go outside and call 999.
+!play uk-cb-hsafe-what
+@show
+- Ask an adult to show you the stop tap, the gas meter and the fuse box in your home. Don't turn them yourself.
+- Tell your leader what you'd do for each problem.
+@src Met Office: what to do if you have a frozen or burst pipe | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/frozen-or-burst-pipes
+@src National Gas: emergency contacts | https://nationalgas.com/emergency-contacts
+@src UK Power Networks: what is 105? | https://www.ukpowernetworks.co.uk/help/what-is-105
+@src Scouts: Cubs Home Safety badge | https://www.scouts.org.uk/cubs/activity-badges/home-safety/
+
+@section 2 | Accidents at home | How they happen and how to stop them.
+
+@item 2 | Common causes of accidents
+@todo find out the main ways people get hurt at home.
+- **Falls** are the most common, like on stairs or from windows.
+- **Burns and scalds** from hot drinks, bath water, irons and hair straighteners.
+- **Poisoning** from medicines, cleaning products and make-up.
+- **Choking** on small things and some foods.
+- **Fires**, sometimes started by children playing with matches or lighters.
+- **Drowning**, even in a little water, and **blind cords**, which are a danger to young children.
+@discuss which of these could happen in your home, and to whom.
+@src RoSPA: accidents to children | https://www.rospa.com/home-safety/accidents-to-children
+
+@item 3 | How they can be prevented
+@todo find out how each kind of accident can be stopped.
+| Danger | One way to stop it |
+| 🪜 Falls | Stair gates for small children, window locks, fixing tall furniture to the wall |
+| ☕ Scalds | Keep hot drinks out of reach. Cold water in the bath first. |
+| 💊 Poisoning | Medicines and cleaners up high or locked away, in their own bottles |
+| 🍇 Choking | Cut grapes into quarters for little ones. Keep small toys away from babies. |
+| 🔥 Fires | Matches out of reach. A smoke alarm that's tested often. |
+| 🪟 Blind cords | Keep cords short and out of reach |
+!play uk-cb-hsafe-stop
+@show
+- Go round your home with an adult and spot three dangers. Say how each one is, or could be, made safer.
+@src RoSPA: accidents to children | https://www.rospa.com/home-safety/accidents-to-children
+
+@section 3 | Keep crime out | Make your home hard for burglars.
+
+@item 4 | Protect your home from crime
+@todo find out how families keep their homes safe from burglars.
+- Lock doors and windows when you go out, even for a short time.
+- Keep the shed and garage locked, so tools can't be used to break in.
+- Keep valuables out of view, or locked away.
+- If you see something strange, tell an adult. They can call the police on 101, or 999 if it's happening now.
+@show
+- Do a "going out" check with an adult: doors, windows, the shed.
+@src Metropolitan Police: keep your home safe | https://www.met.police.uk/cp/crime-prevention/residential-burglary/keep-your-home-safe/
+@src Dorset Police junior site: non-emergency calls | https://youth.dorset.police.uk/junior-site/crime-and-the-law/non-emergency-calls/
+
+@section 4 | Calling for help | Phone boxes and other phones.
+
+@item 5 | Find your nearest phone box
+@todo find out where the public phone box nearest your home is.
+- Ask an adult, look on a walk, or look at a map with them.
+- Some phone boxes are kept on purpose, for example where mobiles don't get a signal, because they can be the only way to make a call there.
+@show
+- Find the nearest phone box with an adult, or mark it on a map. Tell your leader where it is.
+@src Ofcom: protecting essential phone boxes | https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/public-call-boxes
+
+@item 6 | Other ways to make an emergency call
+@todo think of other places you could call for help if the phone box wasn't working.
+- Any mobile phone. A 999 call can use another network if yours has no signal.
+- A landline at home or at a neighbour's you trust.
+- A shop, a library, a school or a station: ask a member of staff.
+- 999 and 112 both work.
+- If you're not sure it's an emergency for someone who is ill, call 111.
+!911 if someone is badly hurt, in danger, or there's a fire.
+@src Ofcom: 999 calls and texts on mobile | https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2026/november/999-calls-and-texts-on-mobile.pdf
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@section 5 | Useful numbers | Your own list.
+
+@item 7 | Make a list of useful emergency numbers
+@todo make a list of numbers that could help in an emergency.
+| Number | For |
+| 999 or 112 | Fire, police or ambulance: an emergency now, when a life is in danger |
+| 111 | NHS, when you need medical help fast but it's not an emergency |
+| 101 | Police, when it's not an emergency |
+| 105 | A power cut |
+| 0800 111 999 | A smell of gas |
+- Add your family's numbers and a trusted neighbour's, with an adult's help.
+!play uk-cb-hsafe-numbers
+@show
+- Make your list on paper with an adult, and decide together where to keep it, like by the phone or on the fridge.
+@src NHS: when to use 111 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/
+@src Dorset Police junior site: non-emergency calls | https://youth.dorset.police.uk/junior-site/crime-and-the-law/non-emergency-calls/
+@src UK Power Networks: what is 105? | https://www.ukpowernetworks.co.uk/help/what-is-105
+@src National Gas: emergency contacts | https://nationalgas.com/emergency-contacts
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/

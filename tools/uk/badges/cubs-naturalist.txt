@@ -1,0 +1,80 @@
+@badge cubs-naturalist | Naturalist | Learn to name trees, birds and other living things, watch one place change through the seasons, and follow the Countryside Code.
+@uksection cubs
+@icon <path d="M12 21V11"/><path d="M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5.5-6-5.5 0 3 2.5 5.5 6 5.5z"/>
+@version Follows the Cubs Naturalist badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Name 12 living things, visit one place four times in three months, the Countryside Code and a nature project.
+@official https://www.scouts.org.uk/cubs/activity-badges/naturalist/
+@grownup Your Cub needs an adult's permission for the four visits to the same natural area over three months. A garden, park or canal path is fine; near water, an adult stays with them.
+@grownup If your Cub chooses to pick wild berries, leaves or fruit, an adult who is certain what each plant is must be there, and nothing is eaten until that adult says it is safe. Tools for building a hedgehog, ladybird or bee house are used with an adult.
+@grownup The official page says requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your Cub.
+
+@section 1 | Name living things | Six from each of two groups: 12 in all.
+
+@item 1 | Learn to identify 12 living things
+@todo pick two groups: trees, garden birds, water birds, minibeasts and insects, wild flowers, pond dwellers, fungi, or butterflies and moths. Learn to name six living things from each.
+- **Trees:** look at the leaves, the bark, the seeds and the shape.
+- **Birds:** look at colours, size and markings, and listen to the song.
+- Use a spotter sheet or book, and draw or photograph what you find.
+| Clue | Tree or bird |
+| Lobed leaves, acorns | Oak |
+| Big fat sticky buds, leaflets like fingers | Horse chestnut |
+| White bark that peels in thin layers | Silver birch |
+| Bright red breast, brown back | Robin |
+| Blue and white head, yellow front | Blue tit |
+!play uk-cb-nat-birds
+!play uk-cb-nat-trees
+@show
+- Go out with a leader or grown-up and find six living things from each of your two groups.
+- Show your leader how you can name each one, using a drawing, photo or the real thing.
+!never pick or eat any fungi. Some are deadly. Look and photograph only.
+@src Scouts: Cubs Naturalist badge | https://www.scouts.org.uk/cubs/activity-badges/naturalist/
+@src Woodland Trust: basic tree identification tips | https://woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/how-to-identify-trees/
+@src Royal Horticultural Society: identify garden birds | https://www.rhs.org.uk/wildlife/identify-garden-birds
+@src GOV.UK: guidance for safe foraging | https://www.gov.uk/government/publications/guidance-for-safe-foraging/guidance-for-safe-foraging
+
+@section 2 | Watch the seasons | The same place, four times, over three months.
+
+@item 2 | Visit the same place four times
+@todo over three months, visit the same natural area at least four times, and note changes in the plants and wildlife.
+- It could be a garden, hedgerow, canal, river, lake or park.
+- Get an adult's permission for every visit.
+- Each time, note the date, the weather, and what's growing, flowering and visiting.
+- Taking a photo from the same spot each time shows the changes well.
+@show
+- Make four visits with an adult's permission, over at least three months.
+- Keep a nature diary or photo log, and show your leader what changed.
+@src Scouts: Cubs Naturalist badge | https://www.scouts.org.uk/cubs/activity-badges/naturalist/
+
+@section 3 | The Countryside Code | Respect, protect, enjoy.
+
+@item 3 | Learn the Countryside Code
+@todo learn the Countryside Code and how to follow it.
+- **Respect everyone:** leave gates as you found them, say hello, stay on marked paths.
+- **Protect the environment:** take your litter home, keep dogs under control, care for nature.
+- **Enjoy the outdoors:** plan ahead and check the conditions.
+!play uk-cb-nat-code
+@show
+- On a walk, show your leader how you follow the code, like closing a gate you opened or taking litter home.
+@src Natural Resources Wales: the Countryside Code, advice for visitors | https://naturalresources.wales/countryside-code?lang=en
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code
+
+@section 4 | A nature project | Choose one.
+
+@item 4 | Make, create, pick, dye or feed
+@todo choose one: make a hedgehog, ladybird or bee house; make art from natural materials; pick wild berries, leaves or fruit with an adult and use them in a recipe; dye some material with natural ingredients; or make a bird feeding station.
+- **Creature house:** put it somewhere quiet and shady (hedgehogs) or sunny (solitary bees).
+- **Natural art:** try bark or leaf rubbings, pressed flowers or a collage. Use fallen leaves and twigs where you can.
+- **Wild food:** only pick what an adult is certain about, away from busy roads. Wash it well.
+- **Bird feeder:** hang it high, out of cats' reach, a couple of metres from bushes. Keep it clean.
+!play uk-cb-nat-project
+@show
+- Make or do your chosen project, with an adult helping with any tools or cooking.
+- Show it to your leader and say how it helps wildlife or uses nature.
+!never eat anything you pick until an adult who knows the plant says it is safe.
+@src Scouts: Cubs Naturalist badge | https://www.scouts.org.uk/cubs/activity-badges/naturalist/
+@src The Wildlife Trusts: how to build a hedgehog home | https://www.wildlifetrusts.org/node/10117
+@src RSPB: build a bug hotel | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/build-a-bug-hotel
+@src RSPB: open a bird café | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/open-a-bird-cafe
+@src GOV.UK: guidance for safe foraging | https://www.gov.uk/government/publications/guidance-for-safe-foraging/guidance-for-safe-foraging

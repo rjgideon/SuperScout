@@ -1,0 +1,71 @@
+@badge cubs-international | International | Draw the World Scout Badge, show a country you've explored, find out how people there eat, and join in a festival from another country.
+@uksection cubs
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+@version Follows the Cubs International badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world creative
+@card The World Scout Badge, a country, food customs and a festival.
+@official https://www.scouts.org.uk/cubs/activity-badges/international/
+@grownup This badge has four parts: drawing or making the World Scout Badge and saying what it means, making something about a country, exploring how people there eat, and taking part in a festival or celebration from another country. The leaders decide when each part is done.
+@grownup If your Cub tastes food, tell the leaders about allergies and foods they don't eat first. If a festival is from a faith, it's good to learn about it from people who celebrate it, so it's described in their own words and with respect.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | The World Scout Badge | One badge for Scouts everywhere.
+
+@item 1 | Draw it and explain it
+@todo draw or make the World Scout Badge, say what each part means, and talk about why it's good to belong to Scouts all over the world.
+| Part | What it means |
+| ⚜️ The fleur-de-lys | It points the way like a compass. World Scouting says its three points stand for three duties: to God, to others (service), and to yourself (keeping the Scout Law). |
+| ⭐ Two stars | Truth and knowledge. Their 10 points stand for the 10 parts of the first Scout Law. |
+| ➰ The rope round it | All Scouts joined together |
+| 🪢 The reef knot | The strength of Scouting worldwide |
+| 🟣 Purple and white | Purple for leadership and service, white for purity |
+- There are more than 50 million Scouts in 216 countries and territories.
+- Belonging means you have friends everywhere, and big events like World Scout Jamborees bring Scouts together.
+!play uk-cb-intl-emblem
+@show
+- Draw, paint or build the World Scout Badge.
+- Point to each part and tell your leader or Six what it means.
+@discuss what you would like to ask a Cub in another country.
+@src WOSM: our emblem, what does it mean? | https://support.scout.org/hc/en-gb/articles/12266297956879-Our-emblem-what-does-it-mean
+@src Scouts: the World Scout Emblem | https://prod-cms.scouts.org.uk/media/2721/world-scout-emblem.pdf
+@src Scouts: world Scouting | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/world-scouting/world-scouting/
+
+@section 2 | Show a country | Make, build or draw it.
+
+@item 2 | Make something about a country
+@todo choose a country, and make, build or draw something that shows it.
+- Show its money, the clothes people wear for special days, its languages and some of its customs.
+- It could be a poster, a model, a scrapbook, a map or a short play.
+- Good places to look: library books, trusted websites with an adult, or someone who has lived there.
+- Every country has lots of different people. Show that it isn't all one thing.
+@show
+- Make your poster, model or display and present it to your Six or the Pack.
+@src Scouts: Cubs International badge | https://www.scouts.org.uk/cubs/activity-badges/international/
+
+@section 3 | Food and eating | When, how and what.
+
+@item 3 | How people eat
+@todo explore the food customs of another country.
+Find out:
+- What time do people usually eat their main meals?
+- How do they eat: with a knife and fork, chopsticks, a spoon, or their hand?
+- How do they sit: at a table, on the floor, together or apart?
+- What do they eat, and are there foods for special days?
+!play uk-cb-intl-eat
+@show
+- Share what you found with the Pack. You could try eating a meal the same way, or taste a dish, with the leaders' help.
+@src Scouts: Cubs International badge | https://www.scouts.org.uk/cubs/activity-badges/international/
+
+@section 4 | A festival | Join in a celebration.
+
+@item 4 | Take part in a festival from another country
+@todo take part in the activities of a celebration or festival that usually happens in another country, and find out why people celebrate it.
+- Why does it happen? Is it about a season, a story, a faith or a nation's history?
+- What do people do: special food, clothes, music, lights, gifts or games?
+- Ask people who celebrate it how they like it to be shared.
+!play uk-cb-intl-fest
+@show
+- Join in festival activities with your Pack, like a craft, a game, food or music.
+- Tell a leader why the festival happens and one of its customs.
+@src Scouts: Cubs International badge | https://www.scouts.org.uk/cubs/activity-badges/international/

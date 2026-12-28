@@ -1,0 +1,99 @@
+@badge cubs-pioneer | Pioneer | Make your own rope, tie knots, hitches and a lashing, then build something with them.
+@uksection cubs
+@icon <path d="M5 20L19 4M5 4l14 16"/><path d="M9 9.5l1.5-1.5 2 2-1.5 1.5zM13 13l1.5-1.5 2 2-1.5 1.5z"/>
+@version Follows the Cubs Pioneer badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills outdoors
+@card Make rope, tie knots and hitches, a lashing and an indoor build.
+@official https://www.scouts.org.uk/cubs/activity-badges/pioneer/
+@grownup The badge has five parts: making rope, tying a lashing, showing three knots and a hitch, a knot game and an indoor build with knots and lashings. The leaders decide when each part is done.
+@grownup Rope can burn skin if it's pulled sharply, and poles can trip people or poke. An adult should watch any build, check it's stable before anyone leans on it, and make sure heavy poles are carried by two people.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Make your own rope | Twist strands together and they hold each other.
+
+@item 1 | Make some rope
+@todo make your own rope, with a rope machine or with friends.
+- Rope is made of thin strands twisted together.
+- With friends, each person holds a pencil with some wool strands looped on it.
+- Everyone turns their pencil the same way, the same number of times, until the strands feel tight.
+- Then put all the strands on one pencil and turn it the other way. The strands wind round each other into rope.
+- Tie a knot at the end so it doesn't come apart.
+@show
+- Make a piece of rope with your Six or with a rope machine.
+- Tug it gently to test it.
+!never wrap rope tightly round your hand or any part of your body, or yank it fast. It can burn your skin.
+@src Scouts: Cubs Pioneer badge | https://www.scouts.org.uk/cubs/activity-badges/pioneer/
+@src Scouts: Total wind up (making rope from wool) | https://scouts.org.uk/activities/total-wind-up
+
+@section 2 | Tie a lashing | A lashing ties two poles together.
+
+@item 2 | A simple lashing
+@todo tie a simple lashing to join two poles or sticks.
+- A lashing holds two poles tight where they cross.
+- Many lashings start and finish with a clove hitch.
+- Wrap the rope round the poles a few times, then wrap between them to pull it tight. These are called frapping turns.
+- A diagonal lashing joins two poles that cross at almost any angle.
+@show
+- Lash two garden canes or broom handles together.
+- Show your leader that the poles don't wobble.
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+@src Scouts: Cubs Pioneer badge | https://www.scouts.org.uk/cubs/activity-badges/pioneer/
+
+@section 3 | Knots and a hitch | Three knots and one hitch.
+
+@item 3a | Tie three knots
+@todo show how to tie three different knots.
+| Knot | What it's for |
+| Reef knot | Joining two ends of the same kind of rope |
+| Figure of eight | A stopper, so a rope won't slip through |
+| Sheet bend | Joining two ropes of different thickness |
+| Bowline | A loop that won't slip |
+- A reef knot can come undone if it's pulled hard, so don't use it to hold heavy loads.
+!play uk-cb-pion-knots
+@show
+- Tie three knots for your leader, without looking at instructions.
+- Say what each one is for.
+@src Scout Adventures: simple knots guide | https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@item 3b | Make one hitch
+@todo show how to tie one hitch.
+- A hitch ties a rope to something, like a post, pole or ring.
+- Clove hitch: quick to tie and used to start lashings, but it can slip.
+- Round turn and two half hitches: holds a rope to a post more firmly.
+- Cow hitch: another way to fix a rope to a pole or ring.
+@show
+- Tie your hitch round a chair leg, a pole or a tent peg.
+- Pull the rope to show it holds.
+@src Scout Adventures: simple knots guide | https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf
+@src Scouts: Cubs Pioneer badge | https://www.scouts.org.uk/cubs/activity-badges/pioneer/
+
+@section 4 | A knot game | Practise while you play.
+
+@item 4 | Play a knot game
+@todo take part in a knot game with your Pack.
+- Try a knot race: who can tie it right first?
+- Or pair up: one ties a knot, the other guesses its name.
+- Tying it right matters more than tying it fast.
+!play uk-cb-pion-game
+@show
+- Take part in a knot game at a Pack meeting.
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+
+@section 5 | Build it | Put your knots and lashings to work.
+
+@item 5 | An indoor pioneering project
+@todo build something indoors using simple knots and lashings.
+- It could be a small table, a flag stand, a frame or a model gateway.
+- Plan it first: how many poles, and which lashings?
+- Check every rope and pole before you start.
+- Two people carry long or heavy poles. Watch out for the ends.
+- Tidy ropes away after, so no one trips.
+!play uk-cb-pion-build
+@show
+- Build your project with your Six and a leader.
+- Show your leader which knots and lashings you used.
+!never stand, sit or climb on a build unless a leader has checked it and says it's safe.
+@src Scouts: Knot your average pioneer activity | https://scouts.org.uk/activities/knot-your-average-pioneer
+@src Scouts: Cubs Pioneer badge | https://www.scouts.org.uk/cubs/activity-badges/pioneer/

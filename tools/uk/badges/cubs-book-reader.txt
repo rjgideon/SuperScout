@@ -1,0 +1,81 @@
+@badge cubs-book-reader | Book Reader | List six books and their authors, talk about three, use a dictionary and write a review.
+@uksection cubs
+@icon <path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/><path d="M15 9h3M15 12h3"/>
+@version Follows the Cubs Book Reader badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative skills
+@card Six books, three book talks, a dictionary and thesaurus, and a review.
+@official https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+@grownup This badge has six parts: a list of at least six books read or used recently, their authors, a talk about three of them (at least one story and one fact book), looking after books and what libraries offer, using a dictionary and a thesaurus, and writing a review. E-books count, and picture, spoken or online dictionaries are fine. The leaders decide when each part is done.
+@grownup Help your Cub find books that suit their reading level and interests. If they use an online dictionary, a trusted adult should be around.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Your books | Six books, their authors, and a talk about three.
+
+@item 1 | List six books
+@todo make a list of at least six books you've read or used lately.
+- Any kind of book counts: stories, fact books, comics, poems, cookbooks.
+- E-books count too.
+@show
+- Write your list and show it to your leader.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+
+@item 2 | Name the authors
+@todo write down who wrote each book on your list.
+- The author's name is usually on the front cover and the spine.
+@show
+- Add the author next to each book on your list.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+
+@item 3 | Talk about three books
+@todo tell your leader or other Cubs about three books from your list.
+- At least one must be fiction: a made-up story.
+- At least one must be non-fiction: a book of true facts.
+- Say what it's about, and what you liked or didn't.
+!play uk-cb-book-fiction
+@show
+- Tell your leader or your Six about your three books.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+
+@section 2 | Books and libraries | Look after books and find out what a library offers.
+
+@item 4 | Book care and libraries
+@todo show how to look after books, and say how a library helps people who love reading.
+- Clean, dry hands. No food or drinks near books.
+- Use a bookmark, not a folded corner.
+- Keep books out of the rain and away from pets.
+- At many libraries, like Surrey's, it's free to join and borrow books and audiobooks.
+- Libraries often run reading groups, and the free Summer Reading Challenge, where you read six books over the summer.
+!play uk-cb-book-care
+@show
+- Show your leader how you handle and store a book.
+- Tell them two good things a library offers.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+@src Surrey County Council: libraries for 5 to 12 year olds | https://surreycc.gov.uk/libraries/children/5-to-12-year-olds
+
+@section 3 | Words | A dictionary and a thesaurus.
+
+@item 5 | Use a dictionary and a thesaurus
+@todo show you can use a dictionary and a thesaurus.
+- A dictionary tells you what a word means and how to spell it.
+- A thesaurus gives you other words that mean the same, like "happy" and "cheerful".
+- Words are in alphabetical order. Use the first letter, then the second.
+- Picture, spoken, printed or online ones all count.
+!play uk-cb-book-words
+@show
+- Look up a word in a dictionary, then find another word for it in a thesaurus.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+
+@section 4 | Review | Tell others about your favourite.
+
+@item 6 | Write a review
+@todo write a review of your favourite book and share it with your Sixer, a Young Leader or your Cub leader.
+- Say in a sentence or two what it's about. No spoilers!
+- What did you like? A character, a funny bit, a twist?
+- Was there anything you didn't like?
+- Who would enjoy it? You could give it a mark out of five.
+!play uk-cb-book-review
+@show
+- Write your review and share it.
+@src Scouts: Cubs Book Reader badge | https://www.scouts.org.uk/cubs/activity-badges/book-reader/
+@src BookTrust: how to write a book review | https://www.booktrust.org.uk/books-and-reading/tips-and-advice/writing-tips/writing-tips-for-teens/how-to-write-a-book-review/

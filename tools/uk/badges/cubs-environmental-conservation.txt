@@ -1,0 +1,79 @@
+@badge cubs-environmental-conservation | Environmental Conservation | Sort your rubbish, save water and energy at home, find out about clean energy and help the planet with your Pack.
+@uksection cubs
+@icon <path d="M12 20c-5 0-8-3.5-8-8 5 0 8 3 8 8zM12 20c0-6 3-10 8-11 0 6-3 11-8 11zM12 20v-6"/>
+@version Follows the Cubs Environmental Conservation badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Recycling, saving water and energy, clean energy and two group projects.
+@official https://www.scouts.org.uk/cubs/activity-badges/environmental-conservation/
+@grownup This badge has four parts. Part 2 runs for four weeks at home, so your Cub needs the family's help to save water and energy and keep a simple record. The leaders decide when a part is done.
+@grownup For the group projects, an adult checks the site first. Use gloves and litter pickers for litter, never let children pick up sharp things, needles or broken glass, and keep close watch near ponds, ditches and streams. Wash hands afterwards.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Sort your rubbish | What goes in the recycling, and what doesn't.
+
+@item 1 | Recycling at home
+@todo learn to sort rubbish into recycling and non-recycling, and find out where to take things your bin men don't collect.
+- Most councils collect plastic bottles, tins and cans, glass jars, paper and card. Check your own council's list.
+- Empty and quickly rinse bottles and jars first.
+- Nappies, tissues, wet wipes, drinking glasses and pots and pans go in the ordinary bin, not the recycling.
+- "If in doubt, leave it out!"
+- Some things, like carrier bags and plastic wrapping, can go to collection points at many supermarkets. Bigger things can go to a household recycling centre.
+- The Recycling Locator on the Recycle Now website shows what your council takes and where to take the rest.
+!play uk-cb-env-bin
+@show
+- At home, help sort one week's rubbish into the right bins.
+- With a grown-up, look up your postcode on the Recycling Locator and find one place for things your bins don't take.
+@src Recycle Now: tips to reduce recycling contamination | https://www.recyclenow.com/how-to-recycle/recycling-contamination
+@src Recycle Now: about the Recycling Locator | https://recyclenow.com/about-the-recycling-locator
+
+@section 2 | Save water and energy | Four weeks at home.
+
+@item 2 | Use less at home
+@todo find out how your home can use less water and energy, then help your family do it for four weeks.
+- Turn off the tap while you brush your teeth. The Energy Saving Trust says that saves a typical home about 9,000 litres a year.
+- Take shorter showers: three to five minutes.
+- Switch lights off when you leave a room.
+- Turn things off at the plug instead of leaving them on standby.
+- Only boil the water you need in the kettle.
+- Run the washing machine and dishwasher only when they're full.
+!play uk-cb-env-save
+@show
+1. Pick three ways your family will save water or energy.
+2. Make a chart and stick it up at home.
+3. Tick it every day for four weeks.
+4. Show your chart to your leader and say what changed.
+@src Energy Saving Trust: nine popular water saving tips | https://energysavingtrust.org.uk/simple-ways-to-save-water-at-home/
+@src Energy Saving Trust: top tips for saving energy | https://www.energysavingtrust.org.uk/sites/default/files/BESW%20top%20tips%20v3.pdf
+
+@section 3 | Clean energy | One kind of renewable energy.
+
+@item 3 | Renewable energy
+@todo find out about one kind of renewable energy, and talk to your leader about its good points and bad points.
+Renewable energy comes from things that don't run out, like sunshine, wind and moving water. Here's one example: solar panels.
+|Good points|Bad points|
+|Make electricity from sunlight, which is free|Cost a lot to put in|
+|No smoke or fumes while working|Make less on cloudy days and in winter, and none at night|
+|Can lower the electricity bill|Work best on a roof facing south, with no shade|
+!play uk-cb-env-solar
+@discuss with your leader: would solar panels work well on your home or meeting place? Which way does the roof face?
+@src Energy Saving Trust: solar panels | https://energysavingtrust.org.uk/advice/solar-panels/
+
+@section 4 | Two group projects | Do it with other people.
+
+@item 4 | Help nature with your Pack
+@todo take part in two projects with other people.
+You could:
+- plant a tree or bush
+- clear a ditch, pond or stream
+- make and look after a bird feeder, bird table, nest box or bird bath
+- look after a patch of land or a garden
+- tidy up a piece of wasteland, or take part in an anti-litter campaign
+- look after a compost bin
+!play uk-cb-env-proj
+@show
+- Take part in two of these projects with your Six, your Pack or your family.
+- Wear gloves, and use a litter picker for litter. Wash your hands after.
+!never pick up anything sharp, like glass or needles. Tell an adult straight away.
+@src Scouts: Cubs Environmental Conservation badge | https://www.scouts.org.uk/cubs/activity-badges/environmental-conservation/
+@src RSPB: feed the birds | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/feed-the-birds

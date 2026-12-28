@@ -1,0 +1,75 @@
+@badge cubs-road-safety | Road Safety | Know your traffic signs, cross roads safely and be a safe car passenger.
+@uksection cubs
+@icon <path d="M12 3l9 16H3z"/><path d="M12 9v5M12 16.5v.5"/>
+@version Follows the Cubs Road Safety badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Traffic signs, the Green Cross Code, crossings and car safety.
+@official https://www.scouts.org.uk/cubs/activity-badges/road-safety/
+@grownup The badge has four parts: drawing or photographing 10 traffic signs, the Green Cross Code, pedestrian crossings and being a safe car passenger. The leaders decide when each part is done.
+@grownup Any time your Cub practises near real roads, an adult goes with them. Photos of signs should be taken from the pavement, never the road. The car passenger part can be shown in a parked car.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Traffic signs | Shape and colour give you a clue.
+
+@item 1 | Ten traffic signs
+@todo draw or take photos of 10 different traffic signs, and say what each one means.
+| Shape | What it does |
+| Circle | Gives an order. A red ring usually means you must not |
+| Blue circle | Tells you what you must do |
+| Triangle | Warns you about something ahead |
+| Rectangle | Gives information, like directions |
+- Look for signs like Stop, Give way, No entry, Zebra crossing, School crossing patrol ahead, No cycling and Road works.
+!play uk-cb-road-signs
+@show
+- Draw 10 signs, or take photos of them from the pavement with a grown-up.
+- Tell your leader what each one means.
+@src GOV.UK: The Highway Code, traffic signs | https://www.gov.uk/guidance/the-highway-code/traffic-signs
+@src Scouts: Cubs Road Safety badge | https://www.scouts.org.uk/cubs/activity-badges/road-safety/
+
+@section 2 | The Green Cross Code | Five steps every time you cross.
+
+@item 2 | Use the Green Cross Code
+@todo show how to use the Green Cross Code.
+1. Find a safe place to cross.
+2. Stop just before the kerb.
+3. Look all around for traffic, and listen.
+4. If traffic is coming, let it pass.
+5. When it's safe, go straight across. Don't run. Keep looking and listening.
+- A safe place is somewhere you can see a long way, not between parked cars or on a bend.
+!play uk-cb-road-gcc
+@show
+- With a leader or grown-up, use the Green Cross Code to cross a real road.
+- Say each step out loud as you do it.
+@src THINK!: Tales of the Road, a Highway Code for young road users | https://www.think.gov.uk/wp-content/uploads/2020/07/Tales-Of-The-Road_web-accessible.pdf
+@src RoSPA: Stop, Look, Listen, Think and the Green Cross Code | https://www.rospa.com/getattachment/6543c347-4906-431c-a0c8-7d72c8d02c9e/The-Stop-Look-Listen-and-Think-sequence-and-the-Green-Cross-Code-Quick-Guide.pdf?lang=en-US
+
+@section 3 | Pedestrian crossings | Different places need different crossings.
+
+@item 3 | Why there are different crossings
+@todo tell a leader why there are different types of crossing, and how to use each one safely.
+- **Zebra:** black and white stripes. Wait until traffic has stopped both ways, then cross. Keep looking.
+- **Pelican:** press the button. Cross on a steady green figure once traffic has stopped. Don't start if it's flashing.
+- **Puffin:** like a pelican, but the red and green figures are on your side of the road, above the button.
+- **Toucan:** people walking and people cycling cross together.
+- **School crossing patrol:** wait for their signal, then cross in front of them.
+- If there's an island in the middle, it counts as two crossings. Stop on the island and check again.
+!play uk-cb-road-cross
+@discuss why a busy road by a school might need a different crossing from a quiet road with a cycle path.
+@src GOV.UK: The Highway Code, rules for pedestrians | https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35
+@src THINK!: Tales of the Road, a Highway Code for young road users | https://www.think.gov.uk/wp-content/uploads/2020/07/Tales-Of-The-Road_web-accessible.pdf
+
+@section 4 | In the car | Belted up and calm.
+
+@item 4 | A safe car passenger
+@todo show that you know how to behave safely in a car.
+- Wear your seat belt every trip, even short ones.
+- Children under 12 years old or 135 cm tall normally need a child seat or booster that fits them.
+- Get in and out on the pavement side.
+- Don't block the driver's view, and don't distract them.
+- Never lean or wave out of the window, or throw things out.
+!play uk-cb-road-car
+@show
+- In a parked car, show your leader or grown-up how you sit, belt up and get out on the pavement side.
+@src GOV.UK: child car seats, the rules | https://www.gov.uk/child-car-seats-the-rules
+@src THINK!: Tales of the Road, a Highway Code for young road users | https://www.think.gov.uk/wp-content/uploads/2020/07/Tales-Of-The-Road_web-accessible.pdf

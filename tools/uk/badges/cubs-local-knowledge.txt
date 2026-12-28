@@ -1,0 +1,83 @@
+@badge cubs-local-knowledge | Local Knowledge | Be an expert on where you live: famous people and places, coats of arms, local memories, maps and walks, and posters for visitors.
+@uksection cubs
+@icon <path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>
+@version Follows the Cubs Local Knowledge badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Famous people and places, coats of arms, local memories, maps and posters.
+@official https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/
+@grownup Your Cub chooses three of the five parts. They can find out about a famous local person or place and visit it, hunt for your area's coat of arms, talk to someone who has lived locally a long time, draw a map and go on a walk with other Cubs, or design a poster or leaflet for visitors. The leaders decide when each part is done.
+@grownup Visits and walks happen with an adult or with the Pack and its leaders. If your Cub interviews someone, help them find a person you know and trust, and be there for the chat. If they make a web page, an adult should be involved and it shouldn't share personal details.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
+@intro **Pick any three.** You don't need to do all five parts. Choose the three that sound most fun for where you live.
+
+@section 1 | A famous person or place | Then tell the Pack.
+
+@item 1 | Famous person or place of interest
+@todo find out about a famous person from your area, past or present, or about a famous building, monument, earthworks or other old place nearby and visit it. Then talk about what you found.
+- Famous people can be scientists, writers, sports stars, campaigners or anyone your area is proud of.
+- Places can be castles, churches, bridges, old mills, hill forts or a statue in the park.
+- Look for plaques on buildings, and ask at the local library or museum.
+- Find out three things: who or what, when, and why they matter.
+@show
+- Visit the place with an adult or your Pack, or find where the famous person lived or worked.
+- Tell your leader or other Cubs what you found out.
+@src Scouts: Cubs Local Knowledge badge | https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/
+
+@section 2 | Coat of arms | Your area's own badge.
+
+@item 2 | Find your coat of arms
+@todo collect pictures of your county, borough, district, town or village coat of arms, find out what it means, and spot as many places as you can where it's shown.
+- The shield is the most important part. A full coat of arms can also have other parts, like a crest, supporters and a motto.
+- Find out what each picture on it stands for. The council or a local museum may explain it.
+- Look on signs, buildings, bins, lampposts, uniforms, the council's website and old maps.
+- Keep a count of how many you find.
+!play uk-cb-local-arms
+@show
+- Draw or collect pictures of the coat of arms and say what the parts mean.
+- Tell your leader how many places you found it.
+@src The Heraldry Society: the coat of arms | https://www.theheraldrysociety.com/about-heraldry/the-coat-of-arms/
+@src Scouts: Cubs Local Knowledge badge | https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/
+
+@section 3 | Local memories | Talk to someone who has lived here a long time.
+
+@item 3 | Talk to a long-term local resident
+@todo talk to someone who has lived in your area for a long time, and find out what it was like when they were young and how it has changed.
+Good questions to ask:
+- What games did you play when you were my age?
+- What shops and buildings were here then?
+- How did you get to school?
+- What's the biggest change you've seen?
+!play uk-cb-local-ask
+@show
+- Have the chat with an adult you know and trust, with your parent or carer there.
+- Tell the Pack the most surprising thing you learned.
+@src Scouts: Cubs Local Knowledge badge | https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/
+
+@section 4 | Map and walk | Draw it, then walk it.
+
+@item 4 | Draw a map and go for a walk
+@todo draw a map of your area with places of interest marked, then go on a short walk with other Cubs and point out what's interesting.
+- Draw it as if you're a bird looking down.
+- Use colours and little pictures for things, like green for parks and grey for pavements, with a key to explain them.
+- Mark places of interest: the park, the library, old buildings, your meeting place.
+@show
+1. Draw your map and mark places of interest.
+2. Go on a short walk with other Cubs and your leaders, using your map.
+3. Point out the interesting things to your leader as you go.
+!never go off on a walk without telling an adult, or without your leaders.
+@src OS: teaching younger children about maps | https://osmaps.com/discover/guides/teaching-younger-children-about-maps/
+@src Scouts: Cubs Local Knowledge badge | https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/
+
+@section 5 | Advertise your area | Make visitors want to come.
+
+@item 5 | A poster, leaflet or web page
+@todo design a poster, leaflet or web page that tells a visitor why your area is great.
+- Pick your three best things to see or do.
+- Use a big, bold title and pictures.
+- Say how to get there, and anything free or fun for families.
+- For a web page, do it with an adult and leave out anyone's personal details.
+!play uk-cb-local-poster
+@show
+- Make your poster, leaflet or web page and show it to the Pack.
+@src Scouts: Cubs Local Knowledge badge | https://www.scouts.org.uk/cubs/activity-badges/local-knowledge/

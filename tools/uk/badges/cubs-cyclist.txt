@@ -1,0 +1,104 @@
+@badge cubs-cyclist | Cyclist | Ride a bike that fits, look after it, keep it locked, stay safe in bad weather and choose road or off-road riding.
+@uksection cubs
+@icon <circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-7h5l3 7M10 9l3 7M14 6h3"/>
+@version Follows the Cubs Cyclist badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active skills
+@card Clean, oil, pump and fix a puncture, a road safety poster, then a road or off-road ride.
+@official https://www.scouts.org.uk/cubs/activity-badges/cyclist/
+@grownup This badge has six parts: riding regularly with a helmet, cleaning, oiling and fixing the bike, why to lock it, a road safety poster, bad weather safety, and then one option, road safety or off-road safety. The leaders decide when each part is done.
+@grownup Your Cub needs a bike that fits and works, and a helmet that fits. Rides should be with adults, on quiet, safe routes. The off-road ride of around 5 miles needs a planned route, the right kit and adult leaders.
+@grownup The official page says the requirements can be adapted to suit each young person, for example a trike, a tandem or an adapted cycle, or a shorter ride.
+
+@section 1 | Ride regularly | The right size bike and a helmet, every time.
+
+@item 1 | Ride often, with a helmet
+@todo ride a bike that's the right size for you regularly, and always wear a cycle helmet.
+- You should be able to reach the ground and the brake levers easily.
+- Wear your helmet level, a couple of fingers above your eyebrows, with the side straps in a V under each ear.
+- Do the chin strap up so only one or two fingers fit under it.
+!play uk-cb-cyc-kit
+@show
+- Ride your bike often, for a few weeks or more, with your helmet on and done up.
+- Show your leader the helmet fit checks.
+@src Scouts: Cubs Cyclist badge | https://www.scouts.org.uk/cubs/activity-badges/cyclist/
+@src Cycling UK: how to wear a cycle helmet | https://cyclinguk.org/cycle-magazine/knowhow-how-wear-cycle-helmet-if-you-choose
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+
+@section 2 | Look after your bike | Clean, oil, pump and patch.
+
+@item 2 | Clean, oil, pump and fix a puncture
+@todo show you can clean and oil a bike, pump up the tyres and mend a puncture.
+- **Clean:** wipe off mud and dust. Blow off light dust from the chain, and wipe it if it's caked on.
+- **Oil:** drip a little oil on top of the chain and turn the pedals backwards to spread it.
+- **Pump:** pump to the pressure printed on the side of the tyre. Too much can burst the tube.
+- **Puncture:** take the tyre off with tyre levers, find the hole, roughen it with sandpaper, stick on a patch, check inside the tyre for whatever caused it, then put it all back.
+!play uk-cb-cyc-puncture
+@show
+- Clean and oil a bike, and pump up both tyres.
+- Mend a real or practice puncture with an adult watching.
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+@src Bikeability: top tips for repairing a puncture | https://www.bikeability.org.uk/blog/top-tips-repairing-a-puncture/
+
+@section 3 | Lock it up | Keep your bike yours.
+
+@item 3 | Why lock your bike
+@todo explain why you must lock up your bike when you leave it.
+- A bike left unlocked can be stolen in seconds.
+- The police advise locking the frame and both wheels to a proper cycle stand, in a busy, well-lit place.
+- Good locks make thieves give up and look elsewhere.
+- Take off things that are easy to remove, like lights.
+@discuss where you could safely leave your bike at school or the park.
+@src Metropolitan Police: theft of a bicycle | https://www.met.police.uk/cp/crime-prevention/theft-of-a-bicycle/
+
+@section 4 | Road safety poster | Help others stay safe.
+
+@item 4 | Make a poster
+@todo make a poster to help walkers or cyclists stay safe on the road.
+- Pick one clear message, like "Be bright, be seen" or "Lights on at night".
+- Use big words and a bold picture so people get it in a second.
+@show
+- Make your poster and put it up at your meeting place, school or library (if they say yes).
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+@src GOV.UK: the Highway Code, rules for cyclists (59, 60) | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+
+@section 5 | Bad weather | Rain, wind and dark days.
+
+@item 5 | Safety in bad weather
+@todo talk to your leader or other Cubs about how to stay safe cycling in bad weather.
+- **Rain:** cars need at least double the distance to stop on wet roads. Slow down and leave more space.
+- **Wind:** strong gusts can blow a cyclist off course, especially on open roads and near bridges.
+- **Dark or gloomy:** use lights, and wear bright or reflective clothes.
+- Watch for slippery or changing road surfaces.
+!play uk-cb-cyc-weather
+@discuss what you'd wear and check before a ride on a wet, windy afternoon.
+@src GOV.UK: the Highway Code, driving in adverse weather (227, 232) | https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+
+@section 6 | Choose one option | Do all the parts of Option A or Option B.
+
+@item 6a | Option A: road safety
+@todo get on and off properly, check your bike is ready, explain why lights and reflective clothes matter, and show an adult you can ride safely.
+- **Get on and off:** stay in control of the bike the whole time. Your leader will show you how.
+- **Ready to ride:** do an M check, from the front wheel round to the back: tyres, wheels, handlebars, brakes, chain, pedals, saddle and lights.
+- **Lights:** at night a bike must have a white front light and a red back light switched on, and a red back reflector.
+- **Reflective clothes** help drivers see you in the dark. Bright or fluorescent clothes help in the day.
+!play uk-cb-cyc-mcheck
+@show
+- Get on and off your bike properly, and do an M check.
+- Go for a short ride in a safe place to show an adult you can ride safely and confidently.
+!never ride on a road without an adult who says it's safe.
+@src Scouts: Ready to ride, the M check | https://prod-cms.scouts.org.uk/media/2683/ready-to-ride-m-check-details.pdf
+@src GOV.UK: the Highway Code, rules for cyclists (59, 60) | https://www.gov.uk/guidance/the-highway-code/rules-for-cyclists-59-to-82
+
+@item 6b | Option B: off-road safety
+@todo find out the safety kit for off-road riding, control your bike on different ground, find safe places to ride near you, and plan and do a ride of around 5 miles.
+- **Kit:** a helmet, a first aid kit, a repair kit, water, snacks and clothes for the weather.
+- **Where:** you can cycle on bridleways (blue arrows) and byways, but not on footpaths (yellow arrows). Give way to walkers and horse riders.
+- **Control:** practise on easy tracks first, then try grass, gravel paths and bumpy ground.
+- **Plan:** choose a route that suits your group, and tell people where you're going.
+@show
+- Ride over a few different kinds of ground with your leaders watching.
+- Plan and do an off-road ride of around 5 miles with your Pack.
+@src Scouts: mountain biking activity | https://www.scouts.org.uk/activities/mountain-biking
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
