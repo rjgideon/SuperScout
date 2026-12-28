@@ -1,0 +1,189 @@
+@badge equestrian | Equestrian | Catch, tack up and ride a pony at walk, trot and canter and over small jumps, groom and care for tack, learn about horse health and grazing, and know the safety rules for riding.
+@icon <path d="M7 21v-6c-2-1-3-3-3-5 0-4 3-7 7-7l2-2 1 3c3 1 5 4 5 7l-2 1-2-2-3 3v8"/><circle cx="10.5" cy="7.5" r=".8"/>
+@version Follows the Equestrian activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active outdoors
+@card Catch and tack up, ride at three paces and jump, groom, care for tack, learn horse health and grazing, and ride safely.
+@official https://www.scouts.org.uk/scouts/activity-badges/equestrian/
+@notice **You learn to ride with a qualified riding instructor, on a pony that suits you.** Handling, tacking up, riding and jumping are taught and checked in person at a riding centre or by an experienced instructor. This page helps with the knowledge: the order of jobs, the kit, horse health and safety. Never ride, jump or ride on the road without your instructor saying you're ready.
+@intro **The badge has four parts:** riding, grooming and care, horse health, and safety.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. If you have a disability, ask your leader and the riding centre about what suits you.
+@introplay uk-eq-safe
+
+@section riding | Riding | Catch, tack up, ride and jump.
+
+@item 1 | Catch a pony and tack up
+@todo show you can catch a pony from a field or stable and tack up for riding.
+## Around ponies
+- Wait where the staff tell you, and don't go into fields or near ponies until they say it's safe.
+- Approach towards the **shoulder**, talking softly so the pony isn't startled. **Never approach from behind**, and never walk behind a horse.
+- Let the pony sniff you. If it's interested in your hands, hold your palm out flat.
+- Keep your feet well away from its feet.
+- Wear a riding hat and sturdy boots whenever you work with horses.
+## Tying up
+- Use a headcollar and tie the lead rope with a **quick-release knot** to a loop of string on the tie ring, which will break if the pony panics. Never tie to something fixed.
+## Saddle (from the near side, the pony's left)
+1. Check the saddle has its pad (numnah) and girth.
+2. Approach on the near side. Hold the front of the saddle on your left arm and the back in your right hand.
+3. Lift it on just in front of the withers, then slide it back into place, no further back than the last rib.
+4. Check the pad lies flat with no creases.
+5. Reach under for the girth, then walk round to the off side (never under the neck or behind the pony), check the pad and let the girth down.
+6. Fasten the girth, then pull the buckle guards down.
+7. Check two to three fingers fit between the withers and the front of the saddle.
+## Bridle
+1. Put the headcollar round the neck so the pony is still held.
+2. Stand on the near side, reins over the neck.
+3. Hold the cheek pieces in your right hand under the head, the bit on your flat left hand, and gently guide the bit in.
+4. Ease the headpiece over the ears, one at a time.
+5. Fasten the noseband (two flat fingers underneath) and the throatlash (a hand's width), then take the headcollar off.
+!play uk-eq-saddle
+!never tack up or adjust a girth on your own until your instructor has shown you and checked your work.
+@show
+1. With your instructor watching, catch a pony from a field or stable.
+2. Tie it up safely and tack it up, then ask your instructor to check the fit before you mount.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+@src University of Bristol: placing a saddle on a horse | https://www.bristol.ac.uk/media-library/sites/vetscience/documents/clinical-skills/Placing a Saddle on a Horse.pdf
+@src University of Bristol: placing a bridle on a horse | https://www.bristol.ac.uk/media-library/sites/vetscience/documents/clinical-skills/Placing a Bridle on a Horse.pdf
+
+@item 2 | Walk, trot and canter
+@todo walk, trot and canter a pony.
+- These are taught in lessons with a qualified instructor.
+- Your instructor will show you how to sit, where your feet go in the stirrups, and how to ask the pony to change pace.
+- Keep a short diary of each lesson: what you practised and what your instructor said to work on.
+@show
+- Ride a pony at walk, trot and canter, with your instructor watching, and ask them to tell your leader.
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson
+
+@item 3 | Jump small fences
+@todo jump over small fences.
+- Jump only when your instructor says you're ready, over fences they set up.
+- The BHS advises an air jacket for higher-risk riding like jumping **fixed** obstacles, worn over an approved body protector. Ask your instructor what to wear for jumping.
+@show
+- Jump a few small fences in a lesson, with your instructor in charge.
+@src British Horse Society: body protectors | https://bhs.org.uk/go-riding/riding-out-hacking/what-to-wear/body-protectors
+
+@section care | Grooming and care | The pony and the tack.
+
+@item 4 | Groom your pony, and say why
+@todo groom your pony correctly and explain why grooming matters.
+## The kit
+| Tool | What it's for |
+| Hoof pick | Clearing mud and stones from the sole, avoiding the soft V-shaped frog |
+| Rubber curry comb | Lifting dirt and loose hair, in circles, from the neck towards the quarters |
+| Dandy brush | Flicking loosened dirt off; good for ponies that live out |
+| Body brush | A softer brush that removes grease as well as dirt; better for stabled ponies |
+| Metal curry comb | Cleaning the brushes, never the pony |
+| Mane comb | Brushing out knots |
+| Sponge | Washing mud off wet legs |
+## An order that works
+1. Feet: check shoes and pick out each hoof.
+2. Legs: shift dried mud with the curry comb.
+3. Body: rubber curry comb, then dandy brush, cleaning the brush on the metal curry comb.
+4. Head: gently, with a soft brush. Many ponies are wary of having their face brushed.
+5. Mane and tail: comb out knots. Stand to one side and bring the tail round to you.
+## Why groom
+- It's a daily check on the pony's welfare: skin problems, lumps, bumps, heat and injuries.
+- Doing it often means you learn what's normal for that pony, so you notice when something changes.
+- One grooming kit per pony is best, for hygiene.
+!play uk-eq-groom
+@show
+- Groom a pony from feet to tail, with your instructor watching, and explain what each tool does and why grooming matters.
+@src Horse and Hound: how to groom a horse | https://www.horseandhound.co.uk/features/how-to-groom-a-horse-776506
+
+@item 5 | Care for saddlery
+@todo show you know how to look after saddlery and other equipment.
+1. **Check it** for wear and tear before you clean, especially the stitching and fixings.
+2. **Take it apart**, including stirrups, stirrup leathers and girth, and remember which holes things were on.
+3. **Dry wipe** hair, dust and dried mud off first, so you don't rub mud into the leather.
+4. **Clean** with a damp sponge and leather cleaner. Soak the bit in warm water and scrub it with a toothbrush; never put leather cleaner on the bit.
+5. **Dry** in the air, never near a heater or in direct sun, which makes leather shrink and crack.
+6. **Condition** with a little leather conditioner. Too much attracts dirt.
+7. **Put it back together**, with every runner and keeper in place.
+- A quick wipe after every ride keeps leather from going brittle, which could make it break.
+!play uk-eq-tack
+@show
+- Strip, clean and put back together a bridle or saddle, and point out what you checked for safety.
+@src Horse and Hound: how to clean horse riding tack | https://www.horseandhound.co.uk/features/how-to-clean-horse-riding-tack-57285
+
+@section health | Horse health | Health issues, grazing and poisonous plants.
+
+@item 6 | Basic health issues
+@todo find out about some basic health issues of horses and ponies, including worms and laminitis.
+## Laminitis
+- A very painful condition of the tissue that holds the bone inside the hoof. The BHS says it affects 1 in 10 horses and ponies every year.
+- Warning signs: unusual heat in the hoof wall or coronet, a strong digital pulse, reluctance to turn, a shorter stride, shifting weight between feet. Fewer than half of cases show the well-known "rocking back" stance.
+- Risk factors include being overweight (it can more than double the risk), hormonal disorders, too much hard feed at once, and overwork on hard ground.
+- **Laminitis is always an emergency: call the vet immediately.**
+## Worms
+- Worms are common, but in large numbers they make a horse ill. Small redworm is the most common threat.
+- Today, worming is guided by **testing** (like faecal worm egg counts) rather than dosing everyone on a fixed timetable, because worms have become resistant to every type of wormer in the UK.
+- Picking up droppings from the field at least twice a week removes eggs and breaks the worms' life cycle.
+## Other checks
+- Feet picked out every day, and the farrier visiting regularly. The BHS says leaving more than eight weeks between trims or shoeing may contribute to laminitis.
+!play uk-eq-health
+@src British Horse Society: laminitis | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/equine-diseases/laminitis/
+@src British Horse Society: preventing worm-related disease | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/disease-prevention/testing-led-deworming/preventing-worm-related-disease/
+
+@item 7 | Grass management
+@todo show you know the basics of looking after grazing.
+- **Rest and rotate:** move horses between fields so each gets a rest and grows back. Resting a field for several months also lets worm larvae die off.
+- **Don't overstock:** too many horses on too little land.
+- **Pick up droppings** regularly. Harrowing instead spreads worm larvae around.
+- **Control weeds:** horses avoid docks, nettles and thistles, so weeds can crowd out the good grass. Topping (cutting) stops weeds seeding, but never top ragwort or foxglove and leave them in the field, because they stay poisonous when dried.
+- **Watch the wet spots:** gateways get churned up (poached) in winter.
+- **Not too lush:** very rich grass isn't right for overweight ponies or those prone to laminitis.
+- Grazing with sheep or cattle helps too, because horse worms can't survive in them.
+@src British Horse Society: grass management | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/pasture-management/grass-management/
+@src British Horse Society: preventing worm-related disease | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/horse-health/disease-prevention/testing-led-deworming/preventing-worm-related-disease/
+
+@item 8 | Poisonous plants and overgrazing
+@todo show you can recognise poisonous plants, and the results of overgrazing.
+## Plants the BHS warns about
+| Plant | What to know |
+| Ragwort | Yellow daisy-like flowers. Damages the liver over time and stays poisonous when dried, even in hay. Wear gloves and pull out the whole root |
+| Sycamore seeds and seedlings | Linked to atypical myopathy, a serious muscle disease |
+| Oak (acorns, leaves, branches) | A risk of poisoning if eaten |
+| Yew | Can kill almost instantly. Clippings stay poisonous |
+| Foxglove | Affects the heart. Stays poisonous when dried and dead |
+| Hemlock | Signs appear within an hour |
+| Deadly nightshade | Horses rarely eat it because it tastes bad, but call the vet if they do |
+| Laburnum | Every part is poisonous, especially the seeds |
+| Ivy | Can cause colic and diarrhoea |
+- Learn them from photos on the BHS website, then look for them on a walk round a field with your instructor. **Wear gloves** to handle any poisonous plant.
+- If you think a horse has eaten something poisonous, tell an adult and **call the vet straight away**.
+## The results of overgrazing
+- **Weeds crowd out the good grass**, because horses leave weeds uneaten.
+- **Hungry horses eat plants they'd normally avoid.** The BHS says horses usually avoid ragwort's bitter taste but may eat it when other food is scarce.
+- **More worms:** the BHS lists avoiding overstocked paddocks as part of good worm control.
+- **Churned, boggy ground** (poaching), especially round gateways in winter.
+!play uk-eq-plants
+@show
+- Walk round a field with your instructor or the yard owner and point out any poisonous plants, and any signs of overgrazing.
+@src British Horse Society: poisonous plants | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/pasture-management/poisonous-plants/
+@src British Horse Society: ragwort | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/pasture-management/ragwort/
+@src British Horse Society: grass management | https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/pasture-management/grass-management/
+
+@section safety | Safety | On the road and in the saddle.
+
+@item 9 | Road safety for riders
+@todo talk about road safety when riding.
+- Only ride on the road when your instructor says you're ready.
+- **Hi-vis:** ideally on both you and the horse. At least a tabard or jacket for the rider and leg bands for the horse; LED lights help too.
+- Know the **Highway Code** rules for horse riders. It was updated in January 2022.
+- Use clear hand signals before you move, and stay alert, eyes and ears open.
+- Make eye contact with drivers and thank those who slow down for you.
+- Carry a charged phone for emergencies only, and tell someone where you're going and when you'll be back.
+- **What drivers should do:** pass horses at no more than 10 mph and leave at least 2 metres of space. The BHS calls this "Dead Slow".
+!play uk-eq-road
+@src British Horse Society: riding on roads | https://www.bhs.org.uk/go-riding/riding-out-hacking/riding-on-roads/
+
+@item 10 | Why the safety kit matters
+@todo explain why you need a riding hat, body protector, the right stirrups and other safety equipment.
+- **Riding hat:** must meet one of the accepted safety standards, fit properly and be fastened. Get it fitted at a tack shop by a BETA-trained fitter. Avoid second-hand hats, because damage may not show. **Replace it after a fall**, especially if it hit the ground.
+- **Body protector:** protects you if you fall off or get kicked. The BHS recommends BETA level 3, fitted properly. No body protector can prevent every serious injury.
+- **Boots and stirrups:** boots with a small heel stop your foot slipping through the stirrup. Ask your instructor about the stirrups that suit you.
+- **Hi-vis** helps drivers see you on the road.
+!play uk-eq-kit
+@src British Horse Society: hats and helmets | https://www.bhs.org.uk/go-riding-and-learn/riding-out-hacking/what-to-wear/hats-and-helmets/
+@src British Horse Society: body protectors | https://bhs.org.uk/go-riding/riding-out-hacking/what-to-wear/body-protectors
+@src British Equestrian: your first lesson | https://www.britishequestrian.org.uk/getInvolved/participation/your-first-lesson

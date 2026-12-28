@@ -1,0 +1,119 @@
+@badge librarian | Librarian | Find your way round a library: care for books and e-readers, use the catalogue, know how shelves are arranged, use reference sources to plan a journey, search the internet well and talk about what you read.
+@icon <path d="M4 5h4v15H4zM10 5h4v15h-4z"/><path d="M16 6l3.5-1 3 14-3.5 1z"/>
+@version Follows the Librarian badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills creative
+@card Use a library catalogue, crack the Dewey numbers, plan a journey from reference sources and spot reliable websites.
+@official https://www.scouts.org.uk/scouts/activity-badges/librarian/
+@notice **What reading can't do for you.** Most of this badge happens in a real library and in talking to the person who checks your badge. Your local library is the best place to start.
+@intro **Six parts.** Look after books and e-readers, use a catalogue, explain how the shelves work, use reference sources for a journey, search online, and then talk about what you've read and found.
+@intro **Get a library card.** GOV.UK says public libraries offer free access to reading and learning, free internet access, study space and activities. In England and Wales, GOV.UK can find your local library from your postcode.
+@intro **Need it adapted?** If you have a disability or a health condition, or reading is hard for you, talk with your leader. The official page says requirements can be adapted, and audiobooks or large-print books count as reading.
+
+@section 1 | Caring for books | Paper ones and electronic ones.
+
+@item 1 | Look after books and e-readers
+@todo show that you know how to look after books and e-readers.
+## Books
+- Take a book off the shelf by the middle of its spine, not by pulling the top edge, which tears easily.
+- Don't leave a book open face down. It breaks the binding.
+- Use a bookmark, not a folded corner.
+- Read with clean, dry hands, and keep drinks and food away.
+- Keep books out of strong sunlight and away from damp and radiators. Light damage can't be undone.
+- Don't mend a torn page with sticky tape. Tell the library instead.
+- If a book gets wet, stand it on clean, absorbent paper with the pages fanned out, and let the library know.
+## E-readers and tablets
+- Keep it in a case, dry, and away from heat, like a car on a sunny day.
+- Charge it with the right charger.
+!play uk-lib-care
+@show
+- Show your leader how you take a book from a shelf, mark your place and store it, and how you look after an e-reader or tablet.
+@src Icon (Institute of Conservation): caring for books | https://www.icon.org.uk/conservation-hub/caring-for-your-collections/books.html
+
+@section 2 | The catalogue | Finding a book without walking every shelf.
+
+@item 2 | Use a library catalogue
+@todo show that you can use a library catalogue.
+Most library catalogues are online, and you can search them from home or on the library computers.
+- Search by **title**, **author**, **subject** or keyword.
+- The result tells you which branch has it, whether it's on the shelf or out on loan, and its **shelf mark**: a Dewey number for non-fiction, or the author's name for fiction.
+- If it's out, you can usually reserve it, and the library tells you when it's ready.
+- Filters help: children's or adult, book, audiobook, e-book, large print.
+@show
+- In your library or on its website, find three books for your leader: one by author, one by title and one by subject. Then find them on the shelves.
+@src Hertfordshire Libraries: how libraries organise their books | https://www.hertfordshire.gov.uk/media-library/documents/libraries/summer-reading/organising-the-books/organising-the-books-how-libraries-work.pdf
+
+@section 3 | How the shelves work | Fiction and non-fiction.
+
+@item 3 | Fiction and non-fiction shelves
+@todo explain how fiction and non-fiction are arranged on the shelves, and why they're treated differently.
+- **Fiction** is shelved in alphabetical order of the **author's surname**, so all of one author's books sit together. People usually look for a favourite writer.
+- **Non-fiction** is shelved by **subject**, using the Dewey Decimal numbers on a sticker on the spine. People usually want to know what a book is about, not who wrote it.
+|Dewey|Subjects|
+|000s|General works: computers, encyclopedias, newspapers|
+|100s|The mind and feelings|
+|200s|Religions and myths|
+|300s|Society: communication, families, schools, transport, customs|
+|400s|Languages and dictionaries|
+|500s|Science and maths: the Earth, weather, nature|
+|600s|Technology: medicine, farming, cooking, building|
+|700s|The arts: crafts, drawing, music, sport|
+|800s|Literature: poetry and plays|
+|900s|Geography and history|
+!play uk-lib-dewey
+@q You want a book about knots. Where do you look?
+@a In non-fiction. Search the catalogue for "knots" to get the exact number. Crafts and sport are in the 700s.
+@src Hertfordshire Libraries: the Dewey system | https://www.hertfordshire.gov.uk/media-library/documents/libraries/summer-reading/organising-the-books/the-dewey-system.pdf
+@src Hertfordshire Libraries: how libraries organise their books | https://www.hertfordshire.gov.uk/media-library/documents/libraries/summer-reading/organising-the-books/organising-the-books-how-libraries-work.pdf
+
+@section 4 | Reference sources | Plan a journey with a purpose.
+
+@item 4 | Use reference material
+@todo learn what a reference book or reference material is, then use some of it to gather information for a journey with a purpose: leisure leaflets or web pages, bus or train timetables, an almanac or a who's who.
+A **reference** book is one you look things up in rather than read from start to finish: dictionaries, atlases, encyclopedias, timetables, almanacs. In a library, many reference books stay in the building.
+|Source|What it tells you|
+|Leisure leaflet or web page|Opening times, prices, what's there|
+|Bus or train timetable, or a journey planner such as Traveline|Which bus, when it leaves, how long it takes|
+|An almanac|A yearly book of facts and figures about the country and the world|
+|Who's Who|Short life stories of well-known people. Some libraries give members free online access|
+## Example: a trip to a castle
+- The castle's website: opening times, entry price, under 16s price.
+- Traveline: bus from your town, the time it leaves and the stop to get off.
+- Who's Who or an encyclopedia: who built the castle or lives there now.
+- Put it together on one sheet: when you leave, how much it costs, what to see.
+!play uk-lib-trip
+@show
+- Plan a real journey with a purpose, like a patrol trip, using at least two kinds of reference source. Show your leader your plan and where each fact came from.
+@src Traveline: journey planner and timetables | https://www.traveline.info/traveline-services
+@src Manchester Libraries: Who's Who | https://manchester.gov.uk/directory_record/162275/whos_who_-_biographies_of_the_noteworthy_and_influential/category/1220/research
+
+@section 5 | Searching online | Find it, then check it.
+
+@item 5 | Search for information on the internet
+@todo show how you would search for information using the internet.
+- Use a few key words, not a whole sentence: "castle opening times Conwy".
+- Put a phrase in quote marks to find those exact words together.
+- Look past the adverts at the top of the results.
+- Your library's website may give you free access to encyclopedias and newspapers with your card.
+## Four quick checks
+The UK Safer Internet Centre suggests:
+1. **Who posted it?** Is it a person or organisation you can trust?
+2. **When was it posted?** Old stories get shared as if they're new.
+3. **Why was it made?** To inform you, to sell something, or to get clicks?
+4. **What is it saying?** Do other good sources say the same?
+!play uk-lib-check
+@show
+- With your leader watching, search for the answer to a question they give you, and explain how you checked it.
+@src UK Safer Internet Centre: fake news, four quick checks | https://saferinternet.org.uk/blog/fake-news-4-quick-checks
+
+@section 6 | Talk about it | Books, facts and e-books.
+
+@item 6 | Talk to the person checking your badge
+@todo talk about books you've read and why you enjoyed them, information you found in books or on websites, and how to get e-books from the internet.
+- Pick two or three books. What happened, who was your favourite character, and would you recommend it?
+- Share something useful you found out for this badge, and where.
+- **E-books:** many councils let you borrow e-books and audiobooks free with your library card through apps like BorrowBox or Libby. You sign in with your card number and PIN.
+@show
+- Talk with your leader about your reading, your research, and how you'd borrow an e-book.
+@src Leeds Libraries: download books, magazines and newspapers | https://libraries.leeds.gov.uk/find-information/download-books-magazines-and-newspapers
+@src GOV.UK: find your local library | https://www.gov.uk/local-library-services

@@ -1,0 +1,104 @@
+@badge power-coxswain | Power Coxswain | Get to know your boat and your water, then, under proper supervision, start and stop the engine, practise a man overboard drill, moor up and steer a course.
+@icon <path d="M3 15h15l3-4H8z"/><path d="M8 11V7h5l2 4"/><path d="M3 19c2 0 2-1.5 4.5-1.5S10 19 12 19s2-1.5 4.5-1.5S19 19 21 19"/>
+@version Follows the Power Coxswain activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card Kill cord on, engine started, course steered: learn to handle a powered boat safely with a qualified instructor.
+@official https://www.scouts.org.uk/scouts/activity-badges/power-coxswain/
+@notice **You learn to drive a boat with a qualified instructor.** Starting engines, steering, mooring and man overboard drills are taught on the water by a permit holder or qualified instructor, at a centre, club or Scout activity. This page helps with the knowledge, the safety and the order of things.
+@notice **This badge has been merged.** The official Water Activities badge page says Power Coxswain has been merged into the Water Activities badge, and its powerboat permit and RYA routes are listed there. Check with your leader which badge to work towards. See the [Water Activities guide](water-activities.html).
+@intro **There's another way to the badge.** The official page says that if you hold a Scout Personal or Leadership Activity Permit for powerboating or personal watercraft (jet ski), a Leadership Permit for narrowboating or motor cruising, or the RYA Level 2 Powerboat Award, you gain this badge automatically.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader.
+
+@section 1 | Know your boat and your water | Requirement 1: get ready.
+
+@item 1a | Your boat and your water
+@todo choose and identify the boat you'll use, choose the waters you'll visit, and find out the features and hazards of that water.
+- Your boat could be a powerboat or RIB, a narrowboat on a canal, or a motor cruiser. Learn its name and type, and what it's for.
+- Find out about your water: is it a canal, a river, a lake, an estuary or the sea? Does it have tides, currents, locks, bridges, other boats or swimmers?
+- Hazards to look for: shallow water, weirs, moored boats, overhanging trees, other users like rowers and paddlers, and the weather.
+- Leaders check the **forecast, the tides and local byelaws** before any powerboating, and plan the trip in advance.
+!play uk-pcox-hazard
+@src Scouts: power boating activity guidance | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/motorised-water-activities/power-boating/
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+
+@item 1b | The rules for your water
+@todo learn the rules for boating on the water you're using.
+On canals and rivers, the Canal and River Trust says:
+- **Canals:** steer down the middle, and move to your **right** when you meet an oncoming boat.
+- **Rivers:** keep to the right of the channel. The boat going **downstream** has right of way.
+- **Speed:** the limit on narrow canals is 4 mph. If there are breaking waves behind your boat, you're going too fast. Always slow down past moored boats.
+- **Give way to unpowered craft**, like canoes and rowing or sailing boats.
+- Sound one long blast at blind bends, junctions and bridges, and when you go into a tunnel.
+At sea, boats follow the international collision regulations (the COLREGs). Everyone must keep a proper lookout, and small boats must not get in the way of a vessel that can only navigate safely in a narrow channel.
+!play uk-pcox-rules
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+
+@item 1c | Clothing and kit
+@todo wear the right clothing and make sure you have the correct equipment for your craft.
+- **Wear a buoyancy aid or lifejacket.** Scouts says a personal flotation device must be worn for powerboating. Your instructor will say which.
+- **Kill cord.** On a powerboat, the person driving wears a kill cord around their knee or thigh. The RYA says it stops the engine if the driver is thrown or moves away from the helm. Keep it clear of the controls. Scouts says a kill cord must be worn at all times, and if there isn't one, the boat must not be used. It's tested before every activity.
+!play uk-pcox-cord
+- Wear warm layers and waterproofs, and bring a full change of clothes. The RNLI says UK waters average about 12°C, so dress for falling in.
+@show
+- Turn up dressed for the water, put on your buoyancy aid or lifejacket correctly, and show your instructor the boat's safety kit.
+@src Scouts: power boating activity guidance | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/motorised-water-activities/power-boating/
+@src RYA: kill cord | https://www.rya.org.uk/water-safety/kill-cord
+@src RYA: everything you need to know about lifejackets | https://www.rya.org.uk/water-safety/lifejacket-safety/everything-you-need-to-know-about-lifejackets/
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+
+@section 2 | On the water | Requirement 2: under proper supervision.
+
+@item 2a | Start and stop the engine
+@todo find the engine and know how to start and stop it safely.
+- Your instructor will show you the checks before starting, and how this engine starts and stops.
+- **Kill cord on first.** Wear it whenever the engine is running. The RYA says if you leave the helm or change driver, turn the engine off first.
+- Test the kill cord at the start of each session: start the engine, pull the cord, and check the engine cuts out.
+- Follow your instructor's checks around the propeller before you start. The RYA says the danger from a spinning propeller must be avoided at all costs.
+@show
+- Show your instructor where the engine is, and start and stop it safely the way they've taught you.
+@src RYA: kill cord | https://www.rya.org.uk/water-safety/kill-cord
+@src RYA: man overboard | https://www.rya.org.uk/water-safety/man-overboard
+@src Scouts: power boating activity guidance | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/motorised-water-activities/power-boating/
+
+@item 2b | Man overboard drill
+@todo take part in a man overboard drill.
+The RYA's steps if someone falls overboard:
+1. **Raise the alarm** to the crew.
+2. **Appoint a spotter** to keep watching the person in the water and point at them.
+3. **Mark the spot** with a lifebuoy or danbuoy.
+4. **Record and report:** press the man overboard button if there is one, and send a Mayday if needed.
+5. **Slow down** or stop.
+6. **Get ready** and tell the person you're coming back.
+7. **Plan your approach**, so you come back to them slowly and safely.
+- **Keep the propeller well away from the person.** The RYA says the risk from a spinning propeller must be avoided at all costs. Once alongside, the engine goes into neutral or is switched off.
+- If you can't get them back, call for help.
+!911 or 112 and ask for the Coastguard at sea, or the fire service on inland water.
+!play uk-pcox-mob
+@show
+- Take part in a man overboard drill your instructor runs, usually with a dummy or a floating object.
+!never practise a man overboard drill with a real person in the water unless your instructor has set it up that way.
+@src RYA: man overboard | https://www.rya.org.uk/water-safety/man-overboard
+@src RNLI: how to call for help at sea | https://rnli.org/safety/how-to-call-for-help-at-sea
+
+@item 2c | Launch, come alongside, moor and berth
+@todo launch and recover your craft (if possible), come alongside, and moor and berth it.
+- Launching and recovering on a slipway or trailer is a team job. Your instructor will show you.
+- **Coming alongside** means bringing the boat gently up to a pontoon, bank or another boat. Go slowly, and follow your instructor's plan for who handles the lines.
+- Stepping on and off a boat is where most accidents happen, the Canal and River Trust says. Take your time and do what your instructor says.
+@show
+- With your instructor, launch and recover the boat, come alongside, and moor it safely.
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+@src Scouts: Power Coxswain activity badge | https://www.scouts.org.uk/scouts/activity-badges/power-coxswain/
+
+@item 2d | Steer a course
+@todo control the speed and direction of your craft to steer around a course or on a journey.
+- Look ahead and all around before you turn. Keep a proper lookout all the time.
+- Go slowly at first. Your instructor will show you how this boat slows down and stops.
+- If there are breaking waves behind your boat, you're going too fast. Slow down past moored boats.
+@show
+- Steer around a course or on a short journey your instructor sets.
+@src Scouts: Power Coxswain activity badge | https://www.scouts.org.uk/scouts/activity-badges/power-coxswain/
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs

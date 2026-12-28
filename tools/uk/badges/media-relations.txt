@@ -1,0 +1,100 @@
+@badge media-relations | Media Relations & Marketing | Tell Scouting's story to people outside it: pick three of seven projects, from a press release or a radio-style report to a display, an interview or a presentation.
+@icon <path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/>
+@version Follows the Media Relations & Marketing badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative world
+@card Choose three of seven: a presentation, a press release, a media plan, an audio or video report, a display, an interview or a newsletter story.
+@official https://www.scouts.org.uk/scouts/activity-badges/media-relations-marketing/
+@notice **What reading can't do for you.** Each project is something you make and share for real. Agree your three with your leader, and let them check anything before it goes outside Scouts.
+@intro **Three out of seven.** Read the seven and choose the three that suit you. Something to write, something to film or record, and something to show is a good mix.
+@intro **Stay safe in the media.** Never share a young person's full name with their photo, a home address, or anything that shows where someone lives. Everyone pictured should know and agree, and public use needs a parent or carer's signed consent form. Your leader knows the Scouts rules.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person.
+
+@section 1 | Before you start | The safety rules for photos and names.
+
+@item 0 | Photos, names and consent
+@todo know the Scouts rules for photos and video before you make anything public. (Not a separate requirement, but every project needs it.)
+- Tell people before you take their photo or film them, and say what it's for.
+- If someone says no, respect it. Nobody is left out of an activity because they don't want to be filmed.
+- Pictures for websites, social media or the press need a signed consent form from a parent or carer. Ask your leader.
+- Don't give full names with photos. Watch for names on badges, T-shirts or artwork, and anything that shows a home or school.
+- Show what's happening. Faces aren't always needed.
+!play uk-med-photo
+@src Scouts: photography and video recording at Scout events | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/supporting-young-people/digital-safeguarding/recording-at-scout-events
+
+@section 2 | Writing for the media | Projects 2, 3 and 7.
+
+@item 2 | Write a press release
+@todo write a press release about a Scout event that has happened, and send it to your local media volunteer so they can get it into the local paper, radio or a community website.
+## How Scouts suggests you write one
+- About **one side of A4**.
+- **First paragraph:** the whole story in one go, answering who, what, when, where and why. Busy reporters may only read this bit.
+- Put the most important facts first and the extra detail lower down. If an editor cuts the last paragraph, the story should still make sense.
+- **Quotes:** Scouts calls quotes the most important part. Try for three: a young person, an adult volunteer, and someone from outside Scouts such as the mayor.
+- **Call to action:** what you want readers to do, like join or volunteer.
+- **Contact details** so a reporter can ask questions (an adult's, not yours).
+- **Photos** that show fun and adventure, following the photo rules above.
+!play uk-med-release
+@show
+- Write a press release about a real event and give it to your leader to pass to your local media volunteer.
+@src Scouts: how to write a press release | https://www.scouts.org.uk/volunteers/running-things-locally/local-media-and-member-communications/writing-press-releases/
+@src First News: the inverted pyramid | https://schools.firstnews.co.uk/wp-content/uploads/sites/3/blog/journalistic-writing/inverted-pyramid.pdf
+
+@item 3 | Research local media
+@todo find out about local media (radio, TV, newspapers and websites), who each one is for, and a story they might want to run.
+|Outlet|Who reads, watches or listens|A story that might suit it|
+|Local newspaper|People in your town|Scouts raise £500 for the food bank|
+|Community magazine|Neighbours, kept for weeks|What's on at the Scout hut this term|
+|Local radio|People across the county, often driving or working|A Scout explains the night hike|
+|Community website or group|Local families online|Photos of the litter pick|
+- Scouts' advice: community magazines are often kept longer, local papers get recycled quickly, and radio listeners are often doing something else, so the story has to grab them.
+!play uk-med-outlet
+@show
+- List at least three local outlets, who each one is for, and a story idea for each. Talk it through with your leader.
+@src Scouts: how to write a press release (where to send it) | https://www.scouts.org.uk/volunteers/running-things-locally/local-media-and-member-communications/writing-press-releases/
+
+@item 7 | Make media for Scouting
+@todo produce something that can be used inside Scouting, like a District newsletter story or a piece for a website.
+- Ask your District or Group who edits the newsletter or website, and what they need.
+- Keep it short, with a headline, a good photo and a quote.
+- Follow the same photo and name rules as for anything public.
+@show
+- Write or make your piece and hand it to the newsletter or website editor.
+
+@section 3 | Speaking and showing | Projects 1, 4, 5 and 6.
+
+@item 1 | Give a presentation about Scouting
+@todo make and give a presentation about Scouting, using audio and visual media, and make it relevant to people who aren't in Scouts.
+- Think about the audience: a school class, a parents' group, a care home. What would they care about?
+- Show, don't list: photos and short clips of real activities, with permission.
+- End with what they can do: join, volunteer, come to an open evening.
+@show
+- Give your presentation to a real audience outside your Troop.
+
+@item 4 | Make an audio or video report
+@todo prepare and present an audio or video package about a Scouting event or activity. It should be accurate, informative and show the adventure of Scouting.
+1. Plan: what's the story, who will you interview, and what will you film or record?
+2. Record a short opening, a couple of interviews and some background sound or pictures.
+3. Edit it down. Two or three minutes is plenty.
+4. Check every fact, name and date.
+5. Get your leader to check it before anyone outside Scouts sees it.
+@show
+- Make your report and present it to your Troop or leader.
+
+@item 5 | Make a public display
+@todo prepare a creative display about your Troop or Group that could be shown in a library, information centre or other public place.
+- Ask the library or centre first: how much space, how long, and what's allowed.
+- A good display has a big title, a few strong photos, short captions and how to join.
+- Check the photo consent rules before any picture goes up.
+@show
+- Make the display and set it up with your leader's help.
+
+@item 6 | Interview someone in the news
+@todo interview a local public figure or someone in the local news, then present the interview to your Troop. Get advice from your leader before you contact them.
+- Your leader should help make the first contact, and an adult should be with you for the interview.
+- Write your questions first. Open questions ("What made you...?") get better answers than yes-or-no ones.
+- Ask permission before you record, and tell them how it will be used.
+- Write up or edit the best answers and present them to your Troop.
+!play uk-med-interview
+@show
+- With your leader's help, arrange and carry out the interview, then present it to your Troop.

@@ -1,0 +1,63 @@
+@badge martial-arts | Martial Arts | Train regularly in a recognised martial art for at least six months, move up at least one level, then compete or demonstrate and talk it through with your instructor.
+@icon <circle cx="12" cy="4.5" r="1.8"/><path d="M12 7v7"/><path d="M12 9l-5 2M12 9l5-3"/><path d="M12 14l-4 6M12 14l4 6"/><path d="M8.5 13.5h7"/>
+@version Follows the Martial Arts activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Six months in a recognised martial art, one level up, and a competition or demonstration to finish.
+@official https://www.scouts.org.uk/scouts/activity-badges/martial-arts/
+@notice **You learn martial arts from a qualified instructor, at a proper club.** This page can't teach you a single technique, and it doesn't try. It helps you choose a safe club, plan your six months and get ready to talk about your performance. Never practise throws, strikes or holds on anyone outside your class.
+@intro **What the badge asks.** Train in a martial art recognised by your sports council for at least six months, show you've gone up at least one level, then take part in a competition or demonstration and talk about how you did with your instructor.
+@intro **Respect comes first.** The Scouts guidance on martial arts says modern martial arts are not taught to deliberately injure or cause harm; they're about self-discipline and self-defence.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. Talk with your leader and the club about what suits you.
+
+@section 1 | Train regularly | Six months, at a recognised club.
+
+@item 1 | Take part in a recognised martial art for six months
+@todo take part regularly in a martial art recognised by your sports council, for at least six months.
+## What "recognised" means
+- In the UK, the sports councils (Sport England, sportscotland, Sport Wales and Sport Northern Ireland, with UK Sport) run a joint scheme that formally recognises sports and a lead **national governing body (NGB)** for each.
+- The Scouts martial arts guidance lists ten martial arts recognised by Sport England: **aikido, Brazilian ju jitsu, Chinese martial arts, judo, ju jitsu, karate, kendo, sombo, taekwondo and tang soo do**.
+- Each recognised art has an NGB that sets its standards.
+## Choosing a club
+- The Scouts guidance says the easiest way to make sure standards are met is to use a club **approved by the NGB**. Clubs that aren't recognised by an NGB can't be checked against its standards, so Scouts says not to use them.
+- Most NGBs have a "find a club" page, or an email or phone number to ask.
+- Go with a parent or carer to watch a session first. Ask how the club grades students, what it costs, and what you need to wear.
+!play uk-ma-club
+!play uk-ma-list
+@show
+1. With your parent or carer, find an NGB-approved club for your martial art.
+2. Train regularly for at least six months. Keep a simple log of sessions and what you learned.
+@src Scouts: martial arts FAQs | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/martial-arts-faqs
+@src Sport Wales: recognition of sports and national governing bodies | https://www.sport.wales/content-vault/recognition-of-sports-and-national-governing-bodies
+
+@section 2 | Improve | Up at least one level.
+
+@item 2 | Show you've gone up at least one level
+@todo show how you've improved by at least one level over the six months.
+- Each martial art and club has its own levels, often called grades, belts or kyu. Your instructor tells you what the next level needs and when you're ready to try for it.
+- Bring proof to your leader: a grading certificate, a licence or record book entry, or a note from your instructor.
+- Keep notes on what you worked on to get there. It helps for requirement 3.
+!play uk-ma-plan
+@show
+- Take a grading (or your art's equivalent) with your instructor, and show your leader the result.
+@src Scouts: Martial Arts activity badge | https://www.scouts.org.uk/scouts/activity-badges/martial-arts/
+
+@section 3 | Compete or demonstrate | Then talk it through.
+
+@item 3 | Take part in a competition or demonstration, and review it
+@todo take part in a competition or a demonstration, then talk about how you did with an instructor.
+## Before
+- Ask your instructor which events or demonstrations suit your level.
+- Listen to the rules and the etiquette for that event, like bowing, and follow them exactly.
+## After: talk it through with your instructor
+1. What went well?
+2. What would you do differently?
+3. What will you work on next?
+- Listen as much as you talk. Good feedback is a gift, even when it's hard to hear.
+- Win or lose, thank your partners, opponents and officials.
+!play uk-ma-review
+@show
+1. Take part in a competition or demonstration arranged by your club or NGB.
+2. Afterwards, talk about your performance with your instructor, then tell your leader what you learned.
+@src Scouts: Martial Arts activity badge | https://www.scouts.org.uk/scouts/activity-badges/martial-arts/
+@src Scouts: martial arts FAQs | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/martial-arts-faqs

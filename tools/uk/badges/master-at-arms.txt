@@ -1,0 +1,91 @@
+@badge master-at-arms | Master at Arms | Train in fencing, target shooting or archery for at least six sessions, know and follow the safety rules, then take part in a supervised contest and talk about how you did.
+@icon <circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/><path d="M19 5l-5.5 5.5"/>
+@version Follows the Master at Arms activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active skills
+@card Six or more training sessions in fencing, shooting or archery, the safety rules, and a supervised contest.
+@official https://www.scouts.org.uk/scouts/activity-badges/master-at-arms/
+@notice **Technique is taught only by qualified instructors, on a proper range or piste.** Fencing, shooting and archery are run under Scouts rules, with a qualified coach, range officer or permit holder in charge. This page covers the safety rules and the etiquette, not how to use any equipment. Never handle a bow, an air rifle, an air pistol or a fencing weapon unless the person in charge has said you can.
+@intro **Choose one activity.** The badge page gives fencing, shooting and archery as examples of a relevant activity. You train for at least six sessions, show your technique has improved, learn and follow the safety rules, then take part in an officially supervised contest.
+@intro **A short cut for shooters.** The badge page says that if you've completed the NSRA Youth Proficiency Scheme in air rifle or air pistol shooting, you automatically earn this badge.
+@intro **Scouts rules you'll notice.** In any Scout activity, shooting or archery at targets shaped like people or animals isn't allowed. You'll always shoot at proper target faces.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. Talk with your leader and the coach about what suits you.
+
+@section 1 | Training sessions | At least six, with a qualified coach.
+
+@item 1 | Train and improve your technique
+@todo go to regular training sessions in an activity like fencing, shooting or archery, for at least six sessions, and show how your technique has improved.
+## Who runs the sessions
+| Activity | Who's in charge (Scouts guidance) |
+| Fencing | A British Fencing Assistant Coach, or above. An outside provider also needs public liability insurance. |
+| Archery | A leader with a Scout archery permit, who can take up to six archers to the shooting line, or a provider with an Archery GB Instructor Award or Adventure Mark centre status. |
+| Air rifle or air pistol | A Range Conducting Officer holding a qualification on the Scouts list, such as the NSRA YPS Tutor for air rifle or for air pistol. An outside provider also needs public liability insurance. |
+- Your parent or carer must give written permission for shooting, and gets details of the activity first.
+## Show you've improved
+- Keep a log: date, what the coach worked on with you, and your scores or results.
+- Archery and shooting give you scores to compare. In fencing, ask your coach which skills you've improved and how they can tell.
+- Ask your coach to note your progress at the start and after your sixth session.
+!play uk-maa-who
+@show
+1. Go to at least six training sessions run by a qualified coach or permit holder.
+2. Keep a log, and show your leader how your technique or scores have improved.
+@src Scouts: Master at Arms activity badge | https://www.scouts.org.uk/scouts/activity-badges/master-at-arms/
+@src Scouts: fencing (sword) activity | https://scouts.org.uk/activities/fencing-sword
+@src Scouts: archery guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/archery
+@src Scouts: archery activity | https://scouts.org.uk/activities/archery
+@src Scouts: air rifle shooting activity | https://scouts.org.uk/activities/air-rifle-shooting
+@src Scouts: shooting qualifications | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/shooting/qualifications
+@src Scouts: shooting FAQs | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/shooting/shooting-faqs
+@src NSRA: YPS Tutor qualifications | https://www.nsra.co.uk/yps-tutor
+
+@section 2 | Safety rules | Learn them, and show you follow them.
+
+@item 2 | Know and follow the safety rules
+@todo learn the safety rules for your activity, and show you follow them.
+!never pick up or point any equipment until the person in charge says so.
+## Archery
+- Only the archers whose turn it is stand on the **shooting line**. Everyone else, and their kit, stays behind the **waiting line**. Archery GB rules put it at least five yards (about 4.5 metres) behind the shooting line.
+- Nobody draws a bow, with or without an arrow, except standing at the shooting line.
+- Only shoot once you've checked the range is clear in front of and behind the targets.
+- **"Fast!"** is the emergency call. Anyone who sees danger shouts it. Everyone stops at once and puts unshot arrows back in the quiver.
+- Wait for the signal before walking forward to score and collect your arrows.
+- Wear clothes that won't catch the string. Your leader may give you an arm guard (bracer).
+## Air rifle and air pistol
+- Always treat an air weapon as though it were loaded.
+- Only point it in a safe direction, never at another person.
+- Never rely on a safety catch; they can fail.
+- Follow every instruction from the Range Conducting Officer, straight away.
+- The GOV.UK air weapons guide says under 18s may shoot when supervised by someone aged 21 or over, or as a member of an approved target shooting club, and that it is an offence for anyone under 18 to buy or hire an air weapon.
+## Fencing
+- Fence only with a coach actively supervising, and only once the coach has checked everyone's mask is on properly.
+- Put your mask on **before** you pick up your weapon.
+- When you're not fencing, carry your weapon by the handle end (the pommel) with the point to the floor.
+- Wear all the protective kit: jacket, plastron, breeches or full-length trousers, mask and glove; a chest protector for anyone with breasts. Never spar in shorts.
+- Stop at once if a mask comes off, a blade breaks, or a point or button falls off. British Fencing says almost all serious fencing injuries are caused by a broken blade.
+## Etiquette
+- Fencers salute their opponent before each bout.
+- In every activity: listen to the person in charge, cheer on others and congratulate the winner.
+!play uk-maa-arch
+!play uk-maa-air
+!play uk-maa-fence
+@show
+- At your training sessions, follow every safety rule without being reminded. Ask your coach to tell your leader that you did.
+- Be ready to explain to your leader why each rule matters.
+@src Archery GB: rules of shooting | https://archerygb.org/files/rules-of-shooting-070125093540.pdf
+@src Scouts: archery activity | https://scouts.org.uk/activities/archery
+@src GOV.UK: air weapons, a brief guide to safety | https://gov.uk/government/publications/air-weapons-a-brief-guide-to-safety-jan-2011/air-weapons-a-brief-guide-to-safety
+@src British Fencing: safety guidelines (June 2026) | https://www.britishfencing.com/wp-content/uploads/2026/06/BF-Safety-Guidelines-23rd-Edition-Approved-Jun-2026.pdf
+@src British Fencing: equipment by activity | https://www.britishfencing.com/?p=133467
+@src Scouts: fencing (sword) activity | https://scouts.org.uk/activities/fencing-sword
+
+@section 3 | Contest | An officially supervised competition.
+
+@item 3 | Compete, then talk it through
+@todo take part in your activity at an officially supervised contest, then talk to the instructor about how you did and how you can improve.
+- Ask your coach to find a suitable contest: a club competition, a Scout or district event, or a competition run under the governing body's rules.
+- On the day, check in early, get your kit checked, and listen to the briefing.
+- Afterwards, ask your instructor: what went well, what to change, and what to practise next.
+@show
+1. Compete at an officially supervised contest.
+2. Talk about your performance with the instructor, and tell your leader what you'll work on next.
+@src Scouts: Master at Arms activity badge | https://www.scouts.org.uk/scouts/activity-badges/master-at-arms/

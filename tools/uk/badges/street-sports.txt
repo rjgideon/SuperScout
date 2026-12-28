@@ -1,0 +1,108 @@
+@badge street-sports | Street Sports | Skateboarding, skating, parkour or another street sport: check and fix your kit, look after it, get better over three months and know where to do it safely.
+@icon <path d="M4 15h16"/><path d="M5 15c0 1.5 1 2.5 2.5 2.5M19 15c0 1.5-1 2.5-2.5 2.5"/><circle cx="8" cy="19.5" r="1.5"/><circle cx="16" cy="19.5" r="1.5"/><path d="M9 12l3-6 4 2-1 4"/>
+@version Follows the Street Sports activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Pick a street sport, check and fix your kit, improve over three months and know the safety rules.
+@official https://www.scouts.org.uk/scouts/activity-badges/street-sports/
+@notice **What reading can't do for you.** The riding, rolling or moving, the kit checks and the three months of practice all happen for real. Learn new tricks gradually, in a purpose-built area, and ask an experienced coach or your leader to help.
+@intro **Which sport?** The badge page names skateboarding, roller or in-line skating and parkour, or another street sport your leadership team agrees. The kit and safety tips on this page are mostly for wheeled sports; if you choose parkour or something else, ask a coach for that sport's own checks.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. Talk with your leader about what suits you.
+
+@section 1 | Take part | Choose your sport.
+
+@item 1 | Take part in a street sport
+@todo take part in a street sport, like skateboarding, roller or in-line skating or parkour, or another one your leaders agree.
+- Start somewhere purpose-built, like a skatepark, a skate session at a leisure centre, or a parkour class, where the surface is good and there are people who can help.
+- Wear the right protection from the very first session (see section 5).
+- Skate within your ability, and never skate alone. Tell someone where you're going.
+@show
+- Take part in your chosen street sport, with the right protective kit, and tell your leader where and how often you go.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+
+@section 2 | Check, adjust and repair | Make your kit safe to use.
+
+@item 2 | Check and fix your equipment
+@todo own or use equipment for a street sport, and show you can check it, adjust it and repair it so it's safe.
+## A check before every session (skateboard)
+1. **The board:** look for loose or broken parts and sharp edges.
+2. **The wheels:** spin each one. Are they in good condition, and do they roll freely?
+3. **The bearings:** if the board feels like it's "attached to a bungee cord" instead of rolling, the bearings need cleaning.
+4. **The trucks:** stand on the board and lean from toes to heels. If it dips more on one side, adjust that truck until both feel the same.
+5. **The grip tape:** does your foot still grip, or does it slide around?
+6. **Your protection:** helmet, wrist guards, elbow and knee pads all present and fastened properly.
+## Simple repairs and adjustments
+- **Tightening or loosening the trucks**, one at a time, then re-checking the balance.
+- **Cleaning wheels and bearings:** take each wheel off and clear out grit. Keep the small washers somewhere safe so you don't lose them.
+- **Re-gripping** when your feet start to slide.
+- Use the right tool and follow the maker's instructions. If something's cracked or broken, replace it rather than bodge it.
+!play uk-sts-check
+@show
+1. Show your leader your pre-session check from start to finish.
+2. Adjust something, like truck tightness, and explain what changed.
+3. Do one simple repair or clean-up, like cleaning a wheel and its bearings.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+@src SkateHut: skateboard maintenance guide | https://www.skatehut.co.uk/articles/skateboard-maintenance-guide
+
+@section 3 | Care and wear | Look after it, and know when it's finished.
+
+@item 3 | Care for your kit, and spot when it's wearing out
+@todo explain how to look after your equipment, and what to look out for when it's nearing the end of its life.
+## Looking after it
+- Keep it clean and dry: dust and mud wear down grip tape, and grit gets into wheels and bearings.
+- Inspect it regularly for wear and tear, not just when something goes wrong.
+- Store it where nobody will trip over it.
+## Signs it's nearing the end
+- **Grip tape** that no longer grips.
+- **Wheels** that aren't in good condition, or **bearings** that still drag after cleaning.
+- **Broken parts or sharp edges** anywhere on the board or skates.
+- **Protective kit** that's damaged or no longer fits. A helmet must still meet the standard (see section 5) and fit snugly; follow the maker's advice on replacing it after a hard knock.
+!play uk-sts-wear
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+@src SkateHut: skateboard maintenance guide | https://www.skatehut.co.uk/articles/skateboard-maintenance-guide
+
+@section 4 | Get better | Three months of practice.
+
+@item 4 | Show your skill and how you've improved
+@todo show you're skilled in your sport and how you've improved over three months. You could take part in an exhibition, public event or competition.
+## Keep a practice log
+| Week | Where | What I practised | What went well | Next time |
+| 1 | ... | ... | ... | ... |
+- At the start, write down or film what you can do now. Film again at the end of each month.
+- Pick a few **goals**: a new trick, a smoother run, a longer line, landing something more often.
+- **Learn complicated tricks gradually**, after careful practice in a purpose-built area.
+- Ask at your skatepark, club or leisure centre whether they run demos, jams or friendly competitions you could join.
+!play uk-sts-fall
+@show
+1. Keep your log for at least three months.
+2. Show your leader (in person, or with videos you've taken) what you could do at the start and what you can do now.
+3. If you can, take part in an exhibition, public event or competition.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+
+@section 5 | Safety rules | Where and how to do it safely and responsibly.
+
+@item 5 | Explain the safety rules
+@todo explain the safety rules for your sport, including where to do it safely and responsibly.
+## Protection
+- RoSPA's advice for young people: cover bare skin and wear at least a helmet that meets **BS EN1078**, plus wrist, elbow and knee protection.
+- Wear slip-resistant shoes and clothes that don't restrict your movement or vision.
+- Protection reduces the number and severity of injuries, but doesn't stop every broken bone, so still ride within your ability.
+## Where
+!never skate on roads, footpaths, near water or inside buildings.
+- Use purpose-built areas like skateparks. Check a new place before you use it.
+- Look at the surface first. RoSPA says over half of skateboarding injuries are caused by uneven surfaces: watch for holes, bumps and loose bits.
+## How
+- One person per board, and never hold on to a car, bus or bike for a tow.
+- Watch out for other people, and never skate alone. Tell someone where you're going.
+- Jump off your board before you fall off it.
+## Learning to fall
+1. Crouch down as you start to lose your balance, so you have less far to fall.
+2. Try to land on the fleshy parts of your body and roll, rather than putting your arms out stiff.
+3. Try to stay relaxed rather than tensing up.
+## Being responsible
+- Take turns, and be kind to beginners. Skateboard GB describes an unwritten code of conduct at skateparks, so watch how a park works before you join in.
+- Take your rubbish home and respect the people who live nearby.
+!play uk-sts-park
+@discuss why a skatepark has an unwritten code of conduct, and what it would include at your local park.
+@src RoSPA: safety tips for users of skateboarding areas | https://www.rospa.com/play-safety/inspections/skateboard-inspections/user-safety-tips
+@src Skateboard GB: skatepark etiquette | https://skateboardgb.org/skatepark-etiquette

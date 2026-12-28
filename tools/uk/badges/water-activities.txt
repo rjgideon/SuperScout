@@ -1,0 +1,81 @@
+@badge water-activities | Water Activities | Reach a recognised standard in a water sport, from snorkelling and windsurfing to rowing and powerboating, and learn the safety that goes with every one.
+@icon <path d="M3 18c2 0 2-1.5 4.5-1.5S10 18 12 18s2-1.5 4.5-1.5S19 18 21 18"/><path d="M12 4v10M12 4l6 9h-6"/><path d="M6 14h12"/>
+@version Follows the Water Activities activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card Snorkel, windsurf, kite, dive, row or drive a powerboat: reach a recognised standard and earn the badge.
+@official https://www.scouts.org.uk/scouts/activity-badges/water-activities/
+@notice **You learn water sports with qualified instructors.** Every standard on this badge is taught and assessed by the sport's own qualified instructors, at a club, centre or Scout activity with proper safety cover. This page helps you choose, get ready and know the safety. Never go on or in the water without your leaders and an instructor.
+@intro **One badge, many sports.** You earn it by reaching one of the recognised standards listed on the official page. The official page says you can gain a badge for every standard you meet, so you could earn more than one.
+@intro **Badges that merged into this one.** The official page says Power Coxswain and Pulling (Fixed Seat Rowing) have been merged into Water Activities. You'll find their routes in the list below. See the [Power Coxswain guide](power-coxswain.html) and the [Pulling guide](pulling-fixed-seat-rowing.html) if you've already started one.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader and instructor.
+
+@section 1 | Choose your standard | Requirement 1: reach one of these.
+
+@item 1 | Reach one standard
+@todo reach one of the standards on the official list.
+| Sport | Standard on the official list | Who runs it |
+| Snorkelling | Snorkel Diver Award | British Sub-Aqua Club |
+| Water skiing | Cutting Edge Bronze Award | British Water Ski Federation |
+| Windsurfing | National Youth Windsurfing Scheme Stage 1 | Royal Yachting Association (RYA) |
+| Scuba diving | Try Dive or Adventure Diver, or Discover Scuba Diving | British Sub-Aqua Club, or PADI |
+| Kite sports | Level One | British Kite Sports Association |
+| Fixed seat rowing | A Learn2Row course in a fixed seat craft | British Rowing |
+| Powerboating and motor boating | A Scout Leadership Activity Permit for powerboating or personal watercraft, a Leadership Permit for narrowboating or motor cruising, or the RYA Level 2 Powerboat Award | Scouts, or the RYA |
+- The official page says UK Headquarters can give other requirements for water sports not on the list. Ask your leader.
+- Start with what's near you. A sailing club, rowing club, dive club or Scout water activity centre may run courses.
+- British Rowing says Learn to Row courses usually run for about six weeks, one two-hour session a week.
+!play uk-wact-match
+@src Scouts: Water Activities activity badge | https://www.scouts.org.uk/scouts/activity-badges/water-activities/
+@src British Rowing: learn to row | https://britishrowing.org/?p=20
+
+@section 2 | Safe on any water | Knowledge for every water sport.
+
+@item 2a | Buoyancy aid or lifejacket?
+@todo learn the difference, and how to wear each one properly. Your instructor will tell you which to wear for your sport.
+| | Buoyancy aid | Lifejacket |
+| How it works | Foam that helps you float while you swim | Inflates (or is foam), with more buoyancy |
+| Turns you face up? | No | Level 150 and above are designed to turn an unconscious person onto their back |
+| Good for | Sports where you expect to go in and can swim, like dinghy sailing, windsurfing and kayaking | Boats where you don't plan to go in, like motor boats and yachts |
+- **A buoyancy aid must fit snugly.** Lift it at the shoulders: if it rises more than about 50 mm, it's too big or too loose.
+- **Fasten crotch or thigh straps** if it has them. Loose straps can snag.
+- **Check it first:** rips, frayed straps, zips and buckles that don't work, or squashed foam mean it's not safe.
+!play uk-wact-pfd
+@src RYA: everything you need to know about lifejackets | https://www.rya.org.uk/water-safety/lifejacket-safety/everything-you-need-to-know-about-lifejackets/
+@src RNLI: lifejackets | https://rnli.org/safety/lifejackets
+
+@item 2b | Cold water and falling in
+@todo learn what cold water does to your body, and what to do if you fall in.
+- **UK water is cold all year.** The RNLI says UK and Irish waters average about 12°C, and cold water shock can start below 15°C.
+- Cold water shock makes you gasp and breathe fast. It can steal the air from your lungs in seconds.
+- **Float to live**, the RNLI way:
+1. Tilt your head back, with your ears in the water.
+2. Relax and try to breathe normally.
+3. Move your hands to help you stay afloat.
+4. It's OK if your legs sink.
+5. Spread your arms and legs to help you stay steady.
+- **If you see someone in trouble, don't go in after them.** Call for help.
+!911 or 112. At the coast, ask for the Coastguard. Inland, on a river or lake, ask for the fire service.
+!play uk-wact-float
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src RNLI: how to call for help at sea | https://rnli.org/safety/how-to-call-for-help-at-sea
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+
+@item 2c | Before you go
+@todo learn the checks your leaders and instructors make, so you can help.
+- Your leaders do a risk assessment, check ratios, and get approval for the activity.
+- **Check the weather forecast** and, at the coast, the **tide times**. The RNLI says tide times and heights change through the month, and water depth can change by as much as 10 metres in a day.
+@show
+- Take part in your chosen course and reach the standard. Your instructor assesses it.
+- Before you go, help your patrol look up the forecast and tide times for the place you're going.
+@src RNLI: tides | https://rnli.org/safety/know-the-risks/tides
+@src Scouts: dragon boating activity (an example of the checks leaders make) | https://scouts.org.uk/activities/dragon-boating
+
+@section 3 | Put it together | A scenario.
+
+@item 3 | Windsurfing taster
+@todo try the scenario, then talk it through with your leader.
+!play uk-wact-day
+@discuss what you'd check first before any water activity.
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src RYA: everything you need to know about lifejackets | https://www.rya.org.uk/water-safety/lifejacket-safety/everything-you-need-to-know-about-lifejackets/

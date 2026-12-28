@@ -1,0 +1,123 @@
+@badge athletics-plus | Athletics Plus | Warm up and cool down properly, know the safety rules for throws and jumps, then compete in three events and score enough points on the chart for your age.
+@icon <circle cx="13" cy="4.5" r="1.8"/><path d="M12 7.5l-3 5 3.5 2.5-1.5 5.5"/><path d="M9 12.5L4.5 14"/><path d="M11 8.5l4.5 2.5 2-2"/><path d="M12.5 15l-6 5"/><path d="M18 15h4M20 13v4"/>
+@version Follows the Athletics Plus activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Warm up, stay safe in throws and jumps, then compete in three events and score points against the chart for your age.
+@official https://www.scouts.org.uk/scouts/activity-badges/athletics-plus/
+@notice **What reading can't do for you.** The routines and the three events happen for real, on a track or field, with your leaders. Throwing events always need a competent adult in charge.
+@intro **The harder athletics badge.** In the [Athletics](https://www.scouts.org.uk/scouts/activity-badges/athletics/) badge you race against yourself. In Athletics Plus your results are turned into points using a chart on the badge page, and your total has to reach a minimum for your age.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. If you have a disability or health condition, talk with your leader about which events and adjustments suit you.
+
+@section 1 | Warm up and cool down | Two routines, and why both matter.
+
+@item 1a | Run through a warm-up
+@todo run through a warm-up that uses all the main muscle groups.
+## What goes in it
+NHS inform says a warm-up takes around 10 minutes and mixes:
+- **Light aerobic activity**, like jogging gently or marching on the spot, to raise your heart rate.
+- **Moving (dynamic) stretches** that match the event you're about to do: leg swings before a sprint, arm circles before a throw.
+## An NHS warm-up you can build on
+1. March on the spot for 3 minutes, arms pumping.
+2. Heel digs: 60 in 60 seconds.
+3. Knee lifts: 30 in 30 seconds, knee towards the opposite hand.
+4. Shoulder rolls: 2 sets of 10 while marching.
+5. Knee bends: 10, going down no more than about 10 cm.
+Then add a few moving stretches for your own events.
+!never keep going if something hurts or you feel unwell. Stop and tell your leader.
+!play uk-ap-which
+@show
+- Lead or run through a warm-up that works your legs, hips, back, shoulders and arms before your events.
+- Practise it at home so you can do it from memory.
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@item 1b | Run through a cool-down
+@todo run through a cool-down that uses all the main muscle groups.
+1. Keep moving, but slow right down: a jog becomes a walk.
+2. Gently stretch each main muscle group: calves, front and back of the thighs, hips, back, shoulders and arms.
+3. Hold each stretch for **10 to 15 seconds**. No bouncing.
+@show
+- After your events, take your group through a cool-down and stretch.
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@item 1c | Explain why both matter
+@todo explain why a warm-up and a cool-down are both important.
+| Warm-up | Cool-down |
+| Raises your heart rate, so more blood and oxygen reach your muscles | Lets your heart rate come down gradually |
+| Gets your nerves and muscles working together, so you move more efficiently | Starts your body's recovery |
+| Helps your joints move through their full range | Gentle stretches help muscles back to their resting length |
+| The NHS says it helps prevent injury and makes exercise more effective | Helps your mind and body settle back to rest |
+@discuss which of your three events you think needs the longest warm-up, and why.
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@section 2 | Safety | Especially for throwing and jumping.
+
+@item 2 | Talk about the safety rules
+@todo talk through the safety rules for athletics, especially for throwing and jumping events.
+## Throws (shot, discus, cricket ball, javelin)
+- Only throw when a competent person is supervising.
+- Look, and make sure the landing area and the space around it are clear, before **every** throw. Warn everyone in sight.
+- Never throw towards people or solid objects.
+- Never turn your back on a throwing area, and never cross it while long throws are happening.
+- Discus: wait your turn behind the cage, never in it with the thrower.
+- Javelin: don't collect until everyone has thrown and the coach says so. Walk, come at it from the side, push it upright and pull it straight out, then carry it upright, point down.
+- Don't throw discus or javelin in bad light or fog.
+## Jumps
+- Check runways and run-ups are dry and clear, and never leave anything on them.
+- Look before you cross a runway.
+- Only try the high jump "flop" onto a proper landing bed, with a competent coach in charge.
+## On the track
+- Look both ways before crossing. Don't cut in front of runners.
+- Leave headphones off, so you can hear instructions and warnings.
+- Run through the finish line. Don't dive at it.
+!play uk-ap-safe
+!play uk-ap-jav
+@src Athletics Northern Ireland: track and field safety for athletes | https://athleticsni.org/download/files/Info-Athlete-TrackFieldSafety.pdf
+
+@section 3 | Compete and score | Three events, points from the chart.
+
+@item 3 | Compete in three events and reach your points total
+@todo compete in three events, either two track and one field or one track and two field, and score at least the total for your age on the badge's chart.
+## Pick your three
+- **Track:** 100 m, 200 m, 400 m, 800 m, 1500 m.
+- **Field:** high jump, long jump, shot, discus, cricket ball.
+- Two track and one field, **or** one track and two field. Three of the same kind doesn't count.
+## The minimum total
+| Your age | Points needed |
+| Under 11 | 6 |
+| Under 12 | 9 |
+| Under 13 | 13 |
+| Under 14 | 17 |
+| Under 15 | 22 |
+## Track points (times)
+| Points | 100 m | 200 m | 400 m | 800 m | 1500 m |
+| 10 | 13.4 s | 28.0 s | 64.0 s | 2.30 | 5.10 |
+| 8 | 14.7 s | 31.4 s | 71.0 s | 3.00 | 5.45 |
+| 6 | 15.8 s | 33.2 s | 79.0 s | 3.20 | 6.20 |
+| 4 | 16.8 s | 35.5 s | 88.0 s | 4.00 | 7.30 |
+| 3 | 17.6 s | 38.3 s | 94.0 s | 4.20 | 8.00 |
+| 2 | 18.3 s | 40.0 s | 100.0 s | 4.40 | 8.30 |
+| 1 | 20.0 s | 45.0 s | 120.0 s | 5.00 | 9.30 |
+## Field points (distances and heights)
+| Points | High jump | Long jump | Shot | Discus | Cricket ball |
+| 10 | 1.60 m | 5.00 m | 9.5 m | 35.0 m | 65.0 m |
+| 8 | 1.30 m | 4.40 m | 7.2 m | 22.0 m | 50.0 m |
+| 6 | 1.20 m | 4.00 m | 5.5 m | 14.0 m | 35.0 m |
+| 4 | 0.90 m | 3.30 m | 3.7 m | 10.0 m | 25.0 m |
+| 3 | 0.85 m | 2.80 m | 3.3 m | 9.0 m | 20.0 m |
+| 2 | 0.80 m | 2.45 m | 2.8 m | 8.5 m | 15.0 m |
+| 1 | 0.75 m | 2.10 m | 1.8 m | 6.0 m | 10.0 m |
+> These tables leave out the 9, 7 and 5 point rows to fit on a phone. The full chart, with every row, is on the [official badge page](https://www.scouts.org.uk/scouts/activity-badges/athletics-plus/). The page writes 800 m and 1500 m times in minutes, for example 2.30; ask your leader if you're unsure how to read them, and check your score against the full chart with them.
+## Planning to reach your total
+- Add up your three scores. A Scout under 13 needs 13, which could be 5 + 4 + 4, or 6 + 4 + 3.
+- Pick events you already enjoy, then look at the chart to see how close you are.
+- Train for a few weeks before the day, warm up properly, and record every result.
+!play uk-ap-points
+!play uk-ap-mix
+@show
+1. Choose two track and one field event, or one track and two field.
+2. Warm up first, then compete, with an adult timing or measuring each result.
+3. Look up each result on the full chart on the badge page, add the points, and show your leader your total.
+@src Scouts: Athletics Plus activity badge | https://www.scouts.org.uk/scouts/activity-badges/athletics-plus/

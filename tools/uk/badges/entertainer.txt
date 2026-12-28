@@ -1,0 +1,74 @@
+@badge entertainer | Entertainer | Put on a show: write, plan, rehearse and present your own original entertainment as a group, or take an active part in a Scout show or another production.
+@icon <path d="M4 4h16v7a8 8 0 01-16 0z"/><path d="M8 9h1M15 9h1M9 13c1.5 1.5 4.5 1.5 6 0"/>
+@version Follows the Entertainer badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative
+@card Write and stage your own show with your group, or take an active part in a Scout show or other production.
+@official https://www.scouts.org.uk/scouts/activity-badges/entertainer/
+@notice **What reading can't do for you.** The badge is a real performance in front of a real audience, made as a group. This guide helps you plan, share out jobs and rehearse.
+@intro **Two options, done as a group.** Option 1: write and plan some original entertainment, rehearse it with everyone given a job, then present it to an audience. Option 2: take an active part in a Scout show (like a Gang Show) or another production, going to rehearsals regularly.
+@intro **Not just acting.** Every show needs people backstage, on lights and sound, at the door and on publicity. Being stage manager or publicity manager is taking an active part too.
+@intro **Need it adapted?** If you have a disability or a health condition, or the idea of performing worries you, talk with your leader. The official page says requirements can be adapted, and there are lots of jobs away from the spotlight.
+
+@section 1 | Option 1: your own show | Write, rehearse, perform.
+
+@item 1a | Write and plan some original entertainment
+@todo with your group, write and plan some original entertainment. It could be a campfire or stage routine with mime, drama, music, storytelling or magic, or a presentation with sketches, film, slides, photos or sound recordings.
+## Pick a format
+|Format|Good for|
+|Campfire sketch or song|Camp, short and fun, everyone joins in|
+|Short play or set of sketches|A hall with an audience in rows|
+|Magic or juggling act|Small groups who like practising a skill|
+|Storytelling|Quiet settings, no kit needed|
+|Film or slideshow with live commentary|Groups who like making videos and editing|
+## Planning it
+- Agree on an idea and a running time. Ten to fifteen minutes is plenty for a first show.
+- Write it down: a script, a running order, or a list of acts and who's in each.
+- Keep it original: your own jokes, story and words. Use other people's music only if your leader says it's allowed.
+- Make sure nothing in it makes fun of anyone for who they are. Everyone in the audience should be able to enjoy it.
+!play uk-ent-runorder
+@show
+- Write and plan your show with your group, and share the plan with your leader.
+@src Scouts: Entertainer activity badge | https://www.scouts.org.uk/scouts/activity-badges/entertainer/
+
+@item 1b | Rehearse, with a job for everyone
+@todo rehearse the entertainment and make sure everyone has a job, such as actors, producer, stage manager, front of house or publicity manager.
+|Job|What they do|
+|Producer|Keeps the whole show on track: the plan, the money and the people|
+|Director|Decides how the show looks and sounds, and guides the performers|
+|Performers|Learn their parts and come to every rehearsal|
+|Stage manager|Runs backstage: props, scene changes and safety|
+|Lights and sound|Plan and run the cues|
+|Front of house|Welcomes the audience, seats them, and knows the fire exits|
+|Publicity manager|Posters, invitations and getting the word out|
+- Plan your rehearsals: read-through, scene by scene, full run, then a dress rehearsal with everything.
+- Speak slowly, loudly and towards the audience. Never turn your back on them to speak.
+- Keep the stage and wings clear of trip hazards. The stage manager checks before every run.
+!play uk-ent-jobs
+@show
+- Rehearse with your group until you can run the whole show without stopping, with everyone in their job.
+@src The Theatres Trust: who works in a theatre? | https://www.theatrestrust.org.uk/discover-theatres/theatre-faqs/253-who-works-in-a-
+
+@item 1c | Present it to an audience
+@todo present your entertainment to an audience: at a school, for your Troop or at a parents' evening.
+- Your leader needs to approve any performance to the public.
+- Check the space before the audience arrives: where people sit, where you enter, the fire exits.
+- Nervous? Breathe slowly, remember your first line, and look just over the audience's heads.
+- If something goes wrong, keep going. The audience usually doesn't notice.
+- Afterwards, talk as a group: what worked, and what you'd change.
+!play uk-ent-night
+@show
+- Perform your show to a real audience.
+@src Scouts: staged performances | https://scouts.org.uk/activities/staged-performances
+
+@section 2 | Option 2: join a production | A Scout show or another production.
+
+@item 2 | Take an active part in a show
+@todo take an active part in a Scout show or another production, going to rehearsals regularly.
+- Many Districts and Counties run a Gang Show, a stage show with a cast of Scouts and Guides.
+- A school play, a pantomime or a local youth theatre show could also count. Ask your leader first.
+- Active means a real role, on stage or off it. Commit to every rehearsal you can, and tell the organisers early if you can't make one.
+- Keep a short diary of rehearsals and the shows, to show your leader.
+@show
+- Take part in the production from first rehearsal to final performance, and tell your leader about your role.
+@src Scouts: staged performances | https://scouts.org.uk/activities/staged-performances

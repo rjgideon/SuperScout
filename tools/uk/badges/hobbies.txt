@@ -1,0 +1,56 @@
+@badge hobbies | Hobbies | Take up a new hobby and keep a record of it for four months, or build a collection or study of objects and tell your patrol or Troop about it.
+@icon <path d="M5 4h6v6H5zM13 4h6v6h-6zM5 14h6v6H5z"/><circle cx="16" cy="17" r="3"/>
+@version Follows the Hobbies badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative skills
+@card Keep at a new hobby for four months, or build a collection and tell your Troop about it.
+@official https://www.scouts.org.uk/scouts/activity-badges/hobbies/
+@notice **What reading can't do for you.** The badge is four months of doing something you enjoy. This guide helps you choose, keep a record and talk about it.
+@intro **Two options.** Option 1: take up a hobby you don't already have an activity badge for, and keep a record of it for at least four months. Option 2: make a collection or study of objects for at least four months, then talk about it to your Patrol Leader or Troop.
+@intro **What counts as a hobby?** The official page says a hobby is something you do regularly in your free time for enjoyment, and that reading can count. You can earn more than one Hobbies badge.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person.
+
+@section 1 | Option 1: a new hobby | Four months, with a record.
+
+@item 1a | Take up a hobby
+@todo take up a hobby or interest that you don't already have an activity badge for.
+- It has to be something without its own activity badge that you already hold. If you already have Musician, for example, choose something other than music.
+- Ideas: chess, baking, reading a series, learning a language, bird watching, coding a game, juggling, magic tricks, origami, gardening, sketching, a sport.
+- Pick something you can do often, with the time, space and money you have.
+- Tell your leader what you've chosen before you start.
+!play uk-hob-pick
+@src Scouts: Hobbies activity badge | https://www.scouts.org.uk/scouts/activity-badges/hobbies/
+
+@item 1b | Keep a record for four months
+@todo keep a record of your hobby for at least four months.
+|Date|What I did|How long|What I learned or made|
+|3 Feb|Learned the Italian opening in chess|30 min|Won one game, lost two|
+|10 Feb|Played at chess club|1 hour|Spotted a fork for the first time|
+- Write a line every time, or at least every week. Short is fine. Regular is what matters.
+- Add photos, drawings, scores or finished pieces.
+- Set yourself a small goal each month, and note whether you got there.
+- At the end, look back at the first entry. How far have you come?
+!play uk-hob-log
+@show
+- Do your hobby regularly for at least four months, keep your record, and show it to your leader.
+
+@section 2 | Option 2: a collection or study | Four months, then tell your Troop.
+
+@item 2a | Make a collection or study of objects
+@todo make a collection or study of objects for at least four months. The official page suggests books, magazines, films, cards, key rings, figurines or similar.
+- A **collection** is gathering things. A **study** can mean finding out about things without owning them: photographing post boxes, spotting different kinds of trains or buses, or identifying trees.
+- Sort and label what you collect: where from, when, and why it's interesting.
+- Keep a list or catalogue, on paper or a spreadsheet.
+- Set a budget, and never spend money or swap online without a parent or carer knowing.
+- Look after your collection: dry, out of strong sunlight, in boxes or folders.
+@show
+- Build your collection or study over at least four months, keeping your catalogue up to date.
+
+@item 2b | Talk about it to your patrol or Troop
+@todo talk to your Patrol Leader or Troop about what you collected or studied: why you chose it, and what you like about it.
+- Bring a few of your best pieces, or photos of them.
+- Tell the story: how you started, the rarest or oddest one, and what you've learned.
+- Keep it to a few minutes and leave time for questions.
+!play uk-hob-talk
+@show
+- Give your talk to your Patrol Leader or your Troop.

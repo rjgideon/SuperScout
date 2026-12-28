@@ -1,0 +1,52 @@
+@badge activity-plus | Activity Plus | Go further in an activity badge you already hold: agree a stretching target with your leader, then show you've met it.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/>
+@version Follows the Activity Plus badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills
+@card Already have an activity badge? Agree a bigger target with your leader and go for it.
+@official https://www.scouts.org.uk/scouts/activity-badges/activity-plus/
+@notice **What reading can't do for you.** The target is yours and your leader's to agree, and the work happens in the activity itself. This guide helps you choose a good target.
+@intro **Not a staged badge.** Activity Plus is a single badge that goes alongside an activity badge you already hold, like Meteorologist Plus or Paddle Sports Plus. It can also go with a staged activity badge, but only at the highest stage of that badge.
+@intro **Three steps.** Hold the activity badge, agree a target with your leader before you start, then show your leader you've met it.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted, and a good target is one that stretches you, whoever you are.
+
+@section 1 | Hold the badge | Which badges can have a Plus.
+
+@item 1 | Hold your chosen activity badge
+@todo hold the activity badge you want to go further in.
+## Badges that can't have a Plus
+The official page lists six that can't: **Athletics**, **Athletics Plus**, **Community Impact**, **Hikes Away**, **Nights Away** and **Time on the Water**.
+## Staged badges
+For a staged activity badge, a Plus can only be awarded against the **highest stage** of that badge.
+!play uk-apl-which
+@src Scouts: Activity Plus badge | https://www.scouts.org.uk/scouts/activity-badges/activity-plus/
+
+@section 2 | Agree a target | Before you start, not after.
+
+@item 2 | Agree a target with your leader
+@todo agree a target with your leader before you go for the Activity Plus badge.
+## Examples from the official page
+- **Meteorologist Plus:** keep a weather diary for an agreed number of months.
+- **Pulling (fixed seat rowing) Plus:** take charge of a boat under oars.
+- **Dragon Boating Plus:** compete in a national dragon boating competition.
+- **Many activity badges:** gain a personal or leadership permit, or a qualification from the activity's national governing body.
+## What makes a good target
+- **Clearly more** than the badge itself asked: longer, harder, more responsibility, or a recognised qualification.
+- **Specific:** "keep a weather diary for 4 months, every day, with readings from my own rain gauge," not "do more weather."
+- **Possible** with the time, kit and help you have.
+- **Checkable:** you and your leader will both know when it's done.
+- **Agreed and written down,** with a date to check in.
+!play uk-apl-target
+@show
+- Write your target, agree it with your leader, and set a date to review it.
+
+@section 3 | Show you've done it | The finish line.
+
+@item 3 | Show your leader you've met your target
+@todo show your leader that you've met your target.
+- Keep evidence as you go: a log, photos, a certificate, a finished project.
+- Check in with your leader part way. If something changed, talk about adjusting the target.
+- At the end, show your evidence and talk about what you learned.
+!play uk-apl-steps
+@show
+- Meet your agreed target and show your leader the evidence.

@@ -1,0 +1,97 @@
+@badge dragon-boating | Dragon Boating | Learn the safety rules, the capsize drill and the buddy system, the commands and how to paddle as a crew, then train and race over 250 metres.
+@icon <path d="M3 15h16l2-3"/><path d="M3 15l-1-3 2 1"/><path d="M19 12l1-3 1.5 1M20 9l-1-1"/><path d="M7 15l2-5M12 15l2-5M16 15l1.5-4"/><path d="M3 19c2 0 2-1.5 4.5-1.5S10 19 12 19s2-1.5 4.5-1.5S19 19 21 19"/>
+@version Follows the Dragon Boating activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card Up to 20 paddlers, one drummer, one helm: learn to paddle as one crew and race 250 metres.
+@official https://www.scouts.org.uk/scouts/activity-badges/dragon-boating/
+@notice **You learn dragon boating with a qualified helm and instructor.** Dragon boat sessions are run by someone with the right Scout permit or a British Dragon Boat Racing Association qualification. Paddling, capsize drills and racing happen on the water with them. This page helps with the knowledge, the commands and the order of things.
+@intro **What is dragon boating?** A team paddle sport from China with more than 2,500 years of history, Scouts says. Up to 20 paddlers sit in pairs facing forward, each with a single-bladed paddle. A **drummer** at the front sets the rhythm, and a **helm** steers from the back. Boats are often decorated like dragons.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader.
+
+@section 1 | Safety | Requirement 1: rules, capsize drill and buddies.
+
+@item 1a | The safety rules
+@todo learn the safety rules.
+- **Everyone wears a buoyancy aid or lifejacket**, fastened correctly, all the time on the water.
+- **Swimming:** Scouts says everyone should be able to swim 50 metres in the clothing or kit for the activity. Non-swimmers get extra support. Tell your leader if this is you.
+- **The person in charge decides.** In British Dragon Boat Racing Association guidance, the boat captain can remove any paddler whose behaviour is a worry. Listen and follow commands straight away.
+- **Get in carefully:** step into the **middle** of the boat, not onto the seat, then sit down. Board from the front to the back where you can, and keep your hands off the edge of the boat beside the jetty.
+- Leaders check the weather forecast and the boats before you go.
+- UK water is cold all year. The RNLI says it averages about 12°C, and cold water shock can start below 15°C, so dress for falling in.
+!play uk-drag-safe
+@src Scouts: dragon boating activity | https://scouts.org.uk/activities/dragon-boating
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+
+@item 1b | The capsize drill
+@todo learn the capsize drill.
+From British Dragon Boat Racing Association guidance:
+1. **Go with the roll** of the boat, and try to come clear of it, keeping hold of your nearest paddle.
+2. **Look for your buddy** straight away.
+3. **Stay with the boat.** Use it as something to hold on to and float by, but don't climb on top of it.
+4. **Number off.** Within about 15 seconds, the person in charge calls for a number count to start.
+5. **Follow instructions** to bail out or get back in. The boat is paddled to shore once it's stable.
+- Only swim to shore if the person in charge tells you to.
+- If the boat swamps (fills with water) but stays upright, it's usually best to stay in it, keep calm and listen.
+!play uk-drag-capsize
+@show
+- Take part in a capsize drill or talk-through your instructor runs, and practise the number count on dry land first.
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf
+
+@item 1c | The water buddy system
+@todo learn the water buddy system.
+- **Your buddy is the person sitting next to you** on the same bench.
+- The first pair joins the drummer, and the last pair joins the helm, to make two groups of three.
+- The helm starts a roll call: "Number one, are you there?" and everyone answers in turn.
+- If you end up in the water, find your buddy, check each other for injuries, and tell the person in charge. If your buddy is hurt, hold them by the collar of their buoyancy aid or their clothing and keep talking to them.
+@show
+- Practise the roll call with your crew on dry land, then on the water.
+@src Scouts: dragon boating activity | https://scouts.org.uk/activities/dragon-boating
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf
+
+@section 2 | Paddling as a crew | Requirements 2 and 3: procedures and commands.
+
+@item 2 | Loading, numbering off, stopping, bracing, forward and back
+@todo learn how to load the boat, number off, stop, brace the boat, and paddle forwards and backwards.
+- **Loading:** one at a time, stepping into the middle of the boat, front to back.
+- **Numbering off:** start at the front left, then front right, then the second row left, and so on to the back. If there's a drummer, they're number 1, and the helm has the last number. Your number stays the same all session.
+- **Stopping:** "stop paddling" lets the boat glide; "stop the boat" stops it quickly by paddling backwards.
+- **Bracing:** blades flat on the water to make the boat steady.
+- **Forwards and backwards:** everyone in time, with the drummer setting the rhythm. Your instructor teaches the stroke.
+!play uk-drag-number
+@show
+- Load, number off, stop, brace and paddle forwards and backwards on the water, as your helm or instructor directs.
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf
+
+@item 3 | The commands
+@todo learn the instructions and commands used by the British Dragon Boat Racing Association.
+| Command | What it means |
+| Are you ready? | If you're not ready, say so |
+| Attention | Get into the paddling position |
+| Go | Start paddling |
+| Brace the boat | Blades flat on the water to steady the boat |
+| Stop paddling | Paddles flat; the boat drifts slowly |
+| Stop the boat | Stop quickly with a backwards stroke |
+- Your helm will go through the commands they use before you go out.
+!play uk-drag-cmd
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf
+
+@section 3 | Train and race | Requirements 4 and 5.
+
+@item 4 | Two hours of training
+@todo do practice training sessions adding up to at least two hours, including a practice race of at least 250 metres.
+- Warm up before you paddle, the way your instructor leads it.
+- Practise starts, keeping time and stopping. A good crew paddles as one.
+- Do a practice race over at least 250 metres.
+@show
+- Train with your crew for at least two hours in total, with a practice race of 250 metres or more.
+@src Scouts: Dragon Boating activity badge | https://www.scouts.org.uk/scouts/activity-badges/dragon-boating/
+
+@item 5 | Race
+@todo take part in a competitive or timed dragon boat event over at least 250 metres.
+!play uk-drag-race
+@show
+- Race in a competitive or timed event over 250 metres or more, with your crew.
+@src Scouts: Dragon Boating activity badge | https://www.scouts.org.uk/scouts/activity-badges/dragon-boating/
+@src BDA: boat captain's duties and emergency procedures | https://www.dragonboat.org.uk/media/1114/bda-boat-captains-duties-emergency-procedures.pdf

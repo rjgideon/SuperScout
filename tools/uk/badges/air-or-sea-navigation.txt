@@ -1,0 +1,176 @@
+@badge air-or-sea-navigation | Air or Sea Navigation | Choose the air or the sea: latitude and longitude, the three norths, compass errors, drift, flight times, charts, fixes, tides and buoys.
+@icon <circle cx="12" cy="12" r="9"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>
+@version Follows the Air or Sea Navigation activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem outdoors
+@card Work out drift and flight times like a pilot, or plot a fix and read the buoys like a ship's navigator.
+@official https://www.scouts.org.uk/scouts/activity-badges/air-or-sea-navigation/
+@notice **You choose one option: air or sea.** You don't need to do both. The sea option ends with a real coastal voyage as navigator, which is run by your leaders and qualified skippers on a suitable boat. This page helps with the knowledge and the working out.
+@intro **Navigation is maths you can use.** Both options ask you to work with angles, distances and speeds. Have a protractor, a ruler, a pencil and a calculator ready.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader.
+
+@section 1 | Both options | Ideas you need for air and sea.
+
+@item 1a | Latitude and longitude
+@todo for the air option, use simple diagrams to show latitude and longitude. (The sea option uses them on every chart too.)
+- **Latitude** says how far north or south you are from the **equator**, which is 0°.
+- **Longitude** says how far east or west you are from the **prime meridian**, 0°. In 1884 delegates at a conference in Washington chose the meridian through Greenwich as the world's prime meridian.
+- Draw a circle for the Earth. Add the equator across the middle, and lines of latitude parallel to it. Then draw a second circle with lines of longitude running from pole to pole like segments of an orange.
+- A **nautical mile** is one-sixtieth of a degree of latitude, so one minute of latitude is one nautical mile. A **knot** is one nautical mile per hour.
+!play uk-asn-latlong
+@src Royal Museums Greenwich: what is the prime meridian? | https://www.rmg.co.uk/stories/topics/what-prime-meridian-and-why-it-greenwich
+@src Royal Museums Greenwich: a nautical mile | https://www.rmg.co.uk/stories/topics/nautical-mile
+@src Royal Museums Greenwich: knots, measuring speed at sea | https://www.rmg.co.uk/stories/topics/knots-measuring-speed-sea
+
+@item 1b | Three norths, variation and deviation
+@todo for the air option, show how a compass works, the difference between magnetic, true and grid north, and what magnetic deviation is. For the sea option, show you know about variation and avoiding deviation.
+| North | What it is |
+| True north | The direction of the North Pole, set by the Earth's spin |
+| Grid north | The way the grid lines on your map point: the top of the map |
+| Magnetic north | The way your compass needle points. It slowly moves over time |
+- **Variation** (also called declination) is the angle between magnetic north and true north. It changes with place and year, and the chart tells you what it is.
+- **Deviation** is the error caused by the craft itself: metal, engines, radios, even phones near the compass. It changes with the way you're pointing, so each craft has its own **deviation card**.
+- To avoid deviation, keep metal, electronics and phones away from the compass.
+## Converting
+A memory aid sailors use: **"Error west, compass best. Error east, compass least."**
+- Going from true to compass, **add** westerly errors and **subtract** easterly ones.
+- Going from compass to true, do the opposite.
+- Worked example from a sailing club's training notes: true 340°, variation 4°W gives magnetic 344°. Deviation 5°W gives compass 349°.
+!play uk-asn-norths
+@src Ordnance Survey: a tale of three norths | https://osmaps.com/discover/guides/a-tale-of-three-norths/
+@src Penzance Sailing Club shorebased notes: compass north | https://pzsc.org.uk/shorebased/compass/
+@src Savvy Navvy: variation and deviation explained | https://www.savvy-navvy.com/blog/variation-and-deviation-explained
+
+@item 1c | Electronic navigation
+@todo show you know about the latest developments in electronic navigation (for the sea option, including satellite positioning and electronic charts).
+- **Satellite navigation (GNSS).** GPS is the best known, but there are others: GLONASS, Galileo and BeiDou. Under good conditions, GPS alone is accurate to about 15 metres most of the time.
+- **Chartplotters** show your position on an electronic chart. **Vector** charts show more detail as you zoom in; **raster** charts are scans of paper charts.
+- **Never rely on electronics alone.** Batteries run out and units fail. Navigators keep a paper chart and practise working without the screen.
+- Look up what's new when you do the badge, and say where you found it. Things change fast.
+@src Penzance Sailing Club shorebased notes: electronic navigation | https://pzsc.org.uk/shorebased/electronicnavigation/
+
+@section 2 | Air option | Headings, drift, tracks and timings.
+
+@item 2a | Turning onto a heading
+@todo using a compass, show how an aircraft can be turned onto different compass headings.
+- A **heading** is the direction the aircraft's nose points, measured from north.
+- 000° (or 360°) is north, 090° east, 180° south and 270° west.
+- To turn from 090° to 180°, the pilot turns right (clockwise) by 90°. From 090° to 360°, the quickest turn is left by 90°.
+@show
+- With a compass, show your leader how you would turn onto several headings they give you, and which way is the shorter turn.
+@src Skybrary: heading, track and radial | https://www.skybrary.aero/index.php/Heading,_Track_and_Radial
+
+@item 2b | Heading, track and drift
+@todo you'll be given three headings and their tracks. For each pair, work out the drift in degrees and which way it is, and show it in a simple diagram.
+- The **track** is the path the aircraft actually follows over the ground.
+- Wind pushes the aircraft sideways, so its track and heading are different. The difference is the **drift angle**.
+- If the track is to the right of the heading, the aircraft is drifting right (starboard). If it's to the left, it's drifting left (port).
+- Worked example: heading 090°, track 096°. The drift is 6° to the right (starboard).
+- Diagram: draw a line for the heading and a second line for the track from the same point, and label the angle between them.
+!play uk-asn-drift
+@src Skybrary: heading, track and radial | https://www.skybrary.aero/index.php/Heading,_Track_and_Radial
+
+@item 2c | Reading an air map
+@todo do one of these on a topographical air map: draw an imaginary track of at least 80 nautical miles and mark the landmarks you'd see on each side from about 600 feet in clear weather; or name the landmarks you'd see on a flight of about half an hour in clear weather.
+- Big, clear landmarks help pilots most: coastlines, lakes and reservoirs, motorways, railways, rivers, towns and masts.
+- Ask your leader or a local flying club to help you find an aeronautical chart to work on.
+@show
+- Draw your track or mark your landmarks on the chart, and talk your leader through it.
+@src Scouts: Air or Sea Navigation activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-or-sea-navigation/
+
+@item 2d | Distance and flight time
+@todo draw the track between two places at least 100 nautical miles apart and measure the exact distance; then calculate the flight time at an aircraft's air speed, and redo it with head winds and tail winds of different speeds.
+- Measure distance with the chart's scale, or with dividers against the latitude scale (1 minute of latitude = 1 nautical mile).
+- **Time = distance ÷ speed.** Over the ground, what counts is the **ground speed**.
+- A **head wind** (blowing against you) slows you down: ground speed = air speed − wind speed.
+- A **tail wind** (blowing from behind) speeds you up: ground speed = air speed + wind speed.
+## Worked example
+The official page suggests a 130-knot aircraft with no wind, a 30-knot head wind and a 50-knot tail wind. Over 100 nautical miles:
+| Wind | Ground speed | Time |
+| None | 130 knots | about 46 minutes |
+| 30-knot head wind | 100 knots | 60 minutes |
+| 50-knot tail wind | 180 knots | about 33 minutes |
+!play uk-asn-time
+@show
+- Draw and measure your 100 nautical mile track, then show your leader the three flight time calculations.
+@src Scouts: Air or Sea Navigation activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-or-sea-navigation/
+@src Royal Museums Greenwich: a nautical mile | https://www.rmg.co.uk/stories/topics/nautical-mile
+
+@section 3 | Sea option | Charts, compasses, fixes, tides and buoys.
+
+@item 3a | Charts and chart datum
+@todo for the sea option, get a good working knowledge of charts, chart datum and chart symbols.
+- **Chart datum** is the level that all the depths on a chart are measured from. It's set so low that the tide rarely goes below it.
+- So the real depth of water is the charted depth **plus** the height of tide at that moment.
+- Charts use symbols for rocks, wrecks, lights, buoys and the kind of seabed. Ask for a chart symbols booklet and learn the common ones.
+@src ADMIRALTY EasyTide: frequently asked questions | https://easytide.admiralty.co.uk/FAQs
+
+@item 3b | Compasses and compass error
+@todo read a mariner's compass marked in points and degrees, show how compass error is found from a transit bearing, and convert between compass course and true bearing (both ways).
+- A **transit** is when two charted objects line up, one behind the other. Their bearing can be measured exactly from the chart. Take a compass bearing of the same transit: the difference between the two is your compass error.
+- Use the conversions in 1b above: add or subtract variation and deviation, the right way round.
+- Worked example from a sailing club's training notes, compass to true: compass 056°, deviation 1°E, variation 7°W gives true 050°.
+@show
+- Show your leader how you read the compass, find compass error from a transit, and convert a compass course to true and back.
+@src Penzance Sailing Club shorebased notes: compass north | https://pzsc.org.uk/shorebased/compass/
+
+@item 3c | Fixing your position
+@todo do two of these: find your position from two crossing position lines; plot a running fix; learn the cocked hat and plot a position from three bearings; or plot a position using bearings with satellite navigation, sextant angles, a line of soundings or transits.
+- Each bearing of a charted object gives a **position line** on the chart. Correct it for variation first.
+- **Two lines** that cross give a fix. **Three** is better, because the third checks the other two.
+- With three, you usually get a small triangle: a **cocked hat**. Assume you're at the corner closest to danger, and remember you may even be outside it.
+- Pick objects well apart: ideally two at near right angles, and the third between them.
+- With only one charted object, you can combine a bearing with a depth sounding, but take care where the seabed is complicated.
+!play uk-asn-fix
+@show
+- Plot two of the fix types on a chart and show your leader how you did it.
+@src Penzance Sailing Club shorebased notes: fixing your position | https://pzsc.org.uk/shorebased/fix/
+
+@item 3d | Tides
+@todo learn to use tide tables and tidal stream atlases.
+- **Spring tides** have the biggest difference between high and low water. They come around new and full moon. **Neap tides** have the smallest difference.
+- Tide predictions are in the local time of the place. In summer you may need to add an hour for British Summer Time.
+- Predictions don't include the weather. Wind and air pressure can change the real tide.
+- The RNLI says water depth can change by as much as 10 metres in a day.
+- A **tidal stream atlas** shows which way the tidal stream flows and how strong it is. Ask your skipper or leader to show you how to read one.
+@src ADMIRALTY EasyTide: frequently asked questions | https://easytide.admiralty.co.uk/FAQs
+@src RNLI: tides | https://rnli.org/safety/know-the-risks/tides
+
+@item 3e | The log, distance and speed
+@todo learn to use the marine log to find distance run and speed.
+- The old **chip log** was a weighted board on a knotted line: sailors counted the knots that ran out in a set time to get the speed. That's where "knots" comes from.
+- A modern log shows the total distance travelled. **Distance run** is the difference between two readings: 16.5 minus 10.0 is 6.5 nautical miles.
+- **Speed = distance ÷ time.** 6.5 nautical miles in one hour is 6.5 knots.
+@src Royal Museums Greenwich: knots, measuring speed at sea | https://www.rmg.co.uk/stories/topics/knots-measuring-speed-sea
+@src Penzance Sailing Club shorebased notes: dead reckoning | https://pzsc.org.uk/shorebased/deadreckoning/
+
+@item 3f | Buoyage in UK waters
+@todo show you understand the buoyage system for UK coastal waters, and other ways dangers and channels are marked.
+The UK uses the **IALA A** system.
+| Mark | Colour | Topmark | What it tells you |
+| Port hand | Red | Can | One edge of the channel |
+| Starboard hand | Green | Cone | The other edge of the channel |
+| North cardinal | Black over yellow | | Safe water is to the north |
+| South cardinal | Yellow over black | | Safe water is to the south |
+| East cardinal | Black with a yellow band | | Safe water is to the east |
+| West cardinal | Yellow with a black band | | Safe water is to the west |
+| Isolated danger | Black with a red band | Two black balls | A danger with safe water all round |
+| Safe water | Red and white stripes | Red ball | Mid-channel or landfall |
+| Special mark | Yellow | Yellow X | A special area or feature |
+| Emergency wreck | Blue and yellow stripes | Yellow upright cross | A new wreck |
+- Cardinal marks have white lights. The flashes count like a clock: north flashes nonstop, east 3, south 6 plus a long flash, west 9.
+- The system is designed so you can still tell a mark if its light is out or its topmark is missing.
+!play uk-asn-buoys
+@src Trinity House: the IALA buoyage system | https://trinityhouse.co.uk/mariners-information/navigation-buoys/iala-buoyage-system
+@src Imray: IALA buoyage system A | https://www.imray.com/media/cpubjymg/iala_buoyage_system_a.pdf
+
+@item 3g | A coastal voyage as navigator
+@todo go on a coastal voyage of four to six hours and be the navigator: keep a log of courses steered, distance run, marks passed and weather, plot your estimated position every hour by dead reckoning, and plot an observed fix at least once an hour.
+- **Dead reckoning** (DR) uses your course and distance run to work out where you are. It's the simplest way, but the least accurate. An **estimated position** adds the tidal stream.
+- Each hour: write down the time, log reading, course and weather; plot your DR; then take bearings or use another method for a fix, and compare.
+- Your leaders arrange the boat, the skipper and the safety cover.
+@show
+- Navigate on a real coastal voyage of four to six hours, with the log and hourly plots the badge asks for.
+- Practise before at home: plan an imaginary voyage on a chart and plot hourly DR positions from a pretend log.
+@src Penzance Sailing Club shorebased notes: dead reckoning | https://pzsc.org.uk/shorebased/deadreckoning/
+@src Scouts: Air or Sea Navigation activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-or-sea-navigation/

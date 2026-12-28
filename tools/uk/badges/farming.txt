@@ -1,0 +1,163 @@
+@badge farming | Farming | Choose one of three ways in: study how a real farm works and how farming has changed, grow flowers and vegetables on your own plot, or look after livestock or bees for three months.
+@icon <path d="M3 20h18M5 20v-8l5-4 5 4v8M9 20v-5h2v5"/><path d="M17 20V9a2 2 0 014 0v11"/>
+@version Follows the Farming badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors world
+@card Study a working farm, grow your own plot, or keep animals or bees for three months.
+@official https://www.scouts.org.uk/scouts/activity-badges/farming/
+@notice **What reading can't do for you.** Whichever option you choose, the badge is real work outside: visiting a farm, growing a plot or caring for animals. Agree your plan with your leader first.
+@intro **Pick one option.** The official page has three: **Farming** (study a farm and how farming has changed), **Smallholder** (grow flowers and vegetables) and **Livestock** (keep animals or bees for at least three months). You only need one. This guide covers all three so you can choose.
+@intro **Farms are workplaces.** They have big machines, big animals, chemicals and deep water. Only go where the farmer says you can, with an adult, and follow their rules.
+@intro **Need it adapted?** If you have a disability or a health condition, or no garden or animals at home, talk with your leader. The official page says requirements can be adapted, and a school garden, an allotment or a city farm might work for you.
+
+@section safety | Staying safe and well on a farm | Read this whichever option you choose.
+
+@item s | Farm safety and hygiene
+@todo know the main dangers on a farm and how to stay well after visiting one. (This isn't a separate requirement, but every option needs it.)
+## The big dangers
+- **Vehicles and machinery.** Drivers of tractors and loaders often can't see you. Stay well clear, and never climb on a machine. The law says children under 13 must not ride on or drive farm self-propelled machines.
+- **Animals.** A playful bull, cow, sheep or pig can still badly hurt you, and mothers with young can be protective. Only go into a field or pen with the farmer.
+- **Bales and stacks.** Stacks of hay or straw bales can collapse. Never climb them or build dens in them.
+- **Grain and slurry.** Grain bins can pull you under, and slurry pits and lagoons can look solid when they aren't. Keep right away.
+- **Chemicals and medicines.** Animal medicines and sprays are kept locked away for a reason. Don't touch them.
+## Keeping germs off your hands
+Animals can carry germs that make people ill, even when the animals look healthy.
+- Wash your hands with **soap and running water** after touching animals or fences, and before you eat. Hand gel and wipes don't replace washing.
+- Eat only in the picnic area or café, never while walking round the animals.
+- Clean muddy boots, then wash your hands again.
+- If you get sickness or diarrhoea within two weeks of a farm visit, contact your GP or NHS 111 and say you've been to a farm.
+!play uk-frm-safe
+@src HSE: children and farm safety | https://www.hse.gov.uk/agriculture/topics/children.htm
+@src GOV.UK: avoiding infection on farm visits | https://www.gov.uk/government/publications/farm-visits-avoiding-infection/avoiding-infection-on-farm-visits-advice-for-the-public
+@src GOV.UK: The Countryside Code, advice for visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 1 | Option 1: Farming | How one farm works, and how farming has changed.
+
+@item 1a | Farming in your area
+@todo learn about farming practices in your area, and find out how a farm of your choice is organised, day by day and season by season.
+- Ask your leader or a local farmer whether you can visit. City farms, open farm days and agricultural shows are other good places to learn.
+- Find out what kind of farm it is: dairy, beef, sheep, pigs, poultry, crops (arable), vegetables, fruit, or mixed.
+- Ask who does the work and who makes the decisions.
+## A farm year
+Every farm is different, but a mixed farm in the north of England might run something like this:
+|Season|Animals|Crops and land|
+|Winter|Animals fed indoors. Sheep scanned to see how many lambs are due|Hedges laid, ditches and drains cleared, fields ploughed|
+|Spring|Calving and lambing, often day and night|Seed drilled, potatoes planted, fertiliser spread|
+|Summer|Sheep sheared, animals out at grass|Hay and silage made, then the harvest starts|
+|Autumn|Rams put with ewes for next year's lambs, animals come back in|Harvest finishes, winter wheat sown, potatoes lifted|
+!play uk-frm-year
+@show
+- Visit a farm with an adult and find out how it runs through the day and the year. Make notes or a diary.
+@src NSAT farm twinning: a farming calendar | https://nsat.org.uk/farm-twinning/farming-calendar
+
+@item 1b | Notes on how the farm works
+@todo make notes about the farm's livestock, crops, cultivation, rotation, machinery and workforce.
+|Heading|Questions to ask|
+|Livestock|Which animals, how many, what breed, what are they kept for?|
+|Crops|What's grown, and where does it go: animal feed, a mill, a supermarket?|
+|Cultivation|How is the soil prepared? Ploughing, or sowing straight into the stubble?|
+|Rotation|Which crop follows which, and why?|
+|Machinery|Which machines are used, and which jobs are shared with contractors?|
+|Labour force|Who works here, full time or part time, and at which times of year are extra hands needed?|
+## Why rotate crops?
+Growing a different crop in each field (or bed) each year stops pests and diseases that attack one plant family from building up in the soil, and stops the same nutrients being used up year after year. Gardeners do the same thing on a small scale.
+@show
+- Write up your notes under the six headings and talk them through with your leader.
+@src RHS: crop rotation | https://www.rhs.org.uk/vegetables/crop-rotation
+
+@item 1c | Then and now
+@todo find photos that show how farming has changed over the years, and explain why it changed.
+- Look in your local library or museum, in old postcards, or ask older people in your community for photos.
+- Put old and new pictures side by side: horses and tractors, hand milking and milking parlours, small fields and bigger ones.
+- For each change, think about why: machines, fewer people, bigger farms, new science, what shoppers want, protecting nature.
+## Some numbers to start with
+- Farmland covers about **69%** of the UK's land.
+- There were about **209,000** farm holdings in the UK in 2024, about 4% fewer than in 2019.
+- About **453,000** people worked on commercial farms in 2024.
+- Farms of 100 hectares or more are about a fifth of all farms but cover three quarters of the farmland.
+!play uk-frm-change
+@show
+- Make a display or short talk of then-and-now photos, with your reasons for each change, and share it with your leader or Troop.
+@src GOV.UK: Agriculture in the UK 2024, structure of the industry | https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-2-structure-of-industry
+
+@section 2 | Option 2: Smallholder | Grow your own patch.
+
+@item 2a | Cultivate a garden or allotment
+@todo look after a piece of garden or allotment for a length of time you agree with your leaders first.
+- A raised bed, a school garden or a share of someone's allotment all work.
+- Agree how long with your leader before you start. A full growing season, spring to autumn, gives you time for everything.
+- Clear the weeds, dig or fork over the soil, and rake it level before you sow.
+@show
+- Agree the plot and the time with your leader, then look after it all the way through.
+
+@item 2b | Grow flowers, vegetables and more
+@todo grow, successfully, three kinds of hardy annual flower, three kinds of vegetable, and two kinds from bulbs, herbaceous plants, flowering shrubs or roses.
+## Hardy annuals
+A hardy annual grows, flowers and dies in one year, and can cope with light frosts. Sow them outside from late March to May as the soil warms up. Easy ones the RHS names include:
+- pot marigold (calendula), sunflower, nasturtium, cosmos, poached egg plant, godetia.
+## Vegetables
+Try quick, easy crops: radishes, salad leaves, peas, beans, potatoes or courgettes. Keep each plant family together, so you can rotate them next year.
+## Bulbs, perennials and shrubs
+- Choose two kinds from: bulbs, herbaceous (non-woody) plants, flowering shrubs or roses.
+- Read the label or packet for when to plant, how deep and how far apart. Many bulbs go in months before they flower, so plan ahead.
+!play uk-frm-grow
+@show
+- Grow at least three hardy annuals, three vegetables and two from the bulbs, perennials or shrubs list, and show your leader the results.
+@src RHS: how to sow hardy annuals in spring | https://www.rhs.org.uk/plants/types/annuals-biennials/sowing-spring
+@src RHS: crop rotation | https://www.rhs.org.uk/vegetables/crop-rotation
+
+@item 2c | Keep a record
+@todo keep a record of the work you've done and the results, for example the heights of your flowers.
+|Date|What I did|What I saw|
+|12 Apr|Sowed sunflowers and nasturtiums in a sunny bed|Soil dry, watered well|
+|3 May|Thinned seedlings, weeded|Sunflowers 5 cm tall|
+|20 Jun|Picked first radishes|Sunflowers 60 cm, first nasturtium flowers|
+- Measure the same plants each week and draw a simple graph.
+- Take a photo from the same spot each fortnight.
+@show
+- Keep your record all through, and show it to your leader at the end.
+
+@section 3 | Option 3: Livestock | Animals or bees, for three months.
+
+@item 3a | Keep livestock for three months
+@todo keep any kind of livestock for at least three months.
+## Before you start
+- Ask whose animals they'll be and who's responsible. It could be your family's hens, a neighbour's goats, or animals at a city farm.
+- In Great Britain, keepers of cattle, sheep, goats, pigs and poultry need a county parish holding (CPH) number, even for pets or a few garden hens. Poultry and other kept birds must be registered too. That's for the adult in charge to sort out.
+## Five welfare needs
+UK law (the Animal Welfare Act 2006) says owners and carers must meet an animal's five welfare needs. The RSPCA puts them like this:
+1. **Food and water:** fresh, clean water and the right food.
+2. **Bed and shelter:** a comfortable, safe place to rest.
+3. **Health:** protection from pain and injury, and a vet when it's ill.
+4. **Natural behaviour:** room and chances to behave as that animal normally does.
+5. **Company:** the right company for its kind. Some animals get lonely on their own.
+@show
+- Look after animals for at least three months, every day or on an agreed rota.
+- Keep a diary: feeding, cleaning, health checks and anything unusual.
+@src GOV.UK: apply for a county parish holding (CPH) number | https://www.gov.uk/guidance/apply-for-a-county-parish-holding-cph-number
+@src GOV.UK: poultry and captive bird registration | https://www.gov.uk/poultry-registration
+@src RSPCA Education: the five welfare needs | https://education.rspca.org.uk/documents/1494931/0/FS_The_five_welfare_needs.pdf
+
+@item 3b | Farm animals or birds
+@todo if you keep farm animals or birds: learn how they should be housed, fed and bred and what they're used for, show how to handle them safely, and learn about animal welfare.
+|Question|Find out|
+|Housing|How much space, bedding, shelter from weather, protection from foxes|
+|Feeding|What, how much and how often, and how water is kept clean|
+|Breeding|When young are born, and how they're cared for|
+|Uses|Eggs, milk, meat, wool, or keeping grass down|
+|Handling|How to approach calmly, hold safely and avoid being kicked or pecked|
+- Always wash your hands with soap and water after handling animals.
+!play uk-frm-welfare
+@show
+- Show your leader or the animals' owner how you handle the animals safely and calmly.
+
+@item 3c | Or manage a beehive
+@todo if you choose bees: help manage a hive, and bring in some of the honey.
+- Start with an experienced beekeeper. The British Beekeepers Association says local associations give advice, training and support, and many run taster days and beginners' courses in early spring.
+- Always wear the protective suit and gloves you're given, and follow the beekeeper's instructions.
+!911 if someone who's been stung has a swollen throat or tongue, struggles to breathe or feels faint. It could be anaphylaxis. Use their adrenaline auto-injector if they have one.
+- Tell the beekeeper before you start if you've ever had a bad reaction to a sting.
+@show
+- Help look after a hive with a beekeeper for at least three months, and bring in some honey you helped to produce.
+@src British Beekeepers Association: getting started | https://www.bbka.org.uk/interested-in-the-fascinating-hobby-of-beekeeping
+@src NHS: anaphylaxis | https://www.nhs.uk/conditions/anaphylaxis/

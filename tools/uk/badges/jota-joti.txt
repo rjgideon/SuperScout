@@ -1,0 +1,95 @@
+@badge jota-joti | JOTA-JOTI | Take part in the world's largest digital and radio Scout event: talk to Scouts in other countries over amateur radio or online, safely.
+@icon <path d="M12 20V11"/><path d="M9 20h6"/><circle cx="12" cy="9" r="1.5"/><path d="M8.5 5.5a5 5 0 0 0 0 7M15.5 5.5a5 5 0 0 1 0 7M6 3a8.5 8.5 0 0 0 0 12M18 3a8.5 8.5 0 0 1 0 12"/>
+@version Follows the JOTA-JOTI Blanket Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world stem
+@card Talk to Scouts around the world by amateur radio or online at JOTA-JOTI, every October.
+@official https://www.scouts.org.uk/scouts/activity-badges/jota-joti-blanket-badge/
+@notice **A blanket badge has no set requirements.** The official page asks you to take part in a JOTA-JOTI event. This guide helps you get ready and make the most of it. Your leader decides when you've earned it, and there's a new badge design each year.
+@intro **What it is.** JOTA stands for Jamboree on the Air and JOTI for Jamboree on the Internet. Together they're the world's largest digital and radio Scout event, run by the World Organization of the Scout Movement. Scouts says more than two million Scouts from over 170 countries take part.
+@intro **When.** Every year over the third full weekend of October. In 2026 it ran from 16 to 18 October, with the theme "A peaceful and inclusive world". It's free to take part.
+@intro **It can count for other badges too.** Scouts says JOTA-JOTI can help with the International, Global Issues and Communicator badges and the World Challenge Award. Ask your leader which parts.
+@source Scouts: JOTA-JOTI Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/jota-joti-blanket-badge/ | the requirement, when it happens, the yearly badge
+@source Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/ | what it is, 2026 dates and theme, numbers, history, radio supervision, online safety, registration
+@source Scouts: JOTA-JOTI for volunteers | https://scouts.org.uk/volunteers/running-your-section/international-scouts-and-events/international-events/jota-joti | JOTI options, risk assessment, supervision
+
+@section 1 | Get ready | Registration, a station and a plan.
+
+@item 1 | Before the weekend
+@todo help your Troop get ready to take part in JOTA-JOTI.
+## Who does what
+- **Your leaders** register the Group on the JOTA-JOTI website, do a risk assessment and arrange enough adults to supervise the radio and online activities.
+- **For radio,** your Group needs help from someone with an amateur radio transmitting licence to set up a station. Many Groups ask a local amateur radio club, or a volunteer, parent or carer, or young person who holds a licence.
+- **For online,** your leaders choose which platforms you'll use and set the rules.
+- If your own Group isn't taking part, a parent or carer can check whether another local Group is.
+## What you can do
+- Learn the phonetic alphabet (below), so you can spell your name and Group over the radio.
+- Make a short introduction: your first name, your Scout Group's town, and one interesting thing about your Troop.
+- Find your country, and a few others you'd like to reach, on a world map.
+- Make a log sheet: time, who you spoke to, where they were, and one thing you learnt.
+## The phonetic alphabet
+Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
+On a crackly radio, letters like B, D, P and T sound alike. A word for each letter can't be mixed up. NATO and the body that runs world civil aviation agreed this alphabet in 1956, and it's now the universal standard.
+!play uk-jj-phonetic
+@show
+- Spell your first name and your Group's town in the phonetic alphabet without looking.
+- Practise your introduction aloud until you can say it in about 20 seconds.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+@src Scouts: JOTA-JOTI for volunteers | https://scouts.org.uk/volunteers/running-your-section/international-scouts-and-events/international-events/jota-joti
+@src NATO: the phonetic alphabet | https://www.nato.int/cps/en/natohq/declassified_136216.htm
+
+@section 2 | On the air | JOTA: talking by amateur radio.
+
+@item 2 | Jamboree on the Air
+@todo take part in JOTA, making radio contact with Scouts in other places.
+- JOTA lets you step away from everyday technology and talk by radio.
+- Young people making radio contact must be supervised by a licensed radio amateur, who makes sure the rules for talking on air are followed, and by a Scouts volunteer.
+- Radio and electrical equipment must be set up safely, with advice from a competent person. Don't touch aerials, cables or power supplies unless the operator says so.
+- Stations use call signs, a unique set of letters and numbers, so everyone knows who's talking. The operator will tell you yours.
+## Talking on the radio
+- Wait for the operator to hand you the microphone. Listen first: only one person can talk at a time.
+- Press to talk, pause a moment, then speak clearly and a bit slower than normal.
+- Keep it short, then let go so the other person can answer.
+- Share your first name and your Group's town, never your full name, address, school or phone number.
+## Did you know?
+- JOTA started in 1958. JOTI joined it in 1997.
+- Scouts could earn a Radio Wireless Badge from 1923.
+- Scouts from Norfolk once made radio contact with the International Space Station during the event.
+- If you enjoy it, you can study for an amateur radio licence. The Radio Society of Great Britain has a club finder and a course finder.
+!play uk-jj-radio
+@show
+- With a licensed operator and a leader there, make at least one radio contact: introduce yourself, ask a question and log the contact.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+@src RSGB: getting started in amateur radio | https://rsgb.org/main/get-started-in-amateur-radio/getting-started-introduction
+@src RSGB: JOTA and radio scouting | https://rsgb.org/main/about-us/youth/jota-and-radio-scouting/let-us-know-about-a-jota-event
+
+@section 3 | Online | JOTI: chat, voice and games on the internet.
+
+@item 3 | Jamboree on the Internet
+@todo take part in JOTI, meeting Scouts online.
+- Options include text chat across channels, video chat and social media.
+- With ScoutLink, Scouts can also talk in a virtual room using software called TeamSpeak.
+- There are activities too: talent shows, campfires, challenges and games.
+## Staying safe online
+- Use only the platforms and accounts your leaders have set up, with an adult supervising.
+- Share your first name and your Group's town only. Keep your full name, address, school, phone number and passwords private.
+- Never agree to meet someone you've met online, or move to a private chat.
+- Ask before you take or share photos of anyone.
+- If anything makes you uncomfortable, stop and tell a leader straight away. Leaders can report online concerns, and anyone can report to CEOP.
+!play uk-jj-online
+@show
+- Take part in JOTI with your Troop: chat or talk with Scouts from at least one other country, following your leaders' online safety rules.
+@src Scouts: JOTA-JOTI for volunteers | https://scouts.org.uk/volunteers/running-your-section/international-scouts-and-events/international-events/jota-joti
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+
+@section 4 | Share it | What you learnt, and who you met.
+
+@item 4 | Report back
+@todo after the weekend, share what you did.
+- Count your contacts: how many countries, how many Scouts?
+- Mark them on a world map for your meeting place.
+- Tell your patrol the most surprising thing you learnt about Scouting in another country.
+- The 2026 theme was "A peaceful and inclusive world". What did you notice that Scouts everywhere have in common?
+!play uk-jj-plan
+@discuss what you'd do differently next October, and whether you'd like to try for a radio licence.
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/

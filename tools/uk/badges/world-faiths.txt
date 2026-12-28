@@ -1,0 +1,128 @@
+@badge world-faiths | World Faiths | Visit a place of worship or a festival of a faith that's new to you, learn about a founder or leader, read one of its texts and find out how it shapes everyday life.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-2.4 2.6-3.5 5.4-3.5 8.5s1.1 5.9 3.5 8.5c2.4-2.6 3.5-5.4 3.5-8.5S14.4 6.1 12 3.5z"/><path d="M12 9.5l1 2h-2z"/>
+@version Follows the World Faiths badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Visit a place of worship or a festival, learn about a faith leader, read a text and see how faith shapes daily life.
+@official https://www.scouts.org.uk/scouts/activity-badges/world-faiths/
+@notice **Learning about, not being asked to believe.** Each faith here is described in the words its own followers use: "Christians believe", "Sikhs teach". Nothing in this guide says one faith, or having no faith, is right or wrong. Visits are arranged by your leaders, who ask the hosts what visitors should do.
+@intro **Open to every Scout.** Scouts is open to people of all faiths and of none. You can do this badge whatever you believe, including if you don't follow a religion. Where the badge asks you to compare with "your own beliefs", that means whatever you believe or value.
+@intro **Which faiths?** The official page says the major world faiths are widely accepted to include Buddhism, Christianity, Hinduism, Islam, Judaism and Sikhism, and that this isn't a full list. Smaller faiths count too. In the 2021 Census in England and Wales, 46.2% of people said they were Christian, 37.2% said no religion, 6.5% Muslim and 1.7% Hindu, with many smaller groups as well.
+@intro **Pick one faith or several.** You could follow one faith through all four parts, or choose a different one each time. The official page says the badge can be adapted to suit each young person, so talk to your leader if something won't work for you.
+@source Scouts: World Faiths activity badge | https://www.scouts.org.uk/scouts/activity-badges/world-faiths/ | requirements, the list of major world faiths, adaptations
+@source Scouts: faiths and beliefs | https://scouts.org.uk/volunteers/equity-diversity-and-inclusion/faiths-and-beliefs | Scouts is open to all faiths and none
+@source ONS: Religion, England and Wales, Census 2021 | https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021 | Census figures
+@source RE Today: Religion and belief, beginner's guides (hosted by Leicestershire County Council) | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf | founders, texts, places of worship, practices, visiting do's and don'ts
+
+@section 1 | Visit or attend | A place of worship, or a festival or event. Do one.
+
+@item 1a | Visit a place of worship
+@todo visit a place of worship of a faith you don't know well, and find out how it differs from another place of worship.
+|Faith|Place of worship|Something to look for|
+|Buddhism|Temple, Buddhist centre or vihara|A shrine, and space for meditation. Many Buddhists visit on Moon Days and festivals|
+|Christianity|Church|The Bible, and where bread and wine are shared at Communion. Christians say the community matters more than the building|
+|Hinduism|Mandir|Murtis (images of gods and goddesses that Hindus use to focus worship) and shrines|
+|Islam|Mosque|The mihrab, which shows the direction of Makkah. People wash (wudu) before prayer|
+|Judaism|Synagogue|The Ark, which holds the Torah scrolls and faces Jerusalem|
+|Sikhism|Gurdwara ("house of the Guru")|The Guru Granth Sahib, and the langar, a free kitchen open to all|
+## Comparing
+Compare it with another place of worship you know, or one you visit later: the shape of the building, where people sit or stand, what's at the front, how people prepare, and what the building is used for besides worship.
+## Being a good visitor
+- Ask your hosts before you go what visitors should wear. In a mosque everyone removes their shoes. In a mosque, a gurdwara and a synagogue, visitors are asked to cover their heads.
+- Don't point your feet towards the Guru Granth Sahib in a gurdwara, or towards the mihrab in a mosque.
+- Use the words the community uses. Hindus call the images in a mandir murtis, not idols.
+- Ask before you take photos, and don't touch special objects unless invited.
+- Visits are best when members of the community are there to talk to.
+!play uk-wf-visit
+!play uk-wf-guest
+@show
+- Visit with your leaders, follow what your hosts ask, and ask at least two questions.
+- Afterwards, tell your patrol or leader three differences between this building and another place of worship.
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+@src Scouts: World Faiths activity badge | https://www.scouts.org.uk/scouts/activity-badges/world-faiths/
+
+@item 1b | Attend a festival or event
+@todo go to a festival or event linked to a faith you don't know well.
+- Many places of worship open their doors for festivals, open days or interfaith events. Your leader can ask a local place of worship what's coming up.
+- Before you go, find out what the festival marks for its followers and what usually happens.
+- Join in only as far as you're comfortable and your hosts invite. Watching respectfully is fine. In a gurdwara, some visitors accept karah prashad (a sweet offering) and some don't: decide with your leader before you go.
+@show
+- Go to the festival or event with your leaders or family.
+- Tell your patrol what it celebrates and one thing people did.
+@src Scouts: World Faiths activity badge | https://www.scouts.org.uk/scouts/activity-badges/world-faiths/
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+
+@section 2 | A person of faith | A founder or leader, or someone whose life faith changed. Do one.
+
+@item 2a | A founder or prominent leader
+@todo learn about the life of a founder or prominent leader of a faith. The official page suggests people like Prince Siddhartha Gautama, Muhammad, Jesus Christ or a saint such as St George.
+|Faith|Person|What followers believe|
+|Buddhism|Siddhattha Gotama (also spelt Siddhartha Gautama)|An Indian prince, about 2,500 years ago, who Buddhists believe became the Buddha, "the enlightened one"|
+|Christianity|Jesus|Christians believe Jesus is the Son of God. Christianity began around 33 CE with his followers|
+|Islam|Muhammad|Born in Makkah in 570 CE. Muslims see him as the final Prophet rather than the founder, and trace Islam back to Adam|
+|Judaism|Abraham, Isaac and Jacob|Judaism traces its story back about 4,000 years to these Patriarchs|
+|Sikhism|Guru Nanak|Born in 1469, the first of the ten Gurus. Sikhs remember him teaching that all people are one family under God|
+|Hinduism|No single founder|Hindu traditions date back thousands of years, with no one founder or creed|
+## Questions to answer
+- Where and when did they live, according to their followers?
+- What did they teach, and what are they remembered for?
+- How do followers remember them today: festivals, stories, places?
+!play uk-wf-leader
+@show
+- Make a short profile, timeline or talk about one person and share it with your patrol.
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+@src NATRE: KS3 Sikhism resource, Guru Nanak | https://natre.org.uk/wp-content/uploads/2025/06/KS3-Sikhism-Resource-Guru-Nanak-Mool-Mantar-and-Gurdwara.pdf
+
+@item 2b | Someone whose faith changed their life
+@todo find out about someone whose faith has had a big effect on their life.
+- It could be someone famous from history, or someone you know. Your leader can help you find a person from a local faith community who's happy to talk.
+- Ask how their faith affects their choices, their work, how they spend their time and how they treat other people.
+- Remember that one person speaks for themselves, not for everyone in their faith.
+@show
+- Talk to the person with your leader there, or research a well-known person, and tell your patrol what you found out.
+@src Scouts: World Faiths activity badge | https://www.scouts.org.uk/scouts/activity-badges/world-faiths/
+@src Scouts: Islamophobia Awareness Month, how to talk about it (one person doesn't speak for a whole community) | https://scouts.org.uk/news/2022/november/islamophobia-awareness-month-what-is-and-how-to-talk-about-islamaphobia
+
+@section 3 | Read a text | From a faith you don't know well, and compare it with your own beliefs.
+
+@item 3 | Read and compare
+@todo read a text from a faith you don't know well, then show or talk about how it compares with your own beliefs.
+|Faith|Sacred writings|
+|Buddhism|The Dharma (teachings), in three collections: Sutras, Vinaya and Abhidharma|
+|Christianity|The Bible: the Old Testament (39 books) and the New Testament (27 books)|
+|Hinduism|Shruti ("revealed", including the Vedas and Upanishads) and Smriti ("remembered", including the Ramayana, Mahabharata and Bhagavad Gita)|
+|Islam|The Qur'an, which Muslims believe was revealed over 23 years, and the Hadith, which record the sayings and actions of the Prophet|
+|Judaism|The Torah (the five books of Moses), part of the Tenakh, and the Talmud|
+|Sikhism|The Guru Granth Sahib, which Sikhs honour as the living Guru. Its opening verse, the Mool Mantar, was written by Guru Nanak|
+## Choosing a text
+- Pick something short: a prayer, a story, a verse or a teaching. Ask a faith leader or your RE teacher to suggest one written for young people.
+- Treat sacred books with respect. Many faiths have customs for how their holy book is handled, so a printed extract or a website is often best.
+## Comparing
+- What is the text about? What does it ask people to do?
+- Is there something like it in what you believe or value? Where is it different?
+- If you don't follow a religion, compare it with your own values. Humanists, for example, don't use religious texts when they make moral choices, and many follow the "golden rule": treat others as you'd want to be treated.
+!play uk-wf-compare
+@show
+- Read your text, then explain or show how it compares with your own beliefs: a short talk, a two-column chart or a conversation with your leader.
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+@src NATRE: KS3 Sikhism resource, the Mool Mantar | https://natre.org.uk/wp-content/uploads/2025/06/KS3-Sikhism-Resource-Guru-Nanak-Mool-Mantar-and-Gurdwara.pdf
+
+@section 4 | Faith in daily life | Food, prayer, worship and observances.
+
+@item 4 | How teachings shape a day
+@todo find out how following the teachings of a faith affects a person's daily life. It could be about food laws, rituals, prayer and worship, or religious observances.
+- **Muslims** pray five times a day (salah), after washing (wudu), facing Makkah. The five pillars also include giving to charity (zakah) and fasting in daylight in Ramadan (sawm).
+- **Jewish people** follow food laws called kashrut: only kosher food is eaten, and meat and dairy aren't eaten at the same meal. Shabbat starts with a meal at home on Friday evening, followed by a day of rest and worship.
+- **Sikhs** see sewa (selfless service) as essential. The langar at every gurdwara serves free food to anyone.
+- **Hindus** often worship at a shrine at home (puja), and many parents teach their children to pray there. Ahimsa, respect for life, is part of dharma.
+- **Buddhists** may offer flowers and prayers at a home shrine and meditate. The Five Precepts include not harming living beings.
+- **Christians** often pray and read the Bible every day, and churches share bread and wine (Communion, the Eucharist or Mass).
+Followers of the same faith practise in different ways. Ask the person you speak to what they do, rather than assume.
+!play uk-wf-daily
+@show
+- Find out from a person of faith, or from a reliable source, how their faith affects one day of their life, and share it with your patrol or leader.
+@q A Scout in your patrol is fasting during the day. What could the patrol do?
+@a Ask them what would help. You might plan a gentler activity, avoid eating in front of them if they'd prefer, or save food for after sunset.
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+@src Oak National Academy: the five pillars | https://www.thenational.academy/teachers/programmes/religious-education-secondary-ks4-gcse-aqa/units/islam-practices-5081/lessons/the-five-pillars
+@src Scouts: Islamophobia Awareness Month, how to talk about it (activities for people fasting) | https://scouts.org.uk/news/2022/november/islamophobia-awareness-month-what-is-and-how-to-talk-about-islamaphobia

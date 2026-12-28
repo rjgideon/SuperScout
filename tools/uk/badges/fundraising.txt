@@ -1,0 +1,90 @@
+@badge fundraising | Fundraising | Plan and run your own fundraising challenge for Scouts or another UK charity: a cause, a clear reason to give, a target and a deadline, then a short report on how it went.
+@icon <path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/><path d="M12 9v6M10 11h3a1 1 0 010 2h-2a1 1 0 000 2h3"/>
+@version Follows the Fundraising badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world skills
+@card Pick a cause, write a reason to give, set a target and date, raise the money and report what you learned.
+@official https://www.scouts.org.uk/scouts/activity-badges/fundraising/
+@notice **What reading can't do for you.** The badge is a real fundraiser that you organise, with your leader's say-so and an adult who looks after the money. Nothing on this site collects or sends money.
+@intro **Four parts.** Choose the cause and organise an idea, write a short reason that makes people want to give, set a target and a date, then present how it went to your leader, Troop Forum or Patrol Leaders' Council.
+@intro **About the target.** The official page suggests a minimum target of £100. A team can work together, but each Scout should have a real job in the plan.
+@intro **Rules protect you and the money.** There are laws about collections and raffles, and Scouts has its own guidance. Your leader will help you choose something simple and legal.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person.
+
+@section 1 | Choose a cause | Scouts or another UK charity.
+
+@item 1 | Pick the cause and organise the idea
+@todo choose who you're raising money for (Scouts nationally, your own Group, both, or another UK registered charity) and organise a fundraising idea.
+## The cause
+- **Your Group:** new tents, a minibus fund, a roof repair. Every Scout Group is a charity in its own right.
+- **The Scouts nationally:** to help Scouting grow across the UK.
+- **Another UK registered charity:** check it's real on the charity register for England and Wales, Scotland (OSCR) or Northern Ireland. Small charities with an income under £5,000 may not be listed, so ask your leader if you're unsure.
+- Talk to the charity before you start, so they know and can help.
+## Ideas that work for Scouts
+|Idea|What to think about|
+|Sponsored challenge (walk, swim, silence, litter pick)|A sponsor form, a safe route and adults to supervise|
+|Bake sale or café|Food hygiene, labelling allergens, a table and a float of change|
+|Car wash|A safe place off the road, permission, and where the water goes|
+|Quiz night or film night|A venue, tickets and helpers|
+|Online fundraising page|An adult sets it up and links it to the charity|
+## The rules for young fundraisers
+- Under 16s must not collect money on the street or house to house in England and Wales. Public collections also need a licence from the local council.
+- Under 16s shouldn't be put in overall charge of handling or counting money. An adult should do that, with a second person checking.
+- A raffle at your event is usually fine if tickets are sold only at the event, during it. Your leader can check the Gambling Commission rules.
+- Ask permission before taking or sharing photos of other young people.
+!play uk-fun-ok
+@discuss three ideas, and which one suits your team, your area and the time you have.
+@src Scouts: Fundraising activity badge | https://www.scouts.org.uk/scouts/activity-badges/fundraising/
+@src Scouts: fundraising FAQs | https://scouts.org.uk/volunteers/running-things-locally/grants-and-funds-for-your-local-group/fundraising-support/fundraising-faqs
+@src GOV.UK: check a charity is registered | https://www.gov.uk/checkcharity
+@src Fundraising Regulator: fundraising involving children | https://www.fundraisingregulator.org.uk/code/working-with-others/fundraising-involving-children-and-people-vulnerable-circumstances
+@src Gambling Commission: raffles at fundraising events | https://www.gamblingcommission.gov.uk/public-and-players/guide/page/how-to-run-a-fundraiser-with-lotteries-or-raffles-at-events
+
+@section 2 | Your reason to give | Short, clear, inspiring.
+
+@item 2 | Write a short reason for donors
+@todo write a short reason that tells people about your cause. The official page says it should be inspiring and clear, to raise the most money.
+A good reason answers three questions in a sentence or two: **who** it helps, **what** the money buys, and **why now**.
+- Weak: "Please give money to our Scout Group."
+- Better: "Our Troop's tents are 15 years old and leak. £300 buys two new ones, so 30 Scouts can camp this summer."
+- Be specific and honest. Only promise what the money will really do.
+- Say what a small amount buys: "£5 pays for a new tent peg set."
+- Keep it short enough to fit on a poster or the top of a sponsor form.
+!play uk-fun-pitch
+@show
+- Write your reason and test it on three people. Ask: do you know what the money is for?
+
+@section 3 | Target and deadline | How much, by when.
+
+@item 3 | Set a target and a date
+@todo set a target and a date by when you'll raise it. The suggested minimum is £100.
+- Start with what the money is for. If tents cost £300, that's your target.
+- Count your costs too. A bake sale needs ingredients, so the money you **take** isn't all money **raised**.
+- Pick a date that gives you time to plan, advertise, run it and collect sponsor money.
+- Break it down: £100 is 20 people giving £5, or 50 cakes at £2.
+|Week|Plan|
+|1|Agree the cause and idea with your leader|
+|2|Book the venue, make posters, open sponsor forms|
+|3 and 4|Advertise and prepare|
+|5|Run the event|
+|6|Collect sponsor money, pay it in, thank everyone|
+!play uk-fun-sum
+@show
+- Agree your target, budget and date with your leader before you start.
+
+@section 4 | Report back | What it cost, what you raised, what you learned.
+
+@item 4 | Present your fundraising challenge
+@todo prepare a short report, slideshow or video about your challenge and give it to your leader, Troop Forum or Patrol Leaders' Council. Compare what it cost with what you raised, and give three top tips for other fundraisers.
+|Include|Example|
+|What you did and why|Sponsored 10 km walk for new tents|
+|Costs|Printing £8, water and snacks £12|
+|Money raised|£340|
+|Money after costs|£320|
+|Did you hit the target?|Yes, £300 target|
+|Three top tips|Start the sponsor forms early. Thank people straight away. Tell people exactly what the money buys|
+- Be honest about what didn't work. That's what makes good tips.
+- Thank everyone who gave, and tell them what the money bought.
+@show
+- Give your presentation to your leader, Troop Forum or Patrol Leaders' Council.
+@discuss what you'd do differently if you ran it again.

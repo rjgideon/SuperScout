@@ -1,0 +1,87 @@
+@badge parascending | Parascending | Take a parascending course: harness, launch team jobs, a landing roll, the theory of flight, canopies, and four flights.
+@icon <path d="M4 10a8 5 0 0 1 16 0z"/><path d="M4 10l7 7M20 10l-7 7M12 10v7"/><circle cx="12" cy="18.5" r="1.5"/><path d="M13.5 19.5L21 21"/>
+@version Follows the Parascending activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active stem
+@card Get towed into the air under a canopy, help the launch team, and learn why it flies.
+@official https://www.scouts.org.uk/scouts/activity-badges/parascending/
+@notice **You learn to fly with qualified instructors.** Scout parascending runs at a British Hang Gliding and Paragliding Association (BHPA) registered school, with a qualified tow operator and instructors. Landing rolls, harness fitting and flights are taught and checked by them. This page helps with the knowledge and the order of things.
+@notice **This badge is being removed.** The official page says the Parascending badge is leaving the Scouts programme. If you're already working towards it, you can keep going until June 2027. Check with your leader before you start.
+@intro **What is parascending?** You wear a harness clipped to a parachute-type canopy. A vehicle tows you along a large, clear field. The tow line tightens and lifts you into the air. Scouts says it's a fun and fairly cheap way to try an air activity, and beginners don't need special skills.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader and the instructors.
+
+@section 1 | The course | Requirement 1: landing roll, harness, and helping the team.
+
+@item 1a | A good landing roll
+@todo as part of a parascending course, show a good landing roll.
+- Early flights end with a gentle, controlled **tow-down** landing. After some experience, pilots are expected to do a **landing roll**.
+- Pilots under a round canopy use a **parachute landing fall** (PLF). Pilots under a ram-air wing usually flare the canopy and land standing up. Your instructor teaches the exact method.
+- Ask your instructor how and where you'll practise it before your flights.
+@show
+- Show your instructor a good landing roll, the way they've taught it, on the ground and then after a flight.
+!never practise landing rolls off walls, tables or anything high. Practise only where your instructor sets it up.
+@src Scouts: parascending activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/parascending
+@src Scouts: parascending activity | https://scouts.org.uk/activities/parascending
+
+@item 1b | Put on and adjust a harness
+@todo as part of the course, put on a harness and adjust it.
+- After a briefing, pilots are fitted with a **safety helmet** and a **harness**.
+- The **launch marshal** checks your harness before every launch. Never skip the check, even if you've done it right before.
+- Wear boots with ankle support, and clothes that cover your arms and legs. In sun, add sun cream, a sunhat and sunglasses. Layers keep you warmer than one thick jumper.
+@show
+- Put on the harness and adjust it the way your instructor shows, then have it checked.
+@src Scouts: parascending activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/parascending
+@src Scouts: parascending activity | https://scouts.org.uk/activities/parascending
+
+@item 1c | Help the team
+@todo help on more than two occasions as tensiometer reader, observer or log keeper.
+| Job | What it does |
+| Tensiometer reader | Calls out the readings from a meter that measures the tension in the tow line |
+| Observer | Relays signals and checks the area is clear |
+| Log keeper | Keeps the record of flights |
+- Scouts can also be **wingtip holders**, who help the canopy fill with air at the launch.
+- The **launch marshal** briefs the pilot, checks the harness and signals the launch. The **driver** is a qualified tow operator.
+!play uk-para-team
+@show
+- Help the team on at least three flights in one of these jobs, as the instructor directs.
+@src Scouts: parascending activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/parascending
+
+@section 2 | Canopies | Requirement 2: kinds of parachute.
+
+@item 2 | Parascending canopies
+@todo learn the main features and kinds of parachute used by parascenders.
+| Canopy | What it's like |
+| Round canopy | Dome shaped. The classic canopy for parascending |
+| Ram-air wing | Modern and rectangular, more often used for paragliding. Steered and braked with control lines |
+- Parachutes work by **increasing air resistance** (drag) as they move through the air.
+- **Vents** in a canopy let air out in a controlled way, which stops it rocking.
+- Whatever canopy is used, the basic technique is the same. Canopies are laid out facing into the wind and checked every day before flying.
+- Scouts has a hands-on activity where you make and test your own round parachute from a square of plastic and string.
+!play uk-para-canopy
+@src Scouts: perfect parascending parachutes | https://scouts.org.uk/activities/perfect-parascending-parachutes
+@src Scouts: parascending activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/parascending
+
+@section 3 | Why it flies | Requirement 3: theory of flight.
+
+@item 3 | Basic theory of flight
+@todo show a basic knowledge of the theory of flight.
+Four forces act on anything that flies:
+| Force | Which way | Where it comes from |
+| Lift | Up | Mainly the wing (or canopy) |
+| Weight | Down | Gravity |
+| Thrust | Forward | Engines, or for a parascender, the tow |
+| Drag | Backward | Air resistance |
+- A wing has a curved top and a flatter bottom. As it moves forward, air flows faster over the top and slower underneath. That makes lower pressure above and higher pressure below, which pushes the wing up.
+- When lift is bigger than weight, you climb. In steady level flight, the forces balance.
+- Faster air over the wing means more lift.
+!play uk-para-forces
+@src European Union Aviation Safety Agency: how do planes fly? | https://www.easa.europa.eu/et/node/142599
+
+@section 4 | Fly | Requirement 4: four flights.
+
+@item 4 | Four flights
+@todo experience at least four parascending flights.
+!play uk-para-launch
+@show
+- Make at least four flights on your course, following every instruction from the launch marshal and instructors.
+@src Scouts: parascending activity guidance | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/parascending

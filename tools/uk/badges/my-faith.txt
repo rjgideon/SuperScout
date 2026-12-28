@@ -1,0 +1,99 @@
+@badge my-faith | My Faith | Take an active part in your place of worship, find out where your faith began and how it grew, and explain to an adult how its teachings shape the way you live.
+@icon <path d="M12 3v4M10 5h4"/><path d="M5 21V12l7-5 7 5v9z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/><path d="M8.5 13.5h7"/>
+@version Follows the My Faith badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Take part at your place of worship, explore your faith’s origins and history, and explain its teachings.
+@official https://www.scouts.org.uk/scouts/activity-badges/my-faith/
+@notice **This badge is about your own faith.** Nobody can tell you what to believe, and no faith is better than another. The guide gives ideas and questions. The answers come from you, your family and your faith community.
+@intro **Who it's for.** The official page is written for Scouts who follow a faith: it talks about "your faith" and "your place of worship". Scouts is open to people of all faiths and of none, and the Scout Promise has versions for atheist, Buddhist, Christian, Hindu, Humanist, Jewish, Muslim and Sikh members, and for those with no faith background. If you don't follow a religion, talk to your leader about what would suit you. The World Faiths badge is about learning how other people live out their beliefs, and anyone can do it.
+@intro **A shortcut some Scouts can use.** The official page says that if you have been confirmed, had your bar mitzvah or bat mitzvah, or had a similar faith life experience, you only need to take part in a Scouting activity linked to your faith to get the badge. Ask your leader if this fits you.
+@intro **Get help from your community.** A faith leader, a teacher at your place of worship or an older member of your family can help with every part. The official page also says the badge can be adapted to suit each young person, so tell your leader if something won't work for you.
+@source Scouts: My Faith activity badge | https://www.scouts.org.uk/scouts/activity-badges/my-faith/ | requirements, the confirmation and bar or bat mitzvah tip, adaptations
+@source Scouts: faiths and beliefs | https://scouts.org.uk/volunteers/equity-diversity-and-inclusion/faiths-and-beliefs | Scouts is open to all faiths and none
+@source Scouts: the Scout Promise | https://www.scouts.org.uk/volunteers/inclusion-and-diversity/including-everyone/faiths-and-beliefs/the-scout-promise | the versions of the Promise
+
+@section 1 | Take an active part | Do something real at your place of worship.
+
+@item 1 | Be active in your place of worship
+@todo take an active part in your place of worship. You could help with community work, have a special part in services or celebrations, or follow a training or study programme.
+Taking an active part means doing something, not only being there. Pick something that suits you and that your community needs.
+## Ideas
+- **Community work:** helping at a food collection, a lunch club, a clean-up of the grounds, or serving food to visitors.
+- **Services and celebrations:** reading aloud, singing or playing music, welcoming people at the door, helping to set up for a festival.
+- **Study:** a class, a study group or a programme that people of your age follow in your faith.
+## Keep a record
+- What you did, when, and who you helped. A few dated lines in a notebook are enough.
+- Ask the person who organises it if they would tell your leader what you did.
+!play uk-mf-active
+@show
+- Take an active part at your place of worship over a few weeks: a job in a service or celebration, community work or a study programme.
+- Keep a dated record and show it to your leader, or ask someone from your place of worship to tell your leader about it.
+@discuss what you learnt from helping, and whether it changed how you feel about your place of worship.
+@src Scouts: My Faith activity badge | https://www.scouts.org.uk/scouts/activity-badges/my-faith/
+
+@section 2 | Where your faith began | Its origins, shared with your Troop.
+
+@item 2 | The origins of your faith
+@todo find out more about how your faith began, then share what you find out with others in your Troop.
+## Questions to explore
+- **When and where** did it begin, according to its followers?
+- **Who** do its followers see as its founder, its first teachers or its prophets? Some faiths say they have no single founder.
+- **Which writings or teachings** come from that time, and how were they passed on?
+- **How did it spread** to other places, including to the UK?
+## Where to look
+- Ask a faith leader or teacher at your place of worship. They can point you to books written by people of your faith for young people.
+- RE lessons at school often cover this. Your RE teacher may lend you something.
+- Check what you read online. Pages written by your own faith community, or by schools and museums, are a better start than random websites.
+## Share it
+- A short talk, a poster, a timeline or a slideshow for your Troop or patrol.
+- Keep it to what your faith's followers believe and teach. Your Troop may include Scouts of other faiths and none, so explain words they might not know.
+!play uk-mf-share
+@show
+- Share what you found with your Troop or patrol: a talk, a poster, a timeline or a slideshow.
+- Practise once at home first, and be ready for a couple of questions.
+@src Scouts: My Faith activity badge | https://www.scouts.org.uk/scouts/activity-badges/my-faith/
+@src The National Archives: working with sources | https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/
+
+@section 3 | Your faith's history | Local, national or international.
+
+@item 3 | Explore some history
+@todo explore something about the history of your faith, locally, nationally or internationally. You could learn about people who influenced it, or visit a shrine or another holy place.
+Choose the level that interests you most.
+|Level|Ideas|
+|Local|How did your place of worship start? Who built it, and when? Old photos, a plaque or a foundation stone may tell you|
+|National|When did your faith community first come to the UK? Are there buildings or people from that time you could find out about?|
+|International|A person who shaped your faith, a holy place, or how a festival came to be celebrated|
+## Visiting a holy place
+- Go with your family, your faith community or your leaders, never on your own.
+- Find out first what visitors should do: dress, shoes, head covering, silence, photos.
+## A UK example
+The Shah Jahan Mosque in Woking was built in 1888 to 1889. Historic England lists it as the first purpose-built mosque in Britain and northern Europe. Your own faith may have a "first" in the UK, or in your town, that you could find out about.
+!play uk-mf-history
+@show
+- Find out about one person, place or event in your faith's history, or visit a holy place with your family, community or leaders.
+- Tell your leader or Troop what you discovered and why it matters to your faith.
+@src Scouts: My Faith activity badge | https://www.scouts.org.uk/scouts/activity-badges/my-faith/
+@src Historic England: Shah Jahan Mosque, Woking | https://historicengland.org.uk/listing/the-list/list-entry/1264438
+
+@section 4 | Teachings in your life | Explain them to an adult.
+
+@item 4 | Explain some teachings
+@todo explain to an adult some of the teachings of your faith, and how they affect the way you live your life.
+The adult could be your leader, a parent or carer, or someone from your faith community.
+## Getting ready
+- Choose two or three teachings that matter to you. They could be about kindness, honesty, prayer, food, giving, forgiveness, family or caring for the world.
+- For each one, think of something real you do, or try to do, because of it.
+- Be honest. Everyone finds some teachings harder to live by than others, and saying so is fine.
+## Talking about it
+- Use your own words, not only quotes.
+- If your adult doesn't share your faith, explain any special words.
+- You might find links with the Scout values: integrity, respect, care, belief and co-operation.
+!play uk-mf-teach
+@show
+- Talk with an adult for a few minutes about two or three teachings of your faith, with a real example of how each one shapes what you do.
+- Rehearse by jotting down each teaching and your example on a card.
+@q Do I have to agree with everything to do this part?
+@a No. You're explaining what your faith teaches and how it affects you. You can say where you find something hard, or where you're still thinking.
+@src Scouts: My Faith activity badge | https://www.scouts.org.uk/scouts/activity-badges/my-faith/
+@src Scouts: timeline for change activity (the Scout values) | https://www.scouts.org.uk/activities/timeline-for-change/

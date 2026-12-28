@@ -1,0 +1,98 @@
+@badge history-comes-alive | History Comes Alive | Pick a moment in history, find out what really happened, then bring it to life for your Troop with models, re-enactment, costumes or pictures.
+@icon <path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/>
+@version Follows the History Comes Alive Blanket Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative world
+@card Choose a moment in history, check the facts, and make it exciting and memorable for your Troop.
+@official https://www.scouts.org.uk/scouts/activity-badges/history-comes-alive-blanket-badge/
+@notice **A blanket badge has no set requirements.** The official page gives one idea: bring a moment in history to life for your group, by fact finding, model making, re-enactment, costumes or pictures, and make it exciting and memorable. This guide breaks that idea into steps. Your leader decides when you've earned it.
+@intro **Designed by a young person.** The official page says this badge won the Scouts Design a Badge competition. It was designed by a Cub from South Lanarkshire, and members voted for it from the top four designs.
+@intro **Work as a patrol or on your own.** A moment in history is a great patrol project: one person on facts, one on the model, others on costumes and the script. The official page says the badge can be adapted to suit each young person, so talk to your leader about what works for you.
+@source Scouts: History Comes Alive Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/history-comes-alive-blanket-badge/ | the activity idea, who designed it, adaptations
+@source The National Archives: working with sources | https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/ | primary sources and the questions to ask of a source
+@source Scouts: Scouting milestones | https://prod-cms.scouts.org.uk/media/16356/scouting-milestones.pdf | dates in Scouting's own history
+
+@section 1 | Choose your moment | One moment, small enough to show well.
+
+@item 1 | Pick a moment in history
+@todo choose a moment in history to bring alive for your group.
+A moment works better than a whole era. "The Romans" is huge. "The day a Roman fort on the wall got its new orders" is something you can act out.
+## Where to find ideas
+- **Your local area:** an old building, a war memorial, a street name, a local museum.
+- **School:** a topic you've enjoyed in history lessons.
+- **Your family:** an event an older relative remembers, if they're happy to share it.
+- **Scouting's own history:** the experimental camp on Brownsea Island in 1907, the first World Scout Jamboree in London in 1920, or 1991, when girls could join every section of UK Scouting.
+## Check it suits your group
+- Will it interest people your age?
+- Can you show it in the time and space you have?
+- If it's a sad or difficult moment, like a war, a disaster or a time when people were treated cruelly, can you treat it seriously and with respect? Talk to your leader first.
+!play uk-hc-moment
+@discuss three possible moments with your patrol, and vote for the one you can make most exciting.
+@src Scouts: History Comes Alive Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/history-comes-alive-blanket-badge/
+@src Scouts: Scouting milestones | https://prod-cms.scouts.org.uk/media/16356/scouting-milestones.pdf
+
+@section 2 | Find the facts | What really happened, and how we know.
+
+@item 2 | Fact finding
+@todo find out what happened, and check your facts.
+## Primary and secondary sources
+- A **primary source** comes from the time you're studying: an eyewitness account, a photograph, a letter, a poster or a report.
+- A **secondary source** was made later by someone looking back, like a textbook, a documentary or a museum display.
+- Use both. Primary sources bring you close to the moment. Good secondary sources help you understand it.
+## Questions to ask of any source
+- Who made it, and what do you know about them?
+- When was it made, and why?
+- Who was it made for?
+- What attitudes does it show, and could it be one-sided?
+- Does it agree with other sources from the same time?
+## Where to look
+- Your library, a local museum or archive, and history websites run by museums, archives and universities.
+- Keep a list of where each fact came from, so you can answer questions.
+!play uk-hc-sources
+@show
+- Collect at least five facts about your moment, including one from a primary source, and note where each one came from.
+- Check one fact against a second source.
+@src The National Archives: working with sources | https://www.nationalarchives.gov.uk/education/students/study-resources/working-with-records/
+
+@section 3 | Bring it alive | Models, re-enactment, costumes or pictures.
+
+@item 3 | Make your moment come alive
+@todo bring your moment in history to life for your group. The official page suggests fact finding, model making, re-enactment, costumes or pictures, and says it's important to make the moment exciting and memorable.
+|Way|Ideas|
+|Model making|A scale model of a building, a ship, a camp or a battlefield map, built from card, junk or clay|
+|Re-enactment|A short scene, a "news report from the day", or a hot-seat interview with a character|
+|Costumes|Simple costumes from clothes you already have, card and fabric scraps|
+|Pictures|A comic strip, a timeline wall, a "what happened next" storyboard, or before-and-after drawings|
+## Making it memorable
+- **Start with a hook:** a sound, a question or a surprising fact.
+- **Get people involved:** let the audience vote on a decision the people in history faced, then reveal what really happened.
+- **Use the senses:** what could people hear, smell and feel? A dark room and a torch can turn a talk into a scene.
+- **End with something to remember:** one fact, one question, or a picture people take away.
+## Safe and respectful
+- Ask your leader before you make props. Swords, tools and weapons should be card or foam, never real or sharp.
+- When you play a real person or a person from another culture, show them as people, not as a joke. Don't use costumes, make-up or accents to mock anyone's appearance, race, religion or culture.
+- If your moment involves suffering, remember that it really happened to people, and some of your audience may have family links to it.
+!play uk-hc-ways
+!play uk-hc-respect
+@show
+- Bring your moment to life for your Troop or patrol with a model, a re-enactment, costumes or pictures, or a mix.
+- Rehearse once in front of a friend or a leader, and time it.
+- Afterwards, ask your audience what they remember. If they can tell you the key facts, you made it memorable.
+@src Scouts: History Comes Alive Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/history-comes-alive-blanket-badge/
+@src Scouts: timeline for change activity | https://www.scouts.org.uk/activities/timeline-for-change/
+
+@section 4 | Scouting history | A moment from Scouting's own story.
+
+@item 4 | Try it with Scouting history
+@todo if you want practice first, try ordering some moments from Scouting's own story. Any of them could be the moment you bring alive.
+|Year|What happened|
+|1907|An experimental camp on Brownsea Island|
+|1908|Scouting for Boys is published|
+|1916|Wolf Cubs join the Movement|
+|1919|Gilwell Park is bought, and the first Wood Badge course is held|
+|1920|The first World Scout Jamboree, at Olympia in London, with Scouts from 34 countries|
+|1986|Beaver Scouts begin|
+|1991|Girls can join every section of UK Scouting|
+|2014|A Promise for humanists and people with no affirmed faith is introduced|
+!play uk-hc-milestones
+@src Scouts: Scouting milestones | https://prod-cms.scouts.org.uk/media/16356/scouting-milestones.pdf

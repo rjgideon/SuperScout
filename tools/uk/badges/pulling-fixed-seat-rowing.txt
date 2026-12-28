@@ -1,0 +1,156 @@
+@badge pulling-fixed-seat-rowing | Pulling (Fixed Seat Rowing) | Learn the boat and the kit, row safely as a crew, carry out the manoeuvres, and take on a job like stroke, bowman or giving the orders.
+@icon <path d="M3 14h18l-2 3H5z"/><path d="M7 14l-3-8M17 14l3-8"/><path d="M3 20c2 0 2-1.5 4.5-1.5S10 20 12 20s2-1.5 4.5-1.5S19 20 21 20"/>
+@version Follows the Pulling (Fixed Seat Rowing) activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card Give way together! Learn the parts of a pulling boat, the orders and the safety, then row as a crew.
+@official https://www.scouts.org.uk/scouts/activity-badges/pulling-fixed-seat-rowing/
+@notice **You learn to row with a qualified instructor or permit holder.** Pulling is taught on the water by a qualified leader, at a centre, club or Scout activity with proper safety cover. This page helps with the knowledge, the safety and the order of things.
+@notice **This badge has been merged.** The official page says Pulling has been merged into the Water Activities badge, and you can keep working towards it until June 2027. See the [Water Activities guide](water-activities.html).
+@intro **What is pulling?** Rowing a wide, stable boat with fixed seats, as a crew, often with a coxswain steering. British Rowing says fixed seat boats range from Cornish pilot gigs to St Ayles skiffs, and the rowers don't slide back and forth like in racing boats.
+@intro **There's another way to the badge.** The official page says that if you've done a British Rowing Learn2Row course in a fixed seat craft, or hold a Scout personal or leadership activity permit for pulling, you gain the badge automatically.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader.
+
+@section 1 | Equipment | Requirement 1: the boat and what to wear.
+
+@item 1a | Parts of a pulling boat
+@todo point out and name the basic parts of a pulling boat.
+| Part | What it is |
+| Bow | The front of the boat |
+| Stern | The back of the boat, where the coxswain sits |
+| Thwarts | The seats the crew sit on |
+| Crutches (or gates) | Hold the oars while you row |
+| Footboard | What you push your feet against |
+| Rudder | Steers the boat, at the stern |
+| Fenders | Cushions hung over the side to protect the boat |
+| Boat hook | A pole for pushing off or holding on |
+| Bow painter | The rope at the bow for tying up |
+- Parts of an oar: the **blade** is the flat end that goes in the water; the **loom** is the part you hold, inside the boat.
+- **Port** is the left side and **starboard** the right, when you face the bow. In a pulling boat, the rowers face the stern, so port is on their right.
+!play uk-pull-parts
+@src Scouts: fixed seat knowing (activity) | https://scouts.org.uk/activities/fixed-seat-knowing
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src Royal Museums Greenwich: port and starboard | https://www.rmg.co.uk/stories/topics/port-starboard
+
+@item 1b | Clothing for the weather
+@todo explain why the right clothing matters in different weather.
+- **UK water is cold all year.** The RNLI says UK and Irish waters average about 12°C, and cold water shock can start below 15°C. So dress for falling in, not for the air.
+- **Cold or wet days:** warm layers that still keep you warm when wet, a waterproof jacket, a hat, and a full change of clothes for afterwards.
+- **Sunny days:** sun cream, a hat and water to drink.
+- Layers let you add or take off clothes as the weather changes.
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src Scouts: fixed seat knowing (clothing for weather round) | https://scouts.org.uk/activities/fixed-seat-knowing
+
+@section 2 | Safety | Requirement 2: row safely.
+
+@item 2a | Getting in and out
+@todo understand how to get in and out of the boat safely.
+- Get in and out in order, as the coxswain tells you.
+- Step onto the **bottom boards** in the middle of the boat, not onto the thwarts.
+- Keep low and hold on. Leander Sea Scouts' order "shore crew over the bow" has the crew leave in order and line up on the bank.
+@show
+- Get in and out of the boat safely, as your instructor or coxswain directs.
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+
+@item 2b | Safety kit, buoyancy aids and lifejackets
+@todo understand the safety kit you need and how to use it, the difference between a lifejacket and a buoyancy aid, and show how to wear each correctly.
+| | Buoyancy aid | Lifejacket |
+| Turns you face up? | No | Level 150 and above are designed to turn an unconscious person onto their back |
+| Fit check | Lift at the shoulders: no more than about 50 mm movement | Snug over your clothes, waist strap comfortably tight, collar comfortable |
+- Fasten any crotch or thigh straps. Loose straps can snag.
+- Check it before you wear it: rips, frayed straps, broken zips or buckles, squashed foam.
+- Other safety kit your instructor may show you: a throw line, a bailer, a boat hook and fenders.
+!play uk-pull-pfd
+@show
+- Put on a buoyancy aid and a lifejacket correctly, and show your instructor the fit checks.
+@src RYA: everything you need to know about lifejackets | https://www.rya.org.uk/water-safety/lifejacket-safety/everything-you-need-to-know-about-lifejackets/
+@src RNLI: lifejackets | https://rnli.org/safety/lifejackets
+
+@item 2c | Rules of the road
+@todo get a basic knowledge of the rules of the road for your local waters.
+On canals and rivers, the Canal and River Trust says:
+- On canals, steer down the middle and move to your **right** to pass an oncoming boat.
+- On rivers, keep to the right of the channel. The boat going **downstream** has right of way.
+- Powered boats should give way to unpowered craft, like rowing boats, but don't count on it. Keep a good lookout.
+At sea, the collision regulations say everyone must keep a proper lookout, and small boats mustn't get in the way of a vessel that can only navigate safely in a narrow channel. Ask your instructor about the rules for your local water.
+@src Canal and River Trust: boaters' handbook | https://canalrivertrust.org.uk/boating/go-boating/a-guide-to-boating/boaters-handbook
+@src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+
+@item 2d | Heave a line
+@todo from a boat, throw an unweighted line so it lands within reach of a target 5 metres away, in three tries or fewer.
+The RNLI's way to throw a line to someone in the water:
+1. Shout to get their attention, and tell them you're throwing a line.
+2. **Keep hold of the tail end** in your other hand, so you aren't pulled in.
+3. Throw so the line lands **across** them.
+4. Tell them to hold on, roll onto their back and put the line over their shoulder.
+5. Pull them in with both hands.
+- Keep the line free of knots and loops so it runs out cleanly.
+- The RNLI says a single throw might be all you get, so practise until you're confident.
+!play uk-pull-throw
+@show
+- From the boat, throw an unweighted line to land within reach of a target 5 metres away, in three tries or fewer.
+- Practise on land first: put a marker 5 metres away and throw until you hit it most times.
+@src RNLI: how to throw a line | https://rnli.org/magazine/magazine-featured-list/2016/june/how-to-throw-a-line
+
+@item 2e | Being towed
+@todo learn what to do, and the safety rules, when your boat is being towed.
+- Your instructor will brief you before any tow, and the coxswain gives the orders.
+- Fenders go out when another boat comes alongside to pass the line.
+- Keep fingers, hands and oars clear of the tow line and the other boat. Bring oars inboard when told.
+- Stay sitting down and keep a good lookout.
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src Scouts: Pulling activity badge | https://www.scouts.org.uk/scouts/activity-badges/pulling-fixed-seat-rowing/
+
+@item 2f | Emergencies
+@todo know what to do in an emergency.
+- **"Hold water"** is an emergency order to slow or stop the boat: hold the oars upright in the water. **"Mind your oars"** and **"trail oars"** are emergency orders to keep blades clear of something. Obey them at once.
+- **Someone overboard:** raise the alarm, keep pointing at them, and follow the coxswain. If you can, throw a line.
+- **If you fall in:** float to live. Tilt your head back with your ears in the water, relax and breathe, and move your hands to stay afloat.
+!911 or 112. At the coast ask for the Coastguard, inland ask for the fire service.
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src RNLI: how to call for help at sea | https://rnli.org/safety/how-to-call-for-help-at-sea
+
+@section 3 | Manoeuvres | Requirement 3: in this order.
+
+@item 3 | Away, straight, figure of eight, and moor up
+@todo in sequence: take the boat away from a bank side mooring, row 100 metres in a straight line, complete a figure-of-eight course, and come alongside to moor at a ring, post, bollard or buoy with a round turn and two half hitches.
+## The orders you'll hear
+| Order | What the crew does |
+| Out oars | Put the oars in the crutches, ready |
+| Stand by | Lean forward, ready to pull |
+| Give way together | Everyone pulls, in time with stroke |
+| Easy all | Pull less hard, so the boat slows |
+| Back water | Push instead of pull, to go backwards |
+| Oars | Stop pulling; oars level across the water |
+| Way enough | Stop after one more stroke and bring the oars in |
+| In bow | The bow rower gets the boat hook or painter ready to moor |
+## Round turn and two half hitches
+1. Take the rope round the ring or post twice. That's the round turn, and it takes the strain.
+2. Bring the end round the standing part, and up through the loop. That's one half hitch.
+3. Do it again, the same way round, for the second half hitch.
+4. Pull it tight and tidy.
+!play uk-pull-orders
+@show
+- Carry out the four manoeuvres, in order, on the water with your instructor.
+- Practise the round turn and two half hitches on a post or broom handle until you can tie it quickly.
+!never let hands or fingers get between the boat and the bank, post or another boat.
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src Royal Museums Greenwich: how to tie a round turn and two half hitches | https://www.rmg.co.uk/stories/topics/how-tie-round-turn-two-half-hitches-knot
+@src Scouts: practise mooring a boat | https://www.scouts.org.uk/activities/practice-mooring-a-boat/
+
+@section 4 | Crew skills | Requirement 4: do two of these.
+
+@item 4 | Two crew tasks
+@todo do two of these: scull over the stern between two points 20 metres apart and turn through 180 degrees; do a draw stroke over the bow; take a place as an oarsman, including stroke; give boat orders well, or listen to them and act on them; or as bowman, be the lookout and report hazards to the coxswain using maritime directions like starboard, port quarter and dead ahead.
+- **Stroke** sits nearest the coxswain and sets the rhythm. Everyone else follows stroke.
+- **Giving orders:** say them clearly, loudly and in good time. Use "eyes in the boat" to get everyone's attention.
+- **Bowman as lookout:** report where a hazard is from the boat's point of view, not yours. "Swimmer, starboard bow." "Moored boat, dead ahead." Remember you face backwards when rowing, so think about the boat, not your body.
+- Sculling over the stern and the draw stroke are taught by your instructor on the water.
+!play uk-pull-lookout
+@show
+- Do two of the tasks on the water, with your instructor.
+@src Scouts: fixed seat knowing (activity) | https://scouts.org.uk/activities/fixed-seat-knowing
+@src Leander Sea Scouts: pulling orders | https://www.leanderseascouts.co.uk/seamanship/pulling/
+@src Royal Museums Greenwich: port and starboard | https://www.rmg.co.uk/stories/topics/port-starboard

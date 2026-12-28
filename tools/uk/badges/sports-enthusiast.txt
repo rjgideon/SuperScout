@@ -1,0 +1,90 @@
+@badge sports-enthusiast | Sports Enthusiast | Become the expert on your favourite sport: its rules, its levels, its stars, its kit, its big moments and how you keep up with it.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/><path d="M6 6c2.5 2 2.5 10 0 12M18 6c-2.5 2-2.5 10 0 12"/>
+@version Follows the Sports Enthusiast activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Know your favourite sport inside out: rules, levels, stars, kit, big events and how you follow it.
+@official https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/
+@intro **This badge is about knowing a sport, not playing it well.** You can follow any sport: football, netball, wheelchair basketball, cricket, kabaddi, boccia, anything you love. You talk your leader through what you know.
+@intro **More than one sport?** The badge page says you can gain more than one Sports Enthusiast badge if you follow more than one sport.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. Talk with your leader if you'd like to show what you know in a different way, like a poster, a video or a slideshow.
+@introplay uk-se-plan
+
+@section 1 | The rules | How the game is played and judged.
+
+@item 1 | Explain the rules
+@todo explain the rules of your favourite sport.
+## A good explanation covers
+- **The aim.** How you win: most goals, most runs, fastest time, best score from judges.
+- **The playing area and time.** Pitch, court, pool or track; halves, sets, innings, rounds.
+- **The players.** How many on each side and the main positions or roles.
+- **Scoring.** Every way to score, and what each is worth.
+- **Fouls and penalties.** What isn't allowed and what happens if you break a rule.
+- **The officials.** Referee, umpire, judges, line judges, video review.
+## Where the rules come from
+Most sports have a **governing body** that writes or adopts the rules. In the UK, the home country sports councils (Sport England, sportscotland, Sport Wales and Sport Northern Ireland) and UK Sport run a joint scheme that formally recognises sports and their lead governing bodies. Your sport's governing body website is usually the best place to read the official rules.
+!play uk-se-rules
+@discuss a rule in your sport that you think is unfair or confusing, and how you would change it.
+@src Sport Wales: recognition of sports and national governing bodies | https://www.sport.wales/content-vault/recognition-of-sports-and-national-governing-bodies
+
+@section 2 | Levels of achievement | From the park to the world stage.
+
+@item 2 | Describe the levels
+@todo describe the levels people can reach in your sport, locally, nationally or internationally.
+## A ladder to fill in
+| Level | Questions to answer |
+| Local | Are there school, club, junior or county teams or leagues near you? |
+| Regional | Are there regional squads, leagues or championships? |
+| National | What are the national leagues, cups or championships? Is there a national team? |
+| International | Which world, European or Commonwealth events are there? Is it in the Olympic or Paralympic Games? |
+- Many sports also have **personal awards**: grades, belts, badges, coaching awards or official referee and umpire levels. Add those too.
+- Find out how a player moves up: trials, rankings, qualifying times or selection.
+!play uk-se-levels
+@src Scouts: Sports Enthusiast activity badge | https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/
+
+@section 3 | People who inspire you | Champions, coaches and experts.
+
+@item 3 | Know the personalities
+@todo show you know some of the personalities, champions or experts in your sport, and explain how they might have inspired you.
+- Choose **three or more** people. Try to include different kinds: a player, a coach or manager, an official, a commentator, a para athlete, someone from the past.
+- For each one, know: what they did, when, and one thing that makes them stand out.
+- **Inspiration** isn't only about winning. It can be how someone trains, comes back from injury, plays fair, speaks up, or helps others into the sport.
+- Check facts like records and dates on more than one trustworthy source, such as the governing body or the event's own website.
+@discuss one way a person in your sport has changed how you play, train or behave.
+@src Scouts: Sports Enthusiast activity badge | https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/
+
+@section 4 | Equipment | What players need and why.
+
+@item 4 | Talk about the equipment
+@todo talk about the equipment the sport needs.
+- **Playing equipment:** ball, bat, racket, stick, boat, bike, wheelchair.
+- **Clothing and footwear:** what is worn, and why (grip, cooling, being seen, team colours).
+- **Safety kit:** shin pads, helmets, gum shields, goggles, padding. Say what each one protects.
+- **The venue:** goals, nets, posts, lines, timing equipment, video technology.
+- **Adapted kit:** how equipment changes for younger players or for disabled players, like sports wheelchairs or a ball that makes a sound for players with a visual impairment.
+- Bring something to show if you can, or pictures.
+@src Scouts: Sports Enthusiast activity badge | https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/
+
+@section 5 | A big moment | A recent event, championship or landmark.
+
+@item 5 | Describe a recent major event
+@todo describe a recent major event, championship or landmark in your sport.
+## Tell it like a reporter
+1. **What** happened, and **where** and **when**?
+2. **Who** was involved?
+3. **Why** did it matter: a record, a first, an upset, a change in the rules?
+4. **What did you think** about it?
+Check your facts on the official event or governing body website. A short timeline or a few headline numbers make it easy to follow.
+@src Scouts: Sports Enthusiast activity badge | https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/
+
+@section 6 | Following your sport | How you keep up to date.
+
+@item 6 | Explain how you follow it
+@todo explain how you follow your sport and keep up to date.
+- **Watching:** live, on TV, or streamed through official channels.
+- **Reading:** news websites, the governing body's site, club websites, magazines, the sports pages.
+- **Listening:** radio commentary and podcasts.
+- **Taking part:** playing, coaching, officiating or volunteering at a club.
+- **Being careful online:** fan accounts and rumours aren't always right. Check a story on the club's or governing body's own site before you believe it, and ask a parent or carer before signing up to apps or sites.
+!play uk-se-news
+@src Scouts: Sports Enthusiast activity badge | https://www.scouts.org.uk/scouts/activity-badges/sports-enthusiast/

@@ -1,0 +1,109 @@
+@badge air-spotter | Air Spotter | Learn to recognise aircraft by their wings, engines, body and tail, spot them for real, and learn how markings and RAF designations work.
+@icon <path d="M12 3c.8 0 1.2.8 1.2 2v4.5L20 13v1.6l-6.8-2.2v4.2l2 1.5V19.5L12 18.7l-3.2.8v-1.4l2-1.5v-4.2L4 14.6V13l6.8-3.5V5c0-1.2.4-2 1.2-2z"/>
+@version Follows the Air Spotter activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem skills
+@card Tell a Typhoon from a Hawk and a Chinook from a Puma: learn the features spotters use, then go and spot for real.
+@official https://www.scouts.org.uk/scouts/activity-badges/air-spotter/
+@notice **This badge is being merged.** The official page says Air Spotter has been merged with the Air Researcher badge, and you can keep working towards it until June 2027. The same aircraft recognition work is now option 2 of the [Air Researcher guide](air-researcher.html).
+@intro **Spotting is a skill you build by looking.** The official badge uses The Scout Association's Aircraft Recognition List of 50 aircraft. You need to learn to recognise 38 of them. That sounds a lot, but once you know what to look for, each new aircraft gets easier.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader about what works for you.
+
+@section 1 | Learn the list | Requirement 1: 38 of the 50 aircraft.
+
+@item 1 | Recognise 38 of the 50 aircraft
+@todo learn to recognise at least 38 of the 50 aircraft on The Scout Association's Aircraft Recognition List.
+The list on the official page is split into six groups:
+| Group | How many | Examples from the list |
+| Combat aircraft | 12 | Eurofighter Typhoon, BAe Hawk, F-35 Lightning II, Panavia Tornado |
+| Large military aircraft | 4 | Airbus A400M, C-17 Globemaster, C-130 Hercules |
+| Light and executive aircraft | 9 | Cessna 150/152, Piper PA-28 Cherokee, Grob Tutor, Learjet |
+| Helicopters | 9 | CH-47 Chinook, AH-64 Apache, Robinson R-22/R-44, Merlin |
+| Airliners | 12 | Boeing 737, Boeing 747, Airbus A380, ATR 42/72 |
+| Heritage aircraft | 4 | Supermarine Spitfire, Hawker Hurricane, Avro Lancaster, Avro Vulcan |
+## Look in the same order every time: WEFT
+Spotters use four letters to remember what to look at.
+1. **W for Wings.** Where do they join the body: high, middle or low? Are they straight, swept back or a triangle (a **delta**)? Are there little extra wings near the nose (**canards**)?
+2. **E for Engines.** Propellers or jets? How many? Under the wings, on the back of the body, or somewhere else?
+3. **F for Fuselage** (the body). Fat, slim, boxy? Any bumps, like the hump on top of a Boeing 747?
+4. **T for Tail.** How many fins? Is the flat part of the tail low down, or on top of the fin (a **T-tail**)?
+- Check a second feature before you name an aircraft. One feature alone can fool you: lots of different aircraft have T-tails.
+- Helicopters have rotors, not wings. Count the rotors and see where they are: the Chinook has two big ones, one at each end.
+!play uk-aspt-weft
+!play uk-aspt-match
+@src Scouts: Air Spotter activity badge (the Aircraft Recognition List) | https://www.scouts.org.uk/scouts/activity-badges/air-spotter/
+@src AeroCorner: aircraft identification, feature by feature | https://aerocorner.com/blog/aircraft-identification/
+@src Airbus: the A380 | https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380
+@src Royal Air Force: Chinook | https://www.raf.mod.uk/aircraft/current-aircraft/chinook1/
+
+@section 2 | Spot for real | Requirement 2: pictures or a visit.
+
+@item 2 | Pictures or an airfield visit
+@todo do one of these: on your own or with another Scout, photograph or collect pictures of at least 10 different aircraft types and name each type and what it's used for; or spend at least an hour at an airfield or airport viewing area and record what you spot, its features and roughly which way it was heading.
+## If you collect pictures
+- Pictures can come from your own photos, magazines, books or websites. Write the type and its job under each one: airliner, trainer, transport, fighter, rescue helicopter and so on.
+- Ten different **types**, not ten pictures of the same type in different colours.
+## If you visit a viewing area
+- Go with your leader or a parent or carer, and stay in the public viewing area. Never climb fences or go anywhere signs say not to.
+- Keep a simple log: time, type, any features you noticed (number of engines, tail shape, markings), and which way it was heading.
+- **Never shine a laser at an aircraft.** The Civil Aviation Authority says a laser can dazzle a pilot, and it's a crime.
+- You can estimate heading with a compass: point it the way the aircraft is going and read roughly north, south-east and so on.
+| Time | Type | Features | Heading |
+| 10:05 | Boeing 737 | Two engines under the wings, low wing | About west |
+!play uk-aspt-log
+@show
+- Collect or take pictures of at least 10 different aircraft types and label each with its type and use, or spend at least an hour at a viewing area and keep a spotting log.
+- Share it with your leader.
+- To practise, pause aircraft videos and use WEFT to name what you see before checking.
+@src Scouts: Air Spotter activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-spotter/
+@src Civil Aviation Authority: lasers | https://www.caa.co.uk/safety-initiatives/how-we-regulate/safety-plan/mitigating-key-safety-risks/lasers/
+
+@section 3 | Go deeper | Requirement 3: choose one.
+
+@item 3a | National markings
+@todo option a: recognise and name the national aircraft markings, service and civil, of at least six countries, including the United Kingdom.
+- **Service** (military) aircraft usually carry a national symbol, often a roundel (a ring shape), on the wings and body. The RAF uses a roundel. Look closely at the colours and their order for each country.
+- **Civil** aircraft carry a registration made of letters and numbers. Every country has its own starting letters. UK-registered aircraft start with **G-** followed by four letters, like G-CPXL in the Civil Aviation Authority's examples.
+- Pick five more countries and make your own card for each: the service symbol and the civil registration letters. Check each one with your leader.
+@src Scouts: Air Spotter activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-spotter/
+@src Civil Aviation Authority: availability of UK registration marks | https://caa.co.uk/Aircraft-register/Registration-marks/Availability-of-UK-marks
+
+@item 3b | RAF and NATO letter designations
+@todo option b: learn the RAF and NATO system of letter designations by aircraft function, and give three examples.
+The letters before an RAF aircraft's mark number tell you its job. A Scouts reference sheet lists them. Some common ones:
+| Letters | Meaning |
+| F | Fighter |
+| FGR | Fighter, ground attack, reconnaissance |
+| GR | Ground attack, reconnaissance |
+| C | Transport |
+| HC | Helicopter cargo |
+| T | Training |
+| W | Weather |
+| MRA | Maritime reconnaissance and attack |
+- Examples from the sheet: the first RAF Hercules was the **C1**, a longer version became the **C3**, and one adapted for weather work was the **W2**.
+- The Harrier **GR7** became the **GR9** after upgrades.
+- The RAF's Typhoon started as the **F Mk2**, an air-to-air fighter, and grew into the multi-role **FGR4**. The Chinook is an **HC** helicopter, such as the HC6.
+!play uk-aspt-codes
+@src Scouts: RAF aircraft designations (reference sheet) | https://prod-cms.scouts.org.uk/media/6457/aviation-designation-raf-aircraft-designations.pdf
+@src Royal Air Force: Typhoon FGR4 | https://raf.mod.uk/aircraft/current-aircraft/typhoon-fgr41/
+@src Royal Air Force: Chinook | https://www.raf.mod.uk/aircraft/current-aircraft/chinook1/
+
+@item 3c | Training aircraft
+@todo option c: name three basic training aircraft used in private flying, and give a short report on one, naming a club and airfield where it's used (a local one if you can).
+- The recognition list includes light aircraft often used for training, such as the **Cessna 150/152**, the **Piper PA-28 Cherokee**, the **Robin DR.400** and the **Grob Tutor**.
+- For your report, find a flying club near you (many have websites that list their aircraft). Say what the aircraft is like: how many seats, high or low wing, one engine or two, and why it suits learners.
+@show
+- Write or present your short report to your leader.
+@src Scouts: Air Spotter activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-spotter/
+
+@section 4 | Test yourself | Requirement 4: six aircraft chosen for you.
+
+@item 4 | Describe six aircraft
+@todo describe the main features you would use to recognise six aircraft chosen by a suitable adult.
+- Use WEFT for each one, out loud: "Low swept wings, two jet engines under the wings, a long slim body, a normal tail. A Boeing 737."
+- Say the one feature that gives it away. The A380 is the only airliner with two full-length decks. The Spitfire has a thin, elliptical (rounded) wing.
+@show
+- Your leader or another adult picks six aircraft. Describe how you'd recognise each one.
+@src Airbus: the A380 | https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380
+@src Imperial War Museums: the evolution of the Supermarine Spitfire | https://www.iwm.org.uk/history/second-world-war/battle-of-britain/the-evolution-of-the-supermarine-spitfire
+@src AeroCorner: aircraft identification, feature by feature | https://aerocorner.com/blog/aircraft-identification/

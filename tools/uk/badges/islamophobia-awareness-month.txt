@@ -1,0 +1,124 @@
+@badge islamophobia-awareness-month | Islamophobia Awareness Month | Learn about Islam and Muslim role models, do acts of kindness, understand bias and help make your Troop and community a place where everyone belongs.
+@icon <path d="M15.5 4.5a7.5 7.5 0 1 0 0 15 6 6 0 1 1 0-15z"/><path d="M17.5 9.5l.7 1.4 1.5.2-1.1 1 .3 1.5-1.4-.7-1.4.7.3-1.5-1.1-1 1.5-.2z"/>
+@version Follows the Islamophobia Awareness Month Blanket Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Learn about Islam, do acts of kindness, explore Muslim role models and stand up to prejudice.
+@official https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/
+@notice **A blanket badge has no set requirements.** The official page gives activity ideas under five themes. You can choose from any or all of them. Your leader decides when you've earned it.
+@intro **What it's for.** The official page says the badge helps to promote understanding, respect and inclusivity in Scouts and the wider community. Scouts made it with support from the Muslim Scout Fellowship, which supports Muslims in Scouts.
+@intro **What Islamophobia means.** The official page describes it as the fear of, hostility towards or hatred against the religion of Islam and against Muslims. Scouts says: "We reject racism and discrimination in all its forms." This badge focuses on one form of prejudice. The same skills, kindness, listening, questioning stereotypes and speaking up, help against every kind.
+@intro **When.** Islamophobia Awareness Month is in November, but you can do these activities at any time of year. Scouts suggests learning about Islam and other faiths all year round, not only in one month.
+@intro **For everyone, of any faith or none.** You don't have to be Muslim to do this badge, and nobody is asked to take part in worship. If you are Muslim, you're welcome to share as much or as little as you like. Nobody should be asked to speak for their whole faith. The official page says the badge can be adapted to suit each young person.
+@source Scouts: Islamophobia Awareness Month Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/ | the five themes, the definition, who made it, when it is
+@source Scouts: Islamophobia Awareness Month, what it is and how to talk about it | https://scouts.org.uk/news/2022/november/islamophobia-awareness-month-what-is-and-how-to-talk-about-islamaphobia | talking about it, not singling people out, what to do if you see it
+@source Scouts: zero tolerance for racism | https://www.scouts.org.uk/news/2025/august/keeping-young-people-safe-with-zero-tolerance-for-racism/ | Scouts rejects racism and discrimination in all its forms
+
+@section 1 | Learn about Islam | The five pillars, a mosque, the call to prayer, and Muslim Scouts.
+
+@item 1 | Learn about Islam
+@todo learn about Islam. The official page suggests learning about the five pillars, visiting a mosque, doing a joint activity with a local Scout Group whose members are mostly Muslim, or listening to the call to prayer (Athaan).
+## The five pillars
+Muslims see these as the five duties at the heart of their faith.
+|Pillar|What it is|
+|Shahadah|The statement of faith|
+|Salah|Five daily prayers, as an act of worship|
+|Zakah|Giving 2.5% of yearly wealth to help others|
+|Sawm|Fasting in daylight hours during the month of Ramadan|
+|Hajj|The pilgrimage to Makkah|
+## Visiting a mosque
+- Your leader arranges the visit and asks the hosts what visitors should do. Everyone removes their shoes, and visitors cover their heads.
+- Muslims face Makkah when they pray, and wash first (wudu). Look for the mihrab, which shows the direction of Makkah.
+- Ask questions. Your hosts will usually be glad to explain.
+## The call to prayer
+The Athaan is the Muslim call to prayer. Listen to a recording with your patrol, then find out what the words mean.
+!play uk-ia-pillars
+@show
+- Do at least one: visit a mosque with your leaders, run a joint activity with a Muslim Scout Group, or learn the five pillars and explain them to your patrol.
+@src Scouts: Islamophobia Awareness Month Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/
+@src Oak National Academy: the five pillars | https://www.thenational.academy/teachers/programmes/religious-education-secondary-ks4-gcse-aqa/units/islam-practices-5081/lessons/the-five-pillars
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+
+@section 2 | Do an act of kindness | Small actions, big change.
+
+@item 2 | Acts of kindness
+@todo do an act of kindness. The official page's ideas: make a good deeds jar, send a card to a loved one, support a food bank, run a litter pick, plant trees or wildflowers, or plan to conserve energy.
+The official page names the theme "Seeds of Change": how small actions add up to big change.
+- **Good deeds jar:** every time someone in the Troop does something kind, write it on a slip and add it to the jar. Read them out at the end of term.
+- **A card:** for a grandparent, a neighbour, or someone who's been through a hard time.
+- **Food bank:** ask a local food bank what it needs most before you collect, and check use-by dates.
+- **Litter pick or planting:** with your leaders, gloves and litter pickers, and the landowner's permission.
+- **Energy:** a plan for switching off lights and devices at your meeting place.
+A Muslim Scout leader, writing for Scouts, says Scouting's values, like care, respect and integrity, overlap with the values they were taught as a Muslim. Zakah, one of the five pillars, is about giving to people in need.
+!play uk-ia-kind
+@show
+- Do one act of kindness with your patrol or Troop, and tell your leader what you did and who it helped.
+@src Scouts: Islamophobia Awareness Month Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/
+@src Scouts: how you can, and why you should, fight Islamophobia | https://scouts.org.uk/news/2021/november/how-you-can-and-why-you-should-fight-islamophobia
+
+@section 3 | Muslim role models | Inventors, history in the UK, Prophets and local people.
+
+@item 3 | Explore Muslim role models
+@todo explore Muslim role models. The official page suggests learning about Muslim inventors, the history of Muslims in the UK, one of the Prophets, or an important Muslim figure in your community.
+## An inventor and scientist
+Ibn al-Haytham was born in Basra around 965 and died in Cairo around 1040. His Book of Optics argued that light enters the eye from outside, when many earlier thinkers believed the eye sent out rays. He worked out the law of reflection and seems to have invented the camera obscura. He insisted that ideas about light had to be tested by experiment.
+## Muslims in UK history
+- The Shah Jahan Mosque in Woking was built in 1888 to 1889. Historic England lists it as the first purpose-built mosque in Britain and northern Europe.
+- In the 2021 Census, 3.9 million people in England and Wales said they were Muslim, 6.5% of the population.
+## The Prophets
+Muslims trace Islam back to Adam and see Muhammad as the final Prophet. Ask a Muslim leader or teacher to tell you about one, and how Muslims remember them. RE guidance asks people not to show the Prophet Muhammad or his Companions in drama or pictures, so tell the story in words.
+## Someone local
+Is there a Muslim doctor, teacher, sports coach, volunteer or business owner who makes a difference where you live? Your leader could invite them to talk to the Troop.
+!play uk-ia-haytham
+@show
+- Find out about one Muslim role model and share their story with your patrol: a poster, a short talk, or a pinhole camera demonstration for Ibn al-Haytham.
+@src Linda Hall Library: Ibn al-Haytham | https://www.lindahall.org/about/news/scientist-of-the-day/ibn-al-haytham/
+@src Historic England: Shah Jahan Mosque, Woking | https://historicengland.org.uk/listing/the-list/list-entry/1264438
+@src ONS: Religion, England and Wales, Census 2021 | https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021
+@src RE Today: beginner's guides to religion and belief | https://resources.leicestershire.gov.uk/sites/resource/files/field/pdf/2022/2/7/beginners-guides-to-religions-beliefs-dos-and-donts-2016.pdf
+
+@section 4 | Bias and discrimination | Myths, stereotypes and how prejudice shows up.
+
+@item 4 | Understand bias
+@todo learn about bias and discrimination. The official page suggests exploring common myths about Islam and Muslims, inviting a member of the Muslim community, like a local sheikh or imam, to visit, doing a game or activity about inclusivity, or exploring how Islamophobia can show up in society.
+## Stereotypes and myths
+- **Muslims aren't all the same.** They come from many ethnicities, cultures and languages, and think about many things differently.
+- **Religion isn't race.** Scouts points out that Sikh people are sometimes mistaken for Muslims because of their turbans, and non-Muslim Asian people have been assumed to be Muslim because of their skin colour.
+- **One person isn't everyone.** Judging over a billion people by one person, one story or one news report is a stereotype.
+## How it can show up
+Scouts describes visible forms, like threats, damage to property and harassment, and less visible ones, like stereotyping, leaving people out and treating them differently.
+## Good questions, and unkind ones
+- Asking respectfully about someone's faith helps everyone learn.
+- Personal comments are unkind, like remarks about someone's weight while they're fasting.
+- Don't single out a Muslim Scout to answer for all Muslims.
+!play uk-ia-myths
+@show
+- Do at least one: meet a member of the Muslim community with your Troop, run an inclusivity game, or talk with your patrol about stereotypes and where they come from.
+@src Scouts: Islamophobia Awareness Month, what it is and how to talk about it | https://scouts.org.uk/news/2022/november/islamophobia-awareness-month-what-is-and-how-to-talk-about-islamaphobia
+@src Scouts: how you can, and why you should, fight Islamophobia | https://scouts.org.uk/news/2021/november/how-you-can-and-why-you-should-fight-islamophobia
+@src Scouts: Islamophobia Awareness Month Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/
+
+@section 5 | Inspire change | Raise awareness and take small actions.
+
+@item 5 | Inspire change
+@todo inspire change. The official page suggests raising awareness of Islamophobia Awareness Month, for example with a blog or video, thinking of small actions you can take to help tackle Islamophobia, or running a game or activity about inclusivity for another group.
+## Small actions that help
+- Get to know people who are different from you, and listen to their experiences.
+- Notice stereotypes, in your own thinking too, and question them.
+- Include people: make sure there's food everyone can eat and that plans don't clash with important festivals like Eid.
+- Speak up when you hear unkind jokes or comments, if it's safe to do so.
+## If you see or hear prejudice
+- If it's safe, say it's not OK, and check the person targeted is all right.
+- Tell your leader or another adult you trust. Scouts leaders are asked to act on it quickly.
+!911 if someone is in danger or a crime is happening right now.
+- Hate crime can also be reported to the police. GOV.UK lists where to report it and find support.
+## Raising awareness
+- A blog, video or poster must follow your leader's online safety rules: first names only, and no photos of others without permission.
+- Run an inclusivity game for another section, like Cubs or Beavers.
+!play uk-ia-speak
+@show
+- Do at least one: make a blog, poster or video (with your leader's OK), run an inclusivity game for another group, or plan and carry out a small action with your patrol.
+@src Scouts: Islamophobia Awareness Month Blanket Badge | https://www.scouts.org.uk/scouts/activity-badges/islamophobia-awareness-month-blanket-badge/
+@src Scouts: Islamophobia Awareness Month, what it is and how to talk about it | https://scouts.org.uk/news/2022/november/islamophobia-awareness-month-what-is-and-how-to-talk-about-islamaphobia
+@src Scouts: how you can, and why you should, fight Islamophobia | https://scouts.org.uk/news/2021/november/how-you-can-and-why-you-should-fight-islamophobia
+@src GOV.UK: religious and racially motivated hate crime, where to report it | https://www.gov.uk/guidance/religious-and-racially-motivated-hate-crime-where-to-report-it-and-find-victim-support

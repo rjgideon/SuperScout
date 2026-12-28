@@ -1,0 +1,151 @@
+@badge activity-centre-service | Activity Centre Service | Spend at least five days helping the warden or manager of a permanent Scout campsite or activity centre, learn the kit and the jobs that keep a site running, and share your ideas to make it better.
+@icon <path d="M3 20h18"/><path d="M6 20l5-9 5 9"/><path d="M17 20V8l4-2v14"/><path d="M14.5 6.5l1.5-1.5 2 2-1.5 1.5z"/>
+@version Follows the Activity Centre Service badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills outdoors
+@card Work five days at a Scout campsite or activity centre, learn its kit and jobs, and suggest improvements.
+@official https://www.scouts.org.uk/scouts/activity-badges/activity-centre-service/
+@notice **What reading can't do for you.** The badge is five or more days of real work at a campsite or activity centre, alongside its warden or manager. Your leader and the site will plan what you do and keep you safe.
+@intro **Four parts.** Work at least five days helping the warden or manager, learn to use and look after three pieces of the site's equipment, explain four of the site's jobs, and talk about how a campsite could be improved.
+@intro **Where?** A permanent District, County or National Scout campsite, or another activity centre like it. The five days don't have to be in a row. Ask your leader which sites near you welcome young volunteers.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person. There are plenty of jobs on a site, from the shop and the office to the woods and the water.
+
+@section 1 | Five days on site | Helping the warden or manager.
+
+@item 1 | Work at least five days at a campsite or centre
+@todo help the warden or manager and work for at least five days at a permanent Scout campsite or a similar activity centre.
+## The kinds of jobs you might do
+- Welcoming groups and showing them their pitch or building.
+- Checking and cleaning toilets and shower blocks.
+- Emptying bins and sorting recycling.
+- Clearing paths, ditches and drains, or cutting back brambles.
+- Checking, repairing and putting away activity equipment.
+- Helping run an activity, under the instructor's direction.
+## Working safely
+- Do only the jobs you've been shown and are allowed to do. Some tools and machines are for trained adults only.
+- Wear the gloves, boots and other kit you're given.
+- Wash your hands with soap and water for about 20 seconds after cleaning, emptying bins or handling rubbish, and before you eat.
+- Keep a simple diary: date, hours, what you did, what you learned.
+!play uk-acs-jobs
+@show
+- Work at least five days on site, with the warden or manager signing off each day in your diary.
+@src NHS: the best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+
+@section 2 | Equipment | Three pieces of kit you can use and look after.
+
+@item 2 | Use and maintain three pieces of equipment
+@todo explain and show how to use three pieces of equipment you've used in your work at the centre, and show or talk about how you look after them.
+Pick kit you actually used. For each one, be ready to explain:
+|Question|Example: a camping stove|
+|What's it for?|Cooking at a pitch or in a kitchen shelter|
+|How do you use it safely?|Only outdoors or in a ventilated shelter, never in a tent. Check the hose and connection first|
+|How do you check it?|Look for damage, leaks and missing parts before it goes out|
+|How do you look after it?|Clean it, dry it, report faults, store it in the right place|
+Other ideas: a wheelbarrow, rakes and tools for path work, a pressure washer (only if you're trained), climbing helmets and harnesses, buoyancy aids, tents for hire, or the site's radios.
+- Many centres keep a log for each item, especially safety kit. Ask to see it.
+- If something's damaged, take it out of use, label it and tell the warden. Never hand out broken kit.
+!play uk-acs-kit
+@show
+- Demonstrate three pieces of equipment to your leader or the warden: how they're used, checked and looked after.
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+
+@section 3 | Running a site | Choose four topics.
+
+@item 3a | Choose four topics to explain or show
+@todo choose four of these to explain, and show if you can: computers in campsite management; caring for campers while respecting wildlife; frozen and burst pipes; drainage and clear ditches; rubbish and recycling; clean toilets; unblocking a drain; using and looking after equipment for one activity; other important jobs the warden points out.
+!play uk-acs-pick
+@discuss which four you'll pick, and which you saw happening during your days on site.
+
+@item 3b | Computers in campsite management
+@todo find out how the site uses computers.
+- Bookings: which groups are coming, when, and where they're staying.
+- Payments, invoices and emails to groups.
+- Records: equipment checks, safety logs and accidents.
+- Maps and plans of pitches, buildings and water pipes.
+- Ask the warden which system they use, and what would happen if it stopped working.
+
+@item 3c | Campers and wildlife
+@todo explain how a site looks after campers' needs while respecting wildlife.
+- Keep paths marked so people stay on them.
+- Give wildlife space, and keep away from nesting birds.
+- No fires or barbecues except where the site allows them.
+- Take litter home or put it in the right bin. Litter harms animals.
+- Leave wild areas, hedges and log piles for wildlife.
+@src GOV.UK: The Countryside Code, advice for visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 3d | Frozen and burst pipes
+@todo explain how to stop pipes freezing and what to do if a pipe above ground bursts or leaks.
+## Preventing frozen pipes
+- Lag (insulate) pipes in cold, exposed places like outbuildings and lofts.
+- Keep heating on low in buildings in cold weather, even when they're empty.
+- Know where the stop tap is before you need it.
+## Thawing a frozen pipe
+!never use a naked flame or blowtorch to thaw a pipe. It can damage the pipe and start a fire.
+- Thaw it slowly with hot water bottles or towels soaked in hot water.
+## If a pipe bursts
+1. Turn off the water at the stop tap.
+2. If water is near electrics, don't touch them. Get an adult to switch off at the fuse box.
+3. Open taps to drain the system, and catch and mop up the water.
+4. Tell the warden. They'll call a plumber.
+!play uk-acs-pipe
+@src Met Office: what to do about frozen or burst pipes | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/frozen-or-burst-pipes
+
+@item 3e | Drainage and clear ditches
+@todo explain why good drainage and clear ditches matter on a campsite.
+- Rain has to go somewhere. If ditches and drains are blocked, water sits on pitches and paths.
+- Waterlogged pitches flood tents and turn grass to mud that takes weeks to recover.
+- Blocked ditches can overflow onto paths, roads and buildings.
+- Clearing leaves, branches and silt from ditches before winter keeps the water moving. Ask the warden where the site's ditches run.
+
+@item 3f | Rubbish and recycling
+@todo explain how to get rid of rubbish and recycle wherever possible.
+- Separate recycling, food waste and general rubbish as the site's bins show. Rules differ by council.
+- Rinse tins and bottles so they don't attract wasps.
+- Tie bin bags and keep lids shut, so animals don't get in.
+- Never put paint, oil or medicine down a drain.
+@src Severn Trent: blocked drains | https://www.stwater.co.uk/my-supply/wastewater/blocked-drains/
+
+@item 3g | Clean toilets
+@todo explain why clean toilets matter.
+- Germs from toilets spread on hands, taps and door handles, and cause tummy bugs that can sweep through a camp.
+- Soap, water and paper towels must always be stocked, so everyone can wash for about 20 seconds.
+- Clean toilets are part of a good welcome. People notice.
+- Wear gloves to clean, use the products as the label says, and never mix bleach with other cleaners, as it can make toxic gas.
+@src NHS: the best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+@src Which?: how to unblock a sink (bleach safety) | https://www.which.co.uk/news/article/how-to-unblock-a-sink-a7aDE8S5nR3T
+
+@item 3h | Unblock a drain
+@todo explain, and show if you can, how to unblock a drain.
+Most blockages come from things that shouldn't go down drains: wet wipes, sanitary products, cooking fat and oil.
+1. Make sure there's enough water in the sink to cover the plunger cup, then plunge firmly a few times.
+2. If that doesn't work, put a bucket under the trap (the U-bend), unscrew it, clear it out and screw it back tightly. Check for leaks.
+3. Use chemical unblockers only with an adult, wearing gloves, and only as the label says.
+4. If it's still blocked, or it's an outside drain or sewer, the warden calls a drainage company or the water company.
+## Preventing blockages
+- Scrape plates into the bin before washing up.
+- Let cooking fat cool, then put it in the bin, not the sink.
+- Only toilet paper goes down the toilet.
+!play uk-acs-drain
+@show
+- With the warden, clear a blocked sink with a plunger or by cleaning the trap.
+@src Which?: how to unblock a sink | https://www.which.co.uk/news/article/how-to-unblock-a-sink-a7aDE8S5nR3T
+@src Severn Trent: blocked drains | https://www.stwater.co.uk/my-supply/wastewater/blocked-drains/
+
+@item 3i | Activity equipment, or other jobs
+@todo either explain how to use and look after the equipment for an activity you know well, or talk about other important jobs the warden showed you.
+- An activity: for example, checking climbing helmets for cracks, rinsing and drying buoyancy aids, or counting and checking archery arrows. Follow the instructor's checklist.
+- Other jobs: fire checks, first aid kit checks, opening and locking up, or meeting a group when they arrive.
+@show
+- Show your leader or the warden how you check and look after the kit for one activity.
+
+@section 4 | Make it better | Your ideas for a campsite.
+
+@item 4 | Suggest improvements
+@todo talk about improvements you'd like to see at a permanent campsite, either the one you worked at or another you know well.
+- Think as a camper: what would make a visit better? Better signs, a covered cooking area, more accessible toilets, a new activity?
+- Think as the warden: what would save time or money, or help nature? Water butts, solar lights, a wildlife area, better recycling?
+- Think about everyone: could someone using a wheelchair, someone with a sensory need, or a group with younger children use the site easily?
+- For each idea, say who it helps, roughly what it would need, and whether a Scout team could help make it happen.
+!play uk-acs-better
+@show
+- Talk with your leader or the warden about two or three improvements, and why they matter.

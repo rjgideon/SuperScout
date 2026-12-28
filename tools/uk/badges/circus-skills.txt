@@ -1,0 +1,93 @@
+@badge circus-skills | Circus Skills | Learn two circus skills from different groups with an experienced guide, perform them for an audience, find out about circus life and watch two shows.
+@icon <path d="M3 20h18"/><path d="M5 20V10l7-6 7 6v10"/><path d="M12 4v16"/><path d="M5 10h14"/><circle cx="8.5" cy="15" r="1.2"/><circle cx="15.5" cy="15" r="1.2"/>
+@version Follows the Circus Skills activity badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative active
+@card Two circus skills from different groups, a show for an audience, circus life, and two performances to watch.
+@official https://www.scouts.org.uk/scouts/activity-badges/circus-skills/
+@notice **What reading can't do for you.** You learn the skills by practising, with someone experienced guiding you, and you perform them in front of real people. Aerial and acrobatic skills, like trapeze or tumbling, are only ever learned with a qualified circus teacher, on proper equipment and mats.
+@intro **Pick two skills from two different groups.** Juggling and diabolo would work (juggling and manipulative), but two kinds of juggling wouldn't.
+@intro **Adapting it.** The official page says requirements can be adapted to suit each young person's abilities. There's a circus skill for almost everyone; talk with your leader about what suits you.
+
+@section 1 | Choose two skills | From two different groups.
+
+@item 1 | Select your two skills
+@todo choose two skills from the table, each from a different group.
+| Group | Examples on the badge page |
+| Aerial | trapeze, roman rings, aerial ladder, aerial rope, wire walking |
+| Balance | trick-cycling, stilts, ladder, tightrope, wire walking, perch, roller bolo |
+| Manipulative | cigar boxes, club swinging, devil sticks, diablo |
+| Ground | handstands, tumbling, acrobatics |
+| Clowning | make-up, costume |
+| Juggling | with three or more objects |
+| Spinning | yo-yo, poi, rhythmic gymnastics ribbon, spinning plates |
+> The layout of the table on the official page is hard to read, so check with your leader which group a skill belongs to if you're unsure.
+## Good first choices
+- Skills you can practise at home with simple kit: juggling, diabolo, devil sticks, poi, yo-yo, spinning plates, clowning.
+- Skills that need a teacher, proper equipment and safety mats from the start: anything aerial, tightrope, wire walking, tumbling and acrobatics.
+!play uk-cs-groups
+!play uk-cs-pick
+@src Scouts: Circus Skills activity badge | https://www.scouts.org.uk/scouts/activity-badges/circus-skills/
+
+@section 2 | Practise | Keep going, with someone experienced guiding you.
+
+@item 2 | Keep working and show some achievement
+@todo keep putting effort into your two skills and show what you've achieved, with someone experienced guiding you throughout.
+## Who can guide you
+A circus school or youth circus, a club, or someone experienced in that skill. Ask your leader to help find one.
+## Practising safely
+- Wear comfortable clothes you can move in, like leggings or tracksuit bottoms and a T-shirt. Avoid jeans, skirts and very baggy clothes, and take off jewellery and watches.
+- For aerial work, a circus school advises clothes that cover your arms and legs.
+- Tell your teacher about any illness or injury that training could make worse.
+- Follow every safety instruction your teacher gives.
+## Showing achievement
+- Set a goal for each skill, like "juggle 20 catches in a row" or "walk 10 steps on stilts".
+- Keep a practice diary and film yourself now and then, so you can see the change.
+@show
+- Practise both skills regularly with your guide, and show your leader what you can do now compared with when you started.
+@src National Centre for Circus Arts: youth programme information | https://www.nationalcircus.org.uk/youth-programme-information/
+@src National Centre for Circus Arts: health and safety | https://www.nationalcircus.org.uk/?p=2454
+
+@section 3 | Perform | Your two skills, in front of an audience.
+
+@item 3 | Demonstrate both skills to an audience
+@todo show your two skills in front of an audience.
+- Your audience could be your Troop, a Group show, a family evening or a school event.
+- Plan a short routine: a start that grabs attention, a few of your best moves, and a clear finish with a bow.
+- Practise the routine all the way through, including what you'll do if you drop something (smile, pick it up, carry on).
+- Check the space: enough room, a clear floor, nobody too close.
+!play uk-cs-show
+@show
+1. Plan a short routine for each skill.
+2. Rehearse it in front of a friend or family member.
+3. Perform both skills for an audience.
+@src Scouts: Circus Skills activity badge | https://www.scouts.org.uk/scouts/activity-badges/circus-skills/
+
+@section 4 | Circus life | Find out, then talk about it.
+
+@item 4 | Find out about circus life
+@todo find out about circus life and talk about it with an adult.
+## A little history (from the V&A)
+- **1768:** Philip Astley, an ex-cavalryman, and his wife Patty set up a riding school in London. Astley is often called the father of the modern circus.
+- **The ring:** Astley worked out that the best size for a circus ring is 42 feet (about 13 metres) across, which helped riders balance standing on a galloping horse.
+- **Touring:** in the 1800s there were hundreds of circuses in Britain. Early touring shows were often family businesses, with performers taking several jobs. Railways later let big circuses tour with whole trainloads of equipment.
+- **Changing attitudes:** from the 1960s and 70s, people began to question using animals in circuses. In England, the Wild Animals in Circuses Act 2019 means wild animals can't be shown or used in performances in travelling circuses.
+- **Modern circus:** Britain's first circus school opened in 1983, and the National Centre for Circus Arts opened in London in 1989. Newer companies reinterpret the traditional skills in modern ways.
+## Questions to explore
+- What is daily life like for performers who travel: school, training, living on the road?
+- Who works behind the scenes: riggers, costume makers, lighting crews?
+- Why have audiences' views on animal acts changed?
+!play uk-cs-history
+@discuss with an adult what you'd enjoy, and find hard, about living and working in a touring circus.
+@src V&A: the story of circus | https://vam.ac.uk/articles/the-story-of-circus
+@src GOV.UK: travelling circuses, wild animal performance and exhibition | https://www.gov.uk/guidance/travelling-circuses-wild-animal-performance-and-exhibition
+
+@section 5 | Watch | Two circus or street performances.
+
+@item 5 | Watch two performances
+@todo watch at least two circus or street performance events and talk about what you saw.
+- Live shows are best. Street performers at festivals and in town centres are street performance too. Ask your leader whether a filmed show can count.
+- After each, note: which skills you saw, what impressed you, how the performers kept the audience's attention, and anything you'd try in your own routine.
+@show
+- Watch two performances, then talk to your leader about what you saw.
+@src Scouts: Circus Skills activity badge | https://www.scouts.org.uk/scouts/activity-badges/circus-skills/

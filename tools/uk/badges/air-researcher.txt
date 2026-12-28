@@ -1,0 +1,62 @@
+@badge air-researcher | Air Researcher | Dig into a piece of flying history, visit somewhere connected to it, make a model and present what you found. Or take the aircraft recognition option.
+@icon <path d="M4 18h16"/><path d="M6 15l3-6h6l3 6z"/><path d="M12 9V5"/><circle cx="12" cy="4" r="1"/><path d="M9 15v3M15 15v3"/>
+@version Follows the Air Researcher activity badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem creative
+@card Balloons, airships, engines or a famous aircraft: research it, visit it, model it and tell your Troop.
+@official https://www.scouts.org.uk/scouts/activity-badges/air-researcher/
+@notice **This badge has changed.** The official page says Air Researcher has been merged with Air Spotter, so you now choose one of two options: research (option 1) or aircraft recognition (option 2). If you started on the old requirements, you can keep going until June 2027.
+@intro **Pick the option that suits you.** Option 1 is a research project: one piece of flying history, a visit, a model and a presentation. Option 2 is the aircraft recognition work from the Air Spotter badge.
+@intro **Everyone can do this badge.** The official page says requirements can be adapted to suit each young person's abilities. Talk to your leader.
+
+@section 1 | Option 1: research | Pick a subject, visit, model and present.
+
+@item 1a | Research a piece of flying history
+@todo for option 1, research one historical part of flight and share what you find with the Troop.
+The official page suggests subjects like these:
+- **How flight developed** over a period you agree with your leader.
+- **Balloons or airships.**
+- **A type of aero engine**, such as piston engines with propellers, or jet engines.
+- **How one aircraft type developed**, such as the Spitfire.
+## A few dates to start you off
+| Year | What happened |
+| 1783 | The Montgolfier brothers' hot air balloon, in France |
+| 1903 | The Wright brothers make the first powered, controlled aeroplane flight |
+| 1949 | The de Havilland Comet, the world's first commercial jet airliner, first flies |
+## Research like a pro
+- Use more than one source, and note where each fact came from.
+- Museums, the RAF and the Civil Aviation Authority have good learning pages. Check websites against each other.
+- Keep your notes in your own words. Copy only short quotes, and say who said them.
+!play uk-ares-time
+!play uk-ares-source
+@src Scouts: Air Researcher activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-researcher/
+@src Civil Aviation Authority: aviation timeline | https://stem.caa.co.uk/aviation-timeline/
+
+@item 1b | Visit a place of interest
+@todo for option 1, visit at least one place linked to your subject, such as a museum, an air display or an aeronautics factory.
+- Aviation museums often have the real aircraft, engines and archives. Plan your questions before you go.
+- Take notes and photos (where allowed) of things that help your project.
+- Go with your leader, or a parent or carer.
+@show
+- Visit a museum, air display or factory linked to your subject, and bring back notes or photos for your presentation.
+@src Scouts: Air Researcher activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-researcher/
+
+@item 1c | Present it, with a model
+@todo for option 1, present what you found out, including a model you made based on your subject, with diagrams and pictures where you can.
+- The model can be a kit, card, balsa or a 3D print. It just needs to be connected to your subject.
+- A good presentation has a clear start (what you looked at), middle (what you found) and end (what surprised you most).
+- Label your diagrams. Say where your pictures came from.
+!play uk-ares-talk
+@show
+- Make a model based on your subject.
+- Give your presentation to your Troop, with your model, diagrams and pictures.
+- Practise it out loud once at home first, and time it.
+@src Scouts: Air Researcher activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-researcher/
+
+@section 2 | Option 2: aircraft recognition | The Air Spotter work.
+
+@item 2 | Aircraft recognition
+@todo for option 2: learn to recognise 38 of the 50 aircraft on The Scout Association's Aircraft Recognition List, photograph or collect pictures of 10 types or spend an hour at a viewing area, do one of the markings, designations or training aircraft tasks, and describe six aircraft an adult picks.
+These are the same tasks as the Air Spotter badge. Use the [Air Spotter guide](air-spotter.html) for all of it: the WEFT method, spotting logs, RAF designations and more.
+@src Scouts: Air Researcher activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-researcher/
+@src Scouts: Air Spotter activity badge | https://www.scouts.org.uk/scouts/activity-badges/air-spotter/

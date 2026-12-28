@@ -1,0 +1,197 @@
+@badge angler | Angler | Go fishing safely and legally: water safety, the right licence, where fish live, stopping invasive species, tackle, knots and casting, and handling a fish so it swims away healthy.
+@icon <path d="M15 3v9a4 4 0 01-8 0v-1"/><path d="M7 11l-2 2"/><circle cx="15" cy="3" r="0.5"/><path d="M3 20c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/>
+@version Follows the Angler badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group outdoors skills
+@card Stay safe by the water, fish legally, tie three knots, cast to a target and return a fish unharmed.
+@official https://www.scouts.org.uk/scouts/activity-badges/angler/
+@notice **What reading can't do for you.** The fishing trips, the knots, the casting and the fish handling all happen at the water with an experienced angler or your leader. Follow the fishery's rules and your leader's plan.
+@intro **Nine parts, one big one.** Most of the badge is knowing how to fish safely and legally. The part that takes longest is going fishing at least four times, at two different places, and keeping notes each time.
+@intro **The licence.** If you're 13 or older and fishing in freshwater in England or Wales, you need a rod fishing licence. For ages 13 to 16 it's free. Under 13s don't need one. Scotland and Northern Ireland have different rules, so check before you go.
+@intro **Fish welfare comes first.** The official page says so in its tips. Every fish you catch should go back in the water in good condition, quickly.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person.
+
+@section 1 | Water safety | Bank, shore and boat.
+
+@item 1 | Safety rules for fishing
+@todo learn the water safety rules and the precautions to take when fishing from a bank, from the shore or from a boat.
+## On a river or lake bank
+- Water can rise quickly after rain, and it can be deeper than it looks. Silt on the bottom can be deeper than you think, so don't wade.
+- Banks can be undercut and crumble, especially near trees and deep water. Check your spot every visit: a bank that was safe last time may not be now.
+- Wear sturdy shoes, dress for the weather, and pack a change of clothes in case you get wet.
+- Use a landing net, so you never lean out over the water to lift a fish.
+- Tell someone where you're going and when you'll be back. Carry a charged phone and check you have a signal.
+## Overhead power lines
+!never fish, set up or carry a rod near overhead power lines. Electricity can jump across a gap, and carbon and metal rods conduct it.
+- Look up before you set up. National Grid's advice is to keep rods and poles at least **6 metres** from overhead lines.
+- Carry rods and poles flat, parallel to the ground, and put them together at the water's edge.
+- If line gets caught in power lines, leave it. Report it to the electricity network on **105**.
+## Weather
+- Check the forecast first. Heavy rain makes rivers rise fast and banks slippery.
+- In a thunderstorm, stop fishing, lay your rod on the ground and move to a safe place.
+## On the shore or in a boat
+- At the sea, check the tide times first and watch out on slippery rocks and seaweed.
+- The RNLI's advice to sea anglers is to wear a lifejacket and carry more than one way to call for help.
+- Only fish from a boat with an experienced adult, wearing the buoyancy aid or lifejacket you're given.
+!911 if someone falls in and is in trouble, and ask for the Coastguard at the coast. Don't go in after them: reach with a landing net or throw something that floats.
+!play uk-ang-safe
+@discuss a fishing spot you know. What would you check before you set up there?
+@src Angling Trust: health and safety guidance (freshwater) | https://anglingtrust.net/wp-content/uploads/2024/06/Health-Safety-Guidance-Freshwater-240610.pdf
+@src Canal & River Trust: water safety for anglers | https://canalrivertrust.org.uk/enjoy-the-waterways/safety-on-our-waterways/water-safety-for-anglers
+@src National Grid: angling safety | https://customer.nationalgrid.co.uk/advice-and-guidance/staying-safe/angling-safety
+@src RNLI: angling safety | https://rnli.org/safety/choose-your-activity/angling
+
+@section 2 | Fishing legally | The Countryside Code, licences and permission.
+
+@item 2 | Where and how to fish legally
+@todo understand how anglers follow the Countryside Code, and where and how to fish within the law.
+## Three things you need
+|What|Why|
+|A rod fishing licence (England and Wales)|Needed from age 13 for freshwater fish, salmon, trout, smelt and eel. Free for ages 13 to 16. Fishing without one can mean a fine of up to £2,500|
+|Permission from whoever owns the fishing|Usually a day ticket or a club permit. A licence alone doesn't let you fish anywhere|
+|The local rules (byelaws)|They can set what you can catch, how and when|
+## The close season
+In England, the coarse fish close season on rivers, streams and drains runs from **15 March to 15 June**, while fish are spawning. It also applies on some stillwaters and canals. Check the local byelaws and the fishery's own rules before you go.
+## The Countryside Code for anglers
+- Leave gates as you find them and use stiles and gates, not hedges and fences.
+- Keep to paths to reach your spot, and don't block gateways when you park.
+- Take all your litter home, including bits of line and hooks. Line left on the bank can trap birds and animals.
+- Give wildlife space, and don't disturb nesting birds.
+- Keep dogs under control and on a lead near livestock.
+!play uk-ang-legal
+@q You're 12. Your friend is 14. Who needs a licence to fish a canal in England?
+@a Only your friend, and theirs is free as a junior licence. You both still need the fishery's permission.
+@src GOV.UK: when you need a rod fishing licence | https://www.gov.uk/fishing-licences/when-you-need-licence
+@src GOV.UK: freshwater rod fishing rules, close seasons | https://www.gov.uk/freshwater-rod-fishing-rules/close-seasons
+@src Environment Agency blog: why the close season matters | https://environmentagency.blog.gov.uk/2025/03/14/helping-our-fish-to-thrive-why-the-close-season-is-so-important
+@src GOV.UK: The Countryside Code, advice for visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 3 | Where fish live | Different species, different homes.
+
+@item 3 | Fish and their habitats
+@todo explain how different species of fish live in different habitats.
+Fish choose water that gives them the oxygen, food and cover they need. Knowing that tells you where to fish.
+|Fish|Where it lives|What it eats|
+|Grayling|Cool, clean, fast-flowing rivers and streams|Shrimps, midge and caddis larvae|
+|Barbel|Well-oxygenated rivers, fast stretches with gravel bottoms|Larvae, worms, snails and small fish from the riverbed|
+|Brown trout|Streams, rivers, lakes and canals, and the sea|Caddis flies and their larvae, small fish, and insects at the surface|
+|Roach|Canals, lakes, big ponds and slow rivers|Insect larvae, snails and small crustaceans|
+|Bream|Canals, reservoirs, pools and slow rivers, in big groups|Bloodworms, midge larvae and tiny mussels from the bottom|
+|Carp|Weedy ponds, gravel pits, lakes and most canals, near reeds and overhanging plants|Water fleas, larvae, worms, snails and mussels|
+- Fast water holds more oxygen, so fish like grayling and barbel live there.
+- Slow and still water warms up and grows weed, which suits roach, bream and carp.
+- A fish that feeds on the bottom is caught with bait on or near the bottom. One that feeds at the surface can be caught with a floating fly or bait.
+!play uk-ang-home
+@src Canal & River Trust: grayling | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/grayling
+@src Canal & River Trust: barbel | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/barbel
+@src Canal & River Trust: brown trout | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/brown-trout
+@src Canal & River Trust: roach | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/roach
+@src Canal & River Trust: bream | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/bream
+@src Canal & River Trust: carp | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/carp
+
+@section 4 | Invasive species | Check, clean, dry.
+
+@item 4 | Stop invasive species spreading
+@todo learn about invasive species, and check, clean and dry your kit so you don't spread them.
+Invasive species are plants and animals brought from elsewhere that spread and harm the wildlife already living there. Killer shrimp and floating pennywort are two that anglers in Great Britain are asked to watch for. Tiny bits of them can hitch a ride on wet nets, boots and bait tubs.
+1. **Check** your kit when you leave the water. Pick off mud, plants and animals, and leave them at that water.
+2. **Clean** everything as soon as you can, especially nets, waders and damp corners. Use hot water if you can.
+3. **Dry** your kit for as long as possible before you use it somewhere else. Some invasive plants and animals can live for two weeks in damp kit.
+!play uk-ang-ccd
+@show
+- After each fishing trip, check, clean and dry your net, boots and tackle, and tell your leader what you did.
+@src GB Non-native Species Secretariat: Check Clean Dry for anglers | https://nonnativespecies.org/what-can-i-do/check-clean-dry/anglers
+
+@section 5 | Hygiene | Stay well after a day by the water.
+
+@item 5 | Basic hygiene when fishing
+@todo learn the basic hygiene precautions to take when fishing.
+Rivers, canals and lakes can carry germs from animal urine, including the one that causes leptospirosis (sometimes called Weil's disease). It gets in through your mouth, eyes or a cut.
+- Cover cuts and grazes with waterproof plasters before you fish.
+- Wash your hands with soap and water, or use hand gel, before you eat and after fishing.
+- Never put wet line, bait or your fingers in your mouth. Don't drink river or lake water.
+- If you fall in, keep your mouth shut and shower as soon as you can.
+- See a GP if you've been near the water and get a high temperature, headache, aches, sickness or red eyes in the next few weeks, and say you've been fishing.
+@src NHS: leptospirosis | https://www.nhs.uk/conditions/leptospirosis/
+@src Angling Trust: health and safety guidance (freshwater) | https://anglingtrust.net/wp-content/uploads/2024/06/Health-Safety-Guidance-Freshwater-240610.pdf
+
+@section 6 | Go fishing | Four trips, two places, good notes.
+
+@item 6 | Fish at least four times in two places
+@todo go fishing at least four times, in at least two different places, and keep notes each time.
+Write the same things down every trip, so you can compare them:
+|Date and place|Fish caught|Species and size|Method, tackle and bait|Weather and water|
+|Sat 12 Apr, canal|3|Roach about 15 cm, perch about 12 cm|Float, size 18 hook, maggots|Cloudy, mild. Water clear, slow|
+|Sun 4 May, lake|0|None|Feeder, sweetcorn|Windy and bright. Water coloured|
+- Write it up the same day while you remember.
+- A blank day still counts. Note what you tried, and what you'd change.
+- Measure fish quickly on a mat or a wet measure, or estimate. Don't keep a fish out of the water just to write notes.
+@show
+- Go fishing at least four times, at two or more different waters, with an experienced adult.
+- Keep your log for every trip and show it to your leader.
+@discuss what your notes tell you. Did the weather or bait make a difference?
+@src Scouts: Angler activity badge | https://www.scouts.org.uk/scouts/activity-badges/angler/
+
+@section 7 | Tackle and knots | The right kit for the water you're fishing.
+
+@item 7 | Choose equipment and tie three knots
+@todo choose the right equipment and method for where you'll fish: put together a rod, reel or pole, choose the bait, lure or fly, and tie at least three knots for your method.
+## Matching kit to the water
+|Where|A common method|Bait|
+|Canal or small pond|Pole or a short float rod|Maggots, small worms, bread|
+|Lake for bigger fish|Feeder or leger rod on the bottom|Sweetcorn, pellets, worms|
+|Fast river for trout or grayling|Fly rod|Flies that copy insects|
+|Pike or perch|Spinning rod|Lures|
+## Putting it together
+- Fit the rod sections together straight, with the rings lined up.
+- Clip the reel on firmly, then thread the line through every ring.
+- Check the drag (the setting that lets line slip under pressure) before you start.
+## Knots
+The Scouts' own angling knots activity lists knots like these. Learn at least three:
+- **Improved clinch knot:** ties line to a hook, lure or swivel.
+- **Palomar knot:** another strong knot for a hook.
+- **Blood knot:** joins two lines of similar thickness.
+- **Uni knot:** joins line, ties loops and attaches hooks.
+- **Arbor knot:** ties line onto the reel's spool.
+Wet the knot before you pull it tight, so the line doesn't burn and weaken. Trim the end, but not too close.
+!play uk-ang-knot
+@show
+- Assemble your rod and reel (or pole) in front of your leader or an experienced angler, choose the bait for the water, and tie three knots.
+- Practise knots at home with old line and a large hook with the point cut off or covered.
+!never leave hooks lying around. Keep them in a box, and cover the point when you're not fishing.
+@src Scouts: Knot your average angler | https://scouts.org.uk/activities/knot-your-average-angler
+
+@section 8 | Casting | Into the target, safely.
+
+@item 8 | Cast accurately to a target
+@todo show you can cast accurately into a target area at a sensible distance for your equipment.
+- **Look behind and above** before every cast: no people, trees or power lines.
+- Shout a warning if anyone is near.
+- For an overhead cast, bring the rod back to about one o'clock, then forward, letting go of the line as the rod points at the target.
+- Stop the line as the bait reaches the spot, so it lands softly.
+- Practise on grass with a weight but no hook, aiming at a hoop or bucket. Move it further away as you improve.
+@show
+- Cast into a target area your leader or instructor sets, several times in a row.
+- Practise on a field with a practice weight and no hook.
+@src Angling Trust: health and safety guidance (freshwater) | https://anglingtrust.net/wp-content/uploads/2024/06/Health-Safety-Guidance-Freshwater-240610.pdf
+
+@section 9 | Handle and return a fish | Quick, gentle and wet.
+
+@item 9 | Handle, unhook and return a fish
+@todo show how to handle a fish properly, unhook it and put it back in the water.
+1. Have everything ready before you start: unhooking mat, disgorger or forceps, and a wet landing net.
+2. Wet your hands first, so you're gentle on the fish's skin.
+3. Keep the fish on the mat or low over it, never on the bare ground or high up.
+4. Hold it gently. Don't squeeze.
+5. Remove the hook with the disgorger or forceps. If it's hooked deep and you can't get it out easily, cut the line close to the hook.
+6. Return it quickly: lower it into the water, support it facing into a gentle current if there is one, and let it swim off when it's ready.
+## Photos
+The official page's tips: have your kit ready, let the fish recover in the net first, hold it no higher than your knees over a mat or cradle, and put it back as soon as you can.
+- Barbless hooks, or barbs flattened with pliers, make unhooking much easier.
+!play uk-ang-return
+@show
+- With an experienced angler beside you, unhook a fish you've caught and return it.
+- Practise the order with a soft toy fish first, so the real thing is quick.
+@src Canal & River Trust: unhooking and returning fish | https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fishing-skills/learn-to-fish/5-unhooking-and-returning-fish-to-the-water
+@src nidirect: catch and release fishing guidelines | https://nidirect.gov.uk/node/10422
+@src Scouts: Angler activity badge (fish welfare tips) | https://www.scouts.org.uk/scouts/activity-badges/angler/

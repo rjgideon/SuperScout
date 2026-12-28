@@ -1,0 +1,74 @@
+@badge instructor | Instructor | Already hold an activity badge? Learn its requirements inside out, train in the skills and in how to teach them, then help teach other Scouts for at least three months.
+@icon <circle cx="8" cy="6" r="2.5"/><path d="M4 20v-6a4 4 0 018 0v6"/><path d="M14 4h7v8h-7M12 10l3-2"/>
+@version Follows the Instructor badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills
+@card Hold an activity badge, train to teach it, then help teach other Scouts for three months.
+@official https://www.scouts.org.uk/scouts/activity-badges/instructor/
+@notice **What reading can't do for you.** This badge is about teaching real Scouts, with your leader and a qualified instructor behind you. The activities here only help you think like a good teacher.
+@intro **Four parts, in order.** Hold the activity badge, know its requirements well enough to teach them, go on a training course, then help teach other Scouts for at least three months. The official tips say you need parts 1, 2 and 3 done before you start part 4.
+@intro **Pick the right subject.** Choose a badge you enjoy and know well: Camper, Navigator, Chef, Musician, Pioneer, anything. If you already hold an Instructor badge in another subject, the official tips say you may not have to do the training course again.
+@intro **Need it adapted?** If you have a disability or a health condition, talk with your leader. The official page says requirements can be adapted to suit each young person.
+
+@section 1 | Hold the badge | You can't teach what you haven't done.
+
+@item 1 | Hold the activity badge in your subject
+@todo hold the activity badge for the subject you want to instruct.
+- Check with your leader that the badge is recorded.
+- Look back at what you did for it. What was hard? What helped it click? That's what your learners will need too.
+@src Scouts: Instructor activity badge | https://www.scouts.org.uk/scouts/activity-badges/instructor/
+
+@section 2 | Know the requirements | So you can guide others through them.
+
+@item 2 | Know what the badge asks
+@todo know what a Scout in your section has to do for that activity badge, well enough to instruct them.
+- Read the badge's official page and list each requirement in your own words.
+- Note which parts are knowledge (explain, know) and which are practical (show, make, do).
+- For each part, write one way you'd teach it and one way you'd check someone has got it.
+- Find out which parts need a permit holder, a qualified instructor or a leader present.
+@show
+- Talk your leader through the badge's requirements and how you'd help someone achieve each one.
+
+@section 3 | Train to teach | The skills, and how to pass them on.
+
+@item 3 | Go on a training course
+@todo attend a training course covering the technical skills for the badge and good ways of teaching them. If there's no recognised course, your leader can arrange training with a qualified instructor.
+## Ways of teaching that work
+Scouts' own training for young leaders gives some clear tips:
+- **I do, we do, you do.** Show it, do it together, then let them do it alone.
+- **Doing beats watching.** People learn more by trying than by seeing or listening.
+- **Match the group.** Small groups suit a demonstration. With a big group, use pictures or kit that everyone can see.
+- **Make instructions clear.** People understand the same words differently, so check.
+- **Ask questions to check understanding,** but don't pick on the same person every time.
+- **Notice when people are bored,** and change how you're teaching.
+- **Review afterwards.** What went well? What was difficult?
+## Planning a session
+|Step|Example: teaching the clove hitch|
+|Aim|Everyone can tie a clove hitch round a pole|
+|What they know already|Most can tie a reef knot|
+|Kit|A rope and a pole for each pair|
+|Show|Tie it slowly, facing the same way as the learners|
+|Together|Tie it step by step with them|
+|Alone|They tie it, you watch and help|
+|Check|Each one ties it twice without help|
+|Review|What went well, what to change|
+!play uk-ins-idoyoudo
+@show
+- Complete the course or individual training your leader arranges, and plan one teaching session on paper.
+@src Scouts: Young Leaders Module C, that's the way to do it | https://scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit/explorer-scout-young-leaders-scheme/the-explorer-scout-young-leader-delivery-book/module-c-thats-the-way-to-do-it
+@src Scouts: Module 27, instructing practical skills | https://cms.scouts.org.uk/media/11814/module-27-instructing-practical-skills.pdf
+
+@section 4 | Teach for three months | Help others learn the skill.
+
+@item 4 | Help train other Scouts for three months
+@todo help train other young people in your section in the subject, over at least three months.
+- Agree with your leader which Scouts you'll help, when and how often.
+- Plan each session: aim, kit, show, together, alone, check, review.
+- Keep the learners safe. Follow your leader's and the instructor's rules, and stop if anything feels unsafe.
+- Be patient and encouraging. Praise what they did well before you fix what didn't work.
+- Keep a short log: date, who, what you taught, how it went, and what you'd change.
+!play uk-ins-session
+!play uk-ins-tips
+@show
+- Help teach the skill to other Scouts for at least three months, keeping your log, and talk it through with your leader at the end.
+@discuss the hardest thing you had to teach, and how you got it across in the end.
