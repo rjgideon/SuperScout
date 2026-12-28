@@ -1,0 +1,95 @@
+@badge explorers-award-community | Community Challenge Award | Choose a project that makes a difference where you live, plan it around the six Experience Principles, then do it, record it and share it.
+@uksection explorers
+@award challenge
+@icon <path d="M3 20V11l5-4 5 4v9M13 20v-6l4-3 4 3v6M2 20h20M7 20v-4h2v4"/>
+@version Follows the Explorers challenge award pattern on scouts.org.uk. The Community page itself wouldn't load when this guide was written (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card A community project you choose and lead, within six months.
+@official https://www.scouts.org.uk/explorers/awards/community/
+@notice **This award is new.** Explorers challenge awards started with the new Explorer programme in September 2026. Check the official page and talk to your leader before you start.
+@notice **We couldn't read the official Community page** when this guide was written. The steps below are the ones every Explorers challenge award shares. Check the official page for anything extra.
+@intro **You choose the challenge.** Explorers challenge awards aren't a list of set tasks. You pick one project on the theme of community, plan it, do it and look back on it, all within six months.
+@intro **The six Experience Principles** shape your plan. You do at least one thing under each: **Discover** (learn something new), **Experience** (try something out), **Mobilise** (bring other people together), **Solve** (fix a problem), **Create** (make something that didn't exist before) and **Reflect** (understand and look after yourself).
+@intro **It counts twice.** A finished challenge award can count towards the International, Community and Values (ICV) part of the [Platinum](explorers-platinum.html), [Diamond](explorers-diamond.html) and [King's Scout](explorers-kings-scout.html) Awards.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose your challenge | One project on the theme, that you can finish within six months.
+
+@item 1 | Choose a challenge
+@todo choose a challenge on the theme of community that you can complete within six months of starting.
+We couldn’t read the official Community page when this guide was written, so these ideas are our own. Check the official page for its list, or ask your leader. The Scouts slides call this award Community Engagement.
+- Run a litter pick, then a campaign so the area stays clean
+- Help at a food bank or a community fridge, and find out why people need it
+- Run a sports or games session for younger children in your area
+- Set up a tech help session where Explorers help older neighbours with phones and online safety
+- Improve a shared space, such as a community garden or the Scout hut
+- Find out what local people think needs fixing, and take one idea to your council or a local group
+Good challenges are ones you care about, a bit of a stretch, and small enough to finish. Six months goes fast: an hour or two a week is plenty.
+@show
+- Talk your idea through with your leader or mentor, and agree a start date and a rough finish date.
+@discuss why this challenge matters to you, and what would make it a stretch rather than something you can already do.
+@src Scouts: Explorers Community Challenge Award | https://www.scouts.org.uk/explorers/awards/community/
+@src Scouts: Introducing challenge awards | https://www.scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit-new/introducing-challenge-awards/
+
+@section 2 | Plan it with the six principles | At least one thing under each.
+
+@item 2 | Plan using the Experience Principles
+@todo plan your challenge so you do at least one thing under each of the six Experience Principles.
+Here are the six, with ideas for a community challenge. They're our ideas, not a set list.
+| Principle | What it means | Ideas |
+| --- | --- | --- |
+| **Discover** | Learn something new | Ask people locally what they need, or read about the issue |
+| **Experience** | Try something out | Volunteer with a group that already does this work |
+| **Mobilise** | Bring other people together | Get friends, your Unit or neighbours to help on the day |
+| **Solve** | Fix a problem | Work out how to fix one real problem you find, like where to store kit or how to reach more people |
+| **Create** | Make something that didn’t exist before | Make posters, a leaflet, a video or a simple website about the project |
+| **Reflect** | Understand and look after yourself | Think about what giving your time does for you, and keep it manageable |
+- You can do them in any order, and one activity can count under more than one.
+- Your challenge will lean on some principles more than others. That's fine.
+!play uk-ex-com-plan
+@show
+- Write a short plan: what you'll do under each principle, roughly when, and who will help. Show it to your leader or mentor.
+@src Scouts: Discover the new Explorer programme (slides for young people) | https://cms.scouts.org.uk/media/ftxcb2ri/youngpeople-discovernewexplorerprog-slides.pdf
+@src Scouts: Explorers Community Challenge Award | https://www.scouts.org.uk/explorers/awards/community/
+
+@section 3 | Do it and record it | Keep track as you go, in any format.
+
+@item 3 | Record your progress
+@todo carry out your challenge and record your progress and what you achieve, in any format you like.
+- A logbook, a phone notes page, photos, short videos, voice notes, slides, a scrapbook or a blog all work.
+- Capture things as they happen. A quick photo and two lines beat a perfect write-up you never get round to.
+- Note which principle each thing shows. It makes the sharing part easy.
+- Ask permission before you photograph or film other people, and don't post young people's names or faces online without their say-so and your leader's.
+@show
+- Do the things in your plan, and keep your record up to date as you go.
+@src Scouts: Completing your challenge award | https://www.scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit-new/introducing-challenge-awards/completing-your-challenge-award/
+
+@section 4 | Share it | Show how you covered each principle.
+
+@item 4 | Share your evidence
+@todo share your evidence with your leaders or fellow Explorers, showing how you worked through each of the six principles.
+- Pick the way that suits you: a chat with your leader, a short talk at a Unit meeting, a display, a video.
+- Go through the six principles one by one, with something you did for each.
+- End with what you learned about yourself, and what you'd do next.
+!play uk-ex-com-rules
+@show
+- Share your record with your leader or your Unit, and talk them through each principle.
+@discuss what went differently from your plan, and what you'd tell an Explorer starting the same challenge.
+@src Scouts: Explorers Community Challenge Award | https://www.scouts.org.uk/explorers/awards/community/
+@src Scouts: Completing your challenge award | https://www.scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit-new/introducing-challenge-awards/completing-your-challenge-award/
+
+@section 5 | Keep it safe | The official page's safety tips.
+
+@item 5 | Plan for safety
+@todo plan your challenge safely: tell someone your plans, agree how you'll keep in touch, do a risk assessment and get it approved.
+- Tell someone where you're going, who with, when you'll start and finish, and how you'll let them know how it's going.
+- Ask for help when you go somewhere new or try something new. Buddy up rather than going alone.
+- If you volunteer with a team you don't know, find out who your contact is and what to do if you feel unsafe or unsure.
+- Write a risk assessment: what could go wrong, how likely it is, and what you'll do to make it less likely or less serious. Share it with an adult volunteer, who gets the activity approved locally.
+- If an outside company runs an activity, your leader checks it meets Scouts' rules for externally led activities.
+!never start an adventurous activity, a trip or an event that hasn't been approved by your leader.
+@show
+- Write your risk assessment and talk it through with an adult volunteer before the activity.
+@src Scouts: Explorers Community Challenge Award | https://www.scouts.org.uk/explorers/awards/community/
+@src Scouts: Explorers Adventure Challenge Award | https://www.scouts.org.uk/explorers/awards/adventure/

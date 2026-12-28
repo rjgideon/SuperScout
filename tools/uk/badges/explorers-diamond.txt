@@ -1,0 +1,73 @@
+@badge explorers-diamond | Chief Scout's Diamond Award | The second Chief Scout's award: twelve months in Explorers or Network, sixteen nights away, four ICV activities, and either Silver DofE or four Diamond challenges.
+@uksection explorers
+@award top
+@icon <path d="M6.5 4h11l3.5 5-9 11L3 9z"/><path d="M3 9h18M9.5 4L12 20l2.5-16"/>
+@version Follows the Chief Scout's Diamond Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills outdoors
+@card Sixteen nights away, four ICV activities, and Silver DofE or four challenges.
+@official https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+@notice **Finish it before your 25th birthday.** You can work on the Diamond Award in Explorers, in Scout Network, or across both. It's the last step before the [King's Scout Award](explorers-kings-scout.html).
+@intro **What it asks, in short:** twelve months in Explorers or Network, sixteen nights away (eight camping), four ICV activities with at least one from each area, and then either the Silver Duke of Edinburgh's Award or four Diamond challenges.
+@intro **What you've done for Platinum counts.** Time, nights away and ICV activities from your [Platinum Award](explorers-platinum.html) all count again here.
+@intro **It fits with Silver DofE.** The Diamond challenges match the Silver DofE sections, so many Explorers do both together.
+@intro **Everyone can earn it.** The official page says the requirements can be adapted to suit each young person's abilities.
+
+@section 1 | The core | Everyone does these three.
+
+@item 1 | Membership
+@todo be a member of Explorers, Scout Network or both for at least twelve months.
+- Time you counted for the Platinum Award counts here too.
+@src Scouts: Chief Scout's Diamond Award | https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+
+@item 2 | Nights away
+@todo spend sixteen nights away as an Explorer or Network member, at least eight of them camping.
+- Nights used for the Platinum Award, or for another part of this award, count.
+- Keep your nights away list going from Platinum. You may be halfway already.
+!play uk-ex-dia-quiz
+@show
+- Go on sixteen nights away with Scouts, eight under canvas, and keep your list up to date with your leader.
+@src Scouts: Chief Scout's Diamond Award | https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+
+@item 3 | Four ICV activities
+@todo complete four activities from the International, Community and Values (ICV) list, with at least one from each area.
+- That's at least one International, one Community and one Values activity, plus one more from any area.
+- The two you did for Platinum count, so you may need only two more.
+- A finished Explorers challenge award can count as an ICV project, such as the [International](explorers-award-international.html), [Community](explorers-award-community.html) or [Values](explorers-award-values.html) award.
+@show
+- Agree the ICV activities with your leader, complete them and record them.
+@src Scouts: Chief Scout's Diamond Award | https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+@src Scouts: Discover the new Explorer programme (slides for young people) | https://cms.scouts.org.uk/media/ftxcb2ri/youngpeople-discovernewexplorerprog-slides.pdf
+
+@section 2 | Choose your route | Silver DofE, or the four Diamond challenges.
+
+@item 4 | Silver DofE, or the four challenges
+@todo either hold the Silver Duke of Edinburgh's Award (or the Silver Gateway Award), or complete all four Diamond challenges.
+|Challenge|How long|
+|Volunteering|Six months|
+|Skill and physical activity|One for six months, the other for three|
+|Expedition|Training, a practice expedition and a final one|
+- **No Bronze DofE or Platinum yet?** Add six more months, either to volunteering or to the longer of skill and physical. That makes twelve months for that one.
+- Each challenge works like the Platinum one, a step further: see our [Platinum guide](explorers-platinum.html) for ideas on skill, physical and volunteering.
+- Aim for about an hour a week on each, on average.
+!play uk-ex-dia-time
+@src Scouts: Chief Scout's Diamond Award | https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+@src DofE: Timescales | https://dofe.org/do/timescales/
+
+@section 3 | The Diamond expedition | Only if you're not using Silver DofE.
+
+@item 5 | Expedition
+@todo complete expedition training, a practice expedition of at least two days and two nights, and a final self-led expedition of three days and two nights with an aim.
+- **Training:** the same nine areas as Platinum: first aid (at least First Response) and emergencies, risk assessment, navigation and route planning, camp craft and hygiene, food and cooking, the Countryside, Highway and water sports codes, observing and recording, team building, and your mode of travel.
+- **Practice:** at least two days and two nights in a row, self-led, on foot, by bike, on horseback, by canoe, boat or dinghy.
+- **Final:** three days and two nights, self-led and self-sufficient, with a team aim, somewhere different from your practice but with similar conditions.
+- **Hours a day:** the official page gives six hours of planned activity a day in one place and seven in another. Ask your leader which applies. At least half is travelling either way.
+- **Team:** four to seven on foot, or four to eight in tandem, such as in canoes.
+- **Harder than Platinum:** choose wilder or more remote country than for Platinum.
+- A hot meal each day (optional on the last), travel by your own effort, and adults supervising from a distance.
+- A Diamond expedition in wild country may also count for the Hill Walker activity badge.
+@show
+- Complete the training, the practice and the final expedition with your team, then present what you found to your leader.
+@discuss how your team made decisions when you were tired or the plan went wrong.
+@src Scouts: Chief Scout's Diamond Award | https://www.scouts.org.uk/top-awards/chief-scout-s-diamond-award/
+@src DofE: Timescales | https://dofe.org/do/timescales/

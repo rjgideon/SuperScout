@@ -1,0 +1,98 @@
+@badge explorers-kings-scout | King's Scout Award | The highest award for young people in UK Scouts: 24 nights away, six ICV activities, Gold DofE or five challenges, and a presentation to finish.
+@uksection explorers
+@award top
+@icon <path d="M4 18L3 8l5 4 4-7 4 7 5-4-1 10z"/><path d="M4 21h16"/>
+@version Follows the King's Scout Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills outdoors world
+@card Twenty-four nights away, six ICV activities, Gold DofE or five challenges, and a final presentation.
+@official https://www.scouts.org.uk/top-awards/kings-scout-award/
+@notice **Who can do it:** you must be at least 16 to start and finish before your 25th birthday. You need at least 18 months as a member of Explorers, Scout Network or both, and you must still be a member when you finish. Only things you do from your 16th birthday count.
+@intro **What it asks, in short:** 24 nights away (12 camping), six ICV activities, either the Gold Duke of Edinburgh's Award or five King's Scout challenges, and a presentation at the end. An assessor who saw each part signs it off.
+@intro **Your earlier awards help.** Nights away and ICV activities from the [Platinum](explorers-platinum.html) and [Diamond](explorers-diamond.html) Awards count, as long as they meet the age rule.
+@intro **Use the official logbook.** Scouts has a King's Scout Award logbook and completion form (updated July 2026). Your leader can get a copy if the download doesn't work.
+@intro **Everyone can earn it.** The official page says the requirements can be adapted, and reasonable adjustments can be asked for, such as time away from an activity or a carer coming with you.
+
+@section 1 | Nights away and ICV | The core parts.
+
+@item 1 | Nights away
+@todo spend 24 nights away as an Explorer or Network member, at least 12 of them camping.
+- Nights used for Platinum, Diamond or another part of this award count.
+@show
+- Keep your nights away list going and have your leader check it.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+
+@item 2 | Six ICV activities
+@todo complete six activities from the International, Community and Values (ICV) list, two from each area, with at least two from the King's Scout Award list.
+|You already hold|ICV activities still to do|
+|Nothing yet|Six|
+|Platinum Award|Four more|
+|Diamond Award|Two more|
+- At least two must come from the King's Scout Award ICV list. The rest can come from the King's Scout, Platinum or Diamond lists.
+- A finished Explorers challenge award can count as an ICV project.
+!play uk-ex-ksa-quiz
+@show
+- Agree your ICV activities with your mentor, complete them and have an assessor who saw each one sign it off.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+
+@section 2 | Gold DofE, or the five challenges | Choose one route.
+
+@item 3 | Gold DofE, or the challenges
+@todo either hold the Gold Duke of Edinburgh's Award (or the Gold Gateway Award), or complete the five King's Scout challenges: skill, physical activity, volunteering, expedition and residential.
+|Challenge|How long|
+|Volunteering|Twelve months|
+|Skill and physical activity|One for twelve months, the other for six|
+|Expedition|Training, a practice expedition and a final one|
+|Residential|Five days and four nights|
+- **No Silver DofE or Diamond yet?** Add six more months to volunteering or to the longer of skill and physical, making eighteen months.
+- Volunteering can be helping a younger section as a Young Leader or an adult volunteer.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+@src DofE: Timescales | https://dofe.org/do/timescales/
+
+@item 4 | Expedition
+@todo complete expedition training, a practice expedition of at least two days and two nights, and a final self-led expedition of four days and three nights with an aim.
+- **Training:** the same nine areas as Platinum and Diamond.
+- **Practice:** at least two days and two nights in a row, self-led and self-sufficient.
+- **Final:** four days and three nights in a row, with the same mode of travel as your practice, in a different area with similar conditions.
+- **Hours a day:** at least eight hours of planned activity, with at least half spent travelling.
+- **Team:** four to seven on foot, or four to eight in tandem.
+- A hot meal each day (optional on the last), travel by your own effort, and adults supervising from a distance.
+- An expedition on foot may also count for the Hill Walker activity badge.
+@show
+- Complete the training, the practice and the final expedition, and have an assessor who saw it sign it off.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+
+@item 5 | Residential
+@todo spend five days and four nights on a shared residential project somewhere unfamiliar, with at least five people, most of whom you don't know.
+- **Ideas:** a training course, a conservation project, volunteering abroad, or an activity week. A World Scout Jamboree, Moot or Roverway counts.
+- **Timing:** arrive before noon on day one and leave after 3pm on the last day.
+- **People:** at least five people meeting for the first time. Up to half can be people you know, but spend time with the ones you don't.
+- **Split it?** You can do it in two blocks within 12 months, if it's the same activity both times.
+- Staying with family or friends doesn't count as shared accommodation.
+- Agree it with your mentor or leader before you book.
+!play uk-ex-ksa-res
+@show
+- Agree your residential with your mentor, complete it, and get a short statement from someone there who saw what you did.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+@src DofE: Timescales | https://dofe.org/do/timescales/
+
+@section 3 | Finish | The presentation comes last.
+
+@item 6 | Presentation
+@todo give a presentation about every part of your award to a suitable audience, as the very last thing you do.
+- Aim to inspire others to have a go, not just to list what you did.
+- Cover each part: nights away, ICV, and your DofE or your five challenges.
+- Your audience could be a District event, an Explorer Unit, a younger section's parents' evening or a school assembly.
+- It's signed off by someone from the District 14 to 24 Team, a Youth Lead, or a District, County, Region or Area volunteer. Scouts suggests it's someone other than your award mentor.
+!play uk-ex-ksa-order
+@show
+- Plan and give your presentation, with a District or County team member there if you can.
+@discuss which part of your award changed you most, and how you'll explain it to people who don't know Scouts.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/
+
+@item 7 | Sign-off
+@todo have an assessor sign off each part, then get the whole award approved in the logbook and completion form.
+- An assessor is anyone who saw you do that part, often your Explorer Leader or District 14 to 24 Team Leader. They write a short statement.
+- Check your logbook against Scouts' Top Awards guidance before you send it off.
+- Approved by UK Headquarters in one year? You'll be invited to a celebration at Windsor Castle the next year, usually on the Sunday nearest St George's Day.
+@src Scouts: King's Scout Award | https://www.scouts.org.uk/top-awards/kings-scout-award/

@@ -36,6 +36,7 @@ money: Money skills | money finance budget fundraising
 home: Home skills and DIY | home help repairs tools chores
 team: Teamwork and leading | team leader leadership instructor teaching
 wheels: Cycling and vehicles | cycling cyclist bike bicycle mechanic car
+work: Work and life skills | employability job jobs career careers cv interview awards
 
 [Guides]
 activity-centre-service: team camping
@@ -157,6 +158,15 @@ emergency-aid-stages-1-2: aid
 entertainer: arts
 environmental-conservation: nature
 equestrian: nature fitness
+explorers-award-adventure: hiking team
+explorers-award-community: world team
+explorers-award-employability: work team
+explorers-award-international: world
+explorers-award-leadership: team
+explorers-award-values: faith world
+explorers-diamond: hiking camping
+explorers-kings-scout: hiking camping world
+explorers-platinum: hiking camping
 farming: nature food
 fire-safety: safety
 forester: nature
