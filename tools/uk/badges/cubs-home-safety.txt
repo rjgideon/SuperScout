@@ -1,12 +1,12 @@
-@badge cubs-home-safety | Home Safety | Know what to do about a burst pipe, a gas leak or a power cut, stop accidents, keep your home safe from crime and know how to call for help.
+@badge cubs-home-safety | Home Safety | Know what to do about a burst pipe, a gas leak, a power cut or carbon monoxide, stop accidents, keep your home safe from crime and know how to call for help.
 @uksection cubs
 @icon <path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 11v4M12 17.5v.5"/>
-@version Follows the Cubs Home Safety badge page on scouts.org.uk (checked 28 December 2026)
+@version Follows the Cubs Home Safety badge page on scouts.org.uk, updated September 2026 (checked 28 December 2026)
 @checked 28 December 2026
 @group skills world
-@card Burst pipes, gas and power cuts, stopping accidents, crime and emergency calls.
+@card Burst pipes, gas, power cuts, carbon monoxide, stopping accidents, crime and emergency calls.
 @official https://www.scouts.org.uk/cubs/activity-badges/home-safety/
-@grownup This badge is about finding things out and talking: what to do in a home emergency, how accidents happen and are prevented, keeping your home secure, where the nearest phone box is, and a list of useful numbers. The leaders decide when each part is done.
+@grownup This badge is about finding things out and talking: what to do in a home emergency, carbon monoxide, how accidents happen and are prevented, keeping your home secure, and a list of useful numbers with other ways to call for help. The leaders decide when each part is done.
 @grownup Please show your Cub where your stop tap, gas meter and fuse box are, and talk through what an adult does at each. A child shouldn't handle the gas or the fuse box on their own. When they make their list of numbers, help them choose what goes on it and where it's kept.
 @grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Cub.
 
@@ -29,9 +29,25 @@
 @src UK Power Networks: what is 105? | https://www.ukpowernetworks.co.uk/help/what-is-105
 @src Scouts: Cubs Home Safety badge | https://www.scouts.org.uk/cubs/activity-badges/home-safety/
 
-@section 2 | Accidents at home | How they happen and how to stop them.
+@section 2 | Carbon monoxide | A gas you can't see or smell.
 
-@item 2 | Common causes of accidents
+@item 2 | The dangers of carbon monoxide
+@todo find out why carbon monoxide (CO) is dangerous and what to do in an emergency.
+- CO is a poisonous gas. It has no colour and no smell, so you can't tell it's there.
+- It can come from boilers, cookers, heaters and fires that are broken or not looked after, and from barbecues, camping stoves or engines used indoors or in a garage.
+- It can give you a headache, make you dizzy, sick or very tired.
+- A CO alarm makes a loud noise if the gas is there. Homes need one in each room with a boiler, fire or other appliance that burns fuel.
+- If the alarm goes off or you feel ill: tell an adult, get outside into fresh air, and don't go back in until an expert says it's safe.
+!911 if someone is struggling to breathe, very confused or won't wake up.
+@show
+- With an adult, find the CO alarm in your home (or check if you need one) and press its test button together.
+- Tell your leader the signs of CO poisoning and the three things to do.
+@src NHS: carbon monoxide poisoning | https://www.nhs.uk/conditions/carbon-monoxide-poisoning/
+@src Scouts: Cubs Home Safety badge | https://www.scouts.org.uk/cubs/activity-badges/home-safety/
+
+@section 3 | Accidents at home | How they happen and how to stop them.
+
+@item 3 | Common causes of accidents
 @todo find out the main ways people get hurt at home.
 - **Falls** are the most common, like on stairs or from windows.
 - **Burns and scalds** from hot drinks, bath water, irons and hair straighteners.
@@ -42,7 +58,7 @@
 @discuss which of these could happen in your home, and to whom.
 @src RoSPA: accidents to children | https://www.rospa.com/home-safety/accidents-to-children
 
-@item 3 | How they can be prevented
+@item 4 | How they can be prevented
 @todo find out how each kind of accident can be stopped.
 | Danger | One way to stop it |
 | 🪜 Falls | Stair gates for small children, window locks, fixing tall furniture to the wall |
@@ -56,9 +72,9 @@
 - Go round your home with an adult and spot three dangers. Say how each one is, or could be, made safer.
 @src RoSPA: accidents to children | https://www.rospa.com/home-safety/accidents-to-children
 
-@section 3 | Keep crime out | Make your home hard for burglars.
+@section 4 | Keep crime out | Make your home hard for burglars.
 
-@item 4 | Protect your home from crime
+@item 5 | Protect your home from crime
 @todo find out how families keep their homes safe from burglars.
 - Lock doors and windows when you go out, even for a short time.
 - Keep the shed and garage locked, so tools can't be used to break in.
@@ -69,30 +85,9 @@
 @src Metropolitan Police: keep your home safe | https://www.met.police.uk/cp/crime-prevention/residential-burglary/keep-your-home-safe/
 @src Dorset Police junior site: non-emergency calls | https://youth.dorset.police.uk/junior-site/crime-and-the-law/non-emergency-calls/
 
-@section 4 | Calling for help | Phone boxes and other phones.
+@section 5 | Useful numbers | Your own list, and other ways to call.
 
-@item 5 | Find your nearest phone box
-@todo find out where the public phone box nearest your home is.
-- Ask an adult, look on a walk, or look at a map with them.
-- Some phone boxes are kept on purpose, for example where mobiles don't get a signal, because they can be the only way to make a call there.
-@show
-- Find the nearest phone box with an adult, or mark it on a map. Tell your leader where it is.
-@src Ofcom: protecting essential phone boxes | https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/public-call-boxes
-
-@item 6 | Other ways to make an emergency call
-@todo think of other places you could call for help if the phone box wasn't working.
-- Any mobile phone. A 999 call can use another network if yours has no signal.
-- A landline at home or at a neighbour's you trust.
-- A shop, a library, a school or a station: ask a member of staff.
-- 999 and 112 both work.
-- If you're not sure it's an emergency for someone who is ill, call 111.
-!911 if someone is badly hurt, in danger, or there's a fire.
-@src Ofcom: 999 calls and texts on mobile | https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2026/november/999-calls-and-texts-on-mobile.pdf
-@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
-
-@section 5 | Useful numbers | Your own list.
-
-@item 7 | Make a list of useful emergency numbers
+@item 6 | Make a list of useful emergency numbers
 @todo make a list of numbers that could help in an emergency.
 | Number | For |
 | 999 or 112 | Fire, police or ambulance: an emergency now, when a life is in danger |
@@ -108,4 +103,16 @@
 @src Dorset Police junior site: non-emergency calls | https://youth.dorset.police.uk/junior-site/crime-and-the-law/non-emergency-calls/
 @src UK Power Networks: what is 105? | https://www.ukpowernetworks.co.uk/help/what-is-105
 @src National Gas: emergency contacts | https://nationalgas.com/emergency-contacts
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@item 7 | If mobile phones aren't working
+@todo think of other ways to reach the emergency services if mobile phones aren't available.
+- If your own mobile has no signal, a 999 call can still use another network.
+- A public phone box. Some are kept where mobiles don't get a signal.
+- A landline at home or at a neighbour's you trust.
+- A shop, a library, a school or a station: ask a member of staff.
+- 999 and 112 both work.
+- If you're not sure it's an emergency for someone who is ill, call 111.
+@src Ofcom: protecting essential phone boxes | https://www.ofcom.org.uk/phones-and-broadband/phone-numbers/public-call-boxes
+@src Ofcom: 999 calls and texts on mobile | https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2026/november/999-calls-and-texts-on-mobile.pdf
 @src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
