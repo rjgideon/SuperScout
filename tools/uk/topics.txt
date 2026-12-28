@@ -1,0 +1,438 @@
+# Topics for the UK Activities page (uk/activities.html). tools/uk/build_uk.py reads this file.
+#
+# [Topics] names the topics, in British English. After the | are more words that find the topic in a search.
+# American spellings typed in the search box are turned into British ones first (SPELL in tools/uk/build_uk.py).
+#
+# [Guides] gives the topics for every activity in a guide. Every guide with activities needs a line, or the build stops
+# and says which one is missing:
+#   guide-key: topic topic
+# [Activities] is for an activity that needs other topics than its guide gives, usually one more:
+#   activity-id: topic topic topic
+# One to three topics is plenty. Give the topics a Scout would look under.
+#
+# Times work themselves out, as on the US page (the rule is at the top of tools/catalog.py). To set one by hand:
+#   activity-id: topic topic = 3 minutes
+
+[Topics]
+aid: First aid | emergency aid injury hurt casualty
+safety: Staying safe | road home safety hazard danger personal survival emergency
+knots: Knots and pioneering | rope lashing tie tying
+fire: Fires and stoves | campfire flame backwoods
+food: Cooking and food | chef meal recipe eat
+camping: Camping and kit | tent nights away gear equipment
+hiking: Hikes and expeditions | hiking walking adventure expedition hill
+maps: Maps and navigation | compass navigator orienteering geocaching
+water: Water and boating | swimming swimmer boat boats boating
+air: Air activities | flying aircraft aviation plane
+nature: Nature and the countryside | environment animals plants wildlife conservation weather farming
+space: Space and the night sky | stars planets astronomy
+fitness: Sport, health and fitness | sports exercise athletics wellbeing healthy
+science: Science and making | experiment electronics engineering stem technology
+digital: Digital and online safety | computer coding programming program internet online cybersecurity
+arts: Arts, crafts and music | art craft creative music photography writing performing
+world: Community and the world | international global community volunteering citizenship
+faith: Faiths and beliefs | faith religion worship festival
+money: Money skills | money finance budget fundraising
+home: Home skills and DIY | home help repairs tools chores
+team: Teamwork and leading | team leader leadership instructor teaching
+wheels: Cycling and vehicles | cycling cyclist bike bicycle mechanic car
+
+[Guides]
+activity-centre-service: team camping
+activity-plus: fitness
+air-activities: air
+air-activities-stages-1-2: air
+air-or-sea-navigation: maps air water
+air-researcher: air
+air-spotter: air
+angler: water nature
+artist: arts
+athletics: fitness
+athletics-plus: fitness
+award-adventure: hiking
+award-creative: arts
+award-expedition: hiking maps
+award-gold: team
+award-outdoor: camping
+award-personal: fitness
+award-skills: fitness home
+award-team-leader: team
+award-teamwork: team
+award-world: world
+beavers-animal-friend: nature
+beavers-book-reader: arts
+beavers-bronze-award: team
+beavers-builder: science
+beavers-camp-craft: camping
+beavers-collector: arts
+beavers-communicator: digital
+beavers-cook: food
+beavers-creative: arts
+beavers-cyclist: wheels
+beavers-disability-awareness: world
+beavers-experiment: science
+beavers-explore: hiking
+beavers-faith: faith
+beavers-gardener: nature
+beavers-global-issues: world
+beavers-health-and-fitness: fitness
+beavers-hobbies: arts
+beavers-international: world
+beavers-money-skills: money
+beavers-my-adventure: hiking
+beavers-my-outdoors: nature
+beavers-my-skills: home
+beavers-my-world: world
+beavers-personal: fitness
+beavers-photographer: arts
+beavers-safety: safety
+beavers-space: space
+beavers-sports: fitness
+beavers-teamwork: team
+camper: camping
+caver: hiking
+chef: food
+circus-skills: arts fitness
+climber: fitness
+communicator: digital
+community-impact: world
+community-impact-stage-1: world
+craft: arts
+cubs-animal-carer: nature
+cubs-artist: arts
+cubs-athletics: fitness
+cubs-athletics-plus: fitness
+cubs-backwoods-cooking: fire food
+cubs-book-reader: arts
+cubs-chef: food
+cubs-collector: arts
+cubs-communicator: digital
+cubs-cyclist: wheels
+cubs-disability-awareness: world
+cubs-diy: home
+cubs-entertainer: arts
+cubs-environmental-conservation: nature
+cubs-equestrian: nature fitness
+cubs-fire-safety: safety
+cubs-gardener: nature
+cubs-global-issues: world
+cubs-hobbies: arts
+cubs-home-help: home
+cubs-home-safety: safety home
+cubs-international: world
+cubs-local-knowledge: world
+cubs-martial-arts: fitness
+cubs-money-skills: money
+cubs-my-faith: faith
+cubs-naturalist: nature
+cubs-our-adventure: hiking
+cubs-our-outdoors: nature
+cubs-our-skills: team
+cubs-our-world: world
+cubs-personal: fitness
+cubs-personal-safety: safety
+cubs-photographer: arts
+cubs-physical-recreation: fitness
+cubs-pioneer: knots
+cubs-road-safety: safety wheels
+cubs-scientist: science
+cubs-silver-award: team
+cubs-skater: fitness
+cubs-space: space
+cubs-sports-enthusiast: fitness
+cubs-team-leader: team
+cubs-teamwork: team
+cubs-water-activities: water
+cubs-world-faiths: faith
+cyclist: wheels
+digital-citizen: digital
+digital-citizen-stages-1-2: digital
+digital-maker: digital science
+digital-maker-stages-1-2: digital science
+diy: home
+dragon-boating: water
+electronics: science
+emergency-aid: aid
+emergency-aid-stages-1-2: aid
+entertainer: arts
+environmental-conservation: nature
+equestrian: nature fitness
+farming: nature food
+fire-safety: safety
+forester: nature
+fundraising: money world
+geocaching: maps
+global-issues: world
+hikes-away: hiking
+hill-walker: hiking maps
+history-comes-alive: world arts
+hobbies: arts
+instructor: team
+international: world
+islamophobia-awareness-month: faith world
+jota-joti: digital world
+librarian: arts
+lifesaver: water aid
+local-knowledge: world maps
+martial-arts: fitness
+master-at-arms: fitness
+mechanic: wheels science
+media-relations: digital arts
+meteorologist: nature science
+model-maker: arts science
+money-skills: money
+musician: arts
+my-faith: faith
+nature: nature
+nautical-skills: water
+nautical-skills-stages-1-2: water
+navigator: maps
+navigator-stages-1-2: maps
+nights-away: camping
+orienteer: maps
+paddle-sports: water
+parascending: air
+photographer: arts
+physical-recreation: fitness
+pioneer: knots
+power-coxswain: water
+pulling-fixed-seat-rowing: water
+quartermaster: camping
+sailing: water
+sailing-stages-1-2: water
+scientist: science
+snowsports: fitness
+snowsports-stages-1-2: fitness
+space: space
+sports-enthusiast: fitness
+squirrels-acorn-award: team
+squirrels-all-about-adventure: hiking
+squirrels-all-about-me: fitness
+squirrels-all-around-us: world
+squirrels-all-together: team
+squirrels-be-active: fitness
+squirrels-brilliant-builder: science
+squirrels-exciting-experiments: science
+squirrels-explore-outdoors: nature
+squirrels-feel-good: fitness
+squirrels-get-creative: arts
+squirrels-go-wild: nature
+squirrels-let-it-grow: nature
+squirrels-lets-celebrate: faith world
+squirrels-local-superhero: world
+squirrels-space-explorer: space
+squirrels-story-time: arts
+squirrels-super-chef: food
+street-sports: fitness
+survival-skills: camping safety
+swimmer: water
+swimmer-stages-1-2: water
+time-on-the-water: water
+time-on-the-water-stages-1-2: water
+water-activities: water
+world-faiths: faith
+writer: arts
+
+[Activities]
+# air-activities-stages-1-2
+uk-st-air-forces: air science
+# air-activities
+uk-aa-time: air
+uk-aa-circuit: air science
+# angler
+uk-ang-knot: water nature knots
+# athletics-plus
+uk-ap-safe: fitness safety
+# athletics
+uk-at-safe: fitness safety
+uk-at-events: fitness team
+# award-creative
+uk-sa-cre-safe: arts digital
+# award-expedition
+uk-sa-exp-plan: hiking maps team
+uk-sa-exp-kit: hiking maps team
+# award-outdoor
+uk-sa-out-site: camping team
+uk-sa-out-code: camping world
+# beavers-animal-friend
+uk-bv-anim-food: nature food
+# beavers-camp-craft
+uk-bv-camp-wood: camping fire
+uk-bv-camp-reef: camping knots
+# beavers-cook
+uk-bv-cook-wash: food home
+uk-bv-cook-safe: food safety
+# beavers-gardener
+uk-bv-gard-tools: nature home
+# beavers-global-issues
+uk-bv-glob-animals: world safety
+# beavers-health-and-fitness
+uk-bv-hf-food: fitness food
+# beavers-my-adventure
+uk-bv-adv-cross: hiking safety
+# beavers-my-outdoors
+uk-bv-out-camp: nature camping
+uk-bv-out-aid: nature aid
+# beavers-my-skills
+uk-bv-skl-mission: home team
+# beavers-my-world
+uk-bv-wld-nature: world nature
+# beavers-safety
+uk-bv-safe-fire: safety fire
+uk-bv-safe-quiz: safety aid
+# beavers-sports
+uk-bv-sport-team: fitness team
+# camper
+uk-ca-tent: camping team
+uk-ca-food: camping food
+uk-ca-menu: camping food
+uk-ca-fire: camping fire
+# climber
+uk-cb-rope: fitness knots
+uk-cb-tiein: fitness knots team
+uk-cb-calls: fitness knots
+# communicator
+uk-co-sos: digital aid hiking
+# cubs-athletics
+uk-cb-ath-safe: fitness safety
+# cubs-chef
+uk-cb-chef-clean: food home
+# cubs-communicator
+uk-cb-com-listen: digital team
+# cubs-cyclist
+uk-cb-cyc-weather: wheels nature
+# cubs-diy
+uk-cb-diy-safe: home safety
+# cubs-fire-safety
+uk-cb-fire-spot: safety fire
+# cubs-gardener
+uk-cb-gard-safe: nature safety
+# cubs-home-help
+uk-cb-hhelp-meal: home food
+# cubs-international
+uk-cb-intl-eat: world food
+uk-cb-intl-fest: world faith
+# cubs-money-skills
+uk-cb-money-swap: money camping
+# cubs-naturalist
+uk-cb-nat-code: nature world
+# cubs-our-outdoors
+uk-cb-oout-plan: nature camping
+uk-cb-oout-code: nature world
+uk-cb-oout-aid: nature aid camping
+# cubs-personal-safety
+uk-cb-psafe-water: safety water
+uk-cb-psafe-smart: safety digital
+# cubs-scientist
+uk-cb-sci-living: science nature
+# cubs-skater
+uk-cb-skt-kit: fitness safety
+# cyclist
+uk-cy-puncture: wheels home
+uk-cy-map: wheels maps
+# digital-citizen
+uk-dc-team: digital world
+# digital-maker-stages-1-2
+uk-st-dm-steps: digital science team
+# diy
+uk-dy-signs: home safety
+uk-dy-gas: home safety
+uk-dy-isolate: home science
+# electronics
+uk-el-joint: science home
+# equestrian
+uk-eq-groom: nature fitness home
+uk-eq-tack: nature fitness home
+uk-eq-road: nature fitness safety
+# fire-safety
+uk-fs-triangle: safety fire
+uk-fs-home: safety fire
+uk-fs-call: safety aid fire
+uk-fs-extinguish: safety fire
+uk-fs-clothes: safety fire
+# forester
+uk-fo-tools: nature home
+# hikes-away
+uk-ha-code: hiking world
+# hill-walker
+uk-hw-call: hiking maps aid
+uk-hw-hazard: hiking maps nature
+# instructor
+uk-ins-idoyoudo: team knots
+uk-ins-session: team maps
+# international
+uk-in-today: world team
+# islamophobia-awareness-month
+uk-ia-kind: faith world food
+uk-ia-haytham: faith world science
+# martial-arts
+uk-ma-review: fitness team
+# media-relations
+uk-med-photo: digital arts
+# model-maker
+uk-mm-safe: arts science safety
+uk-mm-boat: arts science water
+# money-skills
+uk-ms-online: money digital
+uk-ms-scam: money digital
+# my-faith
+uk-mf-teach: faith team
+# nature
+uk-na-code: nature world
+# nautical-skills
+uk-ns-knots: water knots
+uk-ns-throw: water aid
+uk-ns-trip: water team
+# paddle-sports
+uk-ps-craft: water arts
+# parascending
+uk-para-team: air team
+uk-para-forces: air science
+# photographer
+uk-ph-consent: arts camping
+# physical-recreation
+uk-pr-sprain: fitness aid
+# pioneer
+uk-pi-safe: knots camping
+# quartermaster
+uk-qm-rope: camping knots
+uk-qm-fuel: camping safety
+uk-qm-first: camping aid
+# sailing
+uk-sl-chart: water nature
+# scientist
+uk-sc-science: science camping
+# snowsports
+uk-sn-hazards: fitness safety
+uk-sn-stranded: fitness safety team
+uk-sn-map: fitness maps
+# space
+uk-sp-north: space maps
+# sports-enthusiast
+uk-se-news: fitness team
+# squirrels-be-active
+uk-sq-act-teach: fitness team
+# squirrels-exciting-experiments
+uk-sq-exp-plant: science nature
+# squirrels-get-creative
+uk-sq-art-teach: arts team
+uk-sq-art-nature: arts nature
+# squirrels-go-wild
+uk-sq-wild-food: nature food
+# squirrels-let-it-grow
+uk-sq-grow-where: nature food
+# squirrels-lets-celebrate
+uk-sq-celeb-food: faith world food
+# survival-skills
+uk-sv-fire: camping fire
+uk-sv-signal: camping fire safety
+uk-sv-wait: camping fire aid
+# swimmer-stages-1-2
+uk-st-swim-rules: water safety
+# time-on-the-water
+uk-tw-story: water team
+# water-activities
+uk-wact-match: water fitness
+# writer
+uk-wr-interview: arts world
+uk-wr-penpal: arts digital

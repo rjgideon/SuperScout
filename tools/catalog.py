@@ -147,16 +147,21 @@ def plain(text, once=True):
     return list(dict.fromkeys(found)) if once else found
 
 
-def load(files, path):
-    """Returns ([(topic, label, more search words)], {activity id: {'topics', 'min', 'words', 'often'}})."""
-    topics, tags, part = [], {}, ''
+def load(files, path, guide_of=None):
+    """Returns ([(topic, label, more search words)], {activity id: {'topics', 'min', 'words', 'often'}}).
+    guide_of {activity id: guide key} lets a [Guides] section give the topics of every activity in a guide that has no line
+    of its own (the UK file, tools/uk/topics.txt, works that way)."""
+    topics, tags, gtags, part = [], {}, {}, ''
     for ln in open(path, encoding='utf-8'):
         ln = ln.strip()
         if not ln or ln[0] == '#': continue
         if ln[0] == '[': part = ln; continue
         key, _, val = ln.partition(':')
         if part == '[Topics]': topics.append((key,) + tuple(x.strip() for x in (val + '|').split('|')[:2]))
-        elif key in tags: sys.exit('topics.txt lists %s twice' % key)
+        elif part == '[Guides]':
+            if key in gtags: sys.exit('%s lists the guide %s twice' % (path, key))
+            gtags[key] = val.split()
+        elif key in tags: sys.exit('%s lists %s twice' % (path, key))
         else:
             val, _, by_hand = val.partition('=')
             tags[key] = val.split(), int(re.match(r'\s*(\d+) minutes', by_hand).group(1)) if by_hand else 0
@@ -165,12 +170,21 @@ def load(files, path):
     # what an activity is about: words it uses three times or more, unless a lot of activities do
     often = {g: {w for w, n in Counter(plain(' '.join(t), False)).items() if n > 2 and len(w) > 2} for g, (_, _, t) in found.items()}
     common = {w for w, n in Counter(w for s in often.values() for w in s).items() if n > len(found) / 12}
+    for g, ts in gtags.items():
+        odd = set(ts) - known
+        if odd: sys.exit('%s: the guide %s has an unknown topic: %s' % (path, g, ' '.join(odd)))
     for gid, (words, names, _) in found.items():
+        if (gid not in tags or not tags[gid][0]) and guide_of and gtags.get(guide_of.get(gid)):
+            tags[gid] = gtags[guide_of[gid]], tags.get(gid, ([], 0))[1]
         if gid not in tags or not tags[gid][0]:
-            sys.exit('%s has no topic. Add a line for it to tools/topics.txt, like "%s: camping". Topics: %s' % (gid, gid, ' '.join(k for k, _, _ in topics)))
+            if guide_of and gid in guide_of:
+                sys.exit('%s has no topic. Add a line for its guide to the [Guides] part of %s, like "%s: camping". Topics: %s' % (gid, path, guide_of[gid], ' '.join(k for k, _, _ in topics)))
+            sys.exit('%s has no topic. Add a line for it to %s, like "%s: camping". Topics: %s' % (gid, path, gid, ' '.join(k for k, _, _ in topics)))
         odd = set(tags[gid][0]) - known
         if odd: sys.exit('topics.txt: %s has an unknown topic: %s' % (gid, ' '.join(odd)))
         info[gid] = {'topics': tags[gid][0], 'min': tags[gid][1] or max(2, round(1 + words / WPM)), 'words': ' '.join(plain(names)), 'often': ' '.join(sorted(often[gid] - common - set(plain(names))))}
     gone = set(tags) - set(found)
-    if gone: sys.exit('topics.txt lists activities that no longer exist: ' + ' '.join(sorted(gone)))
+    if gone: sys.exit('%s lists activities that no longer exist: %s' % (path, ' '.join(sorted(gone))))
+    gone = set(gtags) - set((guide_of or {}).values())
+    if gone: sys.exit('%s lists guides with no activities: %s' % (path, ' '.join(sorted(gone))))
     return topics, info

@@ -488,32 +488,25 @@ def planned(p):
     return '<article class="card planned" data-card data-name="%s" data-tags="%s">\n<div class="card-top">%s<h3>%s</h3></div>\n<div class="tags">%s</div>\n<p>Guide planned</p>\n</article>' % (name, group, emblem(key), name, tags)
 
 
-def activities(ranks, badges):
-    """activities.html: the finder (assets/activities.js runs it), then every activity by guide."""
-    data = {}
-    for r in ranks + badges:
-        for g in r['used']:
-            data.setdefault(g, {'t': GAMES[g]['title'], 'k': GAMES[g]['kind'], 'm': INFO[g]['min'], 'p': INFO[g]['topics'], 'w': INFO[g]['words'], 'o': INFO[g]['often'], 'g': []})['g'].append([r['file'], r['title']])
-    total = len(data)
-
+def finder(data, topic_list, times, extra='', placeholder='Search, like bowline or tent', topic_word='Pick a topic', spell=None):
+    """The search box and filters that sit on top of an Activities page (assets/activities.js runs them), and their data.
+    data: {activity id: {'t' title, 'k' kind, 'm' minutes, 'p' topics, 'w' words, 'o' words it uses a lot, 'g' [[page, guide]], 's' sections (optional)}}.
+    extra: more filter rows to put first (the UK page adds its sections). spell: {typed word: word the guides use}."""
     def chips(attr, opts):
         return '\n'.join('<li><button class="chip" type="button" data-%s="%s" aria-pressed="%s">%s</button></li>' % (attr, k, 'false' if k else 'true', n) for k, n in opts)
-    topics = [('', 'All topics')] + [t[:2] for t in TOPICS]
-    o = [head('Activities | ' + SITE, 'Find a hands-on activity by topic or by how much time you have: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities').replace('</head>', '<link rel="stylesheet" href="assets/activities.css">\n</head>')]
-    o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
-    o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
-    o.append('''<section class="section finder" id="find" hidden><div class="wrap">
+    topics = [('', 'All topics')] + [t[:2] for t in topic_list]
+    return '''<section class="section finder" id="find" hidden><div class="wrap">
 <h2>What can I do today?</h2>
 <form class="search" role="search">
 <label class="sr-only" for="act-search">Search activities</label>
-<input id="act-search" type="search" placeholder="Search, like bowline or tent" autocomplete="off">
+<input id="act-search" type="search" placeholder="%s" autocomplete="off">
 <button class="btn" type="submit">Search</button>
 </form>
-<p class="find-label" id="find-time">How much time do you have?</p>
+%s<p class="find-label" id="find-time">How much time do you have?</p>
 <ul class="chips" aria-labelledby="find-time">
 %s
 </ul>
-<p class="find-label" id="find-topic">Pick a topic</p>
+<p class="find-label" id="find-topic">%s</p>
 <ul class="chips topic-chips" aria-labelledby="find-topic">
 %s
 </ul>
@@ -524,8 +517,22 @@ def activities(ranks, badges):
 <div id="act-results" hidden></div>
 <p class="find-note">Times are estimates from how much there is to read and do in each activity.</p>
 </div></section>
-<script type="application/json" id="act-data">%s</script>''' % (chips('time', TIMES), chips('topic', topics), '\n'.join('<option value="%s">%s</option>' % x for x in topics),
-                      json.dumps({'activities': data, 'topics': {k: n + ' ' + more for k, n, more in TOPICS}}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')))
+<script type="application/json" id="act-data">%s</script>''' % (placeholder, extra, chips('time', times), topic_word, chips('topic', topics), '\n'.join('<option value="%s">%s</option>' % x for x in topics),
+                      json.dumps(dict({'activities': data, 'topics': {k: n + ' ' + more for k, n, more in topic_list}}, **({'spell': spell} if spell else {})), ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
+
+
+def activities(ranks, badges):
+    """activities.html: the finder (assets/activities.js runs it), then every activity by guide."""
+    data = {}
+    for r in ranks + badges:
+        for g in r['used']:
+            data.setdefault(g, {'t': GAMES[g]['title'], 'k': GAMES[g]['kind'], 'm': INFO[g]['min'], 'p': INFO[g]['topics'], 'w': INFO[g]['words'], 'o': INFO[g]['often'], 'g': []})['g'].append([r['file'], r['title']])
+    total = len(data)
+
+    o = [head('Activities | ' + SITE, 'Find a hands-on activity by topic or by how much time you have: simulations, sorting games, puzzles and labs for Scouts.', '', 'activities').replace('</head>', '<link rel="stylesheet" href="assets/activities.css">\n</head>')]
+    o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
+    o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Simulations, puzzles, labs and games from every guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
+    o.append(finder(data, TOPICS, TIMES))
     for hd, gid, lst in (('Ranks', 'ranks', ranks), ('Merit badges', 'badges', badges)):
         o.append('<section id="%s" class="section by-guide%s"><div class="wrap">\n<h2>%s</h2>\n<div class="act-groups">' % (gid, ' band' if gid == 'ranks' else '', hd))
         for i, r in enumerate(lst):

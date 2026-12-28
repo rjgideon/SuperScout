@@ -6,6 +6,7 @@ Run from the repository folder:  python3 tools/uk/build_uk.py   (after tools/bui
 Sources
   tools/uk/badges/*.txt   one file per UK activity or staged badge guide, same markup as tools/build.py (see the top of that file)
   tools/uk/index.html     the UK home page template
+  tools/uk/topics.txt     topics for the UK Activities page: one line per guide, plus any activity that needs more
   assets/play/uk/*.js     the UK activities. Same engine (assets/play/play.js). Start a file with "// needs: think.js" etc. to load helpers
                           from assets/play/. Every activity id starts "uk-".
 
@@ -257,11 +258,44 @@ def parse(path):
     return r
 
 
-def activities(badges):
-    o = [head('Activities | ' + SITE, 'Hands-on activities for UK Scouts badges, from Squirrels to Scouts: sorting games, stories, quizzes and rehearsals.', '', 'activities')]
-    total = len({g for r in badges for g in r['used']})
-    o.append('<main id="main">\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
-    o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Games, stories and rehearsals from every UK guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span></p>\n</div></div>' % (emblem('activities'), total))
+# The Activities page filters. Nearly every UK activity is a quick one (about 2 minutes in December 2026), so the time
+# chips split the quick ones from the longer ones instead of using the US page's wider steps.
+TIMES = [('', 'Any time'), ('2-2', 'About 2 min'), ('3-99', '3 min or more')]
+# American spellings a visitor might type, and the British ones the UK guides use. The search swaps them before it looks.
+SPELL = {'color': 'colour', 'colors': 'colours', 'favorite': 'favourite', 'center': 'centre', 'meter': 'metre', 'meters': 'metres',
+         'kilometer': 'kilometre', 'kilometers': 'kilometres', 'liter': 'litre', 'liters': 'litres', 'theater': 'theatre', 'gray': 'grey',
+         'organize': 'organise', 'practice': 'practise', 'defense': 'defence', 'tire': 'tyre', 'tires': 'tyres', 'mom': 'mum',
+         'neighbor': 'neighbour', 'neighbors': 'neighbours', 'flashlight': 'torch', 'cellphone': 'phone',
+         'pocketknife': 'knife', 'penknife': 'knife', 'jello': 'jelly', 'trash': 'rubbish', 'garbage': 'rubbish', 'airplane': 'aeroplane',
+         'harbor': 'harbour', 'program': 'programme', 'math': 'maths', 'ax': 'axe', 'labor': 'labour', 'honor': 'honour', 'humor': 'humour',
+         'behavior': 'behaviour', 'traveling': 'travelling', 'catalog': 'catalogue', 'mold': 'mould', 'plow': 'plough', 'cozy': 'cosy'}
+
+
+def sections_of(r):
+    """The sections an activity in this guide is for. Stage 1 and 2 guides of staged badges are for every section."""
+    return [x[0] for x in SECTIONS] if EXTRA[r['key']].get('young') else [r['sec']]
+
+
+def guide_label(r):
+    """The guide's name in a search result. Young sections share badge names with Scouts (Chef, Artist), so they say whose."""
+    return '%s (%s)' % (r['title'], SEC[r['sec']][1]) if r['sec'] in YOUNG else r['title']
+
+
+def activities(badges, topics, info):
+    o = [head('Activities | ' + SITE, 'Find a hands-on activity for UK Scouts badges by section, topic or time, from Squirrels to Scouts: sorting games, stories, quizzes and rehearsals.', '', 'activities').replace('</head>', '<link rel="stylesheet" href="assets/activities.css">\n</head>')]
+    data = {}
+    for r in badges:
+        for g in r['used']:
+            a = data.setdefault(g, {'t': B.GAMES[g]['title'], 'k': B.GAMES[g]['kind'], 'm': info[g]['min'], 'p': info[g]['topics'], 'w': info[g]['words'], 'o': info[g]['often'], 'g': [], 's': []})
+            if [r['file'], guide_label(r)] not in a['g']:
+                a['g'].append([r['file'], guide_label(r)])
+            a['s'] += [x for x in sections_of(r) if x not in a['s']]
+    total = len(data)
+    o.append('<main id="main" data-activities>\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> Activities</p>')
+    o.append('<div class="guide-title">%s<h1>Activities</h1></div>\n<p class="lead">Games, stories and rehearsals from every UK guide. Each one is worth up to three stars, saved on this device only.</p>\n<p class="meta"><span class="tag">%d activities</span> <span class="tag tag-eagle" data-star-total>0 of %d stars</span></p>\n</div></div>' % (emblem('activities'), total, total * 3))
+    secs = '<p class="find-label" id="find-section">Which section?</p>\n<ul class="chips" aria-labelledby="find-section">\n%s\n</ul>\n' % '\n'.join(
+        '<li><button class="chip" type="button" data-section="%s" aria-pressed="%s">%s</button></li>' % (k, 'false' if k else 'true', n) for k, n in [('', 'All sections')] + [(x[0], x[1]) for x in SECTIONS])
+    o.append(B.finder(data, topics, TIMES, extra=secs, placeholder='Search, like reef knot or compass', spell=SPELL))
     for sec in SECTIONS:
         lst = [r for r in badges if r['sec'] == sec[0] and r['used']]
         if not lst:
@@ -270,9 +304,9 @@ def activities(badges):
         for r in lst:
             o.append('<div class="act"><div class="card-top">%s<h3><a href="%s">%s</a></h3></div>\n<ul>%s</ul></div>' % (
                 emblem(r['key']), r['file'], r['title'],
-                ''.join('<li><a href="%s#play-%s">%s</a><span class="act-kind">%s</span><span class="act-stars" data-stars="%s"></span></li>' % (r['file'], g, html.escape(B.GAMES[g]['title'], quote=False), B.GAMES[g]['kind'], g) for g in r['used'])))
+                ''.join('<li><a href="%s#play-%s">%s</a><span class="act-kind">About %d min · %s</span><span class="act-stars" data-stars="%s"></span></li>' % (r['file'], g, html.escape(B.GAMES[g]['title'], quote=False), info[g]['min'], B.GAMES[g]['kind'], g) for g in r['used'])))
         o.append('</div></div></section>')
-    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script>document.querySelectorAll("[data-stars]").forEach(function(e){var n=SS.best(e.getAttribute("data-stars"));e.innerHTML=SS.starRow(n);e.setAttribute("role","img");e.setAttribute("aria-label",n+" of 3 stars")})</script>\n'))
+    o.append('</main>' + foot('<script src="assets/play/play.js"></script>\n<script src="assets/activities.js"></script>\n'))
     return '\n'.join(o)
 
 
@@ -369,7 +403,13 @@ def main():
                  'AWARDS': ('<section id="awards" class="section band"><div class="wrap">\n<h2>Scouts awards <span class="ages">ages 10\u00bd to 14</span></h2>\n<p class="sub">Challenge awards, and the Chief Scout\'s Gold Award they lead to.</p>\n<div class="grid">\n%s\n</div>\n</div></section>' % '\n'.join(card(r) for r in sawards)) if sawards else ''}.items():
         t = t.replace('{{%s}}' % k, v)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(relink(t))
-    open(os.path.join(out, 'activities.html'), 'w', encoding='utf-8').write(relink(localise(activities(badges), 'uk/activities.html')))
+    guide_of = {}
+    for r in badges:
+        for g in r['used']:
+            guide_of.setdefault(g, r['key'])
+    plays = {'uk/' + f: open(os.path.join(UKPLAY, f), encoding='utf-8').read() for f in sorted(os.listdir(UKPLAY)) if f.endswith('.js')}
+    topics, info = B.catalog.load(plays, os.path.join(TOOLS_UK, 'topics.txt'), guide_of)
+    open(os.path.join(out, 'activities.html'), 'w', encoding='utf-8').write(relink(localise(activities(badges, topics, info), 'uk/activities.html')))
     unused = {g for g in B.GAMES if g.startswith('uk-')} - {g for r in badges for g in r['used']}
     if unused:
         print('NOT PLACED:', ', '.join(sorted(unused)))
