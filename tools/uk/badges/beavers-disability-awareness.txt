@@ -1,0 +1,81 @@
+@badge beavers-disability-awareness | Disability Awareness | Find out about disability, helpful equipment, accessible places, ways to communicate and assistance animals.
+@uksection beavers
+@icon <circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>
+@version Follows the Beavers Disability Awareness badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card What disability means, helpful equipment, accessible places and assistance dogs.
+@official https://www.scouts.org.uk/beavers/activity-badges/disability-awareness/
+@grownup The badge has four parts: what disability means and two disabilities, equipment and accessible places, ways of communicating, and assistance animals. The leaders decide when each part is done.
+@grownup The guide follows Scope's lead and talks about "disabled people" and the barriers that society can remove. Each person decides how they describe their own disability, so if a disabled person visits the Colony, let them share only what they are happy to share. A visit to a local place needs the usual adults and permissions.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Different disabilities | Lots of people are disabled, in lots of different ways.
+
+@item 1.1 | What disability means
+@todo find out what the word disability means and how many different things it covers.
+- A disability can affect how someone moves, sees, hears, learns, thinks or feels. It lasts a long time.
+- Some disabilities you can see. Many you can't.
+- Often the problem is a barrier, like steps with no ramp, not the person.
+!play uk-bv-dis-barrier
+@discuss a barrier you have noticed, and how it could be fixed.
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+@src GOV.UK: definition of disability under the Equality Act 2010 | https://www.gov.uk/definition-of-disability-under-equality-act-2010
+
+@item 1.2 | Two different disabilities
+@todo learn more about two different disabilities.
+- You could learn about one you can see and one you can't.
+- Everyone is different. People describe their own disability in their own way.
+@show
+- With your leaders, find out about two disabilities and tell your Colony one thing you learnt about each.
+@src Scouts: Beavers Disability Awareness badge | https://www.scouts.org.uk/beavers/activity-badges/disability-awareness/
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+
+@section 2 | Equipment and adaptations | Things and places that help.
+
+@item 2.1 | Helpful equipment
+@todo learn about one piece of equipment that helps disabled people: what it does, and when and how it's used.
+- A hearing aid makes sounds louder and clearer.
+- A white cane helps a person who is blind or partially sighted find kerbs and steps. Red stripes mean the person is deafblind.
+- A wheelchair helps someone get around.
+!play uk-bv-dis-kit
+@show
+- Find out about one piece of equipment. If a disabled person is happy to, they could show your Colony something they use.
+@src NHS: hearing aids and implants | https://www.nhs.uk/conditions/hearing-aids-and-implants/
+@src Sense: mobility canes | https://www.sense.org.uk/information-and-advice/technology/mobility-canes/
+
+@item 2.2 | Visit a local place
+@todo visit a place near you and find out how it helps everyone get in and join in.
+- You could visit a library, supermarket, cinema, playground or community centre.
+- Look for ramps, lifts, accessible toilets, or autism-friendly film showings.
+- Ask what difference it makes.
+@show
+- Visit a place with your Colony and spot three things that make it easier for disabled people to use.
+@src Scouts: Beavers Disability Awareness badge | https://www.scouts.org.uk/beavers/activity-badges/disability-awareness/
+@src Scope: the social model of disability | https://www.scope.org.uk/social-model-of-disability
+
+@section 3 | Communication | Lots of ways to share what you mean.
+
+@item 3.1 | Ways to communicate
+@todo find out about at least two ways of communicating that disabled people use.
+- British Sign Language (BSL) is a whole language. It uses hands, face and body, and has its own grammar.
+- Irish Sign Language (ISL) is used in Northern Ireland and across Ireland.
+- Makaton uses signs and symbols together with speech.
+!play uk-bv-dis-talk
+@show
+- Learn to sign a few words, like hello or thank you, from a good teacher or video, and show your Colony.
+@src RNID: British Sign Language | https://rnid.org.uk/information-and-support/deaf-awareness/british-sign-language/
+@src Sign Language Week: what is BSL and ISL? | https://signlanguageweek.org.uk/what-is-bsl
+@src Makaton | https://www.makaton.org/
+
+@section 4 | Assistance animals | Working dogs need to concentrate.
+
+@item 4.1 | Assistance animals
+@todo learn about different assistance animals and how to behave around them.
+- Guide dogs help people who are blind or partially sighted get around.
+- Hearing dogs tell deaf people about sounds, like a doorbell or a smoke alarm.
+- When a dog is working, don't stroke it, talk to it or feed it. Admire it from a distance.
+- If the owner says no, that's fine.
+!play uk-bv-dis-dog
+@src Guide Dogs: avoiding guide dog distractions | https://www.guidedogs.org.uk/blog/avoiding-guide-dog-distractions-dont-dive-on-the-dog
+@src Hearing Dogs for Deaf People: what is a hearing dog? | https://hearingdogs.org.uk/support/hearingdogs/about

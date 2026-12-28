@@ -1,0 +1,49 @@
+@badge squirrels-get-creative | Get Creative | Make a picture or model, teach an action song and make art from nature.
+@uksection squirrels
+@icon <path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2H18a3 3 0 0 0 3-3c0-5-4-8-9-8z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/>
+@version Follows the Squirrels Get Creative badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card A picture or model, an action song and nature art.
+@official https://www.scouts.org.uk/squirrels/activity-badges/get-creative/
+@grownup This badge has three parts: making a picture or model of something your child loves, helping another Squirrel learn an action song, and making something from natural materials with a friend. Your Squirrel's leaders decide when a part is done.
+@grownup Use child-safe paints and glue, and wash hands after mud or nature play. If a computer or tablet is used, an adult is involved. Only collect fallen leaves and twigs.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Make what you love | A picture or a model.
+
+@item 1 | Picture or model
+@todo make a picture or model of something you love.
+- It can be anything, even something silly.
+- Use paints, crayons, a tablet, mud or grass.
+!play uk-sq-art-tools
+@show
+- Make a picture or model of something you love.
+- Show it to your leader and say what it is.
+@src Scouts: Squirrels Get Creative badge | https://www.scouts.org.uk/squirrels/activity-badges/get-creative/
+
+@section 2 | Action song | Sing it and do the moves.
+
+@item 2 | Teach an action song
+@todo help another Squirrel learn a song with actions.
+- Pick a song you know, or make one up.
+- You can add new actions to a song.
+- Sing slowly first, and show each action.
+!play uk-sq-art-teach
+@show
+- Teach another Squirrel an action song, then sing it together.
+@src Scouts: Squirrels Get Creative badge | https://www.scouts.org.uk/squirrels/activity-badges/get-creative/
+
+@section 3 | Nature art | Make something with a friend.
+
+@item 3 | Make art from nature
+@todo work with another Squirrel to make something from natural materials.
+- Use leaves, twigs, bark rubbings or mud.
+- Pick up things that have already fallen.
+- Leave living plants and trees alone.
+!play uk-sq-art-nature
+@show
+- With a friend, make a picture or pattern from leaves, twigs and other natural things.
+- Wash your hands after.
+@src Scouts: Squirrels Get Creative badge | https://www.scouts.org.uk/squirrels/activity-badges/get-creative/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors

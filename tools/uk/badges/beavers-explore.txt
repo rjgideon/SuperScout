@@ -1,0 +1,56 @@
+@badge beavers-explore | Explore | Choose a place, guess what you'll find, go exploring and share what you discovered.
+@uksection beavers
+@icon <circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>
+@version Follows the Beavers Explore badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Plan, explore and share what you find.
+@official https://www.scouts.org.uk/beavers/activity-badges/explore/
+@grownup The badge has four parts: choose where to explore, think about what you might find, go, and tell other Beavers what you discovered. The leaders decide when each part is done.
+@grownup The leaders plan the trip, the adults needed and permissions. Check the weather and tide times for the seashore, and send your Beaver with suitable clothes, water and anything they need for health reasons.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Choose a place | Where will you explore?
+
+@item 1 | Decide where to explore
+@todo help choose a place to explore.
+- You could explore the seashore, a forest or park, woodland, or a town.
+- Your leaders will check the weather and plan how to get there.
+!play uk-bv-expl-pack
+@src Scouts: Beavers Explore badge | https://www.scouts.org.uk/beavers/activity-badges/explore/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 2 | What will you find? | Make a guess before you go.
+
+@item 2 | Think about what you'll find
+@todo think about what you expect to find there.
+- At the seashore you might find shells and rock pools.
+- In a wood you might find leaves, bugs and birds.
+- In a town you might find old buildings, shops and statues.
+!play uk-bv-expl-where
+@discuss what you hope to see, and write or draw a list to take with you.
+@src Scouts: Beavers Explore badge | https://www.scouts.org.uk/beavers/activity-badges/explore/
+
+@section 3 | Go exploring | Look, listen and stay with your group.
+
+@item 3 | Go on the exploration
+@todo go and explore with your Colony.
+- Stay with your group and your leaders.
+- Look, listen and spot things from your list.
+- Leave gates as you find them, give animals space and take your rubbish home.
+!play uk-bv-expl-code
+@show
+- Go exploring with your Colony and tick off things you find.
+!never wander off from your group.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 4 | Tell other Beavers | Share your discoveries.
+
+@item 4 | Share what you discovered
+@todo tell other Beavers what you found.
+- What did you find that you expected?
+- What surprised you?
+- You could show photos, drawings or a map.
+@show
+- Tell your Colony about your exploration, with a picture, a map or something you made.
+@src Scouts: Beavers Explore badge | https://www.scouts.org.uk/beavers/activity-badges/explore/

@@ -1,0 +1,70 @@
+@badge beavers-money-skills | Money Skills | Get to know coins and notes, save up for something, choose between wants and needs, and find out how money has changed.
+@uksection beavers
+@icon <circle cx="9" cy="12" r="6"/><circle cx="9" cy="12" r="3"/><path d="M15 6h5v12h-5"/>
+@version Follows the Beavers Money Skills badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Coins and notes, saving up, wants and needs, and money long ago.
+@official https://www.scouts.org.uk/beavers/activity-badges/money-skills/
+@grownup This badge has four parts: knowing coins and notes (and designing one), saving or collecting something, choosing between wants, needs and sharing, and a creative look at how money has changed. The leaders decide when each part is done.
+@grownup Saving doesn't have to be money: the official page says your Beaver can collect anything, like stickers or leaves. Please don't feel you need to give your child money for this badge. If you talk about paying online or by card, an adult should be the one who pays.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Coins and notes | Know what each one is worth, then design your own.
+
+@item 1 | Know your money, then make your own
+@todo learn what different coins and notes are worth, then design a coin or note of your own.
+- Coins: 1p, 2p, 5p, 10p, 20p, 50p, £1 and £2.
+- Notes: £5, £10, £20 and £50.
+- 100 pence make £1.
+- Notes today are made of a thin plastic called polymer.
+!play uk-bv-money-value
+!play uk-bv-money-coins
+@show
+- Sort some real or toy coins from smallest value to biggest.
+- Draw your own coin or note. What picture is on it? What is it worth?
+@discuss who or what you would put on your own note, and why.
+@src Scouts: Beavers Money Skills badge | https://www.scouts.org.uk/beavers/activity-badges/money-skills/
+@src The Royal Mint: UK coin designs and specifications | https://www.royalmint.com/discover/uk-coins/coin-design-and-specifications/
+@src Bank of England: current banknotes | https://www.bankofengland.co.uk/banknotes/current-banknotes
+@src Bank of England: payments through time | https://www.bankofengland.co.uk/museum/whats-on/exhibitions/325-years-exhibition/payments-through-time
+
+@section 2 | Save up | Watch your pile grow.
+
+@item 2 | Save and keep track
+@todo choose something to save or collect, and keep track of how much you have.
+- It can be money, stickers, conkers, buttons or anything you like.
+- Each week, count it and write down the number.
+- Is it going up? What helps it grow?
+@show
+- Save or collect something for a few weeks.
+- Keep a chart or a jar with a line on it, and show your leader how it grew.
+@src Scouts: Beavers Money Skills badge | https://www.scouts.org.uk/beavers/activity-badges/money-skills/
+
+@section 3 | Want, need or share? | Making good choices.
+
+@item 3 | Want, need, or give
+@todo show how you choose between things you want, things you need, and things you give or share.
+- A need is something you must have, like food, water or a coat in the cold.
+- A want is something nice to have, like a toy or sweets.
+- You can also give or share, like giving to a food bank or a charity.
+!play uk-bv-money-want
+@show
+- With your Lodge or Colony, sort some pictures or objects into want, need and share.
+- Say why you put each one where you did.
+@src Scouts: Beavers Money Skills badge | https://www.scouts.org.uk/beavers/activity-badges/money-skills/
+
+@section 4 | Money long ago and today | From wooden sticks to tapping a card.
+
+@item 4 | The story of money
+@todo find a fun way to tell how money has changed, and how we can pay for things today.
+- Long ago in England, notched wooden "tally sticks" kept track of what people owed.
+- Then came paper banknotes. The Bank of England made its first ones over 300 years ago.
+- In 1971 the UK changed to 100 pence in a pound.
+- Today we can pay with coins, notes, cards, or tap a card to pay.
+!play uk-bv-money-time
+@show
+- Pick a fun way to tell the story: a drawing, a play, a timeline or a pretend shop.
+- Show the different ways people pay today, like cash and cards.
+@src Bank of England: payments through time | https://www.bankofengland.co.uk/museum/whats-on/exhibitions/325-years-exhibition/payments-through-time
+@src Scouts: Beavers Money Skills badge | https://www.scouts.org.uk/beavers/activity-badges/money-skills/

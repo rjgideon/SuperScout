@@ -1,0 +1,78 @@
+@badge beavers-international | International | Play, sing or dance from another country, meet Beavers abroad, match flags, try new food and say hello.
+@uksection beavers
+@icon <path d="M4 5h10v7H8l-3 3v-3H4zM14 9h6v7h-1v3l-3-3h-2"/>
+@version Follows the Beavers International badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Songs, games and food from other countries, Beavers around the world, flags and new words.
+@official https://www.scouts.org.uk/beavers/activity-badges/international/
+@grownup This badge has five parts: a song, game or dance from another country, finding out about young Scouts in another country, a flag matching game, tasting food from another country and learning hello and goodbye in another language. The leaders decide when a part is done.
+@grownup Tell the leaders about allergies and foods your child doesn't eat, for health, faith or family reasons, before any tasting. If your family speaks another language at home, your child could teach the Colony their hello and goodbye.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Song, game or dance | From another country.
+
+@item 1 | Learn and perform
+@todo learn a song, play a game or do a dance from another country.
+- Ask friends and family about games, songs or dances they know.
+- Find out which country it comes from.
+@show
+- Learn it, then sing, play or dance it with your Colony.
+@src Scouts: Beavers International badge | https://www.scouts.org.uk/beavers/activity-badges/international/
+
+@section 2 | Beavers around the world | Young Scouts in other countries.
+
+@item 2 | Find out about them
+@todo find out about Beavers, or the youngest Scouts, in another country.
+- Scouting happens in 216 countries and territories.
+- In Canada, Beaver Scouts are 5 to 7. They meet in a Colony, with Lodges, like you. Their motto is "Sharing, Sharing, Sharing".
+- In Australia, the youngest are Joey Scouts. They start at 5 and wear a scarf and woggle.
+- What do they wear? What is their Promise? Find out as much as you can.
+!play uk-bv-int-beavers
+@show
+- Pick a country and find out what its young Scouts are called, what they wear and what they promise.
+- Tell your Colony what you found.
+@src Scouts: world Scouting | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/world-scouting/world-scouting/
+@src Scouts Canada: Beaver Scouts | https://www.scouts.ca/programs/sections/beaver-scouts.html
+@src Scouts Victoria: Joey Scouts | https://scoutsvictoria.com.au/age-sections-adults/joey-scouts/
+
+@section 3 | Flags | Match flags and countries.
+
+@item 3 | Flag game
+@todo play a game to match flags to their countries, using facts to help.
+- Canada's flag has a red maple leaf on white, with red at each side.
+- Japan's flag is a red circle, the rising sun, on white.
+- Wales has a red dragon on white and green.
+- India's flag has saffron, white and green stripes and a navy blue wheel.
+!play uk-bv-int-flags
+@show
+- Play a flag matching game with your Colony.
+@src Government of Canada: description of the National Flag of Canada | https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html
+@src Government of Japan: national flag and anthem | https://www.japan.go.jp/japan/flagandanthem/
+@src Flag Institute: a red dragon on a field of green | https://www.flaginstitute.org/wp/flag-facts/a-blood-red-dragon-on-a-field-of-green/
+@src Know India: national flag | https://knowindia.india.gov.in/national-identity-elements/national-flag.php
+
+@section 4 | Food | Taste and vote.
+
+@item 4 | Try and vote
+@todo try different food from another country, then vote for your favourite.
+- Look, smell, then taste a small bit.
+- It's fine not to like it. "No thank you" is polite.
+@show
+- Taste some dishes from another country with your Colony.
+- Vote for your favourite and say why.
+@src Scouts: Beavers International badge | https://www.scouts.org.uk/beavers/activity-badges/international/
+
+@section 5 | Hello and goodbye | In another language.
+
+@item 5 | Say hello and goodbye
+@todo learn to say hello and goodbye in a language that isn't your own.
+- French: Bonjour (hello), Au revoir (goodbye).
+- Spanish: Hola, Adiós. Welsh: Shwmae, Hwyl fawr.
+- Japanese: Konnichiwa, Sayōnara.
+!play uk-bv-int-hello
+!play uk-bv-int-bye
+@show
+- Say hello and goodbye in your new language to your Colony or a leader.
+@src City Lit: how to say hello in different languages | https://www.citylit.ac.uk/blog/how-to-say-hello-in-different-languages
+@src Berlitz: goodbye in different languages | https://www.berlitz.com/blog/goodbye-different-languages

@@ -1,0 +1,53 @@
+@badge squirrels-feel-good | Feel Good | Do things you enjoy, notice your feelings and make a comfy space with friends.
+@uksection squirrels
+@icon <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>
+@version Follows the Squirrels Feel Good badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active world
+@card Things that make you feel good, your feelings and a comfy den.
+@official https://www.scouts.org.uk/squirrels/activity-badges/feel-good/
+@grownup This badge is about looking after your mind: doing enjoyable things, noticing feelings, and spending time with friends in a comfy space. Your Squirrel's leaders decide when a part is done.
+@grownup No child has to share a feeling they don't want to. If your child seems worried or upset for a while, talk to the leaders or your GP. Dens and blanket forts need an adult to check they are safe.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Things you enjoy | What makes you feel good?
+
+@item 1 | Do something you enjoy
+@todo try activities that make you feel good, or help you relax.
+- Team games and puzzles can give you an "I did it!" feeling.
+- A craft or a story can help you feel calm.
+- Pick something a bit tricky, so you practise thinking hard.
+!play uk-sq-feel-calm
+@show
+- Try some fun or calm activities with your Drey.
+- Pick one to keep doing, so you have something to look forward to.
+@src Scouts: Squirrels Feel Good badge | https://www.scouts.org.uk/squirrels/activity-badges/feel-good/
+@src NHS: 5 steps to mental wellbeing | https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/
+
+@section 2 | Check your feelings | How do you feel right now?
+
+@item 2 | Notice your feelings
+@todo take a minute to notice how you feel, and remember what makes you happy.
+- Feelings can show in your body, like a fast heart or a big smile.
+- All feelings are OK. It helps to say them.
+- What could you do to make someone else feel happy?
+!play uk-sq-feel-kind
+@show
+- Sit quietly for a minute and think: how do I feel?
+- Tell a leader or friend one thing that makes you happy, if you want to.
+@q Who can you tell if you feel sad or worried?
+@a A grown-up you trust, like your parent or carer, a leader or a teacher.
+@src Scouts: Squirrels Feel Good badge | https://www.scouts.org.uk/squirrels/activity-badges/feel-good/
+
+@section 3 | A comfy space | Time with friends.
+
+@item 3 | Make a comfy space
+@todo make a comfy space and spend time there with your friends.
+- Build a blanket fort indoors, or a den outside.
+- Inside, play games, sing songs or find out about your friends.
+!play uk-sq-feel-den
+@show
+- Make a comfy space with your Drey.
+- Spend time there together, playing, singing or chatting.
+@src Scouts: Squirrels Feel Good badge | https://www.scouts.org.uk/squirrels/activity-badges/feel-good/
+@src NHS: 5 steps to mental wellbeing | https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/

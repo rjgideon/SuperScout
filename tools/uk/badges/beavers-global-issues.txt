@@ -1,0 +1,69 @@
+@badge beavers-global-issues | Global Issues | Save energy, try fair trade food, learn about endangered animals and make a water filter.
+@uksection beavers
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+@version Follows the Beavers Global Issues badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Saving energy, fair trade, endangered animals and clean water.
+@official https://www.scouts.org.uk/beavers/activity-badges/global-issues/
+@grownup This badge links to the Global Goals. Your Beaver learns about saving energy or recycling, tries fairly traded food, learns about endangered animals (with a mask or costume) and makes a simple water filter. The leaders decide when a part is done.
+@grownup Tell the leaders about allergies before any tasting. An adult does any cutting of plastic bottles. A home-made filter only makes water look clearer: it does not make it safe, so nobody drinks the filtered water.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Save energy or recycle | Three ideas for your Colony.
+
+@item 1 | Three ways to help
+@todo learn how to save energy or recycle, and choose three ways your Colony could do it.
+- Switch off lights when you leave a room.
+- Turn things off at the plug, not on standby.
+- Have a shorter shower. Boil only the water you need.
+!play uk-bv-glob-energy
+@show
+- With your Colony, pick three ideas and try them at meetings.
+- Make a poster to remind everyone.
+@src Energy Saving Trust: top tips for saving energy | https://www.energysavingtrust.org.uk/sites/default/files/BESW%20top%20tips%20v3.pdf
+
+@section 2 | Fair trade | Food that gives farmers a better deal.
+
+@item 2 | Taste and talk
+@todo try some fairly traded foods, and talk about why fair trade helps.
+- Fairtrade aims to give farmers and workers a fairer income.
+- Look for the Fairtrade Mark on the packet.
+- Bananas, chocolate, tea and coffee can all be Fairtrade.
+!play uk-bv-glob-fair
+@show
+- Taste some Fairtrade foods with your Colony.
+- Find the Fairtrade Mark on each packet.
+@src Fairtrade: what Fairtrade is for | https://www.fairtrade.net/uk-en.html
+
+@section 3 | Endangered animals | Why they are in danger and how to help.
+
+@item 3 | Animals in danger
+@todo learn about some endangered animals, and become one with a mask or costume.
+- Polar bears need sea ice to hunt. The ice is melting as the world warms.
+- Sea turtles can mistake plastic for jellyfish, and get caught in fishing nets.
+- Tigers and white rhinos are hunted illegally. Many animals are losing their homes.
+!play uk-bv-glob-animals
+@show
+- Make a mask or costume of an endangered animal.
+- Tell your Colony why it is in danger and one way to help.
+@src WWF: polar bear conservation | https://wwf.panda.org/polar-bear-conservation
+@src WWF: sea turtle | https://www.worldwildlife.org/species/sea-turtle
+@src WWF: tiger | https://www.worldwildlife.org/species/tiger
+@src WWF: white rhino | https://www.worldwildlife.org/species/white-rhino
+@src WWF: mountain gorilla | https://www.worldwildlife.org/species/mountain-gorilla
+
+@section 4 | Clean water | Not everyone has safe water to drink.
+
+@item 4 | Talk and make a filter
+@todo talk about why some people can't get clean, safe water, and make a water filter.
+- About one in four people in the world don't have safely managed drinking water.
+- Dirty water can make people very ill.
+- Some people walk a long way to fetch water, often girls.
+!play uk-bv-glob-filter
+@show
+- A grown-up cuts a plastic bottle. You fill it with layers like cotton wool, kitchen roll and pebbles.
+- Pour in muddy water and watch it come out clearer.
+!never drink water from your filter. It looks cleaner, but it is not safe.
+@src UNICEF UK: the importance of access to clean water | https://www.unicef.org.uk/what-we-do/water-and-sanitation/access-to-clean-water/
+@src Scouts: Beavers Global Issues badge | https://www.scouts.org.uk/beavers/activity-badges/global-issues/

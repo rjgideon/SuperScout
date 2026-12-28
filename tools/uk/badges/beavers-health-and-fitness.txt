@@ -1,0 +1,65 @@
+@badge beavers-health-and-fitness | Health and Fitness | Get moving, make a healthy snack, feel your heartbeat and tell others how to stay healthy.
+@uksection beavers
+@icon <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/><path d="M5 12h3l2-3 3 6 2-3h4"/>
+@version Follows the Beavers Health and Fitness badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Agility games, healthy snacks, your heartbeat and sharing healthy tips.
+@official https://www.scouts.org.uk/beavers/activity-badges/health-and-fitness/
+@grownup This badge has four parts: three agility activities, learning about healthy foods and making a snack, feeling the heartbeat before and after exercise, and telling others about healthy eating and exercise. The leaders decide when a part is done.
+@grownup Tell the leaders about allergies, medical conditions and foods your child doesn't eat, for health, faith or family reasons. An adult does anything with a knife or heat, and keeps the games on safe, clear ground.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Agility | Quick feet and good balance.
+
+@item 1 | Three agility activities
+@todo take part in three agility activities.
+- Try an obstacle course, skipping or hula hooping.
+- Or a slalom relay, crab football or an egg and spoon race.
+- Agility means moving quickly and changing direction.
+@show
+- Take part in three different agility games with your Colony.
+- Warm up first, and look out for others.
+@src Scouts: Beavers Health and Fitness badge | https://www.scouts.org.uk/beavers/activity-badges/health-and-fitness/
+
+@section 2 | Healthy food | Know your foods and make a snack.
+
+@item 2 | Learn and make
+@todo learn about healthy foods, and make yourself a snack with some of them.
+- Eat at least 5 portions of fruit and vegetables a day.
+- Bread, rice, pasta and potatoes give you energy.
+- Sweets, cakes and crisps are for now and then, in small amounts.
+- Drink plenty of water.
+!play uk-bv-hf-food
+@show
+- Wash your hands.
+- Make a snack with fruit, vegetables or wholegrain bread, with a grown-up's help.
+@src NHS: the Eatwell Guide | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+
+@section 3 | Your heartbeat | Feel it change.
+
+@item 3 | Before and after
+@todo feel your heartbeat before and after different activities, and find out why it changes.
+- Put two fingers on the inside of your wrist, below your thumb. Press gently.
+- Count the beats while a leader times one minute.
+- When you run or jump, your muscles need more oxygen. Your heart beats faster to send blood to them.
+!play uk-bv-hf-pulse
+!play uk-bv-hf-heart
+@show
+- Count your beats sitting still.
+- Do star jumps or run on the spot, then count again.
+- Try a few activities. Which made your heart go fastest?
+@src British Heart Foundation: checking your pulse | https://www.bhf.org.uk/informationsupport/tests/checking-your-pulse
+@src British Heart Foundation: heart rate and exercise | https://www.bhf.org.uk/informationsupport/heart-matters-magazine/medical/ask-the-experts/heart-rate-exercise
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/
+
+@section 4 | Spread the word | Tell others how to stay healthy.
+
+@item 4 | Share healthy tips
+@todo tell other people about healthy eating and exercise.
+- Make a poster, act out a short sketch, or make something on a computer.
+- Children should be active for about 60 minutes a day, on average.
+@show
+- Make your poster, sketch or digital project and share it with your Colony or family.
+@src Scouts: Beavers Health and Fitness badge | https://www.scouts.org.uk/beavers/activity-badges/health-and-fitness/
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-children-and-young-people/

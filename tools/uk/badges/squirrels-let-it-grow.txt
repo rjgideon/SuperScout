@@ -1,0 +1,57 @@
+@badge squirrels-let-it-grow | Let It Grow | Grow a plant of your own, look after it, and find out where fruit and vegetables come from.
+@uksection squirrels
+@icon <path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 15c0-3 2-5 6-5 0 3-2 5-6 5zM7 21h10"/>
+@version Follows the Squirrels Let It Grow badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors stem
+@card Grow a plant, look after it, and find out how fruit and vegetables grow.
+@official https://www.scouts.org.uk/squirrels/activity-badges/let-it-grow/
+@grownup This badge has three parts: growing a plant, looking after it and telling the Drey how it changed, and finding out where fruit and vegetables come from. Your Squirrel chooses the plant, indoors or outdoors. The leaders decide when a part is done.
+@grownup Help with anything sharp, and with compost: wear gloves if needed and wash hands afterwards. Check that any plant you grow is safe to have around young children before you start.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Grow a plant | You choose what to grow.
+
+@item 1 | Plant a seed
+@todo have a go at growing a plant of your own.
+- You choose: a flower, or something to eat.
+- It can live indoors on a windowsill, or outdoors.
+- Cress and radishes grow fast. Sunflowers grow tall.
+!play uk-sq-grow-steps
+@show
+- Pick your seed with a grown-up.
+- Put compost in a pot or tray, or find a sunny bit of garden.
+- Sow the seeds, then water them gently.
+@src Scouts: Squirrels Let It Grow badge | https://www.scouts.org.uk/squirrels/activity-badges/let-it-grow/
+@src RHS: grow it, family activities | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it
+@src RHS: grow a cress head | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/cress
+
+@section 2 | Look after it | Water, light and watching.
+
+@item 2 | Care for your plant
+@todo give your plant water and light, watch it change, and tell the other Squirrels.
+- Plants need water. Give them a drink when the soil is dry.
+- Plants need light. Sunflowers like lots of sun.
+- Slugs and snails like to eat new shoots.
+!play uk-sq-grow-needs
+@show
+- Water your plant and keep it in the light.
+- Look at it every few days. Is it taller? Has it got new leaves?
+- Tell your Drey what happened. You could bring a drawing or a photo.
+@discuss what changed first: roots, a shoot, or leaves?
+@src Scouts: Squirrels Let It Grow badge | https://www.scouts.org.uk/squirrels/activity-badges/let-it-grow/
+@src RHS: how to grow sunflowers | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it/sunflower
+
+@section 3 | Food from plants | Where does it grow?
+
+@item 3 | Where does my food grow?
+@todo find out where some fruit and vegetables you eat come from and how they grow.
+- Some grow under the ground, like potatoes and carrots.
+- Some grow on trees, like apples.
+- Some grow on small plants, like strawberries and beans.
+!play uk-sq-grow-where
+@show
+- Visit a farm or an allotment, or meet someone who grows food.
+- Look at a plant, then find the same food on a plate.
+@src Scouts: Squirrels Let It Grow badge | https://www.scouts.org.uk/squirrels/activity-badges/let-it-grow/
+@src RHS: grow it, family activities | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/grow-it

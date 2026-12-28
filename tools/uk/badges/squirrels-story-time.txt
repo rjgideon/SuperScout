@@ -1,0 +1,49 @@
+@badge squirrels-story-time | Story Time | Listen to a story, share your favourite one, and make up a story of your own.
+@uksection squirrels
+@icon <path d="M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z"/>
+@version Follows the Squirrels Story Time badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Listening to stories, sharing a favourite, and telling your own.
+@official https://www.scouts.org.uk/squirrels/activity-badges/story-time/
+@grownup This badge has three parts: listening to a story with friends and talking about it, telling someone about a favourite story, and making up and telling a story of their own. The leaders decide when a part is done.
+@grownup Your Squirrel can tell their story in any way that suits them: drawing, acting, toys, homemade props, or pictures on a computer or tablet with a trusted adult. Reading isn't needed; listening and talking count.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Listen and talk | Stories take you on adventures.
+
+@item 1 | Listen to a story
+@todo listen to a story with your friends, then talk about it.
+- Who was in the story?
+- What did they do? What was the adventure?
+- What might happen next? Did you like it?
+!play uk-sq-story-ask
+@show
+- Listen to a story with your Drey.
+- Afterwards, tell your friends one thing about it.
+@src Scouts: Squirrels Story Time badge | https://www.scouts.org.uk/squirrels/activity-badges/story-time/
+
+@section 2 | My favourite story | Stories can be about anything.
+
+@item 2 | Share a favourite
+@todo tell someone about your favourite story.
+- It can be about people, animals or magical creatures.
+- You could bring the book, draw the best part, or dress up as someone from it.
+!play uk-sq-story-real
+@show
+- Tell a friend or a leader about your favourite story.
+- Say why you like it.
+@src Scouts: Squirrels Story Time badge | https://www.scouts.org.uk/squirrels/activity-badges/story-time/
+
+@section 3 | My own story | You're the storyteller now.
+
+@item 3 | Make up a story
+@todo make up your own story and tell someone about it.
+- Choose who is in it and where it happens.
+- What goes wrong? How does it get fixed?
+- Tell it your way: draw it, act it, or use toys and props.
+!play uk-sq-story-order
+@show
+- Make up a story. A grown-up can write it down for you.
+- Tell it to your Drey, your family or a friend.
+@src Scouts: Squirrels Story Time badge | https://www.scouts.org.uk/squirrels/activity-badges/story-time/

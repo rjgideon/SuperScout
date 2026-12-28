@@ -1,0 +1,68 @@
+@badge squirrels-lets-celebrate | Let's Celebrate | Sing, dance and play, hear festival stories, and join in a celebration from a different culture.
+@uksection squirrels
+@icon <path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3"/>
+@version Follows the Squirrels Let's Celebrate badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world creative
+@card Songs, dances and games, festival stories, and joining in a celebration.
+@official https://www.scouts.org.uk/squirrels/activity-badges/let-s-celebrate/
+@grownup This badge has three parts: a song, dance or game from a different culture, hearing a festival story, and taking part in a festival or celebration with the Drey, making something and trying festive food. The leaders decide when a part is done.
+@grownup Tell the leaders about allergies and any foods your child doesn't eat, for health, faith or family reasons. Festivals here are described briefly and in their own followers' terms; families who celebrate them are often the best people to share them. An adult handles candles, lamps and anything hot.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Sing, dance, play | People celebrate in lots of happy ways.
+
+@item 1 | Join in the fun
+@todo sing a song, do a dance or play a game from a different culture.
+- What do you like doing when you're happy?
+- People all over the world sing, dance and play games to celebrate.
+- Your leaders, or a family in your Drey, can teach you one.
+@show
+- Learn a song, a dance or a game from a different culture with your Drey.
+- Have a go, then say what you liked about it.
+@src Scouts: Squirrels Let's Celebrate badge | https://www.scouts.org.uk/squirrels/activity-badges/let-s-celebrate/
+
+@section 2 | Festival stories | Lots of festivals have a story.
+
+@item 2 | Hear a festival story
+@todo read or listen to a story about a festival that's new to you.
+- **Diwali** is the festival of lights for Hindus, and also Sikhs and Jains. Many remember Rama and Sita coming home, welcomed with lights.
+- **Hanukkah** is a Jewish festival. A little oil for one day lasted eight days, so candles are lit over eight nights.
+- **Passover** is a Jewish festival. It remembers the Israelites leaving Egypt in a hurry.
+- **Christmas** is when Christians remember Jesus being born in Bethlehem.
+!play uk-sq-celeb-story
+@show
+- Listen to a festival story with your Drey.
+- Tell a friend one thing that happened in it.
+@discuss which part of the story you liked best, and why.
+@src Scouts: Squirrels Let's Celebrate badge | https://www.scouts.org.uk/squirrels/activity-badges/let-s-celebrate/
+@src Oak National Academy: the story of Rama and Sita | https://www.thenational.academy/pupils/lessons/the-story-of-rama-and-sita/video
+@src Open University: what is Diwali? | https://www.open.edu/openlearn/history-the-arts/religious-studies/what-diwali
+@src Oak National Academy: the story of Hanukkah | https://www.thenational.academy/pupils/lessons/the-story-of-hanukkah/video
+@src Religion Media Centre: Passover factsheet | https://religionmediacentre.org.uk/?p=2226
+@src Religion Media Centre: Christmas factsheet | https://religionmediacentre.org.uk/factsheets/factsheet-christmas/
+
+@section 3 | Let's party | Make, taste and celebrate together.
+
+@item 3 | Join a celebration
+@todo take part in a festival or celebration from a different culture, make something for it and try some festive food.
+- **Eid al-Fitr**: Muslims celebrate the end of Ramadan with prayer, a family feast and "Eid Mubarak".
+- **Lunar New Year**: families in China, Korea, Vietnam and many more places share a meal, and children are often given lucky money.
+- **Vaisakhi**: Sikhs visit the gurdwara, where free food (langar) is shared with everyone.
+- **Holi**: Hindus welcome spring by throwing coloured powder.
+!play uk-sq-celeb-things
+!play uk-sq-celeb-food
+@show
+- Join in a festival or celebration with your Drey.
+- Make something for it, like a lantern, a paper lamp or a paper cut for a window.
+- Try a festive food. It's fine to say "no thank you".
+!never light candles or lamps yourself. A grown-up does it.
+@src Scouts: Squirrels Let's Celebrate badge | https://www.scouts.org.uk/squirrels/activity-badges/let-s-celebrate/
+@src Open University: Eid al-Fitr | https://www.open.edu/openlearn/history-the-arts/religious-studies/eid-al-fitr
+@src Oak National Academy: why people celebrate Eid | https://www.thenational.academy/pupils/lessons/to-understand-why-people-celebrate-eid-6hj32e/video
+@src Horniman Museum: celebrating Lunar New Year | https://www.horniman.ac.uk/?p=9005
+@src Royal Museums Greenwich: how people celebrate Chinese New Year | https://www.rmg.co.uk/stories/topics/how-do-people-celebrate-chinese-new-year
+@src Religion Media Centre: Vaisakhi factsheet | https://religionmediacentre.org.uk/factsheets/sikh-vaisakhi/
+@src Religion Media Centre: Holi factsheet | https://religionmediacentre.org.uk/?p=2987
+@src Mencap easy read: what is Diwali? | https://www.mencap.org.uk/easyread/what-diwali
+@src Open University: Hanukkah, the festival of light | https://www.open.edu/openlearn/history-the-arts/culture/religious-studies/hanukkah-festival-light

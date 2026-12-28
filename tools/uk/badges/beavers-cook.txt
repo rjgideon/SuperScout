@@ -1,0 +1,65 @@
+@badge beavers-cook | Cook | Learn about good food, keep clean and safe in the kitchen, and cook three dishes.
+@uksection beavers
+@icon <path d="M4 11h16a8 8 0 0 1-16 0zM2 11h20M9 7c0-1.5 1-1.5 1-3M14 7c0-1.5 1-1.5 1-3"/>
+@version Follows the Beavers Cook badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills creative
+@card Healthy food, clean hands, kitchen safety and three dishes to cook.
+@official https://www.scouts.org.uk/beavers/activity-badges/cook/
+@grownup The badge has four parts: what a balanced diet is, keeping clean in the kitchen, keeping safe in the kitchen, and cooking three dishes (at least one savoury and one sweet). The leaders decide when each part is done.
+@grownup Tell the leaders about allergies, intolerances and foods your child doesn't eat for health, faith or family reasons. An adult stays close for anything hot or sharp, and decides which jobs your Beaver can do.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | A balanced diet | Lots of different foods, in the right amounts.
+
+@item 1 | Find out what makes a balanced diet
+@todo find out which kinds of food make a balanced diet.
+- Fruit and vegetables: lots of them, every day.
+- Starchy foods like bread, rice, pasta and potatoes give you energy.
+- Beans, eggs, fish and meat help you grow. Milk, cheese and yoghurt help your bones.
+- Sweets, crisps and fizzy drinks are for now and then, in small amounts.
+!play uk-bv-cook-plate
+@discuss what you ate yesterday. Which food groups were on your plate?
+@src NHS: the Eatwell Guide | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+@src Scouts: Beavers Cook badge | https://www.scouts.org.uk/beavers/activity-badges/cook/
+
+@section 2 | Clean in the kitchen | Clean hands keep germs out of food.
+
+@item 2 | Why being clean matters
+@todo find out why being clean in the kitchen is important.
+- Germs are too small to see. Washing your hands stops them getting into food.
+- Wash with soap for about 20 seconds: "Happy Birthday" twice.
+- Wash before you touch food, and again after touching raw food like meat.
+- Tie back long hair and wipe the table before you start.
+!play uk-bv-cook-wash
+@show
+- Show a leader how you wash your hands before cooking.
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+@src Scouts: Beavers Cook badge | https://www.scouts.org.uk/beavers/activity-badges/cook/
+
+@section 3 | Safe in the kitchen | Stop cuts, burns and slips.
+
+@item 3 | Learn about being safe in the kitchen
+@todo learn how to stay safe while you cook.
+- Hobs, ovens and pans get very hot. A grown-up helps with them.
+- Knives are sharp. Only use one when a grown-up shows you how and stays with you.
+- Wipe up spills straight away, so nobody slips.
+!play uk-bv-cook-safe
+@discuss what you would do if you spilt water on the kitchen floor.
+@src Scouts: guidance for food safety (cuts, burns and slips) | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/safe-camping-residentials-and-outdoor-skills/guidance-for-food-safety/
+@src Scouts: Beavers Cook badge | https://www.scouts.org.uk/beavers/activity-badges/cook/
+
+@section 4 | Cook three dishes | One savoury, one sweet, and one more.
+
+@item 4 | Prepare and cook three dishes
+@todo choose three dishes, then prepare and cook them.
+- At least one should be savoury, like a pizza toast or a soup.
+- At least one should be sweet, like a fruit salad or a crumble.
+- Follow the recipe one step at a time, then tidy up.
+!play uk-bv-cook-steps
+@show
+- Pick three dishes with your leader: at least one savoury and one sweet.
+- Wash your hands, then prepare and cook each one with a grown-up nearby.
+- Tidy up, wash up, and share what you made.
+!never use a hob, oven, fire or sharp knife without a grown-up right beside you.
+@src Scouts: Beavers Cook badge | https://www.scouts.org.uk/beavers/activity-badges/cook/

@@ -1,0 +1,54 @@
+@badge squirrels-be-active | Be Active | Find new ways to move, learn a new game and help your friends play.
+@uksection squirrels
+@icon <circle cx="12" cy="12" r="8"/><path d="M4.5 9.5c4 1.5 11 1.5 15 0M4.5 14.5c4-1.5 11-1.5 15 0M12 4v16"/>
+@version Follows the Squirrels Be Active badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Moving in new ways, a new game and helping friends play.
+@official https://www.scouts.org.uk/squirrels/activity-badges/be-active/
+@grownup This badge has three parts: trying different ways to move, learning a new game with equipment, and helping friends play. Your Squirrel's leaders decide when a part is done.
+@grownup Tell the leaders about any health needs or injuries. Give children a clear space with nothing to trip on, and water to drink.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Ways to move | Your body can move in lots of ways.
+
+@item 1 | Move your body
+@todo try lots of ways to move, and notice how each one feels.
+- You can run, hop, skip, jump, crawl, roll, stretch and dance.
+- Some moves make your heart go fast. Some make you feel calm.
+- Any way you can move is a good way.
+!play uk-sq-act-moves
+@show
+- Try at least four different ways to move with your Drey.
+- After each one, say how it felt: fast, slow, wobbly, bouncy or calm.
+@discuss which move made your heart beat fastest, and which made you feel calm.
+@src Scouts: Squirrels Be Active badge | https://www.scouts.org.uk/squirrels/activity-badges/be-active/
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+
+@section 2 | A new game | Balls, bean bags, bats or rackets.
+
+@item 2 | Learn a new game
+@todo learn a game you haven't played before, using some equipment.
+- You could use balls, bean bags, bats or rackets.
+- Listen to the rules first. Then have a go.
+- Which game is your favourite?
+!play uk-sq-act-kit
+@show
+- Learn and play a new game with your Drey, using some equipment.
+- Tell your leader the rules in your own words.
+@src Scouts: Squirrels Be Active badge | https://www.scouts.org.uk/squirrels/activity-badges/be-active/
+
+@section 3 | Help your friends | Games are more fun together.
+
+@item 3 | Help a friend play
+@todo do your best to help your friends play a game.
+- You could teach a friend the rules of a game.
+- You could help a new Squirrel learn your favourite game.
+- You could cheer your friends on: "Well done!" "Keep going!"
+!play uk-sq-act-friend
+!play uk-sq-act-teach
+@show
+- Teach a game to a friend or a new Squirrel, or cheer your friends on while they play.
+@q What can you say to help a friend?
+@a "Well done!", "Good try!", "Keep going!" or "Do you want a go?"
+@src Scouts: Squirrels Be Active badge | https://www.scouts.org.uk/squirrels/activity-badges/be-active/

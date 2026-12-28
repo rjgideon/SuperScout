@@ -1,0 +1,60 @@
+@badge beavers-book-reader | Book Reader | Read six books, design a cover for your favourite, make a bookmark and take care of books.
+@uksection beavers
+@icon <path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/>
+@version Follows the Beavers Book Reader badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative skills
+@card Read six books, design a cover and make a bookmark.
+@official https://www.scouts.org.uk/beavers/activity-badges/book-reader/
+@grownup This badge has four parts: design a cover for a favourite book and say why it's the favourite, read at least six books, show how to look after a book, and make a bookmark. Books on an e-reader count. Reading together, or listening and following along, can be a good way in. The leaders decide when each part is done.
+@grownup Help your Beaver pick books that suit them. A local library is a good place to find lots of books.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Your favourite book | Draw a new cover for it.
+
+@item 1 | Design a cover
+@todo design a new cover for your favourite book, and say why you love it.
+- A cover shows the title and a picture that tells you a bit about the story.
+- Think about who is in the book and where it happens.
+- Tell your leader or Colony why it's your favourite.
+!play uk-bv-book-cover
+@show
+- Draw or make your cover on paper.
+- Show it to your Colony and say why the book is your favourite.
+@src Scouts: Beavers Book Reader badge | https://www.scouts.org.uk/beavers/activity-badges/book-reader/
+
+@section 2 | Read six books | Stories, facts, comics or poems.
+
+@item 2 | Read at least six books
+@todo read six books or more.
+- Any kind of book is fine: stories, animal facts, comics or poems.
+- Books on an e-reader count too.
+- You could keep a list of the books you read.
+@show
+- Read six books, and tell your leader their names.
+@src Scouts: Beavers Book Reader badge | https://www.scouts.org.uk/beavers/activity-badges/book-reader/
+
+@section 3 | Look after books | Clean hands, gentle pages.
+
+@item 3 | Show how to look after a book
+@todo show that you know how to keep a book in good shape.
+- Have clean, dry hands, not sticky ones.
+- Keep drinks and water away from books.
+- Turn pages carefully.
+- Put books back on the shelf or in a box.
+!play uk-bv-book-care
+@show
+- Show your leader how you hold a book, turn its pages and put it away.
+@src Scouts: Beavers Book Reader badge | https://www.scouts.org.uk/beavers/activity-badges/book-reader/
+@src Nal'ibali: teaching children how to take care of books | https://nalibali.org/guides/teaching-children-how-to-take-care-of-books/
+
+@item 4 | Make a bookmark
+@todo make a bookmark and say what it's for.
+- A bookmark keeps your place, so you know where you stopped.
+- You don't have to fold the corner of the page.
+@show
+- Make a bookmark from card, paper or felt. Decorate it.
+- Tell your leader what a bookmark is for.
+@q What is a bookmark for?
+@a It keeps your place in a book, so you can find the page where you stopped.
+@src Scouts: Beavers Book Reader badge | https://www.scouts.org.uk/beavers/activity-badges/book-reader/

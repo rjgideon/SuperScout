@@ -83,6 +83,7 @@ Printing from an iPhone, measured from a real print preview (December 24, 2026):
 A separate set of guides for UK Scouts activity and staged badges, in British English, built by `python3 tools/uk/build_uk.py` (run it after `tools/build.py`).
 - `tools/uk/badges/*.txt` - one file per badge, same markup as the US guides, plus `@icon` (our own 24 x 24 line icon) and `@staged 3-4` for staged badges
 - `tools/uk/index.html` - the UK home page; `assets/play/uk/*.js` - UK activities, ids start `uk-`
+- Younger sections: a badge file with `@uksection squirrels|beavers|cubs` (key starts with the section, e.g. `beavers-cook`) goes on that section's page (uk/squirrels.html, uk/beavers.html, uk/cubs.html), needs `@grownup` lines (a box for the adult helping) and gets the larger, picture-first look from `assets/young.css`. Activity ids start `uk-sq-`, `uk-bv-` or `uk-cb-`; put emoji pictures in `<span class="pic">`
 - The builder swaps US wording (counselor, merit badge, 911) for UK wording and stops if any is left. `!911` lines print "Call 999"
 - Requirements are always in our own words, with a link to the official scouts.org.uk page. No Scout Association text, badge art or logos. The site says on every page that it's unofficial and not endorsed by The Scout Association or Scouting America
 - The same privacy rules apply: nothing a Scout does is sent anywhere, and never promise that ticks stay

@@ -1,0 +1,75 @@
+@badge beavers-gardener | Gardener | Watch trees change, learn garden tools, find out what plants need and grow something for two months.
+@uksection beavers
+@icon <path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-3 2.5-5 6-5 0 3.5-2.5 5-6 5zM6 21h12"/>
+@version Follows the Beavers Gardener badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors stem
+@card Trees through the seasons, garden tools, what plants need and two months of growing.
+@official https://www.scouts.org.uk/beavers/activity-badges/gardener/
+@grownup This badge asks your Beaver to look after a garden, an allotment or three plants in pots for two months, and keep a simple record. A garden at home, at school or at the meeting place all work. Your Beaver's leaders decide when a part is done.
+@grownup Show your child how to carry and use each tool safely, and stay close with anything sharp. Gloves and hand-washing after touching soil matter; the RHS also advises keeping soil away from cuts, checking tetanus jabs are up to date, and knowing that some plants and bulbs are harmful if eaten.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Trees in four seasons | Spring, summer, autumn, winter.
+
+@item 1 | What happens to trees?
+@todo find out what happens to trees in spring, summer, autumn and winter.
+- Spring: blossom and new leaves.
+- Summer: lots of green leaves. Birds and bats live in the trees.
+- Autumn: many leaves turn yellow, orange and red, then fall.
+- Winter: many trees look bare. Most conifers are evergreen and keep their needles.
+!play uk-bv-gard-seasons
+@show
+- Visit the same tree in different seasons and look at it.
+- Draw it or take a photo each time.
+@src Herts and Middlesex Wildlife Trust: trees through the seasons | https://www.hertswildlifetrust.org.uk/node/2992
+
+@section 2 | Garden tools | Know them and use them safely.
+
+@item 2 | Tools and safety
+@todo learn what garden tools do, and how to use some of them safely.
+- A trowel digs small holes. A watering can waters plants.
+- A rake smooths soil. Gloves protect your hands.
+- Carry tools the way your leader shows you. Put them back when you finish.
+- Tell a grown-up about a broken tool. Don't use it.
+!play uk-bv-gard-tools
+!play uk-bv-gard-safe
+@show
+- With a grown-up, use a trowel and a watering can.
+- Show how you carry a tool and where it goes when you finish.
+- Wash your hands after gardening.
+@src RHS School Gardening: tool safety | https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/tool-safety
+@src RHS School Gardening: health and safety in the garden | https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/health-and-safety-in-the-garden
+
+@section 3 | What plants need | Light, water and air.
+
+@item 3 | What do plants need?
+@todo find out what plants need to grow.
+- Light. Plants use sunlight to make their own food.
+- Water. Roots take it up from the soil.
+- Air. Leaves take in a gas from the air.
+!play uk-bv-gard-needs
+@discuss what might happen to a plant kept in a dark cupboard.
+@src RHS: how plants use light to grow | https://www.rhs.org.uk/advice/understanding-plants/how-plants-use-light-to-grow
+
+@section 4 | Grow for two months | A garden, an allotment or three pots.
+
+@item 4 | Look after plants
+@todo help look after a garden or allotment, or grow three different plants in pots, for two months.
+- Water your plants when the soil feels dry.
+- Make sure they get light.
+- Pull up weeds with a grown-up.
+@show
+- Look after your garden patch or three pots for two months.
+- Check them every week.
+@src Scouts: Beavers Gardener badge | https://www.scouts.org.uk/beavers/activity-badges/gardener/
+
+@item 5 | Keep a record
+@todo keep a record of what you did and the changes you saw.
+- Draw pictures, write short sentences or take photos.
+- Write the date each time.
+- Did it grow taller? Get new leaves? Flowers?
+@show
+- Make a growing diary and add to it each week.
+- Show it to your leaders at the end.
+@src Scouts: Beavers Gardener badge | https://www.scouts.org.uk/beavers/activity-badges/gardener/

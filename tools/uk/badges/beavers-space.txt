@@ -1,0 +1,88 @@
+@badge beavers-space | Space | Find out how Earth looks from space, what makes it special, how astronauts live, how rockets work and what the planets are like.
+@uksection beavers
+@icon <path d="M12 3c3 2 4 6 3 11h-6c-1-5 0-9 3-11z"/><circle cx="12" cy="9" r="1.5"/><path d="M9 14l-2 3h3M15 14l2 3h-3M11 17l1 4 1-4"/>
+@version Follows the Beavers Space badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Earth from space, life on the space station, rockets and planets.
+@official https://www.scouts.org.uk/beavers/activity-badges/space/
+@grownup This badge has five parts: how Earth looks from space, what makes our planet special, life on the International Space Station, rockets through the years, and the planets. It's all about finding out and talking, and the leaders decide when each part is done.
+@grownup If you look at the Sun or the sky together, never look straight at the Sun, with or without binoculars or a telescope. Any model rockets should be the air or water kind, used outdoors with an adult in charge.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Earth from space | Our home, seen from far away.
+
+@item 1 | What Earth looks like from space
+@todo find out what Earth looks like from space.
+- In 1972, astronauts took a famous photo called the Blue Marble.
+- It shows blue oceans, brown land and white clouds.
+- About 70 out of every 100 parts of Earth's surface are water.
+- At night, the lights of cities show up from space.
+@show
+- Look at photos of Earth from space with a grown-up.
+- Point to an ocean, some land, the clouds, and a place with city lights.
+@src NASA: history of the Blue Marble | https://science.nasa.gov/earth-observatory/history-of-the-blue-marble/
+@src Natural History Museum: Earth fact file | https://nhm.ac.uk/discover/factfile-earth.html
+@src Scouts: Beavers Space badge | https://www.scouts.org.uk/beavers/activity-badges/space/
+
+@section 2 | Our special planet | Why things can live on Earth.
+
+@item 2 | What makes Earth special
+@todo find out what makes our planet special and how it helps people, animals and plants live.
+- Earth has lots of water, and living things need water.
+- The air around Earth (the atmosphere) keeps us from harmful rays from the Sun.
+- Earth is the only place we know of where there is life.
+- The Sun's pull keeps Earth going round it. One trip takes a year.
+!play uk-bv-space-earth
+@show
+- Tell your Lodge or Colony two things that make Earth special.
+!never look straight at the Sun, even with sunglasses.
+@src Natural History Museum: Earth fact file | https://nhm.ac.uk/discover/factfile-earth.html
+@src Royal Museums Greenwich: Solar System quick facts | https://www.rmg.co.uk/stories/space-astronomy/solar-system-quick-facts
+@src Scouts: Beavers Space badge | https://www.scouts.org.uk/beavers/activity-badges/space/
+
+@section 3 | Living in space | A day on the International Space Station.
+
+@item 3 | Life on the International Space Station
+@todo find out what it's like to live on the International Space Station.
+- Astronauts sleep in sleeping bags fixed to the wall.
+- Drinks and soup come in bags, sipped through a straw.
+- There's no shower. They wash with wet towels.
+- They exercise for hours every day to keep their muscles strong.
+!play uk-bv-space-iss
+@show
+- Try eating or drinking like an astronaut: sip a drink from a pouch with a straw.
+- Watch the European Space Agency's video of an astronaut brushing their teeth in space, and tell a friend how it's different.
+@src European Space Agency: daily life on the ISS | https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Daily_life
+@src European Space Agency for kids: a day in space | https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/A_day_in_space
+@src European Space Agency for kids: brushing your teeth in space | https://esa.int/kids/en/Multimedia/Videos/Paxi_on_the_ISS/Brushing_your_teeth_in_space
+
+@section 4 | Rockets | How we get to space.
+
+@item 4 | Rockets through the years
+@todo find out how different rockets have taken people and things into space.
+- A rocket pushes hot gas out of the back, and that pushes it up.
+- Rockets carry everything they need, so they work in space.
+- Saturn V took the first people to land on the Moon, in 1969.
+- Europe's Ariane rockets have carried satellites since 1979.
+!play uk-bv-space-rocket
+@show
+- Make a balloon rocket on a string with a leader, and watch the air push it along.
+- Tell your Colony about one rocket and what it carried.
+@src NASA: what is a rocket? | https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-k-4/
+@src European Space Agency for kids: rockets in war and peace | https://www.esa.int/kids/en/learn/Technology/Rockets/Rockets_in_war_and_peace
+
+@section 5 | The planets | Eight planets go round the Sun.
+
+@item 5 | Explore the planets
+@todo explore the planets and find out how they are different from each other and from Earth.
+- In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
+- Venus is the hottest. Jupiter is the biggest.
+- Saturn has thousands of thin rings.
+- Neptune is the farthest away and the windiest.
+!play uk-bv-space-planets
+@show
+- Make a model or a drawing of the planets in order.
+- Choose one planet and tell your Lodge how it's different from Earth.
+@src NASA Space Place: Solar System scramble | https://spaceplace.nasa.gov/review/solar-system-scramble/scramble-text.html
+@src Royal Museums Greenwich: Solar System quick facts | https://www.rmg.co.uk/stories/space-astronomy/solar-system-quick-facts

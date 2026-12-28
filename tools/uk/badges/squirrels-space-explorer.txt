@@ -1,0 +1,61 @@
+@badge squirrels-space-explorer | Space Explorer | Find out about planets, watch the Moon change, and discover what astronauts do.
+@uksection squirrels
+@icon <circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="9" ry="3"/><path d="M19 4v2M18 5h2"/>
+@version Follows the Squirrels Space Explorer badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Planets, the changing Moon, and life as an astronaut.
+@official https://www.scouts.org.uk/squirrels/activity-badges/space-explorer/
+@grownup This badge has three parts: finding out what planets are, looking at the Moon and how it changes, and trying activities about astronauts' journeys. The leaders decide when a part is done.
+@grownup Moon watching can be done in the daytime or early evening with an adult. Never let a child look directly at the Sun: it can permanently damage eyesight, and sunglasses don't protect. For space food tasting, tell the leaders about allergies.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Planets | We live on a planet called Earth.
+
+@item 1 | What is a planet?
+@todo work together to find out about planets.
+- A planet is a big, round world that travels round the Sun.
+- There are eight planets. Earth is our home.
+- Some are rocky like Earth. Jupiter and Saturn are giant balls of gas.
+- Jupiter is the biggest planet.
+!play uk-sq-space-planets
+@show
+- Look at pictures of Earth from space with your Drey.
+- Play a planet game, or tell a friend one thing about a planet.
+@src Scouts: Squirrels Space Explorer badge | https://www.scouts.org.uk/squirrels/activity-badges/space-explorer/
+@src Royal Museums Greenwich: what is a planet? | https://www.rmg.co.uk/stories/space-astronomy/planets
+@src NASA: planets | https://science.nasa.gov/solar-system/planets
+@src Royal Museums Greenwich: Solar System quick facts | https://www.rmg.co.uk/stories/space-astronomy/solar-system-quick-facts
+
+@section 2 | The Moon | It looks different on different nights.
+
+@item 2 | Watch the Moon change
+@todo look at the Moon and find out how it changes over a month.
+- The Moon has no light of its own. Sunlight shines on it.
+- We see more or less of the bright side, so its shape seems to change.
+- It goes from new Moon to full Moon and back in about a month.
+- Holes called craters were made by space rocks crashing into it.
+!play uk-sq-space-moon
+@show
+- Look at the Moon with a grown-up on a few nights. Draw its shape each time.
+- Or make Moon crater art.
+!never look at the Sun. It can hurt your eyes.
+@src Scouts: Squirrels Space Explorer badge | https://www.scouts.org.uk/squirrels/activity-badges/space-explorer/
+@src NASA: Moon phases | https://science.nasa.gov/moon/moon-phases
+@src NASA: lunar craters | https://science.nasa.gov/moon/lunar-craters
+@src UK Health Security Agency: watching the Sun safely | https://ukhsa.blog.gov.uk/2026/07/23/how-to-watch-the-solar-eclipse-safely-this-summer/
+
+@section 3 | Astronauts | Brave space explorers.
+
+@item 3 | Life in space
+@todo try some activities to find out what astronauts' journeys are like.
+- In space, things float. Drinks come in bags with a straw.
+- Astronauts sleep in sleeping bags tied to the wall.
+- What would you like to ask an astronaut?
+!play uk-sq-space-astro
+@show
+- Build a rocket, try space food, or dress up as an astronaut with your Drey.
+- Think of one question you'd ask an astronaut.
+@src Scouts: Squirrels Space Explorer badge | https://www.scouts.org.uk/squirrels/activity-badges/space-explorer/
+@src Royal Museums Greenwich: what do astronauts eat in space? | https://www.rmg.co.uk/stories/space-astronomy/what-do-astronauts-eat-space
+@src ESA Kids: sleeping in space | https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space

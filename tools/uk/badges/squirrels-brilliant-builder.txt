@@ -1,0 +1,56 @@
+@badge squirrels-brilliant-builder | Brilliant Builder | Build something strong, design a home for a toy and make a den with your friends.
+@uksection squirrels
+@icon <path d="M4 20h16M6 20V11h5v9M13 20V7h5v13M6 11l2.5-3 2.5 3M13 7l2.5-3 2.5 3"/>
+@version Follows the Squirrels Brilliant Builder badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative stem
+@card Strong builds, a home for a toy and a den for the Drey.
+@official https://www.scouts.org.uk/squirrels/activity-badges/brilliant-builder/
+@grownup This badge has three parts: building something strong, designing and building a home for a toy, and building a den as a team. Your Squirrel's leaders decide when a part is done.
+@grownup Check dens and towers can't fall on anyone: keep heavy things low and chairs steady. Outdoors, an adult checks any branches and the ground first. If a computer or tablet is used, an adult helps.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Build it strong | Can it hold something heavy?
+
+@item 1 | Make something strong
+@todo build something strong that can hold something heavy.
+- You could use building blocks, paper, card or something else.
+- Make up your own design, or follow a pattern.
+- A wide bottom helps things stand up.
+!play uk-sq-build-strong
+@show
+- Build a tower, bridge or shape from blocks, paper or card.
+- Test it: put something heavy on top, like a book. Does it hold?
+@discuss what you could change to make it even stronger.
+@src Scouts: Squirrels Brilliant Builder badge | https://www.scouts.org.uk/squirrels/activity-badges/brilliant-builder/
+
+@section 2 | A home for a toy | Design it, then build it.
+
+@item 2 | Design and build a home
+@todo pick a toy or teddy, design a home for it, then build it.
+- People who design buildings are called architects. Builders build them.
+- Draw your design on paper, or on a computer or tablet.
+- Then build it with blocks, cushions, boxes or things from nature.
+!play uk-sq-build-steps
+@show
+- Draw a home for your toy or teddy.
+- Build it, then put your toy inside.
+@src Scouts: Squirrels Brilliant Builder badge | https://www.scouts.org.uk/squirrels/activity-badges/brilliant-builder/
+
+@section 3 | Build a big den | Animals are great builders too.
+
+@item 3 | Team den
+@todo work as a team to build a den big enough for you all to sit in, then do an activity inside.
+- Animals build homes too. Birds build nests. Beavers build lodges from sticks and mud. Squirrels build dreys.
+- Indoors, you could use chairs and blankets.
+- Outside, use sticks and leaves that have already fallen, with a leader.
+- Take it down after, and put things back.
+!play uk-sq-build-homes
+@show
+- Build a den with your Drey, big enough for you all to sit in.
+- Do an activity inside it, like a story or a song.
+!never pull branches off living trees, or climb on a den. Ask a leader to check it first.
+@src Scouts: Squirrels Brilliant Builder badge | https://www.scouts.org.uk/squirrels/activity-badges/brilliant-builder/
+@src Woodland Trust: how to build a den | https://www.woodlandtrust.org.uk/blog/2019/10/how-to-build-a-den/
+@src Scouts: den building activity | https://www.scouts.org.uk/activities/den-building/
+@src Trees for Life: homes and refuges | https://treesforlife.org.uk/forest/forest-ecology/homes-refuges/

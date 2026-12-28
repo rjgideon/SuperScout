@@ -1,0 +1,61 @@
+@badge squirrels-go-wild | Go Wild | Find out about animals near you and far away, and make something that helps wildlife.
+@uksection squirrels
+@icon <path d="M5 13c0-3 2-5 4-5s3 2 3 2 1-2 3-2 4 2 4 5-3 6-7 6-7-3-7-6z"/><circle cx="9.5" cy="12.5" r=".5"/><circle cx="14.5" cy="12.5" r=".5"/><path d="M7 8 5 4M17 8l2-4"/>
+@version Follows the Squirrels Go Wild badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Animals near and far, what they eat and where they live, and making a bug house or bird feeder.
+@official https://www.scouts.org.uk/squirrels/activity-badges/go-wild/
+@grownup This badge has three parts: finding out about animals, looking at what local animals eat and where they live, and making something that helps wildlife. The leaders decide when a part is done.
+@grownup Watch for allergies: bird food often has nuts in it, and some children react to insects or pets. An adult does any cutting, drilling or lifting, and children wear gloves and wash their hands after handling soil, logs or litter.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Animals near and far | Some live near you. Some live a long way away.
+
+@item 1 | Meet some animals
+@todo find out about some animals that live near you, and some that live far away.
+- Near you there are robins, foxes, hedgehogs and tiny minibeasts like woodlice and ladybirds.
+- Far away there are animals like polar bears, which live in the cold Arctic.
+- You could look at pets, draw an animal you love, or go on a minibeast hunt.
+!play uk-sq-wild-where
+@show
+- Go on a minibeast hunt with a grown-up. Look under logs and leaves, then put them back gently.
+- Draw or tell your Drey about one animal near you and one far away.
+@src Scouts: Squirrels Go Wild badge | https://www.scouts.org.uk/squirrels/activity-badges/go-wild/
+@src WWF: polar bears | https://www.wwf.org.uk/learn/wildlife/polar-bears
+@src WWF: giraffes | https://wwf.panda.org/knowledge_hub/endangered_species/giraffe_intro
+@src RSPCA: foxes in the UK | https://rspca.org.uk/adviceandwelfare/wildlife/foxes
+@src RSPB: feed the birds | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/feed-the-birds
+
+@section 2 | Food and homes | Animals need food to eat and a safe place to live.
+
+@item 2 | What do they eat? Where do they live?
+@todo find out what animals near you like to eat and where they live.
+- Caterpillars munch leaves. Birds build nests in trees.
+- Hedgehogs eat beetles, worms and slugs.
+- Woodlice and beetles hide under logs. Ladybirds like dry leaves.
+!play uk-sq-wild-food
+!play uk-sq-wild-home
+@show
+- Take a walk or visit a park with your Drey. Point out animals and their homes.
+- Say what one animal eats and where it lives.
+@src Scouts: Squirrels Go Wild badge | https://www.scouts.org.uk/squirrels/activity-badges/go-wild/
+@src Woodland Trust: what hedgehogs eat | https://www.woodlandtrust.org.uk/blog/2024/03/what-hedgehogs-eat
+@src Scouts: build a bug house | https://www.scouts.org.uk/activities/build-a-bug-house/
+
+@section 3 | Help wildlife | Make something with your friends.
+
+@item 3 | Make something that helps
+@todo work with your friends to make something that helps plants or animals.
+- A bug house gives minibeasts a place to hide.
+- A bird feeder gives birds food. Hang it where cats can't reach.
+- Picking up litter keeps animals' homes safe. Wear gloves.
+!play uk-sq-wild-help
+@show
+- Make a bug house or a bird feeder with your Drey. A grown-up does any cutting.
+- Or help with a litter pick, with gloves on and a grown-up close by.
+- Wash your hands after.
+!never touch broken glass or needles. Tell a grown-up.
+@src RHS: make a bird feeder | https://www.rhs.org.uk/education-learning/children-young-people/family-activities/do-it/make-a-bird-feeder
+@src Scouts: build a bug house | https://www.scouts.org.uk/activities/build-a-bug-house/
+@src Keep Britain Tidy: clean-up preparation and advice | https://www.keepbritaintidy.org/clean-preparation-and-advice

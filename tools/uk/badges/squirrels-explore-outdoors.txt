@@ -1,0 +1,56 @@
+@badge squirrels-explore-outdoors | Explore Outdoors | Plan an adventure, go exploring with a compass and share what you found.
+@uksection squirrels
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 6.5l2 5.5-2 5.5-2-5.5z"/>
+@version Follows the Squirrels Explore Outdoors badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Planning a trip, using a compass and sharing your adventure.
+@official https://www.scouts.org.uk/squirrels/activity-badges/explore-outdoors/
+@grownup This badge has three parts: planning an outing (where to go, what to wear and pack), exploring outdoors with a compass, and talking about the trip afterwards. Your Squirrel's leaders decide when a part is done.
+@grownup Leaders plan and supervise every outing. Help your child dress for the forecast, with sun cream and a hat in summer, and tell the leaders about any health needs. Near water or roads, children stay close to an adult.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Plan your adventure | Where to go, what to wear, what to take.
+
+@item 1 | Get ready
+@todo help plan a trip: where to go, what to wear and what to pack.
+- Look at the weather first. Sun, rain or cold?
+- Rain: a waterproof coat. Cold: a hat and gloves. Sun: a sun hat and sun cream.
+- Pack your own bag: a drink, a snack and a spare layer.
+!play uk-sq-out-wear
+!play uk-sq-out-pack
+@show
+- Help choose a place to visit with your Drey.
+- Practise getting dressed for the weather.
+- Pack your own bag before you go.
+@src Scouts: Squirrels Explore Outdoors badge | https://www.scouts.org.uk/squirrels/activity-badges/explore-outdoors/
+@src NHS: sunscreen and sun safety | https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 2 | Go exploring | Use a compass and look around.
+
+@item 2 | Explore with a compass
+@todo explore somewhere outdoors, use a compass, and notice what you see and hear.
+- You could go to a park, a beach, a wood or the countryside.
+- A compass needle points north. The four ways are north, east, south and west.
+- Shut gates behind you, and take your rubbish home.
+!play uk-sq-out-code
+@show
+- Go on an outing with your Drey.
+- Hold a compass flat with a leader. Find north, then walk that way.
+- Take photos, draw or tell a story about what you find.
+!never go off on your own. Stay where you can see your leader.
+@src Scouts: Squirrels Explore Outdoors badge | https://www.scouts.org.uk/squirrels/activity-badges/explore-outdoors/
+@src Royal Museums Greenwich: true north and magnetic north | https://www.rmg.co.uk/stories/topics/true-north-magnetic-north-whats-difference
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 3 | Share your adventure | And make the next one even better.
+
+@item 3 | Tell a friend
+@todo tell a friend about your adventure, and think how the next trip could be even better.
+- Share your photos, drawings or story.
+- What was the best bit?
+- What would you do differently next time?
+@show
+- Tell a friend about your trip. You could start an adventure scrapbook.
+@src Scouts: Squirrels Explore Outdoors badge | https://www.scouts.org.uk/squirrels/activity-badges/explore-outdoors/

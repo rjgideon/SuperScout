@@ -1,0 +1,53 @@
+@badge squirrels-local-superhero | Local Superhero | Find the helpers near you, invent your own superhero, and help your area with your Drey.
+@uksection squirrels
+@icon <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/>
+@version Follows the Squirrels Local Superhero badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world creative
+@card Local helpers, designing a superhero, and making a difference together.
+@official https://www.scouts.org.uk/squirrels/activity-badges/local-superhero/
+@grownup This badge has three parts: finding out about people who help in your area, designing a superhero and their kind powers, and doing something with the Drey to help the local area. The leaders decide when a part is done.
+@grownup The helping project is run by the leaders. For a litter pick, children wear well-fitting gloves, stay with an adult, keep away from roads and water, and never touch needles or broken glass. Wash hands afterwards.
+@grownup The official page says the requirements can be adapted to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Find the helpers | Real superheroes live near you.
+
+@item 1 | Who helps near you?
+@todo find out who the local helpers are and what they do.
+- Some helpers do it as their job, like nurses, firefighters and lollipop people.
+- Some are volunteers. They help for free, like people who keep parks tidy.
+- In an emergency, a grown-up calls for help.
+!911 for fire, police or an ambulance when someone is badly hurt or in danger.
+!play uk-sq-hero-help
+@show
+- Meet a local helper, or visit a place where people help, with your Drey.
+- Ask them one question about what they do.
+@src Scouts: Squirrels Local Superhero badge | https://www.scouts.org.uk/squirrels/activity-badges/local-superhero/
+@src NCVO: what is volunteering? | https://www.ncvo.org.uk/help-and-guidance/involving-volunteers/understanding-volunteering/what-is-volunteering
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@section 2 | Be a superhero | Anyone can be one.
+
+@item 2 | Design your superhero
+@todo design your superhero costume, choose your powers, and think how you'd use them to help.
+- Your powers can be real ones: being kind, sharing, listening, being brave.
+- Think: who would you help, and how?
+!play uk-sq-hero-powers
+@show
+- Draw or make your superhero costume.
+- Tell your Drey your superhero's name, powers and how they help people.
+@src Scouts: Squirrels Local Superhero badge | https://www.scouts.org.uk/squirrels/activity-badges/local-superhero/
+
+@section 3 | Make a difference | Use your powers together.
+
+@item 3 | Help your area
+@todo work with your Drey to make a difference in your local area.
+- You could help tidy a park, plant flowers, or make cards for people.
+- Ask the leaders what your area needs.
+!play uk-sq-hero-litter
+@show
+- Do a helping project with your Drey and your leaders.
+- Afterwards, say who it helped.
+!never touch needles or broken glass. Tell a grown-up.
+@src Scouts: Squirrels Local Superhero badge | https://www.scouts.org.uk/squirrels/activity-badges/local-superhero/
+@src Keep Britain Tidy: clean-up preparation and advice | https://www.keepbritaintidy.org/clean-preparation-and-advice

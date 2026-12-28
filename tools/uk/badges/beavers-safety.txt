@@ -1,0 +1,121 @@
+@badge beavers-safety | Safety | Learn how to stay safe on the road, near water, at home, with people you don't know, in a fire and at a level crossing.
+@uksection beavers
+@icon <path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>
+@version Follows the Beavers Safety badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Road, water, home, fire and railway safety, and calling 999.
+@official https://www.scouts.org.uk/beavers/activity-badges/safety/
+@grownup This badge has seven parts: the Green Cross Code, the Water Safety Code, what to do if a stranger talks to them, dangers at home or the meeting place, fire safety, how to call 999, and roads and level crossings. Each part is about talking and telling, and the leaders decide when it's done.
+@grownup Please practise road and railway rules together, holding hands, and never near real moving traffic or trains without an adult. Practise 999 calls with a toy or switched-off phone only. Talking about strangers can worry some children, so keep it calm and remind them they can always tell you or another trusted adult.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | The Green Cross Code | How to cross the road.
+
+@item 1 | Tell others about the Green Cross Code
+@todo tell others what the Green Cross Code is about.
+- Find a safe place to cross, like a crossing.
+- Stop before the kerb. Look all around and listen.
+- If traffic is coming, let it pass.
+- When it's safe, walk straight across. Keep looking and listening.
+!play uk-bv-safe-cross
+@show
+- Tell your Lodge or Colony the steps of the Green Cross Code.
+- Act it out with chalk lines or a pretend road, holding a grown-up's hand.
+!never run across the road, even if you think there is time.
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+@src RoSPA: Stop, Look, Listen, Think and the Green Cross Code | https://www.rospa.com/getattachment/6543c347-4906-431c-a0c8-7d72c8d02c9e/The-Stop-Look-Listen-and-Think-sequence-and-the-Green-Cross-Code-Quick-Guide.pdf?lang=en-US
+
+@section 2 | The Water Safety Code | Water can be cold, deep and hard to get out of.
+
+@item 2 | Tell others about the Water Safety Code
+@todo tell others what the Water Safety Code is about.
+- **Stop and think.** Spot the dangers: cold, deep water, slippery banks, rubbish.
+- **Stay together.** Always go near water with a grown-up.
+- **Float.** If you fall in, lie back and float until you can breathe calmly.
+- **In an emergency,** call 999.
+@show
+- Tell your Colony the four parts of the Water Safety Code.
+- Look at a picture of a river or the seaside and point out the dangers.
+@src RoSPA: the Water Safety Code | https://www.rospa.com/leisure-water-safety/water/advice/water-safety-code
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+
+@section 3 | People you don't know | Don't go off with anyone.
+
+@item 3 | If a stranger talks to you
+@todo say what you would do if someone you don't know comes up and talks to you.
+- Don't go anywhere with anyone unless your grown-up planned it with you first.
+- Move away, and go to the grown-up who is looking after you.
+- Tell a trusted adult what happened.
+- If you are lost or hurt, it's OK to ask someone for help.
+@show
+- Tell your leader what you would do, or act it out with a leader playing the stranger.
+@discuss who your trusted adults are.
+@src Headteacher Update: Clever Never Goes child safety | https://www.headteacher-update.com/resources-article/child-safety-clever-never-goes/195010
+@src Clever Never Goes, via Lancashire County Council: focus on stranger danger | https://www.lancashire.gov.uk/media/951031/focus-on-stranger-danger.pdf
+@src NSPCC: what's OK and not OK, for children | https://www.nspcc.org.uk/advice-for-families/safety/activities-safety-kids/ok-not-ok/
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+
+@section 4 | Spot the dangers | At home or at your meeting place.
+
+@item 4 | Point out dangers
+@todo point out things that could hurt someone at home or where your Colony meets.
+- Things on the stairs could make someone trip and fall.
+- Hot drinks, kettles, irons and cookers can burn.
+- Medicines and cleaning things can make you ill. Never touch them.
+- Small things like marbles can choke a baby.
+!play uk-bv-safe-home
+@show
+- Walk round your home or meeting place with a grown-up and point out three dangers.
+- Say how to make each one safer.
+@src RoSPA: accidents to children | https://www.rospa.com/home-safety/accidents-to-children
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+
+@section 5 | If there's a fire | Get out, stay out, call 999.
+
+@item 5 | What to do in a fire
+@todo tell others what to do if there's a fire, and talk about your fire drill.
+- **Get out** fast. Don't stop for toys or things.
+- If there's smoke, keep low, where the air is clearer.
+- **Stay out.** Never go back inside.
+- **Call 999** when you are outside.
+!play uk-bv-safe-fire
+@show
+- Tell your Colony the fire rule: get out, stay out, call 999.
+- Talk about your meeting place's fire drill: the alarm, the way out and where you all meet.
+- Take part in a fire drill with your leaders.
+@src GOV.UK Fire Kills: escape | https://firekills.campaign.gov.uk/escape
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+
+@section 6 | Calling 999 | For emergencies only.
+
+@item 6 | How to call the emergency services
+@todo find out how to call the emergency services.
+!911 if someone is badly hurt, there's a fire, or someone is in danger.
+- Say which service you need: police, fire, ambulance or coastguard.
+- Stay calm, listen and answer the questions.
+- Say where you are, like your house number and street.
+- Only call in a real emergency.
+@show
+- Practise a pretend 999 call with a leader, using a toy or switched-off phone.
+- Learn your address so you can say it.
+@src NWAS: what happens when you call 999 | https://www.nwas.nhs.uk/ambulance-academy/children/what-to-do-in-an-emergency/what-happens-when-you-call-999/
+@src Childline: calling 999 | https://www.childline.org.uk/info-advice/bullying-abuse-safety/getting-help/calling-999/
+@src Scouts: Beavers Safety badge | https://www.scouts.org.uk/beavers/activity-badges/safety/
+
+@section 7 | Roads and railways | At the roadside and at a level crossing.
+
+@item 7 | Roadside and level crossing
+@todo tell others what to do at a roadside and at a railway level crossing.
+- At a roadside, stop before the kerb, then look and listen.
+- At a level crossing, stop when the lights flash or the alarm sounds.
+- Wait until the barriers are all the way up. Another train may come.
+- Close any gate after you, and stay close to your grown-up.
+!play uk-bv-safe-quiz
+@show
+- Tell your Colony the rules for a level crossing.
+- Look at pictures of crossing signs and lights, and say what each one means.
+!never cross while lights flash or the alarm sounds, and never go under or over a barrier.
+@src Network Rail: level crossings for pedestrians | https://www.networkrail.co.uk/wp-content/uploads/2019/07/Level-crossings-for-pedestrians.pdf
+@src Network Rail: how to use level crossings safely, pedestrians | https://www.networkrail.co.uk/stories/how-to-use-level-crossings-safely-pedestrians/
+@src RoSPA: Stop, Look, Listen, Think and the Green Cross Code | https://www.rospa.com/getattachment/6543c347-4906-431c-a0c8-7d72c8d02c9e/The-Stop-Look-Listen-and-Think-sequence-and-the-Green-Cross-Code-Quick-Guide.pdf?lang=en-US

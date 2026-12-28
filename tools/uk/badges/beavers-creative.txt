@@ -1,0 +1,61 @@
+@badge beavers-creative | Creative | Perform, make a craft, build something and use your imagination.
+@uksection beavers
+@icon <path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8zM7.5 11.5h.01M10 7.5h.01M15 7.5h.01"/>
+@version Follows the Beavers Creative badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Perform, craft, build and imagine.
+@official https://www.scouts.org.uk/beavers/activity-badges/creative/
+@grownup The badge has four parts: a performance, a craft, building something, and an imagination activity. Each part has a few choices, and the leaders decide when a part is done.
+@grownup An adult helps with anything sharp, hot or messy, like scissors, glass or plate paint. Check that paints and glues are suitable for children.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Do a performance | Show your Colony something you've practised.
+
+@item 1 | Do a performance
+@todo practise and perform for other people.
+- You could say a poem, put on a puppet show, act in a short play or do a dance.
+- Practise a few times first.
+- Speak loudly and face your audience.
+!play uk-bv-crea-perform
+@show
+- Pick one: a poem, a puppet show, a short play or a dance.
+- Practise it, then perform it for your Colony or your family.
+@src Scouts: Beavers Creative badge | https://www.scouts.org.uk/beavers/activity-badges/creative/
+
+@section 2 | Try a craft | Make something with your hands.
+
+@item 2 | Try a craft
+@todo make a craft.
+- You could make a card, or a decoration for a festival or a season.
+- You could paint on glass or on a plate, with a grown-up helping.
+!play uk-bv-crea-tools
+@show
+- Choose a craft and make it.
+- Show it to your leader and say how you made it.
+@src Scouts: Beavers Creative badge | https://www.scouts.org.uk/beavers/activity-badges/creative/
+
+@section 3 | Construct something | Build it, test it, change it.
+
+@item 3 | Construct something
+@todo build something.
+- Make something with moving parts out of things for recycling, like boxes and tubes.
+- Or build with Lego or Meccano.
+- Or make something from clay or plasticine.
+@show
+- Choose one way to build and make your model.
+- Tell your leader what it is and how it works.
+@src Scouts: Beavers Creative badge | https://www.scouts.org.uk/beavers/activity-badges/creative/
+
+@section 4 | Use your imagination | Dream up something new.
+
+@item 4 | Use your imagination
+@todo imagine something new and share it.
+- Draw, model or collage the world in 100 years' time.
+- Or invent a cartoon character and draw a short comic strip.
+- Or invent a superhero and tell others about their superpowers.
+!play uk-bv-crea-story
+@show
+- Pick one idea and make it.
+- Share it with your Colony.
+@src Scouts: Beavers Creative badge | https://www.scouts.org.uk/beavers/activity-badges/creative/

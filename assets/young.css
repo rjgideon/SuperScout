@@ -1,0 +1,27 @@
+/* Squirrels, Beavers and Cubs pages (UK): bigger words, bigger buttons, pictures first. Loaded after style.css and play.css. */
+body.young{font-size:19px;line-height:1.65}
+.young .part-body p,.young .part-body li{font-size:19px}
+.young .todo{font-size:20px}
+.young .part summary{min-height:64px}
+.young .pl-choice,.young .pl-bin,.young .pl-tile,.young .pl-seq li,.young .btn{min-height:64px;font-size:19px}
+.young .pl-bin strong{font-size:21px}
+.young .pl-card{font-size:24px;min-height:150px}
+.young .pl-card .pic,.young .pl-choice .pic,.young .pl-tile .pic{display:block;font-size:64px;line-height:1.1;margin:0 auto 6px}
+.young .pl-tile .pic{font-size:44px}
+.young .pl-choice .pic{font-size:48px}
+.young .pl-bin .pl-key{display:none}
+.pic{font-style:normal}
+.ages{font-size:.6em;font-weight:600;opacity:.85;white-space:nowrap}
+.grownup{background:#EEF4FB;border:2px solid #9DBCDD;border-radius:14px;padding:14px 18px;margin:0 0 22px}
+.grownup h2{font-size:20px;margin:0 0 6px}.grownup p{margin:6px 0}
+.staged-list{list-style:none;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.staged-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600}
+.sections{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin:8px 0 6px}
+.sec-card{display:flex;flex-direction:column;gap:2px;min-height:104px;padding:16px 18px;border-radius:16px;background:#fff;border:3px solid var(--green);color:var(--ink);text-decoration:none;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.sec-card:hover{border-color:var(--orange);color:var(--ink)}
+.sec-name{font-family:Bitter,Georgia,serif;font-size:24px;font-weight:700;color:var(--green)}
+.sec-ages{font-weight:700}.sec-n{color:var(--muted);font-size:16px}
+.sec-squirrels{border-color:#B4531A}.sec-squirrels .sec-name{color:#8A3E12}
+.sec-beavers{border-color:#2D6FA8}.sec-beavers .sec-name{color:#1F4F7A}
+.sec-cubs{border-color:#3F7D5C}
+.sec-scouts{border-color:#4B3A78}.sec-scouts .sec-name{color:#3A2C5F}

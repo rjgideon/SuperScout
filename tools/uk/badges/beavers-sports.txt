@@ -1,0 +1,73 @@
+@badge beavers-sports | Sports | Play a team sport, learn its rules, keep at a sport for six weeks and show what you've learned.
+@uksection beavers
+@icon <circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M21 11l-5-1M17 20l-2.5-5.5M7 20l2.5-5.5M3 11l5-1"/>
+@version Follows the Beavers Sports badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Team games, rules, six weeks of sport and showing your skills.
+@official https://www.scouts.org.uk/beavers/activity-badges/sports/
+@grownup This badge has five parts: play a team sport with the Colony, understand its rules, do a sport or physical activity regularly for at least six weeks, take part in a match, competition or show (or a grading or exam), and show the skills, kit and rules to the Lodge, Colony or a Young Leader. The leaders decide when each part is done.
+@grownup Any sport or physical activity counts, including ones adapted for different abilities. Please make sure the kit is right for the sport (for example shin pads or a helmet where it's used), tell the leaders about any health needs, and check that any club your child joins is run by a proper coach.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Play a team sport | With the Beavers in your Colony.
+
+@item 1 | Team sport with your Colony
+@todo play a team sport with the other Beavers in your Colony.
+- It could be football, rounders, cricket, netball, basketball, tennis, rugby or volleyball.
+- Pass to your team and cheer each other on.
+- Play fair, and shake hands or say "good game" at the end.
+!play uk-bv-sport-team
+@show
+- Play a team game with your Colony.
+@src Scouts: Beavers Sports badge | https://www.scouts.org.uk/beavers/activity-badges/sports/
+
+@section 2 | Know the rules | Rules make it fair and safe.
+
+@item 2 | Understand the rules
+@todo understand the rules of the sport you played.
+- How do you score?
+- What are you not allowed to do?
+- Who decides if something is fair, like a referee or umpire?
+!play uk-bv-sport-rules
+@show
+- Tell your leader three rules of your sport.
+@src Scouts: Beavers Sports badge | https://www.scouts.org.uk/beavers/activity-badges/sports/
+
+@section 3 | Keep going | At least six weeks.
+
+@item 3 | Six weeks of sport
+@todo do a sport or physical activity regularly for at least six weeks.
+- It could be swimming lessons, dance, gymnastics, a football club, martial arts or cycling.
+- Children your age should be active for about an hour a day, on average.
+- Keep a chart and tick each time you go.
+@show
+- Go to your sport or activity regularly for six weeks or more.
+- Show your leader your chart.
+@src Scouts: Beavers Sports badge | https://www.scouts.org.uk/beavers/activity-badges/sports/
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+
+@section 4 | Take part | A match, show or test.
+
+@item 4 | Match, show or grading
+@todo take part in a match, competition or show, or pass a test or grading in your sport.
+- A match or race against another team.
+- A show, like a dance or gymnastics display.
+- A test or grading, like a swimming stage or a new belt.
+- Trying your best is what counts.
+@show
+- Take part in a match, competition or show, or take a test or grading.
+@src Scouts: Beavers Sports badge | https://www.scouts.org.uk/beavers/activity-badges/sports/
+
+@section 5 | Show what you know | Skills, kit and rules.
+
+@item 5 | Show your skills and kit
+@todo show your Lodge, Colony or a Young Leader your skills, the kit you need, and the rules.
+- Show a skill, like a kick, a catch or a move.
+- Show your kit and say what each bit is for.
+- Explain the rules.
+!play uk-bv-sport-kit
+@show
+- Show your skills and kit to your Lodge, Colony or a Young Leader.
+- Explain the rules of your sport.
+@src Scouts: Beavers Sports badge | https://www.scouts.org.uk/beavers/activity-badges/sports/

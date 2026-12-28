@@ -1,0 +1,45 @@
+@badge beavers-collector | Collector | Make a collection for six weeks, then show and tell your Colony about it.
+@uksection beavers
+@icon <rect x="3" y="7" width="18" height="13" rx="1"/><path d="M3 11h18M12 7v13M7 4h10"/>
+@version Follows the Beavers Collector badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative skills
+@card Collect things for six weeks and show your Colony.
+@official https://www.scouts.org.uk/beavers/activity-badges/collector/
+@grownup This badge has three parts: spend at least six weeks making a collection, show some of it to the Colony, and tell others about it. The leaders decide when each part is done.
+@grownup The collection doesn't need to cost money: stickers, leaves, postcards, bottle tops or photos all work. Outdoors, help your Beaver take only what they're allowed to and leave plants, rocks and wildlife as they are; photos or drawings are a good swap. Watch that small items stay out of reach of babies and toddlers.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Make a collection | Six weeks or more.
+
+@item 1 | Collect for six weeks
+@todo spend at least six weeks making a collection.
+- Pick something you like: stickers, cards, shells, buttons, postcards.
+- Outdoors, leave plants, rocks and animals where they are. Take a photo or draw them instead.
+- Keep your collection in a box, album or tin.
+!play uk-bv-coll-ideas
+!play uk-bv-coll-sort
+@show
+- Add to your collection over six weeks or more.
+@src Scouts: Beavers Collector badge | https://www.scouts.org.uk/beavers/activity-badges/collector/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 2 | Show and tell | Share it with your Colony.
+
+@item 2 | Show some of your collection
+@todo bring some of your collection to show your Colony.
+- Choose a few things you like best.
+- Carry them safely in a box or bag.
+@show
+- Show your Colony a sample from your collection.
+@src Scouts: Beavers Collector badge | https://www.scouts.org.uk/beavers/activity-badges/collector/
+
+@item 3 | Tell others about it
+@todo tell your Colony about your collection.
+- What do you collect, and why?
+- Where did you find your things?
+- Which one is your favourite?
+!play uk-bv-coll-talk
+@show
+- Talk about your collection to your Colony or a small group.
+@src Scouts: Beavers Collector badge | https://www.scouts.org.uk/beavers/activity-badges/collector/

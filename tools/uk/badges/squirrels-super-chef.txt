@@ -1,0 +1,58 @@
+@badge squirrels-super-chef | Super Chef | Find out where food comes from, taste something new with your friends and make a snack together.
+@uksection squirrels
+@icon <path d="M7 10a3.5 3.5 0 1 1 2.5-6 3.5 3.5 0 0 1 5 0A3.5 3.5 0 1 1 17 10v4H7zM7 14h10v5H7z"/>
+@version Follows the Squirrels Super Chef badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills creative
+@card Where food comes from, tasting new food and making a snack.
+@official https://www.scouts.org.uk/squirrels/activity-badges/super-chef/
+@grownup This badge has three parts. Each one is about trying and talking, not about cooking perfectly. Your Squirrel's leaders decide when a part is done.
+@grownup Before any tasting or cooking, tell the leaders about allergies and foods your child doesn't eat, for health, faith or family reasons. An adult does anything with a knife, a hob, an oven or a fire.
+@grownup The official page says the requirements can be changed to suit each child, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Where food comes from | Some food grows, some comes from animals.
+
+@item 1 | Where does it come from?
+@todo think about food you eat, and find out where some of it comes from.
+- Some food grows under the ground, like potatoes and carrots.
+- Some grows on plants, bushes and trees, like apples and peas.
+- Some comes from animals, like milk and eggs.
+!play uk-sq-chef-grow
+@show
+- Look at food with a grown-up: in a shop, on a farm visit, or food you grow yourself.
+- Pick three foods and say where each one comes from.
+@discuss which food you like best, and where it comes from.
+@src Scouts: Squirrels Super Chef badge | https://www.scouts.org.uk/squirrels/activity-badges/super-chef/
+
+@section 2 | Try new food | Use your eyes, nose, fingers and mouth.
+
+@item 2 | Taste and talk
+@todo try some food that's new to you with your friends, and talk about how it's different.
+- Look at it. What colour is it?
+- Smell it. Feel it. Is it soft or hard?
+- Taste a small bit. Is it sweet, salty or sour? Is it crunchy?
+- It's fine not to like it. Saying "no thank you" is polite.
+!play uk-sq-chef-senses
+@show
+- Try a few new fruits, vegetables or breads with your Drey.
+- Tell a friend one word about each one, like "crunchy" or "sweet".
+@src Scouts: Squirrels Super Chef badge | https://www.scouts.org.uk/squirrels/activity-badges/super-chef/
+
+@section 3 | Make a snack | Clean hands, a recipe and your friends.
+
+@item 3 | Cook a tasty snack
+@todo wash your hands, follow a recipe and make a snack with your friends.
+- Wash your hands with soap for about 20 seconds. That's "Happy Birthday" twice.
+- Follow the recipe one step at a time.
+- A grown-up does anything hot or sharp. You can mix, spread, sprinkle and stir.
+!play uk-sq-chef-hands
+!play uk-sq-chef-steps
+@show
+- Wash your hands well before you start.
+- Make a snack with your friends and a leader, following a recipe. It could be in a kitchen, or outside on a fire with a leader.
+- Tidy up and wash your hands again after.
+!never touch a hob, oven, fire or sharp knife unless a grown-up says how and is right beside you.
+@q When do you wash your hands?
+@a Before you touch food or eat, after the toilet, after you sneeze or blow your nose, and after touching animals.
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+@src Scouts: food safety and hygiene guidance | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/safe-camping-residentials-and-outdoor-skills/guidance-for-food-safety/

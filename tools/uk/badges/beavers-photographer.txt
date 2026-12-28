@@ -1,0 +1,55 @@
+@badge beavers-photographer | Photographer | Learn to take a good photo, take lots of your own, and make something with them.
+@uksection beavers
+@icon <rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/>
+@version Follows the Beavers Photographer badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative stem
+@card Take good photos, pick your favourites and make something with them.
+@official https://www.scouts.org.uk/beavers/activity-badges/photographer/
+@grownup This badge has three parts: showing how to take a good photo, taking 10 or more photos and talking about them, and making something from them, like a card, poster or slideshow. The leaders decide when each part is done.
+@grownup Any camera works, including a phone or tablet you lend and watch over. Your Beaver should only photograph other people when those people say yes, and photos of other children shouldn't be shared online. A trusted adult decides if and where any photo is shared.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Take a good photo | Steady hands, good light, and get close.
+
+@item 1 | How to take a good photo
+@todo show how to use a camera to take a good photo.
+- Hold the camera still and press the button gently.
+- Keep the light to the side of you or behind you.
+- Get close enough to fill the picture.
+- Try standing, sitting or lying down to find the best view.
+!play uk-bv-photo-tips
+@show
+- Show your leader how to hold the camera, point it and take a photo.
+- Take one photo with the light behind you, and one facing the light. Which looks better?
+@src Scouts: Beavers Photographer badge | https://www.scouts.org.uk/beavers/activity-badges/photographer/
+@src Scouts: Pose for a picture, how to take great photos | https://prod-cms.scouts.org.uk/media/2680/pose-for-a-picture-how-to-take-great-photos.pdf
+
+@section 2 | Take lots of photos | Ten or more, then talk about them.
+
+@item 2 | Ten photos or more
+@todo take 10 or more photos and show them to your Lodge or a grown-up.
+- Photograph things you like: pets, plants, toys, the sky, your meeting place.
+- Always ask before you take someone's photo. If they say no, that's fine.
+- Pick your favourites. Why do you like them?
+!play uk-bv-photo-ask
+@show
+- Take 10 or more photos.
+- Show them to your Lodge or a grown-up, and say why you took them.
+@discuss what made you take your favourite photo.
+@src Scouts: Beavers Photographer badge | https://www.scouts.org.uk/beavers/activity-badges/photographer/
+@src CEOP Education: sharing pictures, for 6 to 7 year olds | https://ceopeducation.co.uk/4_7_old/6-7-year-olds/sharing-pictures
+
+@section 3 | Make something | Turn your photos into something new.
+
+@item 3 | Make something with your photos
+@todo make something using photos you took.
+- It could be a card, a calendar, a poster, a scrapbook or a slideshow.
+- Only share photos of other people if they say it's OK.
+- A trusted adult decides if a photo goes online.
+!play uk-bv-photo-make
+@show
+- Make a card, poster, scrapbook, calendar or slideshow with your photos.
+- Show it to your Colony.
+@src Scouts: Beavers Photographer badge | https://www.scouts.org.uk/beavers/activity-badges/photographer/
+@src CEOP Education: sharing pictures, for 6 to 7 year olds | https://ceopeducation.co.uk/4_7_old/6-7-year-olds/sharing-pictures

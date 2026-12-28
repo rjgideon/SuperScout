@@ -1,0 +1,42 @@
+@badge beavers-experiment | Experiment | Guess what will happen, do three experiments, then tell your friends what you found out.
+@uksection beavers
+@icon <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/>
+@version Follows the Beavers Experiment badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Guess, test and tell: three experiments.
+@official https://www.scouts.org.uk/beavers/activity-badges/experiment/
+@grownup The badge has two parts: do three experiments, guessing first what might happen, then tell other Beavers what happened and try to say why. The leaders decide when each part is done.
+@grownup An adult sets up and watches every experiment. Cover the table, keep vinegar and mixtures away from eyes, check for allergies to any ingredient, and make sure nothing is tasted unless the leaders say it is food.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Do three experiments | Guess first, then test.
+
+@item 1 | Three experiments
+@todo do three experiments. Before each one, say what you think will happen.
+- Your leader can help you choose, like a colour spinner, magnets, a sinking ketchup packet, a sensory bottle, a fizzing volcano, slime, growing cress or rainbow flowers.
+- A guess before you start is called a prediction.
+- Watch carefully. Did your guess come true?
+!play uk-bv-sci-guess
+!play uk-bv-sci-steps
+@show
+- Do three experiments with your leaders.
+- Before each one, say your guess out loud. Afterwards, say if you were right.
+!never taste or sniff an experiment unless a leader says it's safe.
+@src Scouts: Beavers Experiment badge | https://www.scouts.org.uk/beavers/activity-badges/experiment/
+@src Scouts: make a rainbow disc spinner | https://www.scouts.org.uk/activities/make-a-rainbow-disc-spinner/
+@src Scouts: ketchup commanders | https://scouts.org.uk/activities/ketchup-commanders
+@src Scouts: cress creatures | https://www.scouts.org.uk/activities/cress-creatures/
+@src Scouts: fascinating flowers | https://www.scouts.org.uk/activities/fascinating-flowers/
+@src Royal Society of Chemistry: bubble volcanoes | https://edu.rsc.org/resources/bubble-volcanoes/2026.article
+
+@section 2 | Tell other Beavers | What you saw, and why.
+
+@item 2 | Share what you found
+@todo tell other Beavers what you saw and found out, and try to say why it happened.
+- Say what you did, what you guessed, and what really happened.
+- Then try to say why. It's fine to say "I think...".
+!play uk-bv-sci-why
+@show
+- Tell your Colony about one of your experiments. You could show it again.
+@src Scouts: Beavers Experiment badge | https://www.scouts.org.uk/beavers/activity-badges/experiment/

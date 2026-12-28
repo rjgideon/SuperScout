@@ -1,0 +1,54 @@
+@badge squirrels-exciting-experiments | Exciting Experiments | Use your senses, try some experiments and tell a friend what you found out.
+@uksection squirrels
+@icon <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3M7.5 15h9"/>
+@version Follows the Squirrels Exciting Experiments badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Senses, experiments and sharing what you found.
+@official https://www.scouts.org.uk/squirrels/activity-badges/exciting-experiments/
+@grownup This badge has three parts: exploring the five senses, trying some experiments together, and telling a friend what was found. Your Squirrel's leaders decide when a part is done.
+@grownup An adult chooses and runs every experiment. Tell the leaders about allergies before any tasting or smelling, keep water play supervised, and keep small parts away from children who still put things in their mouths.
+@grownup The official page says the requirements can be adapted to suit each child's abilities, so ask the leaders if something won't work for your Squirrel.
+
+@section 1 | Your senses | See, hear, smell, taste and feel.
+
+@item 1 | Explore your senses
+@todo try activities that use each of your senses.
+- You see with your eyes and hear with your ears.
+- You smell with your nose and taste with your tongue.
+- You feel with your skin, like your fingers.
+- Remember what you found: talk, draw, or take a photo.
+!play uk-sq-exp-senses
+@show
+- Try a senses activity for each sense, like a feely bag or a sound game.
+- Only taste things a leader gives you.
+- Draw or tell what you found.
+@src Scouts: Squirrels Exciting Experiments badge | https://www.scouts.org.uk/squirrels/activity-badges/exciting-experiments/
+
+@section 2 | Try experiments | What do you think will happen?
+
+@item 2 | Guess, then test
+@todo try some experiments with your friends. Guess what will happen first.
+- Scientists guess what will happen. Then they test it.
+- You could grow a plant, build a boat or spot some wildlife.
+- Plants need light and water to grow.
+!play uk-sq-exp-steps
+!play uk-sq-exp-plant
+@show
+- Do an experiment with your Drey and a leader.
+- Before you start, say what you think will happen.
+- After, say what really happened.
+@discuss was your guess right? It's fine if it wasn't. That's how scientists learn.
+@src Scouts: Squirrels Exciting Experiments badge | https://www.scouts.org.uk/squirrels/activity-badges/exciting-experiments/
+@src RHS: how plants use light to grow | https://www.rhs.org.uk/advice/profile?pid=1076
+
+@section 3 | Share it | Scientists share what they learn.
+
+@item 3 | Tell a friend
+@todo tell a friend about your experiments and what you found out.
+- Say what you did.
+- Say what you guessed.
+- Say what happened.
+@show
+- Tell a friend or your Drey about one experiment. You could show a picture you drew.
+@src Scouts: Squirrels Exciting Experiments badge | https://www.scouts.org.uk/squirrels/activity-badges/exciting-experiments/

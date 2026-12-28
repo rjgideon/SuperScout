@@ -1,0 +1,76 @@
+@badge beavers-faith | Faith | Think about what matters to you, share a prayer or reflection, tell a helping story and visit a place of worship.
+@uksection beavers
+@icon <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>
+@version Follows the Beavers Faith badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Prayers or reflections, a helping story and a visit to a place of worship.
+@official https://www.scouts.org.uk/beavers/activity-badges/faith/
+@grownup This badge is for every Beaver, whatever their family believes, including no faith at all. The official page opens "Whatever your beliefs", and a reflection (a quiet thought about something that matters) counts as much as a prayer. Your Beaver's leaders decide when a part is done.
+@grownup For the visit, the leaders arrange it and ask the hosts what visitors should do, such as taking off shoes or covering heads. Tell the leaders if your family would rather your child didn't take part in a particular prayer or visit, and they can offer another way.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Write a prayer or reflection | Words about something that matters to you.
+
+@item 1 | Write your own
+@todo write a short prayer or reflection.
+- A prayer is words some people say to God or to what they believe in.
+- A reflection is a quiet thought about something that matters, like being thankful for your friends.
+- Both are fine. Choose the one that fits you and your family.
+@show
+- Write or draw two or three lines, with a grown-up's help if you like.
+- It could say thank you, hope for something, or wish someone well.
+@discuss what you feel thankful for today.
+@src Scouts: Beavers Faith badge | https://www.scouts.org.uk/beavers/activity-badges/faith/
+
+@section 2 | Share a prayer or reflection | Say it out loud to your Colony.
+
+@item 2 | Read or share one
+@todo read or share a prayer or reflection with your Colony.
+- It can be yours, or one you found or know.
+- You could share it at the start or end of a meeting.
+- Everyone listens quietly. Nobody has to join in with words they don't believe.
+@show
+- Read or say your prayer or reflection in front of your Colony.
+- Speak slowly and clearly.
+@src Scouts: Beavers Faith badge | https://www.scouts.org.uk/beavers/activity-badges/faith/
+
+@section 3 | A helping story | Doing your best and helping others.
+
+@item 3 | Find and tell a story
+@todo find a story about doing your best and helping people, and tell it.
+- Stories come from books, faiths, families and real life.
+- Your Beaver Promise says you will "do my best" and "be kind and helpful".
+- Think about how the person in your story did those things.
+!play uk-bv-faith-help
+@show
+- Tell your story to your Colony, a Lodge or the leaders.
+- Say how it links to the Beaver Promise.
+@q Is there more than one Beaver Promise?
+@a Yes. There are versions for different faiths and for people with no faith. They all start with doing your best to be kind and helpful.
+@src Scouts: Beavers Faith badge | https://www.scouts.org.uk/beavers/activity-badges/faith/
+@src Scouts: the Scout Promise, versions for faiths and beliefs | https://www.scouts.org.uk/volunteers/inclusion-and-diversity/including-everyone/faiths-and-beliefs/the-scout-promise
+
+@section 4 | Visit a place of worship | Go and see, then tell your friends.
+
+@item 4 | Visit and tell
+@todo visit a place of worship, then tell other Beavers about it.
+- Christians worship in a church. Many churches have a cross to help Christians remember Jesus.
+- Muslims worship in a mosque. When Muslims pray, they face Makkah.
+- Jewish people worship in a synagogue. The Torah scrolls are kept in the ark.
+- Sikhs worship in a gurdwara, where the Guru Granth Sahib is kept. Many gurdwaras share free food with everyone (langar).
+- Hindus worship in a mandir, where puja (worship) happens. Buddhists may visit a temple or centre with a shrine to the Buddha.
+!play uk-bv-faith-place
+!play uk-bv-faith-visit
+@show
+- Visit a place of worship with your leaders.
+- Look, listen and ask the hosts questions.
+- Tell other Beavers about it with photos, drawings or a leaflet. Ask before you take any photos.
+@discuss what you saw, heard or smelled that surprised you.
+@src Scouts: Beavers Faith badge | https://www.scouts.org.uk/beavers/activity-badges/faith/
+@src Oak National Academy: how churches differ | https://www.thenational.academy/teachers/programmes/religious-education-primary-ks1/units/places-of-worship-what-makes-them-sacred/lessons/how-churches-differ
+@src Oak National Academy: places of worship, what makes them sacred | https://www.thenational.academy/teachers/curriculum/religious-education-primary/units/places-of-worship-what-makes-them-sacred
+@src Telford and Wrekin SACRE: places of worship sheet | https://www.telford.gov.uk/media/gzeemj0j/placesofworship.pdf
+@src My Jewish Learning: synagogue layout | https://www.myjewishlearning.com/article/synagogue-layout/
+@src SBS Food: inside the Sikh tradition of langar | https://www.sbs.com.au/food/article/inside-the-sikh-tradition-of-langar/47ri15qvk
+@src RE Online: Buddhist places of worship | https://www.reonline.org.uk/lived-religion-and-worldview-traditions/buddhist-lived-religion-and-worldview-traditions/buddhist-places-of-worship/

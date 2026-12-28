@@ -1,0 +1,91 @@
+@badge beavers-camp-craft | Camp Craft | Help put up a tent, build and cook on a fire, tie a reef knot and visit a camp.
+@uksection beavers
+@icon <path d="M3 20h18M5 20 12 5l7 15M12 5v15M10 20l2-4 2 4"/>
+@version Follows the Beavers Camp Craft badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Tents, fires, a reef knot, pioneering, a camp blanket and a camp visit.
+@official https://www.scouts.org.uk/beavers/activity-badges/camp-craft/
+@grownup This badge has seven parts: help put up a tent, collect wood and help build a fire, cook on a fire or barbecue, tie a reef knot, take part in a small pioneering project, start a camp blanket, and visit a Cub, Scout or Group camp. The leaders decide when each part is done.
+@grownup Fires, cooking and pioneering are always run and watched by adults. No fuels such as petrol, paraffin or lighter fluid are used to light fires. Tell the leaders about any food allergies before cooking. Sewing needles and scissors need an adult watching.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Tents | Flat ground, door away from the wind.
+
+@item 1 | Help to put up a tent
+@todo help your leaders put up a tent.
+- Pick flat, clear ground. Not stony ground, gravel or a river bank.
+- Lay out all the parts first and check none are missing.
+- Push pegs in at a slant, not straight down.
+!play uk-bv-camp-tent
+@show
+- Help put up a tent with your leaders: lay out the parts, hold poles and push in pegs.
+@src Scouts: Beavers Camp Craft badge | https://www.scouts.org.uk/beavers/activity-badges/camp-craft/
+@src Scout Adventures: tents factsheet | https://www.scoutadventures.org.uk/sites/default/files/2018-05/Tents%20-%20Factsheet_0.pdf
+
+@section 2 | Fire and cooking | Leaders run every fire.
+
+@item 2 | Collect wood and help build a fire
+@todo collect dry wood and help a leader build a fire.
+- Pick up dead, dry wood. Never break bits off living trees.
+- Find three sizes: tiny tinder, twigs as thin as a matchstick, and sticks about as thick as your thumb.
+- A bucket of water stays next to the fire.
+!play uk-bv-camp-wood
+@show
+- Collect a pile of each size of dry wood.
+- Help a leader lay the fire. The leader lights it.
+!never light a fire, or go near one, without a leader. Never put plastic or foil on a fire.
+@src Scouts: Beavers Camp Craft badge | https://www.scouts.org.uk/beavers/activity-badges/camp-craft/
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+
+@item 3 | Cook on a fire or barbecue
+@todo cook something on a fire or barbecue with your leaders.
+- Wash your hands before you touch food.
+- Stay back from the fire unless a leader says how to come close.
+- Hot food and pans can burn. Let a leader handle them.
+@show
+- Cook a simple food your leaders choose, with a leader beside you.
+@src Scouts: Beavers Camp Craft badge | https://www.scouts.org.uk/beavers/activity-badges/camp-craft/
+@src NHS: best way to wash your hands | https://www.nhs.uk/live-well/best-way-to-wash-your-hands/
+
+@section 3 | Knots and pioneering | Ropes and poles.
+
+@item 4 | Tie a reef knot
+@todo learn to tie a reef knot.
+- A reef knot joins two ends of rope that are the same size.
+- Say it as you tie: "left over right and under, then right over left and under."
+- A good reef knot lies flat and looks neat.
+!play uk-bv-camp-reef
+@show
+- Tie a reef knot with two ends of rope and show your leader.
+- Practise until you can do it without help.
+@src Scout Adventures: simple knots guide | https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf
+
+@item 5 | Take part in a small pioneering project
+@todo help build something small with poles and rope.
+- Pioneering means tying poles together with rope to build things.
+- Beavers do small, low projects, like a flagpole or a frame.
+- Wear gloves if your leader says to. Don't climb on it.
+@show
+- Help your leaders build a small pioneering project, like a tripod or a little frame.
+@src Scouts: Beavers Camp Craft badge | https://www.scouts.org.uk/beavers/activity-badges/camp-craft/
+@src Scouts: pioneering safety tips | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/safe-pioneering/safety-tips/
+
+@section 4 | Camp memories | A blanket and a camp visit.
+
+@item 6 | Start your own camp blanket
+@todo start a camp blanket for your badges and memories.
+- A camp blanket has badges and your own designs on it.
+- Draw your design on paper first.
+- Stick things on with fabric glue, or sew them with a grown-up.
+@show
+- Start your blanket: add your first badge, shape or picture.
+@src Scouts: create a camp blanket | https://scouts.org.uk/activities/create-a-camp-blanket
+
+@item 7 | Visit a camp
+@todo visit a Cub, Scout or Group camp.
+- Look at the tents, the kitchen and where the fire is.
+- Ask the campers what they like about camp.
+@show
+- Go on a camp visit with your Colony or family.
+@src Scouts: Beavers Camp Craft badge | https://www.scouts.org.uk/beavers/activity-badges/camp-craft/

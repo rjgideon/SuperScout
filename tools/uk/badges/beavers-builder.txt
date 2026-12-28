@@ -1,0 +1,54 @@
+@badge beavers-builder | Builder | Design a model, list what you need, build it and talk about how it went.
+@uksection beavers
+@icon <rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/><rect x="8.5" y="5" width="7" height="8"/>
+@version Follows the Beavers Builder badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative stem
+@card Design, plan and build a model of your own.
+@official https://www.scouts.org.uk/beavers/activity-badges/builder/
+@grownup This badge has four parts: design a model, list what's needed, build it, and tell a leader how long it took and what went wrong or could change. Building blocks, gears or recycled things like boxes and tubes are all fine. The leaders decide when each part is done.
+@grownup An adult should help with scissors, glue guns or anything sharp, and with clean recycled items only.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Plan it | Draw it, then list what you need.
+
+@item 1 | Design your model
+@todo draw a design of something you'd like to build.
+- It could be a house, a boat, a robot or a bridge.
+- Draw it on paper, or on a computer.
+- Label the parts.
+@show
+- Draw your design and show it to a leader.
+@src Scouts: Beavers Builder badge | https://www.scouts.org.uk/beavers/activity-badges/builder/
+
+@item 2 | Make a list
+@todo write or draw a list of everything you need.
+- Think about each part of your design. What will you make it from?
+- Don't forget things like tape, glue or scissors.
+!play uk-bv-bild-list
+@show
+- Make your list and gather the things on it.
+@src Scouts: Beavers Builder badge | https://www.scouts.org.uk/beavers/activity-badges/builder/
+
+@section 2 | Build it | Use what's on your list.
+
+@item 3 | Build your idea
+@todo build your model from the things on your list.
+- You can use building blocks, gears, or recycled things like toilet roll tubes and boxes.
+- Ask a grown-up to help with anything sharp or hot.
+!play uk-bv-bild-steps
+@show
+- Build your model. It's fine to change your plan as you go.
+@src Scouts: Beavers Builder badge | https://www.scouts.org.uk/beavers/activity-badges/builder/
+
+@section 3 | Talk about it | How did it go?
+
+@item 4 | Tell your leader about your build
+@todo tell your leader how long it took, what went wrong and what you'd change.
+- How long did it take to finish?
+- Did anything go wrong? That's normal for builders.
+- What would you do differently next time?
+!play uk-bv-bild-think
+@show
+- Show your model to a leader and answer the three questions.
+@src Scouts: Beavers Builder badge | https://www.scouts.org.uk/beavers/activity-badges/builder/

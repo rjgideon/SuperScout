@@ -1,0 +1,65 @@
+@badge beavers-cyclist | Cyclist | Learn how to be safe and seen on a bike, look after your tyres and go for a ride.
+@uksection beavers
+@icon <circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-7h5l3 7M10 9l3 7M14 6h3"/>
+@version Follows the Beavers Cyclist badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active skills
+@card Helmet, lights, pumping a tyre and a short ride.
+@official https://www.scouts.org.uk/beavers/activity-badges/cyclist/
+@grownup The badge has four parts: why safety kit matters, putting on a helmet properly, pumping up a tyre, and a short ride in a safe place. The leaders decide when each part is done.
+@grownup Your Beaver needs a bike that fits and works, and a helmet that fits. The ride should be somewhere away from traffic, like a park path or playground, with adults watching.
+@grownup The official page says the requirements can be adapted to suit each young person, for example a trike, a balance bike or an adapted cycle.
+
+@section 1 | Safety kit | Protect your head and be easy to see.
+
+@item 1 | Why safety kit matters
+@todo find out why cyclists wear a helmet, bright or reflective clothes, and use lights.
+- A helmet helps protect your head if you fall.
+- Bright, light-coloured or reflective clothes help drivers see you.
+- Lights help people see you when it's dark or hard to see.
+!play uk-bv-cyc-kit
+@discuss when you might need lights on your bike.
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+@src Scouts: Beavers Cyclist badge | https://www.scouts.org.uk/beavers/activity-badges/cyclist/
+
+@section 2 | Wear a helmet | Snug, level and done up.
+
+@item 2 | Put on a helmet correctly
+@todo show how to put on and wear a cycle helmet properly.
+- Wear it level, just above your eyebrows, not tipped back.
+- The side straps make a V under each ear.
+- Do up the chin strap. Only one or two fingers fit under it.
+- It should feel snug and not wobble when you shake your head.
+!play uk-bv-cyc-helmet
+@show
+- Put your helmet on, do it up, and shake your head to check it stays put.
+- Show your leader the V straps and the finger check.
+@src Cycling UK: how to wear a cycle helmet | https://www.cyclinguk.org/cycle-magazine/knowhow-how-wear-cycle-helmet-if-you-choose
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+
+@section 3 | Pump up a tyre | Air in, cap back on.
+
+@item 3 | Pump up a tyre
+@todo show how to pump up a bike tyre.
+- Take the little cap off the valve.
+- Push the pump on firmly and pump.
+- The right amount of air is printed on the side of the tyre. A grown-up can check it.
+- Take the pump off and put the cap back.
+!play uk-bv-cyc-pump
+@show
+- Pump up a tyre with a grown-up watching.
+- Squeeze the tyre to feel that it's firm.
+@src BikeRadar: how to pump up a bike tyre | https://www.bikeradar.com/advice/workshop/how-to-pump-up-a-bike-tyre
+
+@section 4 | Go for a ride | Somewhere safe, away from cars.
+
+@item 4 | A short ride
+@todo go for a short ride in a safe place.
+- Check your tyres and brakes first.
+- Ride where there are no cars, like a park path or playground.
+- Look where you're going and keep space from others.
+@show
+- Check your bike, put on your helmet, and go for a short ride with your leaders.
+!never ride on a road without a grown-up who says it's safe.
+@src THINK!: cycle safety | https://www.think.gov.uk/cycle-safety/
+@src Scouts: Beavers Cyclist badge | https://www.scouts.org.uk/beavers/activity-badges/cyclist/
