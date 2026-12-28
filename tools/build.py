@@ -450,7 +450,7 @@ def guide(r, prev, nxt, num=None):
         o.append('<p class="notice"><strong>This is a helper for the course, not the official syllabus.</strong> It sums up Scouting America\'s facilitator guide and adds activities for the Scouts. '
                  'Download the <a href="%s">official facilitator guide</a> and run the course with your Scoutmaster. %s</p>' % (r['official'], extra))
     else:
-        o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized in our own words. %s %s</p>' % (who, extra))
+        o.append('<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarized. %s %s</p>' % (who, extra))
     for p in r['intro']:
         o.append('<p>%s</p>' % inline(p))
     if r['introlabel']:

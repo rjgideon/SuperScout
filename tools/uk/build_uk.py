@@ -157,7 +157,7 @@ SWAP = [
     ('once your counselor signs it off', 'once your leader has checked it'),
     ('so Scoutbook and your blue card stay the official record', 'so your leader\'s records stay the official record'),
     ('All merit badges', 'All activity badges'),
-    ('summarized in our own words', 'summarised in our own words'),
+    ('The requirements here are summarized.', 'The requirements here are summarised in our own words.'),  # UK pages keep their wording; the US one dropped it Dec 28, 2026
     ('Checkmarks save on this device', 'Ticks save on this device'),
     ('Clear my checkmarks', 'Clear my ticks'),
 ]
