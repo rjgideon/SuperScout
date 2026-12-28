@@ -131,8 +131,8 @@
     s += '<path d="M24 30h150" stroke="' + (on("shaft") || "#3E5F7A") + '" stroke-width="' + (hi === "shaft" ? 7 : 4) + '"/>';
     s += '<path d="M172 24l20 6-20 6z" fill="' + (on("point") || "#9AA5AE") + '" stroke="#1B1F1D"/>';
     s += '<path d="M14 26h12v8H14z" fill="' + (on("nock") || "#C9D2DA") + '" stroke="#1B1F1D"/>';
-    s += '<path d="M30 28l10 -16h26l-8 16z" fill="' + (hi === "index" ? "#F2C14E" : hi === "fletch" ? "#F2C14E" : "#C8453A") + '" stroke="#1B1F1D"/><path d="M30 32l10 16h26l-8 -16z" fill="' + (on("fletch") || "#E8EDF1") + '" stroke="#1B1F1D"/>';
-    s += '<path d="M76 27h24v6H76z" fill="' + (on("crest") || "#2F6FA8") + '"/>';
+    s += '<path d="M33 31.5L34 44Q46 47 74 31.5z" fill="' + (on("fletch") || "#E8EDF1") + '" stroke="#1B1F1D"/><path d="M30 28.5L31 14Q44 11 72 28.5z" fill="' + (hi === "index" || hi === "fletch" ? "#F2C14E" : "#C8453A") + '" stroke="#1B1F1D"/>';
+    s += '<path d="M82 27h24v6H82z" fill="' + (on("crest") || "#2F6FA8") + '"/>';
     return s + "</svg>";
   }
   SS.add("ar-arrow", SS.match({

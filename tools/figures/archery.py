@@ -82,14 +82,15 @@ def arrow():
     s.append('<path d="M70 110h560" stroke="#3E5F7A" stroke-width="9" stroke-linecap="round"/>')
     s.append('<path d="M628 101l52 9-52 9z" fill="#9AA5AE" stroke="%s" stroke-width="2"/>' % INK)  # point
     s.append('<path d="M52 101h22v18H52q-6 0-6-9t6-9z" fill="#F2C14E" stroke="%s" stroke-width="2"/><path d="M40 106h12v8H40z" fill="#FFFFFF" stroke="%s"/>' % (INK, INK))  # nock
-    s.append('<path d="M96 106L120 62h60l-16 44z" fill="#C8453A" stroke="%s" stroke-width="2"/>' % INK)  # index vane up
-    s.append('<path d="M96 114L120 158h60l-16-44z" fill="#E8EDF1" stroke="%s" stroke-width="2"/>' % INK)
-    s.append('<path d="M100 110L126 124h56l-18-14z" fill="#E8EDF1" stroke="%s" stroke-width="2" opacity=".9"/>' % INK)
-    s.append('<path d="M196 104h60v12h-60z" fill="#2F6FA8"/>')  # crest
+    # side view: index vane straight up; the other two sit at 4 and 8 o'clock, so both show below the shaft, one behind the other
+    s.append('<path d="M100 113L104 134Q130 140 204 113z" fill="#C9D2DA" stroke="%s" stroke-width="1.5"/>' % INK)  # far vane
+    s.append('<path d="M92 114L95 138Q124 145 200 114z" fill="#E8EDF1" stroke="%s" stroke-width="2"/>' % INK)  # near vane
+    s.append('<path d="M92 106L95 76Q124 68 200 106z" fill="#C8453A" stroke="%s" stroke-width="2"/>' % INK)  # index vane
+    s.append('<path d="M214 104h56v12h-56z" fill="#2F6FA8"/>')  # crest
     s.append(label(46, 118, 46, 180, 'Nock', 'start'))
-    s.append(label(130, 68, 40, 45, 'Index vane (odd color)', 'start'))
-    s.append(label(140, 150, 180, 180, 'Fletching (vanes or feathers)', 'start'))
-    s.append(label(226, 110, 300, 64, 'Crest', 'start'))
+    s.append(label(116, 86, 40, 45, 'Index vane (odd color)', 'start'))
+    s.append(label(128, 128, 180, 180, 'Fletching (vanes or feathers)', 'start'))
+    s.append(label(242, 110, 300, 64, 'Crest', 'start'))
     s.append(label(450, 110, 450, 160, 'Shaft', 'start'))
     s.append(label(655, 110, 640, 60, 'Point', 'end'))
     s.append(text(400, 215, 'Wood, aluminum, fiberglass and carbon are the four main shaft materials.', 'middle', 15))
