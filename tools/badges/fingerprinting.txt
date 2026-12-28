@@ -1,0 +1,117 @@
+@badge fingerprinting | Fingerprinting | How fingerprints identify people: their history, the science of ridges, police files and phone locks, taking a clean set of prints and reading the patterns.
+@version Follows the 2025 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group stem
+@card Read arches, loops and whorls, match a print from a scene and lift your own with pencil and tape.
+@official https://www.scouting.org/merit-badges/fingerprinting/
+@notice Checked December 28, 2026 against Scouting America's Fingerprinting page and the full 2025 text on Scoutmaster Bucky's site, which agree. There are six requirements.
+@intro Look closely at a fingertip and you'll see ridges, packed side by side in loops, waves or circles. They formed before you were born, they'll still be there when you're old, and nobody else has the same ones. That's why fingerprints have been used for more than a hundred years to say who someone is. Today the same idea unlocks phones. You'll need a soft pencil, clear tape, white paper and a magnifying glass.
+
+@section 1 | History | Where fingerprinting came from.
+
+@item 1 | History, civil and criminal
+@todo give a short history of fingerprinting, and tell the difference between civil and criminal identification.
+- **Long ago:** fingerprints were pressed into clay seals and contracts in ancient Babylon and China, as a mark, like a signature.
+- **1858:** William Herschel, a British official in India, had people put handprints on contracts.
+- **1880:** Henry Faulds, a Scottish doctor in Japan, wrote that ink prints could identify criminals.
+- **1892:** Francis Galton's book *Finger Prints* argued that prints never change and are never repeated, and sorted them into arches, loops and whorls. The same year in Argentina, Juan Vucetich's office matched a bloody thumbprint in the Rojas case, the first murder known to be solved by fingerprints.
+- **1897 to 1901:** in Kolkata, Azizul Haque and Hem Chandra Bose built a way to file prints that became the **Henry system**, named for their boss, Edward Henry. Scotland Yard adopted it in 1901, and police in the U.S. soon followed.
+- **1924:** the FBI set up its Identification Division and brought fingerprint cards from around the country to Washington, D.C.
+- **2014:** the FBI's Next Generation Identification (NGI) system replaced its older computer search.
+!play fp-time
+
+**Civil identification** uses prints to confirm who someone is when nobody is accused of anything: background checks for jobs like teaching, licenses, military service, immigration. **Criminal identification** uses prints taken at an arrest, and prints left at a crime scene, to connect a person to a crime. The FBI keeps civil and criminal prints, and a civil check can still turn up a criminal record.
+!play fp-civil
+@src FBI: history timeline (1924 and 2014 entries) | https://www.fbi.gov/history/timeline
+@src Wikipedia: Fingerprint, history section | https://en.wikipedia.org/wiki/Fingerprint
+
+@section 2 | Identification systems | Police files, phone locks and how we prove who we are.
+
+@item 2a | AFIS and biometric locks
+@todo explain the difference between automated fingerprint identification systems (AFIS) used by law enforcement and biometric fingerprint systems used to control access to computers and places such as buildings and airports.
+| |AFIS (police and FBI)|Biometric lock (phone, door, laptop)|
+|Question it answers|Who is this? (one-to-many)|Are you who you say? (one-to-one)|
+|What it compares with|Millions of prints on file|The few prints enrolled on that device or door|
+|What it stores|Images of all ten fingers, palms and crime scene prints|Usually a coded summary of your print, called a template|
+|Who decides|The computer suggests a short list, and a trained examiner makes the identification|The device decides in a second: open or stay shut|
+!play fp-search
+@src FBI: NGI reaches full operational capability | https://www.fbi.gov/news/stories/fbi-announces-biometrics-suites-full-operational-capability
+
+@item 2b | Tokens, passwords and biometrics
+@todo discuss how our society uses identification systems based on tokens, passwords and biometrics.
+- **Something you have (token):** a key, a badge, a card, the phone a code is texted to. Easy to use, but anyone holding it can use it.
+- **Something you know (password or PIN):** easy to change if it leaks, but easy to forget, guess or trick out of you.
+- **Something you are (biometric):** a fingerprint, face, iris or voice. You can't forget it, but you can't change it either if someone copies it.
+Important systems ask for **two kinds at once**: a debit card and a PIN, or a password and a code on your phone. That's called multi-factor authentication, and it's why a stolen password alone often isn't enough.
+!play fp-keys
+
+@section 3 | The science | Ridges, why they work and what a match takes.
+
+@item 3a | Where ridges grow
+@todo name the surfaces of the body where friction or papillary ridges are found.
+Friction ridges cover the **palms of the hands, the fingers, the soles of the feet and the toes**. They help you grip, the way the tread on a tire does. Sweat pores sit along the tops of the ridges, so a finger leaves a print of sweat and oil on anything smooth it touches.
+
+@item 3b | Two basic principles
+@todo name the two basic principles supporting the science of fingerprints and briefly explain each.
+1. **Persistence (permanence):** your ridge pattern forms before birth and doesn't change through your life. Fingers grow bigger, but the pattern doesn't. Only a deep scar changes it, and the scar becomes part of the pattern.
+2. **Uniqueness:** no two fingers have the same ridge details, not even on the same hand, and not even for identical twins, who share DNA.
+> The Fingerprint Sourcebook, written for examiners, points out that skin cells are replaced all the time, so "persistency" is the more exact word. The pattern persists while the cells change.
+@src National Institute of Justice: The Fingerprint Sourcebook, chapter 9 | https://www.ojp.gov/pdffiles1/nij/225329.pdf
+
+@item 3c | Positive identification
+@todo explain what it takes to positively identify a person using fingerprints.
+!html <figure class="fig"><img src="assets/fig/fp-minutiae.svg" alt="Six ridge details examiners compare: ridge ending, fork, dot, short ridge, enclosure and bridge" loading="lazy"><figcaption>The pattern narrows it down. These small details prove it.</figcaption></figure>
+A pattern type, like "loop," is shared by millions of people. An identification rests on the **ridge details**, also called minutiae: where ridges end, fork, form dots and short pieces, or split and join again. Examiners follow a method called **ACE-V**:
+1. **Analyze** the print from the scene: is it clear enough to use?
+2. **Compare** it with a known print, detail by detail.
+3. **Evaluate:** do the details sit in the same places, in the same order, with no difference that can't be explained?
+4. **Verify:** a second qualified examiner checks it independently.
+In the U.S. there's no set minimum number of matching points. Since 1973 the International Association for Identification has said there's no valid basis for one. The examiner's judgment, trained and checked by a second examiner, decides.
+!play fp-match
+@src National Institute of Justice: The Fingerprint Sourcebook, chapter 9 (ACE-V and the 1973 resolution) | https://www.ojp.gov/pdffiles1/nij/225329.pdf
+
+@section 4 | Take a set of prints | Ink card, or pencil and tape.
+
+@item 4 | A clear set of prints
+@todo take a clear set of prints using ONE method: (a) rolled and plain impressions on an 8-by-8-inch fingerprint identification card from your local police department or your counselor; or (b) using clear adhesive tape, a pencil and plain paper, record your own fingerprints or those of another person.
+- **Rolled impressions:** each finger is rolled from one edge of the nail to the other, so the whole pad shows. A card has one box for each of the ten fingers.
+- **Plain impressions:** the four fingers of each hand pressed flat together, then each thumb. They check that the rolled prints are in the right boxes.
+- Let the person being printed relax. You do the rolling, and roll away from their body so the finger turns easily.
+!play fp-tape
+@show
+1. Take a full set of ten prints on a card, or pencil-and-tape prints of all ten fingers.
+2. Label each one with the hand and the finger.
+3. Use a magnifying glass to check that the ridges are clear. Smudged ones get redone.
+
+@section 5 | Patterns | The three families and their kinds.
+
+@item 5 | Identify the patterns
+@todo show your counselor you can identify the three basic types of fingerprint patterns and their subcategories, then, using your own hand, identify the patterns you see.
+!html <figure class="fig"><img src="assets/fig/fp-patterns.svg" alt="Six fingerprint patterns: plain arch and tented arch, a loop, and three whorls: plain whorl, central pocket loop and double loop. Cores are marked with red dots and deltas with blue triangles." loading="lazy"><figcaption>Count the deltas first: none for an arch, one for a loop, two for a whorl.</figcaption></figure>
+Two landmarks do most of the work. The **core** is the center of the pattern. A **delta** is where ridges split and run around a small triangle.
+|Family|How common|Kinds|
+|Arch: ridges flow across, no delta|About 5%|**Plain arch:** a gentle rise in the middle. **Tented arch:** a sharp upthrust, like a tent pole|
+|Loop: ridges enter one side, turn and leave the same side; one delta|About 60 to 65%|**Ulnar loop:** opens toward the little finger. **Radial loop:** opens toward the thumb|
+|Whorl: ridges circle round; two deltas or more|About 30 to 35%|**Plain whorl**, **central pocket loop**, **double loop** and **accidental**, a mix of two patterns that fits no other kind|
+The names radial and ulnar come from the two forearm bones: the radius is on the thumb side, the ulna on the little-finger side. On your own finger, palm toward you, see which way the loop opens. On a printed card the picture is flipped, so examiners always check which hand made it.
+!play fp-read
+@show
+- Look at all ten of your fingertips with a magnifying glass, or at the prints you made for requirement 4.
+- Name the pattern on each finger for your counselor, including radial or ulnar for each loop.
+@src FBI and NIST: pattern classification (training tool) | https://tsapps.nist.gov/trainingtool/FundamentalAFISSearching/PatternClassification.html
+@src Wikipedia: Fingerprint, pattern percentages under the Henry system | https://en.wikipedia.org/wiki/Fingerprint
+
+@section 6 | Careers | Jobs that use these skills.
+
+@item 6 | Three careers, research one
+@todo identify three career opportunities that use biometrics and/or fingerprinting skills; pick one and research its training, education, certification requirements, experience and expenses; research employment prospects, starting salary, advancement opportunities and career goals; and discuss with your counselor whether you might be interested.
+|Career|What they do|
+|Latent print examiner|Compares prints from crime scenes with prints on file, and testifies in court|
+|Fingerprint technician|Takes and records prints, and runs searches for background checks and arrests|
+|Crime scene investigator|Finds, photographs, dusts and lifts prints and other evidence at scenes|
+|Biometrics engineer|Designs the sensors and software in phones, doors and airport gates|
+The U.S. Bureau of Labor Statistics groups crime lab and scene jobs as forensic science technicians: median pay was $72,060 in May 2025, most start with a bachelor's degree in a science, and jobs are expected to grow 13% from 2025 to 2035. Many examiners later earn certification from the International Association for Identification.
+> **Ask in your interview:** what did your training cost, and who paid for it? How long before you worked cases on your own? What's the hardest part of the job?
+@src U.S. Bureau of Labor Statistics: forensic science technicians | https://www.bls.gov/ooh/life-physical-and-social-science/forensic-science-technicians.htm
+@src International Association for Identification: latent print certification | https://theiai.org/latent_print.php

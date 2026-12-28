@@ -1,0 +1,236 @@
+@badge chess | Chess | History, sportsmanship, every rule, algebraic notation, four openings and five traps, strategy and tactics, forced mates, the king and pawn ending, and tournaments.
+@version Follows the 2026 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group life
+@card Play four openings and five traps from the score sheet, then checkmate a king that runs for the middle.
+@official https://www.scouting.org/merit-badges/chess/
+@notice Checked December 28, 2026. Chess was rewritten for 2026: Scouting America says the update adds openings, traps, time management and tournaments. This guide follows the 2026 text, which Scoutmaster Bucky's site shows in full. Every opening and trap below was checked move by move with chess software.
+@intro Chess is a battle with no luck in it: both players see the whole board, and the better plan wins. You'll learn the rules well enough to teach them, read and write the language of chess, play real openings and traps, and checkmate with just a few pieces. Every board on this page can be tapped. Then get a real set and a partner, because this badge is about playing.
+
+@section 1 | History | Where the game came from, and a famous player.
+
+@item 1a | History of chess
+@todo discuss the history of the game of chess with your counselor.
+- **About 1,500 years ago in India,** a game called *chaturanga* had four kinds of troops, like an army: foot soldiers, horses, elephants and chariots. They became pawns, knights, bishops and rooks.
+- **In Persia** it became *shatranj*, and the word *shah*, king, gave us "check." *Shah mat*, the king is helpless, gave us "checkmate."
+- **Through the Arab world** the game reached Spain and the rest of Europe by about the year 1000.
+- **Around 1475 to 1500** in Spain and Italy, the queen and bishop got their long moves, and the game sped up into the chess we play today.
+- **1886:** the first official world championship match, won by Wilhelm Steinitz.
+- **1997:** IBM's computer Deep Blue beat world champion Garry Kasparov in a match. Today phone apps play better than any human, and players use them to train.
+@src Wikipedia: History of chess | https://en.wikipedia.org/wiki/History_of_chess
+
+@item 1b | A famous player
+@todo research a famous chess player and the accomplishments that made them famous, and discuss with your counselor.
+A few to start with: **Judit Polgár**, the strongest woman player in history, who became a grandmaster at 15; **Magnus Carlsen**, world champion from 2013 to 2023; **Bobby Fischer**, the American who won the 1972 world championship; **Maurice Ashley**, the first Black grandmaster, in 1999; **Hou Yifan**, women's world champion four times. Pick anyone whose story interests you, and look at one of their famous games.
+> **Ask yourself:** what did they do differently from players before them? What did it cost them to get that good?
+
+@section 2 | Why chess | Planning, benefits and good sportsmanship.
+
+@item 2a | Planning and strategy
+@todo discuss why chess is considered a game of planning and strategy.
+There's no dice and no hidden cards, so you can't blame luck. Every move changes the position, and a good player asks two questions each turn: what does my opponent want, and what's my plan? A plan might be to attack the king, win a weak pawn, or trade into a winning ending. You set it up over many moves.
+
+@item 2b | What chess builds
+@todo discuss the benefits of playing chess, such as critical thinking, concentration and decision-making, and how they help in other areas of life.
+You practice looking before you leap, holding several ideas in your head at once, staying focused for an hour, and choosing between options when none is perfect. You also learn to lose, figure out why, and come back stronger, which may be the most useful skill of all. Think of an example from school, sports or Scouting where the same habit helps.
+
+@item 2c | Sportsmanship and etiquette
+@todo discuss sportsmanship and chess etiquette.
+- Shake hands before and after the game, and say "good game" whether you win or lose.
+- Stay quiet at the board: no talking, humming or tapping that bothers your opponent.
+- **Touch-move:** if you touch one of your pieces on purpose, you must move it. To straighten one, say "I adjust" first.
+- Don't gloat, and don't make excuses when you lose.
+- Offer a draw only on your own turn, right after you move.
+- Resign politely when the position is hopeless, by tipping your king or offering your hand.
+
+@section 3 | Know the rules, then teach them | Pieces, setup, moves and draws.
+
+@item 3a | Name the pieces
+@todo show your counselor the name of each chess piece.
+King, queen, rook, bishop, knight and pawn. Each side starts with one king, one queen, two rooks, two bishops, two knights and eight pawns.
+
+@item 3b | Set up the board
+@todo show how to set up a chessboard.
+- Turn the board so each player has a **light square in the right-hand corner**: "light on right."
+- Rooks in the corners, then knights, then bishops.
+- The **queen goes on her own color**: the white queen on the light square d1, the black queen on the dark square d8. The king takes the last square, beside her.
+- All eight pawns go on the second row in front of them.
+!play ch-setup
+@show
+- Set up a real board from an empty one in front of your counselor.
+
+@item 3c | How every piece moves
+@todo show how each piece moves and captures, including the four rules of castling, en passant captures, pawn promotion, check, ways to get out of check, and checkmate.
+- **King:** one square in any direction. It may never move onto a square that's attacked.
+- **Queen:** any number of squares in a straight line, along rows, columns or diagonals.
+- **Rook:** any number of squares along rows and columns.
+- **Bishop:** any number of squares diagonally, so it stays on one color all game.
+- **Knight:** an L shape, two squares one way and one to the side. It's the only piece that jumps.
+- **Pawn:** one square straight ahead, or two on its very first move. It captures one square diagonally forward.
+- **En passant:** if a pawn moves two squares and lands right beside your pawn, you may capture it as if it had moved only one. You must do it on your very next move, or the chance is gone.
+- **Promotion:** a pawn that reaches the far row becomes a queen, rook, bishop or knight, your choice. Most players choose a queen.
+- **Castling,** the king's one move of two squares: the king moves two squares toward a rook, and the rook jumps to the square on the other side of the king. Four rules:
+1. Neither the king nor that rook has moved yet this game.
+2. No pieces stand between them.
+3. The king isn't in check right now.
+4. The king doesn't pass through or land on a square that's attacked.
+- **Check:** the king is attacked. There are three ways out: **move** the king, **block** the attack with another piece, or **capture** the attacker.
+- **Checkmate:** the king is in check and none of the three ways out works. The game is over.
+!play ch-moves
+@src FIDE: Laws of Chess (articles 3 and 5) | https://handbook.fide.com/chapter/E012023
+
+@item 3d | Five ways to draw
+@todo show the five ways a game can end in a draw.
+1. **Stalemate:** the player to move has no legal move and isn't in check.
+2. **Agreement:** one player offers a draw and the other accepts.
+3. **Threefold repetition:** the same position appears three times with the same player to move. A player can claim the draw.
+4. **Fifty-move rule:** fifty moves by each player with no capture and no pawn move. A player can claim the draw.
+5. **Not enough material** to checkmate, like king against king, or king and one bishop or one knight against king.
+!play ch-draws
+@src FIDE: Laws of Chess (articles 5.2, 9.2 and 9.3) | https://handbook.fide.com/chapter/E012023
+
+@item 3e | Teach it with EDGE
+@todo using the Scouting EDGE method, teach someone who doesn't know how to play chess.
+- **Explain:** name the pieces and set up the board together.
+- **Demonstrate:** show how one piece moves at a time, starting with the rook and the bishop, saving the knight and castling for later.
+- **Guide:** let them move while you help. Play little games with only pawns first, where the first pawn to the far side wins.
+- **Enable:** play a real game and let them make their own choices. Help only when they ask.
+@show
+- Teach a real person who doesn't know how to play, with a real board, and tell your counselor how it went.
+
+@section 4 | Openings and notation | Write games down, and play the first moves well.
+
+@item 4a | Algebraic notation
+@todo demonstrate scorekeeping using algebraic chess notation.
+Every square has a name: a **file** letter, a to h, from White's left, and a **rank** number, 1 to 8, from White's side. A move is written as the piece's capital letter and the square it goes to.
+|Symbol|Means|Example|
+|K Q R B N|King, queen, rook, bishop, knight. Pawns get no letter|Nf3: knight to f3. e4: pawn to e4|
+|x|Captures|Bxe5: bishop takes on e5. exd5: the e-pawn takes on d5|
+|+ and #|Check and checkmate|Qh5+, Qxf7#|
+|O-O and O-O-O|Castles kingside and queenside|O-O|
+|=Q|Promotes to a queen|e8=Q|
+|Extra letter|Which of two pieces moved|Nfd7: the knight from the f-file goes to d7|
+A score sheet numbers each pair of moves: 1. e4 e5 2. Nf3 Nc6. Both players write every move in tournaments, so games can be replayed and checked.
+@show
+- Write down a whole real game on a score sheet, then replay it on a board from the sheet.
+
+@item 4b | Three parts of a game
+@todo discuss the differences between the opening, the middlegame and the endgame.
+- **Opening,** about the first 10 to 15 moves: bring out your pieces, fight for the center and castle.
+- **Middlegame:** the pieces are out, and the plans and tactics begin: attacks, trades and weaknesses.
+- **Endgame:** few pieces are left. The king, which hid during the opening, becomes a fighter, and pawns race to promote.
+
+@item 4c | Opening principles and four openings
+@todo explain four opening principles, and demonstrate the first five moves of the Ruy Lopez, French Defense, Queen's Gambit Declined and Sicilian Defense.
+Four opening principles:
+1. **Control the center** with pawns and pieces: e4, d4, e5 and d5 are the key squares.
+2. **Develop** your knights and bishops quickly, toward the center.
+3. **Castle early** to tuck your king away and connect your rooks.
+4. **Don't move one piece twice, or bring the queen out early,** unless you have a good reason. Each wasted move lets the other side develop.
+|Opening|First five moves for each side|
+|Ruy Lopez|1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7|
+|French Defense|1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7|
+|Queen's Gambit Declined|1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O|
+|Sicilian Defense|1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6|
+Each opening has many lines after the first moves. These are common main lines. If your counselor knows a different fifth move, that's fine.
+!play ch-openings
+@src Wikipedia: Ruy Lopez | https://en.wikipedia.org/wiki/Ruy_Lopez
+@src Wikipedia: French Defence | https://en.wikipedia.org/wiki/French_Defence
+@src Wikipedia: Queen's Gambit Declined | https://en.wikipedia.org/wiki/Queen%27s_Gambit_Declined
+@src Wikipedia: Sicilian Defence, Najdorf Variation | https://en.wikipedia.org/wiki/Sicilian_Defence,_Najdorf_Variation
+@show
+- Play the first five moves of each opening on a real board for your counselor, saying the moves out loud.
+
+@item 4d | Five traps
+@todo on a chessboard, demonstrate Scholar's Mate, Fool's Mate, Légal Mate, the Fried Liver Attack and Noah's Ark Trap.
+|Trap|Moves|
+|Scholar's Mate|1. e4 e5 2. Bc4 Nc6 3. Qh5 Nf6 4. Qxf7#|
+|Fool's Mate|1. f3 e5 2. g4 Qh4#|
+|Légal Mate|1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3 g6 5. Nxe5 Bxd1 6. Bxf7+ Ke7 7. Nd5#|
+|Fried Liver Attack|1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke6 8. Nc3|
+|Noah's Ark Trap|1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. d4 b5 6. Bb3 Nxd4 7. Nxd4 exd4 8. Qxd4 c5 9. Qd5 Be6 10. Qc6+ Bd7 11. Qd5 c4|
+!play ch-traps
+@src Wikipedia: Scholar's mate | https://en.wikipedia.org/wiki/Scholar%27s_mate
+@src Wikipedia: Légal Trap | https://en.wikipedia.org/wiki/L%C3%A9gal_Trap
+@src Wikipedia: Fried liver attack | https://en.wikipedia.org/wiki/Fried_liver_attack
+@src Wikipedia: Noah's Ark Trap | https://en.wikipedia.org/wiki/Noah%27s_Ark_Trap
+@show
+- Play each trap on a real board, and point out the losing side's mistake.
+
+@section 5 | Strategy and tactics | Plans, tricks, forced mates and the pawn ending.
+
+@item 5a | Four strategy elements
+@todo explain four of these strategy elements: exploiting weaknesses, force, king safety, pawn structure, space, tempo and clock management.
+- **Exploiting weaknesses:** aim your pieces at a pawn that can't be defended by other pawns, or a square the other side can no longer cover.
+- **Force:** having more material, or more pieces in the fight where it matters.
+- **King safety:** a castled king behind unmoved pawns is safe. Pawns pushed in front of it let attackers in.
+- **Pawn structure:** pawns can't move back, so every pawn move is permanent. Doubled, isolated and backward pawns are weaknesses. A passed pawn, with no enemy pawn able to stop it, is a strength.
+- **Space:** pawns further up the board give your pieces more room and squeeze the other side's.
+- **Tempo:** a move is a unit of time. Gaining a tempo means making a useful move while forcing the other side to respond, or wasting less time than they do.
+- **Clock management:** save your time for the hard positions. A great position does you no good if your clock runs out.
+
+@item 5b | Five tactics
+@todo explain any five of these tactics: clearance sacrifice, decoy, discovered attack, double check, double attack, fork, interposing, overloading, overprotecting, pin, skewer, remove the defender, zwischenzug and zugzwang.
+- **Fork,** or double attack: one piece attacks two things at once.
+- **Pin:** a piece can't move without exposing something more valuable behind it.
+- **Skewer:** a valuable piece is attacked and must move, and the piece behind it falls.
+- **Discovered attack:** moving one piece uncovers an attack by another.
+- **Double check:** two pieces check at once, so only a king move can answer.
+- **Remove the defender:** capture or chase away the piece guarding something.
+- **Overloading:** one defender has two jobs and can't do both.
+- **Decoy:** lure a piece onto a bad square, often with a sacrifice.
+- **Clearance sacrifice:** give up a piece to clear a square or line for another.
+- **Interposing:** block an attack by putting a piece in the way.
+- **Overprotecting:** guard a key square or piece more times than needed, so it can't be overloaded.
+- **Zwischenzug,** "in-between move": instead of the expected recapture, make a stronger move first, often a check.
+- **Zugzwang:** any move makes your position worse, but you must move.
+!play ch-tactics
+
+@item 5c | Force checkmate
+@todo set up and demonstrate how White, moving first, can force checkmate in each position: (1) White king e1, rooks a1 and h1, Black king e5; (2) White king e1, queen d1, Black king e5; (3) White king e1, rook a1, Black king e5.
+- **Two rooks, the ladder:** one rook guards a row so the king can't cross it, and the other checks on the next row. Take turns, pushing the king to the edge. Keep the rooks far from the king, or it attacks them.
+- **Queen:** put the queen a knight's move from the king, and follow it as it moves, so its box keeps shrinking. Then bring your own king up. Watch out for stalemate: never leave the trapped king with no moves unless you're giving check.
+- **One rook:** the rook cuts the king off, and your king walks up to face it. When the kings stand face to face with one square between, the rook checks along the edge.
+!play ch-mate
+@show
+- Set up each position on a real board and checkmate your counselor, who plays the black king.
+
+@item 5d | King and pawn
+@todo with White king d4, White pawn e3 and Black king e6: with White to move, show how White can force Black to let the pawn promote to a queen; with Black to move, show how Black can force a draw.
+It all comes down to the **opposition:** kings standing on the same file or rank with one square between them. The player who does **not** have to move holds it, because the other king must give way.
+- **White to move wins with 1. Ke4!,** taking the opposition. Black's king must step aside, and White's king slips past to march the pawn in.
+- **Black to move draws with 1... Kd6!,** taking the opposition. Black keeps facing White's king and stays in front of the pawn, and White can't make progress.
+Every other first move throws the result away. We checked this by working out every possible position of this ending with a computer.
+!play ch-pawn
+@show
+- Show both on a real board, playing both sides, and explain why the opposition decides it.
+
+@item 5e | Five mate problems
+@todo set up and solve five direct-mate problems provided by your counselor.
+Look at every check first, then every capture, then every threat. In a mate-in-two, the first move is often quiet, not a check, and leaves the other side with nothing useful to do.
+@show
+- Solve your counselor's five problems on a real board.
+
+@section 6 | Tournaments | How events run.
+
+@item 6 | How tournaments are run
+@todo explain how chess tournaments are run, covering the Swiss system, round robin, pairings for each round, time controls, touch-move, scoring and chess ratings.
+- **Swiss system:** used in most big events. Everyone plays every round. Each round, you're paired with someone who has the same score as you, and never the same opponent twice. Five rounds can sort out a field of dozens.
+- **Round robin:** everyone plays everyone once. With 8 players that's 7 rounds.
+- **Pairings:** the director posts who plays whom, and with which color, before each round, balancing White and Black for each player.
+- **Time controls:** each player gets a set time on a clock, like "G/30 d5": 30 minutes for the game, plus a 5-second delay each move. Run out of time and you lose, unless your opponent can't possibly checkmate.
+- **Touch-move:** touch a piece on purpose and you must move it. Let go of a piece on a square and the move stands.
+- **Scoring:** a win is 1 point, a draw ½ and a loss 0. Most points wins, with tiebreaks after that.
+- **Ratings:** a number that rises when you win and falls when you lose, by more if your opponent was rated much higher or lower. US Chess runs ratings for tournaments in the U.S.
+!play ch-tourney
+@src US Chess Federation | https://new.uschess.org/
+
+@section 7 | Play | Pick one.
+
+@item 7 | Play, compete or organize
+@todo do ONE: (a) play at least three games with other Scouts or your counselor, replay them from your score sheets and discuss how you might have played differently; (b) play in a scholastic (youth) tournament and replay your games with your counselor from your score sheets; or (c) organize and run a tournament with at least four players plus you, each playing at least two games.
+> Keep every score sheet. Any blank score sheet works, and tournaments usually hand them out.
+For (c), a round robin with four players takes three rounds and gives everyone three games. Make a chart of pairings before you start, keep score on the wall, and have extra boards and pencils ready.
+@show
+- Bring your score sheets to your counselor and replay at least one game from them.

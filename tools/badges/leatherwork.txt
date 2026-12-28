@@ -1,0 +1,108 @@
+@badge leatherwork | Leatherwork | Safety in the shop, where leather comes from and which kind to use, tooling, dyeing and assembling a project, braiding, and tanning or caring for leather.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group life outdoors
+@card Spot the dangers at a workbench, pick the right leather for the job and plait your first braid.
+@official https://www.scouting.org/merit-badges/leatherwork/
+@notice Checked December 28, 2026 against Scouting America's Leatherwork page and the full text on Scoutmaster Bucky's site, which lists these requirements as current. Work with sharp tools, dyes and cements only with an adult who knows the shop.
+@intro Leather is one of the oldest materials people use, and it still makes the best belts, wallets, boots and saddles. A leather project you make yourself can last the rest of your life. You'll learn which leather to choose, then cut, stamp, dye and stitch a real article. Most Scouts start with a kit, like a key fob, a coin purse or a belt, which comes with the pattern and the right leather.
+
+@section 1 | Safety and first aid | What can go wrong in the shop.
+
+@item 1a | Hazards
+@todo explain to your counselor the hazards you are most likely to encounter while using leatherwork tools and materials, and what you should do to anticipate, help prevent, mitigate or lessen them.
+|Hazard|Prevent it|
+|Knives slipping: swivel knife, utility knife, round knife|Keep blades sharp, so you push less. Keep your other hand out of the blade's path. Cover or retract a blade when you set it down|
+|Punches and mallets|Hold the punch near its top, and use a poly or rawhide mallet. Punch on a cutting board or poundo board, never on your leg or lap|
+|Dyes and finishes|Read the label and safety data sheet. Wear gloves, work with fresh air, and cap bottles between uses. Many spirit dyes can catch fire|
+|Contact cement and glue|Work outside or with a window open and a fan. Keep it away from heat and flames. Close the can right away|
+|Eating at the bench|Never. Chemicals get onto food and hands. Wash before you eat|
+!play lw-bench
+
+@item 1b | First aid
+@todo show that you know first aid for injuries or illnesses that could occur while working with leather, including minor cuts and scratches, puncture wounds, ingested poisoning, and reactions from exposure to chemicals such as dyes, cements and finishes.
+- **Cuts and scratches:** press with a clean cloth until the bleeding stops, rinse with clean water, and cover with a bandage. Get help for a deep cut, or bleeding that won't stop.
+- **Puncture wounds,** like a slipped awl or punch: let it bleed a little, rinse well, and cover. Watch for redness, swelling or warmth over the next days. Ask a doctor whether a tetanus shot is up to date.
+- **Swallowed poison:** don't make the person throw up. Call **Poison Help, 1-800-222-1222**, and have the bottle with you. Call 911 if they have trouble breathing, a seizure, or won't wake up.
+- **Chemical on the skin or in the eyes:** take off anything it soaked, and rinse with running water for at least 15 minutes. For an eye, rinse from the inside corner out. Follow the first aid section of the product's safety data sheet.
+- **Fumes:** dizziness or a headache means get to fresh air right away.
+!play lw-aid
+@src Poison Help (Health Resources and Services Administration) | https://poisonhelp.hrsa.gov/
+@src Mayo Clinic: cuts and scrapes | https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711
+@show
+- Show each treatment on a partner, with a real first aid kit.
+
+@section 2 | Leather itself | Where it comes from and which to choose.
+
+@item 2a | Where leather comes from
+@todo explain where leather comes from.
+!html <figure class="fig"><img src="assets/fig/leather-hide.svg" alt="A cowhide seen from above with its shoulder, back and bend, and belly marked, and a slice through the hide showing the grain, the fibers of the corium and the flesh side, with the line where a hide is split" loading="lazy"><figcaption>Different parts of one hide suit different projects.</figcaption></figure>
+Leather is animal skin that has been **tanned**, a process that changes the skin's fibers so they won't rot and stay flexible. Most leather comes from cattle raised for meat, so it uses hides that would otherwise be thrown away. The outside of the skin is the **grain**, smooth and tough. Under it is the **corium**, a mat of woven fibers that gives leather its strength.
+
+@item 2b | Kinds of hides
+@todo explain the kinds of hides used to make leather.
+- **Cowhide:** by far the most common, for belts, saddles, shoes and bags.
+- **Calfskin:** thinner and finer, for wallets and good shoes.
+- **Pigskin:** tough, with dotted pores, for gloves and linings.
+- **Goatskin and kidskin:** thin, soft and strong, for gloves and book covers.
+- **Sheepskin and lambskin:** very soft. Shearling keeps the wool on.
+- **Deerskin and elk:** soft and stretchy, for moccasins and gloves.
+- **Bison:** thick and pebbly.
+
+@item 2c | Five types of leather
+@todo explain five types of leather.
+@item 2d | Best uses
+@todo explain the best uses for each type of leather.
+|Type|What it is|Best for|
+|Vegetable-tanned (veg-tan)|Tanned with tannins from tree bark. Firm, and the only kind that takes carving and stamping|Tooled belts, wallets, holsters, sheaths, saddles|
+|Chrome-tanned|Tanned with chromium salts. Soft, and comes in many colors|Jackets, bags, upholstery, shoe uppers|
+|Oil-tanned|Usually chrome-tanned with oils and waxes worked in. Supple and sheds water|Work boots, outdoor gear|
+|Latigo|Combination tanned, then oiled. Strong and weather-resistant|Saddle straps, dog collars, belts|
+|Suede and splits|The inner layer of a split hide, brushed to a soft nap|Linings, casual shoes, garments|
+|Rawhide|Cleaned and dried but not tanned. Dries stiff and hard|Drum heads, lacing, dog chews|
+Leather thickness is measured in **ounces**: one ounce is 1/64 inch thick. A belt is 8 to 10 ounces, a wallet's outside 4 to 5.
+!play lw-pick
+@src Tandy Leather: how to choose the right leather | https://tandyleather.com/blogs/tandy-blog/how-to-choose-the-right-leather
+@src Wikipedia: Latigo leather | https://en.wikipedia.org/wiki/Latigo_leather
+
+@section 3 | Make an article | Five steps or more.
+
+@item 3 | Make one or more articles
+@todo make one or more articles of leather that use at least five of these steps: (a) pattern layout and transfer; (b) cutting leather; (c) punching holes; (d) carving or stamping surface designs; (e) applying dye or stain and finish; (f) assembly by lacing or stitching; (g) setting snaps and rivets; (h) dressing edges.
+- **Pattern layout and transfer:** trace the pattern onto tracing film, place it on damp veg-tan, and go over the lines with a stylus.
+- **Cutting:** use a sharp utility or round knife against a metal straightedge, on a cutting board. Several light passes beat one hard one.
+- **Punching:** a rotary punch for belts, a drive punch and mallet for the rest, always on a poundo board.
+- **Carving and stamping:** **case** the leather first: dampen it with a sponge, and wait until its color comes back almost to dry. Cut lines with a swivel knife about half the leather's thickness deep, then bevel and stamp.
+- **Dye and finish:** dye on dry leather, with gloves, then a finish to seal it.
+- **Lacing or stitching:** mark holes with a stitching groover and pricking iron, then saddle stitch with two needles on one thread.
+- **Snaps and rivets:** set them with the setter and anvil made for that size.
+- **Dressing edges:** round the edges with an edge beveler, then sand and **burnish**: rub the damp edge hard with a canvas cloth or wood slicker until it shines.
+!play lw-tool
+@show
+1. Choose a project with at least five of the eight steps, and plan which ones you'll use.
+2. Practice each new tool on scrap leather first.
+3. Make the article, and bring it to your counselor.
+!never Never hold the leather in your lap or hand while you punch or cut it.
+
+@section 4 | Braiding | Leather, vinyl or paracord.
+
+@item 4 | Braid or plait an article
+@todo braid or plait an article out of leather, vinyl lace or paracord.
+- **Three-strand flat plait:** the outside strand on one side crosses over the middle one, then the outside strand on the other side does the same. Keep it tight and even.
+- **Four-strand round braid:** makes a round cord, like a lanyard. Take the strand on the far right behind the two strands next to it, then bring it forward and over one, back to the right side. Do the same from the left, and keep alternating.
+Melt paracord ends with an adult's help, or wrap them with thread. Leather and vinyl lace can be finished with an end knot or a cap.
+!play lw-braid
+@show
+- Braid a lanyard, bracelet, keychain or whip handle, and bring it to your counselor.
+
+@section 5 | Pick one | Tanning, care or a visit.
+
+@item 5 | Do ONE
+@todo do ONE: (a) learn about the commercial tanning process and report about it to your counselor; (b) tan the skin of a small animal, and describe the safety precautions you will take and the tanning method you used; (c) recondition or show that you can take proper care of your shoes, a baseball glove, a saddle, furniture or another article of leather, and discuss with your counselor the advantages or disadvantages of leather vs. synthetic materials; or (d) visit a leather-related business, such as a leathercraft supply company, a tannery, a leather goods or shoe factory, or a saddle shop, and report on your visit.
+- **(a) Commercial tanning,** in order: hides are salted to keep them, then soaked clean. Lime takes off the hair. Machines scrape away flesh and fat. Then the hides are tanned, with chromium salts in turning drums for about a day, or with plant tannins in pits for weeks. They're split to thickness, then dyed, oiled so they stay soft, dried and finished.
+- **(b) Tanning a skin** uses strong chemicals. Do it only with an adult who has done it before, with gloves, eye protection and fresh air, and follow every label.
+- **(c) Leather care:** clean off dirt with a damp cloth and saddle soap, let it dry at room temperature, away from heaters, then rub in a leather conditioner. Stuff wet shoes with newspaper so they keep their shape.
+- **(d) A visit:** ask how they choose their leather, which tools they use most, and how they got started.
+!play lw-vs
+@src Wikipedia: Tanning (leather) | https://en.wikipedia.org/wiki/Tanning_(leather)

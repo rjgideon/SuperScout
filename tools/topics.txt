@@ -31,6 +31,9 @@ money: Money and business | finance
 government: Government | citizenship civics
 leading: Leading and speaking | leadership communication teamwork
 people: Family and friends
+science: Science | forensics chemistry lab space
+sports: Sports and games | archery chess shooting
+crafts: Crafts and making | leather carving art
 
 [Activities]
 # Scout to Eagle
@@ -489,3 +492,36 @@ ilst-stages: leading
 ilst-include: leading people
 ilst-oath: leading basics
 ilst-tough: leading people
+
+# Fingerprinting
+fp-time: science government
+fp-civil: government
+fp-search: computers online
+fp-keys: online computers
+fp-read: science
+fp-match: science
+fp-tape: science crafts
+# Archery
+ar-range: sports emergency
+ar-score: sports
+ar-arrow: sports
+ar-gear: sports tools
+ar-steps: sports fitness
+ar-brace: sports tools
+# Chess
+ch-moves: sports
+ch-setup: sports
+ch-openings: sports
+ch-traps: sports
+ch-mate: sports = 6 minutes, because it is three real games against the computer
+ch-pawn: sports = 4 minutes, because it is two short games against the computer
+ch-draws: sports
+ch-tactics: sports
+ch-tourney: sports leading
+# Leatherwork
+lw-aid: aid crafts
+lw-bench: crafts tools
+lw-pick: crafts
+lw-tool: crafts tools
+lw-braid: crafts knots
+lw-vs: crafts

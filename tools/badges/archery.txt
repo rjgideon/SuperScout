@@ -1,0 +1,170 @@
+@badge archery | Archery | Range safety, whistle commands, arrows and bows, equipment, scoring three kinds of target, and the shot cycle you'll use on the range.
+@version Follows the 2026 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Run a safe range day, score four ends on three kinds of target and find what's wrong in the archery shed.
+@official https://www.scouting.org/merit-badges/archery/
+@notice Checked December 28, 2026 against Scouting America's Archery page and Scoutmaster Bucky's copy. The 2026 update says that a Scout shooting a Genesis bow, the simple compound bow used at many camps, follows Option A, the recurve option. All shooting for requirement 5 is done with a certified instructor or trained range staff, never on your own.
+@intro Archery is quiet, calm and exact. You'll learn the range rules first, because a bow sends an arrow faster than most people can react. Then you'll learn your equipment, how to score, and the eleven steps every good shot follows. Most Scouts earn this badge at summer camp, where the range, bows and certified instructors are ready for you. This guide gets you ready before you arrive.
+
+@section 1 | Safety | The range rules and the whistle.
+
+@item 1a | Projectiles
+@todo explain what a projectile is, and why devices that shoot projectiles at high speed need care and respect and should be used only in approved locations.
+A **projectile** is anything thrown or shot through the air: a ball, a stone, an arrow. An arrow leaves a youth bow fast enough to go through a cardboard box and keep going, and it can travel far past the target if it misses. You can't call it back. That's why archery happens only on a range built for it, with a safe backstop behind the targets and a clear area beyond, and only with a range officer in charge.
+
+@item 1b | Five range safety rules
+@todo explain the five range safety rules.
+1. **Always walk** on the range.
+2. **Keep your arrows in your quiver** until you're told to shoot.
+3. **Only release the bowstring** when an arrow is nocked and safely pointed at the target. Never dry fire a bow: letting go of a drawn string with no arrow can break it.
+4. **Leave dropped arrows on the ground** until you're told to retrieve them.
+5. **If there's an emergency** on the range, alert the instructor immediately.
+@src Scouting America: Archery Open Shoot safety briefing | https://www.scouting.org/wp-content/uploads/2018/04/420-904-Archery-Open-Shoot.pdf
+
+@item 1c | Four whistle commands
+@todo explain the four range whistle commands.
+|Whistle|Means|
+|Two blasts|Go to the shooting line|
+|One blast|Start shooting|
+|Three blasts|Walk forward and retrieve your arrows|
+|Many blasts in a row|**Stop shooting now.** Let down your bow, rack it and go behind the waiting line|
+> The Archery pamphlet says four or more blasts means stop. Scouting America's open shoot briefing says five or more. Either way, a long string of blasts means stop at once.
+!play ar-range
+@src Scouting America: Archery merit badge pamphlet (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/archery/archery-pamphlet.pdf
+
+@item 1d | Pulling arrows
+@todo explain how to safely remove arrows from the target and return them to your quiver.
+- Walk forward only after three blasts, looking down for arrows in the grass.
+- **One archer pulls at a time.** Everyone else waits about six feet back.
+- Check that nobody is standing behind you, because a nock can fly back as the arrow comes free.
+- Stand to the side. Put one hand flat on the target next to the arrow, grip the shaft close to the target with the other, and pull straight out along the line of the shaft.
+- Put each arrow straight into your quiver, point down, before you pull the next one.
+- For an arrow buried in grass, draw it out forward, point first, so the fletching isn't torn off.
+@show
+- On a real range, under your instructor, pull your arrows from the target using these steps.
+
+@item 1e | Laws
+@todo tell your counselor about local and state laws on owning and using archery equipment.
+Laws differ from place to place, so look up your own. Things to check:
+- **Your city or county:** many ban shooting any projectile, including arrows, inside city limits except at an approved range. Some also say where a bow can be carried or stored.
+- **Your state wildlife agency:** bow hunting needs a license and a season, and many states require a bowhunter education course first. Broadheads are for hunting only.
+- **Parks and public land:** each sets its own rules on archery.
+Ask your counselor which rules apply where you live.
+
+@section 2 | Arrows | Parts, kinds, materials, building and care.
+
+@item 2a | Parts of an arrow
+@todo name and point to the parts of an arrow.
+!html <figure class="fig"><img src="assets/fig/archery-arrow.svg" alt="An arrow with its parts labeled: nock, index vane, fletching, crest, shaft and point" loading="lazy"><figcaption>Point to each one on a real arrow.</figcaption></figure>
+!play ar-arrow
+@show
+- Hold a real arrow and point to each part for your counselor.
+
+@item 2b | Kinds of arrows
+@todo describe three or more types of arrows.
+- **Target arrows:** a bullet-shaped target point and small, low vanes. For target faces.
+- **Field arrows:** a field point with a shoulder, so it doesn't bury itself as deep in grass and dirt. For field courses.
+- **Flu-flu arrows:** huge, spiral feathers that slow the arrow down fast, for shooting at objects in the air.
+- **Hunting arrows:** carry a broadhead with blades. They're never used on a Scout range.
+- **Bowfishing arrows:** heavy fiberglass, with a barbed point and a line tied to a reel.
+
+@item 2c | Four shaft materials
+@todo name the four principal materials for making arrow shafts.
+|Material|Good to know|
+|Wood|The oldest. Cheap and traditional, but they can warp and splinter|
+|Fiberglass|Tough and heavy, so they're common at camps and in bowfishing|
+|Aluminum|Straight and consistent. They bend before they break, and some bent ones can be straightened|
+|Carbon|Light, fast and very straight. Check them for cracks, which can't always be seen|
+
+@item 2d | Make or repair arrows
+@todo do ONE: (1) make a complete arrow from a bare shaft using the equipment available; or (2) inspect shafts, and prepare and replace at least three vanes, one point and one nock. You may use as many arrows as needed. Wood, fiberglass or aluminum arrows are acceptable.
+Both choices use a **fletching jig**, which holds the vanes at the right spacing and angle while the glue sets, and a glue made for your vanes and shafts. Clean the shaft with rubbing alcohol before gluing anything. The index vane sets the spacing: it sits at a right angle to the slot of the nock. Let glue cure for the time on its label before you shoot the arrow.
+@show
+1. Inspect each shaft: roll it on a flat table to check that it's straight, and flex it gently to listen for cracks.
+2. Strip old vanes and glue with a dull blade, pushed away from you, then clean the shaft.
+3. Set the shaft in the jig, glue and clamp one vane, and repeat for the other two.
+4. Replace a point and a nock with your counselor, using the right glue or heat for that arrow.
+!never Never cut toward your hand, and use glue and alcohol only with good air flow.
+
+@item 2e | Care of arrows
+@todo explain how to care for and store arrows.
+Keep arrows in a quiver or arrow case so the fletching isn't crushed. Store them dry, out of hot cars and away from anything heavy. Before every session, check each one: nock not cracked, vanes stuck down, point tight, shaft straight and with no cracks. A damaged arrow is retired. Break a cracked carbon arrow so nobody shoots it, because it can shatter when shot.
+
+@section 3 | Equipment | Protective gear and the words archers use.
+
+@item 3a | Tabs, arm guards, gloves and quivers
+@todo explain the proper use, care and storage of, and the reasons for using, tabs, arm guards, shooting gloves and quivers.
+|Gear|Why|Care|
+|Finger tab|A leather pad on the drawing fingers, so the string slides off smoothly and doesn't hurt|Keep it dry; replace the face when it's grooved|
+|Shooting glove|Does the same job as a tab, as three leather fingertips|Keep it dry and flexible|
+|Arm guard|Protects the inside of the bow arm from the string, and keeps a sleeve out of its way|Keep the straps in good shape|
+|Quiver|Holds arrows safely, point down, until you're told to shoot|Empty it after shooting; store arrows apart|
+Store leather gear dry and away from heat, which cracks it.
+!play ar-gear
+
+@item 3b | Draw length, draw weight, release, barebow
+@todo explain draw length, draw weight, mechanical release and barebow.
+- **Draw length:** how far you pull the string back, which depends on how long your arms are. A quick starting estimate is your arm span in inches, fingertip to fingertip, divided by 2.5. An instructor checks it at full draw. Your arrows must be longer than your draw length, so the point never comes back past the rest.
+- **Draw weight:** how hard the bow pulls at full draw, in pounds. Start light and work up. A bow that's too heavy ruins your form.
+- **Mechanical release:** a trigger you clip to the string or a D-loop and fire with a finger or thumb, so the string leaves more cleanly than off your fingers. Mostly used with compound bows.
+- **Barebow:** shooting with no sight and no stabilizers, aiming by eye.
+@src Archery 360: dialing in your draw length | https://archery360.com/2026/05/21/dialing-in-your-draw-length/
+
+@section 4 | Terms and scoring | Ends, rounds and three target faces.
+
+@item 4a | End and round
+@todo explain the difference between an end and a round.
+An **end** is the group of arrows you shoot before everyone walks forward to score and pull them: often three, five or six. A **round** is the whole set of ends at set distances, with a total score. For example, 30 arrows in five-arrow ends is six ends.
+
+@item 4b | Field, target and 3-D archery
+@todo explain the differences among field archery, target archery and 3-D archery.
+- **Target archery:** a flat range, targets at known distances, all archers shooting side by side.
+- **Field archery:** a walking course through woods and hills, with black-and-white targets at many distances, uphill and downhill.
+- **3-D archery:** a course of life-size foam animal targets, with scoring rings drawn on them. It trains judging distance, often without knowing it.
+
+@item 4c | The five-color target
+@todo explain how the five-color World Archery target is scored.
+@item 4d | NFAA field and indoor targets
+@todo explain how the black-and-white NFAA field targets and the blue indoor targets are scored.
+!html <figure class="fig"><img src="assets/fig/archery-faces.svg" alt="Three archery target faces: the World Archery five-color face scored 10 to 1, the NFAA black and white field face scored 5, 4 and 3, and the NFAA blue indoor face scored 5 to 1" loading="lazy"><figcaption>Score what you see, and never pull an arrow before it's scored.</figcaption></figure>
+- **World Archery five-color face:** ten rings. Gold scores 10 and 9, red 8 and 7, blue 6 and 5, black 4 and 3, white 2 and 1.
+- **NFAA field face:** the center spot scores 5, the white rings 4 and the black outer rings 3.
+- **NFAA blue indoor face:** the white center spot scores 5, then 4, 3, 2 and 1 outward. A full round is 60 arrows at 20 yards, 300 points at most.
+- On every face, an arrow that **touches a line** takes the higher score. An arrow that misses the scoring rings, or bounces out, is usually a miss, marked M.
+!play ar-score
+@src Scouting America: Archery merit badge pamphlet (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/archery/archery-pamphlet.pdf
+
+@section 5 | Shoot | One option, with a certified instructor.
+
+@item 5 | Supervision and options
+@todo under the supervision of a certified USA Archery Level 1 Instructor, a certified long-term camp staff member such as a National Camping School Range Activities Director, or a Rangemaster over 18 trained by one of them, complete Option A (recurve bow or longbow) or Option B (compound bow). A Genesis bow counts as Option A.
+!html <figure class="fig"><img src="assets/fig/archery-bows.svg" alt="A recurve bow and a compound bow with their parts labeled: limbs, riser, grip, arrow rest, string, nocking point, serving, cams, cables, cable guard, sight, peep sight and D-loop" loading="lazy"><figcaption>Name and point to the parts of the bow you'll shoot, in A1 or B1.</figcaption></figure>
+Both options ask you to:
+1. **Name and point to the parts** of your bow.
+2. **Explain how to care for and store it:** unstring a recurve or longbow when you're done for the day, and lay it flat or hang it. Keep any bow out of hot cars and damp sheds. Check limbs for cracks and strings for fraying before you shoot.
+3. **Demonstrate and explain USA Archery's 11 steps of shooting** for your bow.
+4. **Mark the nocking point** on the string with dental floss, a crimp-on nock set or another method. For a recurve you use a bow square, clipped to the string and resting on the arrow rest, to find the spot. Your instructor gives you the height for your bow.
+5. **Shoot a qualifying score.**
+!play ar-steps
+
+**Option A only, recurve or longbow:** demonstrate how to string the bow safely. Always use a bow stringer.
+!play ar-brace
+
+**Option B only, compound bow:** explain why a compound's string or cables must be replaced at an archery shop. They hold the limbs under great force, and only a **bow press** takes that force off safely. Then the shop checks that the cams turn together (their timing), and sets the draw length and draw weight again. Done at home without a press, limbs and cams can fly apart. Most bow technicians advise new strings at least every three years.
+@src Archery 360: how and when to order strings for your compound bow | https://archery360.com/?p=95994
+
+|Round (shoot one)|Option A score|Option B score|
+|NFAA field round, 14 targets|60|70|
+|Scouting America field round, 14 targets|80|90|
+|World Archery or USA Archery indoor round (may be shot outdoors)|80|90|
+|NFAA indoor round (may be shot outdoors)|50|60|
+|80 cm five-color target, 30 arrows in five-arrow ends|150, all at 10 yards|160: 15 arrows at 10 yards, 15 at 15 yards|
+The requirement says which rounds are shot with a finger release. Read it with your instructor before you shoot, so your score counts.
+@show
+- Name and point to the parts of your own bow for your counselor.
+- Show the 11 steps, saying each one as you do it.
+- String your recurve with a stringer (Option A) or explain the bow press (Option B), and mark a nocking point.
+- Shoot your round with the instructor scoring, and keep the score sheet.
+!never Never dry fire a bow, never draw toward the sky, and never shoot unless the range officer has given one blast.
