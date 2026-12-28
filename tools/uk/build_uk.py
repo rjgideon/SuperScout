@@ -221,7 +221,7 @@ def guide(r, prev, nxt):
                             '<span class="tag tag-eagle">Staged badge: %s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official badge page</a>' % ('stage' if ex['staged'].isdigit() else 'stages', ex['staged'], r['official']))
     else:
         page = page.replace('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>' % r['official'],
-                            '<span class="tag tag-plain">%s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official %s page</a>' % (sec[1], {'challenge': 'challenge award', 'top': 'top award'}.get(ex.get('award'), 'activity badge'), r['official'], 'award' if ex.get('award') else 'badge'))
+                            '<span class="tag tag-plain">%s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official %s page</a>' % (sec[1], {'challenge': 'challenge award', 'top': 'top award', 'other': 'award'}.get(ex.get('award'), 'activity badge'), r['official'], 'award' if ex.get('award') else 'badge'))
     return page
 
 
@@ -241,8 +241,8 @@ def parse(path):
             extra['young'] = True
         elif ln.startswith('@award '):
             extra['award'] = ln.split(' ', 1)[1].strip()
-            if extra['award'] not in ('challenge', 'top'):
-                sys.exit('%s: @award is challenge or top' % path)
+            if extra['award'] not in ('challenge', 'top', 'other'):
+                sys.exit('%s: @award is challenge, top or other' % path)
         elif ln.startswith('@grownup '):
             extra.setdefault('grownup', []).append(ln.split(' ', 1)[1].strip())
         else:
@@ -320,9 +320,15 @@ def activities(badges, topics, info):
 
 def card(r):
     c = B.card(r)
+    if r['sec'] == 'explorers' and not EXTRA[r['key']].get('award') and any(len(s['items']) == 5 for s in r['sections']):
+        must = len(r['sections']) > 1
+        c = re.sub(r'<p class="facts">\d+ requirements?', '<p class="facts">%s 3 of 5' % ('A must-do, then choose' if must else 'Choose'), c, count=1)
+    elif r['sec'] == 'explorers':
+        n = sum(len(s['items']) for s in r['sections'])
+        c = re.sub(r'<p class="facts">\d+ requirements?', '<p class="facts">%d part%s' % (n, '' if n == 1 else 's'), c, count=1)
     aw = EXTRA[r['key']].get('award')
     if aw:
-        c = c.replace('<div class="tags">', '<div class="tags"><span class="tag tag-eagle">%s</span>' % ('Top award' if aw == 'top' else 'Challenge award'), 1)
+        c = c.replace('<div class="tags">', '<div class="tags"><span class="tag tag-eagle">%s</span>' % {'top': 'Top award', 'other': 'Award'}.get(aw, 'Challenge award'), 1)
     st = EXTRA[r['key']].get('staged')
     if st:
         c = c.replace('<div class="tags">', '<div class="tags"><span class="tag tag-eagle">Staged %s</span>' % st, 1)
@@ -363,12 +369,15 @@ def section_page(sec, badges, staged):
     if awards and key == 'explorers':
         ch = sorted([r for r in awards if EXTRA[r['key']]['award'] == 'challenge'], key=lambda r: r['title'])
         top = [r for r in awards if EXTRA[r['key']]['award'] == 'top']
-        order = {'explorers-platinum': 0, 'explorers-diamond': 1, 'explorers-kings-scout': 2}
+        order = {'explorers-platinum': 0, 'explorers-diamond': 1, 'explorers-kings-scout': 2, 'explorers-explorer-belt': 3, 'explorers-young-leader': 4}
         top.sort(key=lambda r: (order.get(r['key'], 9), r['title']))
         if ch:
             o.append('<h2 id="awards">Explorers challenge awards</h2>\n<p class="sub">Six projects an Explorer chooses, plans and leads over up to six months. A finished challenge award can count towards the International, Community and Values (ICV) part of the top awards.</p>\n<div class="grid">\n%s\n</div>' % '\n'.join(card(r) for r in ch))
+        other = sorted([r for r in awards if EXTRA[r['key']]['award'] == 'other'], key=lambda r: r['title'])
         if top:
             o.append('<h2 id="top">Top awards</h2>\n<p class="sub">The Chief Scout\'s Platinum and Diamond Awards, then the King\'s Scout Award. Each one links with a Duke of Edinburgh\'s Award level, so many Explorers work on both together.</p>\n<div class="grid">\n%s\n</div>' % '\n'.join(card(r) for r in top))
+        if other:
+            o.append('<h2 id="other">More Explorer awards</h2>\n<p class="sub">Awards for joining, belonging, shaping your Unit and moving on to Scout Network.</p>\n<div class="grid">\n%s\n</div>' % '\n'.join(card(r) for r in other))
         awards = []
     if awards:
         o.append('<h2 id="awards">%s awards</h2>\n<p class="sub">Challenge awards come from the things a %s does over time with the %s. Earning them, plus some activity badges, leads to the top award.</p>\n<div class="grid">\n%s\n</div>' % (name, one, group, '\n'.join(card(r) for r in sorted(awards, key=lambda r: (EXTRA[r['key']]['award'] != 'top', r['title'])))))

@@ -1,0 +1,46 @@
+@badge explorers-problem-solver | Problem Solver | Three of five challenges that use logic, teamwork and creativity on real and invented problems.
+@uksection explorers
+@icon <path d="M9 3h6v4a2 2 0 1 0 4 0h2v6h-2a2 2 0 1 0 0 4h2v4H15v-2a2 2 0 1 0-4 0v2H3v-6h2a2 2 0 1 0 0-4H3V3h6z"/>
+@version Follows the Explorers Problem Solver Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem skills
+@card Local issues, escape rooms, debates and puzzles you design.
+@official https://www.scouts.org.uk/explorers/activity-badges/problem-solver/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: A local issue
+@todo identify a real issue in your area, like housing, transport, youth services or the environment, talk to people affected, and research what is or could be done.
+**Discover** means to learn something new.
+@src Scouts: Explorers Problem Solver Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/problem-solver/
+
+@item 2 | Experience: Team challenge
+@todo take part in a complex team task, like an escape room, puzzle trail or simulation, and reflect on how your group worked.
+**Experience** means to try something out.
+@src Scouts: Explorers Problem Solver Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/problem-solver/
+
+@item 3 | Mobilise: Global issue, local action
+@todo pick a global issue and take local action on it, using the UN Sustainable Development Goals as a guide.
+**Mobilise** means to bring other people together.
+- There are 17 Sustainable Development Goals, agreed by UN member states in 2015, to reach by 2030.
+@src Scouts: Explorers Problem Solver Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/problem-solver/
+@src United Nations: the 17 goals | https://sdgs.un.org/goals
+
+@item 4 | Solve: Structured problem-solving
+@todo take part in a mock trial, ethical debate or engineering design challenge, and reflect on the consequences of each choice.
+**Solve** means to fix a problem.
+- Ideas: an egg drop, a spaghetti and marshmallow tower, or a debate on the trolley problem.
+@src Scouts: Explorers Problem Solver Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/problem-solver/
+
+@item 5 | Create: Design a challenge
+@todo invent a problem-solving activity, test it with your Unit, improve it from feedback, then run it with another group.
+**Create** means to make something that didn’t exist before.
+!play uk-ex-ps-steps
+@show
+- Run your challenge with another group.
+@src Scouts: Explorers Problem Solver Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/problem-solver/

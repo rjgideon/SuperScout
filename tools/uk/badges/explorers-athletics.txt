@@ -1,0 +1,56 @@
+@badge explorers-athletics | Athletics | Three of five athletics challenges: training science, a new event, parkrun, a personal best and running a meet.
+@uksection explorers
+@icon <circle cx="14" cy="4.5" r="1.8"/><path d="M6 21l4-6 3 2 2-5 4 2M10 15l1-5 4-2"/>
+@version Follows the Explorers Athletics Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Train smarter, try new events, beat your PB, run an event.
+@official https://www.scouts.org.uk/explorers/activity-badges/athletics/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Athletics](athletics.html) guide covers warm-ups and the events.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Warm up before you train, and follow the safety rules for throws and jumps.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: The science of getting faster
+@todo look into the science of how athletes get faster or stronger, then try some of it as a group.
+**Discover** means to learn something new.
+- Ideas: warm-ups that raise heart rate and loosen muscles, intervals, rest and recovery.
+@src Scouts: Explorers Athletics Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/athletics/
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+
+@item 2 | Experience: A new event
+@todo try a new athletics event, such as long jump or shot put, and think about how the safety rules apply across events.
+**Experience** means to try something out.
+- In throws, only throw when told, and never walk into the throwing area to fetch kit until all throws are done.
+- Carry javelins upright, and never run with them.
+!play uk-ex-ath-safe
+@show
+- Try the event with a coach or qualified leader.
+@src Scouts: Explorers Athletics Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/athletics/
+@src Athletics Northern Ireland: track and field safety for athletes | https://athleticsni.org/download/files/Info-Athlete-TrackFieldSafety.pdf
+
+@item 3 | Mobilise: Community athletics
+@todo take part in a community athletics event, competing or marshalling, such as a local parkrun.
+**Mobilise** means to bring other people together.
+- parkrun is a free, weekly, timed 5 km event in many parks. You can walk, run or volunteer.
+@show
+- Run, walk or volunteer at the event.
+@src Scouts: Explorers Athletics Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/athletics/
+@src parkrun UK | https://www.parkrun.org.uk/
+
+@item 4 | Solve: Beat your best
+@todo plan how to beat your personal best in running, jumping or throwing, and track your progress.
+**Solve** means to fix a problem.
+- Record your starting result, train for a few weeks, then test again in the same way.
+@src Scouts: Explorers Athletics Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/athletics/
+
+@item 5 | Create: Run an event
+@todo organise and run an athletics event for your District, County or Region: venue, events and invitations.
+**Create** means to make something that didn’t exist before.
+@show
+- Run the event with adult support.
+@src Scouts: Explorers Athletics Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/athletics/

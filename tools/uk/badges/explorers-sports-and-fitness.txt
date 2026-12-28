@@ -1,0 +1,50 @@
+@badge explorers-sports-and-fitness | Sports and Fitness | Three of five challenges: compare sports, try a new one, teach one, redesign kit and invent your own sport.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M5.5 6.5c3 2 3 9 0 11M18.5 6.5c-3 2-3 9 0 11"/>
+@version Follows the Explorers Sports and Fitness Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Try, teach, redesign and invent sports.
+@official https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Sports Enthusiast](sports-enthusiast.html) and [Physical Recreation](physical-recreation.html) guides cover more ideas.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Compare three sports
+@todo research three sports: their training, what they share, how they differ and how accessible they are, ideally talking to someone who competes.
+**Discover** means to learn something new.
+@src Scouts: Explorers Sports and Fitness Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/
+
+@item 2 | Experience: A new sport
+@todo take part in a sport you haven't tried, practise its techniques and try a game or race.
+**Experience** means to try something out.
+@show
+- Take part in the sport.
+@src Scouts: Explorers Sports and Fitness Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+
+@item 3 | Mobilise: Teach a sport
+@todo teach a sport to a group, explain its physical, social or mental benefits, and plan for everyone's access needs.
+**Mobilise** means to bring other people together.
+@show
+- Teach the session with a leader present.
+@src Scouts: Explorers Sports and Fitness Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/
+
+@item 4 | Solve: Better kit
+@todo investigate whether a sport's kit could be greener or more accessible for disabled people, and perhaps build a prototype.
+**Solve** means to fix a problem.
+- Ideas: a ball with a bell for visually impaired players, recycled-material bibs.
+!play uk-ex-sf-access
+@src Scouts: Explorers Sports and Fitness Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/
+
+@item 5 | Create: Invent a sport
+@todo invent a sport, with a rulebook, equipment designs and an accessibility guide, and teach it to another group.
+**Create** means to make something that didn’t exist before.
+@show
+- Teach your sport to another group.
+@src Scouts: Explorers Sports and Fitness Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/sports-and-fitness/

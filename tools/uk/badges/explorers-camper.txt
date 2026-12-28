@@ -13,9 +13,9 @@
 @intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. **Never use a stove, barbecue or heater inside a tent or any closed space:** it can fill with carbon monoxide, which you can't see or smell.
 @intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
 
-@section 0 | Before you start | Everyone does this part.
+@section 1 | Before you start | Everyone does this part.
 
-@item 0 | Camp for seven nights
+@item 1 | Camp for seven nights
 @todo camp outdoors for at least seven nights in total as an Explorer, across two or more events. At least three of those nights must be on top of nights you've already counted for something else.
 - Count nights in a tent, bivvy or hammock outdoors. Nights in a hut don't count here.
 - They must be over at least two separate events, such as a weekend camp and a summer camp.
@@ -25,9 +25,9 @@
 - Camp for the seven nights and show your list to your leader.
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
 
-@section 1 | Choose three | One activity per principle, three principles in all.
+@section 2 | Choose three | One activity per principle, three principles in all.
 
-@item 1 | Discover: How camping kit has changed
+@item 2a | Discover: How camping kit has changed
 @todo find out how camping equipment has changed over the last 20 to 40 years, focusing on one area that interests you, such as tents, stoves or sleeping kit.
 **Discover** means to learn something new.
 - Ask older leaders, parents or grandparents what they camped with, and look in your Group's kit store for older gear.
@@ -35,7 +35,7 @@
 - Think about what's better now, and what was better then (repairable canvas, for example).
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
 
-@item 2 | Experience: Cook on three stoves
+@item 2b | Experience: Cook on three stoves
 @todo cook a meal on three different kinds of camping stove, and think about which suits your camping and how to keep people and the environment safe with each.
 **Experience** means to try something out.
 - Common types: a gas canister stove, a meths (spirit) burner and a liquid-fuel stove. Your Group may also have a large two-ring gas stove.
@@ -48,7 +48,7 @@
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
 @src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
 
-@item 3 | Mobilise: Make a campsite more inclusive
+@item 2c | Mobilise: Make a campsite more inclusive
 @todo help your local campsite plan and carry out one change that makes it more inclusive and accessible.
 **Mobilise** means to bring other people together.
 - Ask campers and staff what gets in the way: steps, signs that are hard to read, a toilet block far from pitches, no quiet space.
@@ -58,7 +58,7 @@
 - Agree a change with the campsite and lead a team to make it.
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
 
-@item 4 | Solve: Plan and run a camp
+@item 2d | Solve: Plan and run a camp
 @todo plan, budget and run a camp for your Unit, with activities, a menu and risk assessments.
 **Solve** means to fix a problem.
 1. Agree a date, a site and who's coming.
@@ -72,7 +72,7 @@
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
 @src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
 
-@item 5 | Create: Make a guide others can use
+@item 2e | Create: Make a guide others can use
 @todo make a local campsite directory, a campfire songbook or a camp recipe book that anyone in your Group could use.
 **Create** means to make something that didn’t exist before.
 - A campsite directory could list distance, cost, facilities, accessibility and what activities are nearby.

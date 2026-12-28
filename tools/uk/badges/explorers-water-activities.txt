@@ -13,23 +13,23 @@
 @intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. A qualified person must be with you for every water activity.
 @intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
 
-@section 0 | Before you start | Everyone does this part.
+@section 1 | Before you start | Everyone does this part.
 
-@item 0 | Two water activities
+@item 1 | Two water activities
 @todo take part in at least two activities on or in the water, each supervised by someone with the right qualification.
 - Canoeing, kayaking, paddleboarding, sailing, rafting, rowing and open water swimming all count.
 @show
 - Take part in the two activities with a qualified leader.
 @src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
 
-@section 1 | Choose three | One activity per principle, three principles in all.
+@section 2 | Choose three | One activity per principle, three principles in all.
 
-@item 1 | Discover: A water story
+@item 2a | Discover: A water story
 @todo research the history of a water activity, or someone inspiring in it. You could ask a local instructor how they got started.
 **Discover** means to learn something new.
 @src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
 
-@item 2 | Experience: Plan a journey
+@item 2b | Experience: Plan a journey
 @todo plan a two to three hour journey for a water activity, then do it with a qualified person.
 **Experience** means to try something out.
 - Check the weather, wind, tides or river levels before you go.
@@ -39,13 +39,13 @@
 - Do the journey with a qualified leader.
 @src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
 
-@item 3 | Mobilise: Clean water
+@item 2c | Mobilise: Clean water
 @todo learn about water quality, find a local campaign and take part in something that supports it, like water testing, a river clean-up or raising awareness.
 **Mobilise** means to bring other people together.
 - Rivers Trusts and local groups often run clean-ups and citizen science testing.
 @src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
 
-@item 4 | Solve: Rescues
+@item 2d | Solve: Rescues
 @todo think about what could go wrong on the water, practise rescue techniques and learn how to keep each other safe.
 **Solve** means to fix a problem.
 - Cold water shock: water below 15°C can make you gasp and breathe fast. It passes within a minute, so float first, then call for help or swim.
@@ -57,7 +57,7 @@
 @src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
 @src RNLI: cold water shock | https://rnli.org/safety/know-the-risks/cold-water-shock
 
-@item 5 | Create: Design a craft
+@item 2e | Create: Design a craft
 @todo design a boat or piece of water kit, thinking about what it's made of, and build a model or full-size version to test on the water.
 **Create** means to make something that didn’t exist before.
 - Think about what floats, what's waterproof and what's stable.

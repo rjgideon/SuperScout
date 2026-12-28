@@ -1,0 +1,24 @@
+@badge explorers-moving-on | Moving On Award | Get ready to leave Explorers: find out what's next in Scouts, then take part in Network or volunteering.
+@uksection explorers
+@award other
+@icon <path d="M4 12h13M13 7l5 5-5 5M20 5v14"/>
+@version Follows the Explorers Moving On Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Explore Scout Network and volunteering, then take part.
+@official https://www.scouts.org.uk/explorers/awards/moving-on/
+@intro **Explorers ends at 18.** This award helps you carry on in Scouts afterwards, in Scout Network (18 to 25) or as an adult volunteer.
+
+@section 1 | Explore and take part | Two parts.
+
+@item 1 | Explore your options
+@todo in the six months before you leave Explorers, find out what you can do in Scouts after 18: Scout Network, volunteering as an adult, and what's on near you.
+- Ask your District's Network lead or 14 to 24 team what Network does locally.
+@src Scouts: Explorers Moving On Award | https://www.scouts.org.uk/explorers/awards/moving-on/
+
+@item 2 | Take part
+@todo either go to at least three joint Explorer and Network events, or, after you turn 18, go to at least three Network meetings or events, or become an adult volunteer and start the checks and training.
+!play uk-ex-move-opt
+@show
+- Go to the events, or start as an adult volunteer, and tell your leader how it went.
+@src Scouts: Explorers Moving On Award | https://www.scouts.org.uk/explorers/awards/moving-on/

@@ -1,0 +1,58 @@
+@badge explorers-action-sports | Action Sports | One action sport session, then three of five challenges from its history to designing new kit.
+@uksection explorers
+@icon <path d="M4 15h16l-2 2H6z"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/>
+@version Follows the Explorers Action Sports Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active
+@card Skateboarding, BMX, surfing and more: try it, plan a trip, design kit.
+@official https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Street Sports](street-sports.html) guide covers skating and BMX basics.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Wear the right protective kit, and if the sport needs a qualified person, have one supervising.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Before you start | Everyone does this part.
+
+@item 1 | An action sport session
+@todo take part in at least one session of an action sport you choose, with a qualified person supervising if the sport needs one.
+- Action sports include skateboarding, BMX, scootering, surfing, mountain biking, snowboarding and parkour.
+@show
+- Take part in the session.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+
+@section 2 | Choose three | One activity per principle, three principles in all.
+
+@item 2a | Discover: How the sport changed
+@todo research how an action sport has changed since it began: the technology and how people see it.
+**Discover** means to learn something new.
+- Skateboarding and BMX both became Olympic sports, which changed how many people see them.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+
+@item 2b | Experience: Learn the sport
+@todo take part in an action sport and learn its skills, its kit and how to stay safe.
+**Experience** means to try something out.
+- Helmet, pads and the right footwear. Check your board or bike before each session.
+!play uk-ex-as-kit
+@show
+- Show an instructor the skills and safety checks you learned.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+
+@item 2c | Mobilise: Help a club
+@todo find out about action sport opportunities near you and help a local club with a goal, like better facilities, more members or raising money.
+**Mobilise** means to bring other people together.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+
+@item 2d | Solve: Plan a trip
+@todo plan a trip to do an action sport, covering travel, costs and kit, then carry it out.
+**Solve** means to fix a problem.
+- Build a budget per person and a kit list, and check opening times.
+@show
+- Run the trip with your leader's approval.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/
+
+@item 2e | Create: Design kit
+@todo design or build a new piece of equipment or accessory for an action sport, then present it or make and test a prototype.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Action Sports Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/action-sports/

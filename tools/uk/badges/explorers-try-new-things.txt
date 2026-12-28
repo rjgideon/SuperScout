@@ -1,0 +1,45 @@
+@badge explorers-try-new-things | Try New Things | Three of five challenges about stepping out of your comfort zone and helping others do it too.
+@uksection explorers
+@icon <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/>
+@version Follows the Explorers Try New Things Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Comfort zones, skill swaps, and helping others be brave.
+@official https://www.scouts.org.uk/explorers/activity-badges/try-new-things/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Comfort zones
+@todo explore why stepping outside your comfort zone matters for growth, ideas and resilience, sharing stories of times people took a risk and what they learned.
+**Discover** means to learn something new.
+!play uk-ex-tnt-zone
+@src Scouts: Explorers Try New Things Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/try-new-things/
+
+@item 2 | Experience: Skill swap
+@todo pair up with someone with a different skill or interest and teach each other something new.
+**Experience** means to try something out.
+@show
+- Do the skill swap.
+@src Scouts: Explorers Try New Things Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/try-new-things/
+
+@item 3 | Mobilise: Help others be brave
+@todo with a younger section or another youth group, design and run an activity that encourages them to try something new or challenging, and reflect together.
+**Mobilise** means to bring other people together.
+@show
+- Run the activity with their leaders.
+@src Scouts: Explorers Try New Things Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/try-new-things/
+
+@item 4 | Solve: Changing rules relay
+@todo design a relay or challenge where each stage has a new rule, tool or setting, and reflect on how well your group adapted.
+**Solve** means to fix a problem.
+@src Scouts: Explorers Try New Things Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/try-new-things/
+
+@item 5 | Create: Inspire others
+@todo make a resource, event or story that inspires people to try new things, like a guide to facing fear of failure.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Try New Things Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/try-new-things/

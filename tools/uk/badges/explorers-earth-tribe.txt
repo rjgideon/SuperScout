@@ -1,0 +1,43 @@
+@badge explorers-earth-tribe | Earth Tribe Award | Choose one of three pathways, Champions for Nature, Go Solar or Tide Turners, and take action for the planet in five steps.
+@uksection explorers
+@award other
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M8 7c2 1 1 3 3 4s1 3 3 3M15 5.5c-1 2 1 3 0 4.5"/>
+@version Follows the Earth Tribe Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world outdoors
+@card Nature, energy or waste: one pathway, five steps to change.
+@official https://www.scouts.org.uk/explorers/awards/earth-tribe-award/
+@intro **Earth Tribe** is World Scouting's environmental programme. The award page isn't only for Explorers, but Explorers can earn it.
+@intro **Choose one pathway:** Champions for Nature (biodiversity), Go Solar (energy) or Tide Turners (waste and plastic). Each one has the same five steps.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Five steps | Do them for your chosen pathway.
+
+@item 1 | Identify the need
+@todo learn about your pathway's issue and how people's actions affect it.
+|Pathway|What you look at|
+|Champions for Nature|What nature is, how people affect biodiversity, what would help it recover|
+|Go Solar|How energy is used, where it comes from and its effects on people and nature|
+|Tide Turners|Waste and plastic, locally and globally, and how habits affect people and nature|
+!play uk-ex-et-path
+@src Scouts: Earth Tribe Award | https://www.scouts.org.uk/explorers/awards/earth-tribe-award/
+
+@item 2 | Plan action
+@todo decide what you want to change and the steps to get there.
+@src Scouts: Earth Tribe Award | https://www.scouts.org.uk/explorers/awards/earth-tribe-award/
+
+@item 3 | Take action
+@todo carry out your plan, involving your local community.
+@show
+- Carry out your action with your Unit and community.
+@src Scouts: Earth Tribe Award | https://www.scouts.org.uk/explorers/awards/earth-tribe-award/
+
+@item 4 | Learn and do more
+@todo talk about what you learned and changed, and what Scouts around the world could do.
+@src Scouts: Earth Tribe Award | https://www.scouts.org.uk/explorers/awards/earth-tribe-award/
+
+@item 5 | Tell the world
+@todo share your story of change locally and beyond, explaining why it matters.
+@show
+- Share your story, for example at a District event, in a local paper or online with your leader's OK.
+@src Scouts: Earth Tribe Award | https://www.scouts.org.uk/explorers/awards/earth-tribe-award/

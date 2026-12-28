@@ -1,0 +1,51 @@
+@badge explorers-performing-arts | Performing Arts | Three of five performance challenges: theatre jobs, improvisation, a flash mob, props and your own short play.
+@uksection explorers
+@icon <path d="M4 5h8v6a4 4 0 0 1-8 0zM12 9h8v6a4 4 0 0 1-8 0"/><path d="M6.5 8h.5M9 8h.5M14.5 12h.5M17 12h.5M7 12.5c.8.6 1.7.6 2.5 0M15 16.5c.8-.6 1.7-.6 2.5 0"/>
+@version Follows the Explorers Performing Arts Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Improv, flash mobs, props and a play you write.
+@official https://www.scouts.org.uk/explorers/activity-badges/performing-arts/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Entertainer](entertainer.html) guide covers stage presence.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. If you perform for a younger section, plan it with their leaders so it suits them.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Theatre jobs
+@todo research theatre jobs and find out what one role involves, perhaps from a talk by someone in the industry.
+**Discover** means to learn something new.
+- Roles include director, stage manager, lighting and sound designers, costume, set builders and front of house.
+!play uk-ex-pa-jobs
+@src Scouts: Explorers Performing Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/performing-arts/
+
+@item 2 | Experience: Improvisation
+@todo learn and play improvisation games and acting techniques in big or small groups.
+**Experience** means to try something out.
+- A golden rule of improv: accept what your partner offers and build on it ("yes, and").
+@show
+- Take part in an improv session.
+@src Scouts: Explorers Performing Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/performing-arts/
+
+@item 3 | Mobilise: Flash mob
+@todo plan and perform a coordinated flash mob with drama, dance or music, in a safe and legal place, perhaps for a younger section with a message.
+**Mobilise** means to bring other people together.
+- Get permission from whoever owns or runs the space.
+@show
+- Perform it with your leader's approval.
+@src Scouts: Explorers Performing Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/performing-arts/
+
+@item 4 | Solve: Props on a budget
+@todo research, design and make props for a well-known play from limited materials, then reflect on how it went.
+**Solve** means to fix a problem.
+@src Scouts: Explorers Performing Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/performing-arts/
+
+@item 5 | Create: Your own play
+@todo write, rehearse and make props for a short play with your Unit, perhaps over several meetings.
+**Create** means to make something that didn’t exist before.
+@show
+- Perform the play.
+@src Scouts: Explorers Performing Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/performing-arts/

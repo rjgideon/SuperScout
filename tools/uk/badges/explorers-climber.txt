@@ -13,9 +13,9 @@
 @intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Every climbing session is led or supervised by someone with the right qualification.
 @intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
 
-@section 0 | Before you start | Everyone does this part.
+@section 1 | Before you start | Everyone does this part.
 
-@item 0 | Two climbing sessions
+@item 1 | Two climbing sessions
 @todo take part in at least two climbing sessions, indoors or outdoors, each supervised by someone with the right qualification.
 - An indoor wall, a bouldering centre or a crag all count.
 - Use the session to practise the skills for whichever options you choose.
@@ -23,15 +23,15 @@
 - Climb at the two sessions with a qualified instructor.
 @src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
 
-@section 1 | Choose three | One activity per principle, three principles in all.
+@section 2 | Choose three | One activity per principle, three principles in all.
 
-@item 1 | Discover: Climbing history
+@item 2a | Discover: Climbing history
 @todo find out about the history of climbing in the UK: how the sport, its kit and access to climbing areas have changed.
 **Discover** means to learn something new.
 - Ideas: early climbers on Lake District and Snowdonia crags, the arrival of indoor walls, climbing joining the Olympics, access agreements with landowners.
 @src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
 
-@item 2 | Experience: Two kinds of climbing
+@item 2b | Experience: Two kinds of climbing
 @todo try two different types of climbing, such as bouldering, an indoor wall or outdoor climbing, and find out how each is graded.
 **Experience** means to try something out.
 |Type|Common UK grade|Example|
@@ -44,7 +44,7 @@
 @src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
 @src BMC: indoor climbing grades explained | https://thebmc.co.uk/en/indoor-climbing-grades-explained
 
-@item 3 | Mobilise: Climbing for everyone
+@item 2c | Mobilise: Climbing for everyone
 @todo think about how to make climbing more accessible and encourage more people to try it, such as helping at a session for a younger section or working with a bouldering gym on access for visually impaired climbers.
 **Mobilise** means to bring other people together.
 - Ask the wall what they already offer and what gets in the way: cost, transport, confidence, kit.
@@ -52,7 +52,7 @@
 - Help at a session or work on an access idea with a climbing centre.
 @src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
 
-@item 4 | Solve: Safety kit
+@item 2d | Solve: Safety kit
 @todo look at climbing safety kit, explain what each piece does and why kit fails when it's used wrongly, and show what to check to keep it safe.
 **Solve** means to fix a problem.
 - Helmet: fitted snugly and done up.
@@ -65,7 +65,7 @@
 - Show your instructor the checks you make on each piece of kit before a climb.
 @src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
 
-@item 5 | Create: A guidebook entry
+@item 2e | Create: A guidebook entry
 @todo write a guidebook entry for a climb you've done, with what other climbers would need to know.
 **Create** means to make something that didn’t exist before.
 - Include the name, grade, length, where it starts, the line it takes and anything to watch out for.

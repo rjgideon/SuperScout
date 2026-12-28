@@ -1,0 +1,48 @@
+@badge explorers-coach | Coach | Three of five coaching challenges: techniques, teaching a skill, a workshop, creative explanations and a session plan.
+@uksection explorers
+@icon <path d="M5 20v-4a3 3 0 0 1 6 0v4M8 9.5a2.5 2.5 0 1 0 0-.1M14 8h6v6h-6zM14 11h6"/>
+@version Follows the Explorers Coach Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Learn coaching techniques and teach others a skill.
+@official https://www.scouts.org.uk/explorers/activity-badges/coach/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The [Instructor](explorers-instructor.html) guide is the next step if you want to teach a badge.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Coaching techniques
+@todo learn coaching techniques, like breaking a skill into steps or keeping a group motivated, show them to your Unit and share which works best.
+**Discover** means to learn something new.
+- A common way to teach a practical skill: explain it, demonstrate it, let them try, and give feedback. Then let them practise.
+!play uk-ex-coach-edip
+@src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/
+@src Scouts: Young Leaders Module C, that's the way to do it | https://scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit/explorer-scout-young-leaders-scheme/the-explorer-scout-young-leader-delivery-book/module-c-thats-the-way-to-do-it
+
+@item 2 | Experience: Teach a skill
+@todo run a session teaching a group a new skill towards a badge, then evaluate how you did, what you learned and your responsibility for safety.
+**Experience** means to try something out.
+@show
+- Run the session with a leader present.
+@src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/
+
+@item 3 | Mobilise: Workshop outside your Unit
+@todo plan and run a workshop for a group outside your Unit, such as another section, teaching a skill linked to a badge you've earned.
+**Mobilise** means to bring other people together.
+@show
+- Run the workshop with the other group's leaders.
+@src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/
+
+@item 4 | Solve: Explain it differently
+@todo find creative ways to explain a tricky idea, like props or games, test more than one on a group and compare how well each works.
+**Solve** means to fix a problem.
+@src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/
+
+@item 5 | Create: Session plan
+@todo design a session plan or tip sheet for teaching a skill, test it, and if you can, have someone else run it and give feedback.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/

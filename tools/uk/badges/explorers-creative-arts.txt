@@ -1,0 +1,45 @@
+@badge explorers-creative-arts | Creative Arts | Three of five creative challenges: an artist's story, a new skill, local arts, unusual materials and a self-portrait in any medium.
+@uksection explorers
+@icon <path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16" cy="10" r="1"/>
+@version Follows the Explorers Creative Arts Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Learn a creative skill and make work that says who you are.
+@official https://www.scouts.org.uk/explorers/activity-badges/creative-arts/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Artist](artist.html) and [Craft](craft.html) guides cover techniques.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: An artist's story
+@todo research an artist, craftsperson or arts organisation: what inspired them, how they started, what drives them.
+**Discover** means to learn something new.
+@src Scouts: Explorers Creative Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/creative-arts/
+
+@item 2 | Experience: A new skill
+@todo learn a new creative skill, such as drawing, dance, photography or music.
+**Experience** means to try something out.
+@show
+- Show your leader what you learned.
+@src Scouts: Explorers Creative Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/creative-arts/
+
+@item 3 | Mobilise: Arts for everyone
+@todo find out what arts opportunities exist near you, and help improve access, such as by fundraising, helping run a session or supporting others.
+**Mobilise** means to bring other people together.
+@src Scouts: Explorers Creative Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/creative-arts/
+
+@item 4 | Solve: Unusual materials
+@todo make art with a non-traditional medium or method, like natural materials, performance art, unusual materials or sound clips.
+**Solve** means to fix a problem.
+- Only take natural materials that are fallen or plentiful, and ask the landowner.
+!play uk-ex-art-med
+@src Scouts: Explorers Creative Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/creative-arts/
+
+@item 5 | Create: Who you are
+@todo make a piece of work in any medium that reflects who you are, and think about how to present it.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Creative Arts Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/creative-arts/

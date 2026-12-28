@@ -1,0 +1,45 @@
+@badge explorers-hobbies | Hobbies | Three of five challenges that take a hobby deeper: identity, media, teaching a beginner, a hard goal and a team-up.
+@uksection explorers
+@icon <path d="M4 8h16v10H4zM8 8V6h8v2M9 13h6"/>
+@version Follows the Explorers Hobbies Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative skills
+@card Go deeper with a hobby and help others start.
+@official https://www.scouts.org.uk/explorers/activity-badges/hobbies/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Hobbies](hobbies.html) guide has ideas for choosing a hobby.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Hobbies and identity
+@todo talk with people of different ages about how their hobbies have shaped who they are, their values or their choices.
+**Discover** means to learn something new.
+@src Scouts: Explorers Hobbies Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hobbies/
+
+@item 2 | Experience: Your hobby in the media
+@todo look at how your hobby is shown in the media, adverts or pop culture, and judge how accurate and inclusive that is.
+**Experience** means to try something out.
+@src Scouts: Explorers Hobbies Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hobbies/
+
+@item 3 | Mobilise: Help a beginner
+@todo help someone new to your hobby start and stay motivated with a beginner-friendly activity, guide or challenge, and think about what you learned.
+**Mobilise** means to bring other people together.
+@show
+- Help your beginner over a few sessions.
+@src Scouts: Explorers Hobbies Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hobbies/
+
+@item 4 | Solve: A stretching goal
+@todo set a goal in your hobby that needs persistence, track setbacks and breakthroughs, and reflect on resilience and motivation.
+**Solve** means to fix a problem.
+- Make it specific and measurable, with a date.
+!play uk-ex-hob-goal
+@src Scouts: Explorers Hobbies Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hobbies/
+
+@item 5 | Create: Blend hobbies
+@todo team up with others to make something that blends your hobbies, like a performance, product or campaign.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Hobbies Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hobbies/

@@ -1,0 +1,38 @@
+@badge explorers-activity-plus | Activity Plus | Go beyond an activity badge you already hold: agree a stretching target with your leader and meet it.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/>
+@version Follows the Explorers Activity Plus Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Agree a target beyond a badge you hold, then meet it.
+@official https://www.scouts.org.uk/explorers/activity-badges/activity-plus/
+@notice **Not for every badge.** The official page says there's no Plus for Athletics, Community Impact, Hikes Away, Nights Away or Time on the Water. For a staged badge, the Plus goes with the highest stage only.
+@intro **How it works:** this badge has three steps, not a choice of five. You build on a badge you've earned, with a target agreed with your leader first.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | The three steps | Hold the badge, agree a target, meet it.
+
+@item 1 | Hold the activity badge
+@todo hold the activity badge you want to go further in.
+- It can be any Explorer activity badge, or the highest stage of a staged badge, except the ones listed above.
+@src Scouts: Explorers Activity Plus Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/activity-plus/
+
+@item 2 | Agree a target
+@todo agree a target with your leader before you start working towards the Plus.
+|Plus badge|Example target from the official page|
+|Fundraising Plus|Raise another £500|
+|Paddle Sports Plus|British Canoeing Paddle Power Explore levels 8 and 9, or Paddle Power Excel|
+|Climbing Plus|Gain a Scouts personal or leadership climbing permit and keep developing for an agreed time|
+|Others|A Scouts personal or leadership permit, or a qualification from the sport's national governing body|
+- A good target is a real stretch from where you are now, and something you can show.
+!play uk-ex-plus-ok
+@show
+- Agree your target with your leader and write it down with a rough date.
+@src Scouts: Explorers Activity Plus Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/activity-plus/
+
+@item 3 | Show you've met it
+@todo show your leader that you've met your target.
+- Keep certificates, logs, results or photos as evidence.
+@show
+- Show your leader your evidence.
+@src Scouts: Explorers Activity Plus Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/activity-plus/

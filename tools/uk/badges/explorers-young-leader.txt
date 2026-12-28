@@ -1,0 +1,61 @@
+@badge explorers-young-leader | Young Leader Award | Volunteer with a younger section, complete 11 training modules and 4 missions, and earn the Young Leader Award.
+@uksection explorers
+@award top
+@icon <circle cx="9" cy="6.5" r="2.5"/><path d="M5 20v-5a4 4 0 0 1 8 0v5M17 10.5a2 2 0 1 0 0-.1M15 20v-3.5a2.5 2.5 0 0 1 5 0V20"/>
+@version Follows the Young Leader Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Eleven modules and four missions while you help run a younger section.
+@official https://www.scouts.org.uk/explorers/awards/young-leader-award/
+@notice **How it works:** as an Explorer Scout Young Leader, you volunteer with a Squirrel, Beaver, Cub or Scout section alongside its adult leaders. Young Leaders aged 13½ to 18 belong to a Young Leaders Unit. Your leader explains how it runs in your area.
+@intro **What it asks, in short:** attend all 11 training modules, and complete four missions in the section where you volunteer.
+@intro **It counts elsewhere too.** The Young Leaders' Scheme can meet the volunteering part of many top awards and the Duke of Edinburgh's Award, and it's an idea for the [Leadership Challenge Award](explorers-award-leadership.html).
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | The modules | All 11.
+
+@item 1 | Attend the 11 modules
+@todo attend all 11 Young Leader training modules.
+|Module|Name|
+|A|Prepare for take-off|
+|B|Taking the lead|
+|C|That's the way to do it!|
+|D|Understanding behaviour|
+|E|Game on!|
+|F|Making Scouting accessible and inclusive|
+|G|What is a high quality programme?|
+|H|Programme planning|
+|I|What did they say?|
+|J|Communicate it!|
+|K|First aid masterclass|
+!play uk-ex-yl-mod
+@src Scouts: Young Leader Award | https://www.scouts.org.uk/explorers/awards/young-leader-award/
+@src Scouts: Young Leaders' Scheme | https://scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit/explorer-scout-young-leaders-scheme
+
+@section 2 | The missions | Four practical tasks in your section.
+
+@item 2 | Mission 1: games
+@todo plan and run at least three varied games with your section, at least one indoors and one outdoors, using at least two leadership styles and three types of game.
+- Modules B and C cover leadership styles, and Module E covers types of game.
+@show
+- Run the games and talk them over with the section leader afterwards.
+@src Scouts: Young Leader Award | https://www.scouts.org.uk/explorers/awards/young-leader-award/
+
+@item 3 | Mission 2: an activity
+@todo plan and run an activity that isn't a game, covering planning, getting kit together and delivery.
+@show
+- Run the activity with the section leader there.
+@src Scouts: Young Leader Award | https://www.scouts.org.uk/explorers/awards/young-leader-award/
+
+@item 4 | Mission 3: programme planning
+@todo gather young people's programme ideas, record them, and take them to a planning meeting where you take part.
+- Ask in a way that suits the age group: sticky notes, voting with counters, a quick show of hands.
+@show
+- Collect the ideas and contribute at the planning meeting.
+@src Scouts: Young Leader Award | https://www.scouts.org.uk/explorers/awards/young-leader-award/
+
+@item 5 | Mission 4: delivery
+@todo organise and run part of the section's programme on a theme, then review the activities with the section.
+@show
+- Run the themed part of the programme and review it with the young people.
+@src Scouts: Young Leader Award | https://www.scouts.org.uk/explorers/awards/young-leader-award/

@@ -1,0 +1,55 @@
+@badge explorers-explorer-belt | Explorer Belt | A ten-day expedition abroad with a small team, a major project, ten minor ones, and a presentation when you get home.
+@uksection explorers
+@award top
+@icon <rect x="3" y="9" width="18" height="6" rx="1"/><rect x="9.5" y="8" width="5" height="8" rx="1"/><path d="M12 10.5v3"/>
+@version Follows the Explorer Belt page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Ten days travelling abroad with a team, projects and a final presentation.
+@official https://www.scouts.org.uk/top-awards/explorer-belt/
+@notice **Who can do it:** you must be 16 or over and an Explorer Scout, a Scout Network member, or a Girlguiding member aged 16 to 25. If you're 16 to 18, you go on an organised expedition with a leadership team in the country, not a self-led one.
+@intro **What it asks, in short:** prepare well, then spend ten days travelling in a country outside the UK with at least 50 hours of travel, complete one major and ten minor projects, keep a log, debrief, and present it all.
+@intro **It counts elsewhere too.** Completing the Explorer Belt is one of the ideas on the [International](explorers-award-international.html) and [Adventure](explorers-award-adventure.html) challenge award pages.
+
+@section 1 | Prepare | Register, train and budget.
+
+@item 1 | Register and train
+@todo register your intent, then show you can handle the nine preparation areas, and agree a team budget.
+- The nine areas: navigation, expedition cooking, lightweight camping, language, accepting hosted hospitality, fitness, your mode of travel, team building, and first aid (at least First Response).
+- Agree a budget before you go, and record spending as you travel.
+- Teams start with at least three young people, and at least two must finish the expedition.
+!play uk-ex-belt-prep
+@show
+- Show your mentor or leader each of the nine areas, and agree the budget as a team.
+@src Scouts: Explorer Belt | https://www.scouts.org.uk/top-awards/explorer-belt/
+
+@section 2 | The expedition | Ten days abroad.
+
+@item 2 | Travel for ten days
+@todo complete a ten-day expedition outside the UK, with at least 50 hours of travel over the ten days.
+- Travel can be on foot, by bike, on horseback, by canoe, boat or dinghy. Public transport counts when it gives you chances to meet people.
+- Keep a log of places, route, project work and your own reflections.
+@show
+- Complete the expedition with your team and keep the log as you go.
+@src Scouts: Explorer Belt | https://www.scouts.org.uk/top-awards/explorer-belt/
+
+@item 3 | Projects
+@todo complete at least ten minor projects and one major project that your team chooses and works on throughout.
+- Minor projects might be learning a local recipe, interviewing a local person, or finding out about a local Scout group.
+- The major project runs all the way through, such as comparing how two towns deal with waste.
+@show
+- Complete the projects and record them in your log.
+@src Scouts: Explorer Belt | https://www.scouts.org.uk/top-awards/explorer-belt/
+
+@section 3 | Finish | Debrief and present.
+
+@item 4 | Debrief
+@todo debrief with your mentor and leadership team, ideally within 24 hours of day ten or of getting back to the UK.
+@src Scouts: Explorer Belt | https://www.scouts.org.uk/top-awards/explorer-belt/
+
+@item 5 | Presentation
+@todo present every part of the award to an assessment panel and invited guests.
+- The panel, including your mentor, assesses the expedition, projects and presentation. A County Lead Volunteer (or District Lead Volunteer in Scotland) gives the final sign-off.
+@show
+- Give your presentation to the panel.
+@src Scouts: Explorer Belt | https://www.scouts.org.uk/top-awards/explorer-belt/

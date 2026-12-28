@@ -165,7 +165,23 @@ explorers-award-international: world
 explorers-award-leadership: team
 explorers-award-values: faith world
 explorers-diamond: hiking camping
+explorers-action-sports: fitness wheels
+explorers-activity-plus: team
+explorers-athletics: fitness
+explorers-coach: team
+explorers-creative-arts: arts
+explorers-hobbies: arts
+explorers-instructor: team
+explorers-performing-arts: arts
+explorers-problem-solver: science team
+explorers-sports-and-fitness: fitness
+explorers-try-new-things: team
 explorers-camper: camping food
+explorers-earth-tribe: nature world
+explorers-explorer-belt: world hiking
+explorers-membership: world
+explorers-moving-on: world
+explorers-young-leader: team
 explorers-caving: hiking nature
 explorers-climber: fitness safety
 explorers-communication: digital world

@@ -1,0 +1,39 @@
+@badge explorers-instructor | Instructor | Hold a badge, learn to teach it, train properly, then help train others in your section for three months.
+@uksection explorers
+@icon <path d="M3 5h14v10H3zM7 19l3-4 3 4M17 9l4-2v10l-4-2"/>
+@version Follows the Explorers Instructor Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Learn to teach a badge, then help train others for three months.
+@official https://www.scouts.org.uk/explorers/activity-badges/instructor/
+@intro **How it works:** four steps, in order. Do steps 1 to 3 before you start step 4.
+@intro **Already an Instructor in another subject?** The official page says you may not need the training course in step 3 again. Ask your leader.
+@intro **Want to practise teaching first?** The [Coach](explorers-coach.html) guide has ideas for teaching a skill well.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | The four steps | Do them in order.
+
+@item 1 | Hold the badge
+@todo hold the activity badge in the subject you want to instruct.
+@src Scouts: Explorers Instructor Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/instructor/
+
+@item 2 | Know the requirements
+@todo know what a young person in your section must do to earn that badge, so you can teach it.
+- Read the official badge page closely, and the guide on this site if there is one.
+!play uk-ex-inst-order
+@src Scouts: Explorers Instructor Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/instructor/
+
+@item 3 | Train
+@todo go on a training course in the technical skills and in how to teach them. If there's no recognised course, a qualified instructor can set up a training programme for you.
+@show
+- Complete the course or programme and keep the certificate or a note from the instructor.
+@src Scouts: Explorers Instructor Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/instructor/
+
+@item 4 | Help train others
+@todo help train other young people in your section in the subject for at least three months.
+- Agree with your leader when and how you'll help.
+- A good way to teach a practical skill: explain it, show it, let them try, then give feedback and let them practise.
+@show
+- Help with the training for at least three months, with your leader keeping track.
+@src Scouts: Explorers Instructor Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/instructor/
+@src Scouts: Young Leaders Module C, that's the way to do it | https://scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit/explorer-scout-young-leaders-scheme/the-explorer-scout-young-leader-delivery-book/module-c-thats-the-way-to-do-it

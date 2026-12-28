@@ -1,0 +1,40 @@
+@badge explorers-membership | Membership Award | Join Explorers: know how to become an Explorer, the Promise and Law, Scouting near and far, and how your Unit is run.
+@uksection explorers
+@award other
+@icon <path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/>
+@version Follows the Explorers Membership Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card How to join, the Promise and Law, Scouting worldwide and your Unit.
+@official https://www.scouts.org.uk/explorers/awards/membership/
+@intro **This is how you start in Explorers.** You talk these through with your Explorer leader, then make the Promise.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Getting to know Explorers | Five parts.
+
+@item 1 | Ways to join
+@todo describe the ways you can become an Explorer Scout in your area.
+- Most Explorers move up from Scouts, but you can also join straight in at 14 or over.
+@src Scouts: Explorers Membership Award | https://www.scouts.org.uk/explorers/awards/membership/
+
+@item 2 | The Promise and Law
+@todo show that you understand the Scout Promise and Law.
+- There are versions of the Promise for different faiths and for people with no faith. Choose the one that fits you.
+@src Scouts: Explorers Membership Award | https://www.scouts.org.uk/explorers/awards/membership/
+@src Scouts: The Scout Law and Values | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/the-scout-promise/the-scout-law/
+
+@item 3 | Scouting near and far
+@todo show you understand local, national and international Scouting.
+- Locally: your Unit, District and County. Nationally: The Scout Association across the UK. Internationally: the World Organization of the Scout Movement.
+!play uk-ex-mem-level
+@src Scouts: Explorers Membership Award | https://www.scouts.org.uk/explorers/awards/membership/
+
+@item 4 | How your Unit is run
+@todo after talking to your Explorer leader, describe how your Unit is managed, the support available to you, and the Unit Constitution.
+@src Scouts: Explorers Membership Award | https://www.scouts.org.uk/explorers/awards/membership/
+
+@item 5 | Make your Promise
+@todo make the Scout Promise and accept the Scout Law.
+@show
+- Make your Promise at an Explorer meeting or ceremony.
+@src Scouts: Explorers Membership Award | https://www.scouts.org.uk/explorers/awards/membership/

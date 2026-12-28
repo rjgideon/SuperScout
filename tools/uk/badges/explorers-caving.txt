@@ -13,18 +13,18 @@
 @intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. A suitably qualified person leads every caving trip.
 @intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
 
-@section 0 | Before you start | Everyone does this part.
+@section 1 | Before you start | Everyone does this part.
 
-@item 0 | A caving trip
+@item 1 | A caving trip
 @todo take part in at least one caving trip, supervised by someone with the right qualification.
 - Your leader arranges this with a permit holder or an approved provider.
 @show
 - Go on the trip with a qualified leader.
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
 
-@section 1 | Choose three | One activity per principle, three principles in all.
+@section 2 | Choose three | One activity per principle, three principles in all.
 
-@item 1 | Discover: How caves form
+@item 2a | Discover: How caves form
 @todo pick a cave system near you, or a famous one, and explain how it formed.
 **Discover** means to learn something new.
 - Most UK caves are in limestone. Rain picks up carbon dioxide and becomes a weak acid.
@@ -34,14 +34,14 @@
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
 @src British Geological Survey: how caves form | https://www2.bgs.ac.uk/mendips/caveskarst/caveform.htm
 
-@item 2 | Experience: A caving trip
+@item 2b | Experience: A caving trip
 @todo take part in a caving trip, run safely by a properly led group with the right qualifications or permits.
 **Experience** means to try something out.
 @show
 - Go on the trip and tell your leader what you saw and learned.
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
 
-@item 3 | Mobilise: Responsible caving
+@item 2c | Mobilise: Responsible caving
 @todo research cave conservation, safety or access, and tell your group or others why responsible caving matters.
 **Mobilise** means to bring other people together.
 - Cave formations take thousands of years to grow and break with one touch. Look, don't touch.
@@ -49,7 +49,7 @@
 !play uk-ex-cave-resp
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
 
-@item 4 | Solve: Prusik line
+@item 2d | Solve: Prusik line
 @todo learn how to set up a prusik line for vertical caving, try using it, and have an experienced, qualified person check your setup.
 **Solve** means to fix a problem.
 - Practise low down, such as from a tree at your HQ, with a qualified person checking every knot.
@@ -57,7 +57,7 @@
 - Set up and use the line with a qualified person checking it.
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
 
-@item 5 | Create: Model cave
+@item 2e | Create: Model cave
 @todo build a model that shows why a cave system formed, perhaps one you visited, and think about the techniques you'd need to explore it.
 **Create** means to make something that didn’t exist before.
 @src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
