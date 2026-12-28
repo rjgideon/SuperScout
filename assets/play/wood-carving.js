@@ -11,17 +11,18 @@
   function table() {
     var s = '<svg viewBox="0 0 480 300" role="img" aria-label="A carving table seen from above, with tools, blocks of wood and a paint can"><rect width="480" height="300" fill="#B98E5E"/>';
     for (var y = 20; y < 300; y += 28) s += '<path d="M0 ' + y + 'q120 5 240 0t240 0" stroke="#A47B4C" stroke-width="2" fill="none"/>';
-    // carving toward the thumb: block held in the air, blade heading at the hand
-    s += '<rect x="70" y="150" width="90" height="56" rx="6" fill="#E9CFA0" stroke="#B98E55" stroke-width="2"/>';
-    s += A.handAt(sk, 112, 250, -10, 0.36, { side: "back", spread: 0.3 });
-    s += '<g transform="translate(174 150) rotate(-120)"><rect x="-6" y="-46" width="12" height="40" rx="5" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-5 -6h10l-2 26-6 6z" fill="#C9D2DA" stroke="#4A535C"/></g>';
-    s += '<path d="M156 176L118 214" stroke="#C8453A" stroke-width="3" stroke-dasharray="6 5"/><path d="M118 214l2-12 9 7z" fill="#C8453A"/>';
+    // whittling a stick toward the hand that holds it
+    s += '<rect x="36" y="186" width="216" height="22" rx="8" fill="#E9CFA0" stroke="#B98E55" stroke-width="2"/><path d="M52 192h40M150 202h60" stroke="#D9BA86" stroke-width="2"/>';
+    s += A.handAt(sk, 82, 240, 0, 0.32, { pose: "grip", flip: true });
+    s += '<g transform="translate(168 197)"><path d="M0 -4L-50 1L0 5Z" fill="#C9D2DA" stroke="#4A535C" stroke-width="1.5"/><rect x="0" y="-7" width="64" height="14" rx="6" fill="#A0673F" stroke="#4A3523" stroke-width="1.5"/></g>';
+    s += A.handAt(sk, 208, 242, -10, 0.32, { pose: "grip" });
+    s += '<path d="M150 170H112" stroke="#C8453A" stroke-width="3" stroke-dasharray="6 5"/><path d="M106 170l11 -6v12z" fill="#C8453A"/>';
     // open pocketknife at the table edge, blade out
     s += '<g transform="translate(360 280) rotate(-4)"><rect x="-50" y="-9" width="60" height="18" rx="9" fill="#8E2F2A" stroke="#4A2020" stroke-width="2"/><path d="M10 -6l50 2-48 8z" fill="#C9D2DA" stroke="#4A535C" stroke-width="2"/></g>';
     // knife prying a paint can lid
     s += '<circle cx="380" cy="70" r="40" fill="#B7BFC6" stroke="#4A535C" stroke-width="3"/><circle cx="380" cy="70" r="33" fill="#6F8FB0"/><g transform="translate(346 46) rotate(-40)"><rect x="-6" y="-48" width="12" height="40" rx="5" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -8h8v34h-8z" fill="#C9D2DA" stroke="#4A535C"/></g>';
     // rusty, chipped knife
-    s += '<g transform="translate(250 230) rotate(8)"><rect x="-56" y="-8" width="52" height="16" rx="6" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -6h52l8 6-8 6h-52z" fill="#A9774A" stroke="#6A4A2A" stroke-width="2"/><path d="M14 6l4-4 4 4 4-4 4 4" stroke="#6A4A2A" stroke-width="2" fill="none"/><circle cx="6" cy="-1" r="3" fill="#8A4A20"/><circle cx="28" cy="0" r="2.5" fill="#8A4A20"/></g>';
+    s += '<g transform="translate(330 222) rotate(8)"><rect x="-56" y="-8" width="52" height="16" rx="6" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -6h52l8 6-8 6h-52z" fill="#A9774A" stroke="#6A4A2A" stroke-width="2"/><path d="M14 6l4-4 4 4 4-4 4 4" stroke="#6A4A2A" stroke-width="2" fill="none"/><circle cx="6" cy="-1" r="3" fill="#8A4A20"/><circle cx="28" cy="0" r="2.5" fill="#8A4A20"/></g>';
     // safe things: bench hook with block, sharpening stone in a cradle, strop, thumb guard, glasses
     s += '<rect x="30" y="30" width="150" height="70" fill="#C9A06A" stroke="#6A4A2A" stroke-width="2"/><rect x="30" y="30" width="12" height="70" fill="#8A5A3B"/><rect x="60" y="44" width="60" height="40" rx="4" fill="#E9CFA0" stroke="#B98E55" stroke-width="2"/>';
     s += '<rect x="220" y="40" width="80" height="34" rx="4" fill="#5E7A5A" stroke="#2F3F2D" stroke-width="2"/><rect x="230" y="46" width="60" height="22" rx="3" fill="#7F8C96"/>';
@@ -33,10 +34,10 @@
   SS.add("wc-bench", SS.spot({
     title: "What's wrong at this carving table?", intro: "Four things on this table could hurt someone. Find them, and leave the safe ones alone.", art: table(), w: 480, h: 300,
     spots: [
-      { x: 132, y: 196, r: 48, ok: true, name: "Carving toward a hand", why: "The blade is aimed at the hand holding the block, and the block isn't braced. Clamp the work or brace it on the table, and keep your hand out of the blade's path." },
+      { x: 120, y: 200, r: 52, ok: true, name: "Carving toward a hand", why: "The knife is being pulled along the stick straight at the hand holding it. If the blade slips or the wood gives way, it goes into that hand. Push the blade away from you, or hold the work so your hand is beside or behind the cut, never in front of it." },
       { x: 368, y: 278, r: 40, ok: true, name: "Open knife at the edge", why: "Close a folding knife the moment you put it down, and keep tools back from the edge so nothing falls onto feet or gets grabbed by the blade." },
       { x: 368, y: 60, r: 46, ok: true, name: "Knife used as a pry bar", why: "Never use a knife as a screwdriver or pry bar. The blade can snap or slip. Use a paint can opener." },
-      { x: 262, y: 232, r: 40, ok: true, name: "Rusty, chipped blade", why: "Sharp is safe, dull is dangerous. A dull, rusty edge needs force, and force makes blades slip. Sharpen it or retire it." },
+      { x: 342, y: 224, r: 40, ok: true, name: "Rusty, chipped blade", why: "Sharp is safe, dull is dangerous. A dull, rusty edge needs force, and force makes blades slip. Sharpen it or retire it." },
       { x: 92, y: 64, r: 40, ok: false, name: "Bench hook", why: "A bench hook holds the block against its stop, so your other hand can stay well away." },
       { x: 260, y: 58, r: 30, ok: false, name: "Stone in a cradle", why: "A sharpening stone held in a cradle won't slide while you work." },
       { x: 320, y: 133, r: 32, ok: false, name: "Leather strop", why: "For the final edge, after the stone." },
