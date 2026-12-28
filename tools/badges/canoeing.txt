@@ -1,0 +1,189 @@
+@badge canoeing | Canoeing | Hazards, first aid and Safety Afloat, the swimmer test, the canoe and paddle, life jackets and rescue gear, launching and landing, capsize and rescue, and the tandem strokes that move a canoe where two paddlers want it.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Pick the bow and stern strokes that pivot, slide and steer a canoe, size a paddle and land a throw bag on a swimmer.
+@official https://www.scouting.org/merit-badges/canoeing/
+@notice Checked December 28, 2026 against Scouting America's Canoeing page and Scoutmaster Bucky's copy of the current requirements, which agree, and the 2024 printing of the Canoeing pamphlet. The current badge is about paddling with a partner (tandem). Everything on the water happens under Safety Afloat, with a qualified adult in charge and your life jacket on.
+@intro A canoe carries two paddlers, their gear and sometimes a week of food, and it goes almost anywhere there's water. Paddling one well is teamwork: the bow paddler gives power, the stern paddler steers, and each works on their own side of the boat. You'll learn the safety rules first, then the canoe and paddle, how to get in and out without tipping, what to do when you do tip, and the strokes and maneuvers that make two people move as one.
+
+@section 1 | Safety | Hazards, first aid and Safety Afloat.
+
+@item 1a | Hazards
+@todo review with your counselor the hazards you are most likely to encounter while canoeing, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.
+|Hazard|What to do|
+|Cold water|Dress for the water temperature, not the air. A fall into cold water makes you gasp. Life jacket on, always|
+|Lightning|Off the water at the first thunder, and stay off until 30 minutes after the last|
+|Wind and waves|Check the forecast, stay near shore and turn back early. A tall canoe catches wind like a sail|
+|Moving water|Currents push boats onto trees and rocks. Rivers with rapids need more training and helmets|
+|Tipping over|Stay low and centered, move one person at a time, and get in and out only when the canoe is fully floating|
+|Sun and heat|Hat, sunglasses, sunscreen and plenty of water|
+|Other boats|Stay where they can see you, and out of channels|
+@src Scouting America: Canoeing merit badge pamphlet, 2024 printing (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/canoeing/canoeing-pamphlet.pdf
+
+@item 1b | First aid
+@todo review prevention, symptoms and first aid for these injuries or illnesses that can occur while canoeing: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, and sprains and strains.
+|Problem|Signs|Prevention and first aid|
+|Blisters|A sore, red spot, then a bubble, on the hands from the paddle|Relax your grip and wear paddling gloves; pad a hot spot with moleskin early|
+|Cold-water shock|A gasp and fast breathing in the first minute|Wear a life jacket so the gasp doesn't take you under. Float, calm your breathing, then get out|
+|Hypothermia|Shivering, clumsy hands, slurred speech, confusion|Dress for the water; get the person out of wet clothes, warm their trunk first, and get help|
+|Dehydration|Thirst, dark urine, headache|Drink often, before you're thirsty|
+|Heat exhaustion and heatstroke|Heavy sweating, weakness and headache; hot skin and confusion is an emergency|Rest in shade, cool off and sip water. Heatstroke: call 911 and cool them fast|
+|Sunburn|Red, sore skin|Sunscreen, hat and long sleeves; cool and soothe the skin|
+|Sprains and strains|Pain and swelling, often a wrist, shoulder or back|Warm up, use your body to paddle, lift with your legs; rest, ice wrapped in a cloth, and support it|
+!play ca-aid
+
+@item 1c | Safety Afloat
+@todo discuss the Scouting America Safety Afloat policy. Explain to your counselor how this applies to canoeing activities.
+Safety Afloat has nine points. For a canoe outing they mean:
+1. **Qualified supervision:** a trained adult, 21 or older, in charge, with one adult for every 10 Scouts.
+2. **Personal health review:** your leaders know about any health conditions.
+3. **Swimming ability:** everyone has taken the swimmer test. A nonswimmer may ride only with a skilled adult swimmer as a buddy.
+4. **Life jackets:** a properly fitted, approved life jacket worn by everyone, the whole time.
+5. **Buddy system:** the two paddlers in a canoe are buddies, and every canoe stays in sight of the others.
+6. **Skill proficiency:** instruction first, and nothing harder than the skills you've learned.
+7. **Planning:** a float plan, a weather check and a backup plan.
+8. **Equipment:** canoes that float when swamped, paddles that fit, and rescue gear. Helmets on moving water of Class II or harder.
+9. **Discipline:** everyone knows the rules and follows them.
+!play ca-afloat
+@src Scouting America: Safety Afloat training guide | https://filestore.scouting.org/filestore/healthsafety/Safety-Afloat/Safety%20Afloat%20FG.pdf
+
+@section 2 | Swimmer test | Before you paddle for this badge.
+
+@item 2 | Swimmer test
+@todo before doing requirements 3 through 9, successfully complete the Scouting America swimmer test.
+Jump feetfirst into water over your head, level off and swim 75 yards with a strong stroke (sidestroke, breaststroke, trudgen or crawl), then 25 yards of easy backstroke, in one swim with at least one sharp turn. Then rest by floating. The Swimming guide on this site walks through it.
+@show
+- Pass the swimmer test with a qualified adult at a pool or a safe swimming area.
+
+@section 3 | The canoe | Its parts and why shape matters.
+
+@item 3a | Parts of a canoe
+@todo name and point out the major parts of a canoe.
+!html <figure class="fig"><img src="assets/fig/canoe-parts.svg" alt="A canoe seen from above and from the side, with its parts labeled: bow, stern, gunwales, thwarts, seats, deck plates, painter, hull, keel line, beam, freeboard, waterline and draft" loading="lazy"><figcaption>Point to each part on a real canoe.</figcaption></figure>
+!play ca-parts
+@show
+- Point out the parts on a real canoe for your counselor.
+
+@item 3b | Length and shape
+@todo describe how the length and shape of a canoe affect its performance.
+- **Length:** a longer canoe is faster, goes straighter (tracks better) and carries more. A shorter one turns more easily.
+- **Width (beam):** a wider canoe is steadier and carries more. A narrower one is faster.
+- **Rocker:** how much the bottom curves up toward the ends. More rocker turns easily, which suits rivers with rapids; less rocker tracks well on lakes.
+- **Bottom:** a flat bottom feels steady when you sit still and slides sideways easily. A rounded bottom leans easily and can feel tippy. A shallow V bottom is in between and tracks well.
+- **Keel:** a ridge along the bottom helps the canoe go straight but makes turning harder.
+- **Depth:** taller sides keep waves out and carry more, but catch more wind.
+!play ca-shape
+@show
+- Compare two different canoes with your counselor, if your camp has them.
+
+@section 4 | The paddle | Parts, and the right length.
+
+@item 4a | Parts of a paddle
+@todo name and point out the parts of a paddle.
+**Grip** (top), **shaft**, **throat** (where the shaft widens into the blade), **blade** and **tip**. A T-grip gives exact control of the blade angle; a pear grip is comfortable on flat water.
+
+@item 4b | Size a paddle
+@todo demonstrate how to correctly size a paddle for a paddler seated in a canoe and for a kneeling paddler.
+!html <figure class="fig"><img src="assets/fig/canoe-paddle.svg" alt="A canoe paddle with the grip, shaft, throat, blade and tip labeled, and how to size it: blade in the water up to the throat, grip between shoulder and chin" loading="lazy"><figcaption>Blade in the water up to the throat, and the grip between your shoulder and chin.</figcaption></figure>
+**In the canoe:** sit or kneel the way you'll paddle. Hold the paddle straight up and down beside you, with the blade in the water just up to the throat. The grip should come between your shoulder and your chin.
+**On land:** crouch or kneel to the height you'd be in the canoe, stand the paddle on its grip, and the throat should come between your shoulder and your nose.
+A kneeling paddler sits higher, so they need a slightly longer paddle than the same person sitting. Within a few inches is fine.
+@show
+- Size a paddle for yourself sitting and kneeling, and show your counselor.
+
+@section 5 | Life jackets and gear | What you wear and what you carry.
+
+@item 5a | Life jackets
+@todo review with your counselor the characteristics of life jackets most appropriate for canoeing and understand why a life jacket must always be worn while paddling.
+Paddlers wear life jackets with big arm holes, so you can reach and swing the paddle. It must be approved by the U.S. Coast Guard and right for your size and weight; check the label. Why always? A canoe can tip in a second, and cold-water shock or a bump on the head can leave you unable to swim. You can't put a life jacket on in the water.
+
+@item 5b | Fit a life jacket
+@todo demonstrate how to select and properly fit the correct size life jacket.
+**Fit test:** buckle and zip it, then tighten the straps from the bottom up. Have a buddy stand behind you and pull up on the shoulders. If they reach your ears, it's too loose. In calm, shallow water, tip your head back and relax: your chin should stay well above the water.
+!play ky-pfd
+@show
+- Pick out a life jacket, fit it and show your counselor the fit test.
+
+@item 5c | Safety and rescue gear
+@todo review the importance of safety and rescue equipment such as a sound signal device, extra paddle, sponge, bailer, bilge pump, rescue sling, ropes and throw bag.
+- **Sound signal:** a whistle on your life jacket, to call for help or signal your group.
+- **Extra paddle:** in case one breaks or floats away.
+- **Sponge, bailer and bilge pump:** to get water out. A bailer can be a cut-down plastic jug.
+- **Rescue sling:** a loop of strap that hangs over the side as a foot step, to help a swimmer climb back in.
+- **Ropes:** painters on the ends, for tying up and towing. Floating polypropylene rope.
+- **Throw bag:** a floating rope stuffed in a bag, to throw to a swimmer from shore or a boat.
+
+@section 6 | Care | Canoes, paddles and gear.
+
+@item 6 | Care and maintenance
+@todo review with your counselor the general care and maintenance of canoes, paddles and other canoeing equipment.
+- Carry a canoe; never drag it or run it up onto the shore. That wears through the ends.
+- Rinse out sand and gravel after each trip.
+- Store canoes upside down, covered, out of the sun and off the ground.
+- Oil wooden gunwales, seats and thwarts a couple of times a year.
+- Don't use a paddle to push off rocks or the bottom, and store paddles out of the sun.
+- Dry and air out life jackets before you put them away, and replace any that are torn or soaked through.
+
+@section 7 | Launch and land | With a companion, in a properly equipped canoe.
+
+@item 7a-d | Launching, landing and changing places
+@todo with a companion: (a) safely carry and launch the canoe from a dock or shore; (b) safely land the canoe and return it to its storage location; (c) demonstrate kneeling and sitting positions and explain the proper use for each; (d) change places while afloat.
+- **Carry:** with a partner, one at each end. Lift with your legs.
+- **Launch:** get the canoe fully floating, never bridged between the shore and the water. Load gear first, then one paddler gets in at a time while the other holds the canoe steady. Keep three points of contact (two hands and a foot, or two feet and a hand), stay low and step in the middle.
+- **Land:** come in slowly, step out one at a time into shallow water or onto the dock, then lift the canoe out. Don't drive it up onto the shore.
+- **Kneeling:** your weight is lower, so the canoe is steadier. Use it in wind, waves and moving water. A foam pad helps your knees.
+- **Sitting:** more comfortable on calm water and long paddles.
+- **Changing places:** in calm water, one paddler moves at a time, low, holding both gunwales, while the other stays low in the middle.
+!play ca-launch
+@show
+- Carry, launch, land and store a canoe with your partner.
+- Show kneeling and sitting, and change places on the water.
+
+@section 8 | Capsize and rescue | With a companion, in a properly equipped canoe.
+
+@item 8a-c | Get out, capsize and swim it in
+@todo (a) in deep water, exit the canoe and get back in without losing contact with it, with your partner's help and without capsizing; (b) perform a controlled capsize and show that staying with the canoe keeps both paddlers afloat; (c) swim, tow or push a swamped canoe 50 feet to shallow water, empty it and reenter.
+- **Exit:** move to the middle, hold both gunwales, and slide out one person at a time. Keep a hand on the canoe.
+- **Reenter:** your partner stays low in the canoe and shifts their weight toward the far side to balance you. Reach across to the far gunwale or a thwart, kick hard and pull your body over the near gunwale onto your stomach, then turn and sit. Don't push down on the near gunwale, or you'll swamp it.
+- **Stay with the canoe:** a swamped canoe still floats. Holding onto it, both paddlers float easily and are easy to see.
+- **Swim it in:** keep hold of the canoe and paddles, push or tow it to shallow water, roll it to empty it, and climb back in.
+
+@item 8d-f | Rescues
+@todo (d) in deep water, rescue a swamped canoe and its paddlers: after checking for immediate needs, empty the canoe and help the paddlers back in without capsizing; (e) perform a canoe rescue of a conscious swimmer; (f) from shore, throw a rescue bag so the line lands within 3 feet of a conscious swimmer 30 feet away, then show how to repack the bag.
+**Check people first.** Before the boat, ask the swimmers if they're okay and have them hold onto your canoe. People matter more than canoes.
+**A swimmer near your canoe:** keep your canoe steady and have the swimmer hold the end or the gunwale. Take them to shore, or help them back into their own canoe.
+**Throw bag:**
+1. Hold the end of the rope in your non-throwing hand. Never tie it to yourself.
+2. Shout “Rope!” so the swimmer looks at you.
+3. Swing the bag underhand and aim to drop the rope across the swimmer, just beyond them.
+4. The swimmer grabs the rope, not the bag, and rolls onto their back.
+5. Brace, low and back from the edge, and pull them in.
+6. **Repack:** stuff the rope back into the bag a handful at a time. Don't coil it, or it will tangle when you throw.
+!play ca-throw
+@show
+- Practice each rescue with your instructor in calm water.
+- Throw a rescue bag to a swimmer 30 feet away, then repack it.
+
+@section 9 | Tandem paddling | Two paddlers, opposite sides, both positions.
+
+@item 9 | Tandem maneuvers
+@todo with a companion, paddle in unison on opposite sides without switching sides, each paddler in both bow and stern and on both sides: (a) pivot 180 degrees right and back left, within 2 boat lengths; (b) move sideways 10 feet and back, with draw and pushaway strokes; (c) stop within 2 boat lengths with the backstroke; (d) from the stern, without help from the bow, paddle straight for 15 to 20 boat lengths with a steering stroke; (e) paddle straight for 15 to 20 boat lengths together; (f) while moving forward, turn 90 degrees right and left in 5 to 10 boat lengths; (g) move backward 3 to 4 boat lengths; (h) paddle a figure 8 around markers 3 to 4 boat lengths apart.
+|Stroke|What it does|
+|Forward stroke|Drives the canoe ahead. The power comes from turning your body, not just your arms|
+|Backstroke|Slows, stops or moves the canoe backward|
+|Draw|Pulls your end of the canoe sideways, toward your paddle|
+|Pushaway|Pushes your end of the canoe away from your paddle|
+|Forward sweep|A wide arc that swings your end away from the paddle, turning the canoe|
+|Reverse sweep|The same arc backward, swinging your end the other way|
+|J-stroke|The stern paddler's steering stroke: a forward stroke ending with a hook out, so the canoe keeps going straight|
+|Thumb-down rudder|The stern paddler holds the blade still in the water like a rudder, to steer|
+**How the two ends work together:**
+- **Sideways:** move both ends the same way. The bow paddler draws and the stern paddler pushes away, or the other way round.
+- **Pivot:** move the ends opposite ways, so the canoe spins in place.
+- **Straight:** a stern paddler's forward stroke swings the bow away from their side, so they finish each stroke with a J to hold the line.
+- **Turn while moving:** the bow draws toward the turn, or sweeps away from it, while the stern keeps paddling forward.
+!play ca-strokes
+@show
+- Paddle each maneuver with your partner, in the bow and the stern and on both sides.

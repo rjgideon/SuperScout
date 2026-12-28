@@ -530,6 +530,8 @@ rs-rules: sports emergency
 rs-friend: sports emergency
 rs-parts: sports tools
 rs-five: sports
+rs-picture: sports
+rs-range: sports
 rs-line: sports emergency
 rs-sight: sports
 # Wood Carving
@@ -556,3 +558,16 @@ fi-knots: water knots
 fi-lures: water nature
 fi-release: water nature
 fi-sport: water nature
+ca-aid: aid water
+ca-afloat: water
+ca-parts: water
+ca-shape: water
+ca-launch: water
+ca-throw: water emergency
+ca-strokes: water
+ph-safe: online
+ph-camera: crafts science
+ph-comp: crafts
+ph-click: crafts science
+ph-crop: crafts computers
+ph-story: crafts
