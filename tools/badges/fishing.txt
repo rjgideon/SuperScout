@@ -87,6 +87,7 @@ Also: wear sunglasses and a hat, carry a first aid kit, and keep the bank clear 
 |Uni to uni|Join two lines, such as braid to a leader|Overlap the ends and tie a uni knot with each around the other line, then pull them together|
 Always wet a knot before you pull it tight, so the friction doesn't weaken the line. Trim the tag end, leaving a little.
 !play fi-knots
+!play fi-clinch
 @src Texas Parks and Wildlife: fishing knots | https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_k0700_0639_knots.pdf
 @src West Marine: how to tie a uni knot | https://www.westmarine.com/west-advisor/how-to-tie-a-uni-knot.html
 @show

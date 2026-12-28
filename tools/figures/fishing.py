@@ -34,25 +34,25 @@ def hook_path(ox, oy, k):
 
 
 def tip(x, y):
-    """The point rising from (x, y), with a barb spurring back toward the shank."""
-    return ('<path d="M%g %gL%g %gL%g %gZ" fill="%s"/>' % (x - 3.5, y + 2, x, y - 28, x + 3.5, y + 2, DARK) +
-            '<path d="M%g %gL%g %gL%g %gZ" fill="%s"/>' % (x + 1.5, y - 18, x + 16, y + 8, x + 3.5, y - 4, DARK))
+    """The point rising from (x, y), with a big barb spurring back toward the shank."""
+    return ('<path d="M%g %gL%g %gL%g %gZ" fill="%s"/>' % (x - 5, y + 4, x, y - 40, x + 5, y + 4, DARK) +
+            '<path d="M%g %gL%g %gL%g %gZ" fill="%s"/>' % (x + 2, y - 26, x + 20, y + 4, x + 5, y - 2, DARK))
 
 
 def hook():
-    s = [text(400, 28, 'Parts of a fishhook', 'middle', 20, True)]
+    s = [text(450, 28, 'Parts of a fishhook', 'middle', 20, True)]
     k = 1.0
-    ox, oy = 230, 60
+    ox, oy = 340, 60
     s.append('<circle cx="%g" cy="%g" r="14" fill="none" stroke="%s" stroke-width="7"/>' % (ox, oy + 2, DARK))
     s.append('<path d="%s" fill="none" stroke="%s" stroke-width="7" stroke-linecap="round"/>' % (hook_path(ox, oy, k), DARK))
     s.append(tip(ox - 70, oy + 104))
-    s.append(label(ox + 10, oy - 6, ox + 90, oy - 10, 'Eye: the line ties on here', 'start'))
+    s.append(label(ox + 10, oy - 6, ox + 90, oy - 10, 'Eye: tie the line here', 'start'))
     s.append(label(ox, oy + 100, ox + 90, oy + 100, 'Shank', 'start'))
     s.append(label(ox - 35, oy + 184, ox + 90, oy + 196, 'Bend', 'start'))
-    s.append(label(ox - 70, oy + 80, ox - 150, oy + 60, 'Point', 'end'))
-    s.append(label(ox - 62, oy + 100, ox - 150, oy + 134, 'Barb', 'end'))
+    s.append(label(ox - 70, oy + 66, ox - 150, oy + 50, 'Point: sharp tip', 'end'))
+    s.append(label(ox - 56, oy + 96, ox - 150, oy + 128, 'Barb: backward spike', 'end'))
     # hook in skin, cut away
-    bx, by = 600, 150
+    bx, by = 720, 150
     s.append(text(bx, 62, 'Stuck past the barb', 'middle', 17, True))
     s.append('<path d="M%g %g H%g V%g H%g Z" fill="%s" stroke="%s" stroke-width="2"/>' % (bx - 140, by, bx + 140, by + 90, bx - 140, SKIN, SKIN_DARK))
     s.append('<path d="M%g %g H%g" stroke="%s" stroke-width="4"/>' % (bx - 140, by, bx + 140, SKIN_DARK))
@@ -61,7 +61,7 @@ def hook():
     s.append('<circle cx="%g" cy="%g" r="13" fill="none" stroke="%s" stroke-width="7"/>' % (bx + 40, by - 62, DARK))
     s.append(text(bx, by + 120, 'The barb catches when you pull back.', 'middle', 15))
     s.append(text(bx, by + 140, 'Deep, or near an eye or joint: leave it for a doctor.', 'middle', 15, True))
-    return svg(800, 320, 'A fishhook with its parts labeled: eye, shank, bend, point and barb. Beside it, a hook stuck in skin past the barb.', ''.join(s))
+    return svg(920, 320, 'A fishhook with its parts labeled: eye, shank, bend, point and barb. Beside it, a hook stuck in skin past the barb.', ''.join(s))
 
 
 def outfits():
@@ -75,22 +75,38 @@ def outfits():
     for gx, r in [(330, 14), (450, 10), (560, 8), (650, 6), (720, 5)]:
         s.append('<path d="M%g %g v%g" stroke="%s" stroke-width="2"/><circle cx="%g" cy="%g" r="%g" fill="none" stroke="%s" stroke-width="2.5"/>' % (gx, y, r + 6, INK, gx, y + r + 6 + r, r, INK))
     s.append('<circle cx="774" cy="%g" r="4" fill="none" stroke="%s" stroke-width="2.5"/>' % (y + 6, INK))  # tip-top
-    # spinning reel hanging below the seat
+    # spinning reel hanging below the reel seat, seen from the side, spool facing the rod tip
     rx = 212
-    s.append('<path d="M%g %g v26" stroke="%s" stroke-width="6"/>' % (rx, y + 8, DARK))
-    s.append('<ellipse cx="%g" cy="%g" rx="34" ry="26" fill="%s" stroke="%s" stroke-width="2"/>' % (rx, y + 58, DARK, INK))  # body
-    s.append('<rect x="%g" y="%g" width="30" height="34" rx="4" fill="#9AA5AE" stroke="%s" stroke-width="2"/>' % (rx + 30, y + 40, INK))  # spool
-    s.append('<path d="M%g %g q30 -30 60 0" fill="none" stroke="#C9D2DA" stroke-width="4"/>' % (rx + 26, y + 46))  # bail
-    s.append('<circle cx="%g" cy="%g" r="7" fill="#C8453A" stroke="%s" stroke-width="2"/>' % (rx + 64, y + 57, INK))  # drag knob
-    s.append('<path d="M%g %g l-30 24" stroke="%s" stroke-width="4"/><circle cx="%g" cy="%g" r="7" fill="%s"/>' % (rx - 20, y + 60, INK, rx - 50, y + 84, '#4A535C'))  # crank handle
+    BODY, TRIM, SPOOL = '#2A3138', '#C9A44C', '#B8C0C6'
+    s.append('<rect x="%g" y="%g" width="46" height="7" rx="3" fill="%s" stroke="%s" stroke-width="1.5"/>' % (rx - 23, y + 7, BODY, INK))  # reel foot
+    s.append('<path d="M%g %g L%g %g L%g %g L%g %g Z" fill="%s" stroke="%s" stroke-width="1.5"/>' % (rx - 6, y + 13, rx + 6, y + 13, rx + 16, y + 52, rx + 2, y + 52, BODY, INK))  # stem
+    s.append('<path d="M%g %g C%g %g %g %g %g %g L%g %g C%g %g %g %g %g %g Z" fill="%s" stroke="%s" stroke-width="2"/>' % (
+        rx - 22, y + 76, rx - 26, y + 50, rx + 10, y + 44, rx + 34, y + 50, rx + 34, y + 98, rx + 10, y + 104, rx - 26, y + 100, rx - 22, y + 76, BODY, INK))  # gear body
+    s.append('<path d="M%g %g H%g" stroke="%s" stroke-width="2"/>' % (rx - 16, y + 60, rx + 30, TRIM))
+    s.append('<path d="M%g %g L%g %g L%g %g L%g %g Z" fill="#3A434C" stroke="%s" stroke-width="2"/>' % (rx + 34, y + 54, rx + 56, y + 48, rx + 56, y + 104, rx + 34, y + 98, INK))  # rotor
+    s.append('<rect x="%g" y="%g" width="38" height="40" rx="3" fill="%s" stroke="%s" stroke-width="2"/>' % (rx + 56, y + 56, SPOOL, INK))  # spool
+    for i in range(7):
+        s.append('<path d="M%g %g v32" stroke="#8C979F" stroke-width="1"/>' % (rx + 61 + i * 5, y + 60))  # line wraps
+    s.append('<rect x="%g" y="%g" width="5" height="46" rx="2" fill="%s" stroke="%s" stroke-width="1.5"/>' % (rx + 93, y + 53, SPOOL, INK))  # spool lip
+    s.append('<rect x="%g" y="%g" width="13" height="24" rx="4" fill="#C8453A" stroke="%s" stroke-width="2"/>' % (rx + 98, y + 64, INK))  # drag knob
+    for i in range(3):
+        s.append('<path d="M%g %g v16" stroke="#8E2F2A" stroke-width="1.2"/>' % (rx + 102 + i * 3, y + 68))
+    s.append('<path d="M%g %g C%g %g %g %g %g %g" fill="none" stroke="#DDE3E8" stroke-width="3.5" stroke-linecap="round"/>' % (rx + 52, y + 50, rx + 76, y + 30, rx + 100, y + 40, rx + 96, y + 56))  # bail wire
+    s.append('<path d="M%g %g C%g %g %g %g %g %g" fill="none" stroke="#7F8C96" stroke-width="1.2"/>' % (rx + 52, y + 50, rx + 76, y + 30, rx + 100, y + 40, rx + 96, y + 56))
+    s.append('<circle cx="%g" cy="%g" r="4" fill="%s" stroke="%s" stroke-width="1.5"/>' % (rx + 53, y + 50, TRIM, INK))  # line roller
+    s.append('<path d="M%g %g L%g %g" stroke="#5FA8D8" stroke-width="1.2"/>' % (rx + 53, y + 46, 330, y + 26))  # line to first guide
+    s.append('<circle cx="%g" cy="%g" r="6" fill="%s" stroke="%s" stroke-width="1.5"/>' % (rx + 4, y + 78, TRIM, INK))  # crank hub
+    s.append('<path d="M%g %g L%g %g" stroke="%s" stroke-width="5" stroke-linecap="round"/>' % (rx + 4, y + 78, rx - 34, y + 118, BODY))  # crank arm
+    s.append('<ellipse cx="%g" cy="%g" rx="7" ry="11" transform="rotate(-42 %g %g)" fill="#4A535C" stroke="%s" stroke-width="1.5"/>' % (rx - 38, y + 124, rx - 38, y + 124, INK))  # handle knob
+    s.append(label(rx, y + 10, 120, 175, 'Reel foot', 'end'))
     s.append(label(100, y, 90, 60, 'Handle', 'start'))
     s.append(label(212, y, 230, 60, 'Reel seat', 'start'))
     s.append(label(450, y + 26, 450, 60, 'Guides', 'start'))
     s.append(label(774, y + 6, 740, 60, 'Tip-top', 'end'))
-    s.append(label(rx + 50, y + 34, 360, 200, 'Bail: flip it open to cast', 'start'))
-    s.append(label(rx + 45, y + 70, 360, 228, 'Spool: holds the line', 'start'))
-    s.append(label(rx + 64, y + 57, 360, 256, 'Drag knob: lets a big fish pull line', 'start'))
-    s.append(label(rx - 50, y + 84, 90, 250, 'Reel handle', 'start'))
+    s.append(label(rx + 76, y + 38, 380, 170, 'Bail: flip it open to cast', 'start'))
+    s.append(label(rx + 75, y + 90, 380, 200, 'Spool: holds the line', 'start'))
+    s.append(label(rx + 105, y + 76, 380, 230, 'Drag knob: lets a big fish pull line', 'start'))
+    s.append(label(rx - 38, y + 124, 120, 250, 'Reel handle', 'end'))
     # other reels
     yy = 330
     s.append('<path d="M30 %gH770" stroke="#E2E6EA"/>' % (yy - 40))
@@ -110,7 +126,7 @@ def outfits():
     s.append('<path d="M%g %gH%g" stroke="%s" stroke-width="5"/>' % (x - 90, yy - 4, x + 90, DARK))
     s.append('<circle cx="%g" cy="%g" r="26" fill="#4A535C" stroke="%s" stroke-width="2"/><circle cx="%g" cy="%g" r="10" fill="#9AA5AE"/>' % (x - 40, yy + 26, INK, x - 40, yy + 26))
     s.append(text(x, yy + 64, 'Fly', 'middle', 16, True) + text(x, yy + 84, 'Below, at the very end.', 'middle', 14) + text(x, yy + 102, 'The heavy line does the cast.', 'middle', 14))
-    return svg(800, 446, 'A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, bail, spool, drag knob and reel handle. Below it, a spincast reel, a baitcasting reel and a fly reel.', ''.join(s))
+    return svg(800, 446, 'A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, reel foot, bail, spool, drag knob and reel handle. Below it, a spincast reel, a baitcasting reel and a fly reel.', ''.join(s))
 
 
 def main():

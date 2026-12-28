@@ -87,6 +87,37 @@
     if (kind === "popper") s += '<path d="M150 34Q140 18 90 20Q50 22 44 34Q50 46 90 48Q140 50 150 34Z" fill="#F2C14E" stroke="#8A6A20" stroke-width="2"/><ellipse cx="46" cy="34" rx="4" ry="11" fill="#C8453A"/><circle cx="60" cy="29" r="4" fill="#1B1F1D"/><path d="M10 38h30" stroke="#fff" stroke-width="3"/>' + hook(110, 48);
     return s + "</svg>";
   }
+  // ---------- tie an improved clinch knot, step by step ----------
+  function kpic(step) {
+    var B = "#2F6FA8", R = "#C8453A", D = "#33404A", s = '<svg viewBox="0 0 150 64" width="150" height="64" style="display:block;margin:0 0 6px" aria-hidden="true"><rect width="150" height="64" rx="6" fill="#F4F6F8"/>';
+    s += '<path d="M0 50 Q8 50 14 40" fill="none" stroke="' + D + '" stroke-width="4"/><circle cx="22" cy="32" r="8" fill="none" stroke="' + D + '" stroke-width="4"/>';
+    var tight = step >= 5, x0 = tight ? 34 : 42, gap = tight ? 4 : 9;
+    s += '<path d="M22 32 H146" stroke="' + B + '" stroke-width="3"/>';
+    if (step === 1) s += '<path d="M22 32 Q20 42 34 42 H112" fill="none" stroke="' + R + '" stroke-width="3"/>';
+    if (step >= 2) {
+      s += '<path d="M22 32 Q22 41 ' + x0 + ' 41" fill="none" stroke="' + R + '" stroke-width="3"/>';
+      for (var i = 0; i < 5; i++) s += '<ellipse cx="' + (x0 + i * gap) + '" cy="32" rx="' + (tight ? 2.4 : 3.5) + '" ry="9" fill="none" stroke="' + R + '" stroke-width="2.6"/>';
+      var end = x0 + 4 * gap + 4;
+      if (step === 2) s += '<path d="M' + end + ' 38 Q' + (end + 14) + ' 46 ' + (end + 26) + ' 52" fill="none" stroke="' + R + '" stroke-width="3"/>';
+      if (step === 3) s += '<path d="M' + end + ' 38 Q' + (end + 22) + ' 58 70 58 Q40 58 31 40 L31 28" fill="none" stroke="' + R + '" stroke-width="3"/>';
+      if (step === 4) s += '<path d="M' + end + ' 38 Q' + (end + 22) + ' 58 70 58 Q40 58 31 40 L31 26 Q44 10 80 12" fill="none" stroke="' + R + '" stroke-width="3"/>';
+      if (step === 5) s += '<path d="M30 26 Q34 14 52 14" fill="none" stroke="' + R + '" stroke-width="3"/><path d="M118 22 l14 10 -14 10" fill="none" stroke="' + D + '" stroke-width="2.5"/><path d="M60 10 q6 -6 10 0 q4 6 10 0" fill="none" stroke="#5FA8D8" stroke-width="2"/>';
+      if (step === 6) s += '<path d="M30 26 L34 22" stroke="' + R + '" stroke-width="3"/><path d="M40 12 l8 8 M48 12 l-8 8" stroke="' + D + '" stroke-width="2"/>';
+    }
+    return s + "</svg>";
+  }
+  SS.add("fi-clinch", SS.sequence({
+    title: "Tie an improved clinch knot", intro: "The blue line goes to the reel, and the red end is the tag end you tie with. Put the pictures in order, then tie it for real.",
+    steps: [
+      { t: kpic(1) + "Pass the line through the eye of the hook and pull about 6 inches through", why: "You need a long tag end to make the wraps." },
+      { t: kpic(2) + "Wrap the tag end around the standing line 5 times", why: "Five turns grip the line. Fewer can slip." },
+      { t: kpic(3) + "Bring the tag end back and push it through the small loop just above the eye", why: "This loop is right next to the eye, below the first wrap." },
+      { t: kpic(4) + "Then tuck the tag end through the big loop you just made", why: "That extra tuck is the “improved” part. It locks the knot." },
+      { t: kpic(5) + "Wet the knot, then pull the standing line so the wraps slide down snug", why: "Spit or water stops friction from heating and weakening the line." },
+      { t: kpic(6) + "Trim the tag end, leaving about 1/8 inch", why: "A short stub won't catch weeds, but leaves a little to spare." }
+    ]
+  }));
+
   SS.add("fi-lures", SS.match({
     title: "Name the lure", intro: "Match each lure to its name and how you'd fish it.", left: "Lure", right: "How to fish it", take: 6,
     pairs: [

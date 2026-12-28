@@ -554,6 +554,7 @@ fi-aid: aid water
 fi-hook: aid water
 fi-safe: water
 fi-gear: water tools
+fi-clinch: water tools
 fi-knots: water knots
 fi-lures: water nature
 fi-release: water nature
