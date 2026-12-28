@@ -245,6 +245,14 @@ def to_mesh():
             bpy.ops.object.convert(target='MESH')
 
 
+def refocus(target, ortho):
+    co = bpy.context.scene.camera
+    bpy.context.view_layer.update()
+    d = co.matrix_world.to_3x3() @ Vector((0, 0, 1))
+    co.location = Vector(target) + d * 40
+    co.data.ortho_scale = ortho
+
+
 def render(name):
     to_mesh()
     sc = bpy.context.scene
@@ -271,7 +279,7 @@ def reel_seat(x, y=0.0):
 
 
 # ---------------------------------------------------------------- reels
-def reel_spinning():
+def reel_spinning(close=False):
     scene_reset()
     rod_section(-4.5, 5.0)
     prim('cylinder', CORK(), loc=(-3.2, 0, 0), rot=(0, math.pi / 2, 0), vertices=32, radius=0.2, depth=2.4)
@@ -302,7 +310,9 @@ def reel_spinning():
     guide(3.0)
     guide(4.4, 0.12)
     setup((0.3, -0.8, 0), (0.25, 0.35, 1.0), 9.6, 720, 252)
-    render('reel-spinning')
+    if close:
+        refocus((0.2, -1.0, 0), 6.8)
+    render('reel-spinning' + ('-close' if close else ''))
 
 
 def guide(x, r=0.18):
@@ -313,7 +323,7 @@ def guide(x, r=0.18):
     g.data.materials.append(DARKSTEEL())
 
 
-def reel_spincast():
+def reel_spincast(close=False):
     scene_reset()
     rod_section(-4.5, 5.0)
     prim('cylinder', CORK(), loc=(-3.2, 0, 0), rot=(0, math.pi / 2, 0), vertices=32, radius=0.2, depth=2.4)
@@ -337,10 +347,12 @@ def reel_spincast():
     guide(3.0)
     guide(4.4, 0.12)
     setup((0.3, 0.35, 0), (0.25, 0.35, 1.0), 9.6, 720, 252)
-    render('reel-spincast')
+    if close:
+        refocus((-0.1, 0.3, 0), 6.6)
+    render('reel-spincast' + ('-close' if close else ''))
 
 
-def reel_baitcast():
+def reel_baitcast(close=False):
     scene_reset()
     rod_section(-4.5, 5.0)
     prim('cylinder', CORK(), loc=(-3.2, 0, 0), rot=(0, math.pi / 2, 0), vertices=32, radius=0.2, depth=2.4)
@@ -374,10 +386,12 @@ def reel_baitcast():
         g.rotation_euler = (0, math.pi / 2, 0)
         g.data.materials.append(DARKSTEEL())
     setup((0.3, 0.4, 0), (0.25, 0.4, 1.0), 9.6, 720, 252)
-    render('reel-baitcast')
+    if close:
+        refocus((-0.1, 0.35, 0), 6.6)
+    render('reel-baitcast' + ('-close' if close else ''))
 
 
-def reel_fly():
+def reel_fly(close=False):
     scene_reset()
     rod_section(-4.0, 5.0)
     prim('cylinder', CORK(), loc=(-2.4, 0, 0), rot=(0, math.pi / 2, 0), vertices=32, radius=0.2, depth=2.2)
@@ -401,7 +415,9 @@ def reel_fly():
     for x in (1.0, 3.0, 4.5):
         tube([(x - 0.12, -0.08, 0), (x, -0.32, 0), (x + 0.12, -0.08, 0)], 0.025, DARKSTEEL(), 'snake')
     setup((-0.3, -1.0, 0), (0.25, 0.35, 1.0), 10.6, 720, 252)
-    render('reel-fly')
+    if close:
+        refocus((-2.3, -1.05, 0), 7.0)
+    render('reel-fly' + ('-close' if close else ''))
 
 
 # ---------------------------------------------------------------- lures
@@ -608,6 +624,8 @@ SCENES = {
     'reel-spinning': reel_spinning, 'reel-spincast': reel_spincast, 'reel-baitcast': reel_baitcast, 'reel-fly': reel_fly,
     'lure-spinner': lure_spinner, 'lure-spoon': lure_spoon, 'lure-crank': lure_crank, 'lure-jig': lure_jig, 'lure-worm': lure_worm, 'lure-popper': lure_popper,
 }
+for r, f in [('reel-spinning', reel_spinning), ('reel-spincast', reel_spincast), ('reel-baitcast', reel_baitcast), ('reel-fly', reel_fly)]:
+    SCENES[r + '-close'] = (lambda f=f: f(True))
 for k in range(1, 7):
     SCENES['clinch-%d' % k] = (lambda k=k: knot(k))
 

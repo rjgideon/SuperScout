@@ -50,7 +50,7 @@
 
   // ---------- gear ----------
   var REEL_ALT = { spincast: "A closed, cone-shaped reel on top of the rod, with a button at the back", spinning: "An open reel hanging under the rod, with a wire bail over the spool", baitcast: "A low reel on top of the rod, with an open spool and a handle with two knobs", fly: "A wide, flat reel at the very end of the handle, under the rod" };
-  function reel(kind) { return pic("reel-" + kind, 200, 70, REEL_ALT[kind]); }
+  function reel(kind) { return pic("reel-" + kind + "-close", 200, 70, REEL_ALT[kind]); }
   SS.add("fi-gear", SS.match({
     title: "Name the outfit", intro: "Match each reel to its name and what it's good for.", left: "Reel", right: "Outfit", take: 4,
     pairs: [

@@ -61,7 +61,7 @@ Also: wear sunglasses and a hat, carry a first aid kit, and keep the bank clear 
 
 @item 2 | Fishing outfits
 @todo explain the difference between two types of fishing outfits; point out and identify the parts of several types of rods and reels; explain how and when each would be used; review how to care for this equipment.
-!html <figure class="fig"><img src="assets/fig/fishing-outfits.svg" alt="A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, bail, spool and drag knob; and small drawings of a spincast reel, a baitcasting reel and a fly reel" loading="lazy"><figcaption>Every rod has a handle, reel seat, guides and tip-top.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/fishing-outfits.svg" alt="A spinning rod and reel with its parts labeled: handle, reel seat, guides, tip-top, bail, spool and drag knob; and pictures of a spincast reel, a baitcasting reel and a fly reel" loading="lazy"><figcaption>Every rod has a handle, reel seat, guides and tip-top.</figcaption></figure>
 |Outfit|How it works|Good for|
 |Spincast|A closed reel on top of the rod. Push the button, cast, let go|The easiest to learn; light lures and bait|
 |Spinning|An open reel under the rod. Flip the bail, hold the line on a finger, cast|Light lures and bait, for nearly every fish|
