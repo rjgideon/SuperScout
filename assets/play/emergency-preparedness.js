@@ -615,7 +615,7 @@
         { t: "Wait in line to fill both gas cans", set: { g: 30, p: -5 }, say: "Forty minutes in line, but the cans are full. They ride home outside the cabin and live in the shed, away from the house." },
         { t: "Buy bottled water and food you can eat cold", set: { f: 25, g: -5 }, say: "The bread is gone, but you get water, peanut butter, fruit and tuna. One gallon per person per day adds up fast." },
         { t: "Knock on every door on the street and swap numbers", set: { n: 25 }, flag: "list", say: "Twelve doors, eleven numbers. You learn that Remy at number 9 uses an oxygen machine that plugs into the wall." }] },
-      { head: "Sunday, 11 PM", text: "A transformer pops blue, and the street goes dark. It’s 24°F outside and dropping in here.", choices: [
+      { head: "Sunday, 11 PM", text: "A transformer down the street blows up with a bright blue flash, and the street goes dark. It’s 24°F outside and dropping in here.", choices: [
         { t: "Everyone into one room with blankets, and shut the rest of the house", set: { w: -5, p: -5 }, say: "Four people and a dog in one room keep it bearable. The rest of the house gets cold." },
         { t: "Run the generator all night for the furnace fan", set: { w: 15, g: -30 }, say: "It sits outside, 25 feet from the house with the exhaust pointed away, and the carbon monoxide alarm is on. The house stays warm, and a third of your gas is gone." },
         { t: "Drive to Cousin Bea’s before the roads get worse", set: { w: 5, g: -15, f: 5, n: -10 }, say: "It takes an hour to go four miles past two sliding cars. Cousin Bea has heat until 6 AM, and then that power goes out too. You creep home at noon." }] },
