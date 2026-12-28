@@ -166,6 +166,18 @@ explorers-award-leadership: team
 explorers-award-values: faith world
 explorers-diamond: hiking camping
 explorers-camper: camping food
+explorers-caving: hiking nature
+explorers-climber: fitness safety
+explorers-communication: digital world
+explorers-content-creation: digital arts
+explorers-democracy: world
+explorers-fundraising: money world
+explorers-global-issues: world
+explorers-money-skills: money
+explorers-personal-safety: safety digital
+explorers-space: space science
+explorers-stem: science
+explorers-water-activities: water safety
 explorers-chef: food
 explorers-employability-skills: work
 explorers-exploration: maps hiking

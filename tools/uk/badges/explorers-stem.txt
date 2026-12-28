@@ -1,0 +1,53 @@
+@badge explorers-stem | S.T.E.M. | Three of five science and engineering challenges: turbines, engines, repair, camp energy and a renewable gadget.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="2"/><path d="M12 10V3.5a4 4 0 0 1 0 6.5M13.7 13l5.6 3.3a4 4 0 0 1-5.6-3.3M10.3 13l-5.6 3.3a4 4 0 0 0 5.6-3.3"/>
+@version Follows the Explorers S.T.E.M. Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Turbines, engines, repair cafés and solar power at camp.
+@official https://www.scouts.org.uk/explorers/activity-badges/stem/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Think about the safety of your experiment and of whoever uses what you make.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Gas turbines
+@todo research gas turbines in everyday life, such as in aircraft or power stations: how they're used, why they're efficient and what effects they have.
+**Discover** means to learn something new.
+- A gas turbine sucks in air, squeezes it, burns fuel in it, and the hot gas spins turbine blades. That can push a plane or turn a generator.
+!play uk-ex-stem-turbine
+@src Scouts: Explorers S.T.E.M. Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/stem/
+
+@item 2 | Experience: Look after an engine
+@todo examine an engine, name the main parts and what they do, see how they work together, and do a simple maintenance job like checking the oil or cleaning a filter.
+**Experience** means to try something out.
+- Only work on an engine that's off and cool, with an adult who knows it.
+@show
+- Do the maintenance job with an adult supervising.
+@src Scouts: Explorers S.T.E.M. Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/stem/
+
+@item 3 | Mobilise: Repair it
+@todo visit or start a community repair or upcycling project, help fix something, explain how repairing cuts waste, or get others involved.
+**Mobilise** means to bring other people together.
+- Repair cafés run in many towns, with volunteers fixing electricals, clothes and bikes.
+@src Scouts: Explorers S.T.E.M. Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/stem/
+
+@item 4 | Solve: Power a campsite
+@todo estimate how much energy a campsite needs for a night for lighting, cooking and charging, and decide whether batteries, solar panels or a generator would cover it.
+**Solve** means to fix a problem.
+- Energy in watt-hours = power in watts × hours of use.
+- Example: a 5 W lamp for 4 hours uses 20 Wh.
+!play uk-ex-stem-energy
+@src Scouts: Explorers S.T.E.M. Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/stem/
+@src Oak National Academy: energy in the home | https://www.thenational.academy/teachers/lessons/energy-in-the-home-dabp49
+
+@item 5 | Create: Renewable gadget
+@todo build a camp gadget powered by renewable energy, like a solar phone charger or a light run by a mini wind turbine.
+**Create** means to make something that didn’t exist before.
+- Use low-voltage kits, and never connect anything to mains power.
+@show
+- Build and test the gadget with an adult checking it.
+@src Scouts: Explorers S.T.E.M. Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/stem/

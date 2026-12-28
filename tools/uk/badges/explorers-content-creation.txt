@@ -1,0 +1,49 @@
+@badge explorers-content-creation | Content Creation | Three of five challenges about making content that's ethical, inclusive and makes a difference.
+@uksection explorers
+@icon <rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/>
+@version Follows the Explorers Content Creation Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative stem
+@card Algorithms, campaigns, captions and alt text, and storytelling.
+@official https://www.scouts.org.uk/explorers/activity-badges/content-creation/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Get permission before you film or photograph people, and don't post young people's names or faces without their say-so and a leader's.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: How content shapes us
+@todo explore how digital content shapes opinions, builds communities and drives change, including ethical storytelling, your responsibility to your audience, and how algorithms and adverts affect what people see.
+**Discover** means to learn something new.
+- Algorithms tend to show you more of what you already engage with.
+!play uk-ex-cc-ethic
+@src Scouts: Explorers Content Creation Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/content-creation/
+
+@item 2 | Experience: Make a difference
+@todo make content that aims to positively influence your community or raise awareness of an issue, and think about how your choices affect its impact and accessibility.
+**Experience** means to try something out.
+@show
+- Make and share the content, with your leader checking it first.
+@src Scouts: Explorers Content Creation Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/content-creation/
+
+@item 3 | Mobilise: A Scouts campaign
+@todo work with your District or County on a digital campaign for recruitment or community engagement.
+**Mobilise** means to bring other people together.
+@src Scouts: Explorers Content Creation Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/content-creation/
+
+@item 4 | Solve: Accessible content
+@todo find out how to make digital content inclusive and accessible, then teach others with a guide, workshop or explainer.
+**Solve** means to fix a problem.
+- **Alt text** describes an image for people using screen readers. Say what matters in the picture, briefly.
+- **Captions** let deaf and hard of hearing people follow videos, and help anyone watching with the sound off.
+- Use clear words, good colour contrast and don't rely on colour alone.
+!play uk-ex-cc-access
+@src Scouts: Explorers Content Creation Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/content-creation/
+@src GOV.UK: images and videos (alt text and captions) | https://www.gov.uk/guidance/how-to-publish-on-gov-uk/images-and-videos
+
+@item 5 | Create: Storytelling project
+@todo make a podcast, video series or blog that includes diverse voices from across Scouting and sparks conversation or change.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Content Creation Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/content-creation/

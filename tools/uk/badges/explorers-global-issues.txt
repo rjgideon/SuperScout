@@ -1,0 +1,50 @@
+@badge explorers-global-issues | Global Issues | Three of five challenges that link global issues to action in your community.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/>
+@version Follows the Explorers Global Issues Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Interviews, volunteering, a film night, a workshop and a shareable resource.
+@official https://www.scouts.org.uk/explorers/activity-badges/global-issues/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Global Issues](global-issues.html) guide covers the UN Sustainable Development Goals.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Another view
+@todo interview someone from a different country or background about a global issue affecting their community, and compare their view with yours.
+**Discover** means to learn something new.
+- Prepare open questions, and ask permission before recording.
+!play uk-ex-gi-int
+@src Scouts: Explorers Global Issues Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/global-issues/
+
+@item 2 | Experience: Volunteer
+@todo volunteer with a local group that supports people affected by poverty, displacement or climate change, and find out how its work links to global challenges.
+**Experience** means to try something out.
+@show
+- Volunteer with the group.
+@src Scouts: Explorers Global Issues Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/global-issues/
+
+@item 3 | Mobilise: Film night
+@todo organise a film screening or talk about a global issue you care about, and encourage people to take a small action afterwards.
+**Mobilise** means to bring other people together.
+- Check the film's age rating and that you're allowed to screen it.
+!play uk-ex-gi-film
+@src Scouts: Explorers Global Issues Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/global-issues/
+
+@item 4 | Solve: Skills workshop
+@todo design and run a community workshop that teaches a practical skill linked to a global issue, like upcycling to cut waste or basic first aid.
+**Solve** means to fix a problem.
+@show
+- Run the workshop.
+@src Scouts: Explorers Global Issues Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/global-issues/
+
+@item 5 | Create: Share it
+@todo make a digital resource, such as a podcast episode, infographic or short video, that informs people and is easy to share.
+**Create** means to make something that didn’t exist before.
+- Check your facts and name your sources.
+@src Scouts: Explorers Global Issues Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/global-issues/

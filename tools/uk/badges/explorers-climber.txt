@@ -1,0 +1,72 @@
+@badge explorers-climber | Climber | Two supervised climbing sessions, then three of five challenges from grades to gear checks.
+@uksection explorers
+@icon <path d="M7 21l3-7 4 2 3-6M10 14l-3-3 3-5 4 3"/><circle cx="14" cy="4.5" r="1.5"/>
+@version Follows the Explorers Climber Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Two climbing sessions plus history, grades, access and gear.
+@official https://www.scouts.org.uk/explorers/activity-badges/climber/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Climber](climber.html) guide covers climbing calls, knots and kit.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Every climbing session is led or supervised by someone with the right qualification.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | Two climbing sessions
+@todo take part in at least two climbing sessions, indoors or outdoors, each supervised by someone with the right qualification.
+- An indoor wall, a bouldering centre or a crag all count.
+- Use the session to practise the skills for whichever options you choose.
+@show
+- Climb at the two sessions with a qualified instructor.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Climbing history
+@todo find out about the history of climbing in the UK: how the sport, its kit and access to climbing areas have changed.
+**Discover** means to learn something new.
+- Ideas: early climbers on Lake District and Snowdonia crags, the arrival of indoor walls, climbing joining the Olympics, access agreements with landowners.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
+
+@item 2 | Experience: Two kinds of climbing
+@todo try two different types of climbing, such as bouldering, an indoor wall or outdoor climbing, and find out how each is graded.
+**Experience** means to try something out.
+|Type|Common UK grade|Example|
+|Bouldering|Font grades, or V grades|6A, or V3|
+|Indoor routes and sport climbing|French sport grades, lowercase|6a, then 6a+, then 6b|
+|Outdoor trad climbing|UK adjective plus a technical grade|Ask your instructor to explain it|
+!play uk-ex-climb-grade
+@show
+- Climb two types with a qualified instructor and log each climb with its grade.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
+@src BMC: indoor climbing grades explained | https://thebmc.co.uk/en/indoor-climbing-grades-explained
+
+@item 3 | Mobilise: Climbing for everyone
+@todo think about how to make climbing more accessible and encourage more people to try it, such as helping at a session for a younger section or working with a bouldering gym on access for visually impaired climbers.
+**Mobilise** means to bring other people together.
+- Ask the wall what they already offer and what gets in the way: cost, transport, confidence, kit.
+@show
+- Help at a session or work on an access idea with a climbing centre.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
+
+@item 4 | Solve: Safety kit
+@todo look at climbing safety kit, explain what each piece does and why kit fails when it's used wrongly, and show what to check to keep it safe.
+**Solve** means to fix a problem.
+- Helmet: fitted snugly and done up.
+- Harness: buckles done up as the maker says, waist belt above the hips, leg loops snug.
+- Rope: checked for cuts, fuzzy or stiff sections.
+- Belay device and screwgate karabiner: gate screwed shut.
+- Climbers often check each other before every climb: knots, harness, belay device.
+!play uk-ex-climb-check
+@show
+- Show your instructor the checks you make on each piece of kit before a climb.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/
+
+@item 5 | Create: A guidebook entry
+@todo write a guidebook entry for a climb you've done, with what other climbers would need to know.
+**Create** means to make something that didn’t exist before.
+- Include the name, grade, length, where it starts, the line it takes and anything to watch out for.
+@src Scouts: Explorers Climber Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/climber/

@@ -1,0 +1,50 @@
+@badge explorers-personal-safety | Personal Safety | Three of five challenges about risk, decisions and staying safe online and in person.
+@uksection explorers
+@icon <path d="M12 3l7.5 3v5.5c0 4.5-3 7.7-7.5 9.5-4.5-1.8-7.5-5-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/>
+@version Follows the Explorers Personal Safety Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Risk, decisions, frontline workers and a safety toolkit.
+@official https://www.scouts.org.uk/explorers/activity-badges/personal-safety/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@notice **If you're worried about something right now,** talk to an adult you trust. Childline is free on 0800 1111. In an emergency, call 999.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Risk and the teenage brain
+@todo compare how teenagers and adults think about risk, and look at how the teenage brain responds to risk, reward and pressure from friends.
+**Discover** means to learn something new.
+- The parts of the brain that weigh up consequences are still developing through the teenage years, while the pull of reward and of friends' opinions is strong. That's normal, and knowing it helps you plan.
+@src Scouts: Explorers Personal Safety Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/personal-safety/
+
+@item 2 | Experience: Manage the risk
+@todo plan how to manage risk for an activity or event young people do: spot hazards, judge how risky they are and balance safety with independence and fun.
+**Experience** means to try something out.
+- For each hazard: who could be hurt, how likely, how bad, and what you'll do to reduce it.
+@src Scouts: Explorers Personal Safety Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/personal-safety/
+
+@item 3 | Mobilise: Meet frontline workers
+@todo meet or shadow frontline workers, such as youth workers, paramedics, police or rail staff, and find out what incidents they see most and what advice they give young people.
+**Mobilise** means to bring other people together.
+- Ask your leader to set it up, and know who your contact is on the day.
+@src Scouts: Explorers Personal Safety Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/personal-safety/
+
+@item 4 | Solve: Decision tools
+@todo learn and practise tools like exit plans, ways of saying no, and knowing when to ask for help, using scenarios such as being offered a drink at a party, getting a risky message online, or a friend doing a dangerous dare.
+**Solve** means to fix a problem.
+- An exit plan is agreed in advance: a code word you text home, a lift you can call, a time to leave.
+- Saying no can be short: "No thanks, I'm good", then change the subject or leave.
+- Online: don't reply, screenshot, block, and tell an adult. You can report to CEOP if an adult is trying to contact you in a sexual way.
+!play uk-ex-ps-party
+!play uk-ex-ps-online
+@src Scouts: Explorers Personal Safety Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/personal-safety/
+
+@item 5 | Create: Safety toolkit
+@todo design a toolkit that helps other young people manage risk online and in person, such as check-in routines, trusted contact lists and tips for peer pressure.
+**Create** means to make something that didn’t exist before.
+- Pick a format that suits you: a comic strip, a short video or a simple app.
+@src Scouts: Explorers Personal Safety Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/personal-safety/

@@ -1,0 +1,64 @@
+@badge explorers-water-activities | Water Activities | Two supervised water sessions, then three of five challenges from journey planning to rescues.
+@uksection explorers
+@icon <path d="M3 17c2 0 2 1.5 4.5 1.5S9.5 17 12 17s2 1.5 4.5 1.5S19 17 21 17M5 14l7-9 7 9z"/>
+@version Follows the Explorers Water Activities Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Two water sessions, plus journeys, water quality and rescues.
+@official https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Water Activities](water-activities.html), [Paddle Sports](paddle-sports.html) and [Swimmer](swimmer.html) guides cover the basics.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. A qualified person must be with you for every water activity.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | Two water activities
+@todo take part in at least two activities on or in the water, each supervised by someone with the right qualification.
+- Canoeing, kayaking, paddleboarding, sailing, rafting, rowing and open water swimming all count.
+@show
+- Take part in the two activities with a qualified leader.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: A water story
+@todo research the history of a water activity, or someone inspiring in it. You could ask a local instructor how they got started.
+**Discover** means to learn something new.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+
+@item 2 | Experience: Plan a journey
+@todo plan a two to three hour journey for a water activity, then do it with a qualified person.
+**Experience** means to try something out.
+- Check the weather, wind, tides or river levels before you go.
+- Plan a start, finish, breaks and places to get off the water early.
+!play uk-ex-wat-plan
+@show
+- Do the journey with a qualified leader.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+
+@item 3 | Mobilise: Clean water
+@todo learn about water quality, find a local campaign and take part in something that supports it, like water testing, a river clean-up or raising awareness.
+**Mobilise** means to bring other people together.
+- Rivers Trusts and local groups often run clean-ups and citizen science testing.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+
+@item 4 | Solve: Rescues
+@todo think about what could go wrong on the water, practise rescue techniques and learn how to keep each other safe.
+**Solve** means to fix a problem.
+- Cold water shock: water below 15°C can make you gasp and breathe fast. It passes within a minute, so float first, then call for help or swim.
+- Reach or throw, don't go: help from the bank with a paddle or throw line rather than jumping in.
+!never go into the water to rescue someone unless you're trained and it's part of an organised practice.
+!play uk-ex-wat-cold
+@show
+- Practise rescues with a qualified instructor.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/
+@src RNLI: cold water shock | https://rnli.org/safety/know-the-risks/cold-water-shock
+
+@item 5 | Create: Design a craft
+@todo design a boat or piece of water kit, thinking about what it's made of, and build a model or full-size version to test on the water.
+**Create** means to make something that didn’t exist before.
+- Think about what floats, what's waterproof and what's stable.
+@src Scouts: Explorers Water Activities Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/water-activities/

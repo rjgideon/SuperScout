@@ -1,0 +1,64 @@
+@badge explorers-caving | Caving | One caving trip, then three of five challenges from how caves form to a prusik line.
+@uksection explorers
+@icon <path d="M3 20c0-8 4-14 9-14s9 6 9 14"/><path d="M9 20c0-3 1.5-5 3-5s3 2 3 5"/>
+@version Follows the Explorers Caving Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card A caving trip plus geology, responsibility and rope skills.
+@official https://www.scouts.org.uk/explorers/activity-badges/caving/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Caver](caver.html) guide covers caving kit and safety.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. A suitably qualified person leads every caving trip.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | A caving trip
+@todo take part in at least one caving trip, supervised by someone with the right qualification.
+- Your leader arranges this with a permit holder or an approved provider.
+@show
+- Go on the trip with a qualified leader.
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: How caves form
+@todo pick a cave system near you, or a famous one, and explain how it formed.
+**Discover** means to learn something new.
+- Most UK caves are in limestone. Rain picks up carbon dioxide and becomes a weak acid.
+- The acid slowly dissolves the limestone along cracks and layers, widening them into passages.
+- Streams sink underground and come out at springs. Older passages are left dry as water finds lower routes.
+!play uk-ex-cave-form
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+@src British Geological Survey: how caves form | https://www2.bgs.ac.uk/mendips/caveskarst/caveform.htm
+
+@item 2 | Experience: A caving trip
+@todo take part in a caving trip, run safely by a properly led group with the right qualifications or permits.
+**Experience** means to try something out.
+@show
+- Go on the trip and tell your leader what you saw and learned.
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+
+@item 3 | Mobilise: Responsible caving
+@todo research cave conservation, safety or access, and tell your group or others why responsible caving matters.
+**Mobilise** means to bring other people together.
+- Cave formations take thousands of years to grow and break with one touch. Look, don't touch.
+- Bats roost in some caves. Don't disturb them.
+!play uk-ex-cave-resp
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+
+@item 4 | Solve: Prusik line
+@todo learn how to set up a prusik line for vertical caving, try using it, and have an experienced, qualified person check your setup.
+**Solve** means to fix a problem.
+- Practise low down, such as from a tree at your HQ, with a qualified person checking every knot.
+@show
+- Set up and use the line with a qualified person checking it.
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+
+@item 5 | Create: Model cave
+@todo build a model that shows why a cave system formed, perhaps one you visited, and think about the techniques you'd need to explore it.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Caving Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/caving/
+@src British Geological Survey: how caves form | https://www2.bgs.ac.uk/mendips/caveskarst/caveform.htm

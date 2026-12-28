@@ -1,0 +1,52 @@
+@badge explorers-fundraising | Fundraising | Three of five challenges about how charities raise money, and raising some yourself.
+@uksection explorers
+@icon <path d="M12 20s-7-4.3-7-9.2A3.8 3.8 0 0 1 12 9a3.8 3.8 0 0 1 7 1.8C19 15.7 12 20 12 20z"/><path d="M12 3v3"/>
+@version Follows the Explorers Fundraising Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world skills
+@card Research a charity, help out, run an event and sell handmade items.
+@official https://www.scouts.org.uk/explorers/activity-badges/fundraising/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Fundraising](fundraising.html) guide covers planning a fundraiser.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Agree with an adult how you'll account for any money, and check whether you need extra insurance.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: How a charity raises money
+@todo research a charity, global or local, and how it fundraises.
+**Discover** means to learn something new.
+- Look at events, regular giving, shops, grants and Gift Aid.
+@src Scouts: Explorers Fundraising Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/fundraising/
+
+@item 2 | Experience: Help a charity
+@todo spend a few hours helping a local charity, and find out how it covers costs, organises events and solves problems.
+**Experience** means to try something out.
+@show
+- Spend the time helping.
+@src Scouts: Explorers Fundraising Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/fundraising/
+
+@item 3 | Mobilise: Run a fundraiser
+@todo organise, plan, budget and run a fundraiser, such as a coffee morning, quiz night or sponsored event, for a charity or a Scout trip.
+**Mobilise** means to bring other people together.
+- Agree with a responsible adult how the money is counted, recorded and banked.
+- Check whether you need extra insurance.
+- Food for sale needs allergen labels.
+!play uk-ex-fund-maths
+@show
+- Run the event with an adult overseeing the money.
+@src Scouts: Explorers Fundraising Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/fundraising/
+
+@item 4 | Solve: Charity problems
+@todo think about the problems charities face, whether a global charity has the same problems as a local one, and what solutions you could offer.
+**Solve** means to fix a problem.
+@src Scouts: Explorers Fundraising Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/fundraising/
+
+@item 5 | Create: Make and sell
+@todo make and sell simple handmade items like bracelets, cards or bakes, with the money going to charity, setting a budget and planning how you'll sell.
+**Create** means to make something that didn’t exist before.
+- You're responsible for making sure what you sell is safe.
+- Agree with an adult how you'll account for the money.
+@src Scouts: Explorers Fundraising Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/fundraising/

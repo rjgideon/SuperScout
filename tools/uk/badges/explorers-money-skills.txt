@@ -1,0 +1,50 @@
+@badge explorers-money-skills | Money Skills | Three of five challenges about how money works, managing it and helping others with it.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M14.5 8.5a3 3 0 0 0-5 1.5v6M8 13h5M8 16h7"/>
+@version Follows the Explorers Money Skills Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Budgets, saving, fair pay and teaching money skills.
+@official https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Money Skills](money-skills.html) guide covers bank accounts and spotting scams.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: How money works
+@todo learn how money works and what affects how people use it: spending habits, managing money, and whether pay differences between jobs are fair.
+**Discover** means to learn something new.
+- Think about interest, inflation (prices rising over time) and why some jobs pay more.
+@src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+
+@item 2 | Experience: Hands-on money
+@todo build money skills through hands-on activities like trading, budgeting and ways to grow money, focusing on good choices and their results.
+**Experience** means to try something out.
+- Savings accounts pay interest. Investments can grow faster but can also fall.
+@src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+
+@item 3 | Mobilise: Help others with money
+@todo do something that helps people with money, such as a fundraiser, a local project, helping others understand money, or learning how small loans help businesses here or abroad.
+**Mobilise** means to bring other people together.
+- Agree with an adult how any money will be handled and recorded.
+@src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+
+@item 4 | Solve: Plan for a goal
+@todo take on a challenge that builds money skills for the future, like budgeting for a holiday, saving for a goal or making a savings plan.
+**Solve** means to fix a problem.
+- Work out the total, the date, and how much to save each week.
+!play uk-ex-mon-goal
+@src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+@src MoneyHelper: budget planner | https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner
+
+@item 5 | Create: Teach it
+@todo make something, like art, music, a project or a game, that teaches others about money in a fun way.
+**Create** means to make something that didn’t exist before.
+- Include how to spot a scam: pressure to act fast, being asked to keep it secret, offers that sound too good.
+!play uk-ex-mon-scam
+@src Scouts: Explorers Money Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/money-skills/
+@src MoneyHelper: seven signs you're being scammed | https://www.moneyhelper.org.uk/en/blog/scams-and-fraud/seven-signs-youre-being-scammed

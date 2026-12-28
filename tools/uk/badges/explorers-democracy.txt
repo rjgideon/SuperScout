@@ -1,0 +1,49 @@
+@badge explorers-democracy | Democracy | Three of five challenges about how decisions are made and how young people can be heard.
+@uksection explorers
+@icon <path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/>
+@version Follows the Explorers Democracy Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card How democracy works and how young people can have a say.
+@official https://www.scouts.org.uk/explorers/activity-badges/democracy/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@notice **Votes at 16 edition.** You can base your activities on the Votes at 16 campaign. Scouts says this badge is about understanding how decisions are made, not about promoting a political party.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Democracy at home
+@todo learn the history of democracy in your country: how it works, people's rights, who can vote, how people have changed decisions, and how your area feeds into bigger decisions.
+**Discover** means to learn something new.
+- In Scotland and Wales, 16 and 17-year-olds can already vote in elections for their parliaments and local councils.
+- A Representation of the People Bill was published in 2026 that would bring votes at 16 to all UK elections. Check whether it has become law.
+!play uk-ex-dem-quiz
+!play uk-ex-dem-who
+@src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/
+@src GOV.UK: Representation of the People Bill, votes at 16 | https://www.gov.uk/government/publications/representation-of-the-people-bill-policy-summaries/votes-at-16
+
+@item 2 | Experience: Youth voice
+@todo go to, take part in, or meet people from a youth voice group, such as the UK Youth Parliament, a youth council or a council youth forum.
+**Experience** means to try something out.
+- Find out who's involved, how they represent young people, how they make decisions and what they've changed.
+@src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/
+
+@item 3 | Mobilise: Evidence for change
+@todo gather views from other young people on a local issue and share what you find with a decision-maker or youth voice group, like a councillor or your Member of Youth Parliament.
+**Mobilise** means to bring other people together.
+- Keep views anonymous unless people agree to be named.
+@src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/
+
+@item 4 | Solve: Be heard
+@todo come up with a way to improve how young people's voices are heard on issues that affect them, through a project, event or consultation.
+**Solve** means to fix a problem.
+@src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/
+
+@item 5 | Create: Explain it
+@todo design a simple way to help others understand democracy and why taking part matters, such as a video, podcast, artwork or online resource.
+**Create** means to make something that didn’t exist before.
+- Stay balanced: explain how it works rather than who to vote for.
+@src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/

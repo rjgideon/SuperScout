@@ -1,0 +1,51 @@
+@badge explorers-space | Space | Three of five space challenges, from growing plants without soil to dark skies.
+@uksection explorers
+@icon <circle cx="12" cy="12" r="4.5"/><path d="M3 15c3-1 14-6 18-9"/>
+@version Follows the Explorers Space Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem
+@card Space stories, growing without soil, dark skies and remote control.
+@official https://www.scouts.org.uk/explorers/activity-badges/space/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Space](space.html) guide covers the night sky and the planets.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: People and space
+@todo explore first-hand accounts from people who have worked in the space industry or seen its effects, such as someone who works in it or who watched the Moon landing on TV.
+**Discover** means to learn something new.
+- The UK has a growing space industry, building satellites and launch sites.
+@src Scouts: Explorers Space Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/space/
+
+@item 2 | Experience: Grow without soil
+@todo grow a plant without soil, and find out how and why things are grown in space.
+**Experience** means to try something out.
+- Try growing cress or lettuce in water with plant food, or on damp kitchen roll.
+- Astronauts on the International Space Station grow lettuce and other crops in a growing unit called Veggie, using small pillows of growing material instead of soil.
+!play uk-ex-space-grow
+@src Scouts: Explorers Space Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/space/
+@src NASA: growing plants in space | https://www.nasa.gov/content/growing-plants-in-space
+
+@item 3 | Mobilise: Dark skies
+@todo find out about light pollution and how it affects exploring space, then help a campaign near you.
+**Mobilise** means to bring other people together.
+- CPRE runs a yearly Star Count where people count stars in a set patch of sky. Fewer stars means more light pollution.
+- Easy fixes: shielded lights that point down, and switching off when not needed.
+!play uk-ex-space-light
+@src Scouts: Explorers Space Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/space/
+@src CPRE: Star Count | https://www.cpre.org.uk/starcount
+
+@item 4 | Solve: Control from afar
+@todo find out about satellites and rovers, practise controlling something from a distance, and learn why remote control is useful.
+**Solve** means to fix a problem.
+- Signals take time to travel. To Mars, a message can take several minutes each way, so rovers have to do some things on their own.
+@src Scouts: Explorers Space Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/space/
+
+@item 5 | Create: Show it off
+@todo showcase something about space that interests you, in photos, video, music or art.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Space Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/space/

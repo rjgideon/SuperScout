@@ -1,0 +1,50 @@
+@badge explorers-communication | Communication | Three of five communication challenges: your digital footprint, new languages, mental health, social media and a new way to talk.
+@uksection explorers
+@icon <path d="M4 5h11v8H9l-3.5 3v-3H4zM17.5 9H20v7.5h-1.5V19l-3-2.5H11"/>
+@version Follows the Explorers Communication Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills stem
+@card Digital footprints, sign language, mental health and new ways to communicate.
+@official https://www.scouts.org.uk/explorers/activity-badges/communication/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@notice **If you or a friend are struggling,** talk to someone you trust. Childline is free on 0800 1111, and Shout offers 24/7 text support: text SHOUT to 85258.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Your digital footprint
+@todo search for yourself online to see what someone could find, then work out how to make yourself safer. You don't need to share the results.
+**Discover** means to learn something new.
+- Check your privacy settings on each app.
+- Remove old posts or tags you're not happy with, and ask friends to remove ones of you.
+- You can ask websites to delete your personal data.
+!play uk-ex-com-foot
+@src Scouts: Explorers Communication Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/communication/
+@src ICO: your right to get your data deleted | https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted
+
+@item 2 | Experience: New ways to communicate
+@todo learn words or phrases in a new language or in sign language, or explore communicating without words.
+**Experience** means to try something out.
+- British Sign Language (BSL) is a language in its own right, with its own grammar.
+@src Scouts: Explorers Communication Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/communication/
+
+@item 3 | Mobilise: Talking about mental health
+@todo look at how charities talk about mental health, then make and share something that encourages people to open up.
+**Mobilise** means to bring other people together.
+- Look at how Mind, Young Minds or Shout phrase things: clear, kind, no judgement.
+!play uk-ex-com-mh
+@src Scouts: Explorers Communication Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/communication/
+
+@item 4 | Solve: Social media
+@todo research the issues around social media, weigh up different platforms, and suggest how your Unit could use them safely and well.
+**Solve** means to fix a problem.
+- Think about age limits, who can see posts, photos of young people, and kindness.
+@src Scouts: Explorers Communication Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/communication/
+
+@item 5 | Create: A new way to communicate
+@todo design a new way of communicating: a device like a radio, a Raspberry Pi project or a Morse machine, or a method for an activity, like signals on the water.
+**Create** means to make something that didn’t exist before.
+@src Scouts: Explorers Communication Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/communication/
