@@ -12,7 +12,7 @@
   }));
 
   SS.add('uk-bv-cyc-helmet', SS.quiz({
-    title: 'Is the helmet on right?', intro: 'Pick the right answer.', take: 'Level, snug, V straps under the ears, one or two fingers under the chin strap.',
+    title: 'Is the helmet on right?', intro: 'Pick the right answer.', note: 'Level, snug, V straps under the ears, one or two fingers under the chin strap.',
     qs: [
       { q: '<span class="pic">⛑️</span>Where should the helmet sit?', a: ['Level, just above my eyebrows', 'Tipped back on my head'], why: 'If your forehead shows, it isn\u2019t protected.' },
       { q: '<span class="pic">📏</span>How many fingers under the chin strap?', a: ['One or two', 'A whole hand'], why: 'Snug, but you can still yawn.' },

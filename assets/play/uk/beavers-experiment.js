@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   SS.add('uk-bv-sci-guess', SS.quiz({
-    title: 'What will happen?', intro: 'Make a guess, then see if you were right.', take: 'A guess before an experiment is called a prediction.',
+    title: 'What will happen?', intro: 'Make a guess, then see if you were right.', note: 'A guess before an experiment is called a prediction.',
     qs: [
       { q: '<span class="pic">🌈</span>You spin a disc coloured like a rainbow, fast', a: ['It looks white', 'It turns black'], why: 'White light is made of all the colours. Spinning blends them together.' },
       { q: '<span class="pic">🌋</span>You pour vinegar on bicarbonate of soda', a: ['It fizzes and bubbles', 'Nothing happens'], why: 'They make a gas called carbon dioxide. That\u2019s the fizz.' },

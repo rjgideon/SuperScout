@@ -29,7 +29,7 @@
   }));
 
   SS.add('uk-bv-expl-code', SS.quiz({
-    title: 'Explore kindly', intro: 'What should you do?', take: 'Respect everyone, protect nature, stay with your group.',
+    title: 'Explore kindly', intro: 'What should you do?', note: 'Respect everyone, protect nature, stay with your group.',
     qs: [
       { q: '<span class="pic">🚪</span>You go through a closed gate', a: ['Close it behind you', 'Leave it open'], why: 'Leave gates as you find them.' },
       { q: '<span class="pic">🍫</span>You finish your snack', a: ['Take the wrapper home', 'Drop it on the ground'], why: 'Take all your rubbish home.' },

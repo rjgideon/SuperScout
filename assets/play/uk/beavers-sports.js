@@ -3,7 +3,7 @@
   "use strict";
   SS.add('uk-bv-sport-team', SS.sort({
     title: 'Team or on your own?', intro: 'Tap whether you usually play it in a team.',
-    take: 'Team sports are for the Colony part. Any sport works for six weeks.',
+    note: 'Team sports are for the Colony part. Any sport works for six weeks.',
     bins: [{ id: 'team', label: '👕 Team sport' }, { id: 'solo', label: '⭐ Often on your own' }],
     cards: [
       { t: '<span class="pic">⚽</span>Football', bin: 'team', why: 'Football is played in teams.' },

@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   SS.add('uk-bv-cook-plate', SS.sort({
-    title: 'Fill a balanced plate', intro: 'Tap where each food goes.', take: 'Lots of fruit, veg and starchy food, plus some protein and dairy. Treats now and then.',
+    title: 'Fill a balanced plate', intro: 'Tap where each food goes.', note: 'Lots of fruit, veg and starchy food, plus some protein and dairy. Treats now and then.',
     bins: [{ id: 'veg', label: '🥦 Fruit and veg', hint: 'Lots, every day' }, { id: 'starch', label: '🍞 Starchy food', hint: 'For energy' }, { id: 'protein', label: '🥚 Protein', hint: 'Helps you grow' }, { id: 'dairy', label: '🥛 Dairy', hint: 'For your bones' }, { id: 'treat', label: '🍭 Now and then', hint: 'Small amounts' }],
     cards: [
       { t: '<span class="pic">🍎</span>Apple', bin: 'veg', why: 'Fruit and veg should be a big part of every day.' },
@@ -29,7 +29,7 @@
   }));
 
   SS.add('uk-bv-cook-safe', SS.quiz({
-    title: 'Safe or not safe?', intro: 'What should you do?', take: 'Hot and sharp things need a grown-up. Wipe spills straight away.',
+    title: 'Safe or not safe?', intro: 'What should you do?', note: 'Hot and sharp things need a grown-up. Wipe spills straight away.',
     qs: [
       { q: '<span class="pic">🍳</span>A pan on the hob is bubbling', a: ['Ask a grown-up to help', 'Grab the handle quickly'], why: 'Pans get very hot. A grown-up helps.' },
       { q: '<span class="pic">💦</span>You spill water on the floor', a: ['Wipe it up now', 'Leave it for later'], why: 'A wet floor can make someone slip.' },

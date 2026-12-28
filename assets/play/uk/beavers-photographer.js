@@ -3,7 +3,7 @@
   "use strict";
   SS.add('uk-bv-photo-tips', SS.sort({
     title: 'Good photo or not?', intro: 'Tap whether each one helps make a good photo.',
-    take: 'Hold still, good light, get close.',
+    note: 'Hold still, good light, get close.',
     bins: [{ id: 'good', label: '✅ Helps' }, { id: 'bad', label: '❌ Doesn\u2019t help' }],
     cards: [
       { t: '<span class="pic">📷</span>Hold the camera still', bin: 'good', why: 'A still camera makes a sharp photo.' },

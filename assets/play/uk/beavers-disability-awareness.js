@@ -23,7 +23,7 @@
   }));
 
   SS.add('uk-bv-dis-talk', SS.quiz({
-    title: 'Ways to communicate', intro: 'Pick the right answer.', take: 'BSL and ISL are full languages. Makaton uses signs, symbols and speech.',
+    title: 'Ways to communicate', intro: 'Pick the right answer.', note: 'BSL and ISL are full languages. Makaton uses signs, symbols and speech.',
     qs: [
       { q: '<span class="pic">🔤</span>Is British Sign Language a real language?', a: ['Yes, with its own grammar', 'No, it\u2019s just pointing'], why: 'BSL is a full language with its own grammar.' },
       { q: '<span class="pic">🎭</span>What does BSL use?', a: ['Hands, face and body', 'Only fingers'], why: 'Faces and bodies matter in BSL too.' },

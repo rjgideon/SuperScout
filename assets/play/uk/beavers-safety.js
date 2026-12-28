@@ -14,7 +14,7 @@
 
   SS.add('uk-bv-safe-home', SS.sort({
     title: 'Danger or safe?', intro: 'Tap whether each one could hurt someone.',
-    take: 'Spot it, then tell a grown-up.',
+    note: 'Spot it, then tell a grown-up.',
     bins: [{ id: 'danger', label: '⚠️ Danger' }, { id: 'safe', label: '✅ Safe' }],
     cards: [
       { t: '<span class="pic">🧱</span>Toys left on the stairs', bin: 'danger', why: 'Someone could trip and fall.' },

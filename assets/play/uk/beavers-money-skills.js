@@ -15,7 +15,7 @@
 
   SS.add('uk-bv-money-want', SS.sort({
     title: 'Want, need or share?', intro: 'Tap where each one goes.',
-    take: 'Needs come first. Wants are nice. Sharing helps others.',
+    note: 'Needs come first. Wants are nice. Sharing helps others.',
     bins: [{ id: 'need', label: '🏠 Need' }, { id: 'want', label: '🎁 Want' }, { id: 'share', label: '💝 Share or give' }],
     cards: [
       { t: '<span class="pic">🍎</span>Food', bin: 'need', why: 'Everyone needs food to grow and stay well.' },
