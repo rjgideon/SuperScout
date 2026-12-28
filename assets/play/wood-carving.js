@@ -18,11 +18,13 @@
     s += A.handAt(sk, 208, 242, -10, 0.32, { pose: "grip" });
     s += '<path d="M150 170H112" stroke="#C8453A" stroke-width="3" stroke-dasharray="6 5"/><path d="M106 170l11 -6v12z" fill="#C8453A"/>';
     // open pocketknife at the table edge, blade out
-    s += '<g transform="translate(360 280) rotate(-4)"><rect x="-50" y="-9" width="60" height="18" rx="9" fill="#8E2F2A" stroke="#4A2020" stroke-width="2"/><path d="M10 -6l50 2-48 8z" fill="#C9D2DA" stroke="#4A535C" stroke-width="2"/></g>';
+    s += '<g transform="translate(360 280) rotate(-4)"><rect x="-50" y="-9" width="60" height="18" rx="9" fill="#33404A" stroke="#1B1F1D" stroke-width="2"/><path d="M10 -6l50 2-48 8z" fill="#C9D2DA" stroke="#4A535C" stroke-width="2"/></g>';
     // knife prying a paint can lid
     s += '<circle cx="380" cy="70" r="40" fill="#B7BFC6" stroke="#4A535C" stroke-width="3"/><circle cx="380" cy="70" r="33" fill="#6F8FB0"/><g transform="translate(346 46) rotate(-40)"><rect x="-6" y="-48" width="12" height="40" rx="5" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -8h8v34h-8z" fill="#C9D2DA" stroke="#4A535C"/></g>';
     // rusty, chipped knife
-    s += '<g transform="translate(330 222) rotate(8)"><rect x="-56" y="-8" width="52" height="16" rx="6" fill="#A0673F" stroke="#4A3523" stroke-width="2"/><path d="M-4 -6h52l8 6-8 6h-52z" fill="#A9774A" stroke="#6A4A2A" stroke-width="2"/><path d="M14 6l4-4 4 4 4-4 4 4" stroke="#6A4A2A" stroke-width="2" fill="none"/><circle cx="6" cy="-1" r="3" fill="#8A4A20"/><circle cx="28" cy="0" r="2.5" fill="#8A4A20"/></g>';
+    s += '<g transform="translate(330 222) rotate(8)"><rect x="-56" y="-8" width="52" height="16" rx="6" fill="#C8453A" stroke="#7A2A22" stroke-width="2"/><circle cx="-44" cy="0" r="2" fill="#E9EEF2"/><circle cx="-16" cy="0" r="2" fill="#E9EEF2"/>' +
+      '<path d="M-4 -6H48L58 0L52 6L46 3L42 6L36 2L30 6L24 3L18 6H-4Z" fill="#B8C0C6" stroke="#4A535C" stroke-width="2" stroke-linejoin="round"/>' +
+      '<path d="M2 -5q6 3 12 0q4 4 10 1v5q-8 3 -14 0q-4 2 -8 -1z" fill="#B5652A" opacity=".9"/><path d="M30 -4q6 2 10 -1q2 4 6 3l-2 5q-6 0 -10 -2z" fill="#9A4E1E" opacity=".9"/><circle cx="20" cy="3" r="2" fill="#B5652A"/><circle cx="44" cy="2" r="1.6" fill="#9A4E1E"/></g>';
     // safe things: bench hook with block, sharpening stone in a cradle, strop, thumb guard, glasses
     s += '<rect x="30" y="30" width="150" height="70" fill="#C9A06A" stroke="#6A4A2A" stroke-width="2"/><rect x="30" y="30" width="12" height="70" fill="#8A5A3B"/><rect x="60" y="44" width="60" height="40" rx="4" fill="#E9CFA0" stroke="#B98E55" stroke-width="2"/>';
     s += '<rect x="220" y="40" width="80" height="34" rx="4" fill="#5E7A5A" stroke="#2F3F2D" stroke-width="2"/><rect x="230" y="46" width="60" height="22" rx="3" fill="#7F8C96"/>';
