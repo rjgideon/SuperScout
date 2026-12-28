@@ -254,9 +254,9 @@ A **bruise** is blood leaking under unbroken skin. A new one often looks red or 
 3. Slip off rings, watches and tight clothes before it swells, unless they're stuck to the skin.
 4. Cover it loosely with a clean, dry, non-stick dressing. If the burn is big, keep the rest of the person warm.
 !never put ice, butter, toothpaste or petroleum jelly on a fresh burn, and never pop blisters.
-!911 for a deep burn (stiff, leathery or waxy, and it may not hurt), a large one, or one on the face, airway, hands, feet, a joint or the groin. Any burn with blisters or bigger than your palm needs medical care.
+!911 for every chemical or electrical burn, a deep burn (stiff, leathery or waxy, and it may not hurt), a large one, or one on the face, airway, hands, feet, a joint or the groin. Any burn with blisters or bigger than your palm needs medical care.
 **The other three**
-- **Chemical (3c):** gloves on. Brush off dry powder first, then take off wet clothes and flush with lots of cool running water for at least 15 to 20 minutes. In an eye, keep flushing until help takes over. Call 911 for a large or deep one, or one on the eyes, face, hands, feet or groin. Poison Help is 1-800-222-1222.
+- **Chemical (3c):** **call 911 for every one,** even a small one. Gloves on. Brush off dry powder first, then take off wet clothes and flush with lots of cool running water for at least 15 to 20 minutes. In an eye, keep flushing until help takes over. Poison Help, 1-800-222-1222, can tell you about the product.
 - **Electrical (3d):** **turn off the power before you touch them.** Call 911. Check breathing and be ready for CPR. Cool the burn at least 15 minutes. Everyone who gets a shock should be checked by a doctor.
 - **Sunburn (3e):** get out of the sun. Cool cloths or a cool shower, aloe or plain lotion, extra water. Get care for big blisters, fever, chills or confusion.
 
@@ -267,7 +267,7 @@ A **bruise** is blood leaking under unbroken skin. A new one often looks red or 
 |Chemical (3c)|Pain or stinging, blisters, or a patch that looks or feels different from the skin around it (red on lighter skin, darker on darker skin). It can keep getting worse for hours|Read labels, wear gloves and goggles, never mix cleaners|
 |Electrical (3d)|A small mark on the skin with bigger damage inside; there may be two marks, a stopped heart or broken bones|Dry hands, whole cords, covered outlets, distance from power lines, indoors at the first thunder|
 |Sunburn (3e)|Hot, tight, tender skin a few hours later; later, peeling or blisters. Lighter skin turns pink or red. Darker skin burns too, but you may not see it until it peels or blisters|Shade from 10 a.m. to 2 p.m., when the sun is strongest, hat, long sleeves, broad-spectrum sunscreen SPF 30 or higher every two hours and after swimming|
-**Sources differ on chemical burns.** The Red Cross says to rinse at least 15 minutes, and treats every chemical burn as an emergency. Mayo Clinic says at least 20 minutes, and 911 for a large or deep one, or one on places such as the hands, feet, face or groin. If you aren't sure, call.
+**Why 911 for every chemical burn?** The Red Cross treats every one as an emergency, and this guide follows the Red Cross. You may see a narrower rule from Mayo Clinic, which names large or deep ones and places such as the hands, feet, face or groin. For the rinse, the Red Cross says at least 15 minutes, and Mayo Clinic says at least 20.
 
 !html <figure class="fig"><img src="assets/fig/fam-burns.svg" alt="Cross-sections of skin with three burn depths. Superficial: hot, dry and sore, top layer only. Partial thickness: blisters, wet and very painful, into the second layer. Full thickness: leathery or waxy, may look white, brown or black, goes through both layers, and may not hurt" loading="lazy"><figcaption>These used to be called first-, second- and third-degree burns. Go by pain, blisters and how the skin feels. A mild burn that looks red on lighter skin may hardly change the color of darker skin.</figcaption></figure>
 @q A camp cook puts butter on a burned palm "to soothe it." What do you tell them, kindly?
