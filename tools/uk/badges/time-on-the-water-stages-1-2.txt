@@ -50,5 +50,5 @@
 @src RNLI: float to live | https://rnli.org/float
 
 @after
-- The badge goes on with more stages for 5, 10, 15, 20, 35, 50, 75 and 100 sessions: see the [official badge page](https://www.scouts.org.uk/staged-badges/time-on-the-water/).
+- The badge goes on with more stages for 5, 10, 15, 20, 35, 50, 75 and 100 sessions: see our [Time on the Water guide for 5 to 100 sessions](time-on-the-water.html) and the [official badge page](https://www.scouts.org.uk/staged-badges/time-on-the-water/).
 - Ready for more? Try [Nautical Skills stages 1 and 2](nautical-skills-stages-1-2.html), [Sailing stages 1 and 2](sailing-stages-1-2.html) or [Paddle Sports stages 1 to 3](paddle-sports.html).

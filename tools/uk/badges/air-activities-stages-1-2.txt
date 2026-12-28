@@ -121,4 +121,4 @@
 @src NATO: the phonetic alphabet | https://www.nato.int/cps/en/natohq/declassified_136216.htm
 
 @after
-Ready for more? Stages 3 to 5 are on the [official Air Activities page](https://www.scouts.org.uk/staged-badges/air-activities/).
+Ready for more? Try [Air Activities stages 3 and 4](air-activities.html). Stage 5 and the exact wording of every stage are on the [official Air Activities page](https://www.scouts.org.uk/staged-badges/air-activities/).

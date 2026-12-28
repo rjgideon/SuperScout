@@ -138,4 +138,4 @@
 @src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
 
 @after
-Ready for more? Stages 3 and 4 are on the [official Snowsports page](https://www.scouts.org.uk/staged-badges/snowsports/).
+Ready for more? Try [Snowsports stages 3 and 4](snowsports.html), and check the [official Snowsports page](https://www.scouts.org.uk/staged-badges/snowsports/) for the exact wording.

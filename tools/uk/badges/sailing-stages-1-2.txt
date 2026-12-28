@@ -124,4 +124,4 @@
 
 @after
 - Learn about water safety with the RNLI: [RNLI educational visits](https://rnli.org/youth-education/educational-visits)
-- Ready for more? Try [Nautical Skills stages 1 and 2](nautical-skills-stages-1-2.html) or [Paddle Sports stages 1 to 3](paddle-sports.html).
+- Ready for more? Try [Sailing stages 3 and 4](sailing.html), [Nautical Skills stages 1 and 2](nautical-skills-stages-1-2.html) or [Paddle Sports stages 1 to 3](paddle-sports.html).
