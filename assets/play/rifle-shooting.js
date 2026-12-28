@@ -28,11 +28,11 @@
   // ---------- a friend asks ----------
   function room(o) {
     var s = '<svg viewBox="0 0 480 240" role="img" aria-label="' + o.d + '"><rect width="480" height="240" fill="#EADFCB"/><path d="M0 190H480V240H0z" fill="#B48A5E"/>';
-    s += '<rect x="330" y="60" width="110" height="130" rx="4" fill="' + (o.closet ? "#7A5A3A" : "#8C6A48") + '" stroke="#4A3523" stroke-width="3"/><path d="M385 60V190" stroke="#4A3523" stroke-width="2"/><circle cx="378" cy="128" r="4" fill="#E8C66A"/><circle cx="392" cy="128" r="4" fill="#E8C66A"/>';
+    if (!o.drawer) s += '<rect x="330" y="60" width="110" height="130" rx="4" fill="#8C6A48" stroke="#4A3523" stroke-width="3"/><path d="M385 60V190" stroke="#4A3523" stroke-width="2"/><circle cx="378" cy="128" r="4" fill="#E8C66A"/><circle cx="392" cy="128" r="4" fill="#E8C66A"/>';
     if (o.lock) s += '<rect x="372" y="138" width="26" height="22" rx="4" fill="#4A535C"/><path d="M378 138v-8a7 7 0 0 1 14 0v8" stroke="#4A535C" stroke-width="4" fill="none"/>';
     if (o.drawer) s += '<rect x="40" y="150" width="140" height="40" fill="#8C6A48" stroke="#4A3523" stroke-width="3"/><rect x="52" y="140" width="116" height="22" fill="#A98057" stroke="#4A3523" stroke-width="2"/><path d="M80 146h50l8 6h-56z" fill="#2B3238"/>';
-    s += A.doll(o.drawer ? 230 : 120, 214, A.who(0, { k: 0.4, shirt: "#2F6B50", pants: "#33404A", weight: 0, mood: o.you || "ok" }));
-    s += A.doll(o.drawer ? 300 : 230, 214, A.who(3, { k: 0.4, shirt: "#C8453A", pants: "#17406B", weight: 0, mood: o.friend || "ok" }));
+    s += A.doll(o.drawer ? 270 : 110, 232, A.who(0, { k: 0.85, shirt: "#2F6B50", pants: "#33404A", weight: 0, mood: o.you || "ok" }));
+    s += A.doll(o.drawer ? 390 : 240, 232, A.who(3, { k: 0.85, shirt: "#C8453A", pants: "#17406B", weight: 0, mood: o.friend || "ok" }));
     if (o.say) s += '<rect x="150" y="14" width="300" height="40" rx="14" fill="#fff" stroke="#1B1F1D" stroke-width="2"/><text x="300" y="40" font-family="Arial" font-size="15" text-anchor="middle" fill="#1B1F1D">' + o.say + "</text>";
     return s + "</svg>";
   }
@@ -103,7 +103,7 @@
     var s = '<svg viewBox="0 0 480 220" role="img" aria-label="' + (o.d || "A rifle range firing line with shooters at benches and targets far downrange") + '"><rect width="480" height="220" fill="#DCEBF5"/><path d="M0 70H480V220H0z" fill="#B9C9A0"/><path d="M0 60h480v14H0z" fill="#8A7A5A"/>';
     [80, 200, 320, 440].forEach(function (x) { s += '<rect x="' + (x - 14) + '" y="30" width="28" height="30" fill="#fff" stroke="#4A535C"/><circle cx="' + x + '" cy="45" r="8" fill="none" stroke="#1B1F1D" stroke-width="2"/><circle cx="' + x + '" cy="45" r="3" fill="#1B1F1D"/>'; });
     s += '<path d="M0 166H480" stroke="#C8453A" stroke-width="4"/>';
-    [110, 240, 370].forEach(function (x, i) { s += '<rect x="' + (x - 40) + '" y="150" width="80" height="12" fill="#8C6A48"/>' + A.doll(x, 216, A.who(i + 4, { k: 0.3, view: "back", shirt: ["#2F6B50", "#5B3A8E", "#B4531A"][i], pants: "#33404A", weight: 0 })); });
+    [110, 240, 370].forEach(function (x, i) { s += '<rect x="' + (x - 40) + '" y="150" width="80" height="12" fill="#8C6A48"/><path d="M' + (x + 14) + ' 152v-34" stroke="#2B3238" stroke-width="3"/><path d="M' + (x + 11) + ' 156l1 -16h5l1 16z" fill="#A0673F" stroke="#4A3523"/>' + A.doll(x, 220, A.who(i + 4, { k: 0.45, view: "back", shirt: ["#2F6B50", "#5B3A8E", "#B4531A"][i], pants: "#33404A", weight: 0 })); });
     if (o.walker) s += A.doll(300, 118, A.who(8, { k: 0.18, shirt: "#C8453A", pants: "#17406B", weight: 0 }));
     if (o.say) s += '<rect x="12" y="84" width="' + (16 + o.say.length * 8.2) + '" height="34" rx="12" fill="#fff" stroke="#1B1F1D" stroke-width="2"/><text x="20" y="106" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">' + o.say + "</text>";
     return s + "</svg>";
