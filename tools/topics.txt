@@ -533,3 +533,10 @@ rs-picture: sports
 rs-range: sports
 rs-line: sports emergency
 rs-sight: sports
+# Wood Carving
+wc-bench: crafts tools
+wc-aid: aid crafts
+wc-tools: crafts tools
+wc-cuts: crafts tools
+wc-sharp: crafts tools
+wc-wood: crafts nature

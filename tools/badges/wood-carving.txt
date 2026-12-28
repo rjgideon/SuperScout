@@ -1,0 +1,115 @@
+@badge wood-carving | Wood Carving | Carving safety and first aid, the Totin' Chip, five carving tools and how to sharpen them, the basic cuts, choosing wood, and your first carvings.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors life
+@card Clear the hazards off a carving table, match five tools to their jobs and pick the right wood for your first neckerchief slide.
+@official https://www.scouting.org/merit-badges/wood-carving/
+@notice Checked December 28, 2026 against Scouting America's Wood Carving page and Scoutmaster Bucky's copy of the requirements, which agree, and the 2025 printing of the Wood Carving pamphlet. Carve only with an adult who knows the tools, and only after you've earned your Totin' Chip.
+@intro A block of wood and a sharp knife can become a neckerchief slide, a bird, a spoon or a walking stick. Wood carving is slow and quiet, and it rewards patience more than strength. You'll learn to carve safely first, then the tools, the cuts and the woods, and finish with two projects of your own. Carve in short sessions: hands tire quickly, and tired hands slip.
+
+@section 1 | Hazards and first aid | What can go wrong, and what to do.
+
+@item 1a | Hazards
+@todo explain to your counselor the hazards you are most likely to encounter while wood carving, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.
+|Hazard|Prevent it|
+|A slipping blade|Keep tools sharp, so you never force a cut. Take small, controlled strokes, and brace your hands on the table, not in the air|
+|Cutting toward your hand or body|Know where the blade will go if it slips, and keep every part of you out of that path. A thumb guard or carving glove helps for paring cuts|
+|Carving in your lap|Carve at a sturdy table with good light. Your legs have big blood vessels|
+|Someone bumps you|Leave room around you, and never pass a knife across other people|
+|Chips flying toward your eyes|Keep your face back from the work; wear safety glasses when using a mallet|
+|Tired hands|Stop after about 20 minutes and rest them|
+!play wc-bench
+@src Scouting America: Wood Carving merit badge pamphlet, 2025 printing (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/wood-carving/wood-carving-pamphlet.pdf
+
+@item 1b | First aid
+@todo show that you know first aid for injuries that could occur while wood carving, including minor cuts, scratches and splinters.
+- **Minor cut:** press with a clean cloth until it stops bleeding, rinse with clean water, put on antibiotic ointment if there are no allergies, and cover it. A deep cut, one that won't stop bleeding or a cut on the face needs medical care.
+- **Scratch:** wash with soap and water and cover it if it might get dirty.
+- **Splinter:** wash, then pull it out with clean tweezers along the direction it went in. Leave a deep one, or one near the eye, for a professional.
+!play wc-aid
+@src Mayo Clinic: cuts and scrapes, first aid | https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711
+@show
+- Show your counselor how you'd care for a cut, a scratch and a splinter, using a first aid kit.
+
+@section 2 | Safety | Totin' Chip and the carving checklist.
+
+@item 2a | Totin' Chip
+@todo earn the Totin' Chip recognition.
+The Totin' Chip shows you know the rules for knives, axes and saws and agree to follow them. Your troop leaders teach it and sign your card. If you already have it, you've done this part.
+
+@item 2b | Safety Checklist for Carving
+@todo discuss with your counselor the Safety Checklist for Carving.
+The pamphlet groups the checklist into five parts:
+- **Personal maturity:** carve at home only with a parent's or guardian's okay. No horseplay with knives, and never take one to school.
+- **Caring for tools:** keep them sharp and free of rust, store them away from small children, and never use a knife as a screwdriver or pry bar.
+- **Your work space:** a sturdy table and chair, good light, a clamp or bench hook to hold the work, and room so nobody bumps you.
+- **Handling knives:** never pass a knife across people, never carve in your lap or near your face, take small strokes, never force a cut, and keep your elbows on the table.
+- **Good choices:** pick a suitable wood and start with simple projects.
+> The pamphlet's rule: **sharp is safe; dull is dangerous.** A dull blade needs force, and force is what makes blades slip.
+
+@section 3 | Tools and sharpening | What each tool does, and keeping it sharp.
+
+@item 3a | Five carving tools
+@todo explain the care and use of five types of carving tools.
+!html <figure class="fig"><img src="assets/fig/carving-tools.svg" alt="Five carving tools: a whittling pocketknife, a straight carving knife, a V-tool, a straight gouge and a chip carving knife, with the shape of cut each makes" loading="lazy"><figcaption>Start with one good knife. Add gouges and a V-tool when a project needs them.</figcaption></figure>
+|Tool|Use it for|
+|Whittling pocketknife|General carving. The main blade does most of the work; smaller blades reach tight spots|
+|Straight carving knife|A fixed blade that doesn't fold, for shaping and roughing out|
+|V-tool|Grooves shaped like a V: outlines, hair, feathers and lettering|
+|Straight gouge|A curved blade that scoops out wood: hollows, backgrounds and rounded shapes|
+|Chip carving knife|A short, stiff blade for the triangle cuts of chip carving|
+**Care:** wipe tools clean and dry after use, oil the blades now and then against rust, and store them so the edges don't touch each other, in a tool roll or a block with slots. Close a folding knife before you set it down.
+!play wc-tools
+
+@item 3b | Sharpening
+@todo explain the care and use of several sharpening devices, then demonstrate them.
+- **Sharpening stones:** silicon carbide, aluminum oxide, Arkansas stones, water stones, ceramic or diamond. Most use oil or water to carry away the metal. Go from a coarse stone to a fine one.
+- **Slipstick:** a flat stick with fine abrasive paper or leather glued on, used like a stone.
+- **Strop:** a strip of leather, often with polishing compound, for the final edge. It takes off the tiny burr the stone leaves.
+Hold the stone in a clamp or cradle, keep the blade almost flat on it, and push the edge forward as if slicing a thin layer off the stone. On the strop, pull the blade the other way, spine first, so the edge trails.
+!play wc-sharp
+@show
+- Sharpen a knife on a stone and finish it on a strop, with your counselor watching.
+
+@section 4 | The cuts | Four cuts on scrap wood.
+
+@item 4 | Basic cuts
+@todo on a scrap piece of wood or on a current project, demonstrate (a) a paring cut, (b) a basic cut and push cut, (c) a V cut and (d) a stop cut or score line.
+|Cut|How|
+|Paring cut|Small, controlled cuts drawn toward you, like peeling an apple, with your thumb safely below the work. Use it where other cuts can't reach|
+|Basic cut and push cut|The basic cut slices away from you. In the push cut, the thumb of your other hand presses on the back of the blade to steer and power it|
+|V cut|Two angled cuts that meet at the bottom, lifting out a wedge. With a knife it takes three cuts; a V-tool does it in one pass|
+|Stop cut or score line|A straight cut into the wood, at about a right angle, so the next cut stops there and doesn't split past it. A score line is a stop cut that outlines a design|
+!play wc-cuts
+@show
+- Make each cut on scrap wood for your counselor.
+!never Never carve toward your other hand, your lap or your face.
+
+@section 5 | Wood | Why one wood beats another for a job.
+
+@item 5 | Choosing wood
+@todo explain to your counselor the importance of wood selection for different projects, and the reasons you chose the wood for your projects in requirements 6 and 7.
+- **Basswood:** soft, even and straight-grained, the pamphlet's top pick for beginners. Pale, so it's often painted.
+- **Eastern white pine** and other soft pines: creamy, straight-grained and cheap.
+- **Butternut:** soft and yellowish, with a pretty grain, but it can tear if you overcut.
+- **Black cherry:** carves well with a fine, even texture, and polishes to a rich red-brown.
+- **Walnut and mahogany:** beautiful when finished, but harder or costlier. Save them for later.
+- **Oak:** hard and open-grained. Not for beginners.
+Choose seasoned (dry) wood with straight grain and few knots. Green wood is easier to cut but can crack as it dries.
+@src Scouting America: Wood Carving merit badge pamphlet, 2025 printing (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/wood-carving/wood-carving-pamphlet.pdf
+!play wc-wood
+
+@section 6 | Projects | One in the round, one in relief or chip carving.
+
+@item 6 | Carving in the round
+@todo plan your own project or select a project from the merit badge pamphlet, then complete a simple carving in the round.
+**In the round** means the carving can be seen from every side: a neckerchief slide shaped like an animal, a small figure or a walking stick handle. Draw the shape on two sides of the block, saw off the big waste if you can, then rough out with the knife and refine.
+@show
+- Carve your project and bring it to your counselor, with the sketches you started from.
+
+@item 7 | Relief or chip carving
+@todo complete a simple low-relief or chip-carving project.
+**Low relief** raises a design slightly above a flat background: score the outline, then carve the background down around it. **Chip carving** decorates a flat surface with patterns of small triangles and other shapes, each lifted out with a few cuts of a chip knife.
+@show
+- Make your relief or chip-carving project and show it to your counselor.
