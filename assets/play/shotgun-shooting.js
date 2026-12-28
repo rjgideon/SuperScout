@@ -122,6 +122,7 @@
     s += '<rect x="150" y="196" width="180" height="10" fill="#D9D2C0"/>';
     if (o.clay) s += '<ellipse cx="320" cy="70" rx="12" ry="4" fill="#E8743B" stroke="#7A3A18" stroke-width="1.5"/>';
     s += A.doll(240, 214, A.who(2, { k: 0.55, view: "back", shirt: "#2F6B50", pants: "#33404A", weight: 0 }));
+    s += '<path d="M250 152L300 102" stroke="#2B3238" stroke-width="5" stroke-linecap="round"/><path d="M258 144L274 128" stroke="#8A5A36" stroke-width="8" stroke-linecap="round"/>';
     s += A.doll(380, 214, A.who(6, { k: 0.5, shirt: "#C8453A", pants: "#17406B", weight: 0, mood: o.coach || "talk" }));
     if (o.say) s += '<rect x="12" y="14" width="' + (16 + o.say.length * 8.2) + '" height="34" rx="12" fill="#fff" stroke="#1B1F1D" stroke-width="2"/><text x="20" y="36" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">' + o.say + "</text>";
     return s + "</svg>";

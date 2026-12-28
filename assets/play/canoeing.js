@@ -121,6 +121,7 @@
     var bits = [];
     if (m.fwd > 0.6) bits.push("moves ahead"); else if (m.fwd < -0.6) bits.push("slows and moves backward");
     if (m.turn > 0.6) bits.push("turns right"); else if (m.turn < -0.6) bits.push("turns left");
+    else if (m.turn > 0.2) bits.push("drifts right"); else if (m.turn < -0.2) bits.push("drifts left");
     if (m.side > 1.2 && m.turn < 1.2) bits.push("slides to the right"); else if (m.side < -1.2 && m.turn > -1.2) bits.push("slides to the left");
     if (!bits.length) return "The strokes cancel out, and the canoe barely moves.";
     return "The canoe " + bits.join(" and ") + ".";
