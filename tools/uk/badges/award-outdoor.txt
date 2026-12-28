@@ -64,14 +64,16 @@ Our [Camper](camper.html) guide has the full steps.
 @src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
 @src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
 
-@section 5 | The Countryside Code | Respect, protect, enjoy.
+@section 5 | The Countryside Code | Respect, protect, enjoy, and know the signs.
 
 @item 5 | Understand the three points and act on them
 @todo understand the three main points of the Countryside Code, and show what you do to follow it.
+The award asks about the three main points. The current code also has a fourth part on the signs and symbols you see in the countryside, so it's in the table too.
 |Point|What it means for you|
 |Respect everyone|Be considerate to others, leave gates as you find them, stay on marked paths|
 |Protect the environment|Take your litter home, only have fires or barbecues where signs allow, don't disturb wildlife|
 |Enjoy the outdoors|Check your route, the weather and local conditions, plan ahead, and tell someone where you're going|
+|Know the signs and symbols|Read the waymark arrows on posts and stiles: yellow for a footpath, blue for a bridleway, purple for a restricted byway, red for a byway open to all traffic. An acorn marks a National Trail, and a round brown symbol marks Open Access land|
 !play uk-sa-out-code
 @show
 - On a walk or at camp, show your leader how you follow each of the three points: a gate left as you found it, litter taken home, a route checked before you set off.

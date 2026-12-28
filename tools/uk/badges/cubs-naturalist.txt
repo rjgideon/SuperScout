@@ -47,18 +47,19 @@
 - Keep a nature diary or photo log, and show your leader what changed.
 @src Scouts: Cubs Naturalist badge | https://www.scouts.org.uk/cubs/activity-badges/naturalist/
 
-@section 3 | The Countryside Code | Respect, protect, enjoy.
+@section 3 | The Countryside Code | Respect, protect, enjoy, and know the signs.
 
 @item 3 | Learn the Countryside Code
 @todo learn the Countryside Code and how to follow it.
 - **Respect everyone:** leave gates as you found them, say hello, stay on marked paths.
 - **Protect the environment:** take your litter home, keep dogs under control, care for nature.
 - **Enjoy the outdoors:** plan ahead and check the conditions.
+- **Know the signs and symbols:** a yellow arrow is a footpath, a blue arrow is a bridleway, and an acorn marks a National Trail.
 !play uk-cb-nat-code
 @show
 - On a walk, show your leader how you follow the code, like closing a gate you opened or taking litter home.
 @src Natural Resources Wales: the Countryside Code, advice for visitors | https://naturalresources.wales/countryside-code?lang=en
-@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code
+@src GOV.UK: the Countryside Code, advice for countryside visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
 
 @section 4 | A nature project | Choose one.
 

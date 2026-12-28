@@ -101,7 +101,7 @@ The Countryside Code explains the waymarks you'll see on posts and stiles:
 @src Ordnance Survey: mountain safety | https://osmaps.com/discover/guides/mountain-safety/
 @src Met Office: tips for getting out and about in winter | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/out-and-about/tips-for-getting-out-and-about-during-winter
 
-@section code | The Countryside Code | Respect, protect, enjoy.
+@section code | The Countryside Code | Respect, protect, enjoy, and know the signs.
 
 @item 5 | Follow the Countryside Code
 @todo follow the Countryside Code on every hike.
@@ -119,6 +119,8 @@ The Countryside Code explains the waymarks you'll see on posts and stiles:
 ## Enjoy the outdoors
 - Plan ahead, check the weather and tell someone where you're going.
 - At the coast, check tide times so you don't get cut off.
+## Know the signs and symbols
+- The fourth part of the Code is reading the countryside's signs: the waymark arrows, the acorn and the Open Access symbol. They're in the table under "Signs on the ground" above.
 !play uk-ha-code
 @show
 - On a hike, point out to your leader one place where you followed the Code: a gate you closed, a path you kept to, or litter you carried home.

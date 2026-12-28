@@ -32,11 +32,12 @@
 - **Respect everyone:** leave gates as you find them, stick to paths, give animals space.
 - **Protect the environment:** take all your litter home, only light fires where it's allowed, don't harm plants or wildlife.
 - **Enjoy the outdoors:** plan ahead and have the right clothes and kit.
+- **Know the signs and symbols:** a yellow arrow is a footpath, a blue arrow is a bridleway, and an acorn marks a National Trail.
 - Pitch tents on flat ground, never on gravel.
 !play uk-cb-oout-code
 @show
 - Cook a meal with your Six while a leader supervises the stove or fire.
-- Follow the Countryside Code all through camp, and tell your leader its three parts.
+- Follow the Countryside Code all through camp, and tell your leader its four parts.
 - Help put up your tent, and help take it down and pack it at the end.
 @src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
 

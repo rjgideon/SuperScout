@@ -45,7 +45,7 @@ You can share your records with iRecord or iNaturalist UK, where they can reach 
 
 @item 2 | Plan how you'll protect the environment
 @todo before your visit, plan how you'll protect, care for and respect the environment, avoid disturbing wildlife and the local community, and help look after the place.
-The Countryside Code is a good checklist. It has three parts: respect everyone, protect the environment, and enjoy the outdoors.
+The Countryside Code is a good checklist. It has four parts: respect everyone, protect the environment, enjoy the outdoors, and know the signs and symbols of the countryside.
 ## Respect everyone
 - Leave gates and property as you find them. Farmers open and close gates for a reason.
 - Don't block gateways or driveways, and leave room for emergency vehicles.
@@ -56,6 +56,8 @@ The Countryside Code is a good checklist. It has three parts: respect everyone, 
 - Give animals plenty of space and don't feed livestock, horses or wild animals.
 - Only have barbecues or fires where signs say you can. If you see an unattended fire, call 999.
 - Keep dogs under control and in sight, and bag and bin dog poo.
+## Know the signs
+- Waymark arrows show who can use a path: yellow for a footpath, blue for a bridleway, purple for a restricted byway, red for a byway open to all traffic. A round brown symbol shows Open Access land, where you can explore away from paths.
 ## Help the place
 - Pick up litter you find (wear gloves, and leave anything sharp or dangerous for an adult).
 - Report damage or problems to the site's owner or ranger.

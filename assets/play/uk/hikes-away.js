@@ -64,7 +64,7 @@
   }));
 
   SS.add('uk-ha-code', SS.sort({
-    title: 'Respect, protect, enjoy', intro: 'The Countryside Code has three parts. Which part does each habit belong to?', take: 9,
+    title: 'Respect, protect, enjoy', intro: 'The Countryside Code has four parts. These habits belong to the first three. Which part does each one belong to?', take: 9,
     bins: [{ id: 'respect', label: 'Respect everyone' }, { id: 'protect', label: 'Protect the environment' }, { id: 'enjoy', label: 'Enjoy the outdoors' }],
     cards: [
       { t: 'Leave gates as you find them', bin: 'respect', why: 'An open or closed gate may matter to the farmer.' },

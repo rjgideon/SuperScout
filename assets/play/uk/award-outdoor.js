@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   SS.add('uk-sa-out-code', SS.sort({
-    title: 'Respect, protect or enjoy?', intro: 'Each habit follows one of the Countryside Code\u2019s three main points. Sort them.', take: 9,
+    title: 'Respect, protect or enjoy?', intro: 'Each habit follows one of the Countryside Code\u2019s three main points (its fourth part is the signs and symbols). Sort them.', take: 9,
     bins: [{ id: 'respect', label: 'Respect everyone' }, { id: 'protect', label: 'Protect the environment' }, { id: 'enjoy', label: 'Enjoy the outdoors' }],
     cards: [
       { t: 'Leave a farm gate the way you found it', bin: 'respect', why: 'Farmers close gates to keep animals in, or open them so they can reach food and water.' },

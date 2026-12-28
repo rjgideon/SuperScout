@@ -220,8 +220,8 @@ The Highway Code says that in wet weather a vehicle's stopping distance is **at 
 
 @item B1 | Good practice off-road
 @todo show you understand good practice for off-road cycling, including the Countryside Code or the Scottish Outdoor Access Code.
-The Countryside Code (England and Wales) has three parts: **respect everyone**, **protect the environment**, **enjoy the outdoors**.
-- You can ride on **bridleways** (blue arrows) but not on **footpaths** (yellow arrows).
+The Countryside Code (England and Wales) has four parts: **respect everyone**, **protect the environment**, **enjoy the outdoors** and **know the signs and symbols**.
+- You can ride on **bridleways** (blue arrows), **restricted byways** (purple arrows) and **byways open to all traffic** (red arrows), but not on **footpaths** (yellow arrows).
 - **Give way to walkers and horse riders.** Slow down or stop for horses, walkers and farm animals and give them plenty of room. Let them know you're coming early.
 - Leave gates as you find them, or as signs tell you.
 - Stay on the paths. Take all your litter home.
