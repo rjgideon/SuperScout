@@ -61,11 +61,12 @@
 - **Training:** the same nine areas as Platinum: first aid (at least First Response) and emergencies, risk assessment, navigation and route planning, camp craft and hygiene, food and cooking, the Countryside, Highway and water sports codes, observing and recording, team building, and your mode of travel.
 - **Practice:** at least two days and two nights in a row, self-led, on foot, by bike, on horseback, by canoe, boat or dinghy.
 - **Final:** three days and two nights, self-led and self-sufficient, with a team aim, somewhere different from your practice but with similar conditions.
-- **Hours a day:** the official page gives six hours of planned activity a day in one place and seven in another. Ask your leader which applies. At least half is travelling either way.
+- **Hours a day:** at least seven hours of activity a day, at least half of it journeying. That matches the DofE Silver expedition. The tips lower down the official page still say six, so if your leader says six, that's their call.
 - **Team:** four to seven on foot, or four to eight in tandem, such as in canoes.
 - **Harder than Platinum:** choose wilder or more remote country than for Platinum.
 - A hot meal each day (optional on the last), travel by your own effort, and adults supervising from a distance.
 - A Diamond expedition in wild country may also count for the Hill Walker activity badge.
+@src DofE: expedition requirements | https://www.dofe.org/expedition-requirements/
 @show
 - Complete the training, the practice and the final expedition with your team, then present what you found to your leader.
 @discuss how your team made decisions when you were tired or the plan went wrong.

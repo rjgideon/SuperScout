@@ -36,5 +36,5 @@ The official page suggests a video or series of videos, an online document that 
 - Write for a beginner: list parts and costs, then one step at a time, with a picture for each.
 - Ask someone to follow it without your help. Where they get stuck, rewrite that step.
 - Before you post anything online, check with your leader and parent or carer, and leave out personal details like your address or school.
-- The official page suggests entering **Coolest Projects**, run by the Raspberry Pi Foundation, which is free.
-@src Raspberry Pi Foundation: Coolest Projects | https://coolestprojects.org/
+- The official page suggests entering **Coolest Projects**, run by the Raspberry Pi Foundation. Scouts says entry is free and online. If you're under the digital age of consent in your country, an adult enters for you.
+@src Raspberry Pi Foundation: Coolest Projects | https://online.coolestprojects.org/

@@ -2,13 +2,13 @@
 (function () {
   "use strict";
   SS.add('uk-ex-coach-edip', SS.sequence({
-    title: 'Teach a knot', intro: 'Put the steps of teaching a practical skill in order.',
+    title: 'Teach a knot', intro: 'Put the steps of teaching a knot in order, using I do, we do, you do.',
     steps: [
-      { t: 'Explain what the knot is for', why: 'People learn better when they know why.' },
-      { t: 'Demonstrate it slowly, facing the same way as them', why: 'So they see it the right way round.' },
-      { t: 'Let them try while you watch', why: 'Hands-on practice is how it sticks.' },
-      { t: 'Give feedback: one thing right, one to change', why: 'Specific and kind.' },
-      { t: 'Let them practise until they can do it alone', why: 'Then check they’ve got it.' }
+      { t: 'Say what the knot is for', why: 'People learn better when they know why.' },
+      { t: 'I do: show the knot slowly while they watch', why: 'Seeing it done comes first.' },
+      { t: 'We do: everyone ties it together, step by step with you', why: 'They do it with support.' },
+      { t: 'You do: each person ties it on their own', why: 'Now they show they can do it.' },
+      { t: 'Review: ask what worked and what to change next time', why: 'Scouts suggests ending with a review.' }
     ]
   }));
 })();

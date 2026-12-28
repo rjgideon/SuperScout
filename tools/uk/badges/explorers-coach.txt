@@ -18,7 +18,10 @@
 @item 1 | Discover: Coaching techniques
 @todo learn coaching techniques, like breaking a skill into steps or keeping a group motivated, show them to your Unit and share which works best.
 **Discover** means to learn something new.
-- A common way to teach a practical skill: explain it, demonstrate it, let them try, and give feedback. Then let them practise.
+- Scouts' Young Leader training uses **I do, we do, you do**: you show the skill, then everyone does it together with you, then each person tries it alone.
+- Showing and doing beats only listening. Small groups suit hands-on teaching.
+- If people get bored, change your method rather than pushing on.
+- Finish with a quick review of how the session went.
 !play uk-ex-coach-edip
 @src Scouts: Explorers Coach Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/coach/
 @src Scouts: Young Leaders Module C, that's the way to do it | https://scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit/explorer-scout-young-leaders-scheme/the-explorer-scout-young-leader-delivery-book/module-c-thats-the-way-to-do-it

@@ -5,10 +5,11 @@
     title: 'Pick the style', intro: 'Match each situation to the style that fits best.',
     left: 'Situation', right: 'Style',
     pairs: [
-      ['A tent pole snaps in a storm and everyone needs to act now', 'Telling', 'Quick, clear instructions keep people safe.'],
-      ['New Explorers are learning to pitch a tent for the first time', 'Coaching', 'Explain and support while they learn.'],
-      ['Your experienced team is choosing next term’s programme', 'Sharing', 'Decide together.'],
-      ['Seasoned cooks are running the camp kitchen', 'Handing over', 'Trust them and step back.']
+      ['A tent pole snaps in a storm and everyone needs to act now', 'Formal or directive', 'Quick, clear instructions keep people safe.'],
+      ['A nervous new Explorer is trying to light a stove', 'Informal or supportive', 'Quiet help and encouragement.'],
+      ['Your Unit is choosing next term’s programme', 'Democratic or team-based', 'Everyone has a say in the decision.'],
+      ['A big camp needs food, kit and transport sorted in advance', 'Organiser', 'Plan and arrange so it all comes together.'],
+      ['Experienced cooks are running the camp kitchen safely', 'Passive', 'Step back and let them lead.']
     ]
   }));
   SS.add('uk-ex-ld-feedback', SS.quiz({

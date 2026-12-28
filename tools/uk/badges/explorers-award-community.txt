@@ -2,13 +2,13 @@
 @uksection explorers
 @award challenge
 @icon <path d="M3 20V11l5-4 5 4v9M13 20v-6l4-3 4 3v6M2 20h20M7 20v-4h2v4"/>
-@version Follows the Explorers challenge award pattern on scouts.org.uk. The Community page itself wouldn't load when this guide was written (checked 28 December 2026)
+@version Follows Scouts' guidance for leaders on Explorers challenge awards. The Community award page itself wouldn't load (checked 28 December 2026)
 @checked 28 December 2026
 @group world
 @card A community project you choose and lead, within six months.
 @official https://www.scouts.org.uk/explorers/awards/community/
 @notice **This award is new.** Explorers challenge awards started with the new Explorer programme in September 2026. Check the official page and talk to your leader before you start.
-@notice **We couldn't read the official Community page** when this guide was written. The steps below are the ones every Explorers challenge award shares. Check the official page for anything extra.
+@notice **The official Community page wouldn't load for us.** Scouts' guidance for leaders confirms the Community award works like the other five: identify, plan, act, then review and reflect. Its example is a group that improves a local park, runs events there and tracks the difference over time. Check the official page for anything extra.
 @intro **You choose the challenge.** Explorers challenge awards aren't a list of set tasks. You pick one project on the theme of community, plan it, do it and look back on it, all within six months.
 @intro **The six Experience Principles** shape your plan. You do at least one thing under each: **Discover** (learn something new), **Experience** (try something out), **Mobilise** (bring other people together), **Solve** (fix a problem), **Create** (make something that didn't exist before) and **Reflect** (understand and look after yourself).
 @intro **It counts twice.** A finished challenge award can count towards the International, Community and Values (ICV) part of the [Platinum](explorers-platinum.html), [Diamond](explorers-diamond.html) and [King's Scout](explorers-kings-scout.html) Awards.
@@ -30,6 +30,7 @@ Good challenges are ones you care about, a bit of a stretch, and small enough to
 - Talk your idea through with your leader or mentor, and agree a start date and a rough finish date.
 @discuss why this challenge matters to you, and what would make it a stretch rather than something you can already do.
 @src Scouts: Explorers Community Challenge Award | https://www.scouts.org.uk/explorers/awards/community/
+@src Scouts: introducing challenge awards (for leaders) | https://www.scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit-new/introducing-challenge-awards/
 @src Scouts: Introducing challenge awards | https://www.scouts.org.uk/volunteers/running-your-section/running-an-explorer-unit-new/introducing-challenge-awards/
 
 @section 2 | Plan it with the six principles | At least one thing under each.

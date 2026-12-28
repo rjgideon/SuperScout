@@ -8,7 +8,7 @@
 @card Safe on the water, rescue drills, rules of the road, knots, expeditions afloat, Mayday and maintenance.
 @official https://www.scouts.org.uk/staged-badges/nautical-skills/
 @notice **Learn this on the water with your leaders.** Every activity afloat needs a leader with the right permit, buoyancy aids and safety cover. This page helps you prepare.
-@notice **Check the stage 5 list.** When we checked, the stage 5 page showed one list of eleven parts without saying which stage they belong to. Ask your leader to confirm the stage 5 requirements before you start.
+@notice **About the stage 5 list.** The stage 5 page shows eleven parts but doesn't label them as stage 5. They differ from the nine parts on the stage 4 page, so we've treated them as stage 5. Check with your leader before you start.
 @intro **Build on stages 3 and 4.** Our [Nautical Skills guide](nautical-skills.html) covers the earlier stages, including the knots.
 @intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted.
 
@@ -30,7 +30,9 @@ Basic sound signals with short blasts:
 |Two short|I'm turning to port (left)|
 |Three short|My engines are going astern|
 |Five or more short|I'm not sure what you're doing|
+- These are signals for powered vessels in sight of each other.
 !play uk-ex-naut-rules
+@src UK law: Collision Regulations, sound and light signals | https://www.legislation.gov.uk/cy/uksi/1989/1798/schedule/part/D./made/data.xht
 
 @item 5-4 | Knots
 @todo tie a figure of eight, clove hitch, and round turn and two half hitches, plus a sheet bend, rolling hitch and bowline, and describe their uses.
@@ -38,8 +40,12 @@ Most of these are in our [Nautical Skills guide](nautical-skills.html) and our k
 
 @item 5-5 | Ropes
 @todo explain the types of rope used in water activities, their pros and cons, and how to care for them.
-- Natural fibre ropes rot if stored wet. Most modern ropes are synthetic: nylon stretches, polyester stretches little, and polypropylene floats.
-- Rinse in fresh water after salt water, dry before storing, and keep out of strong sun.
+|Rope|Good points|Things to know|
+|Nylon|Very strong, and stretches to absorb shock|Loses a little strength when wet, goes hard with age, needs protecting from sunlight|
+|Polyester|Keeps its strength when wet, stretches much less|Less give if a load jerks it|
+|Polypropylene|Floats, cheap, comes in bright colours|Used for low-cost ropes, water-ski ropes and lifelines|
+- Ask your leader how your club stores and checks its ropes.
+@src Yachting Monthly: guide to marine rope materials | https://www.yachtingmonthly.com/top-story/essential-guide-to-marine-rope-materials-and-construction-how-ropes-are-made-104195
 
 @item 5-6 | One extra skill
 @todo make a rope fender or decorative rope work, or show three Bosun's pipe calls other than the Still and Carry on, or hoist the colours for a ceremony.
@@ -83,12 +89,14 @@ Most of these are in our [Nautical Skills guide](nautical-skills.html) and our k
 @item 6-4 | Rules of the road
 @todo learn about the nautical rules of the road: passing other craft, the International Regulations for Preventing Collisions at Sea, light and sound signals, and using channels.
 - Every boat must keep a proper **lookout**.
-- **Head-on:** both boats turn to starboard, so they pass port side to port side.
-- **Crossing:** a powered boat that has another on its starboard side gives way.
-- **Overtaking:** the boat overtaking keeps clear.
-- Power usually gives way to sail. Small boats must not get in the way of big ships that can only use a narrow channel.
-- Ask your instructor to go through the full rules: there are exceptions.
+- **Head-on:** two powered boats meeting head-on both turn to starboard, so they pass port side to port side.
+- **Crossing:** when two powered boats cross, the one that has the other on its starboard side keeps out of the way.
+- **Overtaking:** the boat overtaking keeps clear, whatever kind of boat it is.
+- **Power and sail:** a powered boat keeps out of the way of a sailing boat, except when overtaking it or in a narrow channel.
+- Small boats must not get in the way of big ships that can only use a narrow channel.
+- Ask your instructor to go through the full rules: there are more cases.
 @src RYA: do you know your COLREGs? | https://www.rya.org.uk/blog/do-you-know-your-colregs
+@src UK law: Collision Regulations, steering and sailing rules | https://legislation.gov.uk/uksi/1989/1798/schedule/part/B./chapter/2/made
 
 @item 6-5 | Maintenance
 @todo show you understand your craft's maintenance needs, and do simple repairs over three months.

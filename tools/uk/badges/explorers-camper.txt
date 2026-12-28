@@ -16,11 +16,11 @@
 @section 1 | Before you start | Everyone does this part.
 
 @item 1 | Camp for seven nights
-@todo camp outdoors for at least seven nights in total as an Explorer, across two or more events. At least three of those nights must be on top of nights you've already counted for something else.
+@todo camp outdoors for at least seven nights in total as an Explorer, across two or more events, including at least three nights as part of this badge.
 - Count nights in a tent, bivvy or hammock outdoors. Nights in a hut don't count here.
 - They must be over at least two separate events, such as a weekend camp and a summer camp.
 - Keep a list: date, place, how many nights, and what you slept in.
-- Our reading of the "three nights" rule is that at least three nights must be new for this badge. Check with your leader.
+- At least three of the seven nights must be camping you do for this badge. Plan those with your leader.
 @show
 - Camp for the seven nights and show your list to your leader.
 @src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/

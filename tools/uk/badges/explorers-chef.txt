@@ -7,7 +7,6 @@
 @card Food history, competitions, ethical food and cooking somewhere new.
 @official https://www.scouts.org.uk/explorers/activity-badges/chef/
 @notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
-@notice **Backwoods Cooking Edition.** Scouts says the Chef badge has a camp-cooking version called the Backwoods Cooking Edition. We couldn't find its own requirements, so ask your leader.
 @intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
 @intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
 @intro **Need the basics first?** The Scouts [Chef](chef.html) guide covers kitchen hygiene, knife safety and planning a menu.

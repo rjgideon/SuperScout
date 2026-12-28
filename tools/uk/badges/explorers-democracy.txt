@@ -19,11 +19,12 @@
 @todo learn the history of democracy in your country: how it works, people's rights, who can vote, how people have changed decisions, and how your area feeds into bigger decisions.
 **Discover** means to learn something new.
 - In Scotland and Wales, 16 and 17-year-olds can already vote in elections for their parliaments and local councils.
-- A Representation of the People Bill was published in 2026 that would bring votes at 16 to all UK elections. Check whether it has become law.
+- The Representation of the People Bill would bring votes at 16 to all UK elections. In late December 2026 it was in its final stages in the House of Lords and not yet law. Check its progress on the Parliament website.
 !play uk-ex-dem-quiz
 !play uk-ex-dem-who
 @src Scouts: Explorers Democracy Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/democracy/
 @src GOV.UK: Representation of the People Bill, votes at 16 | https://www.gov.uk/government/publications/representation-of-the-people-bill-policy-summaries/votes-at-16
+@src UK Parliament: Representation of the People Bill | https://bills.parliament.uk/bills/4080
 
 @item 2 | Experience: Youth voice
 @todo go to, take part in, or meet people from a youth voice group, such as the UK Youth Parliament, a youth council or a council youth forum.
