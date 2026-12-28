@@ -81,12 +81,12 @@
     }
     return s + "</g></svg>";
   }
-  // a real hand, palm toward you, with the fingertip ringed. A.palm draws a hand with the thumb on the left: a right palm.
-  function handArt(right, n) {
+  // a real hand, palm toward you, with the fingertip ringed. A.palm draws a palm with the thumb on the left, which is a left hand seen palm side. Mirrored, it is a right hand.
+  function handArt(left, n) {
     var A = SS.art, sk = A.skins[n % A.skins.length], t = A.tips[0];
-    var s = '<svg viewBox="0 0 360 300" role="img" aria-label="' + (right ? "Your right hand, palm toward you, thumb on the left" : "Your left hand, palm toward you, thumb on the right") + '"><g transform="' + (right ? "" : "translate(360 0) scale(-1 1)") + '">';
+    var s = '<svg viewBox="0 0 360 300" role="img" aria-label="' + (left ? "Your left hand, palm toward you, thumb on the left" : "Your right hand, palm toward you, thumb on the right") + '"><g transform="' + (left ? "" : "translate(360 0) scale(-1 1)") + '">';
     s += A.palm(sk) + '<circle cx="' + t[0] + '" cy="' + t[1] + '" r="24" fill="none" stroke="#C0392B" stroke-width="5"/></g>';
-    s += '<text x="180" y="296" font-family="Arial" font-size="26" font-weight="700" text-anchor="middle" fill="#1B1F1D">' + (right ? "Right hand" : "Left hand") + "</text></svg>";
+    s += '<text x="180" y="296" font-family="Arial" font-size="26" font-weight="700" text-anchor="middle" fill="#1B1F1D">' + (left ? "Left hand" : "Right hand") + "</text></svg>";
     return s;
   }
   var NAMES = { arch: "Plain arch", tented: "Tented arch", radial: "Radial loop", ulnar: "Ulnar loop", whorl: "Plain whorl", pocket: "Central pocket loop", double: "Double loop" };
@@ -99,7 +99,7 @@
     pocket: "It looks like a loop with a small whorl tucked inside. A line between the deltas passes under the circles without touching them.",
     double: "Two loops wrapped around each other, like an S. Two cores, two deltas."
   };
-  // print, mirrored?, right hand?, answer
+  // print, mirrored?, left hand (thumb on the left)?, answer. An unmirrored loop opens to the left.
   var ROUNDS = [["loop", false, true, "radial"], ["arch", false, true, "arch"], ["whorl", false, false, "whorl"], ["loop", false, false, "ulnar"], ["tented", false, true, "tented"], ["loop", true, true, "ulnar"], ["pocket", false, true, "pocket"], ["double", false, false, "double"], ["loop", true, false, "radial"]];
   SS.add("fp-read", SS.custom({
     title: "Read the ridges", kind: "Investigate", intro: "Fingerprint examiners classify a print by finding its <strong>deltas</strong> (where ridges split around a triangle) and its <strong>core</strong> (the center). Count the deltas first, then name the pattern. Each print is shown the way you’d see it on your own finger, palm toward you.",
@@ -113,7 +113,7 @@
         art.style.cssText = "flex:1 1 160px;max-width:230px";
         var hand = SS.svg(handArt(r[2], n)); hand.style.maxWidth = "150px";
         stage.appendChild(h("p.pl-nodeh", "Print " + (n + 1) + " of " + ROUNDS.length));
-        stage.appendChild(h("div", { style: "display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center" }, art, h("div", { style: "flex:0 1 160px" }, hand, h("p", { style: "font-size:16px;margin:.25rem 0 0" }, r[2] ? "Your right hand, palm toward you. The thumb is on the left." : "Your left hand, palm toward you. The thumb is on the right."))));
+        stage.appendChild(h("div", { style: "display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center" }, art, h("div", { style: "flex:0 1 160px" }, hand, h("p", { style: "font-size:16px;margin:.25rem 0 0" }, r[2] ? "Your left hand, palm toward you. The thumb is on the left." : "Your right hand, palm toward you. The thumb is on the right."))));
         var q = h("p.pl-q", "How many deltas do you see?"), ch = h("div.pl-choices");
         stage.appendChild(q); stage.appendChild(ch);
         [0, 1, 2].forEach(function (k) {
