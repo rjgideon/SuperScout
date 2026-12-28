@@ -1,0 +1,105 @@
+@badge swimmer-stages-1-2 | Swimmer (stages 1 and 2) | Learn to stay safe near water, warm up, and get ready for your swimming lessons.
+@uksection scouts
+@young
+@staged 1-2
+@icon <path d="M3 16c2 0 2-1.5 4.5-1.5S10 16 12 16s2-1.5 4.5-1.5S19 16 21 16M3 19.5c2 0 2-1.5 4.5-1.5S10 19.5 12 19.5s2-1.5 4.5-1.5S19 19.5 21 19.5"/><path d="M12 4v8M9 9l3 3 3-3"/>
+@version Follows the Swimmer staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active skills
+@card Water safety, beach flags, pool rules and warming up, ready for the pool.
+@official https://www.scouts.org.uk/staged-badges/swimmer/
+@grownup These first two stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. Everything in the water is taught and checked by a qualified swimming teacher, at a pool with a lifeguard. This page only helps with the safety parts on dry land. The leaders decide when a stage is done.
+@grownup You may already have it: the official pages list swimming awards from Swim England, Swim Wales, Swim Ulster, Scottish Swimming and the STA that count for each stage (see the tables below). Each stage page also has a printable sheet to take to a swimming teacher.
+@grownup The official page says the requirements can be adapted to suit each young person. Floats and support are allowed in many parts.
+
+@section 1 | Stage 1 | Safety, warming up, and your first splashes.
+
+@item 1a | Staying safe near water
+@todo learn how to stay safe in and near water.
+- Only swim where a lifeguard is watching.
+- Always go with a grown-up. Never swim alone.
+- Follow the pool rules and the signs.
+- If you fall in: stay calm, float on your back, shout for help.
+!play uk-st-swim-flags
+!play uk-st-swim-rules
+@src Scouts: Swimmer stage 1 | https://www.scouts.org.uk/staged-badges/swimmer/stage-1
+@src RLSS UK: the water safety code | https://www.rlss.org.uk/the-water-safety-code
+@src RNLI: beach flags and signs | https://rnli.org/safety/beach-safety/flags-and-signs
+@src London Fire Brigade: swimming and diving | https://www.london-fire.gov.uk/safety/water-safety/activities-in-water/swimming-and-diving
+
+@item 1b | Warm up
+@todo find ways to stretch as a warm-up before you get in.
+- Move gently first, like walking or marching on the spot.
+- Then stretch one part of your body at a time.
+@show
+- Do a warm-up with your swimming teacher before you get in.
+@src Swim England: stretching and warming up | https://swimming.org/justswim/guide-stretching-warming
+
+@item 1c | In the water
+@todo get in and out of the water safely, with help if you need it, and do the stage 1 skills.
+Your swimming teacher will help you:
+- get in and out safely, with support if you need it
+- get your hair wet: scoop water over your head, blow bubbles, or dip under
+- push off from the wall and glide, with or without a float
+- float on your front or back, with or without support
+- swim at least **5 metres**, with or without a float
+- play a water game with your friends.
+@show
+- Do these in the pool with a qualified swimming teacher. Not on this page, and never in open water on your own.
+!never jump or dive in unless your teacher says it's safe.
+@src Scouts: Swimmer stage 1 | https://www.scouts.org.uk/staged-badges/swimmer/stage-1
+
+@item 1d | Already have a swimming award?
+@todo check with your leader whether a swimming award you have counts for stage 1.
+| From | Award that counts for stage 1 |
+| Swim England | Discovery Duckling 4 |
+| Swim Wales | Splash 6 |
+| Swim Ulster | Level 2 |
+| Scottish Swimming | Swim Skills 1 |
+| STA | Octopus 1 |
+@src Scouts: Swimmer stage 1 | https://www.scouts.org.uk/staged-badges/swimmer/stage-1
+
+@section 2 | Stage 2 | More about safe places, then swim further.
+
+@item 2a | Safe places to swim and pool rules
+@todo learn where it's safe to swim in different places, and some pool rules.
+- **Pool**: follow the signs and rules, and check how deep it is. Never dive into the shallow end.
+- **Beach**: swim between the red and yellow flags, where lifeguards watch.
+- **Rivers, lakes and canals**: the water can be colder and deeper than it looks. Never swim there without a grown-up and a group.
+!play uk-st-swim-places
+@src Scouts: Swimmer stage 2 | https://www.scouts.org.uk/staged-badges/swimmer/stage-2
+@src London Fire Brigade: swimming and diving | https://www.london-fire.gov.uk/safety/water-safety/activities-in-water/swimming-and-diving
+@src RNLI: beach flags and signs | https://rnli.org/safety/beach-safety/flags-and-signs
+
+@item 2b | Warm up
+@todo take part in a warm-up before you get in.
+- Move gently, then stretch each part of your body.
+@show
+- Join in the warm-up at your swimming lesson.
+@src Swim England: stretching and warming up | https://swimming.org/justswim/guide-stretching-warming
+
+@item 2c | The stage 2 swimming skills
+@todo show your swimming teacher the stage 2 skills in the pool.
+Your swimming teacher checks that you can:
+- get in and out safely **without** support
+- swim **10 metres on your front**, and **10 metres on your back** (support is OK)
+- roll over in the water at least halfway (a log roll), on your front or back
+- push and glide into the middle, on your front and on your back
+- from the side, get a floating toy with your face in the water
+- float on your front, then your back, for **5 seconds** each.
+@show
+- Practise these in your lessons with a qualified swimming teacher.
+@src Scouts: Swimmer stage 2 | https://www.scouts.org.uk/staged-badges/swimmer/stage-2
+
+@item 2d | Already have a swimming award?
+@todo check with your leader whether a swimming award you have counts for stage 2.
+| From | Award that counts for stage 2 |
+| Swim England | Stage 3 |
+| Swim Wales | Wave 3 |
+| Swim Ulster | Level 4 |
+| Scottish Swimming | Swim Skills 1 |
+| STA | Goldfish 2 |
+@src Scouts: Swimmer stage 2 | https://www.scouts.org.uk/staged-badges/swimmer/stage-2
+
+@after
+Ready for more? [Swimmer stages 3 to 5](swimmer.html)

@@ -197,12 +197,19 @@ def guide(r, prev, nxt):
                             'Always work from the official badge page on scouts.org.uk, and with the %s leaders, who decide when each part is done.' % sec[1])
     if ex.get('staged'):
         page = page.replace(' Merit Badge Study Guide | ', ' Staged Badge Study Guide | ', 1)
+    if ex.get('young') and sec[0] not in YOUNG:
+        page = page.replace('merit badge in Scouts BSA', 'staged badge in the UK, for any section, starting with Squirrels, Beavers and Cubs', 1)
+        page = page.replace('<body data-guide=', '<body class="young" data-guide=', 1)
+        box = '<div class="grownup"><h2>For the grown-up helping</h2>\n%s</div>' % '\n'.join('<p>%s</p>' % B.inline(x) for x in ex['grownup'])
+        i = page.index('<p class="notice">')
+        j = page.index('</p>', i) + 4
+        page = page[:j] + '\n' + box + page[j:]
     if ex.get('award'):
         page = page.replace(' Merit Badge Study Guide | ', ' Award Study Guide | ', 1)
         page = page.replace('merit badge in Scouts BSA', 'award for %s (ages %s) in the UK' % (sec[1], sec[2]), 1)
     if ex.get('staged'):
         page = page.replace('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>' % r['official'],
-                            '<span class="tag tag-eagle">Staged badge: stages %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official badge page</a>' % (ex['staged'], r['official']))
+                            '<span class="tag tag-eagle">Staged badge: %s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official badge page</a>' % ('stage' if ex['staged'].isdigit() else 'stages', ex['staged'], r['official']))
     else:
         page = page.replace('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>' % r['official'],
                             '<span class="tag tag-plain">%s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official %s page</a>' % (sec[1], {'challenge': 'challenge award', 'top': 'top award'}.get(ex.get('award'), 'activity badge'), r['official'], 'award' if ex.get('award') else 'badge'))
@@ -221,6 +228,8 @@ def parse(path):
             extra['uksection'] = ln.split(' ', 1)[1].strip()
             if extra['uksection'] not in SEC:
                 sys.exit('%s: @uksection must be one of %s' % (path, ', '.join(SEC)))
+        elif ln.strip() == '@young':
+            extra['young'] = True
         elif ln.startswith('@award '):
             extra['award'] = ln.split(' ', 1)[1].strip()
             if extra['award'] not in ('challenge', 'top'):
@@ -239,7 +248,7 @@ def parse(path):
     sec = extra['uksection']
     if sec in YOUNG and not r['key'].startswith(sec + '-'):
         sys.exit('%s: a %s guide key starts "%s-"' % (path, sec, sec))
-    if sec in YOUNG and not extra.get('grownup'):
+    if (sec in YOUNG or extra.get('young')) and not extra.get('grownup'):
         sys.exit('%s: a %s guide needs at least one @grownup line' % (path, sec))
     r['sec'] = sec
     EXTRA[r['key']] = extra
@@ -308,7 +317,7 @@ def section_page(sec, badges, staged):
         o.append('<h2 id="awards">%s awards</h2>\n<p class="sub">Challenge awards come from the things a %s does over time with the %s. Earning them, plus some activity badges, leads to the top award.</p>\n<div class="grid">\n%s\n</div>' % (name, one, group, '\n'.join(card(r) for r in sorted(awards, key=lambda r: (EXTRA[r['key']]['award'] != 'top', r['title'])))))
     if staged:
         o.append('<h2 id="staged">Staged badges</h2>\n<p class="sub">Staged badges run across every section, so a %s can earn the same badge as a Scout, starting at stage 1. These guides are written for older Scouts, so read them with your %s. Pick the stage that fits, not the section.</p>\n<ul class="staged-list">%s</ul>' % (
-            one, one, ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">stages %s</span></li>' % (r['file'], r['title'], EXTRA[r['key']]['staged']) for r in staged)))
+            one, one, ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">%s %s</span></li>' % (r['file'], r['title'], 'stage' if EXTRA[r['key']]['staged'].isdigit() else 'stages', EXTRA[r['key']]['staged']) for r in staged)))
     o.append('</div></section>\n</main>')
     o.append(foot())
     return '\n'.join(o)

@@ -1,0 +1,141 @@
+@badge snowsports-stages-1-2 | Snowsports (stages 1 and 2) | Get ready to ski or snowboard: the kit, the warm-up, the slope rules and your first runs with an instructor.
+@uksection scouts
+@young
+@staged 1-2
+@icon <path d="M4 20L20 8"/><path d="M6 21L21 11"/><path d="M15 3a2 2 0 1 1 0 .01"/><path d="M3 15l5-3 3 2 4-5"/>
+@version Follows the Snowsports staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active outdoors
+@card Kinds of snowsports, kit and helmets, the slope code and first runs with an instructor.
+@official https://www.scouts.org.uk/staged-badges/snowsports/
+@notice **You learn to ski or snowboard on the slope, with a qualified instructor.** Getting in and out of skis or a board, balancing, turning, stopping, falling, lifts and runs are all taught at a slope or snow centre by a qualified instructor. This page helps with the words, the kit and the safety rules. It is never a stand-in for a lesson.
+@grownup These first two stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. Stage 1 is knowing kinds of snowsports and safe places, a warm-up, dressing properly with a helmet, and a taster session. Stage 2 adds carrying kit, a short run or cross-country ski, turns, stopping safely, falling and getting up, and either a lift or choosing a cross-country route. The leaders decide when each part is done, with the instructor's word on the skills.
+@grownup The official pages say most of stage 1 can be done at the meeting place, but the taster and the stage 2 skills need a real or artificial (dry) slope or snow centre with a qualified instructor. Skis, boots and helmets can usually be hired there. Tell the centre about any health needs. Disability Snowsport UK can help make snowsports accessible.
+@grownup The official pages say requirements can be adapted to suit each young person, so ask the leaders if something won't work for your child.
+
+@section 1 | Stage 1 | Kinds of snowsports, safe places, warm-up, kit and a taster.
+
+@item 1a | Kinds of snowsports
+@todo name some different snowsports.
+- **Skiing**: two long skis, often with poles.
+- **Snowboarding**: one wide board, both feet on it.
+- **Cross-country (Nordic) skiing**: long thin skis, sliding along flatter ground.
+- **Freestyle**: tricks and jumps in a snow park.
+- **Telemark** skiing, and **sledging** and tubing, are snowsports too.
+!play uk-st-snow-kinds
+@src Snowsport England: our disciplines | https://snowsportengland.org.uk/our-disciplines
+@src sportscotland: snowsport | https://sportscotland.org.uk/sport-a-z/snowsport
+@src HSE: the safe operation of ski slopes | https://www.hse.gov.uk/pubns/indg371.htm
+
+@item 1b | Safe places for snowsports
+@todo name three places where you could take part safely.
+- **A dry slope**: an outdoor slope with a special surface instead of snow.
+- **An indoor snow centre**: real snow inside a big building, all year.
+- **A mountain ski centre**: Scotland has five, like Cairngorm Mountain and Glenshee.
+- Safe places have slopes looked after by staff, and instructors.
+!play uk-st-snow-places
+@src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
+@src VisitScotland: ski centres and resorts | https://www.visitscotland.com/things-to-do/outdoor-activities/skiing-snowsports/centres-resorts
+@src Ski Club of Great Britain: UK slopes map | https://www.skiclub.co.uk/uk-slopes-map
+
+@item 1c | Warm up
+@todo join in a warm-up before you ski or snowboard.
+- Warm up your top, middle and bottom: arms and shoulders, tummy and back, legs and ankles.
+- A leader or instructor shows you what to do.
+@show
+- Join in a warm-up that moves your upper body, middle and legs.
+- Tell your leader why we warm up before a snowsport.
+@src Scouts: Snowsports stage 1 | https://www.scouts.org.uk/staged-badges/snowsports/stage-1
+
+@item 1d | Dress properly, and wear a helmet
+@todo dress properly for your snowsport and show you can put a helmet on correctly.
+- Indoors or on wet days: waterproof jacket and trousers, warm layers, gloves and warm socks.
+- On an outdoor dry slope: a long-sleeved top or jumper and comfy trousers, like tracksuit bottoms.
+- A helmet protects your head. It should fit snugly with no gaps, and no hat underneath.
+- Do the chin strap up so two fingers fit between it and your chin.
+!play uk-st-snow-kit
+@show
+- Get dressed in the right kit for your session.
+- Put your helmet on, do up the strap and let your leader or instructor check it.
+@src Scouts: Snowsports stage 1 | https://www.scouts.org.uk/staged-badges/snowsports/stage-1
+@src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
+@src Decathlon: how to choose a kids' ski helmet | https://www.decathlon.co.uk/c/htc/how-to-choose-a-kids-ski-helmet_939482d7-17c4-4a4e-b5d3-9207b798a242
+
+@item 1e | Taster session
+@todo go to a taster session with an instructor.
+- Learn the names of the kit: skis or board, boots, bindings, poles and helmet.
+- Learn how to get in and out of your skis or board.
+- Balance on them.
+- Move in a straight line, control your speed and stop.
+@show
+- Take part in a taster session at a slope or snow centre with a qualified instructor.
+- Name your kit, click in and out, balance, slide in a straight line, slow down and stop.
+!never go on a slope without your leaders and an instructor.
+@src Scouts: Snowsports stage 1 | https://www.scouts.org.uk/staged-badges/snowsports/stage-1
+@src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
+
+@section 2 | Stage 2 | Finish stage 1 first. Then runs, turns, stopping and falling safely.
+
+@item 2a | Kit, and carrying it safely
+@todo know the kit you need and how to carry it safely.
+- You need skis or a board, boots, poles if your instructor says, a helmet, gloves and the right clothes.
+- Your instructor shows you how to carry skis or a board safely.
+- Look out for people near you as you carry it.
+@show
+- Collect your kit and carry it to the slope the way your instructor shows you.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+@src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
+
+@item 2b | A short run
+@todo climb up, then ski or snowboard down a short run, or go on a short cross-country ski.
+- Walk up at the side of the slope, not the middle.
+- Look up and down the slope before you set off.
+@show
+- With your instructor, climb a little way and slide down a short run, or go on a short cross-country ski.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+@src Ski Club of Great Britain: on piste safety | https://www.skiclub.co.uk/discover-snowsports/staying-safe/on-piste-safety/
+
+@item 2c | Wide and narrow turns
+@todo show you can make wide turns and narrow turns.
+- Wide turns are big, slow curves.
+- Narrow turns are smaller and closer together.
+@show
+- Show your instructor some wide turns and some narrow turns.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+
+@item 2d | Stop and wait safely
+@todo show you can stop and wait safely, out of the way of other people.
+- Stop at the side of the slope, where people above can see you.
+- Don't stop in narrow places, or where people coming down can't see you.
+- The person in front has the right of way. Go round them with plenty of space.
+!play uk-st-snow-code
+@show
+- Stop safely at the side of the run and wait for your group.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+@src Ski Club of Great Britain: on piste safety | https://www.skiclub.co.uk/discover-snowsports/staying-safe/on-piste-safety/
+
+@item 2e | Fall safely and get up
+@todo know how to fall safely and get back up on your feet.
+- Everyone falls, even experts. It's part of learning.
+- Turn your skis so they lie across the slope, below you. Then they won't slide.
+- Get up slowly, one step at a time. Your instructor shows you how.
+- If you fall where people can't see you, move to the side as soon as you can.
+@show
+- Practise falling and getting up with your instructor on a gentle slope.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+@src REI: how to get up after falling on skis | https://www.rei.com/learn/expert-advice/how-to-get-up-after-falling-on-skis.html
+@src Ski Club of Great Britain: on piste safety | https://www.skiclub.co.uk/discover-snowsports/staying-safe/on-piste-safety/
+
+@item 2f | Choose one: lift or route
+@todo do one of these two.
+1. Show how to use a drag lift or a magic carpet safely (for downhill skiing or snowboarding).
+2. Show you can pick a good cross-country skiing route.
+- A **magic carpet** is like a moving walkway up the slope. A **drag lift** uses a tow bar to pull you up while you stay on your skis or board.
+- Listen to the lift staff and your instructor, and move away quickly at the top.
+@show
+- Ride a magic carpet or drag lift with your instructor, or help choose a cross-country route with your instructor.
+@src Scouts: Snowsports stage 2 | https://www.scouts.org.uk/staged-badges/snowsports/stage-2
+@src Snowsport England: a beginner's guide to skiing | https://snowsportengland.org.uk/beginners-skiing
+
+@after
+Ready for more? Stages 3 and 4 are on the [official Snowsports page](https://www.scouts.org.uk/staged-badges/snowsports/).

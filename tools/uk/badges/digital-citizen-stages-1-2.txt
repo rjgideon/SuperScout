@@ -1,0 +1,121 @@
+@badge digital-citizen-stages-1-2 | Digital Citizen (stages 1 and 2) | Be safe, kind and smart online, with a trusted grown-up beside you.
+@uksection scouts
+@young
+@staged 1-2
+@icon <rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3M12 14.5s-3.2-2-3.2-4.3A1.8 1.8 0 0 1 12 9.3a1.8 1.8 0 0 1 3.2.9c0 2.3-3.2 4.3-3.2 4.3z"/>
+@version Follows the Digital Citizen staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem world
+@card Strong passwords, being kind online, your time online and telling facts from opinions.
+@official https://www.scouts.org.uk/staged-badges/digital-citizen/
+@grownup Stages 1 and 2 are usually done in Squirrels, Beavers or Cubs, but anyone can start them. The leaders decide when each part is done. Stage 2 asks young people to show they've thought about the risks and how to stay safe for every task.
+@grownup Please be beside your child for every online part. The stage 1 page says to make a password "with a trusted adult". Your child never needs to show anyone their real password, accounts or messages to earn this badge, so help them make a pretend one to share.
+@grownup Choose together which sites and apps to use first. The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Stage 1 | Your digital trail, passwords, kindness and learning something new.
+
+@item 1a | Your digital trail
+@todo make a picture, map or model of the things you do online, like searching, clicking and posting.
+- Every time you search, click, watch or post, a little bit of information is left behind.
+- Think: what did you do online this week?
+- Talk with friends: is it OK that this is left behind? Sometimes yes, sometimes no.
+!play uk-st-dc-trail
+@show
+- Draw, build or act out a map of what you do online: games, videos, searches, messages.
+- Talk with your friends about what each one leaves behind, and whether that's OK.
+@src Scouts: Digital Citizen stage 1 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-1
+@src Childnet: Get SMART (4 to 11 year olds) | https://www.childnet.com/young-people/4-11-year-olds/get-smart/
+
+@item 1b | A strong password
+@todo learn how to make a strong password and make one of your own, with a trusted grown-up.
+- A good idea is **three random words** stuck together, like "coffeetrainfish".
+- Don't use your name, your pet's name or "onetwothree". They are easy to guess.
+- Keep your password secret. Only share it with the grown-up who looks after your accounts.
+!play uk-st-dc-pass
+@show
+- Sit with a trusted grown-up and make a password from three random words.
+- To show your leader, make a pretend one, not your real one.
+!never tell a friend or a stranger your password.
+@src NCSC: three random words | https://ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words
+@src Childnet: Get SMART (4 to 11 year olds) | https://www.childnet.com/young-people/4-11-year-olds/get-smart/
+
+@item 1c | When someone is unkind
+@todo share three good ways to deal with someone being unkind or untruthful online.
+- Tell a trusted grown-up, like a parent, carer, teacher or leader.
+- Don't reply to unkind messages. It can make it worse.
+- Block and report them, with a grown-up's help.
+- Be kind. Don't share unkind posts. Help a friend who is upset.
+- It is never your fault. You can also call Childline free on 0800 1111.
+!play uk-st-dc-kind
+@show
+- Tell your group your three ways. You could act them out or draw them.
+@discuss who your trusted grown-ups are, at home, at school and at Scouts.
+@src Childline: online bullying | https://www.childline.org.uk/info-advice/bullying-abuse-safety/types-bullying/online-bullying/
+@src Childnet: Get SMART (4 to 11 year olds) | https://www.childnet.com/young-people/4-11-year-olds/get-smart/
+
+@item 1d | Learn a new skill online
+@todo use a website or app to learn something new, then show others.
+- You could learn a magic trick, a drawing, a recipe, some words in a new language or a knot.
+- Pick the website or video with your grown-up first.
+@show
+- With a grown-up, find a video or website that teaches something.
+- Practise it, then show your group what you learned.
+@src Scouts: Digital Citizen stage 1 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-1
+
+@section 2 | Stage 2 | Your rights, your time, facts and opinions, people online and a team project.
+
+@item 2a | Your rights online
+@todo make a list of the rights you think young people should have online, and find places online that respect them.
+- A right is something every child should have. There is a big list called the UN Convention on the Rights of the Child.
+- It includes the right to play, to be safe, to say what you think and to be listened to.
+- Online, you might want: to be safe, to be treated kindly, to keep your things private, to find good information.
+!play uk-st-dc-rights
+@show
+- Make your list of rights, as a poster or a list.
+- With a grown-up, find a website or app that does something good, like a report button or kind rules.
+@src UNICEF UK: the UN Convention on the Rights of the Child | https://www.unicef.org.uk/what-we-do/un-convention-child-rights/
+@src Scouts: Digital Citizen stage 2 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-2
+
+@item 2b | Your time online
+@todo for one week, keep track of how long you spend online and what you do.
+- Each day, write or draw what you did online and about how long.
+- At the end of the week, look back. Are you happy with how you spent your time?
+- Talk about it with someone, like a parent, carer or leader.
+@show
+- Keep a chart for a week: day, what you did, how long.
+- Talk about it with a grown-up at the end of the week.
+@discuss one thing you'd like to do more of, and one thing less.
+@src Scouts: Digital Citizen stage 2 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-2
+@src NSPCC: talking to your child about online safety | https://www.nspcc.org.uk/keeping-children-safe/online-safety/talking-child-online-safety/
+
+@item 2c | Facts and opinions
+@todo show you can tell the difference between a fact and an opinion online.
+- A **fact** can be checked. "Paris is in France."
+- An **opinion** is what someone thinks. "Cats are the best pet."
+- Not everything online is true. Check in a few places, or ask a grown-up you trust.
+!play uk-st-dc-fact
+@show
+- Look at some posts or pages with a grown-up and sort them into facts and opinions.
+@src Childnet: Get SMART (4 to 11 year olds) | https://www.childnet.com/young-people/4-11-year-olds/get-smart/
+@src Childline: how to spot fake news | https://childline.org.uk/get-involved/articles/how-to-spot-fake-news/
+
+@item 2d | People from different backgrounds
+@todo find out how people from different backgrounds get on together online, and say what you'd do differently because of it.
+- People online can live in other countries, be different ages, have different abilities or have different amounts of money.
+- Someone may speak another language, use a screen reader, or not have the newest phone.
+- Think: how could you be kind and fair to everyone?
+@show
+- Talk with your group about one way you'd change what you do, like using plain words or adding a picture description.
+@src Scouts: Digital Citizen stage 2 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-2
+
+@item 2e | Team learning project
+@todo in a team, learn about something you care about and share what you learned.
+- Use some online tools, like a safe search or video, and some offline ones, like books, posters or asking people.
+- Afterwards, talk about which you liked better and why.
+@show
+- Pick a topic with your team, like a favourite animal or keeping a park tidy.
+- Learn about it using online and offline tools, then share it with others.
+@src Scouts: Digital Citizen stage 2 | https://www.scouts.org.uk/staged-badges/digital-citizen/stage-2
+
+@after
+Ready for more? [Digital Citizen stages 3 and 4](digital-citizen.html)

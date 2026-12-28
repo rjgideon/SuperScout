@@ -1,0 +1,65 @@
+@badge community-impact-stage-1 | Community Impact (stage 1) | Find something in your community that needs help, make a plan with your group, and help for at least four hours.
+@uksection scouts
+@young
+@staged 1
+@icon <path d="M12 19s-6-3.7-6-8.2A3.3 3.3 0 0 1 12 9a3.3 3.3 0 0 1 6 1.8c0 4.5-6 8.2-6 8.2z"/><path d="M4 21.5h16"/>
+@version Follows the Community Impact staged badge, stage 1, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Find a need, plan with your group, help for four hours over three months, then tell others.
+@official https://www.scouts.org.uk/staged-badges/community-impact/
+@grownup Stage 1 is usually done in Squirrels, Beavers or Cubs, but anyone can start it. It is a group project over three months: your child spends at least four hours helping, with their section. The leaders plan it, check it is safe, get any permissions and decide when it's done.
+@grownup Please help your child keep a simple log of the date, what they did and how long it took. The stage page says spreading the time out over the months makes more difference than doing it all at once.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Stage 1 | Five steps: find, plan, help, look back, tell others.
+
+@item 1 | Find a need
+@todo find out what problems or worries there are in your community.
+- Your community could be near you, in the whole country or around the world.
+- Look around: is there litter in the park? Are there people who feel lonely? Animals that need help?
+- Ask people what they think would help.
+!play uk-st-ci-need
+@show
+- Go on a walk, look at pictures or ask visitors, and make a list of problems you spot.
+@src Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1
+
+@item 2 | Make a plan
+@todo choose one problem with your group, and decide what you want to change.
+- Vote with your group on which problem to help with.
+- Talk about what you could do. Make a picture plan.
+@show
+- Share your ideas with your group and help choose what to do.
+@src Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1
+
+@item 3 | Take action
+@todo help with your problem over three months, for at least four hours, with your group.
+- Four hours or more, spread out. A little bit each month is better than all at once.
+- Work as a team with your group, and if you can, with the people you are helping.
+- Keep a log: the date, what you did, how long.
+!play uk-st-ci-steps
+!play uk-st-ci-time
+@show
+- Take part in your group's action, like a litter pick, planting bulbs, making cards for a care home or collecting food for a food bank.
+- Fill in your log each time with a grown-up.
+!never go off on your own. Stay with your leaders and your group.
+@src Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1
+
+@item 4 | Look back
+@todo talk with your group about what you learned and how you helped.
+- How did you make people's lives better?
+- What did you learn? How did it help you grow?
+- What could you do to help even more people?
+@show
+- Join in a talk with your group. Say one thing you're proud of.
+@src Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1
+
+@item 5 | Tell others
+@todo help other people understand why your problem matters, what you did and how they can help.
+- You could make a poster, a short video, a display or a talk for parents and carers.
+@show
+- Make something to share and show it to people outside your group.
+@src Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1
+
+@after
+Ready for more? [Community Impact stages 2, 3 and 4](community-impact.html)

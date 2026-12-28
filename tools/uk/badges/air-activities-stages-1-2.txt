@@ -1,0 +1,124 @@
+@badge air-activities-stages-1-2 | Air Activities (stages 1 and 2) | Make planes that fly, learn the kinds of aircraft and what keeps them up, and find out how to stay safe at an airfield.
+@uksection scouts
+@young
+@staged 1-2
+@icon <path d="M3 13l18-7-5 15-4-6z"/><path d="M12 15l4-9"/>
+@version Follows the Air Activities staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem active
+@card Paper planes, kinds of aircraft, the four forces and airfield safety.
+@official https://www.scouts.org.uk/staged-badges/air-activities/
+@grownup These first two stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. Stage 1 is making a paper plane, naming kinds of aircraft, imagining a dream aircraft, talking to someone who has flown and learning what aircraft are used for. Stage 2 adds a plane from recycled materials, the parts of a plane, the four forces, airfield dangers and three choices from a list. The leaders decide when each part is done.
+@grownup Most of this can be done at the meeting place. A visit to an airfield needs permission from whoever runs it, and the group must stay together on safe paths. If a plane spotting part uses a tracking app or video, an adult should choose and check it.
+@grownup The official pages say requirements can be adapted to suit each young person, so ask the leaders if something won't work for your child.
+
+@section 1 | Stage 1 | Paper planes, kinds of aircraft and what they do.
+
+@item 1a | Make a paper plane
+@todo fold a plane from paper and see how well it flies.
+- Fold it neatly and press the folds flat.
+- Throw it gently, straight ahead.
+- Try to fly it into a bucket or through a hoop.
+@show
+- Make your paper plane and fly it a few times.
+- Change one thing, like the wing tips, and see if it flies better.
+!never throw a plane at someone's face.
+@src Scouts: Air Activities stage 1 | https://www.scouts.org.uk/staged-badges/air-activities/stage-1
+
+@item 1b | Four kinds of aircraft
+@todo name four different kinds of aircraft.
+- An aeroplane has wings and an engine.
+- A helicopter has spinning blades on top.
+- A glider has long wings and no engine.
+- A hot air balloon floats on hot air.
+!play uk-st-air-kinds
+@src Scouts: Air Activities stage 1 | https://www.scouts.org.uk/staged-badges/air-activities/stage-1
+
+@item 1c | My dream aircraft
+@todo describe an aircraft you'd like to fly in, real or made up, and say why.
+- It could be a jumbo jet, a rocket plane or a flying dragon ship.
+- Show it in a fun way: a drawing, a model, a poster or on a screen.
+@show
+- Make your picture, model or design and tell your group about it.
+@src Scouts: Air Activities stage 1 | https://www.scouts.org.uk/staged-badges/air-activities/stage-1
+
+@item 1d | Talk about flying
+@todo talk to someone who has flown in an aircraft.
+- Ask what it was like. Was it loud? What could they see?
+- Have you flown? Then tell someone else about it.
+@show
+- Ask your questions, or tell your story, to a friend or leader.
+@src Scouts: Air Activities stage 1 | https://www.scouts.org.uk/staged-badges/air-activities/stage-1
+
+@item 1e | Jobs aircraft do
+@todo find out about the different jobs aircraft can do.
+- Carry people on holiday or to work.
+- Carry post and parcels.
+- Help in emergencies, like air ambulances.
+@src Scouts: Air Activities stage 1 | https://www.scouts.org.uk/staged-badges/air-activities/stage-1
+
+@section 2 | Stage 2 | Finish stage 1 first. Then build, learn the parts and forces, and stay safe.
+
+@item 2a | Recycled aircraft
+@todo make an aircraft from recycled materials, then try to make it fly.
+- Try card, paper, straws or a plastic tub.
+- Change the shape or the material. Does it fly further?
+@show
+- Build your aircraft and test it a few times.
+- Tell your leader what you changed and what happened.
+@src Scouts: Air Activities stage 2 | https://www.scouts.org.uk/staged-badges/air-activities/stage-2
+
+@item 2b | Parts of an aeroplane
+@todo learn the different parts of an aeroplane.
+- **Fuselage**: the body. People and bags go inside.
+- **Wings**: they make most of the lift.
+- **Cockpit**: at the front, where the pilots sit.
+- **Engines**: they push the plane forward.
+- **Tail**: the fin and tailplane keep the plane steady. The rudder and elevators help it turn and go up or down.
+- **Ailerons**: flaps near the wing tips that tip the wings to turn.
+!play uk-st-air-parts
+@src NASA Glenn: airplane parts and function | https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function
+
+@item 2c | The four forces
+@todo find out about the four forces that make a plane fly.
+| Force | What it does |
+| Lift | pushes the plane up. Wings make most of it |
+| Weight | gravity pulls the plane down |
+| Thrust | pushes the plane forward. Engines make it |
+| Drag | the air pushes back and slows the plane |
+- To climb, lift must beat weight. To speed up, thrust must beat drag.
+!play uk-st-air-forces
+@q What does a paper plane use for thrust?
+@a Your throw. It has no engine, so once it leaves your hand, drag slowly wins and it glides down.
+@src Smithsonian: the four forces | https://howthingsfly.si.edu/forces-flight/four-forces
+@src NASA Glenn: airplane parts and function | https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function
+
+@item 2d | Dangers of an airfield
+@todo know the dangers at an airfield and how to keep safe.
+- Stay with your group and only go where you're allowed.
+- Planes can come from any direction. Never cross a runway when a plane is taking off or landing.
+- Keep well away from propellers and the front and back of jet engines.
+- Watch for ropes and cables in the grass. Keep away from fuel.
+!never touch a propeller, even when it is still. It can start to turn.
+!play uk-st-air-safe
+@src Scouts: access to airfields | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/general-activity-guidance/air-activities/access-to-airfields
+
+@item 2e | Pick three
+@todo do any three of these six.
+1. Find out about one kind of aircraft and tell someone about it.
+2. Go plane spotting at an airfield or airport, or with a tracking app or video a grown-up picks.
+3. Meet someone who flies often, like a pilot, and ask about it.
+4. Find out how weather changes flying. Try a paper plane on a calm day and a windy day.
+5. Find airports or airfields on a map.
+6. Spell flying words with the phonetic alphabet.
+- **Weather**: fog, snow, ice and side winds make planes land further apart. Planes left out in frost need de-icing.
+- **Phonetic alphabet**: a code word for each letter so radio messages are clear. A is Alfa, B is Bravo, C is Charlie... P for plane is Papa.
+@show
+- Do your three choices with your group and tell your leader what you found.
+- For plane spotting, stay with your leaders and only where watching is allowed.
+@src Scouts: Air Activities stage 2 | https://www.scouts.org.uk/staged-badges/air-activities/stage-2
+@src Met Office: why does the weather affect flights? | https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/why-does-the-weather-affect-flights
+@src NATO: the phonetic alphabet | https://www.nato.int/cps/en/natohq/declassified_136216.htm
+
+@after
+Ready for more? Stages 3 to 5 are on the [official Air Activities page](https://www.scouts.org.uk/staged-badges/air-activities/).

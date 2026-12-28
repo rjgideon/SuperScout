@@ -1,0 +1,144 @@
+@badge navigator-stages-1-2 | Navigator (stages 1 and 2) | Find yourself on a map, learn the compass points, draw your own map and use one outside.
+@uksection scouts
+@young
+@staged 1-2
+@icon <path d="M3.5 6l5.5-2 6 2 5.5-2v14l-5.5 2-6-2-5.5 2z"/><path d="M9 4v14M15 6v14"/>
+@version Follows the Navigator staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Maps, keys, compass points, grid squares and finding your way on a walk.
+@official https://www.scouts.org.uk/staged-badges/navigator/
+@grownup These first two stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. The leaders decide when each part is done.
+@grownup The walks and map activities happen outdoors with leaders, on routes they have checked. Help your child dress for the weather and pack a water bottle, a snack and any medicine they need, such as an inhaler.
+@grownup The official page says the requirements can be adapted to suit each young person, so ask the leaders if a part won't work for your child.
+
+@section 1 | Stage 1 | Simple maps, the four compass points, and your own map.
+
+@item 1a | Where am I?
+@todo find where you are on a simple map.
+- Use a map of a park, a nature reserve, a zoo or a theme park.
+- Look for something near you, like a gate or a pond. Find it on the map.
+- Many park maps have a "You are here" mark.
+@show
+- On a visit, put your finger on the map where you are standing.
+@src Scouts: Navigator stage 1 | https://www.scouts.org.uk/staged-badges/navigator/stage-1
+
+@item 1b | Find things on the map
+@todo find some places on the same map.
+- Look for the toilets, the car park, a picnic area or a bird hide.
+- Maps use little pictures called symbols.
+!play uk-st-nav-key
+@show
+- Find at least three places on the map and point to them for your leader.
+@src Scouts: Navigator stage 1 | https://www.scouts.org.uk/staged-badges/navigator/stage-1
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+
+@item 1c | The four compass points
+@todo learn the four main points of a compass.
+- **North, East, South, West**. These are the cardinal points.
+- Going round the clock way: N, E, S, W.
+- Try a silly phrase to remember: "Naughty Elephants Squirt Water".
+!play uk-st-nav-points
+@show
+- Stand up, face north with your leader's help, then point east, south and west.
+@src Ordnance Survey MapZone: compasses and directions | https://www.ordnancesurvey.co.uk/mapzone/assets/doc/map-skills/Compasses-and-Directions-en.pdf
+
+@item 1d | Draw a simple map
+@todo draw a map of where you live, your meeting place or somewhere near you.
+- Draw it as a bird would see it, from above.
+- Add the main things: roads, paths, buildings, trees.
+- Draw little symbols, and a key to say what they mean.
+@show
+- Draw your map on paper and show it to your leader.
+@src Scouts: Navigator stage 1 | https://www.scouts.org.uk/staged-badges/navigator/stage-1
+
+@item 1e | Use a map outside
+@todo use a map during an outdoor activity.
+- Hold the map so it matches what you can see.
+- Follow the map with your leader to find a place.
+@show
+- On a walk or trip with your group, use the map to help find the way.
+@src Scouts: Navigator stage 1 | https://www.scouts.org.uk/staged-badges/navigator/stage-1
+
+@item 1f | Dress for the day
+@todo show you know what to wear, and what you and the adults need to bring.
+- Wear clothes for the weather and strong shoes or trainers.
+- Rain? A waterproof jacket. Sun? Sun cream and a sun hat. Cold? A warm hat and gloves.
+- Bring a full water bottle, a snack and any medicine you need.
+- The adults bring a first aid kit and a bag for rubbish.
+!play uk-st-nav-kit
+@src Scouts: While out walking activity | https://www.scouts.org.uk/activities/while-out-walking/
+
+@section 2 | Stage 2 | Grid squares, map keys, eight compass points and a walk.
+
+@item 2a | Four-figure grid references
+@todo learn how to read a four-figure grid reference.
+- Maps have lines that make squares. Each line has a number.
+- A four-figure grid reference names one square.
+- Find the **bottom left corner** of the square.
+- Go **along the corridor, then up the stairs**: first the number along the bottom, then the number up the side.
+- So square **6233** is 62 along and 33 up.
+!play uk-st-nav-grid
+@show
+- On a real map, find a square your leader names, and tell your leader the grid reference of another square.
+@src OS Maps: beginner's guide to grid references | https://osmaps.com/discover/guides/beginners-guide-to-grid-references/
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+
+@item 2b | The map key
+@todo understand how to use the key of a map.
+- The key (or legend) shows what every symbol on the map means.
+- Symbols are small and simple, and often look like the real thing.
+@show
+- Find five symbols on a map and use the key to say what they are.
+@src Ordnance Survey: map reading guide | https://www.ordnancesurvey.co.uk/documents/resources/map-reading.pdf
+
+@item 2c | Use a map outside again
+@todo use a map during another outdoor activity.
+- Try the grid squares and the key while you are outside.
+@show
+- On an activity with your group, use a map to find your way or find places.
+@src Scouts: Navigator stage 2 | https://www.scouts.org.uk/staged-badges/navigator/stage-2
+
+@item 2d | A map to guide someone
+@todo draw a simple map that shows someone the way from your meeting place to a place nearby.
+- Pick a place, like a park, a shop or a post box.
+- Draw the route as a line, with turns, roads and landmarks.
+- Add an arrow pointing north.
+@show
+- Give your map to someone and see if they can follow it (with a leader).
+@src Scouts: Navigator stage 2 | https://www.scouts.org.uk/staged-badges/navigator/stage-2
+
+@item 2e | A walk with different ways to find the way
+@todo go for a walk with other young people and a leader, taking turns to find the way in different ways.
+- Written instructions: "Turn left at the church."
+- Recorded instructions: listen to directions on a phone or recorder.
+- Road signs: their shapes and colours tell you things.
+- Tracking signs: marks your leader leaves on the ground to follow, like "this way" or "gone home".
+- A map.
+!play uk-st-nav-signs
+@show
+- On the walk, take a turn leading with one of the ways above.
+!never wander off from the group or cross a road without your leader.
+@src Scouts: Navigator stage 2 | https://www.scouts.org.uk/staged-badges/navigator/stage-2
+@src Scouts: Road sign safari activity | https://scouts.org.uk/activities/road-sign-safari
+@src Scouts: Tracking activity | https://scouts.org.uk/activities/tracking
+
+@item 2f | The eight compass points
+@todo learn the eight points of a compass and use them in an activity.
+- The four main points: N, E, S, W.
+- In between: **north-east (NE), south-east (SE), south-west (SW), north-west (NW)**.
+!play uk-st-nav-eight
+@show
+- Play a game where your leader calls out a point and you face or move that way.
+@src Ordnance Survey MapZone: compasses and directions | https://www.ordnancesurvey.co.uk/mapzone/assets/doc/map-skills/Compasses-and-Directions-en.pdf
+
+@item 2g | Dress and kit for the activities
+@todo show you know what to wear and what you and the adults need for these activities.
+- Look back at stage 1: clothes for the weather, good shoes, water, a snack, your medicine.
+- The adults bring a first aid kit.
+@show
+- Before your walk, show your leader what you are wearing and what is in your bag.
+@src Scouts: While out walking activity | https://www.scouts.org.uk/activities/while-out-walking/
+
+@after
+Ready for more? [Navigator stages 3 and 4](navigator.html)

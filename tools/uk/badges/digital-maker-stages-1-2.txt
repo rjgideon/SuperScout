@@ -1,0 +1,84 @@
+@badge digital-maker-stages-1-2 | Digital Maker (stages 1 and 2) | Find computers all around you, draw for a game, give clear instructions and make your first programs.
+@uksection scouts
+@young
+@staged 1-2
+@icon <rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4M9.5 8.5 7.5 10l2 1.5M14.5 8.5l2 1.5-2 1.5"/>
+@version Follows the Digital Maker staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group stem creative
+@card Computers in everyday life, a game picture, clear instructions, animation and a first program.
+@official https://www.scouts.org.uk/staged-badges/digital-maker/
+@grownup Stages 1 and 2 are usually done in Squirrels, Beavers or Cubs, but anyone can start them. The leaders decide when each part is done. Every part is something your child makes or shows, so the games here only help them practise.
+@grownup Please be with your child when they use a computer, tablet or website, and pick the apps together. Stage 2 asks for a program and a small gadget with buttons, lights or sound; the leaders may have kit such as a micro:bit to borrow.
+@grownup The official page says the requirements can be adapted to suit each young person, so talk to the leaders if something won't work for your child.
+
+@section 1 | Stage 1 | What a computer is, a game picture and clear instructions.
+
+@item 1a | Computers all around
+@todo show you know what a computer is, and find the ways computers help us every day.
+- A computer is a machine that follows instructions. It takes things in, works on them and gives something back.
+- Some are laptops and tablets. Lots are hidden inside other things, like a washing machine, a car or a cash machine.
+- Think: how do they make life easier?
+!play uk-st-dm-where
+@show
+- Go on a hunt at home, at school or at your meeting place and find things with a computer inside.
+- Tell your leader how one of them helps people.
+@src Scouts: Digital Maker stage 1 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-1
+
+@item 1b | A picture for a game
+@todo make a picture for a computer game, app or website.
+- It could be a background, a character or another picture.
+- You can draw it on paper and photograph it, or use a drawing app.
+- Think about what your game is about, so your picture fits.
+@show
+- Draw or design your picture and show it to your group.
+- Say what game, app or website it is for.
+@src Scouts: Digital Maker stage 1 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-1
+
+@item 1c | Clear instructions
+@todo write clear instructions for a computer or a person to follow to do a job.
+- Computers do exactly what you say, in order. They can't guess.
+- Use small steps, one at a time, in the right order.
+- Try your instructions on a friend. Did they get it right? If not, fix a step.
+!play uk-st-dm-steps
+@show
+- Write steps for a job, like making a jam sandwich, brushing your teeth or getting from the door to a chair.
+- Let a friend follow them exactly, then fix any step that went wrong.
+@src Scouts: Digital Maker stage 1 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-1
+
+@section 2 | Stage 2 | Moving art, a program for Scouts and a gadget that reacts.
+
+@item 2a | Moving or interactive art
+@todo make some digital art that moves, or that changes when you tap or click.
+- You could make a cartoon, a flick-book animation in an app, or a picture that changes when it's tapped.
+- Apps like ScratchJr let children aged 5 to 7 make their own stories and games.
+@show
+- With a grown-up, make your moving or tap-to-change art on a computer or tablet.
+- Show it to your group and say how you made it.
+@src ScratchJr: about | https://www.scratchjr.org/about/info
+@src Scouts: Digital Maker stage 2 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-2
+
+@item 2b | A program for Scouting
+@todo make a simple program that helps with a Scouts activity, then try it out.
+- Think of a job at your meetings: a timer for a game, a score counter, or a quiz about knots.
+- Build it in small steps and test it often.
+- If it goes wrong, that's a bug. Finding and fixing bugs is part of coding.
+@show
+- Make your program and use it at a meeting.
+- Tell your leader what you fixed to make it work.
+@src Scouts: Digital Maker stage 2 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-2
+
+@item 2c | Inputs and outputs
+@todo make something that uses code and reacts to the world, with inputs and outputs.
+- An **input** goes in: pressing a button, typing, shaking or light.
+- An **output** comes out: a picture on a screen, a sound or a light.
+- A micro:bit has buttons and a shake sensor for inputs, and little lights and sound for outputs.
+!play uk-st-dm-io
+@show
+- Make a gadget that does something when you press, shake or type. For example, press a button and it shows a smiley.
+- Show your group what the input is and what the output is.
+@src micro:bit Educational Foundation: meet your micro:bit | https://microbit.org/projects/make-it-code-it/meet-your-microbit/
+@src Scouts: Digital Maker stage 2 | https://www.scouts.org.uk/staged-badges/digital-maker/stage-2
+
+@after
+Ready for more? [Digital Maker stages 3 and 4](digital-maker.html)

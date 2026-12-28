@@ -1,0 +1,127 @@
+@badge sailing-stages-1-2 | Sailing (stages 1 and 2) | Learn the boats and the safety kit, then sail a dinghy with an instructor.
+@uksection scouts
+@young
+@staged 1-2
+@icon <path d="M3 18c2 0 2-1.5 4.5-1.5S10 18 12 18s2-1.5 4.5-1.5S19 18 21 18"/><path d="M12 3v11M12 4l6 9h-6M11 6l-5 7h5"/><path d="M5 14.5h14l-2 2H7z"/>
+@version Follows the Sailing staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Know your dinghy from your yacht, put on a buoyancy aid, then sail, steer and stop.
+@official https://www.scouts.org.uk/staged-badges/sailing/
+@notice **You learn to sail on the water, with a qualified instructor.** Every sailing session is run by your leaders with a qualified instructor at a club, centre or approved activity. This page only helps you get ready: boat words, kit and safety. Never go on the water without them.
+@intro **There's another way to each stage.** The official pages say the RYA Youth Sailing Scheme Stage 1 counts for stage 1, and Stage 2 counts for stage 2. Ask your instructor.
+@intro **Much of stage 1 can be done on land,** though the official page says it's best done as part of a sailing activity. Finish stage 1 before you start stage 2.
+@grownup These stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. Stage 1 is mostly knowing and trying; stage 2 asks for real dinghy skills, including a capsize, so it suits a confident young sailor.
+@grownup All sailing is run by the leaders with a qualified instructor or an approved provider, who fit buoyancy aids and run capsize practice. Tell the leaders about swimming confidence and health needs. Leaders, or an RYA course, decide when each stage is done.
+@grownup The official pages say the requirements can be adapted to suit each young person, and suggest a free RNLI water safety visit.
+
+@section 1 | Stage 1 | Boats, places, warm-up, kit and a taster.
+
+@item 1a | Kinds of sailing boats
+@todo learn some different kinds of sailing boats.
+- **Dinghy:** a small boat. A great way to start.
+- **Single-hander:** a dinghy for one person.
+- **Keelboat or yacht:** a bigger boat sailed by a crew.
+- **Windsurf board:** a board with a sail you hold.
+!play uk-st-sail-boats
+@src Scouts: Sailing staged badge | https://www.scouts.org.uk/staged-badges/sailing/
+@src RYA: get started in sailing | https://www.rya.org.uk/get-started/sailing/
+
+@item 1b | Three safe places to sail
+@todo name three places you could safely go sailing.
+- At a sailing club or training centre, with an instructor.
+- Clubs and centres are on lakes, rivers and by the sea.
+- Always go with your leaders. Never sail on your own.
+@src Scouts: Sailing staged badge | https://www.scouts.org.uk/staged-badges/sailing/
+@src RYA: get started in sailing | https://www.rya.org.uk/get-started/sailing/
+
+@item 1c | Warm up
+@todo take part in a warm-up to get ready for sailing.
+- The official page suggests warm-ups that act out sailing moves.
+- **Tacking:** turning with the wind in front. Swap sides!
+- **Gybing:** turning with the wind behind. Swap sides again!
+- **Hiking out:** leaning out to keep the boat flat.
+@show
+- Play a sailing warm-up game with your leader: they call "tack!" or "gybe!" and you jump to the other side together.
+@src Scouts: Sailing staged badge | https://www.scouts.org.uk/staged-badges/sailing/
+@src Irish Sailing: sailing jargon | https://www.sailing.ie/Get-Started/Sailing-Jargon
+
+@item 1d | Dress right, and a buoyancy aid
+@todo dress right for sailing, and put on a buoyancy aid correctly.
+- Wear a wetsuit if you have one, old trainers or water shoes, a waterproof, a hat and sun cream.
+- Do up every zip, buckle and strap on your buoyancy aid.
+- Lift test: a grown-up lifts it by the shoulders. It shouldn't slide up.
+!play uk-st-sail-dress
+@show
+- Get dressed for sailing and put on your buoyancy aid. Ask a grown-up to check it with the lift test.
+@src Scouts: Sailing staged badge | https://www.scouts.org.uk/staged-badges/sailing/
+@src RYA: what to wear sailing | https://www.rya.org.uk/get-started/sailing/what-to-wear-sailing/
+@src RNLI: lifejackets and buoyancy aids | https://rnli.org/safety/lifejackets
+@src RYA: children's lifejackets | https://www.rya.org.uk/safety/childrens-life-jacket
+
+@item 1e | Taster session
+@todo try a taster session: name the parts of the boat, get in and out safely, balance the boat and move it in different directions.
+- **Bow** is the front. **Stern** is the back.
+- **Port** is left, **starboard** is right, facing the front.
+- The **mast** holds up the **sail**. The **boom** sticks out from the mast.
+- The **tiller** moves the **rudder**, and that steers.
+!play uk-st-sail-parts
+@show
+- At a taster with an instructor: point to each part and say its name.
+- Get in and out the way the instructor shows you, and help balance the boat.
+- Help sail it forwards and turn.
+!never get into a boat until the instructor says so.
+@src Scouts: Sailing staged badge | https://www.scouts.org.uk/staged-badges/sailing/
+@src Irish Sailing: sailing jargon | https://www.sailing.ie/Get-Started/Sailing-Jargon
+
+@section 2 | Stage 2 | Sail your dinghy.
+
+@item 2a | Launch and recover
+@todo launch your dinghy and bring it back in.
+- **Launch:** get the boat into the water.
+- **Recover:** bring it out again.
+- Your instructor shows you how, step by step.
+@show
+- Launch and recover your dinghy with your instructor.
+@src Scouts: Sailing stage 2 | https://www.scouts.org.uk/staged-badges/sailing/stage-2
+@src RYA: Youth Sailing Scheme Stage 1 | https://www.rya.org.uk/training/courses/youth-sailing-scheme-start-sailing-stage-1-sss1c
+
+@item 2b | Steer around a course
+@todo control where your dinghy goes and how fast, to steer round a course.
+- Move the tiller to steer.
+- Your instructor shows you how to go faster and slower.
+@show
+- Sail round a course your instructor sets.
+@src Scouts: Sailing stage 2 | https://www.scouts.org.uk/staged-badges/sailing/stage-2
+@src Irish Sailing: sailing jargon | https://www.sailing.ie/Get-Started/Sailing-Jargon
+
+@item 2c | Stop safely
+@todo stop your dinghy safely.
+- Look around first, then stop the way you were taught.
+@show
+- Stop your dinghy the way your instructor teaches you.
+@src Scouts: Sailing stage 2 | https://www.scouts.org.uk/staged-badges/sailing/stage-2
+
+@item 2d | Capsize
+@todo capsize, get to the shore safely, and get the dinghy back up.
+- Capsize means the boat tips over. It's part of learning.
+- If you go in: stay calm, float on your back, and do what your instructor taught you.
+- Your instructor is there to help.
+!play uk-st-sail-capsize
+@show
+- Practise a capsize with your instructor in calm water.
+!never practise a capsize without your instructor there.
+@src Scouts: Sailing stage 2 | https://www.scouts.org.uk/staged-badges/sailing/stage-2
+@src RNLI: float to live | https://rnli.org/float
+
+@item 2e | Moor your dinghy
+@todo show you can moor your dinghy.
+- Mooring means tying your boat to a rope or chain with a floating ball.
+@show
+- Moor your dinghy with your instructor.
+@src Scouts: Sailing stage 2 | https://www.scouts.org.uk/staged-badges/sailing/stage-2
+@src Irish Sailing: sailing jargon | https://www.sailing.ie/Get-Started/Sailing-Jargon
+
+@after
+- Learn about water safety with the RNLI: [RNLI educational visits](https://rnli.org/youth-education/educational-visits)
+- Ready for more? Try [Nautical Skills stages 1 and 2](nautical-skills-stages-1-2.html) or [Paddle Sports stages 1 to 3](paddle-sports.html).

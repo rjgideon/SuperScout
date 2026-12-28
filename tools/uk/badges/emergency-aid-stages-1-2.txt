@@ -1,0 +1,109 @@
+@badge emergency-aid-stages-1-2 | Emergency Aid (stages 1 and 2) | Learn how to get help, what to say when you call 999, and how to help someone who is hurt.
+@uksection scouts
+@young
+@staged 1-2
+@icon <rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>
+@version Follows the Emergency Aid staged badge, stages 1 and 2, on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Get help, call 999, and help someone who is hurt until help comes.
+@official https://www.scouts.org.uk/staged-badges/emergency-aid/
+@grownup These first two stages are usually done in Squirrels, Beavers or Cubs, but anyone can start them. Your child explains to a leader or another adult what they would do. The leaders decide when a stage is done.
+@grownup This page is no substitute for first aid training. The steps here come from the British Red Cross and the NHS. Children should always get an adult first, and practise any hands-on parts, like rolling a friend onto their side, with a leader watching. The official page says a first aid award from a recognised provider covering the same ground earns the badge.
+@grownup The official page says the requirements can be adapted to suit each young person. If talking about blood or being hurt upsets your child, tell the leaders.
+
+@section 1 | Stage 1 | Get help, call 999, and help someone who is hurt.
+
+@item 1a | Why getting help matters
+@todo tell a grown-up why getting help is the most important job.
+- First, look for danger. Don't get hurt too.
+- Shout for a grown-up near you.
+- A grown-up or the 999 team know what to do.
+!play uk-st-ea-help
+@show
+- Tell your leader what you would do first if a friend fell over and was badly hurt.
+@src Scouts: Emergency Aid stage 1 | https://www.scouts.org.uk/staged-badges/emergency-aid/stage-1
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@item 1b | Calling 999
+@todo tell a grown-up what you would say when you call 999.
+!911 when someone is badly hurt and needs help fast. 112 works too.
+- Say which service you need: ambulance, fire or police.
+- Say **where you are**. Look for a road sign or a big landmark.
+- Say **what happened**.
+- Listen and do what they tell you. Don't hang up until they say so.
+!play uk-st-ea-call
+@show
+- Play a pretend 999 call with your leader. Never call 999 for real just to practise.
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@item 1c | Someone who is unconscious
+@todo tell a grown-up how you would help someone who won't wake up.
+- Gently shake their shoulders and shout, "Are you OK?"
+- Look, listen and feel: is their chest moving?
+- If they are breathing, roll them onto their side and tilt their head back.
+- Call 999, or get a grown-up to call.
+@show
+- With your leader watching, practise rolling a friend onto their side on a soft floor.
+@src British Red Cross: unresponsive and breathing | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing
+
+@item 1d | Someone who is bleeding
+@todo tell a grown-up how you would help someone who is bleeding a lot.
+- Press hard on the cut with something clean, like a cloth or a jumper.
+- Call 999, or get a grown-up to call.
+- Keep pressing until help comes.
+!play uk-st-ea-steps
+@show
+- Show your leader how you would press on a pretend cut with a clean cloth.
+@src British Red Cross: bleeding heavily | https://www.redcross.org.uk/first-aid/learn-first-aid/bleeding-heavily
+
+@item 1e | Help them feel calm
+@todo tell a grown-up how you would help a hurt person feel calm.
+- Stay with them. Tell them your name.
+- Talk in a calm, kind voice.
+- Tell them help is coming.
+@discuss what kind words you could say to a friend who is hurt and scared.
+@src British Red Cross: asthma attack (reassure them, stay with them) | https://www.redcross.org.uk/first-aid/learn-first-aid/asthma-attack
+
+@section 2 | Stage 2 | Everything in stage 1, plus burns and asthma.
+
+@item 2a | Getting help, calling 999, keeping calm
+@todo tell a grown-up again why getting help matters, what to say on a 999 call, and how to keep someone calm.
+- Stage 2 asks for these again, so look back at stage 1.
+- Whoever you call, they will want to know where you are, what happened and a phone number to call back.
+@show
+- Play a pretend 999 call with your leader, without looking at the page.
+@src Scouts: Emergency Aid stage 2 | https://www.scouts.org.uk/staged-badges/emergency-aid/stage-2
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@item 2b | Unconscious and bleeding
+@todo explain how to help someone who is unconscious, and someone who is bleeding.
+- Unconscious: check they're breathing, roll them onto their side, tilt the head back, call 999.
+- Bleeding: press on it, call 999, keep pressing.
+@src British Red Cross: unresponsive and breathing | https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing
+@src British Red Cross: bleeding heavily | https://www.redcross.org.uk/first-aid/learn-first-aid/bleeding-heavily
+
+@item 2c | A burn
+@todo explain how to help someone who has a burn.
+- Cool the burn under cold running water for **at least 20 minutes**.
+- Then cover it loosely with cling film or a clean plastic bag.
+- Don't pull off anything stuck to the burn.
+- No butter or creams.
+- Call 999 if the burn looks bad. A child with a burn should see a doctor or nurse.
+!play uk-st-ea-burn
+@show
+- Show your leader where the cold tap is at your meeting place, and how you'd hold a burnt hand under it.
+@src British Red Cross: burns | https://www.redcross.org.uk/first-aid/learn-first-aid/burns
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+
+@item 2d | An asthma attack
+@todo explain how to help someone having an asthma attack.
+- Help them sit in a way that feels comfy.
+- Help them take their inhaler (their own one).
+- Stay with them and keep them calm.
+- Call 999 if it gets worse, they have no inhaler, or they can't talk.
+@discuss does anyone in your group use an inhaler? Where is it kept?
+@src British Red Cross: asthma attack | https://www.redcross.org.uk/first-aid/learn-first-aid/asthma-attack
+
+@after
+Ready for more? [Emergency Aid stages 3 and 4](emergency-aid.html)
