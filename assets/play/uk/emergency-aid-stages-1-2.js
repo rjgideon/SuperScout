@@ -13,7 +13,7 @@
 
   SS.add('uk-st-ea-call', SS.sort({
     title: 'What do you say on a 999 call?', intro: 'Tap Say it or Not needed.',
-    bins: [{ id: 'say', label: '📞 Say it' }, { id: 'no', label: '🤐 Not needed' }],
+    bins: [{ id: 'say', label: '📞 Say it' }, { id: 'no', label: '🚫 Not needed' }],
     cards: [
       { t: '<span class="pic">🚑</span>Which service', bin: 'say', why: 'They ask: ambulance, fire or police?' },
       { t: '<span class="pic">📍</span>Where you are', bin: 'say', why: 'So help can find you. A road name or landmark helps.' },

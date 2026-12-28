@@ -348,6 +348,8 @@ def main():
             page = localise(B.inline_figs(page), path)
             if sec[0] in YOUNG:
                 page = page.replace("and with your Scout leaders, who decide when you've done each part.", 'and with the %s leaders, who decide when each part is done.' % sec[1])
+            elif EXTRA[r['key']].get('young'):
+                page = page.replace("and with your Scout leaders, who decide when you've done each part.", 'and with your leaders, who decide when each part is done.')
             open(path, 'w', encoding='utf-8').write(relink(page))
             print('uk/%-36s %3d items %3d activities %3d sources' % (r['file'], r['n'], len(r['used']), len({x[1] for s in r['sections'] for it in s['items'] for x in it['src']} | {x[1] for x in r['sources']})))
     total = len({g for r in badges for g in r['used']})
