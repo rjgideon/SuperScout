@@ -36,9 +36,8 @@ Good challenges are ones you care about, a bit of a stretch, and small enough to
 
 @item 2 | Plan using the Experience Principles
 @todo plan your challenge so you do at least one thing under each of the six Experience Principles.
-Here are the six, with ideas for a community challenge. They're our ideas, not a set list.
+Here are the six, with ideas for a challenge on the theme of community. They're our ideas, not a set list.
 | Principle | What it means | Ideas |
-| --- | --- | --- |
 | **Discover** | Learn something new | Ask people locally what they need, or read about the issue |
 | **Experience** | Try something out | Volunteer with a group that already does this work |
 | **Mobilise** | Bring other people together | Get friends, your Unit or neighbours to help on the day |

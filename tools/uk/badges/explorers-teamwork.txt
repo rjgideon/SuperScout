@@ -1,0 +1,53 @@
+@badge explorers-teamwork | Teamwork | Three of five teamwork challenges: local teams, a day with an established team, a joint project and a team-taught skill.
+@uksection explorers
+@icon <circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="8" r="2.5"/><path d="M3 19v-3a4 4 0 0 1 8 0v3M13 19v-3a4 4 0 0 1 8 0v3"/>
+@version Follows the Explorers Teamwork Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills world
+@card Work in, study and build teams in your community.
+@official https://www.scouts.org.uk/explorers/activity-badges/teamwork/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. With a team you don't know, find out who your contact is and what to do if you feel unsafe.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: A local team
+@todo find out about a team working in your community or in local Scouting, such as an activity team, a District team, a sports team, a litter-picking group or a food bank team.
+**Discover** means to learn something new.
+- Ask: what are the roles, how do they decide things, how do they keep volunteers coming back?
+@src Scouts: Explorers Teamwork Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/teamwork/
+
+@item 2 | Experience: A day with a team
+@todo spend a day working in a well-established team and learn about its roles, like an activity team at a big camp or a community fundraising event.
+**Experience** means to try something out.
+- Ask to try more than one job, and notice how the team talks to each other.
+@show
+- Spend the day with the team, then tell your leader what each role did.
+@src Scouts: Explorers Teamwork Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/teamwork/
+
+@item 3 | Mobilise: A joint project
+@todo form a team with people from another Unit nearby and work on a local task together, planning roles, communication, how you'll hold each other to account and how you'll sort out problems.
+**Mobilise** means to bring other people together.
+- Agree a group chat or meeting time that suits both Units.
+!play uk-ex-tw-joint
+@show
+- Run the joint project.
+@src Scouts: Explorers Teamwork Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/teamwork/
+
+@item 4 | Solve: Team-building
+@todo run three different team-building activities, then talk with your group about the challenges and how to overcome them, including communication and listening.
+**Solve** means to fix a problem.
+- Mix it up: one silent game, one puzzle, one physical challenge.
+!play uk-ex-tw-good
+@src Scouts: Explorers Teamwork Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/teamwork/
+
+@item 5 | Create: Teach it as a team
+@todo make a team presentation or demonstration that teaches others a skill, activity or idea, deciding together how to share planning, preparation and delivery so everyone contributes.
+**Create** means to make something that didn’t exist before.
+- Give everyone a part to deliver, not just a job behind the scenes.
+@show
+- Deliver it as a team.
+@src Scouts: Explorers Teamwork Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/teamwork/

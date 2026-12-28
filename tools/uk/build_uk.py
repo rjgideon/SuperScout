@@ -63,6 +63,7 @@ for f in sorted(os.listdir(UKPLAY)):
 # ---------- emblem icons (24 x 24 line drawings, our own) ----------
 B.ICON.update({
  'uk': '<path d="M5 21V3.5M5 4.5c5-2.5 8 2.5 14 0v9c-6 2.5-9-2.5-14 0"/>',
+ 'explorers': '<circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
 })
 DEFAULT_ICON = '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1L12 14.6l-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z"/>'
 
@@ -285,7 +286,7 @@ def sections_of(r):
 
 def guide_label(r):
     """The guide's name in a search result. Young sections share badge names with Scouts (Chef, Artist), so they say whose."""
-    return '%s (%s)' % (r['title'], SEC[r['sec']][1]) if r['sec'] in YOUNG else r['title']
+    return '%s (%s)' % (r['title'], SEC[r['sec']][1]) if r['sec'] in YOUNG or (r['sec'] == 'explorers' and not EXTRA[r['key']].get('award')) else r['title']
 
 
 def activities(badges, topics, info):
@@ -352,8 +353,8 @@ def section_page(sec, badges, staged):
         o[0] = o[0].replace('<body>', '<body class="young">', 1)
     o.append('<main id="main">\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> %s</p>' % name)
     o.append('<div class="guide-title">%s<h1>%s <span class="ages">ages %s</span></h1></div>\n<p class="lead">%s</p>\n<p class="meta"><span class="tag">%d guides</span> <a class="btn btn-outline btn-small" href="%s">Official %s badges</a></p>\n</div></div>' % (
-        emblem(key), name, ages, html.escape(kid, quote=False), len(mine), official, name))
-    o.append('<section class="section"><div class="wrap">\n<div class="grownup"><h2>%s</h2>\n<p>%s</p>\n<p>The badges, their names and their requirements belong to The Scout Association. Each guide links to its official badge page, so always check there and with the %s leaders.</p></div>' % ('For the grown-up helping' if young else 'How these guides work', html.escape(adult, quote=False), name))
+        emblem(key), name, ages, html.escape(kid, quote=False), len(allmine) if key == 'explorers' else len(mine), official, name))
+    o.append('<section class="section"><div class="wrap">\n<div class="grownup"><h2>%s</h2>\n<p>%s</p>\n<p>The badges, their names and their requirements belong to The Scout Association. Each guide links to its official badge page, so always check there and with the %s leaders.</p></div>' % ('For the grown-up helping' if young else 'How these guides work', html.escape(adult, quote=False), name if young else one))
     o.append('<h2 id="badges">%s activity badges</h2>' % name)
     if mine:
         o.append('<div class="grid">\n%s\n</div>' % '\n'.join(card(r) for r in mine))

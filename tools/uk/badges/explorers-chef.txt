@@ -1,0 +1,63 @@
+@badge explorers-chef | Chef | Three of five food challenges, from a cooking competition to a menu for a gala dinner.
+@uksection explorers
+@icon <path d="M7 13.5V20h10v-6.5"/><path d="M7 13.5a4 4 0 0 1-.8-7.9A5 5 0 0 1 15.8 5.6 4 4 0 0 1 17 13.5z"/><path d="M7 17h10"/>
+@version Follows the Explorers Chef Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Food history, competitions, ethical food and cooking somewhere new.
+@official https://www.scouts.org.uk/explorers/activity-badges/chef/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@notice **Backwoods Cooking Edition.** Scouts says the Chef badge has a camp-cooking version called the Backwoods Cooking Edition. We couldn't find its own requirements, so ask your leader.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Chef](chef.html) guide covers kitchen hygiene, knife safety and planning a menu.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Follow food safety rules every time, and check every ingredient for allergens.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: The story of a food
+@todo find out the history of a recipe, a cooking method or a traditional food. You could also make something the traditional way, without modern techniques.
+**Discover** means to learn something new.
+- Ideas: bread baked over a fire, a family recipe, a festival dish, how tea or chocolate reached Britain.
+- Ask older relatives, look in old cookbooks, or visit a working mill or museum kitchen.
+@src Scouts: Explorers Chef Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/chef/
+
+@item 2 | Experience: Hold a cooking competition
+@todo hold a cooking competition in your Unit or District.
+**Experience** means to try something out.
+- Set clear rules: time limit, budget, kit, and how judging works.
+- Ask everyone for allergies before you choose ingredients, and label every dish.
+- Have one person whose job is reminding everyone about safety.
+!play uk-ex-chef-allergy
+@show
+- Organise and run the competition.
+@src Scouts: Explorers Chef Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/chef/
+@src GOV.UK: food allergy and intolerance advice | https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers/food-allergy-and-intolerance-advice-for-consumers
+
+@item 3 | Mobilise: Food and fairness
+@todo look at social issues around how food is produced, and take action to reduce their impact.
+**Mobilise** means to bring other people together.
+- Issues include food waste, farm workers' pay, animal welfare, food miles and packaging.
+- You could visit a farm or producer, research where your Unit's food comes from, or run a campaign to cut waste at camp.
+@src Scouts: Explorers Chef Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/chef/
+
+@item 4 | Solve: Cook it somewhere new
+@todo plan a recipe or menu for your normal kitchen, then make it in a different setting, such as on camping stoves or a fire, improvising utensils and keeping it hygienic.
+**Solve** means to fix a problem.
+- Work out what changes: heat control, water, washing up, keeping food cold.
+- Plan how you'll wash hands and keep raw meat apart from ready-to-eat food.
+- Cook meat and poultry until steaming hot all the way through, with no pink in the middle.
+!play uk-ex-chef-safe
+@show
+- Cook the meal in the new setting and keep it hygienic from start to finish.
+@src Scouts: Explorers Chef Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/chef/
+@src NHS inform: preparing and cooking food safely | https://nhsinform.scot/healthy-living/food-and-nutrition/food-safety-and-hygiene/preparing-and-cooking-food-safely
+
+@item 5 | Create: Menu for an event
+@todo design a menu for a particular event, such as a gala dinner or a street food tasting night, with a budget and a shopping list.
+**Create** means to make something that didn’t exist before.
+- Think about who's coming, dietary needs, faiths and allergies.
+- Cost it per person and check it fits the budget.
+- Write a shopping list grouped by shop aisle.
+@src Scouts: Explorers Chef Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/chef/

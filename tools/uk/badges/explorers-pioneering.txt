@@ -1,0 +1,70 @@
+@badge explorers-pioneering | Pioneering | One big build day, then three of five challenges from a lolly-stick bridge to leading your own structure.
+@uksection explorers
+@icon <path d="M4 20L12 4l8 16M7 14h10M3 20h18"/>
+@version Follows the Explorers Pioneering Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills outdoors
+@card A large pioneering project plus three build challenges.
+@official https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Pioneer](pioneer.html) guide covers the knots and lashings you'll need.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Plan builds to be safe while you build them and once they're up, and follow Scouts' safe pioneering tips.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | A large-scale build
+@todo take part in at least one large-scale pioneering project, built over a day.
+- Examples: a tower, a monkey bridge, a raft or a gateway for camp.
+- Everyone wears gloves while handling ropes and poles, and helmets where things could fall.
+- An adult checks the finished structure before anyone goes on it.
+@show
+- Take part in the build and the safety checks.
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+@src Scouts: pioneering safety tips | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/safe-pioneering/safety-tips/
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Pioneering in buildings
+@todo find out how pioneering ideas or inventions became important in modern building, such as Leonardo da Vinci's self-supporting bridge.
+**Discover** means to learn something new.
+- Da Vinci's bridge holds itself up by how the poles lock together, with no ropes or nails.
+- Look for the same ideas in roofs, scaffolding and bridges.
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+
+@item 2 | Experience: Build a structure
+@todo take part in a pioneering project: a big structure as a team, or a smaller one on your own.
+**Experience** means to try something out.
+- Know your lashings: a square lashing joins poles at right angles, a diagonal lashing pulls together poles that cross but don't touch, and a sheer lashing joins two poles for a sheer legs or an A-frame.
+!play uk-ex-pio-lash
+@show
+- Build the structure with an adult checking it.
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+@src Scout Adventures: lashings guide | https://prod-cms.scouts.org.uk/media/2710/scout-adventures-lashings-guide.pdf
+
+@item 3 | Mobilise: Lead a team build
+@todo research a pioneered structure, then lead a team to plan and build it, thinking about how to make it accessible.
+**Mobilise** means to bring other people together.
+- Give everyone a clear job: pole team, rope team, safety checker.
+- Accessible could mean a low step, a wider walkway or a structure people can use seated.
+@show
+- Lead the team build, with an adult checking it before it's used.
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+
+@item 4 | Solve: Lolly-stick bridge
+@todo make a bridge or similar from lolly sticks and rubber bands, test how much weight it holds, and work out how to make it stronger.
+**Solve** means to fix a problem.
+- Triangles are stronger than squares, because they can't change shape without a side changing length.
+- Test by adding weights one at a time, and record the load when it fails.
+!play uk-ex-pio-tri
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/
+
+@item 5 | Create: Design something useful
+@todo design a useful pioneered structure, like a washing-up station or a pot hanger for a fire, with drawings, a scale model and a guide, then build it for real.
+**Create** means to make something that didn’t exist before.
+- Make your guide clear enough that another Unit could build it.
+@show
+- Build your design for real and have an adult check it.
+@src Scouts: Explorers Pioneering Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/pioneering/

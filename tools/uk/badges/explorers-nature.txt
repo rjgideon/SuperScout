@@ -1,0 +1,56 @@
+@badge explorers-nature | Nature | Three of five nature challenges: research, observe, lead a clean-up, solve a problem and build wildlife homes.
+@uksection explorers
+@icon <path d="M12 21V11M12 11c0-4 3-7 8-7 0 5-3 7-8 7zM12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 5.5 7 5.5z"/>
+@version Follows the Explorers Nature Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Watch wildlife, act on human impact and build wildlife homes.
+@official https://www.scouts.org.uk/explorers/activity-badges/nature/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Nature](nature.html) and [Environmental Conservation](environmental-conservation.html) guides cover identifying wildlife and habitats.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Conservation research
+@todo choose an area of the natural world, like a group of plants or animals, and research its conservation and environmental impact, from first-hand accounts or by joining a study.
+**Discover** means to learn something new.
+- Citizen science surveys like the RSPB's Big Garden Birdwatch let you add real data.
+@src Scouts: Explorers Nature Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/nature/
+
+@item 2 | Experience: Watch nature
+@todo observe the natural world around you, for example on a nature walk identifying plants, or watching birds or other wildlife.
+**Experience** means to try something out.
+- Keep still and quiet, and use binoculars or a phone zoom rather than getting close.
+- Stick to paths and leave nests and dens alone.
+@src Scouts: Explorers Nature Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/nature/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 3 | Mobilise: Human impact
+@todo look at how people affect nature, such as pollution, deforestation or farming, and lead a local conservation activity, like a river or path clean-up or a nature count.
+**Mobilise** means to bring other people together.
+- Wear gloves, use litter pickers and never touch sharps. Tell an adult about anything dangerous.
+!play uk-ex-nat-impact
+@show
+- Lead the activity with an adult there.
+@src Scouts: Explorers Nature Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/nature/
+
+@item 4 | Solve: Living together
+@todo come up with an idea to reduce people's impact on nature and help people and wildlife share space, at home, in gardens or in businesses.
+**Solve** means to fix a problem.
+- Ideas: a hedgehog hole in a fence, a wildflower strip, cutting light at night, a car park that drains into a rain garden.
+@src Scouts: Explorers Nature Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/nature/
+
+@item 5 | Create: Wildlife homes
+@todo design and build several wildlife structures that work together to boost biodiversity in an outdoor space, such as nesting boxes, bug habitats and small mammal shelters.
+**Create** means to make something that didn’t exist before.
+- Put bird boxes out of direct sun and out of reach of cats.
+- A bug hotel needs a mix of hollow stems, wood and leaves, in a sheltered spot.
+!play uk-ex-nat-home
+@show
+- Build and place the structures with the landowner's permission.
+@src Scouts: Explorers Nature Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/nature/
+@src RSPB: build a bug hotel | https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/build-a-bug-hotel

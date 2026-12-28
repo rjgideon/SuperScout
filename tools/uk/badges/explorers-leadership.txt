@@ -1,0 +1,61 @@
+@badge explorers-leadership | Leadership | Three of five leadership challenges: learn the styles, lead for real, run a campaign and teach others.
+@uksection explorers
+@icon <circle cx="12" cy="6.5" r="2.5"/><path d="M8 20v-5.5a4 4 0 0 1 8 0V20M5 20h14"/>
+@version Follows the Explorers Leadership Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Learn leadership styles, then lead a session, a campaign or a workshop.
+@official https://www.scouts.org.uk/explorers/activity-badges/leadership/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@notice **Young Leaders:** the official page says some of what you already do as a Young Leader may count. Ask your leader.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Leadership styles
+@todo learn about different leadership styles, find out which one is closest to yours, and discuss which styles suit which situations.
+**Discover** means to learn something new.
+|Style|What it looks like|Good for|
+|Telling|The leader decides and gives clear instructions|Emergencies, or when time is short|
+|Coaching|The leader explains and helps people learn|A team that's new to the task|
+|Sharing|The leader and team decide together|A team that knows what it's doing|
+|Handing over|The team decides and gets on with it|An experienced, confident team|
+- These are common ways of describing styles, in our own words. No style is best: good leaders switch.
+!play uk-ex-ld-style
+@src Scouts: Explorers Leadership Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/leadership/
+
+@item 2 | Experience: Lead something real
+@todo take an active role leading a camp, event, project or session, choosing the style the situation needs, and ask other Explorers for feedback.
+**Experience** means to try something out.
+- Agree with your leader what you're in charge of.
+- Ask for feedback with two questions: what did I do well, and what should I change?
+!play uk-ex-ld-feedback
+@show
+- Lead the activity and collect feedback.
+@src Scouts: Explorers Leadership Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/leadership/
+
+@item 3 | Mobilise: Lead a charity campaign
+@todo lead a charity campaign or activity: decide the outcome you want, build a team and plan how to make it happen.
+**Mobilise** means to bring other people together.
+- Get advice before you fundraise. Charities and Scouts have rules on collecting money.
+@show
+- Lead the campaign with your team.
+@src Scouts: Explorers Leadership Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/leadership/
+
+@item 4 | Solve: Escape room
+@todo go to an escape room and give different people different leadership roles for different parts, then decide as a group which style worked best.
+**Solve** means to fix a problem.
+- Agree the roles before you start, like a timekeeper, a clue coordinator and a decision-maker.
+- An outside company runs it, so your leader checks it meets Scouts' rules.
+@src Scouts: Explorers Leadership Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/leadership/
+
+@item 5 | Create: Design a leadership workshop
+@todo design a workshop on how to be a good leader. Leadership can mean encouraging others or teaching a skill, not just being in charge.
+**Create** means to make something that didn’t exist before.
+- Include a game, a discussion and something people take away.
+@show
+- Run your workshop for a group.
+@src Scouts: Explorers Leadership Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/leadership/

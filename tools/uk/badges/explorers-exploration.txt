@@ -1,0 +1,58 @@
+@badge explorers-exploration | Exploration | Three of five challenges for curious Explorers: famous expeditions, field journals, rights of way and planning your own.
+@uksection explorers
+@icon <path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>
+@version Follows the Explorers Exploration Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors world
+@card Explorers, field journals, paths and expedition planning.
+@official https://www.scouts.org.uk/explorers/activity-badges/exploration/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Navigator](navigator.html) and [Hikes Away](hikes-away.html) guides cover maps and routes.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Buddy up when you explore somewhere new.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: An explorer's story
+@todo research an explorer from history or today: their journey, and its effect on people, the environment or science.
+**Discover** means to learn something new.
+- Ask: who went with them, who helped them, and how did people living there see it?
+@src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/
+
+@item 2 | Experience: A field journal
+@todo find your way round an unfamiliar area and record it in a detailed field journal or digital map, with natural features, historic landmarks and local culture.
+**Experience** means to try something out.
+- Note grid references, sketches, photos and what people tell you.
+@show
+- Explore the area safely and share your journal.
+@src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/
+
+@item 3 | Mobilise: Rights of way
+@todo research public rights of way near you and any access issues or campaigns, then join or work with a local group that looks after paths.
+**Mobilise** means to bring other people together.
+|Waymark colour|Path|Who can use it|
+|Yellow|Footpath|Walkers|
+|Blue|Bridleway|Walkers, horse riders and cyclists|
+|Purple|Restricted byway|As a bridleway, plus horse-drawn vehicles|
+|Red|Byway open to all traffic|Everyone, including motor vehicles|
+- Your county or unitary council keeps the official map of rights of way.
+!play uk-ex-expl-row
+!play uk-ex-expl-cycle
+@src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/
+@src GOV.UK: rights of way and accessing land | https://www.gov.uk/right-of-way-open-access-land/use-public-rights-of-way
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 4 | Solve: Plan an expedition
+@todo write a detailed plan for an expedition somewhere remote or hard to reach, covering transport, safety, kit, budget and team roles, as if you were really going.
+**Solve** means to fix a problem.
+- Include a plan B and an emergency plan.
+@src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/
+
+@item 5 | Create: Capture a place
+@todo while exploring, collect things, images or sounds, and use them to make something that shares your experience of the place.
+**Create** means to make something that didn’t exist before.
+- Leave natural things where they belong. Take photos and recordings instead of plants or stones.
+@src Scouts: Explorers Exploration Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/exploration/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors

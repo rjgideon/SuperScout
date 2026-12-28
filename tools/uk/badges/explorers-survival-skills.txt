@@ -1,0 +1,68 @@
+@badge explorers-survival-skills | Survival Skills | Three of five survival challenges, from fire and shelter to a kit for a winter storm.
+@uksection explorers
+@icon <path d="M12 3c2.5 3 4.5 5.5 4.5 9a4.5 4.5 0 0 1-9 0c0-2 1-3.5 2-4.5.3 1.5 1 2.5 2.5 3C11 8 12 6 12 3z"/><path d="M5 21l14-4M5 17l14 4"/>
+@version Follows the Explorers Survival Skills Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Fire, shelter, emergencies and a survival kit you design.
+@official https://www.scouts.org.uk/explorers/activity-badges/survival-skills/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Survival Skills](survival-skills.html) guide covers shelters, fire lighting and signalling.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. Fire lighting happens only where it's allowed and with an adult there.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Ways to light a fire
+@todo find out about and show different ways to build and light fires outdoors, the good and bad points of each, fire safety, and how the rules on fires change from place to place.
+**Discover** means to learn something new.
+- Compare lay shapes: a tepee catches fast, a log cabin burns steady for cooking.
+- Compare lighting methods: matches, a ferro rod and steel, or a fire steel with cotton wool or birch bark.
+- Use natural tinder and kindling, never fuels or petroleum jelly.
+- Fires aren't allowed in many places: most open countryside, many campsites and during dry spells. Always check with the landowner.
+@show
+- With an adult there, build and light two different fires where it's allowed, then put them out completely.
+@src Scouts: Explorers Survival Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/survival-skills/
+@src Scout Adventures: fire lighting guide | https://prod-cms.scouts.org.uk/media/2711/scout-adventures-fire-lighting-guide.pdf
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 2 | Experience: A survival camp
+@todo take part in a survival camp or outdoor challenge where you build a shelter, cook on a fire and carry what you need, with little kit and changing conditions.
+**Experience** means to try something out.
+- Build your shelter before dark, out of the wind and off the wet ground.
+- Plan for the weather getting worse, and know when to call it off.
+@show
+- Take part in the camp with your leader, and look back at what you'd change.
+@src Scouts: Explorers Survival Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/survival-skills/
+@src Scouts: survival shelters activity | https://scouts.org.uk/activities/survival-shelters
+
+@item 3 | Mobilise: Support an emergency service
+@todo connect with a group that helps people prepare for or respond to emergencies, such as search and rescue, the fire service or a humanitarian charity, and find a way to support it.
+**Mobilise** means to bring other people together.
+- Ideas: volunteer at an open day, fundraise, or raise awareness of local risks like flooding or water safety.
+@show
+- Find the organisation, agree how you'll help, and do it.
+@src Scouts: Explorers Survival Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/survival-skills/
+
+@item 4 | Solve: Act out a survival situation
+@todo act out a realistic survival situation, like getting lost on a hike or being stranded after a storm, using only the kit you'd normally carry. Cover navigation, first aid, shelter and calling for help.
+**Solve** means to fix a problem.
+- In the UK, call 999 and ask for the police, then mountain rescue, if someone is lost or hurt in the hills.
+- If you're lost, stop, think, and stay together. Moving can make it worse.
+- Six whistle blasts or torch flashes a minute is the international distress signal.
+!play uk-ex-surv-lost
+@show
+- Act out the situation with your group and a leader, then review what you did.
+@src Scouts: Explorers Survival Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/survival-skills/
+@src BMC: what to do in a hill walking emergency | https://www.thebmc.co.uk/en/what-to-do-in-a-hill-walking-emergency
+@src UKClimbing: a whistle might save your life | https://www.ukclimbing.com/articles/skills/simple_items_that_might_save_your_life_a_whistle-15021
+
+@item 5 | Create: Design a survival kit
+@todo research and build a survival kit for a specific environment or emergency, like a winter storm, a wildfire or a remote expedition, and present it as a poster, video or guide.
+**Create** means to make something that didn’t exist before.
+- Explain each item: what it's for, and why it beats the alternative.
+- Keep it light enough to carry. Every item should earn its place.
+!play uk-ex-surv-kit
+@src Scouts: Explorers Survival Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/survival-skills/

@@ -1,0 +1,58 @@
+@badge explorers-life-skills | Life Skills | Three of five everyday skills: laundry, flat-pack, debate, public transport and a monthly budget.
+@uksection explorers
+@icon <rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h2"/>
+@version Follows the Explorers Life Skills Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Laundry, flat-pack, debate, a bus journey and a budget.
+@official https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Money Skills](money-skills.html) guide covers budgets and bank accounts.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. For DIY, use the right tools and a safe workspace, and have an adult check anything you build before it's used.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Laundry
+@todo learn to wash, dry and care for different clothes: read care labels, pick settings, compare detergents, treat stains, and think about how good habits save money and make clothes last.
+**Discover** means to learn something new.
+- Care labels show a washtub (with a temperature or a hand), a triangle for bleach, a square for drying, an iron and a circle for dry cleaning. A cross means don't.
+- Separate darks, lights and colours, and check pockets first.
+!play uk-ex-life-label
+@src Scouts: Explorers Life Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+@src AEG: laundry symbols guide | https://www.aeg.co.uk/local/from-AEG/laundry-symbols-guide/
+
+@item 2 | Experience: Flat-pack
+@todo build a piece of flat-pack furniture or equipment from its instructions, keep a checklist or note of how you followed them, and explain how it builds problem-solving and independence.
+**Experience** means to try something out.
+- Lay out and count every part first.
+- Some furniture needs fixing to the wall so it can't tip. Check the instructions.
+@show
+- Build it and have an adult check it before use.
+@src Scouts: Explorers Life Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+
+@item 3 | Mobilise: Discussion or debate
+@todo take part in a group discussion or debate, practise listening properly and speaking clearly, and think about how tone, body language and empathy change how your message lands.
+**Mobilise** means to bring other people together.
+- Listening well means not planning your reply while they're talking. Sum up their point before you answer.
+@src Scouts: Explorers Life Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+
+@item 4 | Solve: Plan a journey
+@todo plan a journey using only public transport: compare options, cost and time. You could challenge a friend to get furthest within a set time and budget.
+**Solve** means to fix a problem.
+- Check for a young person's railcard or local bus pass. They can cut fares a lot.
+- Tell someone your plan and keep your phone charged.
+@show
+- Plan the journey and, if your leader agrees, do it.
+@src Scouts: Explorers Life Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+
+@item 5 | Create: Monthly budget
+@todo design a one-month personal budget with income, savings and essential costs, in a spreadsheet or app, with tips for staying on track and avoiding debt.
+**Create** means to make something that didn’t exist before.
+- List income first, then fixed costs, then savings, then what's left to spend.
+- MoneyHelper, from the government-backed Money and Pensions Service, has a free budget planner.
+!play uk-ex-life-budget
+@src Scouts: Explorers Life Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/life-skills/
+@src MoneyHelper: budget planner | https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner

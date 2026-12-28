@@ -1,0 +1,83 @@
+@badge explorers-camper | Camper | For Explorers who camp: seven nights under canvas, then three of five challenges from stove cooking to running your own camp.
+@uksection explorers
+@icon <path d="M3 19L12 5l9 14z"/><path d="M12 5v14M9 19l3-5 3 5M2 19h20"/>
+@version Follows the Explorers Camper Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Seven nights camping, then cook, plan and improve camping for others.
+@official https://www.scouts.org.uk/explorers/activity-badges/camper/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Camper](camper.html) and [Nights Away](nights-away.html) guides cover pitching, kit and camp cooking.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. **Never use a stove, barbecue or heater inside a tent or any closed space:** it can fill with carbon monoxide, which you can't see or smell.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | Camp for seven nights
+@todo camp outdoors for at least seven nights in total as an Explorer, across two or more events. At least three of those nights must be on top of nights you've already counted for something else.
+- Count nights in a tent, bivvy or hammock outdoors. Nights in a hut don't count here.
+- They must be over at least two separate events, such as a weekend camp and a summer camp.
+- Keep a list: date, place, how many nights, and what you slept in.
+- Our reading of the "three nights" rule is that at least three nights must be new for this badge. Check with your leader.
+@show
+- Camp for the seven nights and show your list to your leader.
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: How camping kit has changed
+@todo find out how camping equipment has changed over the last 20 to 40 years, focusing on one area that interests you, such as tents, stoves or sleeping kit.
+**Discover** means to learn something new.
+- Ask older leaders, parents or grandparents what they camped with, and look in your Group's kit store for older gear.
+- Compare weight, materials, cost and how easy it is to use.
+- Think about what's better now, and what was better then (repairable canvas, for example).
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
+
+@item 2 | Experience: Cook on three stoves
+@todo cook a meal on three different kinds of camping stove, and think about which suits your camping and how to keep people and the environment safe with each.
+**Experience** means to try something out.
+- Common types: a gas canister stove, a meths (spirit) burner and a liquid-fuel stove. Your Group may also have a large two-ring gas stove.
+- For each: how you light it, how stable it is, how you put it out, and what could go wrong.
+- Cook in the open air, on a stable flat base, away from tents. Let a hot stove cool before you change a canister or refill it.
+!never cook or run a stove inside a tent, porch or other closed space.
+!play uk-ex-camp-stove
+@show
+- Cook a meal on each stove with an adult there, then tell your leader which you'd choose for a lightweight hike and which for a group camp, and why.
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+
+@item 3 | Mobilise: Make a campsite more inclusive
+@todo help your local campsite plan and carry out one change that makes it more inclusive and accessible.
+**Mobilise** means to bring other people together.
+- Ask campers and staff what gets in the way: steps, signs that are hard to read, a toilet block far from pitches, no quiet space.
+- Pick one change that's realistic, such as clear picture signs, a firm path to one pitch, or a sensory-friendly area.
+- Agree it with the campsite warden before you start, and bring a team to do it.
+@show
+- Agree a change with the campsite and lead a team to make it.
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
+
+@item 4 | Solve: Plan and run a camp
+@todo plan, budget and run a camp for your Unit, with activities, a menu and risk assessments.
+**Solve** means to fix a problem.
+1. Agree a date, a site and who's coming.
+2. Plan activities and a menu, and work out a budget per person.
+3. Write risk assessments for the site, the activities and the cooking.
+4. Get it approved: your leader handles the Nights Away permit side and Scouts' Nights Away Event Passport, which can let Explorers run some camps themselves.
+5. Run it, then look back at what worked.
+!play uk-ex-camp-plan
+@show
+- Plan the camp, get it approved by your leader, and run it.
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+
+@item 5 | Create: Make a guide others can use
+@todo make a local campsite directory, a campfire songbook or a camp recipe book that anyone in your Group could use.
+**Create** means to make something that didn’t exist before.
+- A campsite directory could list distance, cost, facilities, accessibility and what activities are nearby.
+- A recipe book could note portions for eight, kit needed and allergens in each recipe.
+- Make it easy to print or share on a phone.
+@show
+- Make the guide and share it with your Group.
+@src Scouts: Explorers Camper Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/camper/

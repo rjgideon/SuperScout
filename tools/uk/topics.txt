@@ -165,6 +165,17 @@ explorers-award-international: world
 explorers-award-leadership: team
 explorers-award-values: faith world
 explorers-diamond: hiking camping
+explorers-camper: camping food
+explorers-chef: food
+explorers-employability-skills: work
+explorers-exploration: maps hiking
+explorers-hill-walker: hiking maps safety
+explorers-leadership: team
+explorers-life-skills: home money
+explorers-nature: nature
+explorers-pioneering: knots science
+explorers-survival-skills: safety fire camping
+explorers-teamwork: team world
 explorers-kings-scout: hiking camping world
 explorers-platinum: hiking camping
 farming: nature food

@@ -1,0 +1,54 @@
+@badge explorers-employability-skills | Employability Skills | Three of five job-ready challenges: soft skills, mock interviews, employer sessions, conflict and a creative CV.
+@uksection explorers
+@icon <rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5.5h6V8M3 13h18"/>
+@version Follows the Explorers Employability Skills Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Soft skills, mock interviews and a CV with a difference.
+@official https://www.scouts.org.uk/explorers/activity-badges/employability-skills/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The [Employability Challenge Award](explorers-award-employability.html) guide has more ideas if you want a longer project.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Soft skills
+@todo find out which soft skills employers look for, and how your time in Explorers builds them.
+**Discover** means to learn something new.
+- Soft skills include teamwork, communication, reliability, problem-solving, adaptability and staying calm under pressure.
+- Link each one to something you've done: leading a patrol, running a stall, sorting a problem at camp.
+!play uk-ex-emp-soft
+@src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/
+
+@item 2 | Experience: Mock interviews
+@todo build mock interviews for someone in your Unit, take turns interviewing and being interviewed, and give each other feedback.
+**Experience** means to try something out.
+- Use the STAR method for "tell me about a time" questions: Situation, Task, Action, Result.
+- Feedback: one thing they did well and one thing to try next time.
+!play uk-ex-emp-star2
+@show
+- Run the mock interviews and swap feedback.
+@src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/
+@src National Careers Service: The STAR method | https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method
+
+@item 3 | Mobilise: Bring in employers
+@todo contact local employers and ask them to run employability sessions, like mock interviews, career talks or what skills they value.
+**Mobilise** means to bring other people together.
+- Write a short, polite email saying who you are, what you'd like and when. Ask your leader to check it first.
+@src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/
+
+@item 4 | Solve: Handling conflict
+@todo set up scenarios of conflicts you might face in Scouts, school, college or work, act them out to test ways of resolving them, and evaluate as a group.
+**Solve** means to fix a problem.
+- Try: stay calm, listen, say what you see without blaming, look for something both sides want, and agree a next step.
+@src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/
+
+@item 5 | Create: A CV with a difference
+@todo make your CV in an unusual format, such as a video, a presentation or a song, that shows your skills, knowledge and experience and why you should be hired.
+**Create** means to make something that didn’t exist before.
+- Still include what a normal CV has: contact, skills, experience, achievements.
+- Be careful sharing personal details online. Keep it private or share only with people you choose.
+@src Scouts: Explorers Employability Skills Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/employability-skills/

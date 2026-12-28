@@ -1,0 +1,82 @@
+@badge explorers-hill-walker | Hill Walker | Two purposeful journeys in wild country, then three of five hill challenges.
+@uksection explorers
+@icon <path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M9 8l1.5 3"/>
+@version Follows the Explorers Hill Walking Activity Badge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Two Terrain Two journeys and three hill challenges.
+@official https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+@notice **New badge.** This is one of the Explorer activity badges that started in September 2026. Check the official page and talk to your leader before you start.
+@intro **How it works:** do the part in "Before you start", then choose **three** of the five activities below. Each one is linked to a different Experience Principle. As a rough guide, the badge should take about three weeks of activities.
+@intro **They're examples, not a fixed list.** You can design your own activity with a Scouts volunteer or a trusted adult, as long as it stretches you and fits the principle. Tick only the three you do.
+@intro **Need the basics first?** The Scouts [Hill Walker](hill-walker.html) and [Navigator](navigator.html) guides cover route cards, map and compass, and hill kit.
+@intro **Stay safe:** tell someone where you're going, who with, when you'll finish and how you'll keep in touch. Write your own risk assessment and have an adult volunteer check it. The activity must be approved locally. A person with the right Scouts hillwalking permit must lead or supervise every hill walk.
+@intro **If something makes this harder for you,** talk to your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 0 | Before you start | Everyone does this part.
+
+@item 0 | Two journeys in Terrain Two
+@todo complete at least two journeys in Terrain Two, led or supervised by someone with the right qualification. Each journey needs a purpose, like reaching a summit or finishing a trail, not just covering distance.
+|Terrain|What Scouts means by it|
+|Terrain Zero|Under 500 m, within 30 minutes of a road or help, no steep or rocky ground|
+|Terrain One|500 to 800 m, or 30 minutes to 3 hours from help, no steep or rocky ground|
+|Terrain Two|Over 800 m, or more than 3 hours from help, or steep or rocky ground where you'd use your hands for balance|
+- Terrain Two journeys need a leader with a Terrain Two hillwalking permit.
+- Give each walk an aim: a summit, a ridge, a survey of the path or the plants.
+!play uk-ex-hill-terrain
+@show
+- Complete two Terrain Two journeys with a qualified leader, and tell your leader what each one's aim was.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+@src Scouts POR: land-based activities (terrain) | https://scouts.org.uk/por/9-activities/912-land-based-activities
+
+@section 1 | Choose three | One activity per principle, three principles in all.
+
+@item 1 | Discover: Prepare for a multi-day walk
+@todo find out how to prepare for a multi-day hillwalking expedition in Terrain One or Two: kit, route planning and what to do in an emergency.
+**Discover** means to learn something new.
+- Visit an outdoor shop, or talk to a mountain rescue volunteer.
+- Learn how to read a mountain weather forecast, including wind and cloud base.
+- In an emergency in the UK, call 999 and ask for the police, then mountain rescue.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+@src BMC: what to do in a hill walking emergency | https://www.thebmc.co.uk/en/what-to-do-in-a-hill-walking-emergency
+@src Met Office: mountain forecast guide | https://weather.metoffice.gov.uk/guides/mountain/forecast
+
+@item 2 | Experience: Help lead a hill walk
+@todo take part in a hill walk in Terrain One or Two, helping with navigation, pace and group decisions, and lead a section with map and compass.
+**Experience** means to try something out.
+- Before your section, set the map, pick handrails and a catching feature, and work out a time.
+- Keep the group together: walk at the pace of the slowest.
+- Afterwards, think about how your choices affected the group's progress and safety.
+@show
+- Lead a section of a hill walk with map and compass, with a qualified leader supervising.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+
+@item 3 | Mobilise: Look after the hills
+@todo join a conservation or access activity on a hill day, such as footpath repair, clearing invasive plants or habitat work with a local group.
+**Mobilise** means to bring other people together.
+- National park authorities, the National Trust and local conservation groups run volunteer days.
+- Erosion from boots is a big problem on popular paths. Staying on the path helps.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 4 | Solve: Practise emergencies
+@todo act out realistic hill emergencies, such as an injury, a lost group member or a sudden change in weather, using the right kit, and review how your group did.
+**Solve** means to fix a problem.
+- Practise putting someone in a group shelter, keeping a casualty warm, and giving a clear grid reference.
+- Know the signs of hypothermia: shivering, confusion, clumsiness and slurred speech.
+- Agree what you'd do if someone gets separated: stop, call, and stay put rather than everyone searching.
+!play uk-ex-hill-mist
+@show
+- Run two or three scenarios with your group and a qualified leader, then talk through what went well.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
+@src BMC: what to do in a hill walking emergency | https://www.thebmc.co.uk/en/what-to-do-in-a-hill-walking-emergency
+@src NHS: hypothermia | https://www.nhs.uk/conditions/hypothermia/
+
+@item 5 | Create: Plan a challenging walk
+@todo make a detailed walk plan and a terrain model for a challenging hill walk, with contours, timings, escape routes and risk assessments.
+**Create** means to make something that didn’t exist before.
+- Build the model from card layers, clay or a 3D printing tool, so contours make sense.
+- Work out timings with a pace that allows for climbing as well as distance.
+- Mark escape routes: safe ways off the hill if the weather turns or someone is hurt.
+- If you can, walk the route and compare your timings with real life.
+@src Scouts: Explorers Hill Walking Activity Badge | https://www.scouts.org.uk/explorers/activity-badges/hill-walker/
