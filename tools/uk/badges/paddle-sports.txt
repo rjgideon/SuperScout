@@ -1,0 +1,171 @@
+@badge paddle-sports | Paddle Sports | Stages 1, 2 and 3 of the staged badge: kinds of paddle craft, safe places to paddle, warming up, buoyancy aids, getting in and out, steering and stopping, capsizing and helping someone back in.
+@icon <path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2-1.5 4.5-1.5S19 17 21 17"/><path d="M5 13.5c3 1.5 11 1.5 14 0"/><path d="M15 4l-6 13M14 3.5l2 1-1.2 2.6-2-1zM8 17.5l2 1"/>
+@version Follows the Paddle Sports staged badge pages for stages 1, 2 and 3 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@staged 1-3
+@card Know your kayak from your canoe, wear a buoyancy aid properly, and learn what to do when you capsize.
+@official https://www.scouts.org.uk/staged-badges/paddle-sports/
+@notice **You learn to paddle on the water, with a qualified instructor.** Paddling strokes, launching, capsize drills and rescues are taught by a qualified paddle sports instructor or coach, at a centre, club or Scout activity with proper safety cover. This page helps with the knowledge, the safety and the order of things. Never go out on the water without your leaders and an instructor.
+@intro **Staged badges can be done in any section.** There are four stages. Many Scouts start at stage 1 or 2 and work up to stage 3. This guide covers stages 1 to 3. You need to finish one stage before you start the next.
+@intro **There's another way to each stage.** The official pages say you can gain a Paddle UK award instead of doing the list for a stage: the **Paddle Start** award for stage 1, **Paddle Discover** for stage 2 and **Paddle Explore** for stage 3. Paddle UK is a trading name of British Canoeing, so you may see either name. Ask your instructor about them.
+@intro **Much of stage 1 can be done on land.** The official page says you can meet most of stage 1 without being on the water, though it's better as part of a real paddling session if you can.
+@intro **Everyone can paddle.** If you have a disability or health condition, talk to your leader and your instructor: the official pages say the requirements can be adapted to suit each young person.
+
+@section 1 | Know your boats | Stage 1: craft, kit and places to paddle.
+
+@item 1a | Kinds of paddle craft
+@todo for stage 1, learn to tell the main kinds of paddle craft apart.
+| Craft | How you paddle it | What to know |
+| Open canoe | Kneel or sit inside, with a **single-bladed** paddle | Traditionally an open boat. It can carry one or more paddlers and kit, so it's good for journeys. |
+| Kayak | Sit inside a cockpit, or sit on top, legs out in front, with a **double-bladed** paddle | Comes as one or two person boats. Sit-on-top kayaks are popular for beginners. |
+| Stand-up paddleboard (SUP) | Stand on the board with a **single-bladed** paddle | One of the fastest-growing kinds of paddling. |
+- A canoe paddle has one blade on a shorter shaft, with a grip at the top. A kayak paddle has a long shaft with a blade at each end.
+- Paddle sports also include racing boats, polo boats and rafts. You'll meet some of those at stage 4.
+!play uk-ps-craft
+@src Paddle UK: introduction to paddling | https://gopaddling.info/introduction-to-paddling/
+@src Canal and River Trust: a beginner's guide to canoeing equipment | https://canalrivertrust.org.uk/enjoy-the-waterways/canoeing-and-kayaking/starting-canoeing-or-kayaking/a-beginners-guide-to-canoeing-equipment
+
+@item 1b | Three safe places to paddle
+@todo for stage 1, name three places you could safely go canoeing or kayaking.
+Somewhere safe means calm water that suits beginners, with people who know what they're doing.
+- **A paddling club or activity centre.** Paddle UK says there are hundreds of clubs and centres that can teach you the basics.
+- **A Scout activity centre or your group's own paddling sessions**, run by your leaders with a qualified instructor.
+- **Sheltered canals, lakes and slow rivers**, on an organised trip. Many canals and rivers need a licence to paddle, so check first.
+Before any trip, the paddling organisations say to:
+- **Check the weather forecast, and the tides at the coast.** Rain can make rivers flow faster, and wind can make tides stronger.
+- **Avoid wind blowing away from the shore**, because it can push you out where you can't get back.
+- **Tell someone on land** where you're going and when you'll be back.
+- **Carry a way to call for help** on you, like a phone in a waterproof pouch.
+!play uk-ps-where
+@q Your friend says the river is lovely after last night's storm, because it's so full. Is it a good day to paddle?
+@a Not for beginners. Heavy rain makes rivers faster and more powerful. Pick a calm, sheltered place and ask your instructor.
+@src Paddle UK: introduction to paddling | https://gopaddling.info/introduction-to-paddling/
+@src Paddle Scotland: safety advice | https://www.paddlescotland.org.uk/safety-advice
+@src RNLI: kayaking safety | https://rnli.org/Kayaking
+
+@item 1c | Warm up
+@todo for stage 1, take part in a warm up to get you ready for canoeing or kayaking.
+The official page suggests practising balance while kneeling, getting in and out of a boat, or practising a paddling action.
+- The NHS says to warm up for at least 6 minutes. Start with marching on the spot, pumping your arms.
+- Then knee lifts and shoulder rolls.
+- On land, sit on the ground with legs out (like a kayak) or kneel (like a canoe), and practise the paddling action with a paddle.
+@show
+- Join in the warm up at your session, the way your instructor leads it.
+- Try leading a short warm up for your patrol before a paddling session.
+@src Scouts: Paddle Sports stage 1 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-1
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+
+@item 1d | Dress for it, and wear your buoyancy aid properly
+@todo for stage 1, dress well for your activity, and show you know why buoyancy aids matter and how to put one on correctly.
+**Wear a buoyancy aid, however well you swim.** Paddle Scotland says this applies on a paddleboard too. Paddle UK calls a well-fitting buoyancy aid the most important bit of kit for a safe trip.
+## Putting it on
+1. Loosen all the straps, zips and buckles.
+2. Put it on and fasten it.
+3. Tighten the straps from the waist upward. Tuck in loose ends.
+4. Check it doesn't ride up. Paddle UK suggests sitting down to test it.
+- A buoyancy aid isn't the same as a lifejacket. A buoyancy aid is made so you can swim in it.
+- Before using one, look for rips, broken foam inside, zips that stick, cracked clips and frayed straps. If you find a problem, don't use it.
+## What to wear
+- You don't need special clothes to start. Wear warm layers, waterproofs if it might rain, and bring a full change of clothes for afterwards.
+- On sunny days, wear sun cream and UV-protective clothing, and take water to drink.
+- The RNLI says UK and Irish waters average about 12°C. Cold water shock can start below 15°C, so even in summer you dress for falling in.
+!play uk-ps-dress
+@show
+- Put on your buoyancy aid and fasten it correctly, then sit down to show your instructor or leader that it doesn't ride up.
+- Help another Scout check theirs.
+@src Paddle UK: how to check and look after your buoyancy aid | https://gopaddling.info/how-to-check-and-look-after-your-buoyancy-aid/
+@src Paddle Scotland: safety advice | https://www.paddlescotland.org.uk/safety-advice
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+
+@item 1e | Taster session
+@todo for stage 1, take part in a taster session where you name the equipment and parts of the boat, get in and out safely, balance the boat, and move it in different directions, including forward.
+Your instructor will show you the boat and the kit. Words you'll hear:
+- **Bow** (the front) and **stern** (the back).
+- **Hull** (the body of the boat) and, on a kayak, the **cockpit** where you sit.
+- **Blade** and **shaft** of the paddle.
+- Getting in and out is when many people fall in. Your instructor will show a steady way: keep low, keep your weight in the middle, and hold the boat or the bank.
+@show
+- At a taster session, name the parts of the boat and the kit for your instructor.
+- Get in and out safely, balance the boat, and paddle it forward, turn it and stop, as your instructor shows you.
+@src Scouts: Paddle Sports stage 1 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-1
+@src Canal and River Trust: a beginner's guide to canoeing equipment | https://canalrivertrust.org.uk/enjoy-the-waterways/canoeing-and-kayaking/starting-canoeing-or-kayaking/a-beginners-guide-to-canoeing-equipment
+
+@section 2 | On the water | Stage 2: launch, paddle, steer, stop and land.
+
+@item 2a | Lift, carry and launch
+@todo for stage 2, lift, carry and launch a boat.
+- Boats are heavy and awkward. Your instructor will show you how to lift and carry yours with a partner.
+- Look where you're going. Banks and slipways are often slippery.
+- Your instructor will show you how to launch from the place you're paddling: a beach, a slipway, a bank or a pontoon.
+@show
+- With a partner, lift and carry the boat to the water, and launch it the way your instructor shows.
+@src Scouts: Paddle Sports stage 2 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-2
+
+@item 2b | Paddle, steer and stop
+@todo for stage 2, paddle forward in a straight line, steer around a course, stop safely, and get out onto the shore safely.
+- Paddling in a straight line is harder than it looks. Your instructor will teach the strokes for going forward, turning and stopping.
+- Look ahead, not at your paddle.
+- Practise stopping early, so you can stop when you need to, like before you bump into another boat or the bank.
+- Get out the same steady way you got in: low, weight in the middle, one hand on the bank or boat.
+!play uk-ps-order
+@show
+- Paddle forward in a straight line, steer around a course your instructor sets, stop safely and land on the shore.
+@src Scouts: Paddle Sports stage 2 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-2
+
+@item 2c | Capsize
+@todo for stage 2, capsize, swim to the shore and empty the boat of water.
+Capsizing is part of paddling. Practising it with your instructor, in calm water, means it won't scare you when it happens for real.
+- If you go in, **float first** if the cold makes you gasp. Lean back, ears in the water, and let your breathing settle.
+- **Hold on to your boat and paddle** if you can. The RNLI says that while you wait for help, stay with your boat: you're easier to see.
+- Swim to the shore the way your instructor tells you, then empty the boat with them.
+- If you or anyone is in trouble and can't get out, **call 999** (or 112). Inland, ask for the fire service. At the coast, ask for the Coastguard.
+!911 if someone can't get out of the water. Inland ask for the fire service, at the coast the Coastguard.
+!play uk-ps-capsize
+@show
+- Capsize in a session your instructor has set up, swim to the shore and help empty the boat.
+!never practise capsizes without your instructor there, or on your own.
+@src RNLI: kayaking safety leaflet | https://supporttool.rnli.org/-/media/rnli/downloads/48741_kayaking_leaflet_final_sept_19_aw-lores.pdf
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+@src Paddle Scotland: safety advice | https://www.paddlescotland.org.uk/safety-advice
+
+@section 3 | A new craft | Stage 3: a different kind of boat from stage 2.
+
+@item 3a | Lifting, carrying and launching
+@todo for stage 3, in a different craft from stage 2: with help, show more than one safe way to lift and carry it, and show two different safe ways to launch it.
+If you used a kayak for stage 2, stage 3 could be a canoe or a paddleboard, or the other way round.
+- Your instructor will show you ways to lift and carry that suit your craft. Always ask for help: the official page says "with help".
+- Ways to launch depend on the place, such as a bank, a beach, a slipway or a pontoon.
+@show
+- Show your instructor two ways to lift and carry your craft, and two ways to launch it.
+@src Scouts: Paddle Sports stage 3 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-3
+
+@item 3b | Paddling skills
+@todo for stage 3: get in and out (or on and off) of your craft without help, steer around a figure of eight, paddle forwards and backwards in a straight line with good posture, and stop safely while moving forwards and backwards.
+- Good posture means sitting up (or standing tall on a paddleboard), not slumping. It lets you twist and use your body, not just your arms.
+- A figure of eight makes you turn both ways. Most people find one way easier, so practise the harder one.
+- Paddling backwards means looking over your shoulder often.
+@show
+- Show each skill to your instructor in your new craft.
+@src Scouts: Paddle Sports stage 3 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-3
+
+@item 3c | Capsize, and help someone else
+@todo for stage 3, capsize and swim to the shore (emptying the boat if needed), and help someone else back into their craft after a capsize.
+Helping someone back in is a rescue. Your instructor will teach the method for your kind of craft.
+- First, talk to them: are they OK? Are they cold?
+- Keep hold of their boat and paddle so nothing drifts away.
+- Follow your instructor's method step by step. Rushing tips both of you in.
+@show
+- Capsize and get to shore in your new craft.
+- Help another paddler back into their craft, the way your instructor has taught, in a session they've set up.
+@src Scouts: Paddle Sports stage 3 | https://www.scouts.org.uk/staged-badges/paddle-sports/stage-3
+@src Paddle UK: beginner paddlers | https://paddleuk.org.uk/beginner-paddlers/
+
+@section 4 | Put it together | A scenario to try.
+
+@item 4 | A day on the lake
+@todo try the scenario, then talk it through with your leader.
+!play uk-ps-day
+@discuss which decision in the scenario was hardest, and why.
+@src RNLI: kayaking safety | https://rnli.org/Kayaking
+@src Paddle Scotland: safety advice | https://www.paddlescotland.org.uk/safety-advice

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Maker Staged Badge Study Guide | Super Scout UK</title>
+<meta name="description" content="A plain-language study guide for the Digital Maker activity badge for Scouts (ages 10½ to 14) in the UK, with hands-on activities, self-checks and a progress tracker.">
+<meta name="theme-color" content="#1F4D3A">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=b669bc00">
+<link rel="stylesheet" href="../assets/play/play.css?v=dadd5433">
+</head>
+<body data-guide="uk-digital-maker">
+<a class="skip" href="#main">Skip to content</a>
+<div class="draft-banner" role="note"><strong>Draft:</strong> this UK section is new and still being written and checked. Always check the badge against the official page on scouts.org.uk and with your Scout leader.</div>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16 8 13.5 13.5 8 16 10.5 10.5 16 8" fill="#F2C14E" stroke="#F2C14E"/></svg>
+Super Scout Study Guides <span class="uk-mark">UK</span></a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#badges" aria-current="true">Activity badges</a>
+<a href="activities.html">Activities</a>
+<a href="index.html#leaders">For leaders</a>
+<a href="index.html#about">About</a>
+<a href="../index.html">US guides</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<div class="guide-head">
+<div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> <a href="index.html#badges">Activity badges</a> <span aria-hidden="true">›</span> Digital Maker</p>
+<div class="guide-title"><span class="emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5M9.5 10.5l-2 1.5 2 1.5M14.5 10.5l2 1.5-2 1.5"/></svg></span><h1>Digital Maker</h1></div>
+<p class="lead">Stages 3 and 4 of the staged badge: write a program that helps your Scouting, build a gadget with a micro:bit, Raspberry Pi or Arduino, design its graphics, then show it off and help others make things too.</p>
+<p class="version">Follows the Digital Maker staged badge pages for stages 3 and 4 on scouts.org.uk (checked 27 December 2026)</p>
+<div class="meta">
+
+<span class="tag tag-eagle">Staged badge: stages 3-4</span>
+<a class="btn btn-outline btn-small" href="https://www.scouts.org.uk/staged-badges/digital-maker/">Official badge page</a>
+</div>
+</div>
+</div>
+<div class="wrap guide-main">
+<div class="layout">
+<nav class="toc" aria-label="On this page"><details open>
+<summary><span class="toc-now" data-toc-now>Jump to a requirement</span><span class="toc-count" data-progress-text>0 of 6 done</span></summary>
+<div class="toc-body">
+<h2>Jump to</h2>
+<ol>
+<li><a href="#req-s3"><b>s3</b> <span>Stage 3</span></a></li>
+<li><a href="#req-s4"><b>s4</b> <span>Stage 4</span></a></li>
+</ol>
+<ul><li><a href="#sources">Sources</a></li><li><a href="#tracker">Progress tracker</a></li></ul>
+<div class="progress-box">
+<p class="progress-label">Your progress: <span data-progress-text>0 of 6 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+</div>
+</div>
+</details></nav>
+<script>if(matchMedia("(max-width:979px)").matches)document.querySelector(".toc details").open=false</script>
+
+<div class="content">
+<p class="notice"><strong>This is a study guide, not the official requirements.</strong> The requirements here are summarised in our own words. Always work from the official badge page on scouts.org.uk, and with your Scout leaders, who decide when you've done each part. <strong>This badge is all making.</strong> Every part is something you build and show. This page helps you plan, choose parts and fix bugs, but the badge comes from what you make.</p>
+<p><strong>Why stages 3 and 4?</strong> Staged badges can be done in any section, and you start wherever suits your skills. Stages 3 and 4 are where most Scouts aged 10½ to 14 work: stage 3 is one project with a program, a gadget and its graphics, and stage 4 asks you to combine all those skills to solve a Scouting problem, then share your work. If you've never coded before, try stage 1 or 2 on the official page first.</p>
+<p><strong>Start with a Scouting problem, not with the kit.</strong> The best projects fix something real: a timer for a knot race, a patrol points counter, a reminder for the kit list. The official stage 3 page says all the parts should fit the project's purpose.</p>
+<p><strong>Ask your leader about kit.</strong> Your group, school or library may have micro:bits or a Raspberry Pi to borrow. If you have a disability or other needs, talk to your leader: the official page says the requirements can be adapted.</p>
+<nav class="handson" aria-labelledby="handson-h">
+<h2 id="handson-h">Activities in this guide</h2>
+<p>Play these to learn the material. Your best stars save on this device.</p>
+<ul><li><a href="#play-uk-dm-build">From idea to gadget</a></li><li><a href="#play-uk-dm-code">Coding ideas, Scout style</a></li><li><a href="#play-uk-dm-io">Input or output?</a></li><li><a href="#play-uk-dm-safe">Safe making</a></li><li><a href="#play-uk-dm-graphic">Clear graphic or confusing?</a></li></ul>
+</nav>
+
+<h2 id="req-s3"><span class="reqno"><span class="sr-only">Requirement </span>s3</span> <span>Stage 3</span></h2>
+<p class="short">One project: a program, a gadget, its graphics, and a presentation.</p>
+
+<details class="part" id="part-3-1">
+<summary><span class="itemno">3-1</span> <span class="part-head"><span class="part-title">Write a program that meets a Scouting need</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">2 activities</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: in any coding language you like, write a simple program that meets a need of Scouting or your section.</p>
+<h3>Pick a need</h3>
+<ul>
+<li>Ask your patrol what's annoying or slow: keeping score, timing games, remembering kit, learning Morse code, picking who washes up.</li>
+<li>Write the need as one sentence: "Our patrol needs a quick way to keep points during wide games."</li>
+</ul>
+<h3>Pick a language</h3>
+<ul>
+<li><strong>Block coding</strong> (like Scratch or Microsoft MakeCode) lets you drag and join blocks, so you can't make spelling mistakes.</li>
+<li><strong>Text coding</strong> (like Python or JavaScript) is typed. MakeCode shows the same program as blocks or as text, which helps you move from one to the other.</li>
+</ul>
+<h3>The building blocks of almost every program</h3>
+<div class="table-box"><table>
+<thead><tr><th>Idea</th><th>What it means</th><th>Scouting example</th></tr></thead>
+<tbody>
+<tr><td>Sequence</td><td>Steps run in order</td><td>Show "3, 2, 1, Go!" then start the timer</td></tr>
+<tr><td>Selection (if)</td><td>Do something only when a condition is true</td><td>If the time is over 60 seconds, show "Too slow!"</td></tr>
+<tr><td>Loop (repeat)</td><td>Do something again and again</td><td>Keep checking the button until it's pressed</td></tr>
+<tr><td>Variable</td><td>A named box that holds a value</td><td>points = points + 1</td></tr>
+<tr><td>Input and output</td><td>Information in, results out</td><td>Press a button (input), show a number (output)</td></tr>
+</tbody></table></div>
+<h3>Make it, test it, fix it</h3>
+<ol>
+<li>Write down what it should do, step by step, before you code.</li>
+<li>Build the smallest version that works.</li>
+<li>Test it. Try silly inputs too: what if someone presses the button 50 times?</li>
+<li>Fix the bugs, then add the next feature.</li>
+</ol>
+<section data-play="uk-dm-build" id="play-uk-dm-build"><p class="notice"><strong>Activity: From idea to gadget.</strong> Turn on JavaScript to play it.</p></section>
+<section data-play="uk-dm-code" id="play-uk-dm-code"><p class="notice"><strong>Activity: Coding ideas, Scout style.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activities here are practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Write and run your program. It must do something your section can actually use.</li>
+<li>Let someone in your patrol try it without your help, and note what confused them.</li>
+</ul>
+</div>
+<p class="discuss"><strong>Be ready to discuss</strong> what would you add if you had another week?</p>
+<p class="src">Checked against: <a href="https://makecode.microbit.org/tutorials/getting-started">Microsoft MakeCode for micro:bit: getting started</a>; <a href="https://microbit.org/projects/make-it-code-it/meet-your-microbit/">micro:bit Educational Foundation: meet your micro:bit</a></p>
+<label class="markdone"><input type="checkbox" data-track="3-1"> A leader has checked 3-1</label>
+</div>
+</details>
+
+<details class="part" id="part-3-2">
+<summary><span class="itemno">3-2</span> <span class="part-head"><span class="part-title">Build a gadget and use it in Scouting</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">2 activities</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: use a programmable device such as an Arduino, Raspberry Pi or micro:bit, with electronic parts, code and other materials, to make an electronic gadget, then use it in a Scouting activity.</p>
+<h3>Know your board's inputs and outputs</h3>
+<p>A <strong>micro:bit</strong> already has plenty built in:</p>
+<ul>
+<li><strong>Inputs:</strong> buttons A and B, a light sensor (the LED display can sense light), an accelerometer that notices movement like a shake, and pins you can touch or wire to. The newer V2 board also has a microphone and a touch logo.</li>
+<li><strong>Outputs:</strong> a 5 by 5 LED display for pictures, numbers and scrolling text, and sound (built in on V2, or through headphones or a speaker).</li>
+<li>You can write code in MakeCode and try it in the <strong>simulator</strong> first, then plug the board in with a USB cable and download the program to it.</li>
+</ul>
+<h3>Adding parts</h3>
+<ul>
+<li>LEDs, buzzers, motors and sensors can connect to the pins, often with crocodile clips or a breakout board.</li>
+<li>An LED only works one way round. The <strong>long leg is positive</strong> and the short leg (by the flat side of the case) is negative.</li>
+</ul>
+<p class="never"><strong>Never</strong> connect an LED straight to a battery or power supply. It needs a resistor in series to limit the current, or it can be destroyed.</p>
+<ul>
+<li>Follow the instructions that come with your kit and board, and ask your leader before using anything that plugs into the mains.</li>
+</ul>
+<h3>Materials</h3>
+<ul>
+<li>A case or holder made of card, plastic, a 3D print or a lunch box keeps the electronics safe outdoors.</li>
+<li>Think about where it'll be used: rain at camp, being dropped on the hall floor, gloves in winter.</li>
+</ul>
+<h3>Gadget ideas</h3>
+<ul>
+<li>A step counter or reaction-time game for a fitness night.</li>
+<li>A light-sensing alarm that buzzes when someone opens the tuck box.</li>
+<li>A Morse code trainer that beeps dots and dashes.</li>
+<li>A shake-to-pick dice or random patrol picker.</li>
+</ul>
+<section data-play="uk-dm-io" id="play-uk-dm-io"><p class="notice"><strong>Activity: Input or output?.</strong> Turn on JavaScript to play it.</p></section>
+<section data-play="uk-dm-safe" id="play-uk-dm-safe"><p class="notice"><strong>Activity: Safe making.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activities here are practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Build the gadget: board, at least one extra electronic part, your code, and a case or mount.</li>
+<li>Use it for real during a Scout meeting or camp activity, with your leader's OK.</li>
+<li>Practise at home first and keep notes on what you changed.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://microbit.org/projects/make-it-code-it/meet-your-microbit/">micro:bit Educational Foundation: meet your micro:bit</a>; <a href="https://makecode.microbit.org/tutorials/getting-started">Microsoft MakeCode for micro:bit: getting started</a>; <a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a></p>
+<label class="markdone"><input type="checkbox" data-track="3-2"> A leader has checked 3-2</label>
+</div>
+</details>
+
+<details class="part" id="part-3-3">
+<summary><span class="itemno">3-3</span> <span class="part-head"><span class="part-title">Design the graphics</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="play-mark">Activity</span><span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: design and make digital graphics for your program or your gadget.</p>
+<p>Graphics could be: the icons on your gadget's LED display, the title screen and buttons in your program, the label on the case, or a poster that explains how to use it.</p>
+<h3>Tips for clear graphics</h3>
+<ul>
+<li><strong>Fit the purpose.</strong> A score display needs big, simple numbers. A game can be more playful.</li>
+<li><strong>Small screens need simple pictures.</strong> On a 5 by 5 LED grid, an arrow or a tick works; a face with eyebrows doesn't.</li>
+<li><strong>Don't rely on colour alone.</strong> Some people can't tell certain colours apart, so add a word, shape or symbol too. A red "stop" button should also say STOP.</li>
+<li><strong>Strong contrast.</strong> UK government accessibility guidance asks for a contrast ratio of at least <strong>4.5:1</strong> for normal text and <strong>3:1</strong> for large text against the background. Dark text on a pale background is easiest to read.</li>
+<li><strong>Your own art.</strong> Draw it yourself, or use pictures you have permission to use. Don't copy logos or characters from games.</li>
+</ul>
+<section data-play="uk-dm-graphic" id="play-uk-dm-graphic"><p class="notice"><strong>Activity: Clear graphic or confusing?.</strong> Turn on JavaScript to play it.</p></section>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>The activity here is practice, not a stand-in. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Sketch your graphics on paper first, then make them digitally: pixel art, a drawing app, or images in your code.</li>
+<li>Show them on the real device or screen and check they're readable from a metre away.</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://accessibility.education.gov.uk/knowledge-hub/common-issues/colour">Department for Education: accessibility, use of colour</a></p>
+<label class="markdone"><input type="checkbox" data-track="3-3"> A leader has checked 3-3</label>
+</div>
+</details>
+
+<details class="part" id="part-3-4">
+<summary><span class="itemno">3-4</span> <span class="part-head"><span class="part-title">Present your project</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: show and present your digital making project, explaining the problems you ran into while making it and how you solved them.</p>
+<h3>A simple running order</h3>
+<ol>
+<li><strong>The need.</strong> What problem were you solving, and for whom?</li>
+<li><strong>Demo.</strong> Show it working. Have a back-up video in case it doesn't on the day.</li>
+<li><strong>How it works.</strong> The inputs, the outputs, and the main idea of the code.</li>
+<li><strong>What went wrong, and how you fixed it.</strong> This is the part the badge asks for. Be honest: everyone's projects have bugs.</li>
+<li><strong>What's next.</strong> What would you improve?</li>
+</ol>
+<h3>Keep a maker's log</h3>
+<p>Write a line each time you work on it: date, what you tried, what happened. It makes the "what went wrong" part easy.</p>
+<h3>Show it to more people</h3>
+<p>The Raspberry Pi Foundation runs <strong>Coolest Projects</strong>, a showcase of young people's tech projects, online and in person. The official badge page says to mention you're a Scout if you register.</p>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Present to your patrol, Troop or leader for a few minutes, with a live demo.</li>
+<li>Practise once in front of a friend or family member, and time it.</li>
+</ul>
+</div>
+<p class="discuss"><strong>Be ready to discuss</strong> which bug took longest to find, and how did you finally track it down?</p>
+<p class="src">Checked against: <a href="https://www.raspberrypi.org/events/coolest-projects-uk/">Raspberry Pi Foundation: Coolest Projects UK</a></p>
+<label class="markdone"><input type="checkbox" data-track="3-4"> A leader has checked 3-4</label>
+</div>
+</details>
+
+<h2 id="req-s4"><span class="reqno"><span class="sr-only">Requirement </span>s4</span> <span>Stage 4</span></h2>
+<p class="short">Combine your skills, then share them.</p>
+
+<details class="part" id="part-4-1">
+<summary><span class="itemno">4-1</span> <span class="part-head"><span class="part-title">Combine everything to solve a Scouting problem</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: using a mix of programming, digital art, digital devices, electronic parts and other materials, make something that could be useful in a Scouting activity.</p>
+<p>Stage 4 is a bigger version of stage 3. The official page says you should show you can <strong>combine</strong> a range of digital making skills to solve a problem or meet a challenge related to Scouting.</p>
+<h3>Plan it like a real maker</h3>
+<ol>
+<li><strong>Define the problem</strong> in one sentence, and who it's for.</li>
+<li><strong>Research</strong>: ask the people who'll use it what they need.</li>
+<li><strong>Sketch</strong> the design: the parts, the screen, the case.</li>
+<li><strong>Build in small steps</strong> and test after each one.</li>
+<li><strong>Test with real users</strong> at a meeting, and improve it.</li>
+</ol>
+<h3>Bigger ideas</h3>
+<ul>
+<li>A buzzer quiz for a Troop night, with a scoreboard you coded and designed.</li>
+<li>A Raspberry Pi camp weather station that shows temperature on a screen.</li>
+<li>A game controller you made, with a game you coded and designed the graphics for.</li>
+<li>A light-up badge or sign for the Scout hut, with patterns you programmed.</li>
+</ul>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Make it and use it, or test it, in a Scouting activity.</li>
+<li>Keep your maker's log, with photos of each stage (no faces without permission).</li>
+</ul>
+</div>
+<p class="src">Checked against: <a href="https://microbit.org/projects/make-it-code-it/meet-your-microbit/">micro:bit Educational Foundation: meet your micro:bit</a></p>
+<label class="markdone"><input type="checkbox" data-track="4-1"> A leader has checked 4-1</label>
+</div>
+</details>
+
+<details class="part" id="part-4-2">
+<summary><span class="itemno">4-2</span> <span class="part-head"><span class="part-title">Share your skills</span> <span class="marks"><span class="real-mark">Hands-on</span> <span class="done-mark">Done</span></span></span></summary>
+<div class="part-body">
+<p class="todo">What you need to do: either go to a digital making event and show your work there, or help someone in your section (or another section) work towards a Digital Maker badge.</p>
+<h3>Option 1: an event</h3>
+<p>The official page suggests a <strong>Raspberry Jam</strong>, a <strong>Code Club</strong>, a <strong>hackathon</strong> or a <strong>CoderDojo</strong>.</p>
+<ul>
+<li>Code Club and CoderDojo are free coding clubs from the Raspberry Pi Foundation. Code Clubs often meet in schools; CoderDojos are run by volunteers, often at weekends or in the evenings, in places like libraries.</li>
+<li>Ask a parent or carer and your leader before you go, and go with an adult.</li>
+<li>Take your project, and be ready to explain it in a minute.</li>
+</ul>
+<h3>Option 2: help someone else</h3>
+<ul>
+<li>You can help someone work on <strong>any stage</strong> of Digital Maker, the official page says. That could be a younger Scout, or Beavers or Cubs at a joint evening.</li>
+<li>Explorer Scout Young Leaders who help Beavers, Cubs or Scouts with Digital Maker count for this too.</li>
+<li>Good helpers ask questions instead of grabbing the mouse: "What do you think happens if you change that number?"</li>
+</ul>
+<div class="do-real">
+<h3>Do it for real</h3>
+<p>Reading about it is only the start. To earn the badge you do this one for real, and a leader checks it. Ask your leader how and when they want to see it.</p>
+<ul>
+<li>Go to the event and show your project, or run sessions helping another Scout with their Digital Maker project.</li>
+<li>Tell your leader what you did and what you learned from it.</li>
+</ul>
+</div>
+<p class="discuss"><strong>Be ready to discuss</strong> what's the hardest thing about teaching someone else to code?</p>
+<p class="src">Checked against: <a href="https://codeclub.org/2019/05/02/code-club-and-coderdojo-which-programme-is-right-for-you">Code Club: Code Club and CoderDojo, which programme is right for you?</a></p>
+<label class="markdone"><input type="checkbox" data-track="4-2"> A leader has checked 4-2</label>
+</div>
+</details>
+
+<h2 id="sources">Sources</h2>
+<p class="short">The facts in this guide were checked against these pages on 27 December 2026. If you find something wrong, tell your leader and go by the official source.</p>
+<ul class="sources">
+<li><a href="https://www.scouts.org.uk/staged-badges/digital-maker/">The Scout Association: official badge page</a></li>
+<li><a href="https://makecode.microbit.org/tutorials/getting-started">Microsoft MakeCode for micro:bit: getting started</a></li>
+<li><a href="https://microbit.org/projects/make-it-code-it/meet-your-microbit/">micro:bit Educational Foundation: meet your micro:bit</a></li>
+<li><a href="https://electronicsclub.info/leds.htm">Electronics Club: LEDs</a></li>
+<li><a href="https://accessibility.education.gov.uk/knowledge-hub/common-issues/colour">Department for Education: accessibility, use of colour</a></li>
+<li><a href="https://www.raspberrypi.org/events/coolest-projects-uk/">Raspberry Pi Foundation: Coolest Projects UK</a></li>
+<li><a href="https://codeclub.org/2019/05/02/code-club-and-coderdojo-which-programme-is-right-for-you">Code Club: Code Club and CoderDojo, which programme is right for you?</a></li>
+</ul>
+
+<h2 id="tracker">Progress tracker</h2>
+<p class="short">Tick each requirement once your leader has checked it. Ticks save on this device and browser only, and browsers can erase them, so your leader's records stay the official record.</p>
+<p class="progress-label">Your progress: <span data-progress-text>0 of 6 done</span></p>
+<div class="bar" aria-hidden="true"><span data-progress-bar></span></div>
+<div class="table-box" style="margin-top:16px"><table class="tracker">
+<thead><tr><th>Req.</th><th>Topic</th><th>Done</th></tr></thead>
+<tbody>
+<tr><td>3-1</td><td><a href="#part-3-1">Write a program that meets a Scouting need</a></td><td><label><input type="checkbox" data-track="3-1" aria-label="3-1 done"></label></td></tr>
+<tr><td>3-2</td><td><a href="#part-3-2">Build a gadget and use it in Scouting</a></td><td><label><input type="checkbox" data-track="3-2" aria-label="3-2 done"></label></td></tr>
+<tr><td>3-3</td><td><a href="#part-3-3">Design the graphics</a></td><td><label><input type="checkbox" data-track="3-3" aria-label="3-3 done"></label></td></tr>
+<tr><td>3-4</td><td><a href="#part-3-4">Present your project</a></td><td><label><input type="checkbox" data-track="3-4" aria-label="3-4 done"></label></td></tr>
+<tr><td>4-1</td><td><a href="#part-4-1">Combine everything to solve a Scouting problem</a></td><td><label><input type="checkbox" data-track="4-1" aria-label="4-1 done"></label></td></tr>
+<tr><td>4-2</td><td><a href="#part-4-2">Share your skills</a></td><td><label><input type="checkbox" data-track="4-2" aria-label="4-2 done"></label></td></tr>
+</tbody></table></div>
+<button class="btn btn-outline btn-small" type="button" id="reset-progress">Clear my ticks</button>
+<nav class="pager" aria-label="More guides"><a class="btn btn-outline btn-small" href="digital-citizen.html">Previous: Digital Citizen</a><a class="btn btn-small" href="electronics.html">Next: Electronics</a><a class="btn btn-outline btn-small" href="index.html#badges">All activity badges</a></nav>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>Unofficial study guides, written independently. Not affiliated with, or endorsed by, The Scout Association (Scouts UK) or Scouting America. Always use the official badge requirements on scouts.org.uk and follow your Scout leaders.<br>Super Scout Study Guides, rjgideon.github.io/SuperScout. <a href="index.html#sharing">Free to share, not for sale</a>.</p>
+<nav aria-label="Footer"><a href="index.html#badges">Activity badges</a><a href="activities.html">Activities</a><a href="index.html#leaders">For leaders</a><a href="index.html#about">About</a><a href="../index.html">US guides</a></nav>
+</div>
+</footer>
+<script>if(window.CSSMarginRule)document.documentElement.classList.add('margin-line')</script>
+<script src="../assets/app.js?v=41d4185a"></script>
+<script src="../assets/play/play.js?v=e3f27a8c" defer></script>
+<script src="../assets/play/uk/digital-maker.js?v=15574c78" defer></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+@badge physical-recreation | Physical Recreation | Take part regularly in a sport or active pursuit, get better at it, know its rules, prepare properly with a warm-up and the right kit, and look after your equipment.
+@icon <circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c-2.5 2.5-2.5 14.5 0 17M3.5 12h17M5.5 6.5c4 2 9 2 13 0M5.5 17.5c4-2 9-2 13 0"/>
+@version Follows the Physical Recreation badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active
+@card Choose a sport or active pursuit, keep at it, improve, know the rules, warm up and look after your kit.
+@official https://www.scouts.org.uk/scouts/activity-badges/physical-recreation/
+@notice **What reading can't do for you.** The badge is the sport you play and the progress you make, over weeks and months. This guide helps you plan, track your progress and get ready to talk about your sport.
+@intro **Any sport or active pursuit.** The official page mentions team games like rugby, football and water polo, and individual ones like tennis, running, gymnastics, walking, yoga, ice skating and dancing. It must be one you haven't already earned another activity badge for.
+@intro **After school or at weekends counts.** The official page says a sport you do after school or at weekends counts. Your regular PE or games lessons at school don't.
+@intro **More than one.** You can earn more than one Physical Recreation badge, for different sports or pursuits.
+@intro **It's about you, not anyone else.** You're measured against your own progress. If you have a disability or a health condition, talk with your leader: the official page says the requirements can be adapted to suit you.
+
+@section 1 | Take part regularly | Choose your sport and keep at it.
+
+@item 1a | Choose and take part
+@todo take part regularly in an active sport or physical pursuit you haven't already got an activity badge for.
+## Choosing
+- Something you enjoy, so you'll keep going.
+- Something you can get to regularly: a club, a team, a class or something you do with family.
+- Ask your leader how long and how often counts as "regularly" for you, and agree it before you start.
+## Why it matters
+The NHS says young people aged 5 to 18 should aim for **an average of at least 60 minutes a day** of moderate or vigorous activity, across the week. It also suggests:
+- mixing up different types and intensities of activity across the week
+- activities that strengthen muscles and bones, such as gymnastics, football, jumping, martial arts, and press-ups or sit-ups
+- cutting down time spent sitting or lying down, and breaking up long spells of sitting with some movement
+The NHS's examples of moderate activity include walking to school, playground games, football or tennis, swimming, skipping, dancing and cycling.
+!play uk-pr-pick
+@show
+- Take part in your sport regularly, as agreed with your leader, and keep a simple log of each session.
+@src NHS: physical activity guidelines for children and young people | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/
+@src Scouts: Physical Recreation activity badge | https://www.scouts.org.uk/scouts/activity-badges/physical-recreation/
+
+@section 2 | Skill and improvement | Show what you can do, and how far you've come.
+
+@item 2a | Show your skill, and how you've improved
+@todo show a reasonable level of skill in your sport or pursuit, and show how you've improved over time.
+## Track your progress
+Keep a log from the start. Record things you can measure or show, never your weight or your body shape. Progress in sport is about what you can do.
+|Sport|Things to record|
+|Running or walking|Distance, time, or how far you can go without stopping|
+|Swimming|Lengths, strokes you can do, or a timed swim|
+|Football, rugby, netball, basketball|Skills like passing, tackling or shooting, a skills test, games played|
+|Tennis or badminton|Rallies, serves in, shots you've learned|
+|Gymnastics, dance or yoga|New moves, routines or poses you can do, and how well|
+|Climbing or skating|Routes or skills completed|
+- Ask your coach or teacher what you've got better at. A coach's note is great evidence.
+- Short videos of a skill at the start and later can show how you've improved. Ask before filming anyone else.
+- Bad days are normal. Look at the trend over weeks, not one session.
+!play uk-pr-improve
+@show
+- Show your leader your skill in action, or with your coach there, and bring your log to show how you've improved.
+@src Scouts: Physical Recreation activity badge | https://www.scouts.org.uk/scouts/activity-badges/physical-recreation/
+
+@section 3 | Rules | How your sport or pursuit works.
+
+@item 3a | Explain the rules
+@todo explain the rules or guidelines for the sport or pursuit you chose.
+Most sports have a governing body. Sport England describes these as the organisations that govern and develop each sport. They usually publish the official rules, often free on their websites.
+## What to explain
+- **The aim:** how you win, score or succeed.
+- **The basics:** the playing area, team sizes, time or scoring.
+- **Fair play:** fouls, penalties, and what the referee or umpire does.
+- **Safety rules:** for example the kit you must wear, or rules that protect players.
+- For pursuits without a "rulebook", like walking, yoga or dance, explain the guidelines and good practice instead: safety, etiquette and how you're taught.
+- Your coach or club can point you to the right rules for your age group. Junior versions often differ from adult ones.
+@q How could you show you understand the rules, not just know them?
+@a Talk through a real situation: "If the ball does this, what happens next?" Or referee a short practice game.
+@src Sport England: national governing bodies | https://www.sportengland.org/guidance-and-support/national-governing-bodies
+@src Scouts: Physical Recreation activity badge | https://www.scouts.org.uk/scouts/activity-badges/physical-recreation/
+
+@section 4 | Prepare | Kit, clothing, warm-up and warm-down.
+
+@item 4a | Show how you prepare
+@todo show how you'd get ready to take part: any special kit or clothing you need, and your warm-up and warm-down routines.
+## Kit and clothing
+- Clothes you can move in, suited to the weather if it's outdoors, with layers to put on afterwards.
+- The right footwear for the surface.
+- Safety kit your sport needs, such as shin pads, a mouthguard, a helmet or goggles.
+- A water bottle, and take off jewellery if your sport's rules say to.
+## Warm up
+The NHS says to warm up properly before exercising, to help prevent injury and make your exercise more effective. Its routine takes at least 6 minutes:
+1. **March on the spot** for 3 minutes, pumping your arms.
+2. **Heel digs**: 60 in 60 seconds.
+3. **Knee lifts**: 30 in 30 seconds, knee up to the opposite hand.
+4. **Shoulder rolls**: 2 sets of 10, forwards and backwards, while marching.
+5. **Knee bends**: 10, going down no more than about 10 cm.
+NHS inform suggests about 10 minutes for a warm-up, with moving (dynamic) stretches that match your sport.
+## Warm down
+NHS inform says a cool-down gradually reduces your heart rate by easing off the intensity. Finish with gentle stretches for the main muscle groups, holding each for 10 to 15 seconds.
+!never carry on if something hurts. Stop and tell your coach or leader.
+!play uk-pr-warm
+@show
+- Show your leader your kit, and lead or do your warm-up and warm-down, explaining each part.
+- Practise the routine before training so you can do it without notes.
+@src NHS: how to warm up before exercising | https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/
+@src NHS inform: warm-up and cool-down activities | https://nhsinform.scot/healthy-living/keeping-active/warm-up-and-cool-down-activities
+
+@item 4b | If someone gets hurt
+@todo know what to do about a sprain or strain, and when it's serious. (This isn't part of the official requirement, but it's useful for anyone who plays sport.)
+For the first 2 or 3 days, the NHS advises **PRICE**:
+1. **Protection:** protect it from more injury, for example with a support.
+2. **Rest:** stop the activity and keep weight off it.
+3. **Ice:** a cold pack, or frozen peas wrapped in a tea towel, for up to 20 minutes every 2 to 3 hours.
+4. **Compression:** a bandage for support during the day.
+5. **Elevation:** keep it raised on a pillow as much as you can.
+- Avoid heat, such as hot baths and heat packs, for the first couple of days.
+- Call 111 if the pain or swelling is bad or getting worse, or you can't put weight on it.
+!play uk-pr-sprain
+!911 or go to A&E if you heard a crack, the limb has changed shape or points at an odd angle, it's numb or tingling, or the skin is blue, grey or cold. On darker skin tones a colour change can be harder to see, so go by how cold and numb it feels.
+@src NHS: sprains and strains | https://www.nhs.uk/conditions/sprains-and-strains/
+
+@section 5 | Look after your kit | Care, and knowing when it's worn out.
+
+@item 5a | Equipment care
+@todo explain how to look after the equipment you use, and what to look out for when it's near the end of its life.
+## Looking after it
+- Let wet kit and footwear dry out after use, away from direct heat.
+- Clean off mud and sweat. Wash clothing as the label says.
+- Store it somewhere dry, out of direct sunlight.
+- Check it before each use, and tell your coach about any damage.
+## Signs it's wearing out
+|Kit|Signs to look for|
+|Trainers and running shoes|Worn-through grip on the sole, a midsole that feels hard or squashed, shoes that twist easily, a frayed heel, or new aches after training. Runners Need says road running shoes generally last about 300 to 500 miles (about 480 to 800 km)|
+|Helmets|Cycling UK says replace a helmet after a fall or knock, even with no visible damage, since there may be hairline cracks. It says manufacturers suggest a use-life of three to five years|
+|Balls, rackets and bats|Splits, cracks, soft spots or loose grips|
+|Clothing and pads|Holes, stretched elastic, torn straps, or padding that's gone flat|
+!play uk-pr-kit
+@show
+- Bring some of your kit to your leader and show how you clean, store and check it.
+@src Runners Need: when to replace running shoes | https://www.runnersneed.com/expert-advice/gear-guides/replace-running-shoes.html
+@src Cycling UK: how to wear a cycle helmet | https://cyclinguk.org/cycle-magazine/knowhow-how-wear-cycle-helmet-if-you-choose
+@src Scouts: Physical Recreation activity badge | https://www.scouts.org.uk/scouts/activity-badges/physical-recreation/

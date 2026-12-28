@@ -1,0 +1,189 @@
+@badge climber | Climber | Ropes and how to look after them, helmets, harnesses and tying in, the climbing calls, abseiling, four climbs, the safety rules, looking after the crag and caring for your kit.
+@icon <path d="M6 21l4-7 3 2 2-5M15 11l3-2M10 14l-1-4 4-2"/><circle cx="14.5" cy="5" r="1.8"/><path d="M20 3v18"/>
+@version Follows the Climber badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group active outdoors
+@card Tie in, learn the calls, do four climbs, and know how to care for the rope that holds you.
+@official https://www.scouts.org.uk/scouts/activity-badges/climber/
+@notice **You learn to climb on the wall or the rock, with a qualified instructor.** Fitting harnesses, tying in, belaying and abseiling are taught and checked in person by an instructor with a Scout climbing permit or a suitable qualification. This page helps with the knowledge, the calls and the safety rules. Never belay, tie in or abseil without an instructor checking you.
+@intro **Most of this badge happens at a climbing wall or a crag.** Your leader will set up sessions with an instructor. The Scouts' own guidance says an instructor with a Scout permit, or a suitable outside qualification, must be there at all times at a climbing wall.
+@intro **The four climbs take the longest.** Plan them across a few sessions. Keep a note of each route, where it was and its grade.
+@intro **Everyone can climb.** If you have a disability or health condition, talk to your leader and your instructor: the official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Ropes | What they're for, and how to coil and look after them.
+
+@item 1 | Rope types, coiling and care
+@todo show you know the kinds of rope used for rock climbing, and explain how to coil them and look after them.
+## Kinds of rope
+Climbing ropes are **dynamic**: they stretch to soak up the force of a fall. The BMC explains the markings on the end of a climbing rope:
+| Rope | How it's used |
+| Single rope | Used on its own. Made for rock climbing. The kind you'll use at a wall. |
+| Half ropes | Used in pairs, clipped separately. Good for trad climbing, long routes and mountaineering. |
+| Twin ropes | Used in pairs, both clipped every time. The BMC says light half ropes have mostly replaced them. |
+- A rope that meets the standards carries the **CE** and **UIAA** marks.
+- Thin walking ropes, normally about 8 mm, are not for rock or mountain climbing.
+## Coiling and care
+- Your instructor will teach a coiling method. The Scouts' climbing guidance says to practise at least one, and talk about why it matters to coil a rope after each use.
+- Keep the rope away from everything except water and chalk. Oils, cleaners and corrosive chemicals can damage it.
+- Store it in a cool, dark, dry place, out of sunlight.
+- Check it for wear each time. If you find significant damage or wear, it's retired.
+!play uk-cb-rope
+@show
+- Show your instructor the kinds of rope your centre uses, and say which is for what.
+- Coil a rope using the method your instructor teaches, and explain how you'd look after it.
+@src BMC: rope markings explained | https://services.thebmc.co.uk/rope-markings-explained
+@src BMC: care and maintenance | https://services.thebmc.co.uk/care-and-maintenance
+@src BMC: retiring textile equipment | https://services.thebmc.co.uk/tech-skills-retiring-textile-equipment
+@src Scouts: climbing essentials | https://scouts.org.uk/activities/climbing-essentials
+
+@section 2 | Helmet, harness and tying in | Every climb starts here.
+
+@item 2 | Fit a helmet and harness, and tie in
+@todo show you know how to fit a climbing helmet and harness, and how to tie in correctly.
+## Helmet
+- It should cover the front, back and both sides of your head.
+- Do the chin strap up snug: not too tight, not too loose.
+- Set the adjuster at the back low enough that the helmet stays put and doesn't slide around.
+- If you can't get it to fit, use another size.
+- Before use, check the shell inside and out for cracks or dents, and check the straps and buckle work.
+## Harness
+- Fit it around your waist and legs as its instructions say, with buckles done up.
+- Your instructor will check it. Climbers check each other's harnesses and knots every time.
+## Tying in
+- Climbers tie in with a **figure of eight knot**, threaded through both the waist and leg loops of the harness, then pulled tight.
+- Leave a tail of at least 30 cm. Much longer and you can stand on it.
+- Many climbers add a stopper knot on the tail.
+- **Partner check:** the BMC says climbers check each other's harnesses and knots as a matter of course. Your instructor also checks the belayer's device is set up right.
+!play uk-cb-tiein
+@show
+- Fit your own helmet and harness, then help fit someone else's, with your instructor checking.
+- Tie in with a figure of eight knot, then do a partner check with your belayer.
+!never climb until your instructor has checked your harness and knot.
+@src BMC: the basics of climbing indoors | https://services.thebmc.co.uk/the-basics-climbing-indoors
+@src Petzl: helmet how-to guide | https://petzl.com/BE/en/Sport/News/2018-6-13/Helmet-how-to-guide--choosing-and-using-the-right-helmet
+@src Scouts: climbing essentials | https://scouts.org.uk/activities/climbing-essentials
+
+@section 3 | Climbing calls | Short, clear words so everyone knows what's happening.
+
+@item 3 | The calls
+@todo show you understand the calls used in climbing.
+Calls tell your partner what you need, in short words that are hard to mishear. The Scouts' climbing guidance gives this order for a climb on a top rope:
+| Who | Says | What it means |
+| Climber | "Take in." | Pull the slack through, so the rope is snug. |
+| Climber | "That's me." | The rope is snug now. |
+| Belayer | "On belay. Climb when ready." | I'm ready. You can start. |
+| Climber | "Climbing." | I'm starting. |
+| Belayer | "OK." | I heard you. |
+| Climber | "Take." | Hold me on the rope. |
+| Belayer | "OK." | You're held. |
+| Climber | "Lower." | I'm ready to come down. |
+| Belayer | "Lowering." | I'm lowering you. |
+| Climber | "Safe." | I'm on the ground. |
+| Belayer | "Off belay." | The rope is out of my device. |
+- You'll also hear **"Slack!"**, when a lead climber needs more rope to clip.
+- The Scouts' guidance says the calls help everyone be ready to climb or be lowered, and help others know if someone's in trouble.
+!play uk-cb-calls
+@show
+- At a session, use the calls with your partner for every climb, with your instructor listening.
+@src Scouts: climbing essentials | https://scouts.org.uk/activities/climbing-essentials
+@src BMC: the basics of climbing indoors | https://services.thebmc.co.uk/the-basics-climbing-indoors
+
+@section 4 | Abseiling, or another high activity | Going down safely.
+
+@item 4 | Abseil, or try a climbing-like activity
+@todo show you know how to abseil down a face, usually at least 10 metres high. Or take part in a climbing-like activity such as crate stacking or high ropes, and show you know about the safety equipment used.
+## Abseiling
+- Your instructor sets up the abseil and checks your helmet, harness and device before you go.
+- They'll teach you how to lean back, walk down and control your speed. Abseiling uses a device on the rope, a lot like belaying, so how the rope and device suit each other matters, as the BMC says.
+- Listen to your instructor at the top and at the bottom.
+## Or: crate stacking or high ropes
+- These are run with safety kit too. Ask your instructor to explain each piece and why it's there.
+- Find out how it's checked before use, and who checks it.
+@show
+- Abseil down a face of about 10 metres, with your instructor.
+- Or take part in crate stacking or a high ropes course, and explain the safety kit to your instructor.
+@src Scouts: Climber activity badge | https://www.scouts.org.uk/scouts/activity-badges/climber/
+@src BMC: the basics of climbing indoors | https://services.thebmc.co.uk/the-basics-climbing-indoors
+@src BMC: belaying and abseiling leaflet | https://services.thebmc.co.uk/belaying-abseiling-leaflet
+
+@section 5 | Four climbs | On a wall, on rock, or a mixture.
+
+@item 5 | Do four separate climbs
+@todo take part in at least four climbs: on artificial walls at about grade 4+ to 5, or on natural rock up to "Difficult". Use a different route each time. An experienced climber must supervise and judge how you're doing.
+## Grades
+- **Indoor walls** often use French sport grades: a number, sometimes with a letter or a plus. **5 is harder than 4**, and 4+ sits between them.
+- **Natural rock** in the UK uses adjectival grades. In order: Easy, Moderate, **Difficult**, Hard Diff, Very Difficult, and on up. "Difficult" is near the bottom of the scale: a good start.
+- Grades vary from wall to wall. Ask the staff how your wall grades its routes.
+- Keep a note of each climb: date, place, route, grade and who supervised.
+@show
+- Climb four different routes, with an experienced climber supervising.
+- Show your leader your note of the four climbs.
+@src BMC: indoor climbing grades explained | https://thebmc.co.uk/en/indoor-climbing-grades-explained
+@src BMC: UK traditional climbing grades | https://thebmc.co.uk/a-brief-explanation-of-uk-traditional-climbing-grades
+
+@section 6 | Safety rules | Indoors and on real rock.
+
+@item 6 | Explain the safety rules
+@todo explain the safety rules for climbing on natural rock and on artificial walls.
+## At a climbing wall
+- Sign in, and fill in the registration form honestly. If you don't know how to belay, say so.
+- Climb only with your instructor's say-so, and follow the wall's rules.
+- **Partner check every time**: harnesses and knots.
+- Read the belay device's instructions, and only belay once you've been taught. The belayer stands sideways to the climb and keeps the rope snug as the climber moves.
+- If you're unsure, ask the staff. The BMC says mistakes are better made on the ground.
+- **Bouldering**: warm up, land on the mats, and watch out for people underneath you. Stop before you're exhausted. The BMC says most injuries happen when people are tired.
+## On natural rock
+- Wear a helmet. Climbing helmets protect against falling rock.
+- Sandstone and gritstone are fragile when wet, so skip them after rain.
+- Climb with your instructor or an experienced climber, on the routes they've set up.
+- Check for bird restrictions before you go, and follow the crag's access rules.
+## Everywhere
+- Climbing is run by your leaders, with a risk assessment, approval for the activity and a qualified instructor.
+!911 or 112 if someone is badly hurt at a crag in the hills. Ask for the police, then Mountain Rescue, and stay where you are until the team contacts you.
+!play uk-cb-safe
+@show
+- Explain the safety rules for a wall and for a crag to your leader or instructor.
+@src BMC: the basics of climbing indoors | https://services.thebmc.co.uk/the-basics-climbing-indoors
+@src BMC: respect the rock | https://thebmc.co.uk/respect-the-rock
+@src Scouts: climbing essentials | https://scouts.org.uk/activities/climbing-essentials
+@src Mountain Rescue England and Wales: how to call out Mountain Rescue | https://www.mountain.rescue.org.uk/how-to-call-out-mr
+@src Petzl: helmet how-to guide | https://petzl.com/BE/en/Sport/News/2018-6-13/Helmet-how-to-guide--choosing-and-using-the-right-helmet
+
+@section 7 | Look after the crag | Climbing outdoors without harming it.
+
+@item 7 | Environmental issues on natural rock
+@todo show you're aware of environmental issues around climbing on natural rock.
+The BMC's "respect the rock" advice:
+- **Erosion.** Use good footwork and clean your shoes. Sandstone and gritstone are fragile when wet, so leave them alone after rain.
+- **Chalk.** Use as little as you can. Brush off chalky holds and tick marks when you finish.
+- **Nesting birds.** Follow seasonal climbing restrictions. Don't clear trees or scrub from 1 March to 31 August. If birds are calling in alarm, circling or diving at you, back off, and climb down as soon as it's safe.
+- **Wildlife.** Keep wildlife wild. Keep dogs under close control.
+- **Parking.** Use proper parking areas. Never block gates or entrances.
+- **Litter.** Take everything home, including finger tape and fruit peel.
+- **Walls and fences.** Don't climb over them. Use gates and stiles.
+- It's an offence to damage, destroy or disturb wild birds' nests, the birds or their eggs.
+- The BMC's Regional Access Database lists current restrictions at each crag. Your instructor will check it before a trip.
+!play uk-cb-crag
+@discuss a crag near you: who owns it, who else uses it, and what might live there.
+@src BMC: respect the rock | https://thebmc.co.uk/respect-the-rock
+@src BMC: nesting birds, advice for climbers | https://services.thebmc.co.uk/nesting-birds-advice-for-climbers
+
+@section 8 | Care for your kit | And knowing when it's done.
+
+@item 8 | Equipment care, and end of life
+@todo explain how to care for the equipment you used, and what to look for when it's nearing the end of its life.
+## Care
+- Keep kit free of everything except water and chalk. Oils, petrol, cleaners and corrosive chemicals all damage it.
+- Clean a harness with warm water and mild soap, as the maker says. Rinse kit in fresh water after the sea.
+- Store it cool, dark and dry, out of sunlight.
+- Don't sit on, drop or crush a helmet.
+## Signs it's at the end
+- **Rope**: significant damage or wear. A centre with heavy use may retire ropes after a year.
+- **Harness**: cuts, tears, bad wear on the webbing, a damaged buckle, or wear on the belay loop. Also after a major fall, or if it's been in contact with oil or petrol. Makers often suggest a life of about five years.
+- **Slings and tape**: nicks, frayed or damaged stitching, or after a severe fall, even with no damage you can see.
+- **Helmet**: cracks or dents in the shell, or straps and buckles that don't work.
+- When you're not sure, ask your instructor. Kit that might fail is retired.
+!play uk-cb-kit
+@src BMC: retiring textile equipment | https://services.thebmc.co.uk/tech-skills-retiring-textile-equipment
+@src BMC: care and maintenance | https://services.thebmc.co.uk/care-and-maintenance
+@src Petzl: helmet how-to guide | https://petzl.com/BE/en/Sport/News/2018-6-13/Helmet-how-to-guide--choosing-and-using-the-right-helmet

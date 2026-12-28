@@ -1,0 +1,144 @@
+@badge digital-maker | Digital Maker | Stages 3 and 4 of the staged badge: write a program that helps your Scouting, build a gadget with a micro:bit, Raspberry Pi or Arduino, design its graphics, then show it off and help others make things too.
+@icon <rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5M9.5 10.5l-2 1.5 2 1.5M14.5 10.5l2 1.5-2 1.5"/>
+@version Follows the Digital Maker staged badge pages for stages 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem creative
+@staged 3-4
+@card Code something your Troop can use, build a gadget with a micro:bit or Raspberry Pi, and present how you fixed what went wrong.
+@official https://www.scouts.org.uk/staged-badges/digital-maker/
+@notice **This badge is all making.** Every part is something you build and show. This page helps you plan, choose parts and fix bugs, but the badge comes from what you make.
+@intro **Why stages 3 and 4?** Staged badges can be done in any section, and you start wherever suits your skills. Stages 3 and 4 are where most Scouts aged 10½ to 14 work: stage 3 is one project with a program, a gadget and its graphics, and stage 4 asks you to combine all those skills to solve a Scouting problem, then share your work. If you've never coded before, try stage 1 or 2 on the official page first.
+@intro **Start with a Scouting problem, not with the kit.** The best projects fix something real: a timer for a knot race, a patrol points counter, a reminder for the kit list. The official stage 3 page says all the parts should fit the project's purpose.
+@intro **Ask your leader about kit.** Your group, school or library may have micro:bits or a Raspberry Pi to borrow. If you have a disability or other needs, talk to your leader: the official page says the requirements can be adapted.
+
+@section s3 | Stage 3 | One project: a program, a gadget, its graphics, and a presentation.
+
+@item 3-1 | Write a program that meets a Scouting need
+@todo in any coding language you like, write a simple program that meets a need of Scouting or your section.
+## Pick a need
+- Ask your patrol what's annoying or slow: keeping score, timing games, remembering kit, learning Morse code, picking who washes up.
+- Write the need as one sentence: "Our patrol needs a quick way to keep points during wide games."
+## Pick a language
+- **Block coding** (like Scratch or Microsoft MakeCode) lets you drag and join blocks, so you can't make spelling mistakes.
+- **Text coding** (like Python or JavaScript) is typed. MakeCode shows the same program as blocks or as text, which helps you move from one to the other.
+## The building blocks of almost every program
+|Idea|What it means|Scouting example|
+|Sequence|Steps run in order|Show "3, 2, 1, Go!" then start the timer|
+|Selection (if)|Do something only when a condition is true|If the time is over 60 seconds, show "Too slow!"|
+|Loop (repeat)|Do something again and again|Keep checking the button until it's pressed|
+|Variable|A named box that holds a value|points = points + 1|
+|Input and output|Information in, results out|Press a button (input), show a number (output)|
+## Make it, test it, fix it
+1. Write down what it should do, step by step, before you code.
+2. Build the smallest version that works.
+3. Test it. Try silly inputs too: what if someone presses the button 50 times?
+4. Fix the bugs, then add the next feature.
+!play uk-dm-build
+!play uk-dm-code
+@show
+- Write and run your program. It must do something your section can actually use.
+- Let someone in your patrol try it without your help, and note what confused them.
+@discuss what would you add if you had another week?
+@src Microsoft MakeCode for micro:bit: getting started | https://makecode.microbit.org/tutorials/getting-started
+@src micro:bit Educational Foundation: meet your micro:bit | https://microbit.org/projects/make-it-code-it/meet-your-microbit/
+
+@item 3-2 | Build a gadget and use it in Scouting
+@todo use a programmable device such as an Arduino, Raspberry Pi or micro:bit, with electronic parts, code and other materials, to make an electronic gadget, then use it in a Scouting activity.
+## Know your board's inputs and outputs
+A **micro:bit** already has plenty built in:
+- **Inputs:** buttons A and B, a light sensor (the LED display can sense light), an accelerometer that notices movement like a shake, and pins you can touch or wire to. The newer V2 board also has a microphone and a touch logo.
+- **Outputs:** a 5 by 5 LED display for pictures, numbers and scrolling text, and sound (built in on V2, or through headphones or a speaker).
+- You can write code in MakeCode and try it in the **simulator** first, then plug the board in with a USB cable and download the program to it.
+## Adding parts
+- LEDs, buzzers, motors and sensors can connect to the pins, often with crocodile clips or a breakout board.
+- An LED only works one way round. The **long leg is positive** and the short leg (by the flat side of the case) is negative.
+!never connect an LED straight to a battery or power supply. It needs a resistor in series to limit the current, or it can be destroyed.
+- Follow the instructions that come with your kit and board, and ask your leader before using anything that plugs into the mains.
+## Materials
+- A case or holder made of card, plastic, a 3D print or a lunch box keeps the electronics safe outdoors.
+- Think about where it'll be used: rain at camp, being dropped on the hall floor, gloves in winter.
+## Gadget ideas
+- A step counter or reaction-time game for a fitness night.
+- A light-sensing alarm that buzzes when someone opens the tuck box.
+- A Morse code trainer that beeps dots and dashes.
+- A shake-to-pick dice or random patrol picker.
+!play uk-dm-io
+!play uk-dm-safe
+@show
+- Build the gadget: board, at least one extra electronic part, your code, and a case or mount.
+- Use it for real during a Scout meeting or camp activity, with your leader's OK.
+- Practise at home first and keep notes on what you changed.
+@src micro:bit Educational Foundation: meet your micro:bit | https://microbit.org/projects/make-it-code-it/meet-your-microbit/
+@src Microsoft MakeCode for micro:bit: getting started | https://makecode.microbit.org/tutorials/getting-started
+@src Electronics Club: LEDs | https://electronicsclub.info/leds.htm
+
+@item 3-3 | Design the graphics
+@todo design and make digital graphics for your program or your gadget.
+Graphics could be: the icons on your gadget's LED display, the title screen and buttons in your program, the label on the case, or a poster that explains how to use it.
+## Tips for clear graphics
+- **Fit the purpose.** A score display needs big, simple numbers. A game can be more playful.
+- **Small screens need simple pictures.** On a 5 by 5 LED grid, an arrow or a tick works; a face with eyebrows doesn't.
+- **Don't rely on colour alone.** Some people can't tell certain colours apart, so add a word, shape or symbol too. A red "stop" button should also say STOP.
+- **Strong contrast.** UK government accessibility guidance asks for a contrast ratio of at least **4.5:1** for normal text and **3:1** for large text against the background. Dark text on a pale background is easiest to read.
+- **Your own art.** Draw it yourself, or use pictures you have permission to use. Don't copy logos or characters from games.
+!play uk-dm-graphic
+@show
+- Sketch your graphics on paper first, then make them digitally: pixel art, a drawing app, or images in your code.
+- Show them on the real device or screen and check they're readable from a metre away.
+@src Department for Education: accessibility, use of colour | https://accessibility.education.gov.uk/knowledge-hub/common-issues/colour
+
+@item 3-4 | Present your project
+@todo show and present your digital making project, explaining the problems you ran into while making it and how you solved them.
+## A simple running order
+1. **The need.** What problem were you solving, and for whom?
+2. **Demo.** Show it working. Have a back-up video in case it doesn't on the day.
+3. **How it works.** The inputs, the outputs, and the main idea of the code.
+4. **What went wrong, and how you fixed it.** This is the part the badge asks for. Be honest: everyone's projects have bugs.
+5. **What's next.** What would you improve?
+## Keep a maker's log
+Write a line each time you work on it: date, what you tried, what happened. It makes the "what went wrong" part easy.
+## Show it to more people
+The Raspberry Pi Foundation runs **Coolest Projects**, a showcase of young people's tech projects, online and in person. The official badge page says to mention you're a Scout if you register.
+@show
+- Present to your patrol, Troop or leader for a few minutes, with a live demo.
+- Practise once in front of a friend or family member, and time it.
+@discuss which bug took longest to find, and how did you finally track it down?
+@src Raspberry Pi Foundation: Coolest Projects UK | https://www.raspberrypi.org/events/coolest-projects-uk/
+
+@section s4 | Stage 4 | Combine your skills, then share them.
+
+@item 4-1 | Combine everything to solve a Scouting problem
+@todo using a mix of programming, digital art, digital devices, electronic parts and other materials, make something that could be useful in a Scouting activity.
+Stage 4 is a bigger version of stage 3. The official page says you should show you can **combine** a range of digital making skills to solve a problem or meet a challenge related to Scouting.
+## Plan it like a real maker
+1. **Define the problem** in one sentence, and who it's for.
+2. **Research**: ask the people who'll use it what they need.
+3. **Sketch** the design: the parts, the screen, the case.
+4. **Build in small steps** and test after each one.
+5. **Test with real users** at a meeting, and improve it.
+## Bigger ideas
+- A buzzer quiz for a Troop night, with a scoreboard you coded and designed.
+- A Raspberry Pi camp weather station that shows temperature on a screen.
+- A game controller you made, with a game you coded and designed the graphics for.
+- A light-up badge or sign for the Scout hut, with patterns you programmed.
+@show
+- Make it and use it, or test it, in a Scouting activity.
+- Keep your maker's log, with photos of each stage (no faces without permission).
+@src micro:bit Educational Foundation: meet your micro:bit | https://microbit.org/projects/make-it-code-it/meet-your-microbit/
+
+@item 4-2 | Share your skills
+@todo either go to a digital making event and show your work there, or help someone in your section (or another section) work towards a Digital Maker badge.
+## Option 1: an event
+The official page suggests a **Raspberry Jam**, a **Code Club**, a **hackathon** or a **CoderDojo**.
+- Code Club and CoderDojo are free coding clubs from the Raspberry Pi Foundation. Code Clubs often meet in schools; CoderDojos are run by volunteers, often at weekends or in the evenings, in places like libraries.
+- Ask a parent or carer and your leader before you go, and go with an adult.
+- Take your project, and be ready to explain it in a minute.
+## Option 2: help someone else
+- You can help someone work on **any stage** of Digital Maker, the official page says. That could be a younger Scout, or Beavers or Cubs at a joint evening.
+- Explorer Scout Young Leaders who help Beavers, Cubs or Scouts with Digital Maker count for this too.
+- Good helpers ask questions instead of grabbing the mouse: "What do you think happens if you change that number?"
+@show
+- Go to the event and show your project, or run sessions helping another Scout with their Digital Maker project.
+- Tell your leader what you did and what you learned from it.
+@discuss what's the hardest thing about teaching someone else to code?
+@src Code Club: Code Club and CoderDojo, which programme is right for you? | https://codeclub.org/2019/05/02/code-club-and-coderdojo-which-programme-is-right-for-you

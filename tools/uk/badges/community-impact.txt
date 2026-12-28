@@ -1,0 +1,140 @@
+@badge community-impact | Community Impact | Stages 2, 3 and 4 of the staged badge: find an issue that matters in your community, plan action with people outside Scouts, put in the hours, then look back and tell the world.
+@icon <path d="M12 20s-7-4.3-7-9.5A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.5C19 15.7 12 20 12 20z"/><path d="M4 21.5h16"/>
+@version Follows the Community Impact staged badge pages for stages 2, 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group world
+@staged 2-4
+@card Pick an issue in your community, plan and take action with people outside Scouts, then share what changed.
+@official https://www.scouts.org.uk/staged-badges/community-impact/
+@notice **This badge is done over months, with your section.** Your leaders plan the project with you, check it's safe and get any permissions. This page helps you think it through; the badge comes from the hours you put in.
+@intro **Why stages 2, 3 and 4?** All four stages follow the same five steps. What changes is how long you take action for and how many hours you put in yourself. Scouts aged 10½ to 14 usually work on stage 3 or 4, but stage 4 means 48 hours over a whole year, so many Scouts start with stage 2 or 3 and move up. Stage 1 is the shortest: four hours over three months. The table under step 3 shows the hours for each stage.
+@intro **Spread the hours out.** Each stage page says you can make more of a difference by spreading your time out instead of doing it all at once. A couple of hours a month over the whole period is better than one huge weekend.
+@intro **Keep a log from day one.** Write down the date, what you did and how long it took. Your leader will want to see it, and it makes step 4 much easier. If you have a disability or other needs, talk to your leader: the official page says the requirements can be adapted.
+@introplay uk-ci-steps
+@source Scouts: Community Impact stage 1 | https://www.scouts.org.uk/staged-badges/community-impact/stage-1 | the stage 1 hours and months, for comparison
+
+@section 1 | Identify need | Find out what's really going on.
+
+@item 1 | Investigate the issues
+@todo find out what issues and challenges exist in your chosen community. It could be local, national or international.
+A **community** is a group of people who share something: a place (your town, your street), an identity or background, an interest, or a situation (people who are homeless, young carers, people who are lonely).
+## Good ways to find out
+- **Ask people who live it.** Talk to people in that community, or to groups who work with them, with your leader there. They know what's needed better than anyone guessing from outside.
+- **Ask local organisations.** A food bank, a care home, a library, a park's friends group or a youth club can tell you what would help them most.
+- **Look at the facts.** Council websites, charity reports and local news can show how big an issue is.
+- **Look around.** Walk your area with your patrol: litter, broken benches, a playground nobody can reach in a wheelchair.
+- **Do a survey** your leaders have agreed, at school or among families in your group.
+## Themes to get you thinking
+Scouts' **A Million Hands** programme has ready-made ideas on six themes chosen by young people: the natural world, homelessness, safe childhoods, mental health, disability and inclusion, and kindness. Each theme has charity partners, such as WWF, Crisis, Save the Children, Mind and the British Red Cross.
+!play uk-ci-need
+@show
+- With your section, find out about at least two or three issues using different methods.
+- Note who you spoke to (organisations, not private people's names) and what you found.
+@discuss which issue surprised you most when you looked into it?
+@src Scouts: Community Impact stage 2 | https://www.scouts.org.uk/staged-badges/community-impact/stage-2
+@src Scouts: A Million Hands | https://scouts.org.uk/community
+
+@section 2 | Plan action | Decide what to change, with people who care about it.
+
+@item 2 | Choose the issue and plan with others
+@todo decide which issue your section wants to act on and what you want to change. For stages 2 to 4, plan the action with a group of people outside Scouting who care about the cause, so it makes a real, positive difference.
+## Choosing
+- Vote as a section, but think about what you can really do in the time you have.
+- Ask: does someone in the community want this? Can we keep it going for the whole period?
+## Saying what you want to change
+Write it as a short goal you'll be able to check later:
+- Weak: "Help the environment."
+- Better: "Clear the litter from the brook path once a month, and get the council to put in two more bins."
+- Better: "Run a monthly games afternoon with residents at the care home, and ask them each time what they'd like next."
+## Planning with people outside Scouts
+- Find a group that already cares: a charity, a residents' group, a school club, a faith or community centre, a youth council.
+- Plan **with** them, not just for them. Ask what would help, what they've tried before and what they don't want.
+- Agree who does what, when you'll meet and how you'll know it's working.
+## Staying safe
+- Your leaders check every activity, do the risk assessment and get any permissions you need.
+- Don't go to strangers' homes or meet anyone on your own. Work in groups with adults.
+- Ask before taking photos of anyone, and only share them with consent.
+!play uk-ci-plan
+@show
+- Agree the issue and the goal with your section, and meet (with your leaders) the outside group you'll work with.
+- Write a simple plan: what, when, who, and how you'll know it's working.
+@src Scouts: Community Impact stage 3 | https://www.scouts.org.uk/staged-badges/community-impact/stage-3
+@src Scouts: Community Impact stage 4 | https://www.scouts.org.uk/staged-badges/community-impact/stage-4
+
+@section 3 | Take action | The hours that make the difference.
+
+@item 3a | Put in your own hours
+@todo spend at least the hours your stage needs taking action yourself: 12 hours over 6 months (stage 2), 24 hours over 9 months (stage 3) or 48 hours over 12 months (stage 4).
+## Your stage at a glance
+|Stage|Take action over|Your own hours (at least)|Who works with you|
+|2|6 months|12|Your section, and preferably people from the community you're helping|
+|3|9 months|24|Your section and a group of non-Scouts, preferably from the community you're helping|
+|4|12 months|48|Your section and a group of non-Scouts, preferably from the community you're helping|
+## What counts as action
+Anything that works towards your goal, for example:
+- **Helping directly:** sorting donations at a food bank, planting a wildlife garden, running sessions with residents.
+- **Raising awareness:** a display, an assembly, a video, a stall.
+- **Campaigning:** a letter or petition to your council or MP, asking for a change.
+- **Fundraising** for a group that works on the issue.
+## Keeping track
+|Date|What I did|Hours|
+|5 Mar|Sorted tins at the food bank with the Troop|2|
+|19 Mar|Designed the collection poster|1|
+|2 Apr|Ran the collection stall at the school fair|3|
+Keep going even when it gets boring. Doing a little, regularly, over months is what makes the difference, and it's what the badge asks for.
+!play uk-ci-action
+@show
+- Take action regularly over the whole period, and log every session with the date and hours.
+- Ask your leader to check your log every month or so.
+@src Scouts: Community Impact stage 2 | https://www.scouts.org.uk/staged-badges/community-impact/stage-2
+@src Scouts: Community Impact stage 3 | https://www.scouts.org.uk/staged-badges/community-impact/stage-3
+@src Scouts: Community Impact stage 4 | https://www.scouts.org.uk/staged-badges/community-impact/stage-4
+
+@item 3b | Involve other people
+@todo involve others in the action. At stage 2, work as a team with your section and, if you can, people from the community you're helping. At stages 3 and 4, work with your section and a group of non-Scouts, preferably from the community you're helping.
+- Invite the outside group to every big session, not just the first.
+- Give people real jobs they can be proud of.
+- Make it easy to join in: think about times, transport, cost, language and access. Can someone in a wheelchair, or someone who doesn't speak much English, take part?
+- Say thank you, often.
+@show
+- Run at least some of your action sessions together with the non-Scouts group.
+- Keep a note of who took part (groups, not private details).
+@src Scouts: Community Impact stage 3 | https://www.scouts.org.uk/staged-badges/community-impact/stage-3
+
+@section 4 | Learn and make more change | Look back, then look forward.
+
+@item 4 | Reflect with your section
+@todo talk with your section about what you've learned, how you've made people's lives better, how taking action has helped you grow, and what you could do to help even more people in that community.
+## Questions to talk through
+- **What changed?** Compare where you are with the goal you wrote at the start. Use your log and any numbers: bags of litter, people at the sessions, money raised.
+- **Whose life is better, and how?** Ask the people you worked with. Their words matter more than yours.
+- **What did you learn?** About the issue, about the people, about yourself.
+- **How have you changed?** New skills, more confidence, a new view of your area.
+- **What next?** Could you keep it going, pass it to another section, or reach more people?
+@show
+- Hold the discussion with your section, and ask your outside group for their view too.
+@discuss what's one thing you believed about this issue at the start that you don't believe now?
+@src Scouts: Community Impact stage 4 | https://www.scouts.org.uk/staged-badges/community-impact/stage-4
+
+@section 5 | Tell the world | Help more people understand and help.
+
+@item 5 | Share why it matters and how others can help
+@todo help other people understand why your issue matters, what you did, and how they can help too.
+## Ways to tell people
+- A short film. Scouts has an activity, "Community impact: the movie", where groups make a one to three-minute film about their project.
+- A talk at school, at a Group or District event, or to a local council meeting.
+- A display in the library, a poster, a newsletter article or a story for local news.
+- A post on your Scout Group's social media, done by your leaders.
+## Make it count
+- Start with **why** it matters, in one or two sentences.
+- Say **what you did** and what changed.
+- End with **one clear thing people can do**: donate, volunteer, sign, come along.
+## Permissions
+- Get permission before you share anyone's photo, name or story, and make sure parents and carers have agreed to photos of Scouts.
+- Let people who don't want to be on camera help in other ways: filming, editing, voiceovers or captions.
+!play uk-ci-tell
+@show
+- Share your project in at least one way that reaches people outside your section.
+- Practise your talk or check your film with your leader first.
+@src Scouts: community impact, the movie (activity) | https://scouts.org.uk/activities/community-impact-the-movie
+@src Scouts: furthering reach and community impact | https://www.scouts.org.uk/volunteers/growing-scouts/furthering-reach-toolkit/activities-with-your-young-people/activities-to-engage/activities-in-the-community/furthering-reach-and-community-impact/

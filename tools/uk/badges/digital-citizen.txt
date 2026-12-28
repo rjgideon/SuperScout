@@ -1,0 +1,227 @@
+@badge digital-citizen | Digital Citizen | Stages 3 and 4 of the staged badge: your digital footprint, getting help when something online feels wrong, who shapes what you see, checking what's true, and working online as a team.
+@icon <rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4M12 7.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM8.5 15.5c.8-1.6 2-2.3 3.5-2.3s2.7.7 3.5 2.3"/>
+@version Follows the Digital Citizen staged badge pages for stages 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem world
+@staged 3-4
+@card Map your digital footprint, help friends who feel uncomfortable online, spot misinformation and build something with a team.
+@official https://www.scouts.org.uk/staged-badges/digital-citizen/
+@notice **Do the online parts with an adult who knows.** Both stages ask you to think about the risks and how to stay safe for every task. Agree with your leader, or a parent or carer, which sites and apps you'll use before you start.
+@intro **Why stages 3 and 4?** Staged badges can be done in any section, and you start wherever suits you. Stage 3 and stage 4 are the stages most Scouts aged 10½ to 14 work on: stage 3 thinks about your own community and your Scout Group, and stage 4 widens out to people across the country or the world. If stage 3 feels like a lot, the earlier stages on the official page cover passwords and simpler footprints.
+@intro **Every task has a safety part.** The official page says you should show you've thought about the possible risks and how to stay safe for each activity. On this page, each item has a "staying safe" line to help you do that.
+@intro **Nobody needs to see your private stuff.** You never have to show anyone your accounts, messages or passwords to earn this badge. Leave out anything you're not comfortable sharing. If you have a disability or other needs, talk to your leader: the official page says the requirements can be adapted.
+@intro **If something online ever worries you, tell someone.** A parent or carer, a teacher, your leader, or Childline on **0800 1111** (free and confidential, for under 19s). If you or someone else is in danger right now, call 999.
+
+@section s3 | Stage 3 | Five tasks about you, your contacts and your community.
+
+@item 3-1 | What other people share about you
+@todo in a creative way, map out the things other people do online that make information about you public. Then talk with other young people about the good and bad results, and how you can protect yourself.
+Your **digital footprint** is everything about you online. Some of it you made yourself. A lot of it other people made: a friend's photo, a school website, a club's results page.
+## Things other people do that can share information about you
+- Tagging you in a photo or video, or naming you in a caption.
+- Posting a photo where your school uniform, your street or your house number can be seen.
+- Sharing your location by checking in somewhere with you, or posting live from where you are.
+- Forwarding a message or screenshot you sent them privately.
+- A school, club or team posting names, results or photos.
+- Family members sharing pictures of you, from when you were little to now.
+## What you can do
+- Check who can tag you, and turn on tag review if the app has it. Thinkuknow says you can control who can tag you, who can see and share your posts, and who can message you.
+- Ask friends before posting a photo of them, and ask them to do the same for you.
+- Look at location settings: you can turn off location tracking or limit when it happens.
+- Search your own name now and then, with an adult, and see what comes up.
+- If someone has posted something about you that you don't want online, you can ask them to take it down, report it to the app, and talk to an adult.
+- Data protection law gives you rights too. The ICO says you can ask an organisation to delete data it holds about you, and if the data was collected from you as a child, you have a right to have it erased even after you grow up. The organisation normally has one calendar month to reply.
+!play uk-dc-footprint
+@show
+- Make your map: a poster, a mind map, a comic strip, a short video, a model, or anything else you like. Put "you" in the middle and draw the people and places that share things about you around it.
+- Use made-up examples if you'd rather not show real ones.
+- Run the discussion with your patrol: for each thing on the map, is it good, bad or both, and what could you do about it?
+@discuss **Staying safe:** which of the things on your map would you most like to change, and who could help you change it?
+@src Thinkuknow (CEOP Education): privacy settings | https://prod.thinkuknow.co.uk/11_18/lets-talk-about/online-safety/privacy-settings
+@src ICO: your right to get your data deleted | https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted
+@src Scouts: staying safe leaflet for Scouts | https://cms.scouts.org.uk/media/7023/scouts-staying-safe-leaflet.pdf
+
+@item 3-2 | Help for when it feels wrong online
+@todo make something that helps other young people know what to do if they're made to feel uncomfortable online, and where they can find support.
+Feeling uncomfortable online could mean someone is being unkind, asking for photos, asking you to keep secrets, sending something upsetting, or pretending to be someone they're not. Your guide should be clear, short and kind, so someone who's upset can follow it.
+## What the advice says to do
+1. **Tell someone you trust.** A parent or carer, a teacher, your leader, or another adult you trust. The Scouts leaflet says the important first step is to tell someone.
+2. **Keep the evidence** if it's bullying or nasty messages: screenshots, dates, usernames and links. Things can be deleted quickly.
+3. **Block and report** the person or post using the app's own tools. Pick the closest category when you report.
+4. **Take care of yourself.** Step away from the screen and talk to someone.
+!never screenshot, save or forward a sexual image of anyone under 18, even to report it. Tell an adult straight away instead. Childline and the Internet Watch Foundation run **Report Remove**, which helps under 18s get sexual images or videos of themselves taken down, and only the IWF sees what is reported.
+## Where to find support
+- **Childline: 0800 1111.** Free, confidential support by phone and online for young people under 19.
+- **CEOP Safety Centre:** if you're under 18, you can report online sexual abuse to CEOP's child protection advisors.
+- **Report Harmful Content** (run by SWGfL with the UK Safer Internet Centre, for people 13 and over): helps you report harmful content, and looks again at reports that a site hasn't sorted after 48 hours.
+- **The Mix: 0800 808 4994** for under 25s.
+!911 if you or someone else is in danger right now.
+Remember: if someone pressured, tricked or forced you into something online, **it's never your fault**.
+!play uk-dc-help
+@show
+- Make your helper: a poster for the Scout hut, a pocket card, a short video, a comic, a slideshow or a web page. Include what to do and at least two places to get support, with their numbers.
+- Test it on a friend: could they follow it in under a minute?
+- Ask your leader to check the numbers and links before you share it.
+@discuss **Staying safe:** what would stop a young person telling someone, and how does your guide make that easier?
+@src Scouts: staying safe leaflet for Scouts | https://cms.scouts.org.uk/media/7023/scouts-staying-safe-leaflet.pdf
+@src CEOP Education: worried about something? | https://www.ceopeducation.co.uk/11_18/lets-talk-about/support/worried-about-something
+@src UK Safer Internet Centre: top tips for reporting harmful content | https://saferinternet.org.uk/blog/top-tips-for-reporting-harmful-content-online
+@src Childline: Report Remove | https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/
+
+@item 3-3 | Who you talk to, and what you see
+@todo look at whether the people you interact with most online are like you or different from you (ages, genders, backgrounds, hobbies and so on), and think about how that could affect the views and opinions you see and believe.
+## How feeds work
+An **algorithm** is a set of instructions that decides what shows up in your feed. Internet Matters explains that algorithms learn from what you like, comment on and share, and then show you more of the same, to keep you watching.
+That can build an **echo chamber**: you mostly see posts that agree with what you already think, so it can feel as if "everyone" believes the same thing.
+## How to investigate
+- Make a quick table of the ten people, channels or groups you interact with most. Don't write their real names: "friend from school", "gaming channel" is fine.
+- For each one, note what you can tell: rough age, where they're from, what they post about.
+- Look at the pattern. Are they mostly like you? Is anyone very different?
+|Who (no real names)|Age group|What they post about|Like me or different?|
+|Friend from school|my age|football, jokes|like me|
+|Cooking channel|adult|recipes from Nigeria|different|
+## Breaking out of the bubble
+- Follow a few people with different lives, jobs or views, from reliable sources.
+- Ask yourself why something is in your feed, and what someone who disagrees would say.
+- Use your app's settings to reset or tune recommendations, and take breaks.
+!play uk-dc-feed
+@show
+- Do your own table privately, then share only the pattern with your patrol ("most of mine are my age and love gaming").
+- Talk about what views you might be missing.
+@discuss **Staying safe:** if your feed only showed one side of a story, how would you notice?
+@src Internet Matters: what are algorithms, and how to prevent echo chambers | https://www.internetmatters.org/hub/news-blogs/what-are-algorithms-how-to-prevent-echo-chambers/
+
+@item 3-4 | Research something that excites you
+@todo use several online services to find out about a personal opportunity you know little about, like a new hobby, college or university, or a job.
+- Pick something real that you'd like to do one day: climbing, learning British Sign Language, being a vet, studying music.
+- Use **different kinds of services**: a search engine, an official website (a college, a sports body), a video platform, a library catalogue, a forum or an online course.
+- Compare them. Which gave facts, which gave opinions, and which were trying to sell you something?
+- Check the date and who wrote it. Childline's tips for spotting fake news include checking the source and the date.
+- Write down the three most useful things you learned and where you found them.
+@show
+- Do the research with a trusted adult nearby, then tell your patrol or leader what you found and which services helped most.
+@discuss **Staying safe:** did any site ask for your email, age or other details? Did you need to give them?
+@src Childline: how to spot fake news | https://childline.org.uk/get-involved/articles/how-to-spot-fake-news/
+
+@item 3-5 | Team up online for something good
+@todo as a team, use a digital collaboration tool to do one of these: something that benefits your Scout Group, something that benefits a local charity, or something that gets young people's voices heard by local decision makers.
+A **collaboration tool** is anything that lets a team work on the same thing: a shared document or slideshow, a shared spreadsheet, a whiteboard app, a project board, or a video call.
+## Ideas
+- **Your Scout Group:** a shared kit list for camp, a programme planner, a welcome guide for new Scouts, a photo-free newsletter.
+- **A local charity:** a poster or leaflet for a food bank, a volunteer rota, a fundraising plan.
+- **Local decision makers:** a joint letter or survey results for your local council, a youth council or a school council.
+## Staying safe while you work together
+- Use a tool your leader has agreed. The Scouts staying safe leaflet says to use privacy settings and know how to report.
+- Share with named people, not "anyone with the link", unless your leader agrees.
+- Don't put home addresses, phone numbers or photos of people into a shared file without permission.
+- Be kind in comments. Everyone can see them.
+@show
+- Agree the goal and the tool with your team and leader. Give each person a job.
+- Do the work in the shared tool, then hand over what you made to the group, charity or decision maker.
+@discuss what worked well about working online, and what would have been easier face to face?
+@src Scouts: staying safe leaflet for Scouts | https://cms.scouts.org.uk/media/7023/scouts-staying-safe-leaflet.pdf
+
+@section s4 | Stage 4 | Five tasks about your rights, the truth, and working beyond your area.
+
+@item 4-1 | Your rights over your information
+@todo do one of these: (a) in a creative way, show everything someone could find about you online and how you'd hide it if you wanted to, leaving out anything you're not comfortable with; or (b) research how algorithms and targeted adverts can use your personal information, and make an activity to show other young people what you found.
+## Option a: what someone could find
+- With an adult, search your name, your usernames and your photos. Look at what your profiles show to people who aren't your friends.
+- For each thing you find, note how to hide or remove it: make an account private, change who can see a post, remove a tag, delete an old account, ask someone to take a photo down.
+- Thinkuknow suggests reviewing your profiles regularly and deleting old accounts that still hold out-of-date photos or information.
+## Option b: algorithms and adverts
+- The ICO explains that companies can gather the things you do online into a **profile**, and that profile decides which adverts you see.
+- Settings can control whether apps track you across other apps and websites, share your information with advertisers, or target ads by your interests. On Apple devices look for **Tracking**; on Android, **Opt out of ads personalisation**.
+- Personalised adverts can push unhealthy products, nag you with notifications, or pressure you to buy in-app upgrades.
+## Your rights
+- You can ask an organisation to delete data it holds about you, and data collected from you as a child can be erased even after you're an adult.
+!play uk-dc-ads
+@show
+- For option a: make a poster, slideshow or map of what can be found, with "how to hide it" beside each item. Use made-up examples for anything private.
+- For option b: make a game, quiz or demonstration for your patrol, and run it.
+@discuss **Staying safe:** after doing this, which one setting will you change?
+@src Thinkuknow (CEOP Education): privacy settings | https://prod.thinkuknow.co.uk/11_18/lets-talk-about/online-safety/privacy-settings
+@src ICO: advertising settings (Switched on to privacy) | https://ico.org.uk/switched-on-to-privacy/choosing-settings/advertising-settings/
+@src ICO: Switched on to privacy checklist | https://ico.org.uk/switched-on-to-privacy/switched-on-to-privacy-checklist/
+@src ICO: your right to get your data deleted | https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted
+
+@item 4-2 | Debate a topic full of misinformation
+@todo take part in a debate on a topic you think has lots of misinformation online, using only evidence you found online. Afterwards, talk about how easy it was to tell whether your evidence was reliable.
+**Misinformation** is false or misleading information. People often share it by mistake.
+## Checking your evidence
+- **Pause.** Childline says fake news is often designed to make you scared, worried or angry, so wait before you react or share.
+- **Is it a hoax?** Rumours spread fast. A dramatic picture with a shouty headline is a warning sign.
+- **Check the source.** Does the website's name look real? Do news sites you trust say the same thing?
+- **Check the date and details.** Old stories get shared as if they're new. Look closely at pictures for anything odd.
+- **Get a second opinion** from a trusted adult when you're not sure.
+## Good debate topics
+Pick something people argue about online, where evidence matters: screen time, a health claim, a science topic, a sports rumour. Avoid topics that could upset someone in the room. Agree the topic with your leader.
+!play uk-dc-check
+@show
+- Prepare your side using only online sources, and write down where each piece of evidence came from.
+- Take part in the debate with your patrol or Troop.
+- Afterwards, rate each piece of evidence: reliable, not sure, or unreliable, and say why.
+@discuss which evidence was hardest to judge, and what would have helped?
+@src Childline: how to spot fake news | https://childline.org.uk/get-involved/articles/how-to-spot-fake-news/
+
+@item 4-3 | The Scout Law, online
+@todo make a digital version of the Scout Law that shows how each part can be followed when you're online.
+## The seven parts, and some ideas
+|Scout Law|Online, that could look like|
+|A Scout is to be trusted.|Not sharing other people's secrets or screenshots; being honest about who you are|
+|A Scout is loyal.|Standing up for friends who are being picked on in a group chat|
+|A Scout is friendly and considerate.|Thinking before you post; asking before you share a photo of someone|
+|A Scout belongs to the world-wide family of Scouts.|Being welcoming to people from other countries and cultures in games and forums|
+|A Scout has courage in all difficulties.|Telling an adult when something feels wrong, even if it's awkward|
+|A Scout makes good use of time and is careful of possessions and property.|Balancing screen time; looking after devices; strong passwords for your accounts|
+|A Scout has self-respect and respect for others.|Not joining in with unkind comments; respecting people's privacy|
+These are only starters. Your version should use your own ideas.
+@show
+- Make it digital: a slideshow, a short video, an animation, a web page, a set of stickers or a game.
+- Share it with your Troop, with your leader's OK.
+@src Scouts: the Scout Law | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/the-scout-promise/the-scout-law/
+
+@item 4-4 | Learn from an online course
+@todo complete an online training course you choose, and share some of what you learned with other young people.
+- Choose something you want to learn: a coding course, a language, first aid knowledge, photography, a science topic.
+- **OpenLearn**, from the Open University, has hundreds of free courses. You can read them without an account; you need to be 13 or over to create one, which you need to enrol.
+- Check with a parent or carer before you sign up for anything, especially if it asks for your email or date of birth.
+- Finish it, then pick two or three things you learned that other Scouts would find interesting.
+@show
+- Complete the course, then teach a short session, make a poster or give a five-minute talk to your patrol about what you learned.
+@discuss **Staying safe:** what details did the course ask for, and did it need them?
+@src OpenLearn: frequently asked questions | https://www.open.edu/openlearn/about-openlearn/frequently-asked-questions-on-openlearn
+
+@item 4-5 | Team up across the country or the world
+@todo in a team that includes young people from other parts of the country or the world, use a digital collaboration tool to do one of these: something that benefits Scouts, something that benefits a charity or cause you all care about, or something that gets young people's voices heard by national decision makers.
+This is like stage 3's teamwork task, but your team reaches further.
+## Finding a team
+- Ask your leader about Scout links you already have: a twinned group, a District or County project, a contact from a jamboree, or JOTA-JOTI, the Scouts' worldwide radio and internet weekend each October.
+- Your leader must agree how you'll meet online.
+## Things to think about
+- **Time zones:** a 7 pm meeting in the UK is the middle of the night in some countries.
+- **Language:** keep messages short and clear, and check people understand.
+- **Privacy:** share first names only, keep it in the agreed tool, and never arrange to meet someone in person without your leader and your parent or carer knowing.
+## Ideas
+- A shared guide to Scouting in each of your countries.
+- A joint fundraising or awareness campaign for a cause you all care about.
+- A joint letter or survey for your MP, a government department or a national youth parliament.
+!play uk-dc-team
+@show
+- Agree the goal, the tool and the safety rules with your leader. Hold at least one online meeting with your team.
+- Make the thing together and share what you made.
+@discuss what did you learn from people who live somewhere different?
+@src Scouts: staying safe leaflet for Scouts | https://cms.scouts.org.uk/media/7023/scouts-staying-safe-leaflet.pdf
+@src Scouts: JOTA-JOTI | https://www.scouts.org.uk/activities/jota-joti/
+
+@section extra | Keeping your accounts safe | Not a requirement at these stages, but it helps with all of them.
+
+@item x | Strong passwords and 2-step verification
+@todo set up your accounts so they're hard to break into. (This is from stage 1, and useful for every online task.)
+- The NCSC advises using **three random words** joined together for a password. Avoid words linked to you, like pet or family names, and common passwords like "password" or "123456".
+- Use a different password for important accounts, especially your email.
+- Turn on **2-step verification** (2SV). The NCSC says it makes it harder for criminals to get into your accounts even if they know your password. Start with your email, because someone in your inbox can reset your other passwords.
+- Never share your password, even with friends. The Scouts leaflet says to treat your password like your toothbrush.
+@src NCSC: three random words | https://ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words
+@src NCSC: setting up 2-step verification | https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv
+@src Scouts: staying safe leaflet for Scouts | https://cms.scouts.org.uk/media/7023/scouts-staying-safe-leaflet.pdf

@@ -1,0 +1,192 @@
+@badge mechanic | Mechanic | Pick a car, motorbike or scooter, power boat or aircraft, then learn how its engine works and do the everyday checks: screenwash, bulbs, coolant, tyres, wheels, wipers and what an MOT looks at.
+@icon <circle cx="12" cy="12" r="3"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6 6l2.1 2.1M15.9 15.9L18 18M6 18l2.1-2.1M15.9 8.1L18 6"/>
+@version Follows the Mechanic badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group stem skills
+@card Find out how an engine turns fuel into movement, then check the tyres, top up the screenwash and change a wheel safely.
+@official https://www.scouts.org.uk/scouts/activity-badges/mechanic/
+@notice **You do the checks on a real vehicle, with an adult who knows it.** Every hands-on part is done with a parent or carer, leader or mechanic who knows the vehicle, following its handbook. The official page says the manufacturer's guidelines must be followed at all times. This page explains the how and the why, so you know what you're doing when you get there.
+@intro **Choose one of four options.** The official page offers a **motor car**, a **motorcycle or scooter**, a **power boat** or an **aircraft**. This guide covers the motor car option in full, because most Scouts can find a car to work on. The motorcycle option shares many of the same checks. The boat and aircraft options need a club or centre with the right kit and people; part 10 says how to start.
+@intro **Find your vehicle's handbook first.** It shows where everything is on that car: the screenwash, the coolant tank, the jacking points, the bulbs and the right tyre pressures. Cars differ a lot.
+@intro **Everyone can do this badge.** If you have a disability or health condition, talk to your leader: the official page says the requirements can be adapted to suit each young person.
+
+@section 1 | How it works | Motor car option, part 1.
+
+@item 1 | Engine, clutch, gearbox and differential
+@todo learn the principles of how an engine works, and understand what the clutch, gearbox and rear axle differential do.
+## The four-stroke engine
+Most car engines work in four strokes. A piston moves up and down inside a cylinder:
+1. **Intake.** The piston moves down and draws in a mix of air and fuel through the inlet valve.
+2. **Compression.** The valves close and the piston moves up, squeezing the mix. Near the top, it's lit.
+3. **Power.** The burning mix expands and pushes the piston down. This is the stroke that makes the power.
+4. **Exhaust.** The piston moves back up and pushes the burnt gases out through the exhaust valve. Then it starts again.
+## Getting the power to the wheels
+- **Clutch.** It links the engine to the gearbox, and unlinks them. Press the pedal and the link is cut, so you can change gear or stop without stalling. A friction disc is squeezed between the **flywheel** and the **pressure plate** to pass the turning force on.
+- **Gearbox.** It sits after the clutch and changes gear. When the clutch links up again, the gearbox passes the power on to the wheels.
+- **Differential.** When a car turns, the outer wheel travels further and faster than the inner one. The differential lets the two wheels on an axle turn at different speeds, while both are still driven.
+- Electric and hybrid cars work differently. If you're working on one, ask the adult helping you how it drives the wheels.
+!play uk-mx-engine
+@src Haynes: what is a four-stroke engine | https://haynes.com/en-gb/tips-tutorials/what-four-stroke-engine
+@src RAC: how does a clutch work | https://rac.co.uk/drive/advice/know-how/how-does-a-clutch-work
+@src evo: differentials explained | https://www.evo.co.uk/car-technology/207593/differentials-explained-how-does-a-cars-diff-work
+
+@section 2 | Under the bonnet | Motor car option, parts 2 and 4.
+
+@item 2 | Check and refill the screenwash
+@todo show how to check and refill the windscreen washer bottle.
+1. Park on level ground, engine off. If the car has been driven, let the engine bay cool.
+2. Open the bonnet and prop it with the stay if it has one.
+3. Find the washer bottle. It usually has a **blue cap with a windscreen symbol**. Check the handbook if you're not sure.
+4. Pour in screenwash, diluted as the bottle says if it's a concentrate. Use a funnel. Fill until it's nearly full.
+5. Don't spill it on the engine. Refit the cap, close the bonnet, and test the washers.
+- **Why not just water?** Plain water is less good at shifting dirt, insects, road salt and oily film, and it can freeze in winter.
+- The Highway Code says windscreens must be kept clean, and to use antifreeze in your windscreen bottle before winter.
+@show
+- With an adult, find the washer bottle on a real car, check it and top it up.
+@src RAC: how to check windscreen wash | https://www.rac.co.uk/drive/advice/car-maintenance/how-to-check-windscreen-wash/
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@item 4 | Coolant and antifreeze
+@todo show how to check the coolant level, top it up, and explain why antifreeze matters.
+!never open the coolant cap when the engine is hot. The system is under pressure, and hot coolant or steam can cause serious burns.
+1. Check with the **engine cold**.
+2. Find the coolant tank. The handbook shows where.
+3. The level should be between the **min** and **max** marks on the side.
+4. If it's below, top up with the right coolant for that car. Many are a 50/50 mix with water, but follow the handbook and the label.
+- Most modern cooling systems are sealed and rarely need topping up. If it keeps dropping, the car needs checking.
+## Why antifreeze matters
+- **Stops overheating.** Coolant carries engine heat to the radiator, which lets it go.
+- **Stops freezing.** It lowers the freezing point, so it keeps working below zero. It also raises the boiling point.
+- **Stops corrosion.** It helps prevent scale and rust inside the engine's cooling passages.
+!play uk-mx-bonnet
+@show
+- With an adult, check the coolant level on a cold engine, and show where you'd top it up.
+- Explain why antifreeze matters.
+@src RAC: how to check your coolant | https://www.rac.co.uk/drive/advice/car-maintenance/how-to-check-your-coolant
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@section 3 | Lights and wipers | Motor car option, parts 3 and 8.
+
+@item 3 | Change a bulb, front and back
+@todo show how to change a bulb at the front of the car and in the rear light cluster.
+1. Find the right bulb in the handbook. Common kinds are halogen, HID and LED.
+2. Park on level ground with the handbrake on. Engine, lights and ignition off.
+3. Open the bonnet (or the boot, for rear lights). Remove any cover the handbook shows.
+4. Unplug the connector, then remove the old bulb. It may twist, unclip or unscrew.
+5. Fit the new bulb, reconnect, refit covers.
+6. Switch the lights on and check them from outside the car.
+- **Don't touch the glass of a halogen bulb** with bare fingers. Skin oil can make it fail early. Gloves help.
+- Some modern cars need more know-how for their lights, and some can't take aftermarket LED bulbs. If you're unsure, ask a mechanic.
+- Driving with a failed light is illegal. The Highway Code says lights must be kept clean and properly adjusted.
+@show
+- With an adult and the handbook, change a front bulb and a rear light bulb, then check both work.
+@src RAC: how to change a car headlight bulb | https://rac.co.uk/drive/advice/car-maintenance/how-to-change-a-car-headlight-bulb
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@item 8 | Change a wiper blade
+@todo show how to change a wiper blade.
+## Signs a blade needs replacing
+- It leaves streaks, smears or patches of water.
+- It squeaks, judders or chatters across the glass.
+- The rubber is cracked, split or peeling away. Blades usually last about 6 to 12 months.
+## Changing it
+1. Lift the wiper arm away from the glass until it locks upright.
+2. Find the release tab or clip where the blade meets the arm, and press or slide it.
+3. Take the old blade off.
+4. Line up the new blade and push it on until it clicks.
+5. Lower the arm gently onto the glass. Test it with the washers.
+!never let the bare metal arm snap back onto the windscreen. Hold it while the blade is off.
+@show
+- With an adult, change a wiper blade and test it with the washers.
+@src RAC: how to change windscreen wipers | https://www.rac.co.uk/drive/advice/car-maintenance/how-to-change-windscreen-wipers/
+
+@section 4 | Tyres and wheels | Motor car option, parts 5, 6 and 7.
+
+@item 5 | Check and inflate tyres
+@todo show how to check tyre pressures and inflate a tyre correctly.
+1. Check when the tyres are **cold**, before driving. Warm tyres give wrong readings.
+2. Find the right pressure: a sticker inside the driver's door frame, the fuel cap or the handbook. It may differ for a light or full load.
+3. Take off the valve dust cap and press the gauge firmly and evenly onto the valve.
+4. Add air in small bursts with a pump, or let some out by pressing the pin in the valve. Check again after each change.
+5. Refit the dust cap. Check the spare too, if there is one.
+- Pressures are in **PSI** or **bar**. 1 bar is about 14.5 PSI.
+- **Too low** wears the edges, uses more fuel, lengthens braking and causes more punctures. **Too high** cuts grip, especially in the wet, and wears the middle.
+- The Highway Code says check weekly. The RAC says at least monthly.
+!play uk-mx-tyres
+@show
+- With an adult, check all four tyres on a cold car and set them to the handbook pressure.
+@src RAC: how to check tyre pressure | https://www.rac.co.uk/drive/advice/how-to/checking-tyre-pressure/
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@item 6 | Remove and replace a road wheel
+@todo remove a road wheel and put it back on.
+!never jack up a car on a slope, on soft or uneven ground, or anywhere the jack can't sit securely. Never use a jack where you'd be at risk from traffic: call a breakdown service instead.
+1. Flat, level, safe ground. Handbrake on, first gear (or park), engine off, hazard lights on. Everyone out.
+2. Chock the wheel diagonally opposite the one you're removing.
+3. **Loosen the wheel nuts while the car is still on the ground**: anticlockwise, until they turn by hand. Don't take them off yet.
+4. Put the jack under the jacking point the handbook shows, near that wheel. Raise it slowly.
+5. Take off the nuts and the wheel. Lay the wheel flat.
+6. Fit the wheel (or the spare) and do the nuts up by hand.
+7. Lower until the tyre just touches the ground. Tighten the nuts a little at a time in a **diagonal or star pattern**.
+8. Lower fully, remove the jack, and check the nuts again. A torque wrench set to the maker's figure is best.
+- Many space-saver spares are limited to 50 mph. Get the flat repaired or replaced.
+!play uk-mx-wheel
+@show
+- With an adult, on flat ground at home or a garage, remove and refit a road wheel, using the car's own jack and handbook.
+@src RAC: how to change a tyre in 10 steps | https://www.rac.co.uk/drive/advice/car-maintenance/how-to-change-a-tyre/
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@item 7 | Is the tyre legal?
+@todo explain what to check to make sure a tyre meets the law, and find out why tyres with different amounts of wear shouldn't be mixed on the same axle.
+## The law for car tyres
+- At least **1.6 mm of tread** across the **central three-quarters** of the tread, all the way round.
+- No dangerous cuts, bulges, exposed cords or other defects.
+- Inflated to the maker's pressure for the load.
+- It's illegal to mix tyres of different construction (like cross-ply and radial) on the same axle.
+- The penalty can be a fine of up to **£2,500 and 3 penalty points for each illegal tyre**.
+## Quick checks
+- **The 20p test.** Put a 20p coin in the main tread grooves. If you can't see the outer band of the coin, the tread is above the legal limit. Try several places round the tyre.
+- Look at the sidewalls for cracks, crazing, cuts or bulges. RoSPA says tyres with signs of ageing should be taken out of use.
+- RoSPA advises replacing tyres well before 1.6 mm, ideally at about 3 mm.
+## Why not mix wear on one axle?
+Tyres with different tread depths on the same axle grip unevenly. The car can pull to one side when braking, and in an emergency stop it could veer. Kwik Fit's tests found a new tyre can brake much better in the wet than a worn one. That's why tyres are replaced in axle pairs, and RoSPA says that if only two are new, they go on the **rear** axle. The experts also advise against mixing brands, tread patterns or types.
+@show
+- With an adult, check the tread and sidewalls of every tyre on a car, using a 20p coin or a tread gauge.
+@src RAC: what makes your tyres illegal | https://www.rac.co.uk/drive/advice/car-maintenance/what-makes-your-tyres-illegal-the-complete-guide-to-be-road-legal/
+@src RoSPA: tyre safety factsheet | https://www.rospa.com/media/documents/road-safety/factsheets/tyre-safety-factsheet.pdf
+@src Kwik Fit: replacing tyres in axle pairs | https://www.kwik-fit.com/tyres/information/replacing-tyres-in-axle-pairs
+@src The Highway Code: annex 6, vehicle maintenance | https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security
+
+@section 5 | The MOT | Motor car option, part 9.
+
+@item 9 | What an MOT checks
+@todo explain the outline of what an MOT test covers.
+An MOT checks that important parts of a vehicle meet the legal standard for the road.
+- A car needs its first MOT by the **third anniversary of its registration**, then every year. Northern Ireland has its own rules.
+- Driving without a valid MOT can bring a fine of up to **£1,000**.
+- It is **not** a service, and doesn't check the condition of the engine, clutch or gearbox.
+## What the tester looks at
+| Area | Examples |
+| Seeing and being seen | Lights, windscreen, wipers and washers, mirrors, horn, number plates |
+| Stopping and steering | Brakes, steering and suspension, tyres and wheels (not the spare) |
+| Keeping you safe inside | Seatbelts, seats, doors |
+| Body and structure | Corrosion, sharp edges, bonnet, boot or tailgate, towbar |
+| Fuel and exhaust | Fuel leaks and cap, exhaust system, emissions |
+| Other | Battery and visible wiring, the vehicle identification number (VIN) |
+!play uk-mx-mot
+@discuss which of the checks you did for this badge an MOT tester also looks at.
+@src GOV.UK: car parts checked at an MOT | https://www.gov.uk/government/publications/car-parts-checked-at-an-mot/car-parts-checked-at-an-mot
+@src GOV.UK: getting an MOT | https://www.gov.uk/getting-an-mot
+@src GOV.UK: the MOT test | https://www.gov.uk/getting-an-mot/the-mot-test
+
+@section 6 | Other options | If you chose a motorbike, a boat or an aircraft.
+
+@item 10 | Motorcycle or scooter, power boat or aircraft
+@todo if you chose another option, do its parts from the official page with a mechanic, club or centre that works on that kind of machine.
+- **Motorcycle or scooter.** Learn how the engine works (the four strokes in part 1), and what the clutch, gearbox, carburettor and transmission do. Then remove and refit a road wheel, check and top up the engine oil, explain how to adjust the final drive chain, change front and rear bulbs, check tyre pressures and tyre law, and explain what an MOT covers. Follow the bike's handbook for each one.
+- **Power boat.** Learn about motorboat engines and their maintenance, or help service an outboard engine. Then help prepare a boat's engine, fuel and fire-fighting kit for a trip. This is done with a boating club or Scout water activity centre and its engineer.
+- **Aircraft.** Learn the principles of an aircraft piston or gas turbine engine, how a fixed-wing aircraft flies and is built, and the marshalling signals used by day and night. Then do four practical tasks, like picketing a light aircraft or rigging a glider, at a gliding or flying club with its instructors.
+- Fuel, oil and engines can be dangerous. Do every practical part with a qualified adult, and follow the maker's instructions.
+@show
+- Do your option's practical parts with a mechanic, club or centre, and show your leader what you did.
+@src Scouts: Mechanic activity badge | https://www.scouts.org.uk/scouts/activity-badges/mechanic/

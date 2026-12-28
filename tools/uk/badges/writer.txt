@@ -1,0 +1,151 @@
+@badge writer | Writer | Choose four writing projects from nine, such as a poem, a 600-word story, a review, a published article, a diary, a play, an interview or a long letter, and talk your choices through with an adult.
+@icon <path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h7"/>
+@version Follows the Writer badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative
+@card Pick four of nine writing projects, from an eight-line poem to a ten-minute play, and talk them through with an adult.
+@official https://www.scouts.org.uk/scouts/activity-badges/writer/
+@notice **What reading can't do for you.** The badge is the writing you do. This guide helps you choose, plan and polish, and every activity is practice only.
+@intro **Four out of nine.** There's one requirement: complete four of the nine activities below. The official page asks you to talk about your choices with an appropriate adult, such as your leader. Some activities also ask you to agree the subject or length with them before you start.
+@intro **About 600 words.** Several activities ask for around 600 words. Most word processors and many writing apps count words for you.
+@intro **Your own words.** Write it yourself, and don't copy from books, websites or AI tools. If you have a disability or a health condition, or writing by hand is hard for you, talk with your leader: the official page says the requirements can be adapted, and typing or dictating may suit you better.
+
+@section 1 | Choose your four | Pick the ones you'll enjoy.
+
+@item 1a | Choose and agree
+@todo choose four of the nine activities and talk your choices through with an appropriate adult.
+|Activity|Length|Agree first?|
+|Poem|At least 8 lines|No, but you discuss it afterwards|
+|Short story|About 600 words|Yes: talk the idea through beforehand|
+|Descriptive passage|About 600 words|Yes: agree the subject|
+|Review|600 words|No, but you talk about it afterwards|
+|Published article|About 600 words|No|
+|Diary|An agreed length of time|Yes: agree how long|
+|Play or sketch|At least 10 minutes|No|
+|Interview|Questions and answers written out|No, but plan it safely with an adult|
+|Letter to a pen pal|At least 600 words|No|
+## Choosing well
+- Mix it up: something short and creative with something longer and factual.
+- Think about what's coming up: a camp could give you a diary, a Scout show could use a sketch.
+- Be realistic about time. A 10-minute play takes much longer to write than an 8-line poem.
+!play uk-wr-pick
+@discuss which four you'll choose and why.
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+
+@section 2 | Creative writing | Poem, story, description and play.
+
+@item 2a | A poem
+@todo write a poem of at least eight lines, then talk about what it means and how you built it.
+The Poetry Society's Young Poets Network describes the tools poets use to build a poem:
+- **Rhyme:** words at the end of lines that sound alike (end-rhyme), or rhymes inside a line (internal rhyme).
+- **Metre:** a regular pattern of rhythm in the lines. Syllabic verse counts syllables per line instead of beats.
+- **Stanzas:** groups of lines with a gap between them, like verses. A three-line stanza is a tercet, a four-line one a quatrain.
+- **Form:** a set pattern, like a sonnet or villanelle.
+- **Free verse:** no fixed rhyme or metre, often closer to natural speech.
+## Ideas to get going
+- The Poetry Society's tips include **automatic writing**: start with a phrase and write fast without stopping, then pick out the best lines.
+- Take a notebook outside and write down what you see, hear and smell.
+- Interview a relative and turn one of their stories into a poem.
+## Talking about it
+Be ready to say what it's about, why you chose the words you did, and how you built it: does it rhyme, is there a rhythm, how many stanzas, and why.
+!play uk-wr-tools
+@src Poetry Society Young Poets Network: the poetry toolbox challenge | https://ypn.poetrysociety.org.uk/workshop/the-poetry-toolbox-challenge/
+@src Poetry Society: five fun writing tips with Jonathan Edwards | https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/2023-2/five-fun-writing-tips-with-jonathan-edwards/
+
+@item 2b | A short story
+@todo write a short story of about 600 words, after talking your idea through with an appropriate adult.
+Scottish Book Trust says a short story usually needs a character or two, a distinctive point of view, and something that happens. Most have a beginning, a middle and an end.
+## A shape that works in 600 words
+1. **Beginning (about 100 words):** who, where, and what they want.
+2. **Middle (about 400 words):** a problem gets in the way and gets worse. Scottish Book Trust suggests a moment of conflict between two characters as a good hook.
+3. **End (about 100 words):** how it's solved, or how the character has changed.
+- Keep to one main character and one problem. There isn't room for more.
+- BookTrust's tips for young writers: write how you speak, keep a notebook to catch ideas, and write from the heart.
+!play uk-wr-story
+@src Scottish Book Trust: how to start writing short stories | https://www.scottishbooktrust.com/resources/how-to-start-writing-short-stories/
+@src BookTrust: eight top tips for young writers | https://www.booktrust.org.uk/resources/find-resources/everyone-has-a-story-to-tell-8-top-tips-for-young-writers/
+
+@item 2c | A descriptive passage
+@todo write about 600 words describing a subject you've agreed with an appropriate adult beforehand.
+A description paints a picture with words. It might be a place, a person, an event or an object.
+- **Use all five senses**, not just sight: what can you hear, smell, touch and taste?
+- **Zoom in and out.** Start with the big picture, then focus on small, sharp details.
+- **Pick exact words.** "The kettle hissed" tells more than "the kettle made a noise".
+- Go and look at the subject if you can, with a notebook.
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+@src BookTrust: eight top tips for young writers | https://www.booktrust.org.uk/resources/find-resources/everyone-has-a-story-to-tell-8-top-tips-for-young-writers/
+
+@item 2d | A play or sketch
+@todo write a play or dramatic sketch that lasts at least 10 minutes.
+- **Set it out like a script:** the character's name, then their line. Put stage directions (what people do) in brackets or italics.
+- **Time it.** Read it aloud with friends and time it with a watch. If it's short, add a scene rather than padding lines.
+- Give each character something they want. Drama comes from people wanting different things.
+- A sketch for a Scout show or campfire is a great way to get it performed.
+@show
+- Hold a read-through with friends and time it: it must last at least 10 minutes.
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+
+@section 3 | Writing about real things | Review, article, diary and interview.
+
+@item 3a | A review
+@todo write a 600-word review of a favourite book, play or other work of literature, and talk about it with an appropriate adult.
+BookTrust's guide to book reviews suggests this shape:
+1. Say briefly what it's about, **without spoilers**. BookTrust says not to go into detail about anything from about the middle onwards.
+2. What you liked: characters, how the story was told, whether it kept you guessing.
+3. What didn't work for you, and why.
+4. Who would enjoy it, and what it's like. Say if it's part of a series.
+5. A rating, if you like, such as stars out of five.
+- Give honest, detailed reasons. "It was boring" doesn't help; "the middle dragged because nothing changed for 50 pages" does.
+!play uk-wr-review
+@src BookTrust: how to write a book review | https://www.booktrust.org.uk/books-and-reading/tips-and-advice/writing-tips/writing-tips-for-teens/how-to-write-a-book-review/
+
+@item 3b | A published article
+@todo write about 600 words that get published: for example in a school, faith, community or Scout magazine or newsletter, or a letter to a local paper.
+- **Ask the editor first** what they're looking for, how long, and when they need it.
+- **Start strong.** Put the most important point in the first sentence or two.
+- Check every fact, name and date. Ask permission before you name anyone or use their photo.
+- Keep a copy of the published piece to show your leader.
+- If it goes online, check with a parent or carer and your leader about what personal details appear with it.
+@show
+- Get your article accepted and published, then bring the copy to your leader.
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+
+@item 3c | A diary
+@todo keep a diary on a subject for a length of time you've agreed with an appropriate adult beforehand.
+- Choose a subject that changes: a camp, training for an event, a garden, the weather, learning a new skill.
+- Write a little often, and date every entry.
+- Include feelings as well as facts, and what you'd do differently.
+- It's fine to keep private things out. Your diary for the badge is one you're happy to share.
+@show
+- Keep the diary for the full length of time you agreed, then show it to the adult you agreed it with.
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+
+@item 3d | An interview
+@todo interview a local celebrity or other notable person, and write out your questions and their replies.
+- **Plan it with an adult.** Ask your leader or a parent or carer to help you contact the person, and have them with you on the day, in person or online.
+- **Ask open questions.** The University of Glasgow's interview guide says to avoid questions that can be answered with just yes or no.
+- **Listen and follow up.** React to what they tell you, and ask more about it, rather than just reading down your list.
+- Ask their permission to record or take notes, and to share what they say.
+- Write it up as question and answer, and send them a thank-you.
+!play uk-wr-interview
+@show
+- Hold the real interview with an adult present, then write up the questions and answers.
+@src University of Glasgow: interview questions | https://www.gla.ac.uk/myglasgow/staff/brandtoolkit/resources/interviewing/questions/
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/
+
+@section 4 | A letter | Real or imaginary pen pal.
+
+@item 4a | A letter to a pen pal
+@todo write a letter of at least 600 words to a pen pal, real or imaginary.
+- Tell them about your life, your Scout group, your hobbies and your area, and ask them questions back.
+- A pen pal could be at a twinned Scout group, through a school link, or an imaginary friend in another country or time.
+## Staying safe with real pen pals
+Childnet's advice for young people:
+- People you've only met online are still strangers, however long you've been talking.
+- Keep personal details private, such as your home address and mobile number.
+- Only meet someone you know online with your parent's or carer's approval, and with them there.
+- If anything makes you uncomfortable, tell an adult you trust. You can also report it to the police.
+- Set up any real pen pal through your leader, school or another trusted adult.
+!play uk-wr-penpal
+@src Childnet: be careful who you trust online | https://www.childnet.com/blog/be-careful-who-you-trust-online/
+@src Scouts: Writer activity badge | https://www.scouts.org.uk/scouts/activity-badges/writer/

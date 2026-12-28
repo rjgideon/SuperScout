@@ -1,0 +1,170 @@
+@badge diy | DIY | Work safely at home: hazard signs, safety kit, turning off the water, electricity and gas, isolating a circuit, sorting out small household emergencies and taking part in two bigger projects.
+@icon <path d="M14.5 5.5a4 4 0 0 0-5 5L4 16l4 4 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/>
+@version Follows the DIY badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group skills creative
+@card Know your hazard signs, find the stop valve and the consumer unit, fix small problems and help with two real projects.
+@official https://www.scouts.org.uk/scouts/activity-badges/diy/
+@notice **The hands-on parts happen at home or at your Scout hut, with a skilled adult.** The official page says to agree your projects with an adult who is skilled in that kind of work. Turning off supplies, isolating circuits and using tools are done with them beside you. Electrical work itself is a job for a registered electrician, and gas appliances for a Gas Safe registered engineer.
+@intro **Four parts.** Work safely and know the signs, kit and main shut-offs (part 1). Learn how a single circuit is isolated (part 2). Deal with four small household emergencies (part 3). Take an active part in two bigger projects (part 4).
+@intro **Ask first, always.** Many of these things belong to whoever owns or rents the building. Your Scout hut may be a good place for a project, and your leader can help you find one.
+@intro **Everyone can do this badge.** If you have a disability or health condition, talk to your leader: the official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Work safely | Signs, safety kit and the main shut-offs.
+
+@item 1a | Hazard symbols and safety signs
+@todo know the hazard symbols and signs for dangers like toxic, flammable, irritant, electrical danger or a slippery floor.
+## Hazard pictograms on products
+Many chemicals, like some cleaners, paints and glues, carry **red-bordered diamonds** with a black symbol on white. These are the GB CLP hazard pictograms:
+| Symbol | Means |
+| Flame | Flammable |
+| Skull and crossbones | Toxic (acute toxicity) |
+| Exclamation mark | A less serious health hazard, such as an irritant |
+| Corrosion | Corrosive |
+| Health hazard | A serious health hazard |
+| Flame over a circle | Oxidising: can make a fire worse |
+| Exploding bomb | Explosive |
+| Gas cylinder | Gas under pressure |
+| Environment | Hazardous to the environment |
+## Safety signs on walls and doors
+| Shape and colour | Means | Example |
+| **Yellow triangle**, black picture | Warning: a danger here | General danger |
+| **Red circle** with a line across | Prohibition: don't do this | No smoking |
+| **Blue circle**, white picture | Mandatory: you must do this | Eye protection must be worn |
+!play uk-dy-signs
+@show
+- Look round your home, garage or Scout hut (with permission) and find five hazard symbols or signs. Say what each means.
+@src HSE: hazard pictograms | https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
+@src HSE: safety signs | https://www.hse.gov.uk/workPLACETRANSPORT/safetysigns/index.htm
+
+@item 1b | Safety equipment
+@todo know about safety equipment such as goggles, gloves, masks and ear defenders.
+RoSPA says to use the personal protective equipment (PPE) the job needs, and to keep within your skills, ability and experience.
+| Kit | Protects against | Wear it for |
+| Goggles or safety glasses | Flying bits, dust, splashes | Drilling, sanding, sawing, using chemicals |
+| Gloves | Cuts, splinters, chemicals | Handling rough wood or tiles, using cleaners and paint stripper |
+| Dust mask | Breathing in dust | Sanding, sweeping up plaster dust |
+| Ear defenders | Loud noise | Power tools like drills and sanders |
+| Safety shoes | Dropped things | Carrying heavy materials |
+- Read the label on a product: it says what protection to use.
+- Keep chemicals in their own containers, never unmarked ones.
+- Keep children and pets away from the work, and tidy tools and chemicals away when you finish.
+- Check ladders before use, and have someone hold them.
+!play uk-dy-kit
+@show
+- Choose and put on the right safety kit for a job, like sanding or drilling, and explain why.
+@src RoSPA: DIY safety factsheet | https://www.rospa.com/media/documents/campaigns-fundraising/campaigns/diy-safety-factsheet.pdf
+@src HSE: safety signs | https://www.hse.gov.uk/workPLACETRANSPORT/safetysigns/index.htm
+
+@item 1c | Turn off the water, electricity and gas
+@todo know how and where to turn off the mains water, electricity and gas to a house.
+## Water: the inside stop valve
+- Usually just after the water pipe comes into the house: under the kitchen sink, in an airing cupboard, under the stairs or floorboards, near the front door, or in a garage, utility room, bathroom or cellar.
+- **Turn it clockwise** to shut it. It may take a few turns. Don't force it past where it stops.
+- Water may keep running from taps for a few minutes.
+- Flats may have a shared valve.
+- Thames Water suggests checking it works every month.
+## Electricity: the consumer unit
+- The consumer unit (often called the fuse box) has a **main switch** that turns off the electricity to the whole home. Use it in an emergency, like someone getting an electric shock.
+## Gas: the meter
+- There's a control handle on the pipe by the gas meter. Turning it off stops the gas.
+!911 if someone has had an electric shock and is hurt, after turning off the power at the main switch.
+## If you smell gas
+1. Don't smoke, strike a match or use anything with a flame.
+2. **Don't turn electrical switches on or off.**
+3. Open doors and windows.
+4. Turn off the gas at the meter's control handle, unless the meter is in a cellar.
+5. Call the National Gas Emergency number, **0800 111 999**, from outside. It's free and open 24 hours.
+!play uk-dy-gas
+@show
+- With an adult at home, find the inside stop valve, the consumer unit's main switch and the gas meter's control handle. Don't turn the gas off unless they say so.
+@src Thames Water: find and use your inside stop valve | https://www.thameswater.co.uk/help-and-advice/leaks/leaks-at-your-property/how-to-turn-your-water-off-and-on/how-to-find-and-use-your-inside-stop-valve
+@src IET: consumer units | https://electrical.theiet.org/courses-resources-career/free-resources/consumer-guidance/consumer-units/
+@src National Gas: emergency contacts | https://nationalgas.com/emergency-contacts
+
+@section 2 | Isolate a circuit | One circuit off, and everyone knows.
+
+@item 2 | Safely isolate a circuit at the consumer unit
+@todo learn how to safely isolate a single electrical circuit at the consumer unit, including letting others know work is being done.
+A consumer unit has one **circuit breaker** for each circuit, like the upstairs lights or the kitchen sockets. Good ones are labelled.
+- **RCDs** protect people from electric shock. Each usually covers several circuits. They have a **test button** marked T or Test.
+- The IET says test RCDs at most every six months.
+## Isolating one circuit
+1. Find the right circuit breaker from its label.
+2. Switch it off.
+3. Make sure it **can't be turned back on** without your say-so. HSE's advice is to lock it off where you can, and keep the key.
+4. **Tell everyone in the building** that work is going on, and put a note on the consumer unit.
+5. Check the circuit is dead: Electrical Safety First suggests trying the lights or plugging in an appliance that you know works.
+6. When the work's done, switch it back on, take the note down and tell everyone.
+## If a breaker trips
+- It's usually a faulty appliance. Unplug everything on that circuit, reset the breaker, then plug things back in one at a time to find the culprit.
+- Don't keep resetting it. If it won't stay on, or you smell burning or see smoke or scorching, turn off the main switch and get a registered electrician.
+!never do electrical work yourself. Electrical Safety First says it should be left to competent professionals, and some jobs must be done or signed off by a registered electrician.
+!play uk-dy-isolate
+@show
+- With a skilled adult, find the consumer unit, identify one circuit, and talk through how you'd isolate it and let others know. Let them do any switching.
+@src IET: consumer units | https://electrical.theiet.org/courses-resources-career/free-resources/consumer-guidance/consumer-units/
+@src Electrical Safety First: advice for DIYers | https://electricalsafetyfirst.org.uk/guidance/advice-for-you/diyers
+@src Electrical Safety First: fuseboxes explained | https://electricalsafetyfirst.org.uk/guidance/safety-around-the-home/fuseboxes-explained
+@src HSE: work near electricity | https://www.hse.gov.uk/ELECTRICITY/nearelectric.htm
+
+@section 3 | Household emergencies | Show or explain four.
+
+@item 3 | Deal with four DIY emergencies
+@todo show or explain how you'd deal with four DIY emergencies. The official page suggests things like unblocking a sink, patching a leaking pipe, adjusting the float arm of a cistern, changing a lightbulb, rehanging a door, fixing a doorbell, steadying a wobbly stair rail, repairing a tear, or removing a stain.
+Here are four to start with. Pick any four, from these or the official list.
+## Unblocking a sink
+1. Put enough water in the sink to cover the plunger's cup, then plunge firmly a few times.
+2. If that fails, an adult may clear the **U-bend** (trap): a bucket underneath, unscrew the connectors, clear it out, clean it, screw it back firmly and run the tap to check for leaks.
+- If an adult uses a chemical unblocker, follow the label. **Never mix bleach with acid products like vinegar**: it can make a toxic gas.
+- **Prevent it:** never pour fat, oil or grease down the sink. It hardens in the pipes. Let it cool and put it in the bin.
+## A leaking pipe
+1. **Turn off the water** at the inside stop valve (clockwise).
+2. Catch the water with a bowl or towels, and keep it away from electrics.
+3. Get an adult to arrange a proper repair. WaterSafe lists approved plumbers.
+## A toilet that keeps running
+- The **float** in the cistern rises with the water and shuts it off at the right level. The water should sit just below the overflow pipe.
+- If the water is too high, it runs into the overflow. Adjusting the float arm sets the level. If the fill valve doesn't shut off properly, it may need replacing: that's a job for an adult or a plumber.
+## Changing a lightbulb
+1. Switch the light off, and turn that circuit off at the consumer unit.
+2. Let the bulb cool. Bulbs can get very hot.
+3. Use a sturdy step ladder.
+4. **Bayonet**: push up gently and twist anticlockwise. **Screw**: twist anticlockwise.
+5. Fit the new bulb (clockwise), restore the power and test.
+!play uk-dy-fix
+@show
+- Show (or explain, where showing isn't possible) four DIY emergencies to your leader, with a skilled adult helping.
+!never change a bulb or touch a light fitting with the power on.
+@src Which?: how to unblock a sink | https://www.which.co.uk/news/article/how-to-unblock-a-sink-a7aDE8S5nR3T
+@src Northumbrian Water: fats, oils and grease | https://www.nwl.co.uk/fog
+@src Thames Water: find and use your inside stop valve | https://www.thameswater.co.uk/help-and-advice/leaks/leaks-at-your-property/how-to-turn-your-water-off-and-on/how-to-find-and-use-your-inside-stop-valve
+@src WaterSafe: how to stop a running toilet | https://www.watersafe.org.uk/advice/common_plumbing_questions1/fixtures-fittings/how-to-stop-running-toilet/
+@src Home Group: how to change a standard lightbulb | https://www.homegroup.org.uk/manage-my-home/renters/maintenance-and-repairs/diy-and-how-to-guides/how-to-change-a-standard-lightbulb
+
+@section 4 | Two big projects | Indoors or outside.
+
+@item 4 | Take an active part in two major projects
+@todo take an active part in two major DIY projects, indoors or outside, agreed with an adult who is skilled in that work.
+The official page suggests projects like:
+- Preparing and painting, papering or tiling a room.
+- Preparing and painting woodwork or furniture.
+- Fitting a curtain track and hanging curtains.
+- Making a storage unit or putting up shelves.
+- Laying vinyl, lino, tiles or carpet.
+- Hanging a door, or fitting or repairing locks and handles.
+- Laying a patio, decking or path, or building a low wall, barbecue, gate or fence.
+- Routine checks on a car, then cleaning and polishing it. (The [Mechanic guide](mechanic.html) covers the checks.)
+You can do any other project of a similar level.
+## Plan it like a pro
+1. **Agree it** with your skilled adult, and the owner of the building.
+2. **List the materials and tools**, and how much they'll cost.
+3. **Think about the risks**: ladders, dust, fumes, sharp tools, hidden cables and pipes.
+4. **Before drilling, nailing or screwing into a wall**, check for hidden cables with a cable detector. Electrical Safety First says wiring should run straight up, down or across from sockets and switches, so avoid those lines.
+5. **Tidy up** as you go, and put tools and chemicals away safely.
+!play uk-dy-plan
+@show
+- Take an active part in two projects from start to finish, with your skilled adult.
+- Take before and after photos, and tell your leader what you did, what went wrong and what you'd do differently.
+@src Scouts: DIY activity badge | https://www.scouts.org.uk/scouts/activity-badges/diy/
+@src Electrical Safety First: advice for DIYers | https://electricalsafetyfirst.org.uk/guidance/advice-for-you/diyers
+@src RoSPA: DIY safety factsheet | https://www.rospa.com/media/documents/campaigns-fundraising/campaigns/diy-safety-factsheet.pdf

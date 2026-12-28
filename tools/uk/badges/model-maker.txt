@@ -1,0 +1,162 @@
+@badge model-maker | Model Maker | Choose one of five options: a kit or construction-set model, a model aeroplane that flies for a set time, a model boat that holds a straight course, a model car, or model railway stock and scenery.
+@icon <path d="M3 13l9-4 9 4-9 4z"/><path d="M12 9V4l3 1.5"/><path d="M7 15v3.5l5 2.5 5-2.5V15"/>
+@version Follows the Model Maker badge page on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative stem
+@card Build a kit, a plane, a boat, a car or railway models, make it work, and talk about it with someone who knows.
+@official https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+@notice **What reading can't do for you.** The badge is the model you build and the test it passes: the flight, the run or the straight course. This guide helps you choose, plan, build safely and get ready to talk about it.
+@intro **Pick one option.** The official page gives five: general model making, aeroplanes, boats, cars and trains. Each ends with you talking about the build with a knowledgeable adult, such as someone at a model club, a model shop, or a leader who builds models.
+@intro **Kits are allowed.** Most options say you can use a kit if you like. A kit you finish carefully, and maybe customise, is a great first project.
+@intro **Adapting it.** The official page says the requirements can be adapted to suit each young person's abilities. If you have a disability or a health condition, talk with your leader.
+
+@section 0 | Building safely | Read this whichever option you choose.
+
+@item 0a | Tools, glue and paint
+@todo know how to use your tools and materials safely before you build.
+- **Craft knives:** cut on a cutting mat, away from yourself, with your holding hand out of the blade's path. Put the blade away or cover it as soon as you've finished.
+- **Glues, paints and fillers:** read the label every time and do what it says. Some need fresh air, some are flammable, and some aren't for young people to use without an adult.
+- **Superglue** can stick skin very quickly. Keep it away from your fingers and eyes, and have an adult nearby.
+- **Hot tools,** like soldering irons and hot glue guns, need an adult with you.
+- Keep small parts and paints away from younger brothers, sisters and pets.
+- Work at a clear, tidy table with good light, and wash your hands when you finish.
+!play uk-mm-safe
+@src Scouts: tips for safe knife use | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/scout-knife-safety-guidance/some-additional-tips-for-safe-knife-use
+
+@section 1 | Option 1: General model making | A kit, figures or a construction set.
+
+@item 1a | Build a model
+@todo build a model from a plastic or white metal kit or pre-cast figures, or design and build one from a wood, plastic or metal construction set such as Lego or Meccano.
+## Kit building tips
+1. Read all the instructions before you start, and check the parts against the parts list.
+2. Paint small parts while they're still on the sprue (the frame they come on), if the instructions suggest it.
+3. Cut parts off with snips or a knife, then clean up the rough edge.
+4. **Dry fit** before you glue: hold the parts together to check they fit.
+5. Use a little glue, not a lot. Too much melts plastic and spoils the finish.
+6. Let each stage dry before handling it.
+## Construction set tips
+- Sketch your design first, then build it in sections.
+- Make it strong where it needs to be: braces and cross-pieces stop wobbling.
+- If you design your own, take photos as you go, to explain how it works.
+@show
+- Build your chosen model and bring it to your leader.
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+
+@item 1b | Know the kits and parts
+@todo show you know what kinds of kits or parts are available in the material you chose.
+|If you chose|Find out about|
+|Plastic kits|Scales (sizes), subjects such as aircraft, vehicles, ships and figures, snap-fit or glue kits, and skill levels|
+|White metal kits or figures|What white metal is, how the parts join, and how they're painted|
+|Construction sets|The different sets and pieces: beams, plates, gears, wheels, motors, nuts and bolts|
+- Visit a model shop or club, look at catalogues, or compare boxes. Note the scale printed on the box, like 1:72 or 1:24, and what it means: one unit on the model is 72 (or 24) units on the real thing.
+@discuss the kinds of kits or parts you found, and which you'd try next.
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+
+@section 2 | Option 2: Model aeroplanes | Build it, then make it fly for long enough.
+
+@item 2a | Build and fly a model aeroplane
+@todo build a model aeroplane (a kit is fine) that reaches one of the target flights.
+|Type|Target|
+|Hand-launched glider|Flies for 25 seconds|
+|Tow-launched glider|Flies for 45 seconds, with a tow line no longer than 50 metres|
+|Rubber-powered|Flies for 30 seconds|
+|Engine-powered|Flies for 45 seconds, with the motor running no more than 15 seconds|
+|Control line|A smooth take-off and landing, with three laps of level flight at about 2 metres, plus a climb and a dive|
+## Getting longer flights
+- **Balance it.** Most models are set to balance at a point marked on the plan. A nose-heavy model dives; a tail-heavy one stalls.
+- **Trim it** in small steps, test-gliding over long grass between each change.
+- **Calm days** are best. Launch into the wind.
+- **Time it** with a stopwatch, from launch until it touches down.
+## The law and where to fly
+The Civil Aviation Authority (CAA) sets the rules for flying model aircraft outdoors in the UK:
+|Weight of the model|What you need|
+|Under 100 g|No Flyer ID needed, though the CAA strongly recommends one|
+|100 g to under 250 g|A Flyer ID. An Operator ID too if it has a camera|
+|250 g and over|A Flyer ID and an Operator ID|
+- You don't need either ID if you fly only indoors, or somewhere the model can't escape, like a closed net.
+- The CAA has extra rules if you're under 18 or under 13. Ask your leader or a parent or carer to check them with you before you fly.
+- Fly at a model club field or a big open space with permission, well away from people, roads and overhead power lines.
+!play uk-mm-fly
+@show
+- Build your model and fly it, with an adult, until it reaches one of the target flights. Have someone time it.
+- Practise trimming with short test glides over soft grass.
+@src CAA: registering to fly drones and model aircraft | https://www.caa.co.uk/drones/open-category/getting-started-with-drones-and-model-aircraft/registering-to-fly-drones-and-model-aircraft/
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+
+@section 3 | Option 3: Model boats | Electric or engine-powered, and it has to go straight.
+
+@item 3a | Build a model boat
+@todo build an electric or engine-powered model boat or yacht at least 45 cm long, and show it can keep a straight course for at least 25 metres. A kit is fine.
+## Keeping it straight
+- Check the rudder is centred and the propeller shaft lines up with the keel.
+- Balance it in a bath or bowl first: it should sit level, not tilted to one side or nose-down.
+- Run it on a calm day. Wind and waves push it off course.
+- Mark out 25 metres along the bank, and have a friend at the far end.
+## Safety by the water
+- Sail at a model boat pond or club water, with an adult, never on your own.
+- Stay back from the edge, and never go in after the boat. Bring a long pole or a retrieval line, or wait for it to drift in.
+- Keep batteries dry and charge them only with the right charger, with an adult around.
+- If anyone falls in, shout for help and don't go in after them. The RNLI's advice is to help without putting yourself in danger.
+!play uk-mm-boat
+!911 or 112 if someone falls into the water. The RNLI says to ask for the Coastguard.
+@show
+- Build your boat and run it, with an adult, on a straight course of at least 25 metres.
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+@src RNLI: respect the water | https://rnli.org/safety/respect-the-water
+
+@section 4 | Option 4: Model cars | A slot car or a free-running car.
+
+@item 4a | Build and run a model car
+@todo build a slot car and drive it at least 122 metres on any track without stopping or coming out of the slot more than four times; or build a free-running car of any type and show it runs at least 18 metres. Airscrew (propeller) drive is allowed, and kits are fine.
+## Slot car tips
+- Work out how many laps make 122 metres: measure one lap of the track (or check the track pieces' lengths), then divide.
+- Check the guide blade and the pick-up braids touch the rails cleanly.
+- Brake before the bends and accelerate out of them. Coming off on a bend is the usual way to lose the slot.
+## Free-running car tips
+- Rubber band, balloon, mousetrap, propeller or electric power all count.
+- Line the wheels up so it runs straight, and make sure they spin freely.
+- Test on a smooth, flat floor, and mark out 18 metres.
+!play uk-mm-car
+@show
+- Build your car and run it, with your leader or another adult watching, over the distance your choice needs.
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+
+@section 5 | Option 5: Model trains | Stock and scenery for a railway layout.
+
+@item 5a | A coach or wagon, and a scenic model
+@todo build a model coach or wagon and show it runs properly behind a scale locomotive; then build a scale scenic model, such as a station or farmhouse, for a railway layout. Kits are fine.
+## Scale and gauge
+**Gauge** is the distance between the rails. **Scale** is how much smaller the model is than the real thing. Everything on a layout needs to match.
+|Name|Scale|Track gauge|
+|OO|1:76|16.5 mm|
+|HO|1:87|16.5 mm|
+|N (British)|1:148|9 mm|
+|O|about 1:43.5|32 or 33 mm|
+|Z|1:220|6 mm|
+- OO and HO use the same track but different scales, so their models look different sizes side by side.
+## Making it run properly
+- Check the wheels are in gauge and spin freely.
+- The couplings must match your locomotive's, at the right height.
+- Test it on straight track, then on curves and points, behind a locomotive at a steady speed.
+## A scenic model
+- Use the same scale as your railway, so a door fits a model person.
+- Add weathering: a little grime makes a building look real.
+!play uk-mm-scale
+@show
+- Build your coach or wagon and run it behind a scale locomotive, then build your scenic model.
+@src Gaugemaster: model railway gauges vs model railway scales | https://www.gaugemasterretail.com/knowledge/post/model-railway-gauges-vs-model-railway-scales/
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/
+
+@section 6 | Talk about it | Every option ends here.
+
+@item 6a | Talk to a knowledgeable adult
+@todo talk about building (and flying, sailing or running) your model with a knowledgeable adult.
+- What you built, and why you chose it.
+- What went well, and what went wrong and how you fixed it.
+- What you'd do differently next time.
+- Bring the model, any test results such as flight times, and photos of the build.
+- A local model club is a great place to find someone who knows. Go with your leader or a parent or carer.
+@discuss your build, from start to finish.
+@show
+- Talk your build through with a knowledgeable adult, with the model in front of you.
+@src Scouts: Model Maker activity badge | https://www.scouts.org.uk/scouts/activity-badges/model-maker/

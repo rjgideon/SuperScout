@@ -1,0 +1,148 @@
+@badge musician | Musician | Stages 1 to 4 of the staged badge: singing back and clapping tunes, reaching Grade 1, 2 or 3 standard, performing to an audience, practice exercises, your instrument and the music you love.
+@icon <path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M9 9.5l10-2"/>
+@version Follows the Musician staged badge pages for stages 1, 2, 3 and 4 on scouts.org.uk (checked 27 December 2026)
+@checked 27 December 2026
+@group creative
+@staged 1-4
+@card Sing or play for an audience, build your skills stage by stage, and talk about your instrument and the music you love.
+@official https://www.scouts.org.uk/staged-badges/musician/
+@notice **You learn music by playing it.** The skill, the performance and the exercises happen for real, with your instrument or your voice. This page helps you see what each stage asks, plan a performance and get ready to talk about your music.
+@intro **Your voice counts as an instrument.** The official pages say you can do every stage by singing, or on any instrument you choose: piano, guitar, drums, recorder, violin, steel pan, tabla, ukulele, keyboard, anything.
+@intro **Staged badges can be done in any section.** There are five stages. This guide covers stages 1 to 4. Stage 5 asks for Grade 5 standard and works the same way as stage 4, with a longer list of pieces and musicians to name.
+@intro **Which stage?** Start where your skill is. If you're new to music, start at stage 1. If you've been learning for a while, ask your music teacher what grade standard you're at: stage 2 is Grade 1, stage 3 is Grade 2 and stage 4 is Grade 3.
+@intro **Adapting it.** The official pages say the requirements can be adapted to suit each young person's abilities. If you have a disability or a health condition, talk with your leader.
+
+@section 1 | Skill | What each stage asks you to be able to do.
+
+@item 1a | Stage 1: sing back a tune and clap a rhythm
+@todo for stage 1, listen to a short tune of a couple of lines and sing it back, then listen to another tune and clap or tap out its rhythm.
+## Singing it back
+- Listen to the whole tune first. Notice whether it goes up or down, and where the big jumps are.
+- Hum it quietly in your head, then sing it.
+- Start on the same note as the tune. If you're not sure, ask to hear the first note again.
+## Clapping the rhythm
+- The **rhythm** is the pattern of long and short sounds, the part you'd clap along to the words.
+- Feel the steady **beat** first, like a ticking clock. Tap your foot to it.
+- Then clap each note of the tune on top of the beat: short notes quick, long notes held.
+- Practise with songs you know: clap the rhythm of "Happy Birthday" or your favourite chorus.
+!play uk-mu-rhythm
+@show
+- With your leader or a music teacher, listen to a short tune and sing it back, then listen to another and clap its rhythm.
+- Practise with a friend: take turns singing or clapping a short phrase for the other to copy.
+@src Scouts: Musician staged badge, stage 1 | https://www.scouts.org.uk/staged-badges/musician/stage-1
+
+@item 1b | Stages 2 to 4: reach a grade standard
+@todo for stage 2, reach Grade 1 standard; for stage 3, Grade 2; for stage 4, Grade 3. It's the standard of the Associated Board of the Royal Schools of Music (ABRSM) "or similar", on your instrument or by singing.
+|Stage|Standard to reach|
+|Stage 2|Grade 1|
+|Stage 3|Grade 2|
+|Stage 4|Grade 3|
+|Stage 5 (not covered here)|Grade 5|
+- The official pages ask for that **standard**. Talk to your leader and your music teacher about how you'll show it: an exam result, or your teacher confirming your level.
+- "Or similar" means other graded systems may count too. For example, Trinity College London has Rock and Pop grades for bass, drums, guitar, keyboards and vocals.
+## What a graded exam looks like
+An ABRSM practical grade has four parts. In the bowed string syllabus they're marked like this:
+|Part|Marks|
+|Three pieces|30 each, 90 in all|
+|Scales and arpeggios|21|
+|Sight-reading (playing music you haven't seen before)|21|
+|Aural tests (listening and answering, like singing back)|18|
+|Total|150. A pass is 100, merit 120, distinction 130|
+- Trinity's Rock and Pop grade has three songs plus a session skills test, where you choose to improvise or play back.
+!play uk-mu-grade
+@src Scouts: Musician staged badge, stage 2 | https://www.scouts.org.uk/staged-badges/musician/stage-2
+@src Scouts: Musician staged badge, stage 3 | https://www.scouts.org.uk/staged-badges/musician/stage-3
+@src Scouts: Musician staged badge, stage 4 | https://www.scouts.org.uk/staged-badges/musician/stage-4
+@src ABRSM: bowed strings practical grades, requirements and information | https://www.abrsm.org/sites/default/files/2023-08/violin-practical-grades-initial-8-2020-2023-august-2021-update.pdf
+@src Trinity College London: Rock and Pop digital grades syllabus | https://trinitycollege.com/resource?id=9167
+
+@section 2 | Performance | Sing or play to an audience.
+
+@item 2a | Perform different types of music
+@todo sing or play different types of song or tune to an audience. Stages 1 to 3 ask for two, stage 4 for three.
+|Stage|How many|Who with|Where|
+|Stage 1|Two different types|Your choice|In front of people, in Scouting or in public|
+|Stage 2|Two different types|Your choice|In front of people, in Scouting or in public|
+|Stage 3|Two different types|Solo or with others|In front of people, such as a group show or school concert|
+|Stage 4|Three different types|At least one solo and one with other musicians|A public performance, such as a group show, school concert or a service at a place of worship (the official page says a church service)|
+## What "different types" means
+Pick pieces that contrast: fast and slow, happy and sad, old and new, a folk song and a pop song, a classical piece and a film theme, a hymn and a campfire song.
+## Getting ready to perform
+1. Choose pieces you can already play well. A performance isn't the time for your hardest piece.
+2. Practise the whole piece through without stopping, even if you make a mistake. That's what you'll do on the day.
+3. Play it to family or friends first.
+4. Plan the start: walk on, get ready, take a breath, then begin.
+5. If you slip, keep going, just as you practised.
+6. At the end, smile and take a bow.
+- A Scout show, a campfire, a group's open evening or a family event are all good chances to perform.
+!play uk-mu-perform
+@show
+- Perform your pieces for a real audience, as your stage asks, with your leader there or told about it.
+- Rehearse the whole set, start to finish, at least once in front of someone before the day.
+@src Scouts: Musician staged badge, stage 1 | https://www.scouts.org.uk/staged-badges/musician/stage-1
+@src Scouts: Musician staged badge, stage 2 | https://www.scouts.org.uk/staged-badges/musician/stage-2
+@src Scouts: Musician staged badge, stage 3 | https://www.scouts.org.uk/staged-badges/musician/stage-3
+@src Scouts: Musician staged badge, stage 4 | https://www.scouts.org.uk/staged-badges/musician/stage-4
+
+@section 3 | Knowledge | Your practice, your instrument and its music.
+
+@item 3a | Show your practice exercises
+@todo show some of the musical exercises you use to practise. This is in every stage.
+Exercises are the short, repeated things that build skill. Graded exams test some of them, like scales and arpeggios.
+|Kind of exercise|Examples|
+|Warm-ups|Long, steady notes; gentle humming or lip trills for singers; finger stretches for keyboard or guitar|
+|Scales and arpeggios|Up and down a scale smoothly and evenly, then the notes of a chord one at a time|
+|Rhythm work|Playing along with a metronome, slow then faster|
+|Tricky bits|Taking the hardest two bars of a piece and playing them slowly until they're easy|
+|Sight-reading|Playing a short piece you've never seen, without stopping|
+|Ear training|Singing back or playing back a phrase you've heard|
+- Ask your music teacher which exercises suit your instrument, and why they help.
+@show
+- Play or sing some of your exercises for your leader and explain what each one helps with.
+@src ABRSM: bowed strings practical grades, requirements and information | https://www.abrsm.org/sites/default/files/2023-08/violin-practical-grades-initial-8-2020-2023-august-2021-update.pdf
+@src Scouts: Musician staged badge, stage 1 | https://www.scouts.org.uk/staged-badges/musician/stage-1
+
+@item 3b | Talk about your instrument, or your songs
+@todo talk about your instrument and why you enjoy playing it, or about the songs you sing and why you enjoy singing them. This is in every stage.
+- How does your instrument make its sound? Strings, air, a reed, skin, keys, or your voice?
+- How did you start, and who taught you?
+- What do you enjoy most, and what's hardest?
+- How do you look after it? Cases, cleaning, tuning, and for singers, looking after your voice.
+## Look after your ears too
+Royal Free London NHS Foundation Trust says sounds at or above 85 dB(A) can harm hearing, especially over long periods. Its advice:
+- Keep headphones no higher than about 60% of maximum volume, and take a break of at least five minutes every hour.
+- At loud events, move away from the speakers and take breaks from the noise.
+- Musicians' earplugs reduce the volume without muffling the music.
+!play uk-mu-ears
+@discuss your instrument or your singing, and why you enjoy it.
+@src Scouts: Musician staged badge, stage 2 | https://www.scouts.org.uk/staged-badges/musician/stage-2
+@src Royal Free London NHS: looking after your hearing | https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/looking-after-your-hearing
+
+@item 3c | Pieces and musicians linked to your instrument
+@todo stages 2 to 4 each add one more thing to know about your instrument's music.
+|Stage|What to know|
+|Stage 2|Name a piece of music linked to your instrument, and name several musicians you've heard|
+|Stage 3|Talk about three well-known pieces or songs linked to your instrument|
+|Stage 4|Talk about some of the musicians linked to your instrument|
+## Finding out
+- Ask your music teacher for famous pieces for your instrument.
+- Listen to a radio station, playlist or concert that features your instrument, and note the names.
+- For each piece or person: what is it, who wrote or plays it, and why is it famous?
+- Think wide: a famous piece for your instrument could be classical, jazz, folk, rock, film music or music from your culture or faith.
+!play uk-mu-know
+@src Scouts: Musician staged badge, stage 2 | https://www.scouts.org.uk/staged-badges/musician/stage-2
+@src Scouts: Musician staged badge, stage 3 | https://www.scouts.org.uk/staged-badges/musician/stage-3
+@src Scouts: Musician staged badge, stage 4 | https://www.scouts.org.uk/staged-badges/musician/stage-4
+
+@section 4 | Interest | The music you listen to.
+
+@item 4a | Talk about the music you love
+@todo for stage 1, tell your leader about the music you most like to listen to. For stages 2 to 4, talk about your interests in music, what you listen to most, and how it's like or unlike the music you play or sing.
+- What do you listen to most, and when: on the bus, doing homework, at the weekend?
+- What do you like about it: the beat, the words, the singer, the feeling?
+- Is it like what you play? If you play classical piano but listen to grime or K-pop, that's interesting: what's the same and what's different? Think about speed, instruments, rhythm and how it's made.
+@discuss your favourite music, and how it compares with what you play or sing.
+@q How could you make this part more fun?
+@a Bring a short clip of something you love and something you play, and play them one after the other for your leader. Then talk about what's the same and what's different.
+@src Scouts: Musician staged badge, stage 1 | https://www.scouts.org.uk/staged-badges/musician/stage-1
+@src Scouts: Musician staged badge, stage 4 | https://www.scouts.org.uk/staged-badges/musician/stage-4
