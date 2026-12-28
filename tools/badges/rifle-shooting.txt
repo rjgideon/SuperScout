@@ -1,0 +1,169 @@
+@badge rifle-shooting | Rifle Shooting | Safe gun handling, laws and hunting, the parts of a rifle and its ammunition, the five fundamentals, range commands, sight adjustment and cleaning.
+@version Follows the 2025 requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group outdoors
+@card Answer a friend who wants to see a gun, run a firing line from "Load" to "Cease fire" and move a group onto the bullseye with the sights.
+@official https://www.scouting.org/merit-badges/rifle-shooting/
+@notice Checked December 28, 2026 against Scouting America's Rifle Shooting page and Scoutmaster Bucky's copy of the 2025 requirements, which agree. All shooting for requirement 2 happens at a camp or commercial range, under an NRA-certified rifle instructor and a certified range safety officer. Never practice any of it on your own.
+@intro Shooting sports are about control: of the rifle, of your breathing and of yourself. You'll start with the rules that keep everyone safe at home and on the range, then learn your rifle, your ammunition and the five steps of every good shot. Most Scouts earn this badge at summer camp, where the range, rifles and instructors are ready for you. This guide helps you arrive knowing the words, the rules and the reasons.
+
+@section 1 | Safety, laws and hunting | Required of everyone.
+
+@item 1a | Projectiles
+@todo explain what a projectile is, and why devices that shoot projectiles at high speed need care and respect and should be used only in approved locations.
+A **projectile** is anything sent flying through the air: a thrown ball, a BB, a pellet, a bullet. A .22 bullet can travel more than a mile if nothing stops it, and even a BB can put out an eye. Nobody can call a shot back once it's gone. That's why shooting happens only on a range built for it, with a backstop behind the targets, someone in charge and everyone following the same commands.
+
+@item 1b | Safe gun handling
+@todo explain the basic safe gun-handling rules that apply to every firearm.
+The Rifle Shooting pamphlet gives three rules that hold every time, anywhere, with every kind of gun, air guns included:
+1. **Always keep the gun pointed in a safe direction.** Safe means that if it fired, nobody would be hurt and nothing would be damaged.
+2. **Always keep your finger off the trigger until you're ready to shoot.** Rest it straight along the side of the gun, outside the trigger guard.
+3. **Always keep the gun unloaded until you're ready to use it.** Open the action and look into the chamber to check.
+Two more go with them: know your target and what's beyond it, and treat every gun as if it were loaded.
+!play rs-rules
+@src Scouting America: Rifle Shooting merit badge pamphlet (2025) | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting_2025.pdf
+
+@item 1c | A friend asks to see a gun
+@todo describe how you would respond if a friend visiting your home asked to see a firearm.
+Say no, even if you know where one is. Guns at home should be locked away where visitors and children can't reach them, and only the adult who owns a gun decides when it comes out. If a friend keeps pushing, change the subject or go somewhere else, and tell an adult.
+If you ever find a gun where it shouldn't be, at your house or a friend's: **don't touch it, leave the room and tell an adult right away.** The same goes for a friend who has found one.
+!play rs-friend
+
+@item 1d | Eye and hearing protection
+@todo explain the need for, types of and use of eye and hearing protection.
+- **Eyes:** shooting glasses or safety glasses with shatter-resistant lenses, worn by everyone on the firing line, shooters and helpers alike. They stop bits of brass, powder and lead, and a bounced BB.
+- **Ears:** a gunshot is loud enough to damage hearing for good. Use foam **ear plugs** rolled thin and pushed in, or **ear muffs**, or both together at an indoor range. Even a .22 needs them. Air rifles are much quieter, but eye protection is still a must.
+
+@item 1e | Gun laws where you live
+@todo explain the main points of the laws for owning and using guns in your community and state.
+Laws differ by state, county and city, so look up your own with your counselor. Things to check:
+- The minimum age to own, buy or carry a rifle, and to use one with or without an adult.
+- How guns must be stored, and how they must be carried in a car.
+- Where shooting is allowed, and what counts as an air gun under the law.
+Your state's wildlife agency and its hunter education course are good places to start.
+
+@item 1f | Hunting and wildlife
+@todo explain how hunting is related to the wise use of renewable wildlife resources.
+Wildlife is **renewable**: most game animals have more young each year than the land can feed through winter. State wildlife agencies count populations and set seasons and limits so that hunters take part of that surplus and the population stays healthy. Money from hunting licenses and a federal tax on guns and ammunition pays for much of the habitat and research that help all wildlife, hunted or not.
+Not every Scout hunts, and this badge doesn't ask you to. It asks you to understand how hunting fits into wildlife management.
+@src U.S. Fish and Wildlife Service: Wildlife and Sport Fish Restoration Program | https://www.fws.gov/program/wildlife-and-sport-fish-restoration
+
+@item 1g | Hunter education and hunting laws
+@todo successfully complete a state hunter education course, or obtain a copy of the hunting laws for your state, then (1) explain the main points of hunting laws in your state and any special laws on the use of guns and ammunition, and (2) list the kinds of wildlife that can be legally hunted in your state.
+Every state's wildlife agency publishes its hunting rules each year, usually as a free guide online. Look for:
+- Who needs a license, and when hunter education is required.
+- Seasons, bag limits and legal hours.
+- Rules on which guns and ammunition may be used for which animals, and blaze orange clothing.
+- The list of game animals, and any that are protected.
+
+@item 1h | Shooting hygiene
+@todo explain to your counselor the importance of following hygiene guidelines while using guns.
+Primers and bullets contain **lead**, and lead dust can get on your hands, face and clothes. The pamphlet's rules:
+- Don't eat, drink or put your hands near your mouth while shooting.
+- Wash your hands and face with **cold water** and soap afterward, before you eat.
+- After a long session, especially indoors, change your clothes and wash them separately.
+
+@item 1i | Where to shoot
+@todo identify places in your community where you could join range and target activities.
+Ask your counselor, your council's camp, 4-H shooting sports, local gun clubs with junior programs, and commercial ranges. Many run youth programs with certified instructors.
+
+@item 1j | Where to learn more
+@todo discuss with your counselor sources for information about firearms.
+Good sources include the NRA's training and youth programs, USA Shooting (the national governing body for Olympic shooting), the Civilian Marksmanship Program, 4-H Shooting Sports and your state's hunter education program.
+
+@section 2 | On the range | Complete ONE option, under a certified instructor and range safety officer.
+
+@item A1-3 | Parts of a rifle and its ammunition
+@todo for your option: identify the three main parts of a rifle or air rifle and tell how they function; identify the types of ammunition and their parts and how they function.
+> The numbers in this part follow Option A, the .22 rifle. Option B, the air rifle, has the same steps but no misfire step, so its numbers run one lower from B4 on: B4 is the five fundamentals, and B9 and B10 are the groups.
+!html <figure class="fig"><img src="assets/fig/rifle-parts.svg" alt="A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and hinge labeled" loading="lazy"><figcaption>Every rifle and air rifle has a stock, an action and a barrel.</figcaption></figure>
+- **Stock:** holds everything together, and is what you hold against your shoulder and cheek.
+- **Action:** the moving parts that load, fire and unload. It holds the bolt, trigger and safety.
+- **Barrel:** the tube the bullet or pellet travels through. Spiral grooves inside, called **rifling**, spin it so it flies straight.
+!html <figure class="fig"><img src="assets/fig/rifle-cartridge.svg" alt="Two cartridges cut in half, a .22 rimfire and a centerfire, each with a case, primer, powder and bullet" loading="lazy"><figcaption>Option A: the two types of cartridge.</figcaption></figure>
+A cartridge has four parts. The **case** holds them together. The **primer** sparks when the firing pin strikes it. The spark lights the **powder**, which burns into gas that pushes the **bullet** out of the barrel. In a **rimfire** cartridge, like the .22 used for this badge, the primer is packed inside the rim. In a **centerfire** cartridge, it's a separate cup in the middle of the base.
+**Option B:** air rifles shoot **BBs** (round steel shot, for BB guns with smooth barrels) or **pellets** (usually lead, with a skirt at the back, for rifled barrels). Never use one in a gun made for the other.
+!play rs-parts
+@show
+- On the range, point out the three main parts of the rifle you'll shoot, and the parts of its ammunition.
+
+@item A2 | Storage and handling
+@todo identify and demonstrate the rules for safely handling and storing rifles (or air rifles).
+**Store** guns unloaded, locked in a safe, a locked case or with a cable lock through the action, and keep ammunition locked separately. **Handle** them with the three rules, every time you pick one up: muzzle in a safe direction, finger off the trigger, action open. When you hand a rifle to someone, open the action first and show them it's empty. They check it again themselves.
+@show
+- On the range, show your instructor how you pick up, check, carry and hand over a rifle safely.
+
+@item A4 | Misfire, hangfire and squib
+@todo Option A: explain what to do in the case of a misfire, hangfire and squib fire. (Option C covers these too.)
+|What happens|Name|What you do|
+|You pull the trigger and hear a click, nothing more|**Misfire**|Keep the muzzle pointed downrange and wait at least **30 seconds**, then raise your hand and follow the range officer|
+|There's a short delay, then the shot goes off|**Hangfire**|This is why you wait: keep it pointed safely downrange, and tell the range officer|
+|A weak pop, little or no recoil, and no hole in the target|**Squib**|**Stop. Don't fire again.** The bullet may be stuck in the barrel. Raise your hand and let the range officer check it|
+@src Scouting America: Rifle Shooting merit badge pamphlet (2025) | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting_2025.pdf
+
+@item A5 | The five fundamentals
+@todo explain and demonstrate the five fundamentals of shooting a rifle (or air rifle) safely: aiming, breath control, hold control, trigger control and follow-through.
+|Fundamental|What you do|
+|Aiming|Line up your eye, the sights and the target: the front sight centered in the rear sight (sight alignment), on the bullseye (sight picture)|
+|Breath control|Breathe out, then pause your breathing for the shot. Hold it no more than about 8 to 10 seconds; if it takes longer, breathe and start again|
+|Hold control|Keep the aligned sights steady on the center. The pamphlet calls this the most important part|
+|Trigger control|Press straight back, smoothly and slowly, so the shot surprises you a little|
+|Follow-through|Keep everything still for a moment after the shot, and **call the shot**: say where the sights were when it fired|
+**Open sights:** center the front post in the rear notch, with the top of the post level with the top of the notch. That's sight alignment. Then put the bullseye right on top of the post, a “6 o'clock hold”, or behind its tip. Focus your eye on the front sight: it should look sharp, with the target a little blurry.
+**Aperture (peep) sights:** look through the small rear hole and center the front ring around the bullseye. Your eye centers the hole on its own.
+If the front post sits high in the notch, the shot goes high; if it sits left, the shot goes left. A small alignment error moves the shot more than a small error on the bullseye, so alignment comes first.
+!play rs-five
+!play rs-picture
+!play rs-range
+@show
+- Show each fundamental to your instructor on the firing line.
+
+@item A6 | Range commands
+@todo demonstrate how to shoot safely on the range, including range procedures and commands.
+|Command|What it means|
+|"Relay, on the firing line"|Shooters for this round take their places with actions open|
+|"Is the line ready?"|Anyone not ready says "Not ready" and raises a hand|
+|"Load"|Load, but keep the muzzle downrange and don't fire|
+|"Ready on the firing line"|Last chance to get set|
+|"Commence firing"|Shoot when ready|
+|"Cease fire"|**Stop at once**, finger off the trigger. Unload, open the action and wait. **Anyone** who sees danger may call it|
+!play rs-line
+@src Scouting America: Rifle Shooting merit badge pamphlet (2025) | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting_2025.pdf
+@show
+- Shoot a relay on a real range, following every command.
+
+@item A7-8 | Cleaning
+@todo explain the basic safety rules for cleaning a rifle (or air rifle) and identify the materials needed; then demonstrate how to clean one properly and safely.
+1. Point the rifle in a safe direction, open the action and check that it's empty. Take all ammunition out of the cleaning area.
+2. For a rifle, push the rod and patches **from the action toward the muzzle**, with a bore guide, and never pull a dirty patch back through.
+3. Use fresh solvent from a small cup, and never pour used solvent back into the bottle.
+4. Run dry patches until they come out clean, add a light coat of oil to moving parts, and wipe the outside.
+5. Wash your hands.
+**Air rifles** are cleaned differently: many only need it now and then, using a pull-through line and a cleaner made for air guns. Follow the maker's instructions.
+Materials: cleaning rod and bore guide (or pull-through), patches, brushes, solvent, light oil, rags and safety glasses.
+@show
+- Clean a rifle with your instructor watching.
+
+@item A9 | Choosing a rifle
+@todo discuss what points you would consider in selecting a rifle (or air rifle).
+Think about what you'll use it for (target, hunting or plinking), how it fits you (length of pull and weight), the action type, the sights, the cost of the rifle and its ammunition, safety features, and where you'll be allowed to shoot it. Try before you buy, under an instructor.
+
+@item A10-11 | Shooting groups and adjusting sights
+@todo Option A, .22 rimfire at 50 feet: fire five 3-shot groups that a quarter can cover, and explain how to zero sights; then adjust the sights and fire five 5-shot groups scoring at least 9 per shot on an A-32 target, 7 on A-17 or TQ-1, or 5 on A-36. Option B: BB gun at 15 feet or pellet rifle at 33 feet, five 3-shot groups a quarter can cover; then five 5-shot groups scoring at least 8 per shot on a TQ-5 (BB at 15 feet or pellet at 25 feet), or 6 on an AR-1 at 33 feet. If sight adjustment isn't practical, explain how and shoot groups that a quarter can cover.
+A **group** is a cluster of shots. A tight group shows you did the fundamentals the same way each time. Where the group sits on the target is the sights' job. **Zeroing** means adjusting the sights so a good group lands on the center.
+The rule: **move the rear sight in the direction you want the group to move.** A group high and to the left needs the rear sight moved down and to the right.
+!play rs-sight
+@src Scouting America: Rifle Shooting merit badge pamphlet (2025) | https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rifle%20Shooting_2025.pdf
+@show
+- Fire your groups and adjust the sights with your instructor.
+
+@item C | Option C: muzzleloading rifle
+@todo Option C has its own list: muzzleloader history and parts, black powder grades and storage, loads and loading, failures to fire, range rules, cleaning, choosing a muzzleloader, and shooting groups with a .45 or .50 caliber muzzleloader.
+Muzzleloading uses black powder, which is handled only under a certified muzzleloading instructor. Ask your counselor or camp whether it's offered. This guide doesn't cover the details.
+
+@section 3 | Where it leads | A career or a hobby.
+
+@item 3 | Careers and hobbies
+@todo identify how you could apply the safe and responsible firearms skills and knowledge from this badge to a career or personal hobby; research the training, experience, expenses and organizations that could help, and discuss your short- and long-term goals with your counselor.
+Some ideas: competitive shooting (school teams, 4-H, Olympic air rifle), range officer or certified instructor, wildlife officer, wildlife biologist, gunsmith, or hunting as a hobby. For each one you look at, write down the training it takes, what it costs and who could help you start.

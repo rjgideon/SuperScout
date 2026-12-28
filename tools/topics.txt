@@ -525,3 +525,11 @@ lw-pick: crafts
 lw-tool: crafts tools
 lw-braid: crafts knots
 lw-vs: crafts
+rs-rules: sports emergency
+rs-friend: sports emergency
+rs-parts: sports tools
+rs-five: sports
+rs-picture: sports
+rs-range: sports
+rs-line: sports emergency
+rs-sight: sports
