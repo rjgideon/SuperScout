@@ -11,7 +11,7 @@
       { t: '<span class="pic">🤫</span>Speak quietly', bin: 'yes', why: 'People may be praying.' },
       { t: '<span class="pic">📸</span>Photos without asking', bin: 'no', why: 'Always ask. Some places don\u2019t allow photos.' },
       { t: '<span class="pic">✋</span>Touch the holy book', bin: 'no', why: 'Holy books are treated with great care. Only touch things if the host invites you.' },
-      { t: '<span class="pic">🏃</span>Wander off alone', bin: 'no', why: 'Stay with your leader and your group.' }
+      { t: '<span class="pic">👟</span>Wander off alone', bin: 'no', why: 'Stay with your leader and your group.' }
     ]
   }));
 

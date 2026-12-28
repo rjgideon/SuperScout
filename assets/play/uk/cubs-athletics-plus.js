@@ -16,7 +16,7 @@
     title: 'Which is better?', intro: 'For each event, is a bigger number better, or a smaller one?',
     bins: [{ id: 'low', label: '⬇️ Smaller is better' }, { id: 'high', label: '⬆️ Bigger is better' }],
     cards: [
-      { t: '<span class="pic">🏃</span>50 m sprint time', bin: 'low', why: 'Fewer seconds means you ran faster.' },
+      { t: '<span class="pic">👟</span>50 m sprint time', bin: 'low', why: 'Fewer seconds means you ran faster.' },
       { t: '<span class="pic">🪢</span>Skipping race time', bin: 'low', why: 'A quicker time scores more points.' },
       { t: '<span class="pic">🔁</span>Relay time', bin: 'low', why: 'The team with the smallest time is fastest.' },
       { t: '<span class="pic">🏏</span>Cricket ball throw', bin: 'high', why: 'Further throws score more.' },

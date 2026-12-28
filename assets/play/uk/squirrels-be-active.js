@@ -30,7 +30,7 @@
     qs: [
       { q: '<span class="pic">✋</span>A new Squirrel doesn\u2019t know the game', a: ['Show them how', 'Leave them out'], why: 'Showing them helps them join in.' },
       { q: '<span class="pic">⚽</span>Your friend misses the ball', a: ['Say "Good try!"', 'Laugh at them'], why: 'Kind words help your friend keep trying.' },
-      { q: '<span class="pic">🏃</span>Your friend is running a race', a: ['Cheer "Keep going!"', 'Say nothing'], why: 'Cheering helps friends do their best.' },
+      { q: '<span class="pic">👟</span>Your friend is running a race', a: ['Cheer "Keep going!"', 'Say nothing'], why: 'Cheering helps friends do their best.' },
       { q: '<span class="pic">🎾</span>You have had lots of goes', a: ['Let a friend have a go', 'Keep it all to yourself'], why: 'Taking turns is fair.' }
     ]
   }));

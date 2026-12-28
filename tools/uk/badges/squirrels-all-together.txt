@@ -1,0 +1,62 @@
+@badge squirrels-all-together | All Together | Play team games, work as a team, make a choice for everyone and help someone new.
+@uksection squirrels
+@award challenge
+@icon <circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-4 2-6 5-6s5 2 5 6M11 20c0-4 2-6 5-6s5 2 5 6"/>
+@version Follows the Squirrels All Together page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group active creative
+@card Team games, teamwork, choosing for everyone and welcoming someone new.
+@official https://www.scouts.org.uk/squirrels/awards/all-together/
+@grownup This challenge award has four parts, done over time with the Drey. It is about friendship: taking turns, sharing, thinking about others and welcoming new children. Your Squirrel's leaders decide when a part is done.
+@grownup At home you can help by talking about how other people might feel when your child makes a choice.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your Squirrel.
+
+@section 1 | Team games | Games are more fun with friends.
+
+@item 1 | Play team games
+@todo play some team games with your friends at Squirrels.
+- Work together to have fun.
+- Cheer your team on.
+@show
+- Play some team games with your Drey.
+- Help your team, whether you win or not.
+@src Scouts: Squirrels All Together | https://www.scouts.org.uk/squirrels/awards/all-together/
+
+@section 2 | Great team member | We can do lots with good friends.
+
+@item 2 | Work as a team
+@todo work with others and be a great team member.
+- Take turns and share things.
+- Help each other, and listen to what to do.
+- You could earn a badge together, bake something, make up a game or make giant art.
+!play uk-sq-tog-team
+@show
+- Do a team job with your friends.
+- Take turns, share and help each other.
+@src Scouts: Squirrels All Together | https://www.scouts.org.uk/squirrels/awards/all-together/
+
+@section 3 | Choose for everyone | Our choices matter to others too.
+
+@item 3 | Make a choice for your team
+@todo make a choice for your team, and think about how others feel.
+- You could choose a game, an adventure or a snack for everyone.
+- What would your friends like? Can everyone join in?
+!play uk-sq-tog-choose
+@show
+- Make a choice for your Drey or your team.
+- Ask your friends what they think first.
+@src Scouts: Squirrels All Together | https://www.scouts.org.uk/squirrels/awards/all-together/
+
+@section 4 | Welcome someone new | Everyone needs a little help sometimes.
+
+@item 4 | Help a new Squirrel
+@todo help your leader show someone new what Squirrels is all about.
+- Tell them people's names.
+- Teach them your favourite game.
+- Help them stay safe on an adventure.
+!play uk-sq-tog-welcome
+@show
+- When someone new comes, help your leader welcome them.
+- Stay with them and show them what to do.
+@discuss how did you feel on your first day at Squirrels?
+@src Scouts: Squirrels All Together | https://www.scouts.org.uk/squirrels/awards/all-together/

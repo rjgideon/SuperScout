@@ -1,0 +1,66 @@
+@badge squirrels-all-about-me | All About Me | Show what makes you you, help others, learn to do something yourself and set a challenge.
+@uksection squirrels
+@award challenge
+@icon <circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/>
+@version Follows the Squirrels All About Me page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative skills
+@card Share who you are, be helpful, do things yourself and set a challenge.
+@official https://www.scouts.org.uk/squirrels/awards/all-about-me/
+@grownup This challenge award has four parts, done over time at home and in the Drey. Your Squirrel's leaders help choose the helping job, the new skill and the challenge, and decide when a part is done.
+@grownup You can help at home: let your child practise the new skill, and help them keep going with their challenge. Every child and every family is different, so there is no right answer about where they live or who they live with.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your Squirrel.
+
+@section 1 | This is me | Everyone is different. What makes you, you?
+
+@item 1 | Make something about you
+@todo make something that shows who you are, where you live and what you like.
+- You could draw a picture or tell a story.
+- You could make a mud statue, or make something on a computer.
+- Or think of your own idea!
+!play uk-sq-me-show
+@show
+- Make your picture, model or story.
+- Show it to your Drey and tell them one thing about you.
+@src Scouts: Squirrels All About Me | https://www.scouts.org.uk/squirrels/awards/all-about-me/
+
+@section 2 | Helping others | Being kind feels good.
+
+@item 2 | Do something kind
+@todo think about people who help you, then do something kind for someone.
+- Who helps you? People at home, at school or nursery, or at Squirrels.
+- What are they good at? Could you help like that too?
+- You could help at home, help a new Squirrel join in, or teach someone something.
+!play uk-sq-me-help
+@show
+- Tell a leader the kind thing you want to do.
+- Then do it!
+@src Scouts: Squirrels All About Me | https://www.scouts.org.uk/squirrels/awards/all-about-me/
+
+@section 3 | I can do it | Learning to do things yourself.
+
+@item 3 | Look after yourself
+@todo pick something you can learn to do by yourself, and try it.
+- You could brush your own teeth.
+- You could wash your hands, or tidy up after playing.
+- You could set the table for a meal.
+@show
+- Tell a grown-up what you want to learn.
+- Practise it until you can do it yourself.
+- Show your leader or a grown-up at home.
+@src Scouts: Squirrels All About Me | https://www.scouts.org.uk/squirrels/awards/all-about-me/
+
+@section 4 | My challenge | Set yourself a challenge and stick at it.
+
+@item 4 | Set a challenge
+@todo choose a challenge, decide how long to do it, and get going.
+- You could try something new, or go on a trip.
+- You could wear your Scout scarf to Squirrels every week.
+- You could look after a plant or a pet, or collect something.
+!play uk-sq-me-challenge
+@show
+- Choose your challenge with a grown-up.
+- Decide how long: a week? a month?
+- Keep going, then tell your Drey how it went.
+@discuss what was easy, and what was hard?
+@src Scouts: Squirrels All About Me | https://www.scouts.org.uk/squirrels/awards/all-about-me/

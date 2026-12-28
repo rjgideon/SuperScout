@@ -1,0 +1,113 @@
+@badge award-world | World Challenge Award | Get to know your community, volunteer for a day, think about what you believe, and reach out to Scouts and issues beyond the UK.
+@uksection scouts
+@award challenge
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3 3.2 15 0 18M12 3c-3.2 3-3.2 15 0 18"/>
+@version Follows the Scouts World Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Community life, a day of volunteering, your values, an environmental project and Scouts abroad.
+@official https://www.scouts.org.uk/scouts/awards/world/
+@notice **Most of this award happens out in the world, not on a screen.** Use this page to plan. Your leader agrees when each part is done.
+@intro **Seven parts, built up over time.** Many fit into normal Troop programme: a visit, a service project, a discussion night. Tell your leader you're working on it so those nights count.
+@intro **Some badges overlap.** Our [Local Knowledge](local-knowledge.html), [Community Impact](community-impact.html), [International](international.html), [Global Issues](global-issues.html) and [Environmental Conservation](environmental-conservation.html) guides cover similar ground.
+@intro **The official page says the requirements can be adapted** to suit each young person. Talk with your leader if any part is harder for you.
+
+@section 1 | Local community life | Pick one part of life where you live and dig into it.
+
+@item 1 | Find out about one aspect of local life
+@todo choose one part of community life where you live and find out as much as you can about it.
+The official page suggests ideas such as:
+- **Local government:** who your councillors are, what the council does, how decisions get made.
+- **Local history:** why your town grew where it did, old buildings, street names, a local museum.
+- **Faiths and beliefs:** the places of worship near you and the communities who use them.
+- **Farming and industry:** what's grown, made or done for work in your area, now and in the past.
+Ways to find out: visit the library or a museum, interview someone who knows, invite a speaker to the Troop, or go and look.
+!play uk-sa-wld-part
+@show
+- Research your chosen topic in at least two ways (a visit, an interview, a talk), then share what you found with your patrol or leader.
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/
+
+@section 2 | A day of volunteering | Give a day to a local service and learn how it works.
+
+@item 2 | Volunteer with a local service
+@todo spend a day volunteering with a service in your community, and find out about it while you're there.
+Examples from the official page include a homeless shelter, a nature reserve, a care home or a food bank.
+While you're there, find out:
+- **What challenges does it face?** Money, volunteers, space, demand?
+- **Who depends on it?** Who would miss it if it closed?
+- **What difference could you make?** Something you or the Troop could do next.
+Your leader arranges this with the service. The staff decide which jobs you can do, so follow what they ask.
+!play uk-sa-wld-plan
+@show
+- Volunteer for a day with a local service, then tell your leader what you learned about its challenges, the people who rely on it and how you could help.
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/
+
+@section 3 | Your beliefs and values | Think about what matters to you.
+
+@item 3 | Explore your own beliefs, attitudes and values
+@todo take part in an activity that helps you think about your own beliefs, attitudes and values. It may involve religious beliefs, or it may not.
+The Scout values are a good place to start:
+|Value|In Scouts' own words, in short|
+|Integrity|honest, trustworthy and loyal|
+|Respect|self-respect and respect for others|
+|Care|supporting others and caring for the world|
+|Belief|exploring faiths, beliefs and attitudes|
+|Co-operation|making a positive difference and making friends|
+- Which value matters most to you? Which do you find hardest?
+- Where do your values come from: family, faith, friends, things that have happened to you?
+- Activities could be a values line (stand where you agree), a reflection at camp, or a discussion your patrol leads.
+There are no wrong answers here, and nobody has to share more than they want to.
+@show
+- Take part in a reflection or discussion activity with your Troop, and tell your leader which Scout value matters most to you and why.
+@src Scouts: Policy, Organisation and Rules, our values | https://www.scouts.org.uk/por/1-our-fundamentals/12-our-values/
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/
+
+@section 4 | Gender and disability | How do different societies see them?
+
+@item 4 | Explore attitudes to gender or disability
+@todo take part in an activity that explores common beliefs and attitudes about gender or disability in different societies.
+The official page suggests looking through music, sport or fashion. For example:
+- How are men's and women's sport covered on TV and in the news? Has that changed?
+- Which sports have Paralympic or adapted versions, and how did they start?
+- Who is shown in music videos or fashion adverts, and who is missing?
+- How do clothes or jobs that count as "for boys" or "for girls" differ from one country or century to another?
+Listen to each other with respect. People in your Troop may have their own experience of this.
+@show
+- Take part in an activity on this with your Troop (a discussion, a sport, a research task), and share one thing that changed how you think.
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/
+
+@section 5 | An environmental project | Get your hands dirty for the planet.
+
+@item 5 | Take an active part in an environmental project
+@todo take an active part in a project that helps the environment.
+Ideas: a litter pick, planting trees or a hedge, clearing a pond, building bird or bug boxes, a wildflower patch at your meeting place, or a campaign to cut waste at camp. Our [Environmental Conservation](environmental-conservation.html) guide has more.
+@show
+- Help plan and do a real environmental project with your Troop or a local group, and tell your leader what difference it made.
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/
+
+@section 6 | Scouts in another country | Find out, then try to make contact.
+
+@item 6 | Investigate and try to contact Scouts abroad
+@todo find out about Scouts in another country, and try to make contact with them.
+- Many UK Groups "twin" with a group abroad. Ask your leader if yours has a link already.
+- Contact usually goes through leaders first: letters, photos and video calls arranged between the two groups.
+- Your leaders should read the Scouts International Links guidance before you start.
+!never give out your home address, phone number or personal social media to someone you only know online. Keep contact in the group, with leaders involved.
+- Find out how Scouting works there: the age groups, the promise, the uniform, what they do at camp.
+!play uk-sa-wld-link
+@show
+- Research Scouts in another country and, with your leader, send a letter, video or message to a group there, or join a video call.
+@src Scouts: International Links | https://scouts.org.uk/volunteers/running-your-section/international-scouts-and-events/world-scouting/international-links
+@src Childnet: SMART rules | https://www.childnet.com/blog/smart-rules-quiz
+
+@section 7 | An international issue | Something that affects people across the world.
+
+@item 7 | Explore an international issue
+@todo take part in an activity that explores an international issue.
+Ideas: clean water, climate change, refugees, food and hunger, fair trade, girls' education, or plastic in the sea. Our [Global Issues](global-issues.html) guide has activities.
+- What is the issue, and where does it hit hardest?
+- Who is working on it, and how?
+- What can one Troop do?
+@show
+- Take part in an activity about an international issue, and tell your leader one action you or the Troop could take.
+@src Scouts: World Challenge Award | https://www.scouts.org.uk/scouts/awards/world/

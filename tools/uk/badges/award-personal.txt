@@ -1,0 +1,62 @@
+@badge award-personal | Personal Challenge Award | Two challenges that are hard for you, not for anyone else: you pick one, your leader picks the other, and you stick at both until they're done.
+@uksection scouts
+@award challenge
+@icon <path d="M3 20l6.5-11 4 6 2.5-4 5 9z"/><path d="M15.5 11V4l3.5 1.5-3.5 1.5"/>
+@version Follows the Scouts Personal Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Agree two personal challenges with your leader, one each, and see them through.
+@official https://www.scouts.org.uk/scouts/awards/personal/
+@notice **What reading can't do for you.** The challenges happen in your real life, at home, at school or at Scouts, over days or weeks. This page helps you choose and plan them. Your leader agrees both challenges at the start and decides when they're done.
+@intro **Two challenges, two choosers.** You choose one challenge and your leader chooses the other. Both have to be new: not the same as anything you did for a Beaver or Cub Personal Challenge Award.
+@intro **Hard for you is the test.** The official page says a good challenge is something you find difficult but can manage with effort and commitment. A challenge that's easy for you won't count for much, even if it would be hard for a friend.
+@intro **It can fit you.** The official page says the requirements can be adapted to suit each young person's abilities. If you have a disability, a health condition or something going on at home, talk to your leader when you choose, so the challenges stretch you without being impossible.
+
+@section 1 | Choose two challenges | One from you, one from your leader.
+
+@item 1a | Pick your own challenge
+@todo choose one challenge that is personal to you: something you find hard, from any part of your life, and agree it with your leader.
+The official page gives example ideas. In our own words, they include:
+|Area|Example ideas|
+|Helping others|Help a new Scout with their Membership Award; help a younger brother or sister with school work for a term; do the washing-up at home for two weeks|
+|Habits|A week without your phone or games console; bring the right kit to Scouts every week for a term; an hour of physical activity every day over the summer holidays|
+|Confidence|Talk to your Patrol about a topic you're interested in|
+|New skills|Learn some basic sign language; gain an activity permit|
+|Organising|Plan and run a base or activity at camp; organise a small fundraising event for the Group or a local charity; take part in an organised walk or run for charity|
+These are only ideas. The best challenge is one that makes **you** a bit nervous.
+## Make it clear enough to finish
+- **What exactly?** "Get fitter" is hard to finish. "Swim 20 lengths without stopping" is clear.
+- **How long?** Give it an end: two weeks, a term, the summer holidays.
+- **How will your leader know?** A log, a photo of the finished thing, someone who saw it.
+!play uk-sa-per-good
+@show
+1. Write your idea down in one sentence, with an end date.
+2. Talk it through with your leader. They agree it, or help you change it so it's hard enough and possible.
+@src Scouts: Personal Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/personal/
+
+@item 1b | Take on your leader's challenge
+@todo accept a second challenge that your leader chooses for you, and agree what "done" looks like.
+Your leader knows you from Scouts and may spot something you'd never pick: speaking up more, being on time, trying an activity you avoid.
+- It's fine to ask questions: what exactly they mean, how long you have, and what they'll want to see at the end.
+- If something makes it truly impossible for you, say so at the start. Leaders can adapt it.
+- It still has to be different from your Beaver and Cub personal challenges.
+@show
+- Meet your leader, hear the challenge they've chosen, and agree the details: what, how long, and how they'll know.
+@discuss why might the challenge your leader picks be more useful to you than one you'd choose yourself?
+@src Scouts: Personal Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/personal/
+
+@section 2 | See them through | Effort and commitment, over time.
+
+@item 2 | Complete both challenges
+@todo carry out both challenges until your leader agrees they're done.
+- **Plan the first step today.** Big challenges stall when nobody starts.
+- **Keep a simple record.** A tick list, a diary, notes on your phone. It keeps you going and shows your leader the work.
+- **Expect a bad week.** If you miss a day, don't give up. Pick it up the next day, and tell your leader if the plan needs changing.
+- **Get help.** A friend, parent or carer can remind you or join in.
+!play uk-sa-per-steps
+!play uk-sa-per-stuck
+@show
+- Do both challenges for real, over the time you agreed.
+- Show your leader your record at the end. They decide when each challenge is complete.
+@discuss what was the hardest moment in one of your challenges, and what kept you going?
+@src Scouts: Personal Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/personal/

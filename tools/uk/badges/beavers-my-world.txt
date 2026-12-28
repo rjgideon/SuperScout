@@ -1,0 +1,91 @@
+@badge beavers-my-world | My World | Explore your community, help others, learn about the UK and other countries, and the natural world.
+@uksection beavers
+@award challenge
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+@version Follows the Beavers My World page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world outdoors
+@card Your community, helping out, the UK, worship or celebration, your Promise, nature and another country.
+@official https://www.scouts.org.uk/beavers/awards/my-world/
+@grownup This challenge award has seven parts: learn about your local community and meet a community helper, help people locally, an activity from England, Northern Ireland, Scotland, Wales or your part of the UK, find out about and take part in an act of worship, reflection or celebration, talk about the Beaver Promise, an activity about the natural world, and an activity from another country. The leaders decide when each part counts.
+@grownup Worship, reflection or celebration can come from any faith or from none, and every family's beliefs are respected. Please tell the leaders about allergies before any food activity. Activities near water, like pond dipping, always need an adult right there.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Your local community | The people and places near you.
+
+@item 1 | Learn about your community and meet a helper
+@todo find out what makes up your local community, and meet a community helper.
+- Your community is the people and places near you: shops, schools, parks, places of worship, homes.
+- Community helpers include police officers, firefighters, nurses, lifeboat crew, coastguards and youth workers.
+- Think of a question to ask your helper before they visit.
+!play uk-bv-wld-help
+@show
+- Meet a community helper with your Colony and ask them a question.
+- Tell your leader about places that make up your community.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+
+@section 2 | Help your community | Do something kind for people near you.
+
+@item 2 | Help people in your local community
+@todo take part in an activity that helps people near you.
+- Ideas: sing carols at a care home, help repair paths at a nature reserve, or help clear a garden for someone who needs a hand.
+!play uk-bv-wld-sort
+@show
+- Take part in a community helping activity with your Colony.
+- Tell your leader who it helped.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+
+@section 3 | Your part of the UK | England, Northern Ireland, Scotland, Wales.
+
+@item 3 | Do an activity from your part of the UK
+@todo take part in an activity from England, Northern Ireland, Scotland, Wales or your own area.
+- It could be a dance, music, a craft, a festival, a food, or a sport or game.
+@show
+- Take part in at least one activity from a part of the UK, and say where it comes from.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+
+@section 4 | Worship, reflection or celebration | A special time to think or celebrate.
+
+@item 4 | Find out about and take part in worship, reflection or celebration
+@todo find out about an act of worship, reflection or celebration, then take part.
+- Worship can be praying or singing together.
+- Reflection is a quiet time to think, like about what you are thankful for.
+- A celebration could be a festival or a special day.
+- Ask what it means to the people who take part. Be respectful.
+@show
+- Find out about one, then take part with your Colony or family.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+
+@section 5 | Your Promise | Doing your best.
+
+@item 5 | Talk about your Beaver Promise
+@todo talk about your Promise to do your best, and how it reminds you to do good things.
+- Your Promise is about doing your best.
+- It can remind you to help others and be kind in your community.
+@show
+- Talk with your leader or Lodge about your Promise and one good thing it helps you do.
+@discuss one good thing you could do this week because of your Promise.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+
+@section 6 | The natural world | Look closely at nature.
+
+@item 6 | Do an activity about the natural world
+@todo do at least one activity to learn about nature near you.
+- Ideas: pond dipping, a minibeast hunt, growing something from a seed, leaf printing.
+- Your leader can agree something similar.
+- Handle creatures gently and put them back where you found them.
+!play uk-bv-wld-nature
+@show
+- Take part in a nature activity and tell your leader one thing you learned.
+!never go near deep water without an adult right beside you.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 7 | Another country | Try something from somewhere else.
+
+@item 7 | Do an activity from another country
+@todo take part in an activity from another country.
+- Ideas: learn your Promise in another language, make a dish from another country, or make art inspired by another country.
+@show
+- Do the activity with your Colony and say which country it comes from.
+@src Scouts: Beavers My World award | https://www.scouts.org.uk/beavers/awards/my-world/

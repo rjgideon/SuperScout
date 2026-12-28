@@ -1,0 +1,81 @@
+@badge award-adventure | Adventure Challenge Award | Try four adventurous activities, get better at one, look after the places they happen and find out how to keep going.
+@uksection scouts
+@award challenge
+@icon <path d="M3 20l6-10 4 6 3-4 5 8z"/><path d="M9 10V3.5l4.5 1.7L9 7"/>
+@version Follows the Scouts Adventure Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Four adventurous activities, one you get good at, and a plan to keep going.
+@official https://www.scouts.org.uk/scouts/awards/adventure/
+@notice **The adventure happens with qualified people.** Adventurous activities in Scouts are led by an adult who holds the right Scouts activity permit, or by an approved provider. This page helps you choose and plan. Follow your instructor every time.
+@intro **This award is built over time.** Most Scouts collect it across a year or more of Troop nights, camps and trips. Tell your leader early that you're working on it, so the activities you already do can count.
+@intro **Some parts may be covered by badges you're already doing.** If one of your activities is climbing, paddling or hillwalking, our [Climber](climber.html), [Paddle Sports](paddle-sports.html) and [Hill Walker](hill-walker.html) guides can help with part 2.
+@intro **If something makes an activity harder for you,** like a disability, a health condition or a fear of water or heights, talk with your leader. The official page says the requirements can be adapted to suit each young person.
+
+@section 1 | Four adventurous activities | Try four, with at least two that are new to you.
+
+@item 1 | Take part in four adventurous activities
+@todo take part in four different adventurous activities. At least two must be new to you, and they must happen on at least two separate occasions (not all on one day).
+The official page gives a long list of ideas. In short:
+|Where|Ideas from the list|
+|On water|canoeing, sailing, rafting, pulling (rowing), dragon boating, surfing, windsurfing, water-skiing, sub-aqua (diving)|
+|On land|climbing, abseiling, caving or potholing, hiking, hillwalking, night hiking, orienteering, pony trekking or horse riding|
+|On wheels, boards and snow|cycling, mountain boarding, snowboarding, hovercrafting|
+|In the air|gliding, paragliding, powered flying, stunt kiting|
+- Ask your leader which activities your Group, District or County can offer. Many are run at Scout activity centres.
+- Keep a short log: the activity, the date, where, and who ran it.
+- Pick at least one you're nervous about. That's the point of an adventure.
+!play uk-sa-adv-area
+@show
+- Take part in four activities from the list (or others your leader agrees), at least two of them new to you, on at least two different days.
+- Show your log to your leader, who agrees which ones count.
+@discuss which activity you'd never have tried on your own, and what made you give it a go.
+@src Scouts: Adventure Challenge Award | https://www.scouts.org.uk/scouts/awards/adventure/
+@src Scouts: Adventurous Activity Permit Scheme | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/activity-permit-scheme/adventurous-activity-permit-scheme
+
+@section 2 | Get better at one | Show how your skill has grown, and that you know the safety side.
+
+@item 2 | Develop your skill in one activity
+@todo choose one of your four activities and show how your skill and know-how have grown. Show that you understand its safety issues and can use its kit safely.
+- Do the activity more than once. Skill grows with practice, not with one taster session.
+- Ask your instructor what the next step up looks like: a harder route, a longer paddle, steering on your own.
+- Learn the kit: what each piece does, how to check it before use and how to put it on or set it up properly. For example, a buoyancy aid must be the right size and done up, and a climbing harness checked by your instructor.
+- Learn the safety rules and the reasons for them: what to do if you capsize, fall, get lost or get cold.
+- Keep notes or photos of what you could do at the start and what you can do now.
+@show
+- With your instructor there, show what you can now do in your chosen activity.
+- Check and use the kit in front of them, and explain the main safety rules and why they matter.
+@q You turn up for a climbing session and your helmet strap feels loose. What do you do?
+@a Tell the instructor before you start and get it fitted or swapped. Never start an activity with kit that doesn't fit.
+@src Scouts: Adventure Challenge Award | https://www.scouts.org.uk/scouts/awards/adventure/
+
+@section 3 | Look after the place | What harm can your activity do, and how can you cut it?
+
+@item 3 | Environmental issues and what you'll do about them
+@todo find out what harm your activity can do to the environment, and take steps to reduce it.
+Every outdoor activity leaves some mark. Some common ones:
+- **Paths and banks wear away** when lots of feet, wheels or boats use the same spot. Stay on marked paths and use proper launch points.
+- **Wildlife gets disturbed**, such as nesting birds on cliffs or by rivers. Check for seasonal restrictions and keep noise down.
+- **Litter and food waste** harm animals. Take all rubbish home.
+- **Travel** to and from activities adds pollution. Share lifts or use public transport where you can.
+- Leave gates as you find them and follow local signs, as the Countryside Code asks.
+@show
+- Find out two or three ways your chosen activity affects the environment, then do something about it on your next session: pick up litter, stay on the path, share a lift.
+- Tell your leader what you found and what you did.
+@src GOV.UK: The Countryside Code, advice for countryside visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 4 | Keep going | Find other ways to take part, then act on it.
+
+@item 4 | Research, then take action
+@todo find out other ways you can take part in your activities or build your skills, then act on what you find.
+- Is there a local club, a youth session or a taster day nearby?
+- Does a Scout activity centre or your District run courses or camps for it?
+- Is there a badge or a set of skill levels for it you could work towards?
+- What kit would you need, and can you borrow it from your Group before you buy?
+- Then do one thing: go to a session, sign up for a course, or book the next trip with your Troop.
+!play uk-sa-adv-plan
+!play uk-sa-adv-part
+@show
+- Show your leader what you found out, and the step you took because of it (a club session you went to, a course you joined).
+@src Scouts: Adventure Challenge Award | https://www.scouts.org.uk/scouts/awards/adventure/
+

@@ -16,7 +16,7 @@
     pairs: [
       ['<span class="pic">🔦</span>Shadow show', 'A torch and a sheet', 'Shadows need a light behind the puppets and a screen.'],
       ['<span class="pic">🎩</span>Magic tricks', 'Lots of practice', 'Smooth tricks take practice.'],
-      ['<span class="pic">💃</span>A dance', 'Music with a beat', 'Count the beats to fit your moves.'],
+      ['<span class="pic">🎵</span>A dance', 'Music with a beat', 'Count the beats to fit your moves.'],
       ['<span class="pic">🎬</span>A video story', 'A plan of who says what', 'A plan makes filming quicker.'],
       ['<span class="pic">🤫</span>A mime', 'Big actions, no words', 'A mime tells the story with actions.']
     ]

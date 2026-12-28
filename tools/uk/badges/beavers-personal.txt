@@ -1,0 +1,30 @@
+@badge beavers-personal | Personal Challenge | Do two challenges that are a bit hard for you: one you choose, and one your leader chooses.
+@uksection beavers
+@award challenge
+@icon <path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>
+@version Follows the Beavers Personal Challenge page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Two personal challenges: one you pick, one your leader picks.
+@official https://www.scouts.org.uk/beavers/awards/personal/
+@grownup Your Beaver agrees two personal challenges with the leaders: one they choose themselves and one a leader chooses. Each should be hard for your child but doable with effort, and can be about home, school or Beavers. The leaders decide when each is done.
+@grownup You can help by talking about what feels hard right now and cheering them on at home. The challenge is about your child's own effort, not about matching anyone else.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Your two challenges | Hard for you, but you can do it.
+
+@item 1 | Complete two personal challenges
+@todo agree two challenges with your leader, then do them.
+- You pick one challenge. Your leader picks the other.
+- A good challenge is a bit hard for **you**, but you can do it if you keep trying.
+- It can be about home, school or Beavers.
+- Ideas: brush your teeth twice a day for two weeks, feed your pet every morning for a week, look after a new Beaver, or try something that makes you a bit nervous.
+!play uk-bv-pers-good
+!play uk-bv-pers-plan
+@show
+1. Talk with your leader and agree your two challenges.
+2. Do them, over days or weeks.
+3. Tell your leader how it went. They agree when each one is done.
+@discuss what feels a bit hard for you right now, and what would help you do it.
+@src Scouts: Beavers Personal Challenge award | https://www.scouts.org.uk/beavers/awards/personal/
+@src NHS: taking care of children's teeth | https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/

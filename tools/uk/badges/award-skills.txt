@@ -1,0 +1,125 @@
+@badge award-skills | Skills Challenge Award | Get better at a physical activity over a few weeks, look after your body, learn the facts about smoking, vaping, alcohol and drugs, pick up five home skills and solve some problems.
+@uksection scouts
+@award challenge
+@icon <path d="M14.5 6.5a4 4 0 0 0-5.3 5.2L4 17l3 3 5.3-5.2a4 4 0 0 0 5.2-5.3l-2.5 2.5-2.3-.7-.7-2.3z"/>
+@version Follows the Scouts Skills Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills active
+@card Train for four to six weeks, eat and sleep well, know the risks of drugs, learn five home skills and solve problems.
+@official https://www.scouts.org.uk/scouts/awards/skills/
+@notice **What reading can't do for you.** The training, the cooking, the ironing and the problem-solving all happen for real, at home or at Scouts. Use tools, hobs, irons and ladders only with a parent, carer or leader who says it's OK.
+@intro **Five parts.** A physical activity over four to six weeks, healthy eating and sleep, the facts about smoking, alcohol and drugs, five home skills, and three problem-solving activities. Start part 1 early, because it takes the longest.
+@intro **Home skills count from home.** Most of part 4 happens at home. Agree with your parent or carer which jobs you'll learn, and let them show you first.
+@intro **It can fit you.** The official page says the requirements can be adapted to suit each young person's abilities. Talk to your leader if any part is hard for you.
+
+@section 1 | Train and improve | A physical activity over four to six weeks.
+
+@item 1 | Regular physical activity, with a record
+@todo take part in a physical activity regularly for four to six weeks, keeping a record that shows how you improve. Your goal can be to get better at the activity or to complete a challenge.
+The official page suggests ideas such as circuit training, football skills, an aerobics or dance routine, team sports, a charity swim, a long cycle ride, an incident hike, an athletics event or a pool life-saving test.
+## Set it up
+- **Pick a goal you can measure.** Time for 2 km, keepy-uppies in a row, lengths swum, a routine learned from start to finish.
+- **Test yourself at the start**, so you have something to beat.
+- **Train at least two or three times a week.** Short and regular beats one long session.
+- **Record every session:** date, what you did, and your score or time.
+- **Test again at the end** and compare.
+!play uk-sa-ski-train
+@show
+- Do your chosen activity regularly for four to six weeks, with a coach, club, parent, carer or leader where it needs one.
+- Keep your record and show it to your leader at the end.
+!never swim, cycle on roads or go on a long ride or hike without the supervision and safety kit the activity needs.
+@src Scouts: Skills Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/skills/
+
+@section 2 | Eat and sleep well | Why both matter.
+
+@item 2 | A sensible diet and enough sleep
+@todo show that you understand why eating a sensible diet and getting enough sleep matter.
+## Eating
+The NHS Eatwell Guide says:
+- Fruit and vegetables make up just over a third of what we eat. Aim for **at least 5 portions a day**.
+- Starchy foods, such as potatoes, bread, rice and pasta, make up just over another third.
+- Add some protein (beans, pulses, fish, eggs, meat) and some dairy or alternatives.
+- Foods high in fat, salt and sugar are not needed for a healthy diet: have them less often and in small amounts.
+- Drink **6 to 8 glasses** of fluid a day. Water is best. Keep fruit juice and smoothies to **150 ml a day** in total.
+- Regular meals and healthy snacks every 3 to 4 hours help stop you feeling tired.
+## Sleep
+An NHS children's hospital says most teenagers need **9 to 9.5 hours** a night. Sleep keeps your brain and body working properly, and helps at school, in sport and with friends.
+- Go to bed and get up at about the same time every day, even at weekends.
+- Put screens away at least an hour before bed. Keep your phone out of the bedroom overnight.
+- Avoid caffeine and sugary drinks, especially after lunch. Caffeine can stay in your body for hours.
+!play uk-sa-ski-eat
+@show
+- Explain to your leader, in your own words, what a balanced plate looks like and why sleep matters.
+- If you like, keep a food and sleep diary for a week and talk through one thing you'd change.
+@src NHS: the Eatwell Guide | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+@src NHS: self-help tips to fight tiredness | https://www.nhs.uk/live-well/sleep-and-tiredness/self-help-tips-to-fight-fatigue/
+@src Evelina London (NHS): how to sleep well for teenagers | https://www.evelinalondon.nhs.uk/our-services/hospital/sleep-medicine-department/how-to-sleep-well-for-teenagers.aspx
+
+@section 3 | Smoking, alcohol and drugs | Do the research, know the facts.
+
+@item 3 | The dangers and harmful effects
+@todo research the dangers and harmful effects of smoking, alcohol and drugs, so you can explain them.
+## Smoking and vaping
+- Tobacco smoke is a mix of **more than 5,000** irritants, toxins and cancer-causing substances. Breathing other people's smoke is harmful too, especially for children.
+- Smoking raises the risk of cancer, lung disease, heart disease and stroke.
+- The NHS says children and young people **should not vape**. Most vapes contain nicotine, which is addictive, and the long-term risks aren't known yet. It's against the law to sell vapes to anyone under 18.
+## Alcohol
+- The UK Chief Medical Officers say an **alcohol-free childhood** is the healthiest and safest option.
+- Teenage brains are still developing, and alcohol can affect memory, learning and decisions. It also makes accidents more likely and harms sleep and mood.
+- Drinking too much, too quickly, can cause alcohol poisoning, which can kill.
+## Drugs
+- You can't know what's really in an illegal drug. FRANK has warned that some tablets sold as ecstasy in Europe contain PMMA, a stimulant that can cause serious illness and even death.
+- FRANK gives honest, confidential information: call **0300 123 6600** or text **82111**.
+!911 if someone is very unwell after drinking or taking drugs. Tell the crew everything you know, and stay with them.
+!play uk-sa-ski-facts
+@show
+- Use the sources here, or others your leader agrees, and explain the main dangers to your leader or your Patrol. A poster, short talk or quiz you write all work.
+@discuss a friend says "everyone vapes, it's just water vapour". What could you say?
+@src NHS: passive smoking | https://www.nhs.uk/live-well/quit-smoking/passive-smoking-protect-your-family-and-friends/
+@src NHS: health risks of smoking | https://www.nhs.uk/common-health-questions/lifestyle/what-are-the-health-risks-of-smoking/
+@src NHS Better Health: young people and vaping | https://www.nhs.uk/better-health/quit-smoking/help-others-quit/young-people-and-vaping/
+@src NHS Healthier Together: alcohol (young people) | https://www.healthiertogether.nhs.uk/young-person/alcohol
+@src FRANK: honest information about drugs | https://www.talktofrank.com/
+@src FRANK: worried about a friend | https://www.talktofrank.com/get-help/worried-about-a-friend
+
+@section 4 | Home skills | Learn and use at least five.
+
+@item 4 | Five skills for running a home
+@todo learn at least five of these skills and use them for real.
+The official list, in our own words:
+1. Mend or customise a piece of clothing.
+2. Cook and serve a two-course meal for at least four people.
+3. Fix a bike puncture or a chain that has come off.
+4. Wash up after a meal, with everything clean and dry.
+5. Wash a load of clothes in a washing machine.
+6. Iron your uniform shirt.
+7. Change a lightbulb in a ceiling light.
+8. Set a heating timer and thermostat for the time of year.
+9. Clean a toilet, hob or oven.
+10. Another home skill like these.
+## Tips
+- **Lightbulb:** switch the power off first and let the old bulb cool. Use a sturdy stepladder, with an adult there. Bayonet bulbs push in and twist; screw bulbs turn.
+- **Puncture:** take the wheel off, lever the tyre off, find the hole (water bubbles help), patch it or fit a new tube, then pump to the pressure printed on the tyre.
+- **Washing and ironing:** read the care label first. It tells you the temperature for the wash and the iron.
+- **Cleaning:** follow the instructions on the product's label, wear gloves if it says so, and keep the room aired.
+- Our [Chef](chef.html) and [Cyclist](cyclist.html) guides go further on cooking and bikes.
+!play uk-sa-ski-home
+@show
+- Learn each skill from a parent, carer or leader, then do it yourself while they watch.
+- Use each skill for real at least once, and tell your leader which five you chose.
+!never change a bulb with the power on, or stand on a chair or anything wobbly to reach one.
+@src Home Group: how to change a standard lightbulb | https://www.homegroup.org.uk/manage-my-home/renters/maintenance-and-repairs/diy-and-how-to-guides/how-to-change-a-standard-lightbulb
+@src Bikeability: top tips for repairing a puncture | https://www.bikeability.org.uk/blog/top-tips-repairing-a-puncture/
+
+@section 5 | Solve problems | Three activities that make you think.
+
+@item 5 | Three problem-solving activities
+@todo take part in at least three activities that need a range of problem-solving skills.
+Good examples: an incident hike, an escape-room style challenge, a pioneering build, a navigation exercise, a code-breaking game or a team task where the rules keep changing.
+- **Understand the problem** before you rush in. What is the goal, and what are the rules?
+- **Share ideas**, then pick one and try it.
+- **Check and change.** If it doesn't work, work out why and try again.
+- Afterwards, talk about what worked.
+@show
+- Take part in three problem-solving activities at Scouts, camp or elsewhere, and tell your leader what each one was and what you learned.
+@src Scouts: Skills Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/skills/

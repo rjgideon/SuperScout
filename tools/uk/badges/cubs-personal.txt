@@ -1,0 +1,34 @@
+@badge cubs-personal | Personal | Take on two personal challenges: one you choose and one your leader chooses.
+@uksection cubs
+@award challenge
+@icon <path d="M5 21V4M5 4h11l-2 4 2 4H5"/>
+@version Follows the Cubs Personal page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Two personal challenges you agree with your leader.
+@official https://www.scouts.org.uk/cubs/awards/personal/
+@grownup Your Cub does two personal challenges agreed with a leader. Your Cub chooses one and the leader chooses the other. They should be hard for your Cub but possible with some effort, and can be about home, school or Cubs. The leaders decide when they're done.
+@grownup Challenges at home, like feeding a pet or brushing teeth, need your help to check. Tell the leaders how it went.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Two personal challenges | One you choose, one your leader chooses.
+
+@item 1 | Agree your challenges
+@todo agree two personal challenges with your leader. You choose one, and your leader chooses the other.
+- A good challenge is something you find hard, but can do if you try and keep going.
+- It can be about any part of your life: home, school or Cubs.
+- Pick something that matters to you. You don't have to use a list.
+!play uk-cb-pers-good
+@show
+- Talk to your leader and agree both challenges.
+@src Scouts: Cubs Personal award | https://www.scouts.org.uk/cubs/awards/personal/
+
+@item 2 | Complete your challenges
+@todo do both challenges, then tell your leader how it went.
+- Some examples from the official page: look after a new Cub for half a term, bring the right kit to Cubs every week for a term, brush your teeth twice a day for two weeks, try all the food on Cub camp, feed your pet every morning for a week, or try something new that makes you a bit nervous.
+!play uk-cb-pers-where
+!play uk-cb-pers-steps
+@show
+- Do both challenges for as long as you agreed.
+- Tell your leader what was hard, and how you kept going.
+@src Scouts: Cubs Personal award | https://www.scouts.org.uk/cubs/awards/personal/

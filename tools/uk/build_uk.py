@@ -184,7 +184,7 @@ def guide(r, prev, nxt):
     ex = EXTRA.get(r['key'], {})
     sec = SEC[ex.get('uksection', 'scouts')]
     if sec[0] in YOUNG:
-        page = page.replace(' Merit Badge Study Guide | ', ' %s Badge Study Guide | ' % sec[1], 1)
+        page = page.replace(' Merit Badge Study Guide | ', ' %s %s Study Guide | ' % (sec[1], 'Award' if ex.get('award') else 'Badge'), 1)
         page = page.replace('merit badge in Scouts BSA', 'activity badge for %s (ages %s) in the UK' % (sec[1], sec[2]), 1)
         page = page.replace('<a href="index.html#badges">Merit badges</a>', '<a href="%s">%s</a>' % (sec[3], sec[1]), 1)
         page = page.replace('<a class="btn btn-outline btn-small" href="index.html#badges">All merit badges</a>', '<a class="btn btn-outline btn-small" href="%s">All %s badges</a>' % (sec[3], sec[1]), 1)
@@ -197,12 +197,15 @@ def guide(r, prev, nxt):
                             'Always work from the official badge page on scouts.org.uk, and with the %s leaders, who decide when each part is done.' % sec[1])
     if ex.get('staged'):
         page = page.replace(' Merit Badge Study Guide | ', ' Staged Badge Study Guide | ', 1)
+    if ex.get('award'):
+        page = page.replace(' Merit Badge Study Guide | ', ' Award Study Guide | ', 1)
+        page = page.replace('merit badge in Scouts BSA', 'award for %s (ages %s) in the UK' % (sec[1], sec[2]), 1)
     if ex.get('staged'):
         page = page.replace('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>' % r['official'],
                             '<span class="tag tag-eagle">Staged badge: stages %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official badge page</a>' % (ex['staged'], r['official']))
     else:
         page = page.replace('<a class="btn btn-outline btn-small" href="%s">Official requirements</a>' % r['official'],
-                            '<span class="tag tag-plain">%s activity badge</span>\n<a class="btn btn-outline btn-small" href="%s">Official badge page</a>' % (sec[1], r['official']))
+                            '<span class="tag tag-plain">%s %s</span>\n<a class="btn btn-outline btn-small" href="%s">Official %s page</a>' % (sec[1], {'challenge': 'challenge award', 'top': 'top award'}.get(ex.get('award'), 'activity badge'), r['official'], 'award' if ex.get('award') else 'badge'))
     return page
 
 
@@ -218,6 +221,10 @@ def parse(path):
             extra['uksection'] = ln.split(' ', 1)[1].strip()
             if extra['uksection'] not in SEC:
                 sys.exit('%s: @uksection must be one of %s' % (path, ', '.join(SEC)))
+        elif ln.startswith('@award '):
+            extra['award'] = ln.split(' ', 1)[1].strip()
+            if extra['award'] not in ('challenge', 'top'):
+                sys.exit('%s: @award is challenge or top' % path)
         elif ln.startswith('@grownup '):
             extra.setdefault('grownup', []).append(ln.split(' ', 1)[1].strip())
         else:
@@ -262,6 +269,9 @@ def activities(badges):
 
 def card(r):
     c = B.card(r)
+    aw = EXTRA[r['key']].get('award')
+    if aw:
+        c = c.replace('<div class="tags">', '<div class="tags"><span class="tag tag-eagle">%s</span>' % ('Top award' if aw == 'top' else 'Challenge award'), 1)
     st = EXTRA[r['key']].get('staged')
     if st:
         c = c.replace('<div class="tags">', '<div class="tags"><span class="tag tag-eagle">Staged %s</span>' % st, 1)
@@ -280,7 +290,9 @@ SECTION_TEXT = {
 
 def section_page(sec, badges, staged):
     key, name, ages, page, one, group, official = sec
-    mine = [r for r in badges if r['sec'] == key]
+    allmine = [r for r in badges if r['sec'] == key]
+    mine = [r for r in allmine if not EXTRA[r['key']].get('award')]
+    awards = [r for r in allmine if EXTRA[r['key']].get('award')]
     kid, adult = SECTION_TEXT[key]
     o = [head('%s badges (ages %s) | %s' % (name, ages, SITE), 'Unofficial, plain-language study guides for UK %s badges, ages %s, with picture games.' % (name, ages), '', 'badges').replace('<body>', '<body class="young">', 1)]
     o.append('<main id="main">\n<div class="guide-head"><div class="wrap">\n<p class="crumbs"><a href="index.html">Home</a> <span aria-hidden="true">›</span> %s</p>' % name)
@@ -292,6 +304,8 @@ def section_page(sec, badges, staged):
         o.append('<div class="grid">\n%s\n</div>' % '\n'.join(card(r) for r in mine))
     else:
         o.append('<p>Guides for %s are on the way.</p>' % name)
+    if awards:
+        o.append('<h2 id="awards">%s awards</h2>\n<p class="sub">Challenge awards come from the things a %s does over time with the %s. Earning them, plus some activity badges, leads to the top award.</p>\n<div class="grid">\n%s\n</div>' % (name, one, group, '\n'.join(card(r) for r in sorted(awards, key=lambda r: (EXTRA[r['key']]['award'] != 'top', r['title'])))))
     if staged:
         o.append('<h2 id="staged">Staged badges</h2>\n<p class="sub">Staged badges run across every section, so a %s can earn the same badge as a Scout, starting at stage 1. These guides are written for older Scouts, so read them with your %s. Pick the stage that fits, not the section.</p>\n<ul class="staged-list">%s</ul>' % (
             one, one, ''.join('<li><a href="%s">%s</a> <span class="tag tag-eagle">stages %s</span></li>' % (r['file'], r['title'], EXTRA[r['key']]['staged']) for r in staged)))
@@ -304,6 +318,7 @@ def sections_block(badges):
     out = []
     for sec in SECTIONS:
         n = len([r for r in badges if r['sec'] == sec[0]])
+        n = len([r for r in badges if r['sec'] == sec[0] and not EXTRA[r['key']].get('award')])
         out.append('<a class="sec-card sec-%s" href="%s"><span class="sec-name">%s</span><span class="sec-ages">ages %s</span><span class="sec-n">%s</span></a>' % (
             sec[0], sec[3], sec[1], sec[2], '%d guides' % n if n else 'coming soon'))
     return '\n'.join(out)
@@ -327,7 +342,8 @@ def main():
             open(path, 'w', encoding='utf-8').write(relink(page))
             print('uk/%-36s %3d items %3d activities %3d sources' % (r['file'], r['n'], len(r['used']), len({x[1] for s in r['sections'] for it in s['items'] for x in it['src']} | {x[1] for x in r['sources']})))
     total = len({g for r in badges for g in r['used']})
-    scouts = [r for r in badges if r['sec'] == 'scouts']
+    scouts = [r for r in badges if r['sec'] == 'scouts' and not EXTRA[r['key']].get('award')]
+    sawards = sorted([r for r in badges if r['sec'] == 'scouts' and EXTRA[r['key']].get('award')], key=lambda r: (EXTRA[r['key']]['award'] != 'top', r['title']))
     staged = [r for r in badges if EXTRA[r['key']].get('staged')]
     for sec in SECTIONS:
         if sec[0] in YOUNG:
@@ -338,7 +354,8 @@ def main():
     t = open(os.path.join(TOOLS_UK, 'index.html'), encoding='utf-8').read()
     for k, v in {'HEAD': head('Super Scout Study Guides UK', 'Unofficial, plain-language study guides for UK Scouts badges, from Squirrels to Scouts, with hands-on activities.', home=True),
                  'FOOT': foot(home=True), 'BADGES': '\n'.join(card(r) for r in scouts), 'CHIPS': chips, 'NACT': str(total), 'NGUIDES': str(len(scouts)),
-                 'NALL': str(len(badges)), 'SECTIONS': sections_block(badges)}.items():
+                 'NALL': str(len(badges)), 'SECTIONS': sections_block(badges),
+                 'AWARDS': ('<section id="awards" class="section band"><div class="wrap">\n<h2>Scouts awards <span class="ages">ages 10\u00bd to 14</span></h2>\n<p class="sub">Challenge awards, and the Chief Scout\'s Gold Award they lead to.</p>\n<div class="grid">\n%s\n</div>\n</div></section>' % '\n'.join(card(r) for r in sawards)) if sawards else ''}.items():
         t = t.replace('{{%s}}' % k, v)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(relink(t))
     open(os.path.join(out, 'activities.html'), 'w', encoding='utf-8').write(relink(localise(activities(badges), 'uk/activities.html')))

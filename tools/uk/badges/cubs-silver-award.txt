@@ -1,0 +1,55 @@
+@badge cubs-silver-award | Chief Scout's Silver Award | The top award for Cubs: all seven challenge awards and six badges you choose.
+@uksection cubs
+@award top
+@icon <path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="5.5"/><path d="M12 11.8l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z"/>
+@version Follows the Cubs Chief Scout's Silver Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Seven challenge awards and six badges of your choice.
+@official https://www.scouts.org.uk/top-awards/chief-scout-s-silver-award/
+@grownup The Chief Scout's Silver Award is the top award in Cubs. It asks for all seven Cub challenge awards and any six activity or staged activity badges. The leaders decide when each part is done.
+@grownup The official page says Cubs should take charge of their own award: choosing goals and suggesting what to do next. If a Cub moves on to Scouts before finishing, the rest can be finished in their first term in the Scout Troop.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your child.
+
+@section 1 | Seven challenge awards | Do all seven.
+
+@item 1 | Earn every challenge award
+@todo earn all seven Cub challenge awards.
+- [Our World](cubs-our-world.html) and [Our Skills](cubs-our-skills.html)
+- [Our Outdoors](cubs-our-outdoors.html) and [Our Adventure](cubs-our-adventure.html)
+- [Teamwork](cubs-teamwork.html) and [Team Leader](cubs-team-leader.html)
+- [Personal](cubs-personal.html)
+Most of these come from what you do with your Pack over time: meetings, trips, camps and helping others.
+!play uk-cb-silver-which
+@show
+- Take part in Pack meetings, days out and nights away.
+- Check with your leader which challenge awards are done and which are left.
+@src Scouts: Chief Scout's Silver Award | https://www.scouts.org.uk/top-awards/chief-scout-s-silver-award/
+
+@section 2 | Six badges | You choose them.
+
+@item 2 | Earn six badges
+@todo earn any six activity badges or staged activity badges.
+- You choose which ones.
+- They can be badges you work on at Pack meetings, or ones you do outside meetings.
+- Staged activity badges, like Swimmer or Nights Away, count too.
+- See all our Cub badge guides on the [Cubs page](cubs.html), like [Chef](cubs-chef.html), [Cyclist](cubs-cyclist.html) or [Naturalist](cubs-naturalist.html).
+!play uk-cb-silver-count
+@show
+- Choose six badges with your leader and a parent or carer.
+- Do each one, and show your leader what you did.
+@src Scouts: Chief Scout's Silver Award | https://www.scouts.org.uk/top-awards/chief-scout-s-silver-award/
+
+@section 3 | Take charge of it | Your award, your plan.
+
+@item 3 | Plan your Silver Award
+@todo make a plan with your leader and keep it going.
+- The official page says Cubs should take charge: pick your own goals and suggest what to do next.
+- Look at what you have done, then choose your next challenge or badge.
+- Not finished when you move on to Scouts? You can finish in your first term in the Troop.
+- You can wear the award on your Scout uniform until you earn the Chief Scout's Gold Award.
+!play uk-cb-silver-plan
+@show
+- Make a list of the seven challenge awards and your six badges, and tick what's done.
+- Tell your leader one goal you want to do next, and an idea for the Pack to try.
+@src Scouts: Chief Scout's Silver Award | https://www.scouts.org.uk/top-awards/chief-scout-s-silver-award/

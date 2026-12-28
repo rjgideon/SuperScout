@@ -6,11 +6,11 @@
     bins: [{ id: 'busy', label: '⚡ Lively and busy' }, { id: 'calm', label: '🌙 Calm and quiet' }],
     cards: [
       { t: '<span class="pic">⚽</span>Team game', bin: 'busy', why: 'Team games are lively fun with friends.' },
-      { t: '<span class="pic">🏃</span>Running race', bin: 'busy', why: 'Running gets you moving.' },
+      { t: '<span class="pic">👟</span>Running race', bin: 'busy', why: 'Running gets you moving.' },
       { t: '<span class="pic">🧩</span>Jigsaw puzzle', bin: 'calm', why: 'Puzzles help you concentrate quietly.' },
       { t: '<span class="pic">📖</span>Story time', bin: 'calm', why: 'Listening to a story can help you relax.' },
       { t: '<span class="pic">🖍️</span>Colouring', bin: 'calm', why: 'Colouring is calm and quiet.' },
-      { t: '<span class="pic">💃</span>Dancing to music', bin: 'busy', why: 'Dancing is lively and fun.' }
+      { t: '<span class="pic">🎵</span>Dancing to music', bin: 'busy', why: 'Dancing is lively and fun.' }
     ]
   }));
 

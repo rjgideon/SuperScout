@@ -1,0 +1,64 @@
+@badge cubs-our-adventure | Our Adventure | Try adventurous activities, have fun outdoors, go on a hike and pack your own bag.
+@uksection cubs
+@award challenge
+@icon <path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/>
+@version Follows the Cubs Our Adventure page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Adventurous activities, outdoor fun, a hike and packing your bag.
+@official https://www.scouts.org.uk/cubs/awards/our-adventure/
+@grownup This challenge award has four parts: two adventurous activities (at least one new), six other outdoor activities (at least two new), a hike or trail of about 1 to 2 hours, and getting ready by packing their own bag. The leaders decide when each part is done.
+@grownup Adventurous activities such as caving, abseiling or rafting are run by leaders or instructors with the right permits. Water games and fire lighting are always supervised. Let the leaders know about medical needs and anything that worries your Cub.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Adventurous activities | Two, and at least one is new to you.
+
+@item 1 | Two adventurous activities
+@todo take part in two different adventurous activities. At least one must be new to you.
+- Ideas from the official page: crate stacking, caving, abseiling, grass sledging, bouldering, rafting, bell boating, fencing, zorbing.
+- Listen to the instructor, wear the kit they give you, and say if you're scared. Trying is what counts.
+!play uk-cb-oadv-which
+@show
+- Take part in both activities with your Pack, and listen to the safety talk first.
+- Tell your leader which one was new to you.
+@src Scouts: Cubs Our Adventure award | https://www.scouts.org.uk/cubs/awards/our-adventure/
+
+@section 2 | Outdoor activities | Six more, and at least two are new to you.
+
+@item 2 | Six other outdoor activities
+@todo take part in six other outdoor activities. At least two must be new to you.
+- Ideas from the official page: flying a kite you made, making and lighting a fire, a sensory trail, making and flying a hot air balloon, making a ballista, water games, an obstacle course, tracking, making a mini raft.
+- Keep a list of the six, and mark which ones are new.
+@show
+- Do the six activities with your Pack over time.
+- Show your leader your list.
+!never light a fire unless a leader is showing you and is right beside you.
+@src Scouts: Cubs Our Adventure award | https://www.scouts.org.uk/cubs/awards/our-adventure/
+
+@section 3 | Hike or trail | About 1 to 2 hours.
+
+@item 3 | Go on a hike or follow a trail
+@todo go on a hike or follow a trail, walking for about 1 to 2 hours if you can.
+- Follow the Countryside Code: stick to paths, leave gates as you find them, take your litter home.
+- Stay with your group and the leaders.
+@show
+- Walk the hike or trail with your Pack.
+- Tell your leader where you went and one thing you saw.
+@src Scouts: Cubs Our Adventure award | https://www.scouts.org.uk/cubs/awards/our-adventure/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 4 | Get ready | Know what you need and pack it yourself.
+
+@item 4 | Prepare and pack your own bag
+@todo find out what to wear and bring for your activities and hikes, then pack your own bag.
+- For a day out walking: a waterproof jacket, a spare jumper, a drinks bottle and snacks in a small rucksack.
+- Wear trousers or leggings, not jeans. Jeans get heavy and cold when wet.
+- Hot day: sun hat and sun cream. Cold day: hat and gloves.
+- Know what's in your bag, so you can find it.
+!play uk-cb-oadv-bag
+!play uk-cb-oadv-ready
+@show
+- Pack your own bag from a kit list before a hike or activity.
+- At the start, show your leader you know what's in it.
+@src Scouts: advice for writing a kit list | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
+@src Scouts: Cubs Our Adventure award | https://www.scouts.org.uk/cubs/awards/our-adventure/

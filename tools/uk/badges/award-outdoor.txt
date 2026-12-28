@@ -1,0 +1,173 @@
+@badge award-outdoor | Outdoor Challenge Award | Eight nights away, four of them camping, and the camp skills that go with them: tents, a well-run site, fires and stoves, tools, hygiene and the Countryside Code.
+@uksection scouts
+@award challenge
+@icon <path d="M2.5 20.5L9 9l6.5 11.5zM9 9v11.5"/><path d="M19 20.5v-4M19 16.5l-3-5h6z"/>
+@version Follows the Scouts Outdoor Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Eight nights away, a well-run camp, fires and stoves, tools and the Countryside Code.
+@official https://www.scouts.org.uk/scouts/awards/outdoor/
+@notice **This award happens at camp, not on a screen.** Follow your leaders, the site's rules and your leader's nights away permit. Fires, tools and stoves are always used with a leader there.
+@intro **Eleven parts, most of them done at camp.** While you're away, you work with other Scouts on the other parts. A couple of good camps can cover a lot, so plan ahead with your leader.
+@intro **Much of this overlaps with other guides.** See [Nights Away](nights-away.html) for counting nights, [Camper](camper.html) for pitches, food and fire cooking, [Pioneer](pioneer.html) for knots and lashings, [Forester](forester.html) for tools and woodland, [Survival Skills](survival-skills.html) for shelters, and [Emergency Aid](emergency-aid.html) for first aid.
+@intro **The official page says the requirements can be adapted** to suit each young person, with a similar level of challenge for everyone. Talk with your leader if any part is harder for you.
+
+@section 1 | Eight nights away | Four of them camping.
+
+@item 1 | At least eight nights away as a Scout
+@todo take an active part in at least eight nights away as a Scout. Four of them must be camping.
+- Count nights, not days: Friday to Sunday is 2 nights.
+- The other four can be in a hut, hostel or other building.
+- Keep a list: date, place, where you slept. It helps for [Nights Away](nights-away.html) too.
+@show
+- Spend eight nights away with your Troop, four in a tent, and show your list to your leader.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 2 | Pitch and strike | With others.
+
+@item 2 | Pitch and strike your tent
+@todo with others, pitch your tent and take it down again.
+- Pick flat, clear ground, never gravel, and not under big trees.
+- Peg the corners, put up the poles and flysheet, then the guy lines.
+- Strike it, shake it out, count the pegs and pack it dry if you can.
+Our [Camper](camper.html) guide has the full steps.
+@show
+- Pitch and strike your tent with your tent-mates at camp, and show your leader it's tight and well pegged.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 3 | Set up a good site | Lead, or help lead, a group.
+
+@item 3 | A well-organised campsite
+@todo lead or help lead a group of Scouts as they set up a well-organised site, with sleeping tents, food and kit stores, a fire or stove, a kitchen and an eating area.
+- Sleeping tents together, with space between them.
+- Kitchen, fire or stove well away from the sleeping tents, near water.
+- Food store off the ground, in the shade, covered.
+- Kit store dry and tidy, with tools stored safely.
+- An eating area that's easy to clean.
+!play uk-sa-out-site
+@show
+- With a group of Scouts, lay out and set up your patrol's site at camp, with you leading or helping to lead. Walk your leader round it and explain why each part is where it is.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 4 | Fire or stove | Cook a meal and serve it safely.
+
+@item 4 | Light a fire or set up a stove, then cook
+@todo prepare and light an open fire, or set up a suitable stove, and use it to prepare, cook and serve a meal safely.
+- Fires only where the site allows and your leader agrees. Clear ground or a fire tray, and water or a bucket of sand close by.
+- Build up from tinder to kindling to fuel. Use natural tinder and matches or a fire steel.
+!never use petrol, paraffin, meths, lighter fluid or any other fuel to light or liven up a fire, and never use petroleum jelly as a firelighter.
+- Stoves on flat, stable ground, in the open air or a well-ventilated shelter, never in a tent or where people sleep.
+- Wash hands, keep raw meat apart and cook it right through.
+- Put the fire out fully with water until it stops hissing, and leave no trace.
+@show
+- With your leader there, light a fire or set up a stove, cook a meal for your patrol and serve it safely, then put it out or pack it away.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+
+@section 5 | The Countryside Code | Respect, protect, enjoy.
+
+@item 5 | Understand the three points and act on them
+@todo understand the three main points of the Countryside Code, and show what you do to follow it.
+|Point|What it means for you|
+|Respect everyone|Be considerate to others, leave gates as you find them, stay on marked paths|
+|Protect the environment|Take your litter home, only have fires or barbecues where signs allow, don't disturb wildlife|
+|Enjoy the outdoors|Check your route, the weather and local conditions, plan ahead, and tell someone where you're going|
+!play uk-sa-out-code
+@show
+- On a walk or at camp, show your leader how you follow each of the three points: a gate left as you found it, litter taken home, a route checked before you set off.
+@src GOV.UK: The Countryside Code, advice for countryside visitors | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 6 | Hygiene | Why it matters, and what you do.
+
+@item 6 | Personal and campsite hygiene
+@todo find out why personal and campsite hygiene matter, and explain what you should do.
+- Wash your hands with soap after the toilet and before touching food.
+- Keep raw meat sealed and away from food that won't be cooked.
+- Wash up in hot, soapy water and let dishes dry on a rack.
+- Keep toilets and the kitchen well apart, and bins closed.
+- Change into dry clothes and look after your feet.
+Germs spread fast at camp, where lots of people share food and toilets. A tummy bug can spread through a whole camp.
+@show
+- At camp, follow good hygiene every day and explain to your leader what you do and why.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 7 | Pioneering | A project or gadget with knots you know.
+
+@item 7 | Build a simple pioneering project or camp gadget
+@todo using knots you've learned, build a simple pioneering project, object or camp gadget.
+Ideas: a pot stand, a washing-up rack, a flagpole, a shoe rack, a camp gate or a tripod.
+- Use knots and lashings you know, like a clove hitch and a square lashing. Our [Pioneer](pioneer.html) guide teaches them.
+- Check each lashing is tight before you load it.
+- Take it down and coil the ropes before you leave.
+@show
+- Build your gadget at camp with your patrol, use it, then take it down. Show your leader the knots you used.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 8 | Know the site, leave it as you found it | Explore, respect, tidy.
+
+@item 8 | Explore the camp's environment
+@todo explore the area around your camp so you know where everything is. Respect the environment, and leave the site as you found it at the end.
+- Find the water tap, toilets, first aid point, fire point, bins and the boundary of the site.
+- Look for wildlife, trees and plants, and anything to keep away from, like a stream or a road.
+- At the end: litter sweep in a line, fill in any fire site, put back turf, and leave nothing behind.
+@show
+- On arrival, walk round with your patrol and find the key places, then at the end help leave the site as you found it.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 9 | Accidents and incidents | What can happen, and how you'd deal with it.
+
+@item 9 | Outdoor accidents and incidents
+@todo find out what accidents and incidents can happen outdoors or at camp, and show how you'd deal with them.
+Common ones: cuts from tools, burns from fires and stoves, trips over guy lines, getting too cold or wet, stings, someone getting lost.
+- Make the area safe first, then help.
+- Tell a leader straight away.
+- Give first aid you've been trained in. Our [Emergency Aid](emergency-aid.html) guide covers cuts, burns and more.
+!911 if someone is badly hurt, can't breathe properly or won't wake up.
+@show
+- Show your leader how you'd deal with two or three likely incidents, such as a small cut, a minor burn or someone who's very cold.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+
+@section 10 | Axe, saw or knife | Choose any or all.
+
+@item 10 | Use an axe, saw or knife safely
+@todo show how to use an axe, saw or knife safely. You can choose one, two or all three.
+## Knife
+- Cut away from yourself and others, in a clear space.
+- Keep your holding hand out of the line the blade will travel.
+- Don't rest the wood on a rock.
+- Pass it slowly, or sheath it first. Sheath it when you're not using it.
+## Axe and saw
+- Boots, not trainers. No scarves, lanyards or loose clothes, and tie back long hair.
+- A tool that suits your size and the job. Never use a blunt or damaged one.
+- Keep a mask (guard) on blades when not in use. Never stick an axe head in the ground.
+- Store them dry, never out overnight.
+!play uk-sa-out-tools
+!never use an axe, saw or knife without a leader there, or point a blade at anyone.
+@show
+- With your leader beside you, use your chosen tool on a real task (whittling, cutting firewood), then clean, mask and store it.
+@src Scouts: tips for safe knife use | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/scout-knife-safety-guidance/some-additional-tips-for-safe-knife-use
+@src Scouts: axe and saw safety guidelines | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/safe-camping-residentials-and-outdoor-skills/using-axe-and-saws-safely/safety-guidelines/
+@src Scouts: axe and saw good practice | https://www.scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-axe-and-saws-safely/good-practice/
+
+@section 11 | Four more tasks | Choose at least four from ten.
+
+@item 11 | Complete at least four of these
+@todo complete at least four tasks from this list.
+1. About an hour of service to the campsite.
+2. Take part in a wide game.
+3. Take part in a campfire or other entertainment.
+4. With others, complete a two-hour activity or project.
+5. Plan a balanced menu for a short camp.
+6. Lead the cooking of a meal for the group.
+7. Show how to pack a rucksack properly, with the right kit for the camp or event.
+8. Cook a backwoods meal with the group.
+9. Build a bivouac and sleep in it.
+10. Show that you know the safety rules for lamps and stoves.
+- Some are easy to pick up at a normal camp, like a wide game and a campfire.
+- Our [Camper](camper.html) guide helps with menus, and [Survival Skills](survival-skills.html) with shelters.
+- For lamps and stoves: never use them inside a tent, keep them on flat ground, and use them only with plenty of fresh air.
+!play uk-sa-out-pick
+@show
+- Do at least four of the tasks at camp and tell your leader which ones, so they can agree they count.
+@src Scouts: Outdoor Challenge Award | https://www.scouts.org.uk/scouts/awards/outdoor/
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide

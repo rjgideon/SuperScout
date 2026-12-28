@@ -1,0 +1,36 @@
+@badge squirrels-acorn-award | Chief Scout's Acorn Award | The top award for Squirrels: all four challenge awards and two activity badges you choose.
+@uksection squirrels
+@award top
+@icon <path d="M6 10c0-3 3-5 6-5s6 2 6 5z"/><path d="M7 10c0 5 2 9 5 9s5-4 5-9"/><path d="M12 5V2"/>
+@version Follows the Squirrels Chief Scout's Acorn Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Four challenge awards and two activity badges of your choice.
+@official https://www.scouts.org.uk/top-awards/chief-scout-s-acorn-award/
+@grownup The Chief Scout's Acorn Award is the highest award a Squirrel can earn. It asks for all four Squirrel challenge awards and any two activity badges. The leaders decide when each part is done.
+@grownup It builds up over time in the Drey, so there is no rush. If your Squirrel moves up to Beavers before finishing, the official page says the rest can be finished in their first term in the Beaver Colony.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your child.
+
+@section 1 | Four challenge awards | Do all four.
+
+@item 1 | Earn every challenge award
+@todo earn all four Squirrel challenge awards.
+- [All About Me](squirrels-all-about-me.html) and [All Around Us](squirrels-all-around-us.html)
+- [All Together](squirrels-all-together.html) and [All About Adventure](squirrels-all-about-adventure.html)
+!play uk-sq-acorn-which
+@show
+- Take part in Drey meetings and trips over time.
+- Ask your leader which challenge awards you have done and which are left.
+@src Scouts: Chief Scout's Acorn Award | https://www.scouts.org.uk/top-awards/chief-scout-s-acorn-award/
+
+@section 2 | Two badges | You choose them.
+
+@item 2 | Earn two activity badges
+@todo earn any two activity badges.
+- You pick which ones. Pick things you enjoy!
+- See our Squirrel badge guides on the [Squirrels page](squirrels.html), like [Super Chef](squirrels-super-chef.html) or [Go Wild](squirrels-go-wild.html).
+!play uk-sq-acorn-count
+@show
+- Choose two badges with a grown-up and your leader.
+- Do each one, and show your leader what you did.
+@src Scouts: Chief Scout's Acorn Award | https://www.scouts.org.uk/top-awards/chief-scout-s-acorn-award/

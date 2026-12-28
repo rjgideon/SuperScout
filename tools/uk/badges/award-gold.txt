@@ -1,0 +1,65 @@
+@badge award-gold | Chief Scout's Gold Award | The top award in Scouts: all nine challenge awards plus six activity or staged activity badges of your choice.
+@uksection scouts
+@award top
+@icon <path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="5.5"/><path d="M12 11.8l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3zM4 15h1.5M18.5 15H20"/>
+@version Follows the Scouts Chief Scout's Gold Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Nine challenge awards and six badges you choose.
+@official https://www.scouts.org.uk/top-awards/chief-scout-s-gold-award/
+@intro **What it asks, in short:** complete all nine Scouts challenge awards, and earn any six activity or staged activity badges. That's it: no extra project on top.
+@intro **It takes time.** Most challenge awards come from what you do with your Troop over months: camps, expeditions, leading a Patrol, helping your community. Start a checklist early and keep it up to date with your leader.
+@intro **Moving on before you finish?** The official page says anything left can be finished in your first term in the Explorer Unit. Until you earn the Gold Award, you can keep wearing your Chief Scout's Silver Award on your uniform.
+@intro **Everyone can earn it.** The official page says the requirements can be adapted to suit each young person's abilities. If something won't work for you, talk to your leader.
+
+@section 1 | The nine challenge awards | All nine are needed.
+
+@item 1 | Complete all nine challenge awards
+@todo complete every Scouts challenge award.
+| Challenge award | Our guide |
+| --- | --- |
+| World | [World Challenge Award](award-world.html) |
+| Skills | [Skills Challenge Award](award-skills.html) |
+| Creative | [Creative Challenge Award](award-creative.html) |
+| Outdoors | [Outdoors Challenge Award](award-outdoor.html) |
+| Adventure | [Adventure Challenge Award](award-adventure.html) |
+| Expedition | [Expedition Challenge Award](award-expedition.html) |
+| Teamwork | [Teamwork Challenge Award](award-teamwork.html) |
+| Team Leader | [Team Leader Challenge Award](award-team-leader.html) |
+| Personal | [Personal Challenge Award](award-personal.html) |
+- Read each guide early. Some parts, like expeditions and nights away, need planning months ahead.
+!play uk-sa-gold-which
+@show
+- Go through the nine challenge awards with your leader and mark each one done, in progress or not started.
+- For each one in progress, agree the next thing you will do and when.
+@src Scouts: Chief Scout's Gold Award | https://www.scouts.org.uk/top-awards/chief-scout-s-gold-award/
+
+@section 2 | Six badges of your choice | Activity or staged activity badges.
+
+@item 2 | Earn six activity or staged activity badges
+@todo earn any six activity badges or staged activity badges.
+- You choose them. They can be badges you earn outside Troop meetings or through your normal programme.
+- Staged activity badges count, such as [Nights Away](nights-away.html), [Hikes Away](hikes-away.html), [Navigator](navigator.html), [Swimmer](swimmer.html) or [Emergency Aid](emergency-aid.html).
+- Activity badges like [Camper](camper.html), [Chef](chef.html), [Hill Walker](hill-walker.html) or [Cyclist](cyclist.html) count too.
+- See every guide we have in the [activity badges list](index.html#badges).
+!play uk-sa-gold-count
+@show
+- Pick six badges with your leader, ideally ones that fit what your Troop is already doing.
+- Complete each one and have your leader sign it off.
+@src Scouts: Chief Scout's Gold Award | https://www.scouts.org.uk/top-awards/chief-scout-s-gold-award/
+
+@section 3 | Plan it | Run it like a project.
+
+@item 3 | Make and keep a Gold Award plan
+@todo plan your route to the Gold Award and review it with your leader.
+1. List the nine challenge awards and six badge slots.
+2. Mark what you have finished already.
+3. Look at the Troop programme and camps coming up, and see which parts they cover.
+4. Choose your six badges so they fit around those.
+5. Set a next step for each unfinished part, with a rough date.
+6. Review with your leader every term.
+!play uk-sa-gold-plan
+@show
+- Write your plan (paper or a notes app) and show it to your leader.
+- Review it each term and update what's done.
+@src Scouts: Chief Scout's Gold Award | https://www.scouts.org.uk/top-awards/chief-scout-s-gold-award/

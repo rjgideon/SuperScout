@@ -1,0 +1,61 @@
+@badge cubs-teamwork | Teamwork | Play team games, help your team, learn about teams and have your say in the Pack.
+@uksection cubs
+@award challenge
+@icon <circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-4 2.5-6 5-6s5 2 5 6M11 20c0-4 2.5-6 5-6s5 2 5 6"/>
+@version Follows the Cubs Teamwork page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Team games, being a good team player and having your say.
+@official https://www.scouts.org.uk/cubs/awards/teamwork/
+@grownup This challenge award is done over at least three months. It has five parts: six team games, showing how they helped their team, two kinds of team and their roles, two team-building activities, and two Pack forums where they say something helpful. The leaders decide when each part is done.
+@grownup Most of it happens at normal Pack meetings. You can help by talking at home about teams your Cub knows, like a sports club, a band or the people at school.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Team games | Over at least three months.
+
+@item 1 | Six team games
+@todo take part in at least six different team games with other Cubs.
+- Keep a list so you know when you've reached six.
+@show
+- Play the games at Pack meetings or camp, and tell your leader which six you played.
+@src Scouts: Cubs Teamwork award | https://www.scouts.org.uk/cubs/awards/teamwork/
+
+@item 2 | Be a good team player
+@todo show your leaders what you did to help your team, and how you were a good team player.
+- Good team players listen, take turns, share ideas, cheer others on, and are kind when the team loses.
+!play uk-cb-twork-player
+@show
+- Tell or show your leaders one time you helped your team, and what you did.
+@src Scouts: Cubs Teamwork award | https://www.scouts.org.uk/cubs/awards/teamwork/
+
+@section 2 | All kinds of teams | Teams are everywhere.
+
+@item 3 | Two types of team
+@todo give examples of two different types of team, and the roles in those teams.
+- A sports team has a captain, a goalkeeper and players.
+- A kitchen has a head chef, cooks and washers-up.
+- Your Pack has Sixers, Seconds, Cubs and leaders.
+!play uk-cb-twork-roles
+@show
+- Tell your leader about two teams and what the people in them do.
+@src Scouts: Cubs Teamwork award | https://www.scouts.org.uk/cubs/awards/teamwork/
+
+@section 3 | Building a team | Working together to do something hard.
+
+@item 4 | Two team-building activities
+@todo complete at least two team-building activities with other Cubs.
+- These are challenges a team can only do by working together, like getting everyone across a pretend river.
+@show
+- Take part in two challenges with your Six or Pack.
+- Say what your team did well.
+@src Scouts: Cubs Teamwork award | https://www.scouts.org.uk/cubs/awards/teamwork/
+
+@item 5 | Have your say
+@todo take part in at least two Pack forums, or something like them, and say something that will help your Pack.
+- A Pack forum is a time when Cubs talk about what the Pack does, and help decide what happens next.
+- Listen to others, wait your turn and share your idea.
+!play uk-cb-twork-forum
+@show
+- Join two forums or Pack meetings where Cubs get a say.
+- Share one idea that would make the Pack better.
+@src Scouts: Cubs Teamwork award | https://www.scouts.org.uk/cubs/awards/teamwork/

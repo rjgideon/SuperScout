@@ -1,0 +1,92 @@
+@badge award-creative | Creative Challenge Award | Try four creative activities, get good at one, make something that promotes Scouts, build a model, create safely online and perform.
+@uksection scouts
+@award challenge
+@icon <path d="M4.5 20.5c3 0 4.5-1.6 4.5-3.6s-1.7-3.2-3.2-1.8-1.3 3.4-1.3 5.4z"/><path d="M8.6 15.4L19 5l1 1L9.6 16.4"/>
+@version Follows the Scouts Creative Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group creative
+@card Four creative activities, a promo for Scouts, a model, safe online creating and a performance.
+@official https://www.scouts.org.uk/scouts/awards/creative/
+@notice **Making things is the whole point.** This page helps you plan and choose. The making, building and performing happen with your Troop, and your leader agrees when each part is done.
+@intro **Six parts, built up over time.** Part 1 asks for activities "over a period of time", so start a simple log now: what you did, when and what you made.
+@intro **Badges you may already be doing can help.** See our [Artist](artist.html), [Musician](musician.html), [Photographer](photographer.html), [Writer](writer.html), [Model Maker](model-maker.html), [Chef](chef.html), [DIY](diy.html) and [Digital Citizen](digital-citizen.html) guides.
+@intro **The official page says the requirements can be adapted** to suit each young person. If any part is harder for you, talk with your leader.
+
+@section 1 | Four creative activities | Over time, with some new to you.
+
+@item 1 | Take part in at least four creative activities
+@todo over a period of time, take part in at least four creative activities. Some should be new to you.
+The official page gives examples: music, photography, wood or metalwork, needlework, cooking, website design and dance. Others your leader agrees can count too, like drawing, pottery, coding a game or writing stories.
+- Spread them out: a Troop night, a camp, a club or something at home.
+- Try at least one thing you think you'd be bad at.
+- Keep your log, with a photo of each thing you made.
+!play uk-sa-cre-sort
+@show
+- Take part in four creative activities over a few weeks or months, some new to you, and show your log and what you made to your leader.
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/
+
+@section 2 | Get better at one | Show your skill growing, and safe use of the kit.
+
+@item 2 | Develop your skills in one activity
+@todo show how your skills have grown in one of your activities, and that you know how to use its equipment safely.
+- Compare something you made at the start with something you made later.
+- Learn the safety rules for the tools: a sewing machine, a saw, a hot oven, a soldering iron, a camera on a tripod near a road.
+- Ask the person teaching you what the next step up is, and try it.
+@show
+- Show your leader two pieces from different times to show your progress, and use the equipment safely in front of them.
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/
+
+@section 3 | Promote Scouts | Use your creativity to tell people about an activity or event.
+
+@item 3 | Make something that promotes Scouting
+@todo use your creative skills to produce something that promotes a Scouting activity or event.
+Ideas: a poster for a fundraising event, a short video about camp, a photo display for a parents' evening, a song for a campfire, or a leaflet to help recruit new Scouts.
+- Who is it for? New families, your District, the local paper?
+- What do they need to know? What, when, where, who to contact.
+- Ask permission before you show anyone's face in a photo or video, and use your Group's contact details, never your own.
+!play uk-sa-cre-promo
+@show
+- Make your poster, video or other piece, show it to your leader and, if they agree, use it for the real event.
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/
+
+@section 4 | Build a model or useful item | With your hands.
+
+@item 4 | Construct a model, or make something useful
+@todo build a model from a plastic kit or recycled materials, or make a useful item from wood, metal or plastic.
+- A plastic kit: follow the instructions in order and use glue and paint in a room with fresh air.
+- Recycled: a model camp, a bridge, a robot or a boat made from boxes, bottles and card.
+- Useful: a bird box, a shelf, a phone stand, a coat hook rack for the hut.
+Our [Model Maker](model-maker.html) and [DIY](diy.html) guides have more on tools and safety.
+@show
+- Build your model or useful item, using any tools safely and with an adult there for cutting, drilling or hot glue.
+- Show your leader what you made and how.
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/
+
+@section 5 | Create online, safely | Make something online, and know why safety matters.
+
+@item 5 | Use social media or the internet creatively and safely
+@todo show how to use social media or the internet in a creative and safe way, and explain why safety matters.
+Creative ideas: a short video, a digital artwork, a simple website or blog for your patrol, music made with an app, a photo story.
+Childnet's SMART rules are a good checklist:
+- **Safe:** keep your private details to yourself.
+- **Meeting:** don't meet up with people you only know online.
+- **Accepting:** think before you open files or accept friend requests from people you don't know.
+- **Reliable:** not everything online is true.
+- **Tell:** tell a trusted adult if anything online worries or upsets you.
+Do this with a trusted adult involved, and check the age limits of any app or site before you use it.
+!play uk-sa-cre-safe
+@show
+- With a trusted adult involved, make and share something creative online (or show it to your leader), and explain how you kept yourself and others safe.
+@src Childnet: SMART rules | https://www.childnet.com/blog/smart-rules-quiz
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/
+
+@section 6 | Perform | On a stage, round a campfire or in the hall.
+
+@item 6 | Take part in a performance
+@todo take part in a performance.
+Examples from the official page: magic tricks, a gymnastics display, a campfire sketch, street dance, a play or a concert. A Gang Show, a talent night or a Group celebration all work.
+- Rehearse more than you think you need.
+- If you're nervous, a group act or a part behind the scenes plus a small on-stage role is still taking part. Talk to your leader.
+@show
+- Rehearse and perform in front of an audience: your Troop, parents and carers, or a bigger event.
+@src Scouts: Creative Challenge Award | https://www.scouts.org.uk/scouts/awards/creative/

@@ -1,0 +1,98 @@
+@badge beavers-my-skills | My Skills | Teach a game, keep healthy, be creative, sing, learn life skills, invent a machine and solve problems.
+@uksection beavers
+@award challenge
+@icon <circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>
+@version Follows the Beavers My Skills page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills creative
+@card Teach a game, stay healthy, be creative, sing, life skills, invent and solve.
+@official https://www.scouts.org.uk/beavers/awards/my-skills/
+@grownup This challenge award has eight parts: teach a new Beaver a game, three activities on keeping healthy, two creative activities, learn and sing a new song, learn and use three everyday skills, invent a machine, two team problem-solving missions, and visit somewhere new and find five facts. The leaders decide when each part counts.
+@grownup An adult must supervise some skills, especially anything with food or lighting a candle. Please tell the leaders about allergies before any food activity. Many everyday skills, like tying laces or making a bed, can be practised and shown at home.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Teach a game | Help a new Beaver join in.
+
+@item 1 | Show a new Beaver how to play a game
+@todo teach a new Beaver a game you like.
+- Pick a game you know well.
+- Explain the rules simply. Show them, then play together.
+@show
+- Teach a new Beaver your game, and play it with them.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 2 | Fit and healthy | Look after your body.
+
+@item 2 | Take part in three healthy body activities
+@todo take part in three activities about keeping fit and healthy.
+- Teeth: brush twice a day for about two minutes, with fluoride toothpaste.
+- Food: find out which foods are good to eat often, and which are treats.
+- Exercise: try something that gets you moving. Your leader can agree something else too.
+@show
+- Take part in three healthy activities with your Colony, like a tooth-brushing chart, a food game and a fitness game.
+@src NHS: taking care of children's teeth | https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 3 | Be creative | Make, act, dance or play.
+
+@item 3 | Do two creative activities
+@todo do two creative activities.
+- Ideas: act or mime, play an instrument, make a salt dough model.
+- More ideas: make up a dance, paint a picture, or make a card.
+!play uk-bv-skl-make
+@show
+- Do two creative activities and show your leader what you made or did.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 4 | Sing a song | Learn something new to sing.
+
+@item 4 | Learn a new song and sing it
+@todo learn a new song and sing it.
+- It could be a campfire song, a song in another language or a song from your Colony.
+@show
+- Sing your new song, on your own or with friends.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 5 | Everyday skills | Learn three and use them.
+
+@item 5 | Learn and use three everyday skills
+@todo learn and use at least three everyday skills.
+- Ideas: say your address and a phone number, tie your shoelaces, fold or roll your scarf, make your bed.
+- More ideas: keep your bedroom tidy, set an alarm clock, decorate cakes or biscuits, light a candle with an adult.
+- Your leader can agree something similar.
+!play uk-bv-skl-life
+@show
+- Show your leader, or your grown-up, three skills you learned and use.
+!never light a candle or a match unless an adult is right beside you.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 6 | Invent a machine | Imagine it, make it, explain it.
+
+@item 6 | Invent a machine and show how it works
+@todo invent a machine and show other Beavers how it works.
+- What job does your machine do?
+- Draw it, or build it from boxes and junk.
+- Explain what each part does.
+@show
+- Show your machine to your Colony or Lodge and explain how it works.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 7 | Problem-solving missions | Work it out as a team.
+
+@item 7 | Complete two team problem-solving missions
+@todo with a team, complete two problem-solving missions your leader sets.
+- Listen to the mission. Share ideas. Try one, and if it doesn't work, try another.
+!play uk-bv-skl-mission
+@show
+- Take part in two missions with your team, set by your leader.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/
+
+@section 8 | Somewhere new | Go, look and find out.
+
+@item 8 | Go somewhere new and find five facts
+@todo go somewhere new, then find out five facts about something new.
+- It could be a museum, a farm, a fire station or a new park.
+- Ask questions, read signs and look carefully.
+@show
+- Visit somewhere new, then tell your leader five facts you found out.
+@src Scouts: Beavers My Skills award | https://www.scouts.org.uk/beavers/awards/my-skills/

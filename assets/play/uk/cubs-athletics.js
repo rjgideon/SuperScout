@@ -5,10 +5,10 @@
     title: 'Warm-up or cool-down?', intro: 'Tap when each one happens.',
     bins: [{ id: 'warm', label: '🔥 Warm-up (before)' }, { id: 'cool', label: '❄️ Cool-down (after)' }],
     cards: [
-      { t: '<span class="pic">🏃</span>Gentle jogging to start', bin: 'warm', why: 'Light activity gets your heart going before you run fast.' },
+      { t: '<span class="pic">👟</span>Gentle jogging to start', bin: 'warm', why: 'Light activity gets your heart going before you run fast.' },
       { t: '<span class="pic">🔄</span>Arm circles and leg swings', bin: 'warm', why: 'Moving stretches get your muscles ready.' },
       { t: '<span class="pic">❤️</span>Getting your heart rate up', bin: 'warm', why: 'A warm-up sends more blood and oxygen to your muscles.' },
-      { t: '<span class="pic">🚶</span>Slowing down to a walk', bin: 'cool', why: 'A cool-down slows you down bit by bit.' },
+      { t: '<span class="pic">👣</span>Slowing down to a walk', bin: 'cool', why: 'A cool-down slows you down bit by bit.' },
       { t: '<span class="pic">⏱️</span>Holding a gentle stretch for 10 to 15 seconds', bin: 'cool', why: 'NHS inform suggests gentle stretches like this after exercise.' },
       { t: '<span class="pic">😮‍💨</span>Letting your breathing settle', bin: 'cool', why: 'Cooling down helps your body come back to rest.' }
     ]

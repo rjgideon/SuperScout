@@ -1,0 +1,76 @@
+@badge beavers-teamwork | Teamwork | Play team games, make things together, help your team, join Log Chews, lead and be a good friend.
+@uksection beavers
+@award challenge
+@icon <circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-4 2.5-6 5-6s5 2 5 6M11 20c0-4 2.5-6 5-6s5 2 5 6"/>
+@version Follows the Beavers Teamwork page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills active
+@card Team games, team making, Log Chews, leading and being a good friend.
+@official https://www.scouts.org.uk/beavers/awards/teamwork/
+@grownup This challenge award has six parts: at least four team games, making something or doing a challenge with other Beavers, showing they are a helpful team member, at least two Log Chews (where Beavers share ideas and help decide things), leading an activity or captaining a team, and showing they are a good friend. It builds up over time, and the leaders decide when each part counts.
+@grownup Some children find leading or speaking up hard. Leaders can make the role small, like leading a short game, and you can praise kind and helpful moments you see at home.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Team games | Play together.
+
+@item 1 | Take part in at least four team games
+@todo play four or more different team games.
+- In a team game you work together to win or finish.
+- Take turns, cheer your team, and be kind if you lose.
+@show
+- Play four different team games with your Colony. Your leader keeps count.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/
+
+@section 2 | Make or do it together | A job for the whole team.
+
+@item 2 | Make something or do a challenge with other Beavers
+@todo work with other Beavers to make something or finish a challenge.
+- Everyone gets a job. Share the tools and the ideas.
+- Ideas: build a tower from paper, make a group picture, or finish an obstacle course together.
+@show
+- Make something or complete a challenge with other Beavers, and tell your leader what your job was.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/
+
+@section 3 | A helpful team member | What helpers do.
+
+@item 3 | Show your leader you are a helpful team member
+@todo show your leader that you help your team.
+- Listen when others talk. Share. Help tidy up.
+- Help someone who is stuck.
+!play uk-bv-team-help
+@show
+- Be helpful at Beavers over a few weeks. Your leader notices and agrees.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/
+
+@section 4 | Log Chews | Talk and decide together.
+
+@item 4 | Take part in at least two Log Chews
+@todo join in with two Log Chews.
+- In a Log Chew, Beavers share ideas and help decide things, like how a sleepover should run.
+- Share your idea. Listen to others' ideas too.
+!play uk-bv-team-chew
+@show
+- Take part in two Log Chews and share at least one idea.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/
+@src Scouts: youth shaped Scouting | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/youth-shaped/
+
+@section 5 | Lead or captain | Have a turn in charge.
+
+@item 5 | Be a leader in an activity or captain of a team
+@todo lead an activity or be a team captain.
+- A good leader explains clearly, listens and makes sure everyone has a turn.
+@show
+- Lead an activity or captain a team at Beavers, with your leader watching.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/
+
+@section 6 | A good friend | Kind every day.
+
+@item 6 | Show that you are a good friend
+@todo show that you are a good friend.
+- Be kind, share and take turns.
+- Ask someone to join in if they're on their own.
+- Say sorry if you get it wrong.
+@show
+- Be a good friend at Beavers. Your leader notices and agrees.
+@discuss what a good friend does, and how it feels when someone is kind to you.
+@src Scouts: Beavers Teamwork award | https://www.scouts.org.uk/beavers/awards/teamwork/

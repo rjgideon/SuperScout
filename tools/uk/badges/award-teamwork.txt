@@ -1,0 +1,70 @@
+@badge award-teamwork | Teamwork Challenge Award | Work in Scout teams towards real goals, think about the teams you belong to, try new team-building games and have your say at Troop or Patrol forums.
+@uksection scouts
+@award challenge
+@icon <circle cx="8" cy="12" r="4.5"/><circle cx="16" cy="12" r="4.5"/>
+@version Follows the Scouts Teamwork Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Achieve goals in a Scout team, explain your role in different teams, try new team games and speak up at forums.
+@official https://www.scouts.org.uk/scouts/awards/teamwork/
+@notice **What reading can't do for you.** Teamwork happens with your Patrol and Troop, at meetings and camps. This page helps you plan and reflect. Your leader decides when each part is done.
+@intro **About three months.** The official page describes working with other Scouts over a three-month period. Most parts happen naturally at Troop meetings, so keep a note of them as they come up.
+@intro **What comes next.** When you've finished, the [Team Leader Challenge Award](award-team-leader.html) is the natural next step.
+@intro **It can fit you.** The official page says the requirements can be adapted to suit each young person's abilities. Talk to your leader if any part is hard for you.
+
+@section 1 | Be part of a team | Three times, working towards a goal.
+
+@item 1 | Achieve a goal as a Scout team, three times
+@todo on at least three separate occasions, be part of a Scout team that works together to achieve a goal.
+Examples: building a pioneering project, cooking a patrol meal at camp, a navigation challenge, putting on a sketch at a campfire, or a service project.
+- Know the goal, and your part in it.
+- Listen to ideas before deciding.
+- Do your job, and help others when you've finished.
+- Afterwards, say what the team did well.
+@show
+- Take part in three real team tasks, on different occasions, and tell your leader what each goal was and how the team did.
+@src Scouts: Teamwork Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/teamwork/
+
+@section 2 | Different teams | Your role in each.
+
+@item 2 | Three different teams, and your role
+@todo give at least three examples of different kinds of team you've been in, and explain your role in each.
+Teams are everywhere: a sports team, a school group project, a band or choir, your Patrol, a family getting ready for a trip, a gaming squad.
+|Role|What it looks like|
+|Leader|Keeps everyone on track|
+|Ideas person|Suggests new ways to do things|
+|Doer|Gets the practical jobs done|
+|Checker|Spots mistakes and missing bits|
+|Encourager|Keeps spirits up and includes people|
+You may play different roles in different teams. That's normal.
+!play uk-sa-tw-roles
+@show
+- Tell your leader or Patrol about three different teams and the role you played in each.
+@discuss which role comes most naturally to you, and which would you like to try?
+@src Scouts: Teamwork Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/teamwork/
+
+@section 3 | Team building | Three activities you haven't tried before.
+
+@item 3 | Three new team-building activities
+@todo take part in at least three team-building activities that are new to you.
+Team-building activities are games or challenges that only work if everyone joins in: getting a whole team across a "river" on a few stepping stones, building the tallest tower from newspaper, or guiding a blindfolded partner through a course.
+- Ask your Patrol Leader or leader to include some new ones in the programme, or suggest some yourself.
+- After each one, talk about what helped the team and what got in the way.
+!play uk-sa-tw-plan
+@show
+- Take part in three team-building activities you haven't done before, and tell your leader which they were.
+@src Scouts: Teamwork Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/teamwork/
+
+@section 4 | Have your say | At four Troop or Patrol forums.
+
+@item 4 | Take an active part in four forums
+@todo take an active part in at least four Troop or Patrol forums, giving your views on at least one item each time.
+A forum is a meeting where Scouts share ideas and feedback that help shape the Troop's programme and decisions. Patrol Leaders may take the ideas to a Patrol Leaders' Council.
+- Think about the topic beforehand, if you know it.
+- Say what you think, and why. Short is fine.
+- Listen to others, and be respectful when you disagree.
+!play uk-sa-tw-forum
+@show
+- Speak up at four real forums on at least one item each time. Keep a note of the date and what you said, and show your leader.
+@src Scouts: youth shaped Scouting | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/youth-shaped/
+@src Scouts: run a Patrol Leaders' Council | https://www.scouts.org.uk/activities/run-a-patrol-leaders-council/

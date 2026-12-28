@@ -1,0 +1,99 @@
+@badge award-expedition | Expedition Challenge Award | Plan and carry out a two-day expedition or exploration with your team, with a night away, then report on it.
+@uksection scouts
+@award challenge
+@icon <rect x="6" y="7.5" width="12" height="13.5" rx="3"/><path d="M9.5 7.5V5.5a2.5 2.5 0 0 1 5 0v2M6 13h12M10.5 16.5h3"/>
+@version Follows the Scouts Expedition Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors skills
+@card Two days, a night away and a team of four: plan it, navigate it, cook on it, report on it.
+@official https://www.scouts.org.uk/scouts/awards/expedition/
+@notice **The expedition happens for real, with your leaders supervising.** A leader or other adult supervises you all the way, and checks in with you at least twice a day. This page helps you get ready. Follow your leaders and your emergency plan.
+@intro **Expedition or exploration?** Scouts puts it neatly: an expedition is "a journey with a purpose", and an exploration is "a purpose with a journey". Both take two days, at least four people and one night away at a campsite, bunkhouse or hostel.
+@intro **Our other guides cover a lot of the skills.** See [Navigator](navigator.html) for maps and compass, [Hill Walker](hill-walker.html) for routes and weather, [Hikes Away](hikes-away.html) for counting your hikes, [Nights Away](nights-away.html) and [Camper](camper.html) for the night, and [Emergency Aid](emergency-aid.html) for first aid.
+@intro **The official page says the requirements can be adapted** to suit each young person. If you have a disability, a health condition or worries about the trip, talk with your leader early.
+
+@section 1 | The expedition or exploration | Two days, a team, a night away.
+
+@item 1 | Take part in an expedition or exploration
+@todo take part in an expedition or exploration over two days with at least three other Scouts, including a night at a campsite or hostel, in an area you don't know well.
+- Your team is at least four, you included.
+- The area should be new to you, so you really have to navigate and find things out.
+## Which one?
+|Expedition|Exploration|
+|At least 4 hours of travel each day, by foot, bike, canoe, horse or another agreed way|At least 90 minutes of travel to get there|
+|The purpose is usually a task or small project along the way|At least 5 hours of investigation over the two days, building on research beforehand|
+- Your leaders arrange the permits, permission from parents and carers, and the emergency contacts at home.
+!play uk-sa-exp-which
+@show
+- Go on a two-day expedition or exploration with your team of four or more, with a night at a campsite, bunkhouse or hostel in an area you don't know well.
+@src Scouts: Expedition Challenge Award | https://www.scouts.org.uk/scouts/awards/expedition/
+@src Scouts: expeditions and explorations | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/expeditions-and-explorations
+
+@section 2 | Plan it | Take a real part in the planning, and do any training you need.
+
+@item 2a | Plan the route
+@todo help plan the route, with rest and meal stops, and estimate how long it will take.
+- Mark the start, the finish, the campsite and where you'll stop to eat and rest.
+- Measure the distance on the map, then add time for climbing and for stops. Our [Hill Walker](hill-walker.html) guide shows how to work out walking times.
+- Plan an escape route: a shorter way back if someone is hurt or the weather turns.
+- Write a route card. Your leaders keep a copy.
+!play uk-sa-exp-plan
+@show
+- With your team, plan the route on a map, with stops and timings, and write a route card. Talk it through with your leader.
+@src Scouts: expeditions and explorations | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/expeditions-and-explorations
+
+@item 2b | Navigation
+@todo learn the navigation you need, using things like maps and timetables.
+The official page mentions an Ordnance Survey or similar map, a compass, a GPS device, a street map, and rail or bus timetables. Which ones you need depends on your trip: hills need a map and compass, a city exploration might need a street map and bus times.
+See our [Navigator](navigator.html) guide for grid references, setting the map and compass bearings.
+@show
+- Show your leader you can find where you are on your map and follow the planned route, using whatever navigation your trip needs.
+@src Scouts: Expedition Challenge Award | https://www.scouts.org.uk/scouts/awards/expedition/
+
+@item 2c | Kit
+@todo choose the right kit for your journey.
+The official page lists tents, stoves, rucksacks, walking gear, emergency and first aid kits, wet-weather gear, suitable food and a camera.
+- Share team kit (tent, stove, pans, first aid kit) so nobody carries too much.
+- Pack waterproofs and a warm layer, even if the forecast is good.
+- Food that's light, filling and easy to cook.
+!play uk-sa-exp-kit
+@show
+- Pack your rucksack for the trip, and show your leader your kit before you set off.
+@src Scouts: Expedition Challenge Award | https://www.scouts.org.uk/scouts/awards/expedition/
+
+@item 2d | Emergencies
+@todo know what to do in an emergency.
+- Have a clear plan for if things go wrong, and know how to contact your leader and, if needed, the emergency services.
+- Carry the team's emergency and first aid kit, and a way to call for help that your leader agrees.
+- If someone is hurt: keep the team together, make the area safe, give first aid you've been trained in, and get help.
+!911 or 112 if someone is badly hurt or in danger. Give your location, using a grid reference if you have one, and say what has happened.
+- Your leaders may run a practice "incident hike" beforehand, so the team rehearses problems.
+@show
+- Talk your team's emergency plan through with your leader, and take part in any practice they run.
+@src Scouts: expeditions and explorations | https://scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/expeditions-and-explorations
+
+@section 3 | On the journey | What you do while you're out there.
+
+@item 3 | Play a full part
+@todo during the expedition or exploration, play a full part in the team, keep track of where you are, cook and eat at least one hot meal, and do a task or investigation agreed with your leader.
+- Share the jobs: navigating, carrying, cooking, timekeeping. Swap them round.
+- Check your position on the map at every stop.
+- Cook a hot meal on a stove, or on a fire where the site allows one, with your leader's agreement. Cook on flat ground in a well-ventilated place, never where people sleep.
+!never cook inside a tent. Stoves give off carbon monoxide.
+- Your task might be a survey, photos of something, an interview or a sketch map. Agree it before you go.
+@show
+- On the trip, take your turn at each job, navigate, cook a hot meal with your team, and complete your agreed task.
+@src Scouts: Expedition Challenge Award | https://www.scouts.org.uk/scouts/awards/expedition/
+@src Scouts: carbon monoxide safety | https://scouts.org.uk/volunteers/staying-safe-and-safeguarding/safety/keeping-safe-at-camp/using-gas-safely/carbon-monoxide
+
+@section 4 | Report on it | Within three weeks.
+
+@item 4 | An individual report or presentation
+@todo produce your own report or presentation within three weeks of getting back.
+It can be a written project, a performance, a video, a talk, a blog or a website. Cover:
+- where you went and why
+- what your task found
+- what went well, what went wrong and what you'd change
+@show
+- Make your report or presentation and share it with your leader (or the Troop) within three weeks.
+@src Scouts: Expedition Challenge Award | https://www.scouts.org.uk/scouts/awards/expedition/

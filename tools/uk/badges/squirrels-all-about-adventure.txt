@@ -1,0 +1,70 @@
+@badge squirrels-all-about-adventure | All About Adventure | Get ready, try new things outside, go on an adventure and share a campfire with your friends.
+@uksection squirrels
+@award challenge
+@icon <path d="M4 20l6-10 4 6 2-3 4 7z"/><circle cx="17" cy="6" r="2"/>
+@version Follows the Squirrels All About Adventure page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Pack your bag, try outdoor fun, go on an adventure and sit round a campfire.
+@official https://www.scouts.org.uk/squirrels/awards/all-about-adventure/
+@grownup This challenge award has four parts, done over time with the Drey. Your Squirrel's leaders choose the activities and decide when a part is done.
+@grownup Adults stay in charge of safety outdoors: walks on low, easy ground, any water, climbing or cycling, and any fire. A leader lights and looks after a real fire, and an indoor pretend campfire counts just as well.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your Squirrel.
+
+@section 1 | Get ready | Adventures are more fun when you're ready.
+
+@item 1 | Pack your bag
+@todo choose your adventure and pack what you need.
+- Think about where you are going.
+- What clothes will you need? A coat? A hat?
+- What else? A drink, a snack, a torch?
+- Think about how you will stay safe.
+!play uk-sq-adv-pack
+@show
+- Help your Drey choose some activities.
+- Pack a bag with a grown-up, and say why you need each thing.
+- Your leader says when this part is done.
+@src Scouts: Squirrels All About Adventure | https://www.scouts.org.uk/squirrels/awards/all-about-adventure/
+
+@section 2 | Fun outside | Try something new in the fresh air.
+
+@item 2 | Try outdoor activities
+@todo take part in some outdoor activities and try something new.
+- You could go on a scavenger hunt or a nature walk.
+- You could look at the stars, or watch the clouds.
+- You could hunt for bugs, go pond dipping or build a den.
+- You could help put up a tent, then take it down.
+!play uk-sq-adv-outside
+@show
+- Go outside with your Drey and try some of these.
+- Pick one you have never done before.
+- Tell your leader which one you liked best.
+!never go near a pond or other water without a grown-up right beside you.
+@src Scouts: Squirrels All About Adventure | https://www.scouts.org.uk/squirrels/awards/all-about-adventure/
+
+@section 3 | Go for it | Take a deep breath and have an adventure.
+
+@item 3 | Go on some adventures
+@todo go on some adventures with your Drey.
+- You could do an obstacle course or go trampolining.
+- You could go for a walk on easy, flat ground.
+- Feeling brave? Try climbing, swimming or cycling with the right grown-ups.
+@show
+- Take part in some adventures with your leaders.
+- Listen to the grown-up in charge, and say if you feel worried.
+@src Scouts: Squirrels All About Adventure | https://www.scouts.org.uk/squirrels/awards/all-about-adventure/
+
+@section 4 | Campfire time | Sit together and think about your adventures.
+
+@item 4 | Share a campfire
+@todo sit round a campfire with your friends and talk about your adventures.
+- It can be a real fire, or a pretend one made indoors.
+- Sing songs, play games or have a tasty treat.
+- Say what you liked best, and what was new.
+!play uk-sq-adv-plan
+@show
+- Join a campfire with your Drey, real or pretend.
+- Tell your friends about one adventure you had.
+!never touch a fire. A leader lights it and looks after it.
+@discuss what was your best adventure, and what would you like to try next?
+@src Scouts: Squirrels All About Adventure | https://www.scouts.org.uk/squirrels/awards/all-about-adventure/

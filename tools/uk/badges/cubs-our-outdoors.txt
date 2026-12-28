@@ -1,0 +1,91 @@
+@badge cubs-our-outdoors | Our Outdoors | Go on three nights away and learn to camp, cook, build and stay safe outdoors.
+@uksection cubs
+@award challenge
+@icon <path d="M3 20L12 5l9 15z"/><path d="M12 5v15M9 20l3-5 3 5"/>
+@version Follows the Cubs Our Outdoors page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors
+@card Three nights away, camp skills, shelters, gadgets and first aid.
+@official https://www.scouts.org.uk/cubs/awards/our-outdoors/
+@grownup This challenge award has three parts: taking an active part in at least three nights away, doing nine camp tasks while away, and doing at least two more from a list of six. The leaders decide when each part is done.
+@grownup Nights away are run by leaders with the right permits. Tell them about medicines, allergies, food needs and anything that helps your Cub sleep or settle. Fires, stoves, hot water and tools are always supervised by an adult.
+@grownup The official page says the requirements can be adapted. If your Cub can't stay away overnight, it suggests a challenge made for them instead, such as joining the day activities and sleeping in a tent at home. Talk to the leaders.
+
+@section 1 | Nights away | Camps or Pack holidays.
+
+@item 1 | Three nights away
+@todo take an active part in at least three nights away, on camps or Pack holidays.
+- They don't have to be all in one go. Three one-night camps can count.
+- "Active part" means joining in with the jobs and activities, not just sleeping there.
+- Help pack your own bag, so you know what you've brought.
+!play uk-cb-oout-plan
+@show
+- Go on the nights away with your Pack and join in.
+- Tell your leader what you did each time.
+@src Scouts: Cubs Our Outdoors award | https://www.scouts.org.uk/cubs/awards/our-outdoors/
+@src Scouts: advice for writing a kit list | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
+
+@section 2 | Nine camp tasks | Do all of these while you're away, with other Cubs.
+
+@item 2a | Cook, pitch and follow the Countryside Code
+@todo cook a meal with your Six, learn and follow the Countryside Code, and help pitch and take down (strike) your tent.
+- **Respect everyone:** leave gates as you find them, stick to paths, give animals space.
+- **Protect the environment:** take all your litter home, only light fires where it's allowed, don't harm plants or wildlife.
+- **Enjoy the outdoors:** plan ahead and have the right clothes and kit.
+- Pitch tents on flat ground, never on gravel.
+!play uk-cb-oout-code
+@show
+- Cook a meal with your Six while a leader supervises the stove or fire.
+- Follow the Countryside Code all through camp, and tell your leader its three parts.
+- Help put up your tent, and help take it down and pack it at the end.
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 2b | Look after yourself, your kit and the campsite
+@todo show you can stay safe at camp, keep your tent and kit safe and tidy, and look after the campsite.
+- Stay where the leaders can find you, and tell them if you feel unwell or worried.
+- Keep your kit in your bag, not spread out. Put wet or muddy things in a separate bag.
+- Keep the campsite tidy: litter in the bin bag, leave places as you found them.
+@show
+- Keep your tent and kit tidy each day of camp.
+- Help with the campsite jobs, and show your leader the site is left tidy at the end.
+@src Scouts: advice for writing a kit list | https://www.scouts.org.uk/volunteers/running-your-section/planning-your-programme/nights-away-and-camping/packing-for-residential-events-and-nights-away/advice-for-writing-a-kit-list/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@item 2c | Build a shelter and a pioneering project
+@todo build a shelter big enough for two Cubs, and make a simple pioneering project or camp gadget with bamboo canes, rubber bands or simple lashings.
+- For a shelter, clear stones, sticks and prickly plants from the ground first.
+- Think about which way the wind blows before you choose where the front goes.
+- Don't use rotten sticks. Ask for help with heavy or long poles.
+@show
+- Build the shelter with another Cub, then both get inside to check it fits.
+- Make your gadget or project, like a pot stand or a tripod, and show your leader it holds together.
+@src Scouts: survival shelters activity | https://scouts.org.uk/activities/survival-shelters
+@src Scouts: Cubs Our Outdoors award | https://www.scouts.org.uk/cubs/awards/our-outdoors/
+
+@item 2d | First aid and calling for help
+@todo show how to treat mild burns, scalds, cuts or grazes, and how to call the emergency services.
+- **Burn or scald:** cool it under cool running water for 20 minutes. Never put cream, butter or oil on it, and don't burst blisters. Cover loosely with cling film.
+- **Cut or graze:** press on it with a clean cloth to stop bleeding. Then rinse it with clean water, pat dry and cover it with a plaster or dressing.
+- Tell a leader straight away about any injury.
+!911 or 112. Say where you are, what has happened, and the number you're calling from.
+!play uk-cb-oout-aid
+@show
+- Show a leader on a pretend patient how you cool a burn and how you press on a cut.
+- Act out a 999 call with a leader, saying where you are and what has happened.
+@src NHS: burns and scalds | https://www.nhs.uk/conditions/burns-and-scalds/
+@src NHS: cuts and grazes | https://www.nhs.uk/conditions/cuts-and-grazes/
+@src NHS: when to call 999 | https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/
+
+@section 3 | Two more | Pick at least two of these while you're away.
+
+@item 3 | Choose two extra tasks
+@todo do at least two of these while you're away.
+- Take part in a wide game.
+- Cook a backwoods meal, on a fire (our [Backwoods Cooking](cubs-backwoods-cooking.html) guide has ideas).
+- Use knots you've learned to make a simple camp gadget, like a flagpole.
+- Join a campfire sing-along or other entertainment.
+- Look after your own kit at camp.
+- Build a bivouac and sleep in it.
+@show
+- Do two or more of these with your Pack, and tell your leader which ones.
+@src Scouts: Cubs Our Outdoors award | https://www.scouts.org.uk/cubs/awards/our-outdoors/

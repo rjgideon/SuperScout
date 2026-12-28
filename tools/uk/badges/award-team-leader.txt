@@ -1,0 +1,76 @@
+@badge award-team-leader | Team Leader Challenge Award | Lead a team for a whole camp or day, welcome a new Scout, teach someone a skill and speak up for other Scouts, over at least three months.
+@uksection scouts
+@award challenge
+@icon <path d="M6 21V4M6 4.5h11l-2.5 3.5L17 11.5H6"/>
+@version Follows the Scouts Team Leader Challenge Award page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Lead a team at a camp or day event, help a new Scout settle in, teach a skill and represent other Scouts.
+@official https://www.scouts.org.uk/scouts/awards/team-leader/
+@notice **What reading can't do for you.** Leading happens with real people, at real meetings and camps. This page helps you plan. Your leader decides when each part is done.
+@intro **At least three months.** The four tasks are spread over at least three months, so start thinking about them as soon as you can.
+@intro **A good next step after Teamwork.** The official page says this award follows on well from the [Teamwork Challenge Award](award-teamwork.html), and some Scouts find it useful to finish Teamwork first.
+@intro **It can fit you.** The official page says the requirements can be adapted to suit each young person's abilities. Leading doesn't have to mean being the loudest. Talk to your leader about what would suit you.
+
+@section 1 | Lead a team | At a camp or an all-day event.
+
+@item 1 | Lead a Scout team successfully
+@todo lead a team of Scouts at a camp or all-day event: look after the whole team, help anyone who needs it, and make sure the team achieves the goal you've been set.
+## Before
+- Find out the goal, the time you have and the kit.
+- Know your team: who's good at what, who's new, any needs or worries.
+- Share out the jobs so everyone has something real to do.
+## During
+- Keep an eye on everyone, not just the task: water, food, warmth, anyone left out.
+- Check progress. If you're behind, change the plan early.
+- Help, but don't take over. Show someone, then let them try.
+## After
+- Check the goal was met. Thank the team and say what went well.
+- Ask them, and your leader, what you could do better.
+!play uk-sa-tl-lead
+@show
+- Lead your Patrol or a team through a real camp or all-day event, with your leaders there.
+- Afterwards, talk to your leader about how it went.
+@src Scouts: Team Leader Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/team-leader/
+
+@section 2 | Welcome a new Scout | Help them belong.
+
+@item 2 | Help a new Scout join in
+@todo help a new Scout become part of the Troop and understand what's expected of them.
+- Say hello at their first meeting, learn their name and introduce them to your Patrol.
+- Explain how meetings work: where to be, what to bring, the Scout Promise and Law, and who to ask.
+- Pair up with them for the first few activities.
+- Check in after a few weeks. Are they enjoying it? Is anything confusing?
+!play uk-sa-tl-welcome
+@show
+- Look after a real new Scout for their first few weeks, and tell your leader what you did.
+@src Scouts: Team Leader Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/team-leader/
+
+@section 3 | Teach a skill | Help another Scout get better at something.
+
+@item 3 | Help another Scout develop a Scouting skill
+@todo help another Scout learn or improve a Scouting skill, such as a knot, a map skill, pitching a tent or lighting a fire safely.
+A simple way to teach:
+1. **Explain** what the skill is and why it's useful.
+2. **Show** it, slowly, from their side so they see it the right way round.
+3. **Let them try** while you watch and help.
+4. **Practise** until they can do it without you.
+5. **Check** later, on another day, that they still can.
+@show
+- Teach the skill to a real Scout, then watch them do it on their own. Tell your leader which skill and how it went.
+@src Scouts: Team Leader Challenge Award (Scouts) | https://www.scouts.org.uk/scouts/awards/team-leader/
+
+@section 4 | Speak for others | Represent other Scouts' views.
+
+@item 4 | Represent the views of other Scouts
+@todo represent what other Scouts think, for example at a Patrol Leaders' Council or a similar meeting, and report back to them afterwards.
+A Patrol Leaders' Council is where Patrol Leaders plan the Troop's programme with the adult leaders, so the adults hear from young people.
+- **Ask first.** Find out what your Patrol thinks: a chat, a vote, sticky notes or a quick form.
+- **Say their views, not just yours.** Include ideas you don't agree with.
+- **Take notes** on what was decided and why.
+- **Report back.** Tell your Patrol what happened, including when the answer was no.
+!play uk-sa-tl-voice
+@show
+- Gather your Patrol's views, take them to a Patrol Leaders' Council or similar meeting, then report back to the Patrol.
+@src Scouts: run a Patrol Leaders' Council | https://www.scouts.org.uk/activities/run-a-patrol-leaders-council/
+@src Scouts: youth shaped Scouting | https://www.scouts.org.uk/volunteers/running-your-section/programme-guidance/information-for-volunteers/youth-shaped/

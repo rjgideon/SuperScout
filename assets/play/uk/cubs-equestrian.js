@@ -44,7 +44,7 @@
     title: 'Saying hello to a horse', intro: 'Put the steps in order.',
     steps: [
       { t: '🗣️ Ask your instructor about the horse', why: 'They know what it likes and doesn\u2019t like.' },
-      { t: '🚶 Walk calmly towards its shoulder', why: 'Never from behind, and not straight at its face.' },
+      { t: '👣 Walk calmly towards its shoulder', why: 'Never from behind, and not straight at its face.' },
       { t: '🤫 Talk softly as you get close', why: 'Then it knows you\u2019re there.' },
       { t: '✋ Hold your hand out flat to sniff', why: 'Let the horse say hello first.' },
       { t: '🦶 Keep your feet clear of its hooves', why: 'Horses can move quickly.' }

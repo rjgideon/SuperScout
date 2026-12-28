@@ -21,7 +21,7 @@
       { t: '<span class="pic">❓</span>Ask a question', bin: 'yes', why: 'Hosts are usually happy to answer.' },
       { t: '<span class="pic">👟</span>Take off shoes if asked', bin: 'yes', why: 'Some places ask visitors to do this. Follow what the hosts say.' },
       { t: '<span class="pic">📸</span>Photos without asking', bin: 'no', why: 'Always ask first. Some places don\u2019t allow photos.' },
-      { t: '<span class="pic">🏃</span>Run around', bin: 'no', why: 'Walk calmly and stay with your leader.' },
+      { t: '<span class="pic">👟</span>Run around', bin: 'no', why: 'Walk calmly and stay with your leader.' },
       { t: '<span class="pic">🍬</span>Eat sweets inside', bin: 'no', why: 'Only eat if your hosts offer you food.' }
     ]
   }));

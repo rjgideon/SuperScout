@@ -1,0 +1,67 @@
+@badge cubs-our-skills | Our Skills | Try new sports, keep healthy, be creative, learn home skills and solve problems.
+@uksection cubs
+@award challenge
+@icon <path d="M14.5 5.5a3.5 3.5 0 0 0 4 4.6L11 17.6a2 2 0 1 1-2.8-2.8l7.5-7.5a3.5 3.5 0 0 0-1.2-1.8z"/><path d="M4 20l3-3"/>
+@version Follows the Cubs Our Skills page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills active
+@card Sports, being healthy, creative things, home skills and problem solving.
+@official https://www.scouts.org.uk/cubs/awards/our-skills/
+@grownup This challenge award has five parts: two new sports or physical activities, three healthy activities, two creative things, at least four home skills, and two new problem-solving activities. The leaders decide when each part is done.
+@grownup Many home skills can be practised at home with you. An adult should show your Cub how, and stay right there, for anything with a kettle, an iron, a peeler, a bike or a lamp.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Sport and health | Get moving and stay healthy.
+
+@item 1 | Two new sports or activities
+@todo try two sports or physical activities that are new to you, at least once each.
+- The official page gives tennis, dance, basketball and tai chi as ideas. Anything new to you can count.
+@show
+- Have a go at each one, at Cubs, school, a club or with your family.
+- Tell your leader what you tried and what it was like.
+@src Scouts: Cubs Our Skills award | https://www.scouts.org.uk/cubs/awards/our-skills/
+
+@item 2 | Three healthy activities
+@todo take part in three activities that help you be healthy.
+- Ideas from the official page: healthy eating, exercise, learning how the human body works, or something else your leader agrees.
+!play uk-cb-oskl-which
+@show
+- Take part in three activities with your Pack or at home.
+- Tell your leader how each one helps you stay healthy.
+@src Scouts: Cubs Our Skills award | https://www.scouts.org.uk/cubs/awards/our-skills/
+
+@section 2 | Be creative | Make something and show it.
+
+@item 3 | Two creative things
+@todo choose two creative things to try, and show your leader what you did.
+- You could write a short story, make a model, take photos that tell a story, or be in a play or sketch.
+@show
+- Make or do both things.
+- Show your leader your story, model, photos or performance.
+@src Scouts: Cubs Our Skills award | https://www.scouts.org.uk/cubs/awards/our-skills/
+
+@section 3 | Home skills | Learn at least four, then use them.
+
+@item 4 | Four home skills
+@todo learn and use at least four home skills.
+- In the kitchen: make cakes, bread or biscuits; peel potatoes or vegetables; make a cup of tea, then wash up; lay the table.
+- Fixing: sew on a button or badge; oil a bike chain, change a wheel or fit lights; change a bulb in a table lamp.
+- Tidying: iron your scarf; clean a window; tidy and clean your bedroom.
+- Another home skill your leader agrees can count too.
+!play uk-cb-oskl-kit
+@show
+- Learn each skill with a grown-up showing you.
+- Then do it yourself, and keep using it at home.
+!never use a kettle, iron or lamp on your own until a grown-up has shown you and says it's OK.
+@src Scouts: Cubs Our Skills award | https://www.scouts.org.uk/cubs/awards/our-skills/
+
+@section 4 | Solve problems | Think in a new way.
+
+@item 5 | Two new problem-solving activities
+@todo take part in two problem-solving activities you haven't done before, ones that need creative thinking.
+- After each one, say what was hard, what you did to solve it, and why.
+!play uk-cb-oskl-solve
+@show
+- Take part in two challenges with your Pack, like building the tallest tower or crossing an imaginary river.
+- Tell your leader the three things about each one.
+@src Scouts: Cubs Our Skills award | https://www.scouts.org.uk/cubs/awards/our-skills/

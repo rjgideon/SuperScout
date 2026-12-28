@@ -1,0 +1,95 @@
+@badge cubs-our-world | Our World | Get to know your community, other faiths and cultures, the environment and Cubs around the world.
+@uksection cubs
+@award challenge
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+@version Follows the Cubs Our World page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Your community, faiths and cultures, the environment and Cubs worldwide.
+@official https://www.scouts.org.uk/cubs/awards/our-world/
+@grownup This challenge award has eight parts, done over time in the Pack: a community map, a Pack project that helps the community, worship or reflection, learning about a new faith or culture, the Cub Promise, the environment, an international game and a festival. The leaders decide when each part is done.
+@grownup Visits to services, places of worship or cultural centres are arranged and supervised by the leaders. Your Cub can take part in reflection in a way that fits your family's beliefs, and the Cub Promise has versions for different faiths and for no faith. If festival food is made, tell the leaders about allergies and foods your child doesn't eat.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Your community | Where things are and who they help.
+
+@item 1 | Make a community map
+@todo make a map of your area that shows the services there: where they are, and who they are for. Visit one if you can.
+- Services are places that help people: a library, doctors, a school, a fire station, a park, a recycling centre, a bus stop.
+- Draw or mark each one on your map, and add a note on who uses it.
+- If you can, visit one with your Pack and find out what happens there.
+!play uk-cb-owld-areas
+@show
+- Make your map with your Six or Pack: draw it, or mark a printed map.
+- Show your leader three services on it and say who each one helps.
+- Visit one with the Pack if you can.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@item 2 | Help your community
+@todo as a Pack, choose and do something that helps your local community. Then talk about it.
+- Ideas: a litter pick, making cards for a care home, planting for wildlife, collecting for a food bank.
+- After, talk about three things: How did it help others? How did it help you? What could you do next?
+!play uk-cb-owld-plan
+@show
+- Help choose the project with your Pack, and take part in it.
+- Answer the three questions with your leader or Six.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@section 2 | Faith, beliefs and doing your best | Reflection, other faiths and cultures, your Promise.
+
+@item 3 | Worship, reflection or celebration
+@todo take part in an act of worship, reflection or celebration.
+- It could be a Pack reflection at the end of a meeting, a service, a celebration in your faith, or a quiet time to think about something that matters.
+- You take part in your own way. Being respectful while others take part counts too.
+@show
+- Join in with your Pack, a group or your family, and tell your leader what it was.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@item 4 | A new faith or culture
+@todo find out about a faith or culture you don't know much about.
+- You could visit a place of worship or a cultural centre near you with the Pack.
+- Ask questions: What do people believe or celebrate? What happens there? What food, music or clothes are special?
+- When you visit, do what your hosts ask.
+@show
+- Find out about it with your Pack, by a visit, a visitor or a book.
+- Tell your leader three things you learned.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@item 5 | Doing your best
+@todo talk about a time you did your best, and how you keep your Cub Promise and the Cub Scout Law.
+- Every version of the Cub Promise starts with "I promise that I will do my best".
+- There are versions for different faiths, and one for Cubs who are atheist, Humanist or have no faith.
+- Think of a time you tried really hard, helped someone, or didn't give up.
+@discuss one thing you did this week that kept your Promise.
+@src Scouts: the Scout Promise, versions for faiths and beliefs | https://www.scouts.org.uk/volunteers/inclusion-and-diversity/including-everyone/faiths-and-beliefs/the-scout-promise
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@section 3 | The environment | Look after the world around you.
+
+@item 6 | An environment activity
+@todo take part in an activity about the environment.
+- Ideas: a nature walk, building a bug house, a litter pick, finding out what can be recycled, saving water or energy at home.
+@show
+- Take part with your Pack, and tell your leader one thing you learned or changed.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@section 4 | Cubs around the world | Games, Promises and festivals.
+
+@item 7 | A game from another country
+@todo play a game that Cubs play in another country, and learn their Promise.
+- Scouting happens in countries all over the world. Cubs in other countries have their own Promise.
+- Your leaders can help you find a game and that country's Cub Promise.
+!play uk-cb-owld-match
+@show
+- Play the game with your Pack.
+- Say or read their Promise, and spot what is the same as yours.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/
+
+@item 8 | Celebrate a festival
+@todo celebrate a festival from another country or culture.
+- The official page gives ideas: a colour party for Holi, making masks for Brazilian Carnival, or making ginger ladoo sweets for Diwali.
+- Find out what the festival celebrates before you start.
+@show
+- Take part in the celebration with your Pack.
+- Tell your leader what the festival is about.
+@src Scouts: Cubs Our World award | https://www.scouts.org.uk/cubs/awards/our-world/

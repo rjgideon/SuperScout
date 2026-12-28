@@ -39,7 +39,7 @@
       ['<span class="pic">🔤</span>B', 'Bravo', 'B is Bravo.'],
       ['<span class="pic">🏨</span>H', 'Hotel', 'H is Hotel.'],
       ['<span class="pic">🍋</span>L', 'Lima', 'L is Lima.'],
-      ['<span class="pic">💃</span>T', 'Tango', 'T is Tango.'],
+      ['<span class="pic">🎵</span>T', 'Tango', 'T is Tango.'],
       ['<span class="pic">🦓</span>Z', 'Zulu', 'Z is Zulu.']
     ]
   }));

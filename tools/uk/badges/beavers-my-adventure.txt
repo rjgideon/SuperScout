@@ -1,0 +1,71 @@
+@badge beavers-my-adventure | My Adventure | Try adventurous activities, play outside, go on a nature walk and cross the road safely.
+@uksection beavers
+@award challenge
+@icon <path d="M3 20l6-10 4 6 3-4 5 8z"/><path d="M15 4v5"/><path d="M15 4l4 1.5-4 1.5"/>
+@version Follows the Beavers My Adventure page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group outdoors active
+@card Two adventurous activities, six outside activities, a ramble and the Green Cross Code.
+@official https://www.scouts.org.uk/beavers/awards/my-adventure/
+@grownup This challenge award has four parts: try two adventurous activities, take part in six other outdoor activities, go on a ramble or nature walk with a purpose, and learn the Green Cross Code and show they can cross a road safely. It is earned over time with the Colony, and the leaders decide when each part counts.
+@grownup Adventurous activities like climbing, archery or swimming are run by trained, qualified people. Please tell the leaders about any health needs, and practise road crossing together, holding hands, away from busy traffic.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Beaver.
+
+@section 1 | Two adventurous activities | Have a go at something new and exciting.
+
+@item 1 | Try two adventurous activities
+@todo try two adventurous activities with your Colony.
+- Ideas: archery, bouldering, climbing, a zip wire, crate stacking, grass sledging, swimming or pedal go-karts.
+- A trained instructor shows you how and keeps you safe.
+- Feeling a bit nervous is OK. Have a go and do your best.
+!play uk-bv-adv-pick
+@show
+- Take part in two adventurous activities, run by an instructor.
+- Listen to the safety talk and wear any helmet or harness you are given.
+- Tell your leader which two you did, so they can agree they count.
+@src Scouts: Beavers My Adventure award | https://www.scouts.org.uk/beavers/awards/my-adventure/
+
+@section 2 | Six outside activities | Have fun outdoors with your Colony.
+
+@item 2 | Take part in six other outside activities
+@todo take part in six more activities outside.
+- Ideas: follow a trail, build a den, try an obstacle course, roast marshmallows with a leader.
+- More ideas: make a sculpture from sand, snow or mud, play water games, fly a kite you made.
+- Keep count. Six is the goal.
+!play uk-bv-adv-count
+@show
+- Do six outdoor activities with your Colony, over a few weeks or months.
+- Tick each one off with your leader as you go.
+!never go near a fire unless a leader is right beside you.
+@src Scouts: Beavers My Adventure award | https://www.scouts.org.uk/beavers/awards/my-adventure/
+
+@section 3 | A ramble with a purpose | A walk where you look for something.
+
+@item 3 | Go on a ramble or nature walk with a purpose
+@todo go on a walk where you have a job to do.
+- "With a purpose" means you have something to find or do.
+- You could spot birds, find five kinds of leaf, or follow a map to a place.
+- Stay with your group and on the path. Take your litter home.
+!play uk-bv-adv-walk
+@show
+- Go on a ramble or nature walk with your Colony.
+- Do your job on the walk, then tell your leader what you found.
+@src Scouts: Beavers My Adventure award | https://www.scouts.org.uk/beavers/awards/my-adventure/
+@src GOV.UK: the Countryside Code | https://www.gov.uk/government/publications/the-countryside-code/the-countryside-code-advice-for-countryside-visitors
+
+@section 4 | The Green Cross Code | Cross the road safely.
+
+@item 4 | Learn the Green Cross Code and cross safely
+@todo learn the Green Cross Code and show you can use it.
+- Find a safe place to cross, like a crossing.
+- Stop where you can see what is coming.
+- Look all around and listen.
+- If traffic is coming, let it pass.
+- When it's safe, walk straight across. Keep looking and listening.
+!play uk-bv-adv-cross
+@show
+1. Say the Green Cross Code steps to your leader.
+2. With a leader or your grown-up beside you, cross a real road safely using the steps.
+!never run across the road, even if you think there is time.
+@src RoSPA: Stop, Look, Listen, Think and the Green Cross Code | https://www.rospa.com/getattachment/6543c347-4906-431c-a0c8-7d72c8d02c9e/The-Stop-Look-Listen-and-Think-sequence-and-the-Green-Cross-Code-Quick-Guide.pdf?lang=en-US
+@src Scouts: Beavers My Adventure award | https://www.scouts.org.uk/beavers/awards/my-adventure/

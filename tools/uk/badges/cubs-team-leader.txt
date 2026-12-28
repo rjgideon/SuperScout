@@ -1,0 +1,55 @@
+@badge cubs-team-leader | Team Leader | Lead your Six, welcome a new Cub, teach a skill and help your team's ideas happen.
+@uksection cubs
+@award challenge
+@icon <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/><path d="M12 15.6V21"/>
+@version Follows the Cubs Team Leader page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group skills
+@card Lead your Six, welcome new Cubs, teach a skill and speak up for your team.
+@official https://www.scouts.org.uk/cubs/awards/team-leader/
+@grownup This challenge award is done over at least three months. It has four parts: leading their Six or captaining a team, helping a new Cub join in, teaching another Cub a skill, and asking their team what they want to do and helping it happen. The leaders decide when each part is done.
+@grownup Any Cub can earn it, not only Sixers. The leaders will give your Cub chances to lead.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so ask the leaders if something won't work for your Cub.
+
+@section 1 | Lead a team | Over at least three months.
+
+@item 1 | Lead your Six or captain a team
+@todo lead your Six in an activity, or be captain of a team.
+- Make sure everyone knows what you're doing, and give everyone a job.
+- Check that everyone is OK, and that every Cub gets a say.
+!play uk-cb-tlead-lead
+@show
+- Lead an activity or game at a Pack meeting, with a leader nearby.
+- After, tell your leader what went well and what you'd do differently.
+@src Scouts: Cubs Team Leader award | https://www.scouts.org.uk/cubs/awards/team-leader/
+
+@section 2 | Help other Cubs | Welcome and teach.
+
+@item 2 | Help a new Cub join in
+@todo help a new Cub join in with the Pack meeting.
+- Say hello, tell them your name and ask theirs.
+- Show them where things are, and explain how the games work.
+- Make sure they're in your game or group.
+!play uk-cb-tlead-new
+@show
+- Look after a new Cub at a meeting, and tell your leader what you did.
+@src Scouts: Cubs Team Leader award | https://www.scouts.org.uk/cubs/awards/team-leader/
+
+@item 3 | Teach a skill
+@todo teach another Cub something new.
+- It could be a knot, a game, a magic trick or a craft.
+- Show it slowly, then let them try. Help, but don't do it for them.
+!play uk-cb-tlead-teach
+@show
+- Teach the skill, then watch the other Cub do it on their own.
+@src Scouts: Cubs Team Leader award | https://www.scouts.org.uk/cubs/awards/team-leader/
+
+@section 3 | Speak up for your team | Make their ideas happen.
+
+@item 4 | Ask your team
+@todo ask your Six or team what they want to do at Cubs, tell your leaders, and help make it happen.
+- Ask everyone, including quiet Cubs. Write the ideas down.
+- Tell your leaders the ideas, then help plan and run the one that's chosen.
+@show
+- Collect your team's ideas, share them with the leaders, and help with the activity when it happens.
+@src Scouts: Cubs Team Leader award | https://www.scouts.org.uk/cubs/awards/team-leader/

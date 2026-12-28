@@ -1,0 +1,63 @@
+@badge squirrels-all-around-us | All Around Us | Explore where you live, help your community, meet the Scout family and find out about another country.
+@uksection squirrels
+@award challenge
+@icon <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+@version Follows the Squirrels All Around Us page on scouts.org.uk (checked 28 December 2026)
+@checked 28 December 2026
+@group world
+@card Your local area, helping out, the Scout family and another country.
+@official https://www.scouts.org.uk/squirrels/awards/all-around-us/
+@grownup This challenge award has four parts, done over time with the Drey. Your Squirrel's leaders plan the visits and visitors, and decide when a part is done.
+@grownup Any contact with Scouts in another group or country is set up and watched by the leaders. If foods are tried, tell the leaders about allergies and foods your child doesn't eat.
+@grownup The official page says the requirements can be adapted to suit each young person's abilities, so talk to the leaders if something won't work for your Squirrel.
+
+@section 1 | Where I live | Start close to home.
+
+@item 1 | Explore your area
+@todo find out about places near you, what they are for and who goes there.
+- Think of places like a library, a park, a shop or a doctor's surgery.
+- What happens there? Who goes there?
+- You could meet a helper, like a police officer, firefighter, nurse, youth worker or lifeboat crew.
+!play uk-sq-around-places
+@show
+- Visit or talk about some places near you with your Drey.
+- Ask a visitor a question about their job.
+@src Scouts: Squirrels All Around Us | https://www.scouts.org.uk/squirrels/awards/all-around-us/
+
+@section 2 | Helping out | Squirrels are kind and helpful.
+
+@item 2 | Help your community
+@todo think of ways to help people or your area, and do some of them.
+- You could help look after nature, like picking up rubbish with gloves on.
+- You could help a friend, or help at home.
+@show
+- Choose some helpful jobs with your leader.
+- Do them, then say how it felt.
+@src Scouts: Squirrels All Around Us | https://www.scouts.org.uk/squirrels/awards/all-around-us/
+
+@section 3 | The Scout family | You are part of something big.
+
+@item 3 | Meet more Scouts
+@todo find out about the other sections in your group, or meet another group in the UK.
+- Squirrels are the youngest. Then come Beavers, Cubs, Scouts and Explorers.
+- You could play their favourite game, or do an activity together.
+- Ask what they do at their meetings.
+!play uk-sq-around-family
+@show
+- Meet or talk with another section or group, with your leaders.
+- Do an activity or play a game together.
+@src Scouts: Squirrels All Around Us | https://www.scouts.org.uk/squirrels/awards/all-around-us/
+@src Scouts: about Squirrels | https://www.scouts.org.uk/squirrels/
+
+@section 4 | Around the world | There are Scouts all over the world.
+
+@item 4 | Another country
+@todo find out some facts about another country and do an international activity.
+- You could talk to Scouts in another country, with your leaders.
+- You could try some new food, or make a model of something from there.
+!play uk-sq-around-world
+@show
+- Choose a country with your Drey and find out a few things about it.
+- Take part in an activity from that country.
+@discuss what was the most surprising thing you found out?
+@src Scouts: Squirrels All Around Us | https://www.scouts.org.uk/squirrels/awards/all-around-us/
