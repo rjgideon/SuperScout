@@ -555,28 +555,32 @@ def lure_popper():
 BLUE = lambda: mat('standing', '#2F6FA8', rough=0.3, coat=0.5)
 RED = lambda: mat('tag', '#C8453A', rough=0.3, coat=0.5)
 LR = 0.06   # line radius
-ER = 0.32   # eye radius
+ER = 0.24   # eye radius
 
 
 def knot_hook():
-    """A plain J hook lying flat: the eye ring at the origin, in the same plane as the bend (hole facing the camera),
-    the shank running straight left from it, the bend down and the point back up toward the eye."""
+    """A plain J hook lying flat: a small ring eye at the origin (hole facing the camera), a long straight shank
+    to the left, a round bend, and a short point running back parallel to the shank with the barb on its inside."""
     m = mat('hookmetal', '#4A535C', metal=1.0, rough=0.3)
-    bpy.ops.mesh.primitive_torus_add(major_radius=ER, minor_radius=0.07, location=(0, 0, 0))
+    w = 0.065
+    bpy.ops.mesh.primitive_torus_add(major_radius=ER, minor_radius=w, location=(0, 0, 0))
     e = bpy.context.active_object
     e.data.materials.append(m)
     bpy.ops.object.shade_smooth()
-    pts = catmull([(-ER, 0, 0), (-0.8, 0, 0), (-1.4, 0, 0), (-1.85, -0.12, 0), (-2.12, -0.55, 0), (-1.92, -1.0, 0),
-                   (-1.5, -1.13, 0), (-1.15, -0.98, 0), (-0.98, -0.78, 0)], 10)
-    tube(pts, 0.07, m, 'shank')
-    d = (pts[-1] - pts[-2]).normalized()
-    bpy.ops.mesh.primitive_cone_add(radius1=0.075, radius2=0, depth=0.32, location=pts[-1] + d * 0.14)
+    R, cx, cy = 0.5, -1.75, -0.5
+    pts = [Vector((-ER + 0.02, 0, 0)), Vector((-1.0, 0, 0))]
+    pts += [Vector((cx + R * math.cos(a), cy + R * math.sin(a), 0)) for a in [math.pi / 2 + k * math.pi / 16 for k in range(17)]]
+    pts += [Vector((-1.45, -1.0, 0)), Vector((-1.15, -0.97, 0))]
+    tube(catmull(pts, 6), w, m, 'shank')
+    tip = Vector((-1.15, -0.97, 0))
+    d = Vector((1.0, 0.1, 0)).normalized()
+    bpy.ops.mesh.primitive_cone_add(radius1=w * 1.05, radius2=0, depth=0.3, location=tip + d * 0.14)
     c = bpy.context.active_object
     c.rotation_euler = d.to_track_quat('Z', 'Y').to_euler()
     c.data.materials.append(m)
-    # barb: a small spike pointing back down from just below the tip
-    bd = Vector((0.35, -1.0, 0)).normalized()
-    bpy.ops.mesh.primitive_cone_add(radius1=0.055, radius2=0, depth=0.22, location=pts[-4] + Vector((0.09, -0.02, 0)) + bd * 0.08)
+    # barb: a small spike on the inside of the point, slanting back toward the bend
+    bd = Vector((-0.75, 0.66, 0)).normalized()
+    bpy.ops.mesh.primitive_cone_add(radius1=0.045, radius2=0, depth=0.2, location=tip + Vector((0.08, 0.04, 0)) + bd * 0.08)
     bb = bpy.context.active_object
     bb.rotation_euler = bd.to_track_quat('Z', 'Y').to_euler()
     bb.data.materials.append(m)
@@ -601,12 +605,12 @@ def knot(step):
     tight = step >= 5
     red = RED()
     # standing line: from the reel, in front of the eye, through the hole at its centre
-    tube(catmull([(7.0, 0, 0), (1.0, 0, 0.04), (0.45, 0, 0.16), (0.12, 0, 0.1), (0.0, 0, 0.0)], 10), LR, BLUE(), 'standing')
+    tube(catmull([(7.0, 0, 0), (2.0, 0, 0.03), (0.8, 0, 0.1), (0.3, 0, 0.13), (0.06, -0.01, 0.12), (-0.05, -0.04, 0.04), (-0.06, -0.08, -0.08), (0.06, -0.15, -0.15), (ER - 0.02, -0.12, -0.15)], 12), LR, BLUE(), 'standing')
     # tag: out of the back of the eye, then forward again below the standing line
     if tight:
-        lead0 = [(0.0, 0, 0.0), (-0.05, 0, -0.1), (0.12, -0.08, -0.16), (0.4, -0.2, -0.08), (0.62, -0.17, 0.0)]
+        lead0 = [(ER - 0.02, -0.12, -0.15), (0.4, -0.2, -0.08), (0.62, -0.17, 0.0)]
     else:
-        lead0 = [(0.0, 0, 0.0), (-0.05, 0, -0.12), (0.2, -0.22, -0.15), (0.6, -0.62, -0.04), (1.0, -0.6, 0.0), (1.12, -0.3, -0.08)]
+        lead0 = [(ER - 0.02, -0.12, -0.15), (0.42, -0.32, -0.12), (0.62, -0.62, -0.04), (1.0, -0.6, 0.0), (1.12, -0.3, -0.08)]
     if step == 1:
         tube(catmull(lead0[:4] + [(1.6, -0.62, 0), (3.0, -0.62, 0), (4.6, -0.62, 0)], 10), LR, red, 'tag')
         setup((0.9, -0.55, 0), (0.12, 0.22, 1.0), 7.4, 660, 282, line=1.4)
