@@ -7,7 +7,7 @@
     title: 'Festival stories', intro: 'What happens in the story?',
     qs: [
       { q: '<span class="pic">🪔</span>Diwali: who came home and was welcomed with lights?', a: ['Rama and Sita', 'A dragon', 'A giant'], why: 'Many Hindus remember Rama and Sita coming home at Diwali.' },
-      { q: '<span class="pic">🕎</span>Hanukkah: the oil was only enough for one day. How long did it last?', a: ['Eight days', 'One hour'], why: 'Jewish people light candles over eight nights to remember it.' },
+      { q: '<span class="pic">🕎</span>In the Hanukkah story, how long did the oil burn?', a: ['Eight days', 'One hour'], why: 'There was only oil for one day, but it burned for eight. Jewish people light candles for eight nights to remember it.' },
       { q: '<span class="pic">🫓</span>Passover: why did the bread not rise?', a: ['They left in a hurry', 'It was too cold'], why: 'There was no time, so Jewish people eat flat matzah at Passover.' },
       { q: '<span class="pic">⭐</span>Christmas: where was Jesus born?', a: ['Bethlehem', 'Under the sea'], why: 'Christians remember Jesus being born in Bethlehem.' }
     ]

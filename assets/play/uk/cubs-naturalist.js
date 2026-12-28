@@ -1,14 +1,31 @@
 /* Activities for the Cubs Naturalist guide (UK, ages 8 to 10½). Picture first. Tree clues from the Woodland Trust, bird clues from the RHS, code from the Countryside Code, feeding from the RSPB, foraging from GOV.UK. */
 (function () {
   "use strict";
+  /* Our own simple garden bird drawing, coloured per species so the picture shows its field marks. */
+  function bird(c) {
+    return '<span class="pic" aria-hidden="true"><svg viewBox="0 0 64 48" width="1.5em" height="1.1em" style="display:block;margin:0 auto">' +
+      '<path d="M8 30 L1 36 L4 38 L14 33 Z" fill="' + c.back + '"/>' +
+      '<ellipse cx="28" cy="29" rx="18" ry="12" fill="' + c.back + '"/>' +
+      '<ellipse cx="32" cy="33" rx="13" ry="9" fill="' + c.breast + '"/>' +
+      (c.stripe ? '<path d="M38 26 L35 41" stroke="' + c.stripe + '" stroke-width="3" stroke-linecap="round"/>' : '') +
+      '<ellipse cx="24" cy="28" rx="11" ry="7" fill="' + c.wing + '"/>' +
+      (c.bar ? '<path d="M15 28 Q24 31 33 27" stroke="' + c.bar + '" stroke-width="3" fill="none"/>' : '') +
+      '<circle cx="44" cy="18" r="10" fill="' + c.head + '"/>' +
+      (c.cheek ? '<ellipse cx="45" cy="21" rx="5" ry="3.6" fill="' + c.cheek + '"/>' : '') +
+      (c.face ? '<circle cx="50" cy="19" r="4.6" fill="' + c.face + '"/>' : '') +
+      '<path d="M53 16 L61 18.5 L53 21 Z" fill="' + c.beak + '"/>' +
+      (c.ring ? '<circle cx="47" cy="15.5" r="2.6" fill="' + c.ring + '"/>' : '') +
+      '<circle cx="47" cy="15.5" r="1.6" fill="#1B1B1B"/>' +
+      '<path d="M26 40 L24 46 M32 40 L32 46" stroke="#6B5A41" stroke-width="1.8" stroke-linecap="round"/></svg></span>';
+  }
   SS.add('uk-cb-nat-birds', SS.match({
     title: 'Garden bird clues', intro: 'Tap a bird, then tap its best clue.', left: 'Bird', right: 'Clue',
     pairs: [
-      ['<span class="pic">🐦</span>Robin', 'Bright red breast, brown back', 'The red breast is easy to spot all year.'],
-      ['<span class="pic">🐦</span>Blue tit', 'Blue and white head, yellow front', 'Its back is blue and green.'],
-      ['<span class="pic">🐦</span>Great tit', 'Black and white head, yellow front', 'Like a blue tit, but with a black and white head and a longer tail.'],
-      ['<span class="pic">🐦</span>Blackbird (male)', 'Jet black, yellow beak', 'Females are dark brown.'],
-      ['<span class="pic">🐦</span>Goldfinch', 'Red face, gold wing stripe', 'A bright red face and a golden yellow bar on each wing.']
+      [bird({ back: '#8A6A4A', wing: '#7A5C3E', breast: '#E2632B', head: '#8A6A4A', face: '#E2632B', beak: '#3A3A3A' }) + 'Robin', 'Bright red breast, brown back', 'The red breast is easy to spot all year.'],
+      [bird({ back: '#7BA05B', wing: '#3B82C4', breast: '#F2D03B', head: '#3B82C4', cheek: '#FFFFFF', beak: '#2E2E2E' }) + 'Blue tit', 'Blue and white head, yellow front', 'Its back is blue and green.'],
+      [bird({ back: '#7E9A4E', wing: '#5F7A8C', breast: '#F2D03B', stripe: '#1D1D1D', head: '#1D1D1D', cheek: '#FFFFFF', beak: '#2E2E2E' }) + 'Great tit', 'Black and white head, yellow front', 'Like a blue tit, but with a black and white head and a longer tail.'],
+      [bird({ back: '#1D1D1D', wing: '#2A2A2A', breast: '#262626', head: '#1D1D1D', ring: '#F2A91F', beak: '#F2A91F' }) + 'Blackbird (male)', 'Jet black, yellow beak', 'Females are dark brown.'],
+      [bird({ back: '#C9A36B', wing: '#1D1D1D', bar: '#F4C430', breast: '#F1E6D2', head: '#1D1D1D', cheek: '#FFFFFF', face: '#D7263D', beak: '#E9D9C0' }) + 'Goldfinch', 'Red face, gold wing stripe', 'A bright red face and a golden yellow bar on each wing.']
     ]
   }));
 
