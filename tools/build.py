@@ -270,6 +270,8 @@ def inline_figs(page):
         svg = re.sub(r'url\(#([^)]+)\)', lambda i: 'url(#%s%s)' % (pre, i.group(1)), svg)
         svg = re.sub(r'href="#([^"]+)"', lambda i: 'href="#%s%s"' % (pre, i.group(1)), svg)
         svg = re.sub(r'aria-label="[^"]*"', 'aria-label="%s"' % alt, svg, count=1)
+        # pictures a figure links to (the 3D knot renders) sit beside it in assets/fig
+        svg = re.sub(r'(<image\b[^>]*\bhref=")(?!#|data:|https?:|/)([^"]+)"', r'\1assets/fig/\2"', svg)
         w = int(re.search(r'viewBox="0 0 (\d+)', svg).group(1))
         return '<div class="fig-box%s">%s</div>' % (' small' if w < 560 else '', svg)
     return re.sub(r'<img src="assets/fig/([\w-]+)\.svg" alt="([^"]*)"[^>]*>', one, page)
