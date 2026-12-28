@@ -8,6 +8,7 @@ S(id, title, card, uses, ask, body, ...)
   note_first  True when the last page is one full table, so the closing note prints on page 1
   copies  names for several copies of the same sheet, such as one for each hike
   land    True for landscape paper
+  name_w, head_more  widths of the name and date fields, and fields that share their line (saves room)
 Field keys must not change once a sheet is live, or Scouts lose what they saved.
 Leave the Scout's thinking to the Scout: headings and the right number of rows, never the answers.
 """
@@ -328,11 +329,11 @@ S('fitness-program', '12-week fitness program', 'Your test results, a 12-week ou
 S('fitness-log', '12-week fitness log', 'What you did in each workout, and how your three healthy eating goals went each week.',
   [(PF, '8', '8')],
   'complete your 12-week program and keep a log of your activity (how long, how far, how many repetitions, your exercise heart rate and so on) and a log of your weekly healthy eating goals.',
-  [H('Activity log'), T('a', [('Date', 'd', 11), ('Activity', 'a', 25), ('How long', 't', 12), ('How far', 'f', 12), ('Reps', 'r', 10), ('Heart rate', 'h', 11), ('Notes', 'n', 19)], 23, more=True, h='.29in'),
-   BRK(), T('b', [('Date', 'd', 11), ('Activity', 'a', 25), ('How long', 't', 12), ('How far', 'f', 12), ('Reps', 'r', 10), ('Heart rate', 'h', 11), ('Notes', 'n', 19)], 30, more=True, h='.29in', caption='Activity log, continued'),
-   BRK(), H('Healthy eating goals, week by week', 'Copy your three goals from requirement 6b. Then say how each one went.'),
-   R(F('Goal 1', 'g1', 4, 2), F('Goal 2', 'g2', 4, 2), F('Goal 3', 'g3', 4, 2)),
-   T('g', [('Goal 1', 'a', 23), ('Goal 2', 'b', 23), ('Goal 3', 'c', 23), ('What helped', 'h', 21)], 12, num=True, first='Week', h='.44in'),
+  [FLOW(), H('Activity log'), T('a', [('Date', 'd', 11), ('Activity', 'a', 25), ('How long', 't', 12), ('How far', 'f', 12), ('Reps', 'r', 10), ('Heart rate', 'h', 11), ('Notes', 'n', 19)], 28, more=True, h='.25in'),
+   BRK(), T('b', [('Date', 'd', 11), ('Activity', 'a', 25), ('How long', 't', 12), ('How far', 'f', 12), ('Reps', 'r', 10), ('Heart rate', 'h', 11), ('Notes', 'n', 19)], 10, more=True, h='.25in', caption='Activity log, continued'),
+   H('Healthy eating goals, week by week', 'Copy your three goals from requirement 6b. Then say how each one went.'),
+   R(F('Goal 1', 'g1', 4), F('Goal 2', 'g2', 4), F('Goal 3', 'g3', 4)),
+   T('g', [('Goal 1', 'a', 23), ('Goal 2', 'b', 23), ('Goal 3', 'c', 23), ('What helped', 'h', 21)], 12, num=True, first='Week', h='.28in'),
    BOX('How well I met my goals over the 12 weeks', 'sum', 2)],
   tips=['Write only what fits the activity. A swim has a distance, pushups have reps.', 'Your outline and test results go on the [12-week fitness program](fitness-program.html).', HEART_TIP])
 
@@ -360,33 +361,27 @@ G = [('Income', 'i', ['Allowance', 'Gifts', 'Wages', '']), ('Expenses', 'e', [''
 S('budget-13-week', '13-week budget and money record', 'Plan 13 weeks of income, expenses and savings, record what really happened, and compare the two.',
   [(PM, '2', '2a')],
   'prepare a budget of your expected income, expenses and savings for 13 weeks in a row, and say how you\'d balance it or use what\'s left. Then record your actual income, expenses and savings for the same 13 weeks, and compare.',
-  [H('Before you fill in the numbers'),
-   R(F('Week 1 starts on', 'w1', 4), F('Week 13 ends on', 'w13', 4), F('What I\'m saving for', 'goal', 4)),
-   BOX('What\'s coming up in these 13 weeks that brings in money or costs money', 'ahead', 3),
-   H('After you fill in the budget'),
-   R(F('If expenses are more than income, how I\'ll balance the budget', 'bal', 6, 5), F('If income is more than expenses, how I\'ll use the extra', 'ext', 6, 5)),
-   BRK(), H('My budget: what I expect'),
+  [BOX('Before you fill in the numbers: what\'s coming up in these 13 weeks that brings in money or costs money', 'ahead', 2),
+   H('My budget: what I expect'),
    MONEYGRID('b', G, 13),
-   BRK(), H('My record: what really happened'), MONEYGRID('a', G, 13, names_from='b'),
-   BRK(), H('Compare'),
-   ''.join(['<table class="tb"><colgroup><col style="width:28%"><col style="width:16%"><col style="width:16%"><col style="width:16%"><col style="width:24%"></colgroup><thead><tr><th scope="col">Line</th><th scope="col">Budget, 13 weeks</th><th scope="col">Actual, 13 weeks</th><th scope="col">Actual minus budget</th><th scope="col">Why</th></tr></thead><tbody>'] +
-           ['<tr><th scope="row">%s</th><td class="o" data-l="Budget, 13 weeks">%s</td><td class="o" data-l="Actual, 13 weeks">%s</td><td class="o" data-l="Actual minus budget">%s</td><td data-l="Why"><span class="g" data-v=""><textarea rows="1" data-k="why.%s%d" aria-label="%s, why" autocomplete="off"></textarea></span></td></tr>' % (
-               nm or '<div class="echo" data-echo="b%s.%d.name"></div>' % (g, i), OUTPUT('b%s.%d.*' % (g, i), True), OUTPUT('a%s.%d.*' % (g, i), True), OUTPUT('a%s.%d.* - b%s.%d.*' % (g, i, g, i), True), g, i, nm or '%s line %d' % (t, i + 1))
-            for t, g, names in G for i, nm in enumerate(names)] + ['</tbody></table>']),
-   R(F('When my budget worked', 'ok', 4, 3), F('When it didn\'t', 'no', 4, 3), F('What I\'d do differently next time', 'diff', 4, 3))],
+   BRK(), H('After you fill in the budget'),
+   R(F('If expenses are more than income, how I\'ll balance the budget', 'bal', 6, 2), F('If income is more than expenses, how I\'ll use the extra', 'ext', 6, 2)),
+   H('My record: what really happened, compared with my budget'), MONEYGRID('a', G, 13, names_from='b', compare='b'),
+   R(F('When my budget worked', 'ok', 4, 2), F('When it didn\'t', 'no', 4, 2), F('What I\'d do differently next time', 'diff', 4, 2))],
+  name_w=(4, 2), head_more=[F('Week 1 starts on', 'w1', 2), F('Week 13 ends on', 'w13', 2), F('What I\'m saving for', 'goal', 2)],
   land=True, tips=['Name your expenses and savings in the first column. The names carry over to the next pages.', 'Small amounts are fine, and so is money you give away. If you have little or no income right now, ask your counselor how they\'d like you to do this one.', 'Use whole dollars or dollars and cents, without account numbers. Income or savings that come from gifts, tips or odd jobs count.', 'The merit badge pamphlet has forms for this too, and the requirement lets you use those, your own or a computer version.'])
 
 DAYS7 = ['Mon.', 'Tue.', 'Wed.', 'Thu.', 'Fri.', 'Sat.', 'Sun.']
 S('week-planner', 'One-week planner and diary', 'A to-do list in order of importance, a seven-day schedule, and a diary of how the week really went.',
   [(PM, '8a, 8b and 8c', '8a')],
   'write a to-do list for the coming week in order of importance, make a seven-day schedule with your set activities and the times you\'ll do your to-dos, then follow it for a week and keep a daily diary of when you finished each task compared to when you planned to.',
-  [H('To-do list (8a)', 'Number 1 is the most important to you.'),
-   HALF([T('t', [('Task', 't', 62), ('Due', 'd', 26)], 7, num=True)], [T('u', [('Task', 't', 62), ('Due', 'd', 26)], ['8', '9', '10', '11', '12', '13', '14'], first='No.')]),
-   BRK(), H('Seven-day schedule (8b)', 'Put in set activities first, such as school, practice, jobs, chores, Scouts, worship and clubs. Then fit in your to-dos.'),
-   T('s', [(d, 'd%d' % i, 12.5) for i, d in enumerate(DAYS7)], ['Before school', 'Morning', 'Midday', 'After school', 'Evening', 'Night'], first='Time', h='.86in'),
+  [H('To-do list (8a): number 1 is the most important to you'),
+   HALF([T('t', [('Task', 't', 62), ('Due', 'd', 26)], 7, num=True, h='.24in')], [T('u', [('Task', 't', 62), ('Due', 'd', 26)], ['8', '9', '10', '11', '12', '13', '14'], first='No.', h='.24in')]),
+   H('Seven-day schedule (8b): set activities first, then your to-dos'),
+   T('s', [(d, 'd%d' % i, 12.5) for i, d in enumerate(DAYS7)], ['Before school', 'Morning', 'Midday', 'After school', 'Evening', 'Night'], first='Time', h='.36in'),
    BRK(), H('Daily diary (8c)'), T('d', [('Day', 'd', 9), ('Task I finished', 't', 28), ('Planned for', 'p', 15), ('Really done', 'r', 15), ('What happened', 'w', 33)], 16, more=True, h='.29in'),
    R(F('When my schedule worked', 'ok', 4, 2), F('When it didn\'t', 'no', 4, 2), F('What I\'d change next time (8d)', 'diff', 4, 2))],
-  land=True, second='Week of', tips=['Start the week on any day. If your schedule isn\'t a school schedule, use the time rows that fit you.'])
+  land=True, second='Week of', tips=['In the schedule, put in set activities first, such as school, practice, jobs, chores, Scouts, worship and clubs. Then fit in your to-dos.', 'Start the week on any day. If your schedule isn\'t a school schedule, use the time rows that fit you.'])
 
 S('project-plan', 'Project plan on paper', 'Goal, timeline, resources and budget for a project you plan but don\'t have to carry out.',
   [(PM, '9', '9a')],

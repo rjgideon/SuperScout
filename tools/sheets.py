@@ -177,12 +177,14 @@ def DAYGRID(key, names, days, per):
     return ''.join(o)
 
 
-def MONEYGRID(key, groups, weeks, names_from=None):
-    """Money by week. groups: (title, key, [row names or '' for a blank to fill in]). names_from: echo names typed on another grid."""
-    o = ['<div class="scroll" tabindex="0" role="group" aria-label="Weeks 1 to %d"><table class="tb weeks"><thead><tr><th scope="col">Week</th>' % weeks]
-    o += ['<th scope="col">%d</th>' % w for w in range(1, weeks + 1)] + ['<th scope="col">Total</th></tr></thead><tbody>']
+def MONEYGRID(key, groups, weeks, names_from=None, compare=None):
+    """Money by week. groups: (title, key, [row names or '' for a blank to fill in]). names_from: echo names typed on another grid.
+    compare: key of the budget grid; adds its 13-week total, actual minus budget, and a why box (keys why.<group><row>) to each line."""
+    cmp = ['Budget', 'Difference', 'Why'] if compare else []
+    o = ['<div class="scroll" tabindex="0" role="group" aria-label="Weeks 1 to %d"><table class="tb weeks%s"><thead><tr><th scope="col">Week</th>' % (weeks, ' cmp' if compare else '')]
+    o += ['<th scope="col">%d</th>' % w for w in range(1, weeks + 1)] + ['<th scope="col">Total</th>'] + ['<th scope="col" class="c%d">%s</th>' % (j, c) for j, c in enumerate(cmp)] + ['</tr></thead><tbody>']
     for title, g, names in groups:
-        o.append('<tr class="grp"><th scope="colgroup" colspan="%d">%s</th></tr>' % (weeks + 2, title))
+        o.append('<tr class="grp"><th scope="colgroup" colspan="%d">%s</th></tr>' % (weeks + 2 + len(cmp), title))
         for i, nm in enumerate(names):
             nk = '%s%s.%d.name' % (names_from or key, g, i)
             if nm: cell = '<div class="echo" style="padding:6px">%s</div>' % nm
@@ -190,14 +192,25 @@ def MONEYGRID(key, groups, weeks, names_from=None):
             else: cell = area(nk).replace('<textarea', '<textarea aria-label="%s, name of line %d"' % (title, i + 1))
             o.append('<tr><th scope="row">%s</th>' % cell)
             o += ['<td><input type="text" inputmode="decimal" data-k="%s%s.%d.%d" aria-label="%s, week %d" autocomplete="off"></td>' % (key, g, i, w, esc(nm or '%s line %d' % (title, i + 1)), w) for w in range(1, weeks + 1)]
-            o.append('<td class="num">%s</td></tr>' % OUTPUT('%s%s.%d.*' % (key, g, i)))
+            o.append('<td class="num">%s</td>' % OUTPUT('%s%s.%d.*' % (key, g, i)))
+            if compare:
+                o.append('<td class="num">%s</td><td class="num">%s</td>' % (OUTPUT('%s%s.%d.*' % (compare, g, i)), OUTPUT('%s%s.%d.* - %s%s.%d.*' % (key, g, i, compare, g, i))))
+                o.append('<td>%s</td>' % area('why.%s%d' % (g, i)).replace('<textarea', '<textarea aria-label="%s, why"' % esc(nm or '%s line %d' % (title, i + 1))))
+            o.append('</tr>')
         o.append('<tr class="sum"><th scope="row">Total %s</th>' % title.lower().split(',')[0])
         o += ['<td class="num">%s</td>' % OUTPUT('%s%s.*.%d' % (key, g, w)) for w in range(1, weeks + 1)]
-        o.append('<td class="num">%s</td></tr>' % OUTPUT('%s%s.*.*' % (key, g)))
+        o.append('<td class="num">%s</td>' % OUTPUT('%s%s.*.*' % (key, g)))
+        if compare:
+            o.append('<td class="num">%s</td><td class="num">%s</td><td></td>' % (OUTPUT('%s%s.*.*' % (compare, g)), OUTPUT('%s%s.*.* - %s%s.*.*' % (key, g, compare, g))))
+        o.append('</tr>')
     gs = [g for _, g, _ in groups]
+    left = lambda k: ' - '.join('%s%s.*.*' % (k, g) for g in gs)
     o.append('<tr class="sum"><th scope="row">Left over<br><small>income, minus the rest</small></th>')
     o += ['<td class="num">%s</td>' % OUTPUT(' - '.join('%s%s.*.%d' % (key, g, w) for g in gs)) for w in range(1, weeks + 1)]
-    o.append('<td class="num">%s</td></tr></tbody></table></div>' % OUTPUT(' - '.join('%s%s.*.*' % (key, g) for g in gs)))
+    o.append('<td class="num">%s</td>' % OUTPUT(left(key)))
+    if compare:
+        o.append('<td class="num">%s</td><td class="num">%s</td><td></td>' % (OUTPUT(left(compare)), OUTPUT('%s - %s' % (left(key), left(compare)))))
+    o.append('</tr></tbody></table></div>')
     return ''.join(o)
 
 
@@ -301,7 +314,8 @@ def page(s):
     o.append('<div class="top"><div><h2>%s</h2><p>For %s%s</p></div><p class="mark">Super Scout <span>Study Guides</span><span class="src">rjgideon.github.io/SuperScout<br>Free to share, not for sale</span></p></div>' % (
         rich(s['title']), plain, ' <span class="copy">| <span class="copyname">%s</span></span>' % esc(s['copies'][0]) if s.get('copies') else ''))
     o.append('<p class="asks"><strong>The requirement asks you to:</strong> %s</p>' % rich(s['ask']))
-    o.append(R(F('Scout\'s name', 'name', 7), F(s.get('second', 'Date started'), 'when', 5)))
+    nw = s.get('name_w', (7, 5))  # head_more: fields that share the name line, to save room
+    o.append(R(F('Scout\'s name', 'name', nw[0]), F(s.get('second', 'Date started'), 'when', nw[1]), *s.get('head_more', [])))
     end = ('<p class="end">Optional help for the written part only, not an official Scouting America form. You still show, explain or discuss the rest with your %s, '
            'who decides when the requirement is complete. Checked %s.</p>' % (who, CHECKED))
     body = sections(s['body'])

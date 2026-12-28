@@ -69,6 +69,15 @@
       if (!rowsOf(t).length) return;
       for (var i = 0, n = Math.min(300, r[t] | 0); i < n; i++) addRow(t);
     });
+    // a sheet can print fewer blank rows than it once did: rows that hold saved entries always come back
+    var need = {};
+    Object.keys(data).forEach(function (k) {
+      var m = /^([\w-]+)\.(\d+)\./.exec(k), v = data[k];
+      if (m && v !== '' && v !== false && v != null) need[m[1]] = Math.max(need[m[1]] || 0, +m[2] + 1);
+    });
+    Object.keys(need).forEach(function (t) {
+      for (var n = rowsOf(t).length; n && n < Math.min(300, need[t]); n++) addRow(t);
+    });
   }
 
   // ---- values in and out of the page ----
