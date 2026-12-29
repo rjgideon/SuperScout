@@ -67,17 +67,26 @@
     s += '<path d="M' + p[0] + ' ' + (up ? y0 + 40 : y0 - 40) + 'V' + (up ? tip + 14 : tip - 14) + '" stroke="#C8453A" stroke-width="9"/><path d="M' + (p[0] - 16) + ' ' + (up ? tip + 22 : tip - 22) + 'l16 ' + (up ? -22 : 22) + 'l16 ' + (up ? 22 : -22) + 'z" fill="#C8453A"/>';
     return s + "</svg>";
   }
+  // A .22 rimfire cartridge cut in half, drawn in grays; only the part being asked about is colored, outlined and pointed at.
+  var ROUND_AT = { "case": [120, 20], primer: [56, 12], powder: [94, 26], bullet: [186, 22] };
   function roundArt(hi) {
-    function on(k, base) { return hi === k ? "#F2C14E" : base; }
-    var s = '<svg viewBox="0 0 220 64" width="220" height="64"><rect width="220" height="64" rx="6" fill="#F4F6F8"/>';
-    s += '<path d="M60 22h96v22H60z" fill="' + on("case", "#E0B451") + '" stroke="#1B1F1D" stroke-width="1.5"/><path d="M156 22h14q26 0 34 11q-8 11-34 11h-14z" fill="' + on("bullet", "#B9763F") + '" stroke="#1B1F1D" stroke-width="1.5"/>';
-    s += '<rect x="52" y="18" width="8" height="30" fill="' + on("primer", "#E0B451") + '" stroke="#1B1F1D" stroke-width="1.5"/>';
-    var g = ""; for (var i = 0; i < 18; i++) g += '<circle cx="' + (68 + (i * 37) % 84) + '" cy="' + (27 + (i * 13) % 13) + '" r="2"/>';
-    s += '<g fill="' + (hi === "powder" ? "#C8453A" : "#4A535C") + '">' + g + "</g>";
+    var Y = "#F2C14E", O = "#C8453A";
+    function f(k, base) { return hi === k ? Y : base; }
+    function st(k) { return hi === k ? ' stroke="' + O + '" stroke-width="2.6"' : ' stroke="#7B858E" stroke-width="1"'; }
+    var s = '<svg viewBox="0 0 220 86" width="220" height="86" role="img" aria-label="A .22 rimfire cartridge cut in half, with one part colored yellow"><rect width="220" height="86" rx="6" fill="#F4F6F8"/><g transform="translate(0 20)">';
+    s += '<path d="M60 20h96v24H60z" fill="' + f("case", "#C3CAD0") + '"' + st("case") + '/><rect x="50" y="14" width="12" height="36" rx="2" fill="' + f("case", "#C3CAD0") + '"' + st("case") + '/>';
+    s += '<rect x="64" y="24" width="90" height="16" fill="#F4F6F8" stroke="#AEB6BD" stroke-width=".8"/>';
+    s += '<path d="M52 16h6v8h-6zM52 40h6v8h-6z" fill="' + f("primer", "#8C969F") + '"' + (hi === "primer" ? ' stroke="' + O + '" stroke-width="2"' : "") + "/>";
+    if (hi === "powder") s += '<rect x="65" y="25" width="56" height="14" rx="2" fill="' + Y + '" stroke="' + O + '" stroke-width="2.6"/>';
+    var g = ""; for (var i = 0; i < 14; i++) g += '<circle cx="' + (69 + (i * 17) % 50) + '" cy="' + (28 + (i * 5) % 9) + '" r="1.6"/>';
+    s += '<g fill="' + (hi === "powder" ? "#1B1F1D" : "#8C969F") + '">' + g + "</g>";
+    s += '<path d="M124 24h32v16h-32zM156 20h14q26 0 34 12q-8 12-34 12h-14z" fill="' + f("bullet", "#B0B8BF") + '"' + st("bullet") + "/></g>";
+    var p = ROUND_AT[hi];
+    if (p) s += '<path d="M' + p[0] + " 2V" + (p[1] + 20 - 4) + '" stroke="' + O + '" stroke-width="3"/><path d="M' + (p[0] - 6) + " " + (p[1] + 20 - 10) + "l6 8l6 -8z" + '" fill="' + O + '"/>';
     return s + "</svg>";
   }
   SS.add("rs-parts", SS.match({
-    title: "Stock, action, barrel", intro: "In the rifle pictures, the red arrow points at one part, colored yellow. The last four are the yellow parts of a .22 rimfire cartridge. Match each to its job.", left: "Part", right: "What it does", take: 7,
+    title: "Stock, action, barrel", intro: "In the rifle pictures, the red arrow points at one part, colored yellow. The last four show a .22 rimfire cartridge cut in half. Match each yellow part to its job.", left: "Part", right: "What it does", take: 7,
     pairs: [
       [rifleArt("stock"), "Holds the rifle together; you hold it", "The stock rests against your shoulder and cheek."],
       [rifleArt("action"), "Loads, fires and unloads", "The action holds the bolt, the trigger and the safety."],
