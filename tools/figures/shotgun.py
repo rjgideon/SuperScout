@@ -29,35 +29,29 @@ def svg(w, h, alt, body):
 
 
 def parts():
-    ox, oy = 28, 150
-    s = [text(400, 28, 'Parts of a pump-action shotgun', 'middle', 20, True), '<g transform="translate(%g %g)">' % (ox, oy)]
-    s.append('<path d="%s" fill="%s" stroke="%s" stroke-width="2" stroke-linejoin="round"/><rect x="0" y="12" width="11" height="82" rx="3" fill="#3A3A3A"/>' % (STOCK, WOOD, INK))
-    s.append('<path d="M330 2H650V14H330Z" fill="%s" stroke="%s" stroke-width="2"/><rect x="648" y="0" width="14" height="16" rx="3" fill="%s"/>' % (STEEL, INK, DARK))
-    s.append('<path d="M330 -10H740V0H330Z" fill="%s" stroke="%s" stroke-width="2"/><path d="M332 -13H736" stroke="%s" stroke-width="3"/>' % (DARK, INK, STEEL))
-    s.append(''.join('<path d="M%d -13V-10" stroke="%s" stroke-width="3"/>' % (x, STEEL) for x in range(350, 730, 30)))
-    s.append('<circle cx="736" cy="-16" r="3.5" fill="#E9EEF2" stroke="%s" stroke-width="1.5"/>' % INK)
-    s.append('<path d="M380 -1H540Q548 10 540 22H380Q372 10 380 -1Z" fill="%s" stroke="%s" stroke-width="2"/>' % (WOOD, INK))
-    s.append(''.join('<path d="M%d 2V19" stroke="#6E4528" stroke-width="2"/>' % x for x in range(392, 532, 12)))
-    s.append('<rect x="208" y="-14" width="124" height="40" rx="6" fill="%s" stroke="%s" stroke-width="2"/><rect x="250" y="-6" width="50" height="12" rx="2" fill="%s"/>' % (STEEL, INK, DARK))
-    s.append('<path d="M232 26Q232 52 256 52Q282 52 288 26" fill="none" stroke="%s" stroke-width="4"/><path d="M256 28Q262 40 256 48" fill="none" stroke="%s" stroke-width="4" stroke-linecap="round"/>' % (DARK, DARK))
-    s.append('<rect x="276" y="24" width="10" height="6" rx="2" fill="#C8453A"/>')  # cross-bolt safety
-    s.append('</g>')
-    P = lambda x, y: (ox + x, oy + y)
-    s.append(label(*P(5, 60), 20, 250, 'Butt pad', 'start'))
-    s.append(label(*P(110, 50), 120, 250, 'Stock', 'start'))
-    s.append(label(*P(120, 11), 120, 90, 'Comb', 'start'))
-    s.append(label(*P(176, 72), 210, 250, 'Grip', 'start'))
-    s.append(label(*P(256, 44), 290, 226, 'Trigger and guard', 'start'))
-    s.append(label(*P(281, 27), 330, 200, 'Safety', 'start'))
-    s.append(label(*P(270, -10), 240, 90, 'Receiver (action)', 'start'))
-    s.append(label(*P(275, 0), 430, 90, 'Ejection port', 'start'))
-    s.append(label(*P(460, 15), 480, 226, 'Forearm (slide)', 'start'))
-    s.append(label(*P(600, 8), 620, 200, 'Magazine tube', 'start'))
-    s.append(label(*P(600, -5), 640, 110, 'Barrel', 'start'))
-    s.append(label(*P(520, -13), 560, 90, 'Rib', 'start'))
-    s.append(label(*P(736, -16), 770, 70, 'Bead', 'end'))
-    s.append(text(400, 290, 'Slide the forearm back to open the action, and forward to close it.', 'middle', 15))
-    return svg(800, 306, 'A pump-action shotgun with its parts labeled: butt pad, stock, comb, grip, trigger and guard, safety, receiver, ejection port, forearm, magazine tube, barrel, rib and bead', ''.join(s))
+    """The labeled shotgun: a 3D render from tools/figures/guns3d/shotgun.py, with leader lines to each part."""
+    import json
+    P = json.load(open(os.path.join(ROOT, 'tools', 'figures', 'guns3d', 'shotgun-points.json')))['shotgun-side']
+    W, top, k = 1000, 118, 1000 / P['size'][0]
+    ih = P['size'][1] * k
+    at = lambda key: (P[key][0] * k, top + P[key][1] * k)
+    s = [text(500, 30, 'Parts of a pump-action shotgun', 'middle', 20, True),
+         '<image href="shotgun-side.webp" x="0" y="%g" width="%g" height="%g"/>' % (top, W, ih)]
+    above = [('comb', 'Comb'), ('receiver', 'Receiver (action)'), ('port', 'Ejection port'), ('rib', 'Rib'), ('barrel', 'Barrel'), ('bead', 'Bead')]
+    below = [('pad', 'Butt pad'), ('stock', 'Stock'), ('grip', 'Grip'), ('trigger', 'Trigger and guard'), ('safety', 'Safety'), ('forearm', 'Forearm (slide)'), ('magazine', 'Magazine tube')]
+    tx_above = {'comb': 150, 'receiver': 480, 'port': 300, 'rib': 610, 'barrel': 820, 'bead': 985}
+    ty_above = {'comb': 92, 'receiver': 92, 'port': 70, 'rib': 70, 'barrel': 92, 'bead': 70}
+    tx_below = {'pad': 20, 'stock': 150, 'grip': 280, 'trigger': 470, 'safety': 340, 'forearm': 640, 'magazine': 800}
+    ty_below = {'pad': 340, 'stock': 316, 'grip': 340, 'trigger': 316, 'safety': 364, 'forearm': 340, 'magazine': 316}
+    for key, t in above:
+        x, y = at(key)
+        anchor = 'end' if key == 'bead' else 'start'
+        s.append(label(x, y, tx_above[key] + (6 if anchor == 'end' else -6), ty_above[key], t, anchor))
+    for key, t in below:
+        x, y = at(key)
+        s.append(label(x, y, tx_below[key] - 6, ty_below[key], t, 'start'))
+    s.append(text(500, 398, 'Slide the forearm back to open the action, and forward to close it.', 'middle', 15))
+    return svg(W, 414, 'A pump-action shotgun with its parts labeled: butt pad, stock, comb, grip, trigger and guard, safety, receiver, ejection port, forearm, magazine tube, barrel, rib and bead', ''.join(s))
 
 
 def shell():

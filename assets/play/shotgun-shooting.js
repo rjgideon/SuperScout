@@ -43,26 +43,19 @@
   }));
 
   // ---------- parts ----------
-  var STOCK = "M10 14L196 8Q206 6 212 4V36Q196 38 190 50Q186 70 188 82L162 86Q156 70 144 58L12 92Z";
-  function shotgun(hi) {
-    function on(k, base) { return hi === k ? "#F2C14E" : base; }
-    var s = "";
-    if (hi === "bead" || hi === "rib" || hi === "magazine" || hi === "barrel") s += '<rect x="' + (hi === "bead" ? 716 : hi === "magazine" ? 324 : 324) + '" y="' + (hi === "magazine" ? -4 : -28) + '" width="' + (hi === "bead" ? 40 : hi === "magazine" ? 350 : 430) + '" height="' + (hi === "magazine" ? 26 : 36) + '" rx="12" fill="#F2C14E" opacity=".55"/>';
-    s += '<path d="' + STOCK + '" fill="' + on("stock", "#8A5A36") + '" stroke="#1B1F1D" stroke-width="3" stroke-linejoin="round"/><rect x="0" y="12" width="11" height="82" rx="3" fill="#3A3A3A"/>';
-    s += '<path d="M330 2H650V14H330Z" fill="' + on("magazine", "#56616B") + '" stroke="#1B1F1D" stroke-width="3"/><rect x="648" y="0" width="14" height="16" rx="3" fill="#2B3238"/>';
-    s += '<path d="M330 -10H740V0H330Z" fill="' + on("barrel", "#2B3238") + '" stroke="#1B1F1D" stroke-width="3"/>';
-    s += '<path d="M332 -13H736" stroke="' + on("rib", "#56616B") + '" stroke-width="' + (hi === "rib" ? 5 : 3) + '"/>';
-    for (var x = 350; x < 730; x += 30) s += '<path d="M' + x + ' -13V-10" stroke="#56616B" stroke-width="3"/>';
-    s += '<circle cx="736" cy="-16" r="' + (hi === "bead" ? 6 : 3.5) + '" fill="' + on("bead", "#E9EEF2") + '" stroke="#1B1F1D" stroke-width="1.5"/>';
-    s += '<path d="M380 -1H540Q548 10 540 22H380Q372 10 380 -1Z" fill="' + on("forearm", "#8A5A36") + '" stroke="#1B1F1D" stroke-width="3"/>';
-    for (x = 392; x < 532; x += 12) s += '<path d="M' + x + ' 2V19" stroke="#6E4528" stroke-width="2"/>';
-    s += '<rect x="208" y="-14" width="124" height="40" rx="6" fill="' + on("receiver", "#56616B") + '" stroke="#1B1F1D" stroke-width="3"/><rect x="250" y="-6" width="50" height="12" rx="2" fill="#2B3238"/>';
-    s += '<path d="M232 26Q232 52 256 52Q282 52 288 26" fill="none" stroke="#2B3238" stroke-width="5"/><path d="M256 28Q262 40 256 48" fill="none" stroke="' + (hi === "trigger" ? "#F2C14E" : "#2B3238") + '" stroke-width="' + (hi === "trigger" ? 8 : 5) + '" stroke-linecap="round"/>';
-    return s;
+  // The pictures are 3D renders (tools/figures/guns3d/shotgun.py) with one part in yellow; the red arrow points at it.
+  var FIG = ((document.currentScript && document.currentScript.src) || "").replace(/assets\/play\/[^\/]*$/, "") + "assets/fig/";
+  var GUN_AT = {"stock": [130.0, 83.5], "receiver": [402.0, 46.2], "forearm": [570.0, 46.6], "magazine": [690.0, 44.2], "barrel": [790.0, 26.9], "rib": [510.0, 13.7], "bead": [865.0, 11.3], "trigger": [305.0, 70.3], "safety": [298.0, 61.0]}, GW = 877, GH = 150;
+  function gunArt(hi) {
+    var p = GUN_AT[hi], up = /stock|trigger|safety/.test(hi), y0 = up ? p[1] + 46 : p[1] - 46, tip = up ? p[1] + 8 : p[1] - 8;
+    var s = '<svg viewBox="0 ' + (-50) + ' ' + GW + ' ' + (GH + 100) + '" width="220" height="' + Math.round(220 * (GH + 100) / GW) + '" role="img" aria-label="A pump shotgun with one part colored yellow"><rect y="-50" width="' + GW + '" height="' + (GH + 100) + '" rx="14" fill="#F4F6F8"/>';
+    s += '<image href="' + FIG + 'shotgun-hi-' + hi + '.webp" width="' + GW + '" height="' + GH + '"/>';
+    if (/trigger|safety|bead/.test(hi)) s += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="20" fill="none" stroke="#C8453A" stroke-width="5"/>';
+    s += '<path d="M' + p[0] + ' ' + (up ? y0 + 40 : y0 - 40) + 'V' + (up ? tip + 14 : tip - 14) + '" stroke="#C8453A" stroke-width="9"/><path d="M' + (p[0] - 16) + ' ' + (up ? tip + 22 : tip - 22) + 'l16 ' + (up ? -22 : 22) + 'l16 ' + (up ? 22 : -22) + 'z" fill="#C8453A"/>';
+    return s + "</svg>";
   }
-  function gunArt(hi) { return '<svg viewBox="0 0 220 50" width="220" height="50"><rect width="220" height="50" rx="6" fill="#F4F6F8"/><g transform="translate(6 18) scale(.28)">' + shotgun(hi) + "</g></svg>"; }
   SS.add("sg-parts", SS.match({
-    title: "Name the shotgun's parts", intro: "Match the yellow part of this pump shotgun to its name.", left: "Part", right: "Name", take: 7,
+    title: "Name the shotgun's parts", intro: "In each picture, the red arrow points at one part, colored yellow. Match it to its name.", left: "Part", right: "Name", take: 7,
     pairs: [
       [gunArt("stock"), "Stock", "Goes against your shoulder and cheek. Rubber at the end softens the kick."],
       [gunArt("receiver"), "Receiver", "Holds the action: the bolt, the trigger parts and the opening where empty shells come out."],
@@ -71,7 +64,8 @@
       [gunArt("barrel"), "Barrel", "Smooth inside, with no rifling. A choke at the end shapes the pattern of the shot."],
       [gunArt("rib"), "Rib", "A flat strip along the top that your eye runs down to the target."],
       [gunArt("bead"), "Bead", "A small ball at the muzzle. You point a shotgun rather than aim it, so the bead is just a guide."],
-      [gunArt("trigger"), "Trigger", "Your finger stays off it until the target is flying and you're on it."]
+      [gunArt("trigger"), "Trigger", "Your finger stays off it until the target is flying and you're on it."],
+      [gunArt("safety"), "Safety", "A button that blocks the trigger. Keep it on until you're ready to shoot. It can fail, so it never replaces safe handling."]
     ]
   }));
 
