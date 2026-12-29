@@ -79,14 +79,14 @@
             ch.appendChild(h("button.pl-choice", { type: "button", "data-k": k, style: "border-left:14px solid " + PAINT[k], onclick: function () {
               if (!first) { first = k; res.innerHTML = swatch(PAINT[k], 90); pick(); return; }
               tries++;
-              var m = mix(first, k), ok = g.want === "neutral" ? m[2] === "neutral" && m[0] !== "gray" : m[0] === g.want;
+              var m = mix(first, k), ok = m[2] !== "same" && (g.want === "neutral" ? m[2] === "neutral" && m[0] !== "gray" : m[0] === g.want);
               res.innerHTML = swatch(m[1]) + "<p>" + NAME[first] + " + " + NAME[k].toLowerCase() + " = <strong>" + m[0] + "</strong></p>";
               first = null;
               if (ok) {
                 if (tries === 1) score++;
                 fb.say(true, g.why); SS.clear(ch); q.textContent = "";
                 var nb = SS.btn(n === GOALS.length - 1 ? "See how you did" : "Next color", function () { n++; round(); }); ch.appendChild(nb); nb.focus({ preventScroll: true });
-              } else { fb.say(false, "That's not it yet. " + (m[2] === "mud" ? "Mixing two secondaries turns muddy." : "") + " Try again."); pick(); }
+              } else { fb.say(false, m[2] === "same" ? "That's the same paint twice, so nothing got mixed. Make it from two different paints." : "That's not it yet. " + (m[2] === "mud" ? "Mixing two secondaries turns muddy." : "") + " Try again."); pick(); }
             } }, NAME[k]));
           });
         }
@@ -101,6 +101,9 @@
     selftest: function (host, assert, api) {
       assert(mix("yellow", "blue")[0] === "green", "blue and yellow make green");
       assert(mix("orange", "green")[2] === "mud", "two secondaries make mud");
+      var d = document.createElement("div"); SS.games["ar-color"].mount(d, { finish: function () {} });
+      d.querySelector('[data-k="green"]').click(); d.querySelector('[data-k="green"]').click();
+      assert(!d.querySelector(".pl-choices .btn"), "green plus green does not count as mixing green");
       api._play(); assert(SS.best("ar-color") === 3, "perfect play earns three stars");
     }
   }));
