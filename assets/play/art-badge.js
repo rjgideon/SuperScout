@@ -107,8 +107,8 @@
       function inMix(p) { var dx = (p[0] - MIX_C[0]) / MIX_R[0], dy = (p[1] - MIX_C[1]) / MIX_R[1]; return dx * dx + dy * dy <= 1; }
       function draw() {
         var s = '<rect width="320" height="240" rx="12" fill="#F4F6F8"/>';
-        s += '<path d="M48 110Q40 84 76 82Q130 74 200 78Q290 82 296 140Q300 204 200 214Q110 222 60 196Q22 170 48 110Z" fill="#D9B98A" stroke="#8C6A48" stroke-width="2"/><ellipse cx="78" cy="176" rx="12" ry="9" fill="#F4F6F8" stroke="#8C6A48" stroke-width="1.5"/>';
-        s += '<ellipse cx="' + MIX_C[0] + '" cy="' + MIX_C[1] + '" rx="' + (MIX_R[0] - 18) + '" ry="' + (MIX_R[1] - 14) + '" fill="#FBF8F1" stroke="#C9B08A" stroke-dasharray="4 4"/>';
+        s += '<path d="M48 110Q40 84 76 82Q130 74 200 78Q290 82 296 140Q300 204 200 214Q110 222 60 196Q22 170 48 110Z" fill="#D9B98A" stroke="#8C6A48" stroke-width="2"/><ellipse cx="58" cy="152" rx="9" ry="8" fill="#F4F6F8" stroke="#8C6A48" stroke-width="1.5"/>';
+        s += '<ellipse cx="' + MIX_C[0] + '" cy="' + MIX_C[1] + '" rx="' + (MIX_R[0] - 24) + '" ry="' + (MIX_R[1] - 14) + '" fill="#FBF8F1" stroke="#C9B08A" stroke-dasharray="4 4"/>';
         WELLS.forEach(function (k, i) {
           s += '<g class="ar-well" data-well="' + k + '" tabindex="0" role="button" aria-label="Add a dab of ' + k + '" style="cursor:grab"><circle cx="' + WELL_X[i] + '" cy="30" r="19" fill="' + PAINT[k] + '" stroke="#4A535C" stroke-width="2"/><text x="' + WELL_X[i] + '" y="64" text-anchor="middle" font-size="12" fill="#2B3238">' + NAME[k] + "</text></g>";
         });
@@ -117,7 +117,11 @@
           var col = before && after && stir > 0 ? hex(lerp(rgb(before), rgb(after), stir)) : (before || after);
           var rr = 22 + 4 * Math.min(nm + loose.length * stir, MAXDABS);
           s += '<path d="M' + (MIX_C[0] - rr) + " " + MIX_C[1] + "q0 -" + (rr * 0.7) + " " + rr + " -" + (rr * 0.72) + "q" + rr + " 0 " + rr + " " + (rr * 0.7) + "q0 " + (rr * 0.66) + " -" + rr + " " + (rr * 0.7) + "q-" + rr + " 0 -" + rr + " -" + (rr * 0.68) + 'z" fill="' + col + '" stroke="#4A535C" stroke-width="1.5"/>';
-          if (stir > 0 && stir < 1) for (var i = 0; i < 3; i++) s += '<path d="M' + (MIX_C[0] - 18 + i * 12) + " " + (MIX_C[1] - 10 + i * 6) + "q14 -10 26 4" + '" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/>';
+          if (stir > 0 && stir < 1) loose.forEach(function (d, j) {
+            // streaks of each new paint swirling through the puddle, fading as it blends
+            for (var i = 0; i < 3; i++) { var a = stir * 9 + j * 2.1 + i * 2.09, rx = rr * (0.35 + 0.18 * i), x0 = MIX_C[0] + Math.cos(a) * rx, y0 = MIX_C[1] + Math.sin(a) * rx * 0.6, x1 = MIX_C[0] + Math.cos(a + 1.4) * rx, y1 = MIX_C[1] + Math.sin(a + 1.4) * rx * 0.6;
+              s += '<path d="M' + x0.toFixed(1) + " " + y0.toFixed(1) + "A" + rx.toFixed(1) + " " + (rx * 0.6).toFixed(1) + " 0 0 1 " + x1.toFixed(1) + " " + y1.toFixed(1) + '" fill="none" stroke="' + PAINT[d.k] + '" stroke-width="' + (5 - 3 * stir).toFixed(1) + '" stroke-linecap="round" opacity="' + (0.9 * (1 - stir)).toFixed(2) + '"/>'; }
+          });
         }
         loose.forEach(function (d) {
           var x = d.x + (MIX_C[0] - d.x) * stir, y = d.y + (MIX_C[1] - d.y) * stir;
@@ -161,7 +165,7 @@
           } else fb.say(false, "That's " + nameOf(m)[0] + ". " + g.hint + " Wipe the palette, or add more paint and stir again.");
         });
         var stirBtn = SS.btn("Can't drag? Stir it", function () { stirBy(1); }), wipe = SS.btn("Wipe the palette", function () { mixed = blank(); loose = []; stir = 0; fb.reset(); draw(); });
-        stirBtn.classList.add("btn-ghost"); wipe.classList.add("btn-ghost");
+        stirBtn.classList.add("btn-outline"); wipe.classList.add("btn-quiet");
         row.appendChild(useBtn); row.appendChild(stirBtn); row.appendChild(wipe);
         stage.appendChild(svg); stage.appendChild(readout); stage.appendChild(row);
         svg.addEventListener("pointerdown", function (e) {
@@ -174,7 +178,7 @@
         svg.addEventListener("pointermove", function (e) {
           var p = pt(e);
           if (drag) { drag.moved += Math.hypot(p[0] - drag.p[0], p[1] - drag.p[1]); drag.p = p; draw(); }
-          else if (stirring && last) { var d = Math.hypot(p[0] - last[0], p[1] - last[1]); last = p; if (inMix(p)) stirBy(d / 700); }
+          else if (stirring && last) { var d = Math.hypot(p[0] - last[0], p[1] - last[1]); last = p; if (inMix(p)) stirBy(d / 320); }
         });
         function up(e) {
           if (drag) { var d = drag; drag = null; if (d.moved < 6 || inMix(d.p)) addDab(d.k, d.moved < 6 ? null : d.p); else draw(); }
