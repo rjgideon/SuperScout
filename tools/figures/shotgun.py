@@ -66,7 +66,9 @@ def shell():
     x0, y0, w, hgt = 160, 70, 90, 250
     s.append('<rect x="%g" y="%g" width="%g" height="%g" fill="#C8453A" stroke="%s" stroke-width="3"/>' % (x0, y0, w, hgt, INK))
     s.append('<rect x="%g" y="%g" width="%g" height="%g" fill="#F6E3DF"/>' % (x0 + 6, y0 + 6, w - 12, hgt - 12))
-    s.append('<path d="M%g %gl%g -14l%g 14" fill="none" stroke="#A83A30" stroke-width="5"/>' % (x0 + 4, y0 + 4, w / 2 - 4, w / 2 - 4))
+    # star crimp: the end of the case is folded flat into the mouth, so the shell stays a plain cylinder
+    s.append('<rect x="%g" y="%g" width="%g" height="12" fill="#A83A30"/>' % (x0 + 3, y0 + 3, w - 6))
+    s.append(''.join('<path d="M%g %gl%g 10" stroke="#7E2A22" stroke-width="2"/>' % (x0 + 10 + k * 14, y0 + 4, 5 if k % 2 else -5) for k in range(6)))
     # wad: a cup holding the shot, on a column
     s.append('<path d="M%g %gV%gH%gV%g" fill="none" stroke="#E9EEF2" stroke-width="5"/>' % (x0 + 10, y0 + 10, y0 + 118, x0 + w - 10, y0 + 10))
     s.append('<rect x="%g" y="%g" width="%g" height="42" fill="#E9EEF2" stroke="%s" stroke-width="1.5"/><path d="M%g %gl%g 42M%g %gl%g 42" stroke="#9AA5AE" stroke-width="2"/>' % (x0 + 14, y0 + 118, w - 28, INK, x0 + 20, y0 + 118, w - 40, x0 + w - 20, y0 + 118, -(w - 40)))
@@ -76,11 +78,11 @@ def shell():
     s.append('<g fill="#33404A">' + ''.join('<circle cx="%.1f" cy="%.1f" r="2.2"/>' % (r.uniform(x0 + 10, x0 + w - 10), r.uniform(y0 + 166, y0 + 192)) for _ in range(46)) + '</g>')
     s.append('<rect x="%g" y="%g" width="%g" height="54" fill="#D9B34A" stroke="%s" stroke-width="3"/><rect x="%g" y="%g" width="%g" height="12" rx="3" fill="#C9A13C" stroke="%s" stroke-width="2"/>' % (x0 - 2, y0 + hgt - 54, w + 4, INK, x0 - 8, y0 + hgt, w + 16, INK))
     s.append('<rect x="%g" y="%g" width="20" height="18" fill="#9AA5AE" stroke="%s" stroke-width="2"/>' % (x0 + w / 2 - 10, y0 + hgt - 6, INK))
-    s.append(label(x0 + w / 2, y0 - 8, 300, 56, 'Crimp, folded shut', 'start'))
+    s.append(label(x0 + w / 2, y0 + 8, 300, 56, 'Crimp, folded flat', 'start'))
     s.append(label(x0 + 70, y0 + 50, 300, 110, 'Shot (pellets)', 'start'))
     s.append(label(x0 + 70, y0 + 140, 300, 164, 'Wad', 'start'))
     s.append(label(x0 + 60, y0 + 180, 300, 216, 'Powder', 'start'))
-    s.append(label(x0 + 3, y0 + 150, 40, 150, 'Case (hull)', 'start'))
+    s.append(label(x0 + 3, y0 + 150, 135, 150, 'Case (hull)', 'end'))
     s.append(label(x0 + 70, y0 + hgt - 30, 300, 268, 'Head (metal base)', 'start'))
     s.append(label(x0 + w / 2, y0 + hgt + 6, 300, 330, 'Primer', 'start'))
     # gauges to scale: bore diameter in inches

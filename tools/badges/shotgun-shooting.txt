@@ -123,6 +123,7 @@ Good sources include the NRA's training and youth programs, the Amateur Trapshoo
 - Anyone who sees danger calls **“Cease fire!”** and everyone stops, unloads and opens their action.
 - Keep the muzzle pointed downrange and your finger off the trigger until the target is flying.
 !play sg-fund
+!play sg-trap
 
 @item A7-8 | Cleaning
 @todo (7) explain the basic safety rules for cleaning a shotgun, and identify the materials needed; (8) demonstrate how to properly and safely clean a shotgun.
