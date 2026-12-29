@@ -77,7 +77,7 @@ Good sources include the NRA's training and youth programs, USA Shooting (the na
 @item A1-3 | Parts of a rifle and its ammunition
 @todo for your option: identify the three main parts of a rifle or air rifle and tell how they function; identify the types of ammunition and their parts and how they function.
 > The numbers in this part follow Option A, the .22 rifle. Option B, the air rifle, has the same steps but no misfire step, so its numbers run one lower from B4 on: B4 is the five fundamentals, and B9 and B10 are the groups.
-!html <figure class="fig"><img src="assets/fig/rifle-parts.svg" alt="A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and hinge labeled" loading="lazy"><figcaption>Every rifle and air rifle has a stock, an action and a barrel.</figcaption></figure>
+!html <figure class="fig"><img src="assets/fig/rifle-parts.svg" alt="A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, safety, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and hinge labeled" loading="lazy"><figcaption>Every rifle and air rifle has a stock, an action and a barrel.</figcaption></figure>
 - **Stock:** holds everything together, and is what you hold against your shoulder and cheek.
 - **Action:** the moving parts that load, fire and unload. It holds the bolt, trigger and safety.
 - **Barrel:** the tube the bullet or pellet travels through. Spiral grooves inside, called **rifling**, spin it so it flies straight.

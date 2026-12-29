@@ -56,22 +56,16 @@
   }));
 
   // ---------- parts ----------
-  // a single-shot bolt-action .22 youth rifle, right side, muzzle right; the same outline as tools/figures/rifle.py
-  var RIFLE_STOCK = "M8 12L200 9Q218 7 230 5V4H356V5L560 7Q574 10 570 18Q565 25 550 25L322 34L264 38Q250 42 246 56Q241 74 242 84L216 88Q210 72 196 60L10 90Z";
-  function rifle(hi) {
-    function on(k, base) { return hi === k ? "#F2C14E" : base; }
-    var s = hi === "action" ? '<rect x="206" y="-24" width="162" height="62" rx="16" fill="#F2C14E" opacity=".55"/>' : hi === "barrel" ? '<rect x="346" y="-26" width="360" height="40" rx="14" fill="#F2C14E" opacity=".55"/>' : "";
-    s += '<path d="' + RIFLE_STOCK + '" fill="' + on("stock", "#A0673F") + '" stroke="#1B1F1D" stroke-width="3" stroke-linejoin="round"/><path d="M2 11L10 11L12 90L3 90Z" fill="#2B3238"/>';
-    s += '<rect x="216" y="-8" width="14" height="13" rx="4" fill="' + on("action", "#2B3238") + '" stroke="#1B1F1D" stroke-width="2"/>';
-    s += '<rect x="228" y="-11" width="128" height="16" rx="7" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="3"/><path d="M300 -9h36v7h-36z" fill="#2B3238"/>';
-    s += '<path d="M262 -2L272 22" stroke="' + on("action", "#56616B") + '" stroke-width="7" stroke-linecap="round"/><circle cx="273" cy="26" r="8" fill="' + on("action", "#56616B") + '" stroke="#1B1F1D" stroke-width="2"/>';
-    s += '<path d="M264 38Q262 64 290 64Q316 64 320 34" fill="none" stroke="#2B3238" stroke-width="5"/><path d="M286 38Q292 50 285 58" fill="none" stroke="#2B3238" stroke-width="5" stroke-linecap="round"/>';
-    s += '<path d="M354 -7L700 -5V5L354 7Z" fill="' + on("barrel", "#2B3238") + '" stroke="#1B1F1D" stroke-width="3"/>';
-    s += '<path d="M410 -6h24v-4h-24zM413 -10v-7h18v7z" fill="#2B3238"/><path d="M664 -5L677 -12H690L693 -5Z" fill="#2B3238"/><rect x="683" y="-20" width="4" height="9" fill="#2B3238"/>';
-    return s;
-  }
+  // The rifle pictures are 3D renders (tools/figures/guns3d/rifle.py) of a single-shot bolt-action .22 youth rifle with one part in
+  // yellow; the red arrow points at it.
+  var FIG = ((document.currentScript && document.currentScript.src) || "").replace(/assets\/play\/[^\/]*$/, "") + "assets/fig/";
+  var GUN_AT = {"stock": [130.1, 86.0], "action": [409.3, 31.4], "barrel": [718.5, 31.0]}, GW = 864, GH = 156;
   function rifleArt(hi) {
-    return '<svg viewBox="0 0 220 64" width="220" height="64"><rect width="220" height="64" rx="6" fill="#F4F6F8"/><g transform="translate(8 24) scale(.29)">' + rifle(hi) + "</g></svg>";
+    var p = GUN_AT[hi], up = hi === "stock", y0 = up ? p[1] + 46 : p[1] - 46, tip = up ? p[1] + 8 : p[1] - 8;
+    var s = '<svg viewBox="0 -50 ' + GW + ' ' + (GH + 100) + '" width="220" height="' + Math.round(220 * (GH + 100) / GW) + '" role="img" aria-label="A bolt-action rifle with one part colored yellow"><rect y="-50" width="' + GW + '" height="' + (GH + 100) + '" rx="14" fill="#F4F6F8"/>';
+    s += '<image href="' + FIG + 'rifle-hi-' + hi + '.webp" width="' + GW + '" height="' + GH + '"/>';
+    s += '<path d="M' + p[0] + ' ' + (up ? y0 + 40 : y0 - 40) + 'V' + (up ? tip + 14 : tip - 14) + '" stroke="#C8453A" stroke-width="9"/><path d="M' + (p[0] - 16) + ' ' + (up ? tip + 22 : tip - 22) + 'l16 ' + (up ? -22 : 22) + 'l16 ' + (up ? 22 : -22) + 'z" fill="#C8453A"/>';
+    return s + "</svg>";
   }
   function roundArt(hi) {
     function on(k, base) { return hi === k ? "#F2C14E" : base; }
@@ -83,7 +77,7 @@
     return s + "</svg>";
   }
   SS.add("rs-parts", SS.match({
-    title: "Stock, action, barrel", intro: "Match the yellow part to its job. The last four are the parts of a .22 rimfire cartridge.", left: "Part", right: "What it does", take: 7,
+    title: "Stock, action, barrel", intro: "In the rifle pictures, the red arrow points at one part, colored yellow. The last four are the yellow parts of a .22 rimfire cartridge. Match each to its job.", left: "Part", right: "What it does", take: 7,
     pairs: [
       [rifleArt("stock"), "Holds the rifle together; you hold it", "The stock rests against your shoulder and cheek."],
       [rifleArt("action"), "Loads, fires and unloads", "The action holds the bolt, the trigger and the safety."],
