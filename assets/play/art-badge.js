@@ -145,7 +145,7 @@
         draw();
       }
       function settle() { if (stir >= 1) { loose.forEach(function (d) { mixed[d.k]++; }); loose = []; stir = 0; } }
-      function stirBy(d) { if (!loose.length) return; stir = Math.min(1, stir + d); if (stir >= 1) settle(); draw(); }
+      function stirBy(d) { if (!loose.length) return; stir = Math.min(1, stir + d); if (stir > 0.85) stir = 1; if (stir >= 1) settle(); draw(); }
       me.addDab = addDab; me.stirBy = stirBy;
       function round() {
         SS.clear(stage); fb.reset();
