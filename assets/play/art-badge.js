@@ -165,7 +165,7 @@
           } else fb.say(false, "That's " + nameOf(m)[0] + ". " + g.hint + " Wipe the palette, or add more paint and stir again.");
         });
         var stirBtn = SS.btn("Can't drag? Stir it", function () { stirBy(1); }), wipe = SS.btn("Wipe the palette", function () { mixed = blank(); loose = []; stir = 0; fb.reset(); draw(); });
-        stirBtn.classList.add("btn-outline"); wipe.classList.add("btn-quiet");
+        stirBtn.classList.add("btn-outline"); wipe.classList.add("btn-outline");
         row.appendChild(useBtn); row.appendChild(stirBtn); row.appendChild(wipe);
         stage.appendChild(svg); stage.appendChild(readout); stage.appendChild(row);
         svg.addEventListener("pointerdown", function (e) {
@@ -178,7 +178,7 @@
         svg.addEventListener("pointermove", function (e) {
           var p = pt(e);
           if (drag) { drag.moved += Math.hypot(p[0] - drag.p[0], p[1] - drag.p[1]); drag.p = p; draw(); }
-          else if (stirring && last) { var d = Math.hypot(p[0] - last[0], p[1] - last[1]); last = p; if (inMix(p)) stirBy(d / 320); }
+          else if (stirring && last) { var d = Math.hypot(p[0] - last[0], p[1] - last[1]); last = p; if (inMix(p)) stirBy(d / 220); }
         });
         function up(e) {
           if (drag) { var d = drag; drag = null; if (d.moved < 6 || inMix(d.p)) addDab(d.k, d.moved < 6 ? null : d.p); else draw(); }
