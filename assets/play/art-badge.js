@@ -131,7 +131,7 @@
 
   // ---------- where the eye goes ----------
   var SCENES = [
-    { head: "A lone pine on a hill", text: "Where should the tree go so it's the strong focal point, not stiff and centered?",
+    { head: "A lone pine on a hill", text: "Where should the tree go so your eye goes right to it?",
       opts: [["Dead center", 80, 45, false, "Centered, it looks stiff, and the picture feels split in half."], ["On a third, left side", 53, 30, true, "On a third line where two cross: the eye goes straight to it, and the picture feels alive."], ["Tucked in the corner", 14, 80, false, "Squeezed into a corner, the tree feels like it's falling out of the picture."]] },
     { head: "Sunset over the lake", text: "The sky is the star tonight. Where should the horizon go?",
       opts: [["Across the middle", 0, 45, false, "A horizon in the middle cuts the picture in two equal halves, and neither wins."], ["On the bottom third", 0, 60, true, "Low horizon, big sky: two thirds of the picture for the sunset."], ["Near the very top", 0, 12, false, "That leaves only a sliver of the sky you wanted to show."]] },

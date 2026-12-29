@@ -42,8 +42,8 @@
 |**Rhythm**|Repeating something, like fence posts or waves, to make the eye move. Even spacing feels calm; uneven spacing feels lively|
 |**Balance**|How the visual weight is spread. Symmetrical balance mirrors both sides; asymmetrical balance evens out different things, like a big shape and a few small ones|
 |**Proportion**|The size of parts compared with each other and the whole. An adult is about seven and a half heads tall|
-|**Variety**|Differences that keep it interesting: one red dot among gray ones|
-|**Emphasis**|The part your eye goes to first, the focal point. Placing it on a third line, off center, often works best|
+|**Variety**|Different shapes, colors and sizes that keep it interesting, like a garden of mixed flowers. Too much sameness gets dull; too much difference gets messy|
+|**Emphasis**|The part your eye goes to first, the focal point, like one red dot among gray ones. Placing it on a third line, off center, often works best|
 |**Unity**|Everything belongs together and nothing looks out of place|
 !play ar-principles
 !play ar-focus
