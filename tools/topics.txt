@@ -585,3 +585,10 @@ sg-gauge: sports
 sg-fail: sports emergency
 sg-fund: sports
 sg-trap: sports emergency
+
+# Art
+ar-elements: crafts
+ar-color: crafts science
+ar-principles: crafts
+ar-focus: crafts
+ar-media: crafts
