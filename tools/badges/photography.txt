@@ -1,0 +1,130 @@
+@badge photography | Photography | Safety on a shoot and online, light, exposure and depth of field, composition and angle, motion and the decisive moment, how a camera works, editing, a photo story and careers.
+@version Follows the current requirements on scouting.org (checked Dec 28, 2026)
+@checked December 28, 2026
+@eagle no
+@group life stem
+@card Set the aperture, shutter speed and ISO for five tough shots, frame a picture with the rule of thirds and put a photo story in order.
+@official https://www.scouting.org/merit-badges/photography/
+@notice Checked December 28, 2026 against Scouting America's Photography page and Scoutmaster Bucky's copy of the current requirements, which agree, and the Photography pamphlet. Any camera counts, including a phone, though a camera that lets you set the aperture and shutter speed makes requirements 2 and 4 easier to see.
+@intro A photograph is a decision: where you stand, what you leave out, how much light you let in and the exact moment you press the button. You'll learn what each camera setting does to a picture, how to compose one so the eye goes where you want, and how to tell a story in a set of pictures. Then you'll go out and make them.
+
+@section 1 | Safety | On a shoot and online.
+
+@item 1a | Hazards
+@todo explain to your counselor the most likely hazards you may encounter while participating in photography activities and what you should do to anticipate, help prevent, mitigate and respond to these hazards, including how to prepare for weather, sun and water.
+|Hazard|What to do|
+|Watching the screen, not your feet|Stop walking before you look through the camera. Check your footing near edges, roads and water|
+|Traffic|Never stand in a road for a shot. Shoot from the sidewalk|
+|Sun and heat|Hat, sunscreen, water and shade breaks. Never look at the sun through a lens|
+|Water|A strap around your wrist or neck, and a dry bag or zip-top bag for the camera. Life jacket on in a boat|
+|Rain and cold|Cover the camera, keep spare batteries warm in a pocket, and let a cold camera warm up inside a bag before opening it|
+|Wildlife|Stay far back and use zoom. Never feed or chase animals for a picture|
+|Lightning|Head indoors. A tripod is a tall metal pole|
+@src Scouting America: Photography merit badge pamphlet (copy on Scoutmaster Bucky's site) | https://scoutmasterbucky.com/merit-badges/photography/photography-pamphlet.pdf
+
+@item 1b | Digital Safety
+@todo with your parent's or guardian's permission, watch the Personal Safety Awareness “Digital Safety” video.
+Photos carry more than a picture. Before you post or share one, think about:
+- **Where it shows you are.** A school name, house number or street sign, and location tags saved in the file.
+- **Who's in it.** Ask before you photograph people, and ask again before you post their picture.
+- **Who sees it.** Once a photo is shared, you can't take it back.
+- **Anyone who asks you for photos of yourself** online. Stop and tell a parent or another adult you trust.
+!play ph-safe
+@show
+- Watch the Digital Safety video with your parent's or guardian's permission.
+
+@section 2 | Picture quality | What makes a photo work.
+
+@item 2a | Light
+@todo explain how light (natural, low-light and artificial) affects the quality of a picture.
+- **Natural light** comes from the sun, the moon and the sky, including light through a window. Early morning and late afternoon light is warm and soft, with long shadows. Midday sun is harsh, with dark shadows under eyes and hats.
+- **Low light**, at dusk, indoors or at night, means less light for the picture. The camera needs a slower shutter, a wider aperture or a higher ISO, so pictures get blurry or grainy.
+- **Artificial light** is any lamp, streetlight or flash. Lamps can tint a picture orange or green; set the camera's white balance to fix it. A flash freezes action up close but only reaches a few steps, and it ruins a campfire's mood.
+
+@item 2b-c | Exposure and depth of field
+@todo explain how exposure (aperture, shutter speed and ISO) and depth of field affect the quality of a picture.
+!html <figure class="fig"><img src="assets/fig/photo-exposure.svg" alt="Three scales: aperture from f/2, a wide opening with a blurry background, to f/16, a small opening with everything sharp; shutter speed from 1/1000 second, which freezes motion, to 1/15 second, which blurs it; and ISO from 100, clean, to 3200, grainy. Each step left or right lets in twice or half as much light." loading="lazy"><figcaption>Each step on each scale doubles or halves the light.</figcaption></figure>
+**Exposure** is how much light reaches the sensor. Too little and the picture is dark; too much and it's washed out. Three settings control it, and each one also changes the picture another way:
+|Setting|More light|Its side effect|
+|**Aperture**, the lens opening, in f-stops|A smaller f-number, like f/2, is a wider opening|Wider openings make a shallower depth of field|
+|**Shutter speed**, how long the shutter stays open|A slower speed, like 1/30 second|Slow speeds blur motion and shaky hands|
+|**ISO**, how sensitive the sensor is|A higher number, like 1600|High ISO makes the picture grainy (noise)|
+**Depth of field** is how much of the picture, front to back, looks sharp. A wide aperture (small f-number), getting close and zooming in all make it shallow, so a blurry background makes the subject pop. A small aperture like f/16 keeps a landscape sharp from the flowers at your feet to the mountains.
+**Trade-offs:** open the aperture one stop and speed the shutter up one stop, and the exposure is the same, but the picture looks different. A handy start on a sunny day: ISO 100, 1/125 second, f/16.
+!play ph-camera
+
+@item 2d-e | Composition and angle of view
+@todo explain how composition (rule of thirds, leading lines, framing and depth) and angle of view affect the quality of a picture.
+- **Rule of thirds:** picture two lines across and two down. Put your subject on a line, or where two cross, not dead center. Put the horizon on the top or bottom line.
+- **Leading lines:** a road, fence, river or shoreline that leads the eye to your subject.
+- **Framing:** shoot through branches, a doorway or a tent flap, to put a frame around the subject.
+- **Depth:** something in the foreground, the middle and the background, so the picture feels deep.
+- **Angle of view:** a wide angle takes in a lot and stretches distance; a telephoto (zoom) takes in a little and makes things look stacked together. Where you stand matters too: low angles make subjects look tall and powerful; high angles show patterns and make subjects look small.
+!play ph-comp
+
+@item 2f-g | Motion and the decisive moment
+@todo explain how stopping action, blurring motion and the decisive moment (the action or expression the photographer captures) affect the quality of a picture.
+- **Stopping action:** a fast shutter, 1/500 second or faster for running or jumping, freezes the moment.
+- **Blurring motion:** a slow shutter blurs what moves: silky water, a spinning wheel, a sense of speed. Steady the camera on something solid, or use a tripod.
+- **The decisive moment:** the instant that tells the story, like the ball leaving the foot or the face at the finish line. Watch, wait and be ready before it happens. Look for **action, interaction and reaction**: a photo with all three is a strong one.
+
+@section 3 | The camera | How a picture is made.
+
+@item 3 | Camera basics
+@todo explain the basic parts and operation of a camera and how an exposure is made when you take a picture.
+- **Lens:** focuses the light and sets the angle of view.
+- **Aperture:** an opening in the lens that gets bigger or smaller.
+- **Shutter:** opens for a set time to let light in.
+- **Sensor:** millions of tiny light-sensitive squares (pixels) that record the image.
+- **Viewfinder or screen:** shows what the camera sees.
+**When you press the button:** the camera focuses and measures the light, the aperture closes down to its setting, the shutter opens, light forms the image on the sensor, the shutter closes and the camera saves the picture.
+!play ph-click
+
+@section 4 | Creative practice | Same subject, two ways.
+
+@item 4 | Two ways
+@todo do TWO of the following and share your work with your counselor: (a) photograph one subject from two different angles or perspectives; (b) photograph one subject using two different light sources, one artificial and one natural; (c) photograph one subject with two different depths of field; (d) photograph one subject using two different compositional techniques.
+**Ideas:** a friend shot from above and from ground level; a mug by a window and under a lamp; a flower with a blurry background, then with everything sharp; a tent centered, then on a third with a trail leading to it. Look at each pair side by side and decide which works better and why.
+@show
+- Make two pairs of photos and talk through them with your counselor.
+
+@section 5 | Subjects | Three kinds of picture.
+
+@item 5 | Subject photos
+@todo photograph THREE of the following and share them with your counselor: (a) a close-up of a person; (b) two or three people interacting; (c) an action shot; (d) an animal; (e) a nature scene; (f) a picture of a person that is candid, posed or camera-aware.
+- **Close-up:** fill the frame with a face, and focus on the eyes.
+- **Interaction:** people doing something together, not lined up looking at you.
+- **Action:** fast shutter, and shoot a burst.
+- **Animal:** get down to its eye level, and be patient. Use zoom for wild animals.
+- **Nature scene:** early or late light, and something in the foreground.
+- **Candid, posed or camera-aware:** candid means they don't know you're shooting; posed means you set it up; camera-aware means they know you're there and carry on.
+Ask people before you photograph them, and before you share their pictures.
+@show
+- Take three of these and share them with your counselor.
+
+@section 6 | Editing | Making a good photo better.
+
+@item 6 | Edit a photo
+@todo describe how software can enhance a photo after it's taken. Then choose a photo you took and do ONE of the following: (a) crop it; (b) adjust the exposure or correct the color; (c) show another way to improve its impact. Share the results with your counselor.
+Free editors on phones and computers can **crop** away clutter and straighten a tilted horizon, **brighten or darken** a picture, fix **color** that's too orange or blue, **sharpen** edges and lighten or darken parts of a picture. They can't rescue a picture that's blurry or badly out of focus.
+**Be honest:** a news or documentary photo must show what you saw. Removing objects or changing what happened turns it into an illustration, and you should say so.
+!play ph-crop
+@show
+- Edit one of your photos and show your counselor the before and after.
+
+@section 7 | Photo story | Eight to twelve pictures.
+
+@item 7a-c | A visual story
+@todo using images other than those used for requirements 4, 5 and 6, plan a visual story about an event or a topic that interests you; share your plan with your counselor and get input and approval; then select 8 to 12 images that best tell the story, arrange them in order and mount them on a poster board or create an electronic presentation. Share it with your counselor.
+**Plan:** write one sentence that says what the story is about. Then sketch the shots you'll need on sticky notes or cards.
+**Shoot more than you need:** an opening shot that sets the scene, people interacting, close-up details, the peak moment and a closing shot.
+**Choose and order:** pick 8 to 12 that tell it best, with a beginning, middle and end. Add short captions: who, what, where, when and why.
+!play ph-story
+@show
+- Share your plan, then your finished story, with your counselor.
+
+@section 8 | Careers | Where photography leads.
+
+@item 8 | Careers
+@todo identify three career opportunities in photography. Pick one and explain to your counselor how to prepare for such a career, including the education and training required and why the profession might interest you.
+Photographers work in news (photojournalism), sports, portraits and weddings, nature and wildlife, real estate, advertising and fashion, science and medicine, forensics (crime scenes), and as photo editors. Many start with a camera club, a school newspaper or yearbook, or a summer job, and learn editing software. Some go to college for photojournalism or fine art; others learn by assisting a working photographer.

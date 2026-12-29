@@ -567,3 +567,11 @@ fi-knots: water knots
 fi-lures: water nature
 fi-release: water nature
 fi-sport: water nature
+
+# Photography
+ph-safe: online
+ph-camera: crafts science
+ph-comp: crafts
+ph-click: crafts science
+ph-crop: crafts computers
+ph-story: crafts
