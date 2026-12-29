@@ -205,6 +205,13 @@
       '<defs><marker id="tarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="' + o.leadCol + '"/></marker></defs>';
     if (o.puff) s += '<circle cx="' + o.puff.x + '" cy="' + o.puff.y + '" r="7" fill="#D9DEE2" opacity=".8"/><circle cx="' + (o.puff.x + 6) + '" cy="' + (o.puff.y - 5) + '" r="5" fill="#D9DEE2" opacity=".7"/>';
     if (o.say) s += '<rect x="10" y="10" width="' + (18 + o.say.length * 8) + '" height="30" rx="12" fill="#fff" stroke="#1B1F1D" stroke-width="2"/><text x="19" y="30" font-family="Arial" font-size="15" font-weight="700" fill="#1B1F1D">' + o.say + "</text>";
+    if (o.was && o.clay) {
+      var lab = function (p, t, dy) {
+        var a = '<text x="' + Math.min(390, Math.max(10, p.x)).toFixed(1) + '" y="' + (p.y + dy).toFixed(1) + '" text-anchor="' + (p.x > 300 ? "end" : p.x < 100 ? "start" : "middle") + '" font-family="Arial" font-size="11" font-weight="700" ';
+        return a + 'fill="#fff" stroke="#fff" stroke-width="3">' + t + "</text>" + a + 'fill="#1B1F1D">' + t + "</text>";
+      };
+      s += lab(o.was, "clay when you fired", 18) + lab(o.clay, o.broke ? "broken!" : "clay when the shot got there", -12);
+    }
     if (o.aim) s += '<circle cx="' + o.aim.x.toFixed(1) + '" cy="' + o.aim.y.toFixed(1) + '" r="10" fill="none" stroke="#C8453A" stroke-width="2"/><path d="M' + (o.aim.x - 15).toFixed(1) + " " + o.aim.y.toFixed(1) + "h9m12 0h9M" + o.aim.x.toFixed(1) + " " + (o.aim.y - 15).toFixed(1) + "v9m0 12v9" + '" stroke="#C8453A" stroke-width="2"/>';
     return s + "</svg>";
   }
@@ -248,7 +255,7 @@
         setTimeout(tick, 30);
       }
       function lost() {
-        state = "done"; fb.say(false, "Lost bird: the clay got away. Shoot while it's still rising, about when it clears the trees.");
+        state = "done"; fb.say(false, "Lost bird: the clay got away. Shoot sooner, while it's still climbing.");
         art.innerHTML = trapArt({ path: pathOf(c, 2.6), aim: aim }); next();
       }
       function fire(t) {
@@ -259,10 +266,10 @@
         var j = judgeShot(c, tf, aim), was = clayAt(c, tf), lead = Math.sqrt(Math.pow(aim.x - was.x, 2) + Math.pow(aim.y - was.y, 2));
         var o = { path: pathOf(c, tf + TS + 0.3), was: was, clay: j.C, broke: j.hit, pattern: { x: aim.x, y: aim.y, r: j.R }, lead: [was, aim], leadCol: j.hit ? "#2F7D5B" : "#C8453A" };
         art.innerHTML = trapArt(o);
-        var ideal = Math.round(j.lead), mine = Math.round(lead);
-        if (j.hit) { broke++; fb.say(true, "Broke it! You led it by about " + Math.round(mine / 6) + " clay widths, just enough for the shot to meet it."); }
-        else if (j.along < 0) fb.say(false, "Behind. The faded clay is where it was when you fired. It flew on before the shot got there. Lead a little more, about " + Math.round(ideal / 6) + " clay widths.");
-        else fb.say(false, "Too far ahead. The shot got there before the clay did. Lead less: about " + Math.round(ideal / 6) + " clay widths, not " + Math.round(mine / 6) + ".");
+        var w = 2 * was.r, ideal = Math.max(1, Math.round(j.lead / w)), mine = Math.round(lead / w);
+        if (j.hit) { broke++; fb.say(true, "You broke it, leading by about " + Math.max(1, mine) + " clay width" + (mine > 1 ? "s" : "") + ". That's just enough for the shot to meet the clay."); }
+        else if (j.along < 0) fb.say(false, "Behind. The faded clay is where it was when you fired. It flew on before the shot got there. Lead a little more, about " + ideal + " clay width" + (ideal > 1 ? "s" : "") + " along its path.");
+        else fb.say(false, "Too far ahead. The shot got there before the clay did. Lead less: about " + ideal + " clay width" + (ideal > 1 ? "s" : "") + ", not " + mine + ".");
         next();
       }
       function squib() {
