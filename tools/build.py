@@ -104,6 +104,7 @@ ICON = {
  'kayaking': '<path d="M3 15q9 4 18 0q-9-2-18 0z"/><path d="M5 5l14 14M3.500 3.500l2.500.500-.500 2.500zM20.500 20.500l-2.500-.500.500-2.500z"/>',
  'fishing': '<path d="M15 3v10a4 4 0 0 1-8 0v-1.500"/><path d="M7 11.500l-2 2.500 2.500.500"/><circle cx="15" cy="2.500" r="1"/>',
  'photography': '<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7l1.500-2.500h5L16 7"/><circle cx="12" cy="13" r="3.500"/>',
+ 'shotgun-shooting': '<circle cx="12" cy="12" r="3"/><path d="M4 18L9.500 14.500M14.500 9.500L20 6"/><path d="M3 9l2-1M4 5l2 1M19 16l2 1M18 20l1-2"/>',
  'canoeing': '<path d="M2 13q10 5 20 0q-10-2-20 0z"/><path d="M15 3l-4 14"/><path d="M10.5 18.500l-1 2.500 2.500-1z"/>',
  'activities': '<path d="M8 5.5v13l11-6.5z"/>',
  'ilst': '<circle cx="12" cy="6.500" r="2.500"/><circle cx="5.500" cy="9.500" r="2"/><circle cx="18.500" cy="9.500" r="2"/><path d="M8 20.500V17a4 4 0 0 1 8 0v3.500M2.500 19.500v-2a3 3 0 0 1 4.600-2.500M21.500 19.500v-2a3 3 0 0 0-4.600-2.500"/>',
