@@ -76,30 +76,38 @@ def air_rifle(ox, oy):
 
 
 def parts():
-    s = [text(400, 28, 'Parts of a rifle', 'middle', 20, True)]
-    r, p = bolt_rifle(50, 112)
-    s.append(r)
-    s.append(text(50, 56, 'Single-shot bolt-action .22 rimfire rifle', 'start', 15, True, '#4A535C'))
-    s.append(label(*p['comb'], 60, 84, 'Comb (cheek rest)', 'start', '#B4831A'))
-    s.append(label(*p['action'], 214, 84, 'Action (receiver and bolt)', 'start', '#2B6FA8'))
-    s.append(label(*p['rear'], 470, 84, 'Rear sight', 'start'))
-    s.append(label(*p['front'], 760, 84, 'Front sight', 'end'))
-    s.append(label(*p['barrel'], 640, 150, 'Barrel', 'start', '#A3332E'))
-    s.append(label(*p['forend'], 480, 170, 'Forend', 'start', '#B4831A'))
-    s.append(label(*p['bolt'], 340, 196, 'Bolt handle', 'start'))
-    s.append(label(*p['trigger'], 340, 224, 'Trigger and trigger guard', 'start'))
-    s.append(label(*p['grip'], 236, 236, 'Grip', 'start', '#B4831A'))
-    s.append(label(*p['stock'], 150, 236, 'Stock', 'start', '#B4831A'))
-    s.append(label(*p['butt'], 20, 236, 'Butt plate', 'start'))
-    r, p = air_rifle(60, 322)
-    s.append(r)
-    s.append(text(60, 284, 'Break-barrel air rifle', 'start', 15, True, '#4A535C'))
-    s.append(label(*p['stock'], 110, 440, 'Stock', 'start', '#B4831A'))
-    s.append(label(*p['action'], 340, 286, 'Action (spring and piston inside)', 'start', '#2B6FA8'))
-    s.append(label(*p['barrel'], 600, 440, 'Barrel', 'start', '#A3332E'))
-    s.append(label(*p['hinge'], 480, 440, 'Hinge: tips down to cock it', 'end'))
-    s.append(text(400, 472, 'Every rifle has three main parts: the stock you hold, the action that loads and fires, and the barrel.', 'middle', 15))
-    return svg(800, 488, 'A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and hinge labeled', ''.join(s))
+    """The labeled rifles: 3D renders from tools/figures/guns3d/rifle.py, with leader lines to each part."""
+    import json
+    G = os.path.join(ROOT, 'tools', 'figures', 'guns3d')
+    P = json.load(open(os.path.join(G, 'rifle-points.json')))['rifle-side']
+    A = json.load(open(os.path.join(G, 'airrifle-points.json')))['airrifle-side']
+    W = 1000
+    s = [text(500, 28, 'Parts of a rifle', 'middle', 20, True)]
+
+    def place(Q, img, top):
+        k = W / Q['size'][0]
+        s.append('<image href="%s" x="0" y="%g" width="%g" height="%g"/>' % (img, top, W, Q['size'][1] * k))
+        return lambda key: (Q[key][0] * k, top + Q[key][1] * k)
+    at = place(P, 'rifle-side.webp', 110)
+    s.append(text(20, 58, 'Single-shot bolt-action .22 rimfire rifle', 'start', 15, True, '#4A535C'))
+    for key, t, tx, ty, anchor, col in (
+            ('comb', 'Comb (cheek rest)', 130, 92, 'start', '#B4831A'), ('safety', 'Safety', 300, 82, 'start', '#6B747C'),
+            ('action', 'Action (receiver and bolt)', 420, 92, 'start', '#2B6FA8'), ('rear', 'Rear sight', 640, 72, 'start', '#6B747C'),
+            ('front', 'Front sight', 985, 72, 'end', '#6B747C'), ('barrel', 'Barrel', 860, 92, 'start', '#A3332E'),
+            ('butt', 'Butt plate', 20, 334, 'start', '#6B747C'), ('stock', 'Stock', 150, 312, 'start', '#B4831A'),
+            ('grip', 'Grip', 250, 334, 'start', '#B4831A'), ('trigger', 'Trigger and trigger guard', 420, 334, 'start', '#6B747C'),
+            ('bolt', 'Bolt handle', 520, 300, 'start', '#6B747C'), ('forend', 'Forend', 700, 300, 'start', '#B4831A')):
+        x, y = at(key)
+        s.append(label(x, y, tx + (6 if anchor == 'end' else -6), ty, t, anchor, col))
+    at = place(A, 'airrifle-side.webp', 420)
+    s.append(text(20, 382, 'Break-barrel air rifle', 'start', 15, True, '#4A535C'))
+    for key, t, tx, ty, anchor, col in (
+            ('action', 'Action (spring and piston inside)', 300, 404, 'start', '#2B6FA8'), ('stock', 'Stock', 150, 640, 'start', '#B4831A'),
+            ('hinge', 'Hinge: tips down to cock it', 700, 640, 'end', '#6B747C'), ('barrel', 'Barrel', 820, 640, 'start', '#A3332E')):
+        x, y = at(key)
+        s.append(label(x, y, tx + (6 if anchor == 'end' else -6), ty, t, anchor, col))
+    s.append(text(500, 682, 'Every rifle has three main parts: the stock you hold, the action that loads and fires, and the barrel.', 'middle', 15))
+    return svg(W, 698, 'A single-shot bolt-action .22 rifle with its parts labeled: stock, comb, grip, butt plate, forend, action, safety, bolt handle, trigger and guard, barrel, rear sight and front sight; and a break-barrel air rifle with its stock, action, barrel and the hinge where it tips down to cock', ''.join(s))
 
 
 def cartridge(ox, oy, rim):

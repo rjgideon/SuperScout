@@ -191,3 +191,52 @@ def render(name):
     print('wrote', sc.render.filepath, flush=True)
 
 
+
+
+# ---------------------------------------------------------------- shared by the gun scripts
+def flat(points, thick, m, name, bevel=0.12, z=0.0):
+    """A smooth closed outline in the XY plane, extruded to a thickness and rounded at the edges."""
+    cu = bpy.data.curves.new(name, 'CURVE')
+    cu.dimensions = '2D'
+    cu.fill_mode = 'BOTH'
+    cu.extrude = thick / 2 - bevel
+    cu.bevel_depth = bevel
+    cu.bevel_resolution = 4
+    cu.resolution_u = 16
+    sp = cu.splines.new('BEZIER')
+    sp.bezier_points.add(len(points) - 1)
+    for i, p in enumerate(points):
+        bp = sp.bezier_points[i]
+        bp.co = (p[0], p[1], 0)
+        kind = p[2] if len(p) > 2 else 'AUTO'
+        bp.handle_left_type = bp.handle_right_type = kind
+    sp.use_cyclic_u = True
+    ob = link(bpy.data.objects.new(name, cu))
+    ob.location.z = z
+    ob.data.materials.append(m)
+    return ob
+
+
+def rod(x0, x1, y, r0, r1, m, name, z=0.0, seg=48):
+    """A round bar along X from x0 to x1, its radius going from r0 to r1."""
+    def f(u, v):
+        x = x0 + (x1 - x0) * u
+        r = r0 + (r1 - r0) * u
+        a = v * 2 * math.pi
+        return (x, y + r * math.cos(a), z + r * math.sin(a))
+    ob = surface(f, 24, seg, m, name)
+    for x, r in ((x0, r0), (x1, r1)):
+        prim('cylinder', m, loc=(x, y, z), rot=(0, math.pi / 2, 0), scale=(r, r, 0.001), vertices=seg)
+    return ob
+
+
+def proj(p, target, cam_dir, ortho, W, H):
+    d = Vector(cam_dir).normalized()
+    f = -d
+    right = f.cross(Vector((0, 1, 0))).normalized()
+    up = right.cross(f).normalized()
+    q = Vector(p) - Vector(target)
+    s = W / ortho
+    return [round(W / 2 + q.dot(right) * s, 1), round(H / 2 - q.dot(up) * s, 1)]
+
+
