@@ -107,6 +107,7 @@ ICON = {
  'photography': '<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7l1.500-2.500h5L16 7"/><circle cx="12" cy="13" r="3.500"/>',
  'shotgun-shooting': '<circle cx="12" cy="12" r="3"/><path d="M4 18L9.500 14.500M14.500 9.500L20 6"/><path d="M3 9l2-1M4 5l2 1M19 16l2 1M18 20l1-2"/>',
  'art': '<path d="M12 3a9 9 0 1 0 0 18c1.500 0 2-1 2-2s-1-1.500-1-2.500 1-1.500 2-1.500h2a4 4 0 0 0 4-4c0-4.500-4-8-9-8z"/><circle cx="7.500" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.500" r="1"/>',
+ 'space-exploration': '<path d="M12 2c3 2.500 4 6 4 10l-1.500 5h-5L8 12c0-4 1-7.500 4-10z"/><circle cx="12" cy="9" r="1.800"/><path d="M8 13l-3 4h4M16 13l3 4h-4M10.500 19.500L12 22l1.500-2.500"/>',
  'activities': '<path d="M8 5.5v13l11-6.5z"/>',
  'ilst': '<circle cx="12" cy="6.500" r="2.500"/><circle cx="5.500" cy="9.500" r="2"/><circle cx="18.500" cy="9.500" r="2"/><path d="M8 20.500V17a4 4 0 0 1 8 0v3.500M2.500 19.500v-2a3 3 0 0 1 4.600-2.500M21.500 19.500v-2a3 3 0 0 0-4.600-2.500"/>',
 }

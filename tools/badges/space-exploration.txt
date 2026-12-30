@@ -1,0 +1,144 @@
+@badge space-exploration | Space Exploration | Why we explore space, space pioneers, model rockets and their parts, how rockets and orbits work, how pictures come home from space, robotic and crewed missions, space stations, a base of your own design, and careers.
+@version Follows the current requirements on scouting.org (checked Dec 29, 2026)
+@checked December 29, 2026
+@eagle no
+@group stem
+@card Fire a cannonball fast enough to orbit the Earth, name the parts of a model rocket, and plan a base on the Moon, Mars or Titan.
+@official https://www.scouting.org/merit-badges/space-exploration/
+@notice Checked December 29, 2026 against Scouting America's Space Exploration page and Scoutmaster Bucky's copy of the current requirements. They agree except for requirement 8: Scouting America's page still showed the older wording (discuss two careers) when we checked, and this guide follows the newer wording on Bucky's copy (research one career). Ask your counselor which one to use.
+@notice Model rocket launches happen only with a qualified adult, using certified, store-bought rocket motors that nobody changes or takes apart.
+@intro People have looked up and wondered about the sky for as long as there have been people. Today robots roll across Mars, a spacecraft has left the solar system, and astronauts have lived on the International Space Station every day since November 2000. You'll learn why we explore, who led the way, how a rocket gets off the ground and why a satellite doesn't fall down. Then you'll build and fly a model rocket, follow a real mission and design a place where people could live off Earth.
+
+@section 1 | Why explore space? | Talk it over with your counselor.
+
+@item 1a-d | The purpose of space exploration
+@todo explain to your counselor the purpose of space exploration, including (a) historical reasons; (b) immediate goals in terms of specific knowledge; (c) benefits related to Earth resources, technology and new products; (d) international relations and cooperation.
+|Reason|Examples|
+|**History**|People have always explored: across oceans, to the poles, up mountains. In the 1950s and 1960s, the United States and the Soviet Union raced to be first into space and first to the Moon|
+|**Knowledge**|How did the solar system form? Is there, or was there, life anywhere else? What is the Sun doing, and how does it affect us?|
+|**Earth benefits**|Weather and climate satellites, GPS, satellite phones and TV, and inventions first made for spaceflight, such as better water filters, scratch-resistant lenses and the tiny cameras in phones|
+|**Working together**|The International Space Station is run by space agencies from the United States, Russia, Europe, Japan and Canada. Countries share data, rides and research|
+!play sp-why
+@src NASA: International Space Station facts and figures | https://www.nasa.gov/international-space-station/space-station-facts-and-figures/
+
+@section 2 | Space pioneers | A collector's card.
+
+@item 2 | Pioneer card
+@todo design a collector's card with a picture of your favorite space pioneer on the front and information about that person on the back. Share your card and discuss four other space pioneers with your counselor.
+**Pick a pioneer:** someone who invented, flew, built or calculated their way into space history. Put a drawing or printed picture on the front. On the back, give their name, where they're from, what they did and when, and one fact that surprised you.
+|Pioneer|Known for|
+|**Konstantin Tsiolkovsky**|A Russian teacher who worked out, around 1903, the math of how rockets could reach space|
+|**Robert Goddard**|An American who flew the first liquid-fueled rocket, in Massachusetts in 1926|
+|**Yuri Gagarin**|The first person in space, on April 12, 1961|
+|**Valentina Tereshkova**|The first woman in space, in June 1963|
+|**Katherine Johnson**|A NASA mathematician whose calculations helped send John Glenn into orbit in 1962 and astronauts to the Moon|
+|**Neil Armstrong**|The first person to walk on the Moon, on July 20, 1969|
+|**Sally Ride**|The first American woman in space, in 1983|
+|**Guion Bluford**|The first African American in space, in 1983|
+|**Mae Jemison**|The first African American woman in space, in 1992|
+!play sp-pioneers
+@show
+- Make your card and bring it to your counselor, ready to talk about four other pioneers.
+
+@section 3 | Model rockets | Build, launch and recover.
+
+@item 3 | Build and fly a model rocket
+@todo build, launch and recover a model rocket under qualified supervision, following Scouting America's rocket safety guidelines. Make a second launch to accomplish a specific objective. Identify and explain these rocket parts: body tube, engine mount, fins, igniter, launch lug, nose cone, payload, recovery system and rocket engine. If local laws prohibit launching model rockets, build a model of a NASA rocket instead, explain the functions of its parts and give its history.
+!html <figure class="fig"><img src="assets/fig/space-rocket.svg" alt="A model rocket shown cut open, with its parts labeled: nose cone, payload bay, recovery system with parachute and shock cord, body tube, launch lug, fins, engine mount, rocket engine and igniter" loading="lazy"><figcaption>A model rocket, cut open to show what's inside.</figcaption></figure>
+|Part|What it does|
+|**Nose cone**|The pointed front, shaped to slip through the air|
+|**Payload**|What the rocket carries, such as a small altimeter, in a clear payload bay behind the nose cone|
+|**Recovery system**|A parachute or streamer, tied to the rocket by a shock cord, that brings it down gently so you can fly again|
+|**Body tube**|The main tube that holds everything together|
+|**Launch lug**|A short straw-like tube on the side. It slides over the launch rod, which guides the rocket straight up for the first few feet|
+|**Fins**|Keep the rocket pointed straight, the way feathers steer an arrow|
+|**Engine mount**|Holds the rocket engine in place so its push goes into the rocket|
+|**Rocket engine**|Also called the motor. Store-bought and certified, used once, never changed|
+|**Igniter**|Starts the engine. It's set off with electricity from the launch controller, from a safe distance|
+**Safety first:** follow Scouting America's rocket safety guidelines. Use only certified, store-bought motors that match your rocket, and never change one or take it apart. Use a launch rod, stand at least 15 feet back, wear eye protection and count down before every launch. Never try to get a rocket back from power lines, tall trees or other dangerous places.
+**Your second launch:** pick a goal before you fly, such as carrying a payload safely, landing within a target circle, or measuring how high it went from the ground with a simple angle tool.
+!play sp-parts
+!play sp-safe
+!play sp-flight
+@show
+- Build your rocket, then launch and recover it twice with a qualified adult, following every safety rule.
+- Point to each part on your rocket and explain what it does.
+!never Never change, cut open or try to make a rocket motor. Launch only with an adult in charge.
+@src Scouting America: rocket safety | https://www.scouting.org/health-and-safety/safety-moments/rocket-safety
+@src NASA Glenn Research Center: model rocket safety | https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-safety/
+
+@section 4 | How spaceflight works | Rockets, orbits and pictures.
+
+@item 4a-b | Action and reaction, and rocket engines
+@todo discuss and demonstrate (a) the law of action-reaction and (b) how rocket engines work.
+**Action and reaction:** Newton's third law says that for every action there is an equal and opposite reaction. Let go of a blown-up balloon and air rushes out the back, so the balloon shoots forward. Throw a heavy ball while standing on a skateboard and you roll backward.
+**How rocket engines work:** a rocket engine makes a lot of hot gas very fast and pushes it out the back through a narrow opening called a nozzle. Pushing the gas backward pushes the rocket forward. A rocket doesn't need air to push against, which is why rockets work in space, where there's no air at all.
+@show
+- Show action and reaction to your counselor, for example with a balloon rocket on a string or by tossing a ball from a skateboard.
+
+@item 4c | How satellites stay in orbit
+@todo discuss and demonstrate how satellites stay in orbit.
+**Falling around the Earth:** imagine a cannon on a very tall mountain, firing sideways. Slow, and the ball falls nearby. Faster, and it lands farther away. At about 17,500 miles per hour, the Earth curves away under the ball as fast as it falls, so it never lands: it's in orbit. A satellite is always falling, but it's moving sideways fast enough to keep missing the ground. Near the Earth that takes about 90 minutes per lap.
+**Faster still:** at about 25,000 miles per hour, the ball escapes and never comes back.
+!play sp-orbit
+@show
+- Show how an orbit works, for example by swinging a ball on a string in a circle and letting go to show it flies off in a straight line.
+@src OpenStax Astronomy: motions of satellites and spacecraft | https://openstax.org/books/astronomy/pages/3-5-motions-of-satellites-and-spacecraft
+
+@item 4d | Pictures from space
+@todo discuss and demonstrate how satellite pictures of Earth and pictures of other planets are made and transmitted.
+**Making the picture:** a spacecraft camera works like the one in a phone. Its sensor is a grid of tiny squares called pixels, and each one records how much light hit it as a number. Many space cameras take black-and-white pictures through red, green and blue filters, and computers on Earth combine them into color.
+**Sending it home:** the numbers go home by radio. NASA's Deep Space Network has giant dish antennas in California, Spain and Australia, spread around the world so that one of them can always point at a spacecraft. From far away the signal is very faint, and it can take hours to arrive.
+!play sp-image
+@show
+- Show how a picture can be sent as numbers, for example by coloring a grid on graph paper from a list of numbers a friend reads to you.
+@src NASA Jet Propulsion Laboratory: eight essential facts about NASA's Deep Space Network | https://www.jpl.nasa.gov/news/eight-essential-facts-about-nasas-deep-space-network/
+
+@section 5 | Missions | Do TWO.
+
+@item 5a-c | Robotic and crewed missions
+@todo do TWO of the following: (a) discuss with your counselor a robotic space exploration mission and a historic crewed mission, telling about each mission's major discoveries, its importance and what was learned about the planets, moons or regions of space explored; (b) using magazine photographs, news clippings and electronic articles, including from the internet, make a scrapbook, blog, website or slide show about a current planetary mission; (c) design a robotic mission to another planet, moon, comet or asteroid that will return samples of its surface to Earth. Name the planet, moon, comet or asteroid your spacecraft will visit, and show how your design will cope with the conditions of that environment.
+|Mission|What it found|
+|**Apollo 11 (crewed, 1969)**|The first people on the Moon brought back about 47 pounds of Moon rock, which showed the Moon is very old and once had melted rock on its surface|
+|**Voyager 1 (robotic, launched 1977)**|Flew past Jupiter and Saturn, found volcanoes on Jupiter's moon Io, and in 2012 became the first spacecraft to reach interstellar space|
+|**Cassini (robotic, at Saturn 2004 to 2017)**|Found jets of water shooting out of the little moon Enceladus, from an ocean under its ice|
+|**Curiosity rover (robotic, landed on Mars 2012)**|Showed that Gale Crater once held a lake that could have supported tiny life|
+|**New Horizons (robotic, passed Pluto 2015)**|Showed Pluto has mountains of water ice and a huge heart-shaped plain of frozen nitrogen|
+|**OSIRIS-REx (robotic, returned 2023)**|Collected rock and dust from the asteroid Bennu and brought it back to Earth|
+**Designing a sample return:** think about getting there, landing or touching down, grabbing the sample, keeping it clean and sealed, and getting it home. Every place is different: Mars has thin air and dust storms, a comet has almost no gravity, and Venus is hot enough to melt lead.
+!play sp-missions
+
+@section 6 | Spacecraft | Do ONE.
+
+@item 6a-b | A crewed spacecraft or the space station
+@todo describe the purpose, operation and components of ONE of the following: (a) a crewed orbital vehicle, whether government or commercial; (b) the International Space Station.
+**The International Space Station:** a laboratory about 250 miles up that circles the Earth every 90 minutes, about 16 times a day. It's as long as a football field, and its eight big solar arrays make its electricity. It has been lived in without a break since November 2000, and crews of usually around seven do science experiments, fix and upgrade the station, and exercise about two hours a day to keep their bones and muscles strong.
+|Part|What it does|
+|**Modules**|The pressurized rooms where the crew lives and works|
+|**Truss**|The long backbone that holds the solar arrays and radiators|
+|**Solar arrays**|Turn sunlight into electricity|
+|**Radiators**|Get rid of extra heat into space|
+|**Robotic arm**|Moves equipment and catches visiting cargo ships|
+|**Docking ports**|Where crew and cargo spacecraft attach|
+**A crewed spacecraft:** a capsule launched on a rocket, with seats, controls, life support, a heat shield for coming back through the air, and parachutes for landing.
+@src NASA: International Space Station facts and figures | https://www.nasa.gov/international-space-station/space-station-facts-and-figures/
+
+@section 7 | A base off Earth | Design it.
+
+@item 7 | Design an inhabited base
+@todo design an inhabited base located within our solar system, such as on Titan, Mars or an asteroid. Make drawings or a model of your base. In your design, consider and plan for the following: (a) source of energy; (b) how it will be constructed; (c) life-support system; (d) purpose and function.
+|Plan for|Questions to answer|
+|**Energy**|How much sunlight reaches your site? Is there a long night? Would a small nuclear power source work better?|
+|**Building it**|Can you use the dirt and rock that are already there? Every pound you launch from Earth costs a lot|
+|**Life support**|Air, water, food and warmth. Can you recycle water and air and grow plants? Is there ice nearby?|
+|**Purpose**|Science, mining, a stop on the way farther out, or a place to test ideas for the next base|
+**Watch out for:** radiation from the Sun and space, extreme cold or heat, low gravity, and sharp, clingy dust.
+!play sp-base
+@show
+- Make drawings or a model of your base and explain each choice to your counselor.
+
+@section 8 | Careers | Where space leads.
+
+@item 8 | A space career
+@todo explore one career related to space exploration. Research the training and education needed, costs, job prospects, salary, job duties and advancement opportunities. You may do an internet or library search, interview a professional or visit a workplace, with your parent's or guardian's permission. Discuss your findings with your counselor, including what makes this career interesting to you.
+Space careers include astronaut, aerospace engineer, astronomer, planetary geologist, flight controller, rocket technician, spacesuit designer, satellite data analyst, science writer and space medicine doctor. Most start with college study in science, technology, engineering or math, and many people work for companies that build rockets and satellites, not just for NASA.
