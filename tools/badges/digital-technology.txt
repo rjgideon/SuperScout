@@ -17,14 +17,17 @@ Be ready to talk about what you learned: keep personal details private, be caref
 
 @item 2a | A short history
 @todo give a brief history of the changes in digital technology over time, and discuss with your counselor how digital technology in your lifetime compares with that of a parent's, grandparent's or other adult's lifetime.
-|Era|What changed|
-|1940s–50s|Room-sized computers with vacuum tubes, used by governments and universities|
-|1960s–70s|Transistors and microchips made computers smaller; the first internet (ARPANET) connected a few universities|
-|1980s|Personal computers came home; floppy disks held about 1 MB|
-|1990s|The World Wide Web, email and CDs; dial-up internet|
-|2000s|Broadband, MP3 players, digital cameras, early smartphones|
-|2010s–now|Smartphones, streaming, cloud storage, smart speakers and AI assistants|
-Ask a parent or grandparent what phone, music player or computer they had at your age, and how they did homework research.
+!dig Interview a digital time traveler
+The best history source is sitting in your house. Interview a parent, grandparent or other adult about the technology they grew up with, then look up when each thing appeared.
+? What phone, music player or computer did they have at your age? How big was it, and what could it do?
+? How did they do homework research, take photos, or keep in touch with friends?
+? When did they first use the internet? What was it like?
+? What do you use every day that they never imagined?
+search: history of personal computers ; when did the World Wide Web start ; first smartphone
+look: your interview, then an encyclopedia or the Computer History Museum's online timeline to check the years.
+example: My grandmother typed school reports on a typewriter and used encyclopedias at the library. I look things up on a phone that's thousands of times more powerful than the room-sized computers of the 1950s.
+table: Decade | What they used | What I use instead | How I checked the year ; 5
+!enddig
 
 @item 2b | Devices of the future
 @todo describe what kinds of devices you think might be available when you are an adult.
@@ -54,7 +57,15 @@ There's no wrong answer here. Think about what's getting smaller, faster or smar
 
 @item 3c | Devices made more useful by programming
 @todo describe two digital devices and how they are made more useful by their programming.
-Examples: a **smartphone** does nothing new until apps are installed; a **microwave** has programs for popcorn and defrosting; a **thermostat** can follow a schedule and save energy; a **car** uses programs for anti-lock brakes and navigation; a **fitness watch** counts steps and heartbeats.
+!dig What does the program add?
+Pick two devices at home. Find out what they could do with no program at all, then what their programming adds.
+? What would it do if it were just wires and a switch?
+? What choices or settings does the program give you?
+? Has it ever gotten an update that changed what it can do?
+look: the device's buttons, settings and manual (most manuals are online if you search the model name).
+example: Our microwave. Without a program it would just heat until someone turned it off. Its program adds a timer, a popcorn setting and a beep when it's done.
+table: Device | Without a program | What the program adds ; 2
+!enddig
 
 @item 3d | Computers, mobile devices and game consoles
 @todo discuss the similarities and differences between computers, mobile devices and gaming consoles.
