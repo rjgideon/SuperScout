@@ -317,4 +317,12 @@ Write down what you found and what you'd recommend.
 
 @item 12 | Automotive careers
 @todo find out about three careers in the automotive industry, pick one, learn the education, training and experience it needs, and discuss why it might interest you.
-Ideas: automotive or diesel technician, EV technician, collision repair technician, service advisor, parts manager, automotive engineer, car designer, race team mechanic, dealership manager. Technicians often train at a technical school or community college and earn ASE certifications.
+!dig Find three careers around cars
+Cars keep a lot of people working, and not only in the repair bay. Start with the people you meet when your family's car needs work.
+? Who works at a repair shop, a dealership, a body shop or a parts store? What does each person do all day?
+? Who designs, builds, tests or sells cars before they ever reach a shop?
+? For the one you pick, what training does it need, how long does it take, and what certifications help?
+look: the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for training, pay and job outlook; a local community college's automotive program; or a talk with someone at the shop your family uses.
+example: Collision repair technician. Fixes cars after a crash, from straightening frames to matching paint. Many train at a technical school or community college.
+table: Career | What they do | Training it needs ; 3
+!enddig
