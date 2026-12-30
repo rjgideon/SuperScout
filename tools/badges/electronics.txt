@@ -146,10 +146,16 @@ A 9 V battery drives an LED that uses 2 V. You want 20 mA (0.02 A). The resistor
 @item 5b | Test equipment
 @todo explain why test equipment is needed, and name three types and how they work.
 You can't see electricity, so you measure it to troubleshoot and to check that a circuit works safely.
-- **Multimeter:** measures voltage (probes across a part), current (in series with the circuit) and resistance (power off). The most useful tool to own.
-- **Oscilloscope:** draws a graph of voltage over time, so you can see signals that change quickly.
-- **Logic probe:** lights up to show whether a digital point is high (1) or low (0).
-- **Bench power supply** and **function generator:** provide steady voltage or test signals.
+!dig Find the testers on a real bench
+Visit a place where people build or fix electronics: a school science lab, a makerspace, a repair shop, or a ham radio club. Ask what each tester is for and how it works.
+? What does it measure, and what does the screen or light show?
+? How do you hook it up? Across a part, in the circuit, or with the power off?
+? When would you reach for this one instead of another?
+search: how a multimeter works ; what is an oscilloscope used for ; logic probe
+look: the people at the bench, the tool's manual, or an electronics supply store's how-to pages.
+example: Multimeter. Measures voltage with the probes across a part, current with the meter in the circuit, and resistance with the power off. It's the most useful tester to own.
+table: Tester | What it measures | How you use it ; 3
+!enddig
 !play ex-tools
 
 @item 5c | Resistor color codes
