@@ -88,6 +88,14 @@ Wrap about 50 turns of insulated wire around an iron nail, leaving the ends free
 - **Generators:** spinning a coil near magnets (turned by steam from coal, gas or nuclear power, or by water or wind).
 - **Solar cells:** sunlight knocks electrons loose in silicon.
 - **Chemical reactions:** batteries and fuel cells.
+!dig Where does your electricity come from?
+Your electric company makes or buys power in more than one way. Find out which ways, so you can explain the ones that light your own home.
+? Which kinds of power plants does your electric company use: gas, coal, nuclear, water, wind, solar?
+? Which one makes the most? Is that changing?
+? How does each one get the generator spinning, or does it skip the generator?
+look: your electric company's website (search its name and "power mix" or "fuel mix"), or the label some bills include. A parent or guardian can help you find it.
+table: Way it's made | How it works | Share of my electric company's power ; 3
+!enddig
 
 @section 5 | Batteries and bells | Diagram and explain.
 
@@ -149,7 +157,16 @@ Bills often include a fixed customer or service charge, delivery or transmission
 
 @item 8c | Five ways to save
 @todo discuss five ways your family can save energy.
-LED bulbs, turning off lights and devices, adjusting the thermostat, running full dishwasher and laundry loads, unplugging chargers and "vampire" devices, and sealing drafts.
+!dig Do a home energy hunt
+Walk through your home with a parent or guardian and look for places where energy is being wasted. Your bill from 8a shows what it costs.
+? Which lights and devices are on when nobody's using them?
+? What's plugged in all the time? Do any chargers or boxes stay warm or show a light?
+? Can you feel a draft by a door or window on a cold day?
+? Which kind of bulbs do you have? What does the package say each one uses?
+look: every room, the thermostat, the laundry room. Your electric company's website may have more ideas for saving.
+example: The TV, game console and sound bar stay on standby all night. Plugging them into one power strip and switching it off at bedtime would stop that.
+table: What I found | How we could save | Will my family try it? ; 5
+!enddig
 
 @section 9 | Vocabulary | Terms, units, conditions and equipment.
 
