@@ -37,10 +37,15 @@ Use the 20-20-20 rule for your eyes, keep wrists straight, sit up straight with 
 
 @item 2a | Scout Law online
 @todo relate three points of the Scout Law to what people do on the internet or with connected devices.
-- **Trustworthy:** don't pretend to be someone you're not, and keep other people's passwords secret.
-- **Kind:** don't cyberbully or pile on in comments.
-- **Obedient:** follow school and family rules about devices, and the law.
-- **Courteous:** use good manners in chats and games.
+!dig The Scout Law online
+Think about what you've actually seen in games, group chats, comments and videos. Pick three of the twelve points of the Scout Law that fit those moments best.
+? What did someone do online that was the opposite of this point?
+? What would a Scout have done instead? Is it harder online than face to face? Why?
+? Does this point still matter when nobody knows who you are?
+look: the twelve points of the Scout Law in your handbook, and your own messages, games and feeds.
+example: Kind. In a game chat, a player kept mocking a new player's mistakes. A Scout doesn't join in, and can say something or report it.
+table: Point of the Scout Law | What I've seen online | What a Scout would do ; 3
+!enddig
 
 @item 2b | Ethical choices in cyberspace
 @todo discuss examples of ethical and unethical behavior online, including what to do if you find an unlocked computer or phone, see someone's password, or find a website that isn't properly secured, and how the Scout Law and your values should guide you.
@@ -53,7 +58,16 @@ Use the 20-20-20 rule for your eyes, keep wrists straight, sit up straight with 
 
 @item 3a | Systems that need protecting
 @todo describe three types of computer systems that need protecting, and why.
-Examples: **personal devices** (phones, laptops) hold photos, messages and accounts; **hospital systems** keep medical records and keep equipment running; **power grids and water plants** keep cities working; **banks and stores** hold money and card numbers; **schools** hold student records.
+!dig Which systems need protecting?
+Start with the computers you depend on without seeing them. A good choice is one where an attack would hurt real people.
+? What information does it hold, or what does it keep running?
+? What would happen if it stopped working for a day? Who would be hurt?
+? Has it ever been attacked? What happened?
+search: hospital cyberattack ; school district data breach ; city ransomware attack
+look: news stories (with a parent or guardian's help), or ask an adult who works in an office, hospital or school how their computers are protected.
+example: My phone. It holds my photos, messages and the passwords to my accounts, so if someone got in, they could pretend to be me.
+table: System | What it holds or runs | Why it needs protecting ; 3
+!enddig
 
 @item 3b | The C.I.A. Triad
 @todo explain confidentiality, integrity and availability (the C.I.A. Triad) and why they're the foundation of cybersecurity.
@@ -99,17 +113,32 @@ For (1), Scouting America's page suggests news sources like WIRED's security sec
 
 @item 4f | Your attack surface
 @todo list everything in your own attack surface: all the ways someone could try to reach your personal information or devices.
-Your **attack surface** is every door into your digital life: email and social accounts, game accounts, apps, your phone, laptop, home Wi-Fi router, smart speakers, school accounts, and even a lost or unlocked device.
+Your **attack surface** is every door into your digital life: every device, account and app someone could use to get to your information.
+!dig Map your attack surface
+Walk through your home and your week, and list every door. Most people find more than they expect.
+? What devices do you use, at home and at school?
+? What accounts do you sign in to in a week? Do any share a password?
+? What's on your home Wi-Fi? (Ask a parent or guardian to show you the router's list of connected devices.)
+? What could someone get if they found your phone unlocked?
+example: My game account. It's linked to my email and has a saved card. If someone guessed the password, they could spend money and message my friends as me.
+table: Door (device or account) | What someone could get | How I'll lock it ; 10
+!enddig
 
 @section 5 | Cyber defenses | Tools, updates and hands-on security.
 
 @item 5a | Three defense technologies
 @todo describe three technologies used to defend a computer or network, such as access controls, antivirus, firewalls, intrusion detection or prevention, and VPNs.
-- **Firewall:** a gatekeeper that blocks unwanted network traffic.
-- **Antivirus:** scans for and removes known malware.
-- **Access controls:** passwords, permissions and MFA decide who can use what.
-- **Intrusion detection/prevention:** watches for suspicious activity and raises alarms or blocks it.
-- **VPN:** creates an encrypted tunnel for your internet traffic.
+!dig Find the defenses on a device you use
+The best way to understand a defense is to find it working. Look on a family computer or phone, with a parent or guardian.
+? Is there a firewall? Is it on? What does it block?
+? Is there antivirus? When did it last scan, and what does it look for?
+? Which of your accounts ask for a second step (MFA) when you sign in?
+? Does your school or a parent's workplace use a VPN? Ask what it's for.
+search: what does a firewall do ; how antivirus works ; what is a VPN
+look: the security section of the device's settings (on Windows it's called Windows Security), and the person who runs the network at home or school.
+example: Access controls. Our family laptop asks each person for their own password, and the kids' accounts can't install new programs.
+table: Defense | Where I found it | What it stops ; 3
+!enddig
 
 @item 5b | Installing updates
 @todo explain why installing updates matters and what problems they prevent; then show how to check for, install and confirm the latest updates on a device you have permission to use.
@@ -138,9 +167,16 @@ National standards experts at NIST suggest at least 15 characters, a passphrase 
 
 @item 6a | Where encryption is used
 @todo explain three situations where encryption is used in cybersecurity, what kind is used and why it matters.
-- **Websites (HTTPS/TLS):** protects passwords and card numbers on the way to the site.
-- **Messaging apps (end-to-end encryption):** only you and the person you're talking to can read messages.
-- **Phones and laptops (disk encryption):** a lost device's data can't be read without your passcode.
+!dig Spot encryption in your day
+Encryption is hiding in plain sight. Hunt for three places it's protecting you, then find out what kind it is.
+? Do you see a padlock or "https" in the browser's address bar? What does it protect?
+? Does a messaging app tell you your chats are encrypted? Who can read them, and who can't?
+? Does your phone or computer say its storage is encrypted? What happens if it's lost?
+search: what is TLS encryption ; what does end-to-end encryption mean ; full-disk encryption
+look: the browser's address bar, the first screen of a chat in a messaging app, and the security settings on a phone or computer.
+example: When I signed in to my school account, the address started with https and showed a padlock. That's TLS, and it scrambles my password on the way to the school's site.
+table: Where I saw it | Kind of encryption | What it protects ; 3
+!enddig
 
 @item 6b | Check a website's encryption
 @todo show how you can tell your connection to a website is encrypted.
@@ -166,11 +202,16 @@ On Windows, open PowerShell and type **Get-FileHash** followed by the file name.
 
 @item 7 | Four connected devices
 @todo describe four devices you encounter that could connect to the internet, why that's useful, what risks it creates and how to protect them.
-| Device | Useful because | Risk | Protection |
-| Smart speaker | Answers questions, controls lights | Listens in the home | Mute the mic, review recordings |
-| Video doorbell | See visitors from anywhere | Camera feed could be hacked | Strong password, MFA, updates |
-| Smart TV | Streaming apps | Tracks viewing habits | Turn off tracking in settings |
-| Game console | Online play | Chat with strangers, account theft | Parental controls, MFA |
+!dig Count the connected devices around you
+Look around your home, school and the places you go. Anything that connects to the internet counts, not just computers.
+? Why is it useful to have this one online?
+? What does it collect: sound, video, location, what you watch?
+? What could someone do if they took control of it?
+? Is its password still the one it came with? Does it get updates?
+look: a parent or guardian can show you the router's list of connected devices. The device's settings and the maker's privacy page tell you what it collects.
+example: Video doorbell. Useful because we can see who's at the door from anywhere. Risk: someone who got into the account could watch our front door. Protection: a strong password, MFA and updates turned on.
+table: Device | Useful because | Risk | Protection ; 4
+!enddig
 
 @section 8 | Activities | Pick one.
 
