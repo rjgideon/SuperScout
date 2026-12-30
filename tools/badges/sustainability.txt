@@ -134,7 +134,16 @@ Connect them: a Scout is **thrifty** (don't waste), **helpful** (leave a place b
 
 @item 8c | Five household changes
 @todo identify five behavior changes you and your family could make to improve your household's sustainability, and discuss each with your counselor.
-Ideas: a reusable bottle for each family member, a compost bin, combining errands into one trip, line-drying clothes, switching to LED bulbs, buying used, planning meals to cut food waste.
+!dig Find your family's five changes
+The best changes are ones your family will actually keep doing. Look at how your household really lives for a few days before you pick.
+? What fills your trash and recycling bins each week? What could stay out of them?
+? How many car trips does your family make? Could any be combined, walked or biked?
+? What food gets thrown away? Why?
+? Which change would be easiest to start this week? Which would make the biggest difference?
+look: your trash and recycling, your family's calendar, the fridge, and your notes from requirements 2 to 6. Ask each family member which change they'd be willing to try.
+example: We throw out bread most weeks because it goes stale. We could freeze half the loaf as soon as we buy it.
+table: Change | Why it helps | Who in my family agreed to try it ; 5
+!enddig
 
 @section 9 | Careers | Research a sustainability career.
 
