@@ -23,19 +23,18 @@ Your counselor may ask what you learned. Key ideas: never share personal details
 
 @item 2 | History of programming
 @todo discuss the history of programming and how languages evolved, including at least three milestones.
-!html <figure class="fig"><img src="assets/fig/prog-timeline.svg" alt="A timeline of programming from Ada Lovelace in 1843 through FORTRAN, C, Python, JavaScript and Scratch to AI coding assistants" loading="lazy"><figcaption>Pick three milestones for your counselor.</figcaption></figure>
-## Milestones to choose from
-| Year | Milestone |
-| 1843 | Ada Lovelace writes what's often called the first computer program, for Charles Babbage's Analytical Engine |
-| 1940s | Early computers like ENIAC are programmed by rewiring cables and setting switches |
-| 1950s | Grace Hopper's team builds the first compilers, leading to COBOL; IBM releases FORTRAN |
-| 1964 | BASIC makes programming easier for students |
-| 1972 | The C language is created; it still underlies operating systems today |
-| 1991 | Python is released, designed to be easy to read |
-| 1995 | Java and JavaScript appear; JavaScript makes web pages interactive |
-| 2007 | Scratch lets beginners program with drag-and-drop blocks |
-| 2020s | AI assistants help programmers write and check code |
-The big trend: each step made languages closer to human thinking and further from the machine's 1s and 0s.
+!html <figure class="fig"><img src="assets/fig/prog-timeline-blank.svg" alt="A programming timeline with 1843 filled in and five blank spots" loading="lazy"><figcaption>The first one is done. The rest are yours to find.</figcaption></figure>
+!dig Trace how programming changed
+Programming started with switches and punched cards and ended up with drag-and-drop blocks and AI helpers. Find at least three steps along the way, and what each one changed.
+? How did people give a computer instructions before this, and how did they after?
+? Who was it for: scientists, businesses, students, everyone?
+? Is the language or idea still used today?
+search: history of programming languages ; first compiler ; who invented BASIC
+look: the Computer History Museum's online timeline, a library book on computers, or an adult who learned to program long ago. Ask what it was like.
+example: 1843. Ada Lovelace writes step-by-step instructions for a calculating machine that was never finished. She saw that machines could follow steps for more than math.
+table: Year | What happened | What it changed | Where I found it ; 3
+!enddig
+Stuck for ideas? The hunt below gives you real moments to look up. You find the years.
 !play pg-history
 @src Computer History Museum: software and languages timeline | https://www.computerhistory.org/timeline/software-languages
 
@@ -43,19 +42,29 @@ The big trend: each step made languages closer to human thinking and further fro
 
 @item 3a | Five popular languages
 @todo list five popular programming languages, and describe which industries mainly use them and why.
-| Language | Common uses | Why |
-| Python | Data science, AI, automation, education | Easy to read, huge libraries |
-| JavaScript | Websites and web apps | Runs in every web browser |
-| Java | Business systems, Android apps | Runs on many kinds of computers |
-| C and C++ | Games, operating systems, devices | Very fast, close to the hardware |
-| C# | Games (Unity), Windows apps | Strong tools from Microsoft |
-| SQL | Banking, retail, any database | Built for asking questions of data |
-| Swift | iPhone and Mac apps | Apple's own language |
+!dig Which languages run the world?
+Find out which languages are popular right now, and who uses them. Rankings change every year, so look for a recent one.
+? Which languages show up on more than one ranking?
+? Pick a job you'd like someday. Which language would you need?
+? Why do people choose that language for that job? Is it fast, easy to read, or built in to the device?
+search: most popular programming languages this year ; what is Python used for ; what language are video games written in
+look: a yearly ranking such as the Stack Overflow Developer Survey or the TIOBE Index, job listings for programmers, or someone who programs for work.
+example: JavaScript. Used for almost every website, because it's the language every web browser runs.
+table: Language | Industries that use it | Why they choose it ; 5
+!enddig
+Check what you found:
 !play pg-lang
 
 @item 3b | Programmed devices you rely on
 @todo describe three programmed devices you rely on every day.
-Examples: a phone, a microwave (its timer and power settings are programmed), a car (dozens of small computers control the engine and brakes), a traffic light, a smart thermostat, a game console. For each, think about what input it takes, what it decides, and what it outputs.
+!dig Find the programs hiding in your day
+From the time your alarm goes off, count the devices that follow a program. Some don't look like computers at all.
+? What input does it take: a button, a sensor, a time, your voice?
+? What does it decide? What does it output?
+? What would your day be like if it stopped working?
+example: Our microwave. Input: I press 1 minute and Start. It decides how long to run and counts down. Output: it heats, then beeps.
+table: Device | Input | What it decides | Output ; 3
+!enddig
 
 @section 4 | Intellectual property | Who owns software and how you can use it.
 
