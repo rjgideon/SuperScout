@@ -25,7 +25,7 @@ The best history source is sitting in your house. Interview a parent, grandparen
 ? What do you use every day that they never imagined?
 search: history of personal computers ; when did the World Wide Web start ; first smartphone
 look: your interview, then an encyclopedia or the Computer History Museum's online timeline to check the years.
-example: My grandmother typed school reports on a typewriter and used encyclopedias at the library. I look things up on a phone that's thousands of times more powerful than the room-sized computers of the 1950s.
+example: My grandmother typed school reports on a typewriter and used encyclopedias at the library. I look things up on a phone that's far more powerful than the room-sized computers of the 1950s.
 table: Decade | What they used | What I use instead | How I checked the year ; 5
 !enddig
 
