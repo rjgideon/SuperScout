@@ -159,7 +159,7 @@ A **deepfake** is a video, picture or voice recording made or changed by AI to s
 
 @item 5b | If a deepfake affects you
 @todo describe what to do if you or someone you know is affected by a deepfake.
-Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying or threatening, adults should report it to the school and the police. **If it's a sexual picture of anyone under 18, don't save or send it, not even as proof.** Tell a trusted adult right away and let them report it. Support the person it targeted.
+Tell a parent or trusted adult right away. Don't share it further, even to complain about it. Take screenshots and save links as evidence. Report it to the platform. If it's bullying or threatening, adults should report it to the school and the police. **If it's an inappropriate picture of anyone under 18, don't save or send it, not even as proof.** Tell a trusted adult right away and let them report it. Support the person it targeted.
 !play ai-fake
 
 @section 6 | Developing AI skills | Using AI well.
