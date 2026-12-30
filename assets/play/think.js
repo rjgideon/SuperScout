@@ -260,12 +260,12 @@
           if (done) return;
           var y = parseInt(inp.value, 10);
           if (!y) { fb.say(null, 'Type the year you found, like 1850.'); return; }
-          if (y === c.y) { solved(miss === 0); return; }
+          if (y === c.y) { solved(miss < 2); return; }   // a near miss while researching still counts; needing the hint doesn't
           miss++;
           if (miss >= 3) { solved(false); return; }
           fb.say(false, (y < c.y ? 'Later than that. ' : 'Earlier than that. ') + (miss === 2 && c.hint ? 'Hint: ' + c.hint : 'Look again, and check a second source.'));
         });
-        inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check.click(); });
+        inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check.click(); } });
         stage.appendChild(h('p.pl-nodeh', 'Find ' + (i + 1) + ' of ' + cards.length));
         stage.appendChild(h('p.pl-story', { html: c.t }));
         stage.appendChild(h('p', h('strong', 'Look it up. What year was it? ')));
