@@ -80,14 +80,15 @@ U.S. labels must name nine major allergens: the seven in the requirement plus **
 !html <figure class="fig"><img src="assets/fig/myplate.svg" alt="A MyPlate diagram with fruits, vegetables, grains, protein and dairy, and tips for a balanced meal" loading="lazy"><figcaption>Half the plate is fruits and vegetables.</figcaption></figure>
 > **What changed in 2026:** in January 2026 the USDA put out new Dietary Guidelines and a new food pyramid in place of the MyPlate picture. For 2,000 calories a day it suggests 3 servings of vegetables, 2 of fruit, 3 of dairy, 2 to 4 of whole grains, and more protein than before. The requirement says you may use MyPlate **or** the current USDA model, so ask your counselor which one to use, then stick with it.
 @src University of Arizona Extension: the new food pyramid | https://cales.arizona.edu/news/new-food-pyramid-explained
-## MyPlate amounts for a 2,000-calorie day
-| Group | Daily amount | Examples |
-| Fruits | 2 cups | Apple, banana, berries, orange, raisins |
-| Vegetables | 2½ cups | Broccoli, carrots, spinach, peppers, sweet potato |
-| Grains | 6 ounce-equivalents | Whole-wheat bread, oatmeal, brown rice, tortilla, pasta |
-| Protein | 5½ ounce-equivalents | Chicken, fish, beans, eggs, peanut butter |
-| Dairy | 3 cups | Milk, yogurt, cheese, fortified soy milk |
-Your own amounts depend on age, size and activity. If the MyPlate Plan tool is still at myplate.gov when you look, it can work yours out. Your counselor can help if not. One slice of bread or ½ cup of cooked rice counts as one ounce-equivalent of grains.
+!dig Raid your own kitchen
+Find your examples where you eat, not on a list. Then find your own daily amounts, since they depend on your age, size and how active you are.
+? Which foods in your fridge and pantry fit each group? Which group was hardest to fill?
+? What does one serving of each look like on your plate? Measure a few with a measuring cup.
+? How do your daily amounts compare with what you ate yesterday?
+look: your fridge, pantry and the Nutrition Facts labels; the MyPlate Plan tool at myplate.gov if it's still there, or the new USDA guidelines if your counselor picked those; your counselor can help you work out your amounts.
+example: Grains: the oatmeal, whole-wheat bread and tortillas in our pantry. One slice of bread or ½ cup of cooked rice counts as one ounce-equivalent.
+table: Food group | Five examples from my kitchen | My daily amount | One serving is ; 5
+!enddig
 !play r-menu
 
 @item 2b | Limit oils and sugars
