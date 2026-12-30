@@ -88,11 +88,16 @@ Every product, from filler wire to shielding gas to cleaning solvent, comes with
 
 @item 5a | Two welding processes
 @todo select two welding processes, list the equipment each needs, and give one advantage and one limitation of each.
-|Process|Equipment|Advantage|Limitation|
-|Stick (SMAW)|Power source, electrode holder (stinger), work clamp, cables, flux-coated rods|Simple, cheap, works outdoors in wind|Slag to clean; harder to learn on thin metal|
-|MIG (GMAW)|Power source with wire feeder, gun, wire spool, gas cylinder and regulator, work clamp|Easiest to learn, fast, little cleanup|Wind blows the shielding gas away|
-|Flux-core (FCAW)|Like MIG, but hollow wire filled with flux; often no gas|Works outdoors, good on thicker steel|Smoke and slag|
-|TIG (GTAW)|Power source, TIG torch, tungsten, filler rods, argon, often a foot pedal|Cleanest, most precise welds on any metal|Slow and takes the most skill|
+!dig Compare two processes up close
+Pick two processes you can see in person, at your counselor's shop, a school shop or a welding supply store. Ask before you touch anything.
+? What does each machine need hooked up to it: gas, wire, rods, a foot pedal?
+? Which one would you choose for thin metal? Thick metal? Outdoors in the wind?
+? What does the welder like and dislike about each one?
+search: stick vs MIG welding ; what is flux-core welding ; TIG welding equipment
+look: the machine's manual or the label inside its door, your counselor, and a welding supply store's website.
+example: Stick (SMAW). Needs a power source, an electrode holder (stinger), a work clamp, cables and flux-coated rods. Advantage: simple and works outdoors in wind. Limitation: you have to chip off slag.
+table: Process | Equipment it needs | One advantage | One limitation ; 2
+!enddig
 
 @item 5b | Set up a welder
 @todo choose one process and set it up, including gas regulators, work clamps, cables, filler materials and equipment settings, and have your counselor inspect and approve the area.
