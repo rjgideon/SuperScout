@@ -156,7 +156,7 @@
       s += '<path d="' + d + '" fill="none" stroke="#F5CF2B" stroke-width="2" stroke-dasharray="5 4"/>';
       var e = path.pts[n - 1]; s += '<circle cx="' + (ORB.cx + e[0]).toFixed(1) + '" cy="' + (ORB.cy + e[1]).toFixed(1) + '" r="5" fill="#F07D24" stroke="#fff"/>';
     }
-    s += '<text x="12" y="24" fill="#fff" font-size="15" font-weight="700">' + mph.toLocaleString("en-US") + " mph</text>";
+    s += '<text x="14" y="32" fill="#fff" font-size="24" font-weight="700">' + mph.toLocaleString("en-US") + " mph</text>";
     return s + "</svg>";
   }
   SS.add("sp-orbit", SS.custom({
@@ -241,11 +241,11 @@
   var SITES = [
     { id: "moon", name: "The Moon's south pole", fact: "Some crater rims get sunlight almost all the time, and nearby craters in permanent shadow hold ice. There's no air, and dust is sharp and clingy." },
     { id: "mars", name: "Mars", fact: "Sunlight is less than half as strong as on Earth, and dust storms can cover the planet for weeks. The air is thin and mostly carbon dioxide. There's ice under the ground in many places." },
-    { id: "titan", name: "Titan, Saturn's biggest moon", fact: "Sunlight is about 100 times dimmer than on Earth, and it's about 290 degrees below zero Fahrenheit. The air is thick, but there's no oxygen in it. The ground is ice as hard as rock." }
+    { id: "titan", name: "Titan, Saturn's biggest moon", fact: "Sunlight out at Saturn is about 100 times dimmer than at Earth, and Titan's orange haze blocks most of what's left. It's about 290 degrees below zero Fahrenheit. The air is thick, but there's no oxygen in it. The ground is ice as hard as rock." }
   ];
   var PLANS = [
     { head: "Energy", q: "How will you make electricity?", opts: [
-      { t: "Solar panels", good: { moon: true }, why: { moon: "Yes: on a crater rim that sees the Sun most of the time, solar works well.", mars: "Risky: weeks-long dust storms can block the Sun, and that ended the Opportunity rover in 2018.", titan: "No: sunlight there is about 100 times dimmer than on Earth." } },
+      { t: "Solar panels", good: { moon: true }, why: { moon: "Yes: on a crater rim that sees the Sun most of the time, solar works well.", mars: "Risky: weeks-long dust storms can block the Sun, and that ended the Opportunity rover in 2018.", titan: "No: so far from the Sun and under that haze, panels would make almost nothing." } },
       { t: "A small nuclear power plant", good: { moon: true, mars: true, titan: true }, why: { moon: "That works too, and it keeps going through dark times.", mars: "Yes: it works day, night and through dust storms. NASA's Curiosity rover runs on nuclear power.", titan: "Yes: it's the only steady power source far from the Sun." } },
       { t: "Wind turbines", good: {}, why: { moon: "No: the Moon has no air, so there's no wind.", mars: "Not much: the air is so thin that even strong winds push very weakly.", titan: "Not really: Titan's air is thick, but its winds near the ground are slow." } }
     ] },
