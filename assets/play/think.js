@@ -1,4 +1,4 @@
-/* Super Scout thinking engines: pack it, decide it, place it, investigate it.
+/* Super Scout thinking engines: pack it, decide it, place it, investigate it, look it up.
    Load with "// needs: think.js" on the first line of a game file. */
 (function () {
   'use strict';
@@ -226,6 +226,63 @@
       function end() {
         SS.clear(body);
         api.finish(right, of, h('p', 'You made ' + right + ' of ' + of + ' decisions right the first time, and looked at ' + keyGot + ' of the ' + keyAll + ' most useful clues.'), null, true);
+      }
+      body.appendChild(d); body.appendChild(stage); run();
+    };
+    return o;
+  };
+
+  // ---------- engine: look it up, then see your own timeline ----------
+  /* {title,intro,take,cards:[{t:'the event, with no date',y:1997,hint:'In the 1990s.',why:'why it mattered',src:'<a href>...</a>'}]}
+     The Scout has to research each year: search, read, then type it in. Two misses bring a hint, three bring the answer
+     (and no credit). The finds end up on a timeline drawn from what they found. Used where a requirement says
+     research, find out or create a timeline, so the page doesn't hand over the answer. */
+  SS.hunt = function (o) {
+    o.kind = o.kind || 'Look it up';
+    o.mount = function (body, api) {
+      var cards = SS.shuffle(o.cards).slice(0, o.take || 5), i = 0, clean = 0, found = [], d = SS.dots(cards.length), stage = h('div.pl-stage', { tabindex: '-1' });
+      function run() {
+        SS.clear(stage); d.now(i);
+        var c = cards[i], miss = 0, fb = SS.feedback(), done = false;
+        var inp = h('input', { type: 'text', inputmode: 'numeric', maxlength: 4, 'aria-label': 'Year', style: { width: '6em', font: 'inherit', fontSize: '22px', minHeight: '44px', padding: '0 10px', boxSizing: 'border-box', border: '2px solid var(--green)', borderRadius: '8px' } });
+        var zone = h('div');
+        function next() {
+          var n = SS.btn(i === cards.length - 1 ? 'See your timeline' : 'Next find', function () { i++; if (i < cards.length) { run(); stage.focus({ preventScroll: true }); } else end(); });
+          zone.appendChild(h('p.pl-actions', n)); n.focus({ preventScroll: true });
+        }
+        function solved(ok) {
+          done = true; inp.disabled = true; check.disabled = true; d.mark(i, ok); if (ok) clean++; found.push(c);
+          fb.say(ok ? true : null, (ok ? '' : 'It was <strong>' + c.y + '</strong>. ') + c.why);
+          if (c.src) zone.appendChild(h('p.pl-src', { html: 'Check it yourself: ' + c.src }));
+          next();
+        }
+        var check = SS.btn('Check my year', function () {
+          if (done) return;
+          var y = parseInt(inp.value, 10);
+          if (!y) { fb.say(null, 'Type the year you found, like 1850.'); return; }
+          if (y === c.y) { solved(miss === 0); return; }
+          miss++;
+          if (miss >= 3) { solved(false); return; }
+          fb.say(false, (y < c.y ? 'Later than that. ' : 'Earlier than that. ') + (miss === 2 && c.hint ? 'Hint: ' + c.hint : 'Look again, and check a second source.'));
+        });
+        inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') check.click(); });
+        stage.appendChild(h('p.pl-nodeh', 'Find ' + (i + 1) + ' of ' + cards.length));
+        stage.appendChild(h('p.pl-story', { html: c.t }));
+        stage.appendChild(h('p', h('strong', 'Look it up. What year was it? ')));
+        stage.appendChild(h('p.pl-actions', inp, ' ', check));
+        stage.appendChild(fb); stage.appendChild(zone);
+        api._c = c; api._i = inp; api._k = check;
+      }
+      function end() {
+        SS.clear(body);
+        var list = found.slice().sort(function (a, b) { return a.y - b.y; }), lo = list[0].y, hi = list[list.length - 1].y, W = 640, x0 = 50, x1 = 590;
+        var s = '<svg viewBox="0 0 ' + W + ' ' + (60 + list.length * 34) + '" role="img" aria-label="Your timeline"><path d="M' + x0 + ' 30H' + x1 + '" stroke="#1F4D3A" stroke-width="4"/>';
+        list.forEach(function (c, k) {
+          var x = hi === lo ? (x0 + x1) / 2 : x0 + (c.y - lo) / (hi - lo) * (x1 - x0), y = 64 + k * 34;
+          s += '<path d="M' + x + ' 30V' + (y - 12) + '" stroke="#A9B8AF" stroke-width="2"/><circle cx="' + x + '" cy="30" r="8" fill="#F2C14E" stroke="#1F4D3A" stroke-width="2.5"/>' +
+            '<text x="' + Math.min(Math.max(x, 60), W - 60) + '" y="' + y + '" font-size="15" text-anchor="' + (x < 150 ? 'start' : x > 490 ? 'end' : 'middle') + '" fill="#1B1F1D"><tspan font-weight="700">' + c.y + '</tspan> ' + (c.short || '') + '</text>';
+        });
+        api.finish(clean, cards.length, h('div', SS.svg(s + '</svg>'), h('p', o.after || 'Now pick the five that matter most to you, and say why each one changed things.')), clean === cards.length ? 'You found every one yourself.' : null);
       }
       body.appendChild(d); body.appendChild(stage); run();
     };

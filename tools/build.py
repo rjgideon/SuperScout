@@ -43,6 +43,11 @@ Markup
   @src Title | url         a source for this item; it is listed under the item and again under Sources
   @source Title | url | what it was used for     a source for the whole guide
   @after                   the lines that follow go under More help
+  !dig Title ... !enddig   an "Investigate" box for requirements that ask a Scout to find, list, research or create
+                           something: guide them to the answer instead of giving it. Inside: '? question' (what to ask
+                           yourself), 'search: phrase ; phrase' (search words to try), 'look: text' (where to look),
+                           'example: text' (one worked example, never the whole answer), 'table: Col | Col ; rows'
+                           (a fill-in table that saves on the Scout's device and prints), or plain lines
 Body lines: '## h3', '- bullet', '1. step', '| a | b |' table rows (first row = header), '> note', plain paragraph,
   '!911 text' and '!never text' (bold lines that read "Call 911 ..." and "Never ..."), '!play id', '!html <raw html>' for one line, or '!htmlblock' ... '!endhtml' for several lines.
 Inline: **bold**, [text](url)
@@ -183,8 +188,51 @@ def inline(s):
     return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: '<a href="%s">%s</a>' % (m.group(2).replace('"', '%22'), m.group(1)), s)
 
 
+DIG_ICON = ('<svg class="dig-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"'
+            ' stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>')
+
+
+def dig(lines, used):
+    """The Investigate box: questions, search words, where to look, one example and a fill-in table."""
+    title, rest = lines[0], lines[1:]
+    qs, tries, out, plain = [], [], [], []
+    for ln in rest:
+        ln = ln.strip()
+        if not ln: continue
+        if ln.startswith('? '): qs.append(ln[2:])
+        elif ln.startswith('search: '): tries += [x.strip() for x in ln[8:].split(';') if x.strip()]
+        elif ln.startswith('look: '): out.append(('look', ln[6:]))
+        elif ln.startswith('example: '): out.append(('example', ln[9:]))
+        elif ln.startswith('table: '): out.append(('table', ln[7:]))
+        else: out.append(('p', ln))
+    h = ['<div class="dig">', '<p class="dig-head">%s<span><strong>Investigate:</strong> %s</span></p>' % (DIG_ICON, inline(title))]
+    for kind, val in out:
+        if kind == 'p': h.append('<p>%s</p>' % inline(val))
+    if qs:
+        h.append('<p class="dig-sub">Ask yourself:</p><ul class="dig-qs">%s</ul>' % ''.join('<li>%s</li>' % inline(q) for q in qs))
+    if tries:
+        h.append('<p><strong>Try searching:</strong> %s</p>' % ', '.join('<span class="dig-try">%s</span>' % inline(t) for t in tries))
+    for kind, val in out:
+        if kind == 'look': h.append('<p><strong>Where to look:</strong> %s</p>' % inline(val))
+        elif kind == 'example': h.append('<p class="dig-ex"><strong>One to get you started:</strong> %s</p>' % inline(val))
+    for kind, val in out:
+        if kind != 'table': continue
+        cols, _, n = val.rpartition(';')
+        cols = [c.strip() for c in cols.split('|')]
+        key = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:40]   # from the title, so saved notes survive edits elsewhere
+        rows = ''.join('<tr>%s</tr>' % ''.join(
+            '<td><input type="text" data-dig="%s-%d-%d" aria-label="%s, row %d"></td>' % (key, r, c, html.escape(cols[c]), r + 1)
+            for c in range(len(cols))) for r in range(int(n)))
+        h.append('<div class="table-box"><table class="dig-table">\n<thead><tr>%s</tr></thead>\n<tbody>%s</tbody></table></div>'
+                 % (''.join('<th>%s</th>' % inline(c) for c in cols), rows))
+        h.append('<p class="dig-save">What you type here stays on this device only. Print the page, or copy it into your notebook, to share with your counselor.</p>')
+    h.append('</div>')
+    return '\n'.join(h)
+
+
 def body(lines, used):
     out, ul, ol, tbl, raw = [], [], [], [], None
+    digging = None
 
     def flush():
         for lst, tag in ((ul, 'ul'), (ol, 'ol')):
@@ -197,7 +245,12 @@ def body(lines, used):
 
     for ln in lines:
         ln = ln.rstrip()
-        if raw is not None:
+        if digging is not None:
+            if ln.strip() == '!enddig':
+                out.append(dig(digging, used)); digging = None
+            else:
+                digging.append(ln)
+        elif raw is not None:
             if ln.strip() == '!endhtml':
                 out.append('\n'.join(raw)); raw = None
             else:
@@ -206,6 +259,8 @@ def body(lines, used):
             flush()
         elif ln == '!htmlblock':
             flush(); raw = []
+        elif ln.startswith('!dig '):
+            flush(); digging = [ln[5:].strip()]
         elif ln.startswith('!html '):
             flush(); out.append(ln[6:])
         elif ln.startswith('!911 ') or ln.startswith('!never '):

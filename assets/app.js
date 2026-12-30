@@ -57,6 +57,13 @@
   function read(k) { try { return localStorage.getItem(storeKey(k)) === '1'; } catch (e) { return false; } }
   function write(k, v) { try { v ? localStorage.setItem(storeKey(k), '1') : localStorage.removeItem(storeKey(k)); } catch (e) {} }
 
+  // Investigate boxes: what a Scout types in a fill-in table stays in this browser
+  document.querySelectorAll('input[data-dig]').forEach(function (inp) {
+    var k = storeKey('dig:' + inp.getAttribute('data-dig'));
+    try { inp.value = localStorage.getItem(k) || ''; } catch (e) {}
+    inp.addEventListener('input', function () { try { inp.value ? localStorage.setItem(k, inp.value) : localStorage.removeItem(k); } catch (e) {} });
+  });
+
   function render() {
     var done = 0;
     keys.forEach(function (k) {

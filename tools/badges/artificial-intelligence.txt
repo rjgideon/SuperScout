@@ -36,9 +36,17 @@
 
 @item 2a-c | AI in daily life, work and school
 @todo identify 10 examples of AI in everyday life, 5 in the workplace and 5 that can help at school.
-- **At home and on the go:** voice assistants, maps traffic predictions, streaming recommendations, spam filters, face unlock, photo search ("show me dogs"), autocorrect, translation apps, online shopping suggestions, smart thermostats.
-- **Work:** customer-service chatbots, fraud detection at banks, doctors' X-ray screening tools, warehouse robots, writing and coding assistants.
-- **School:** tutoring chatbots, translation for language learners, speech-to-text for notes, practice-quiz generators, accessibility tools that read text aloud.
+!dig Hunt for AI around you
+Go on an AI hunt through one ordinary day: your phone, your home, a store, your school. The test is simple. AI **learns from examples and makes a guess** (a prediction, a suggestion or a decision). If a machine only follows a fixed rule, like a timer, it's automation, not AI.
+? What is it guessing or predicting? Who taught it, and with what examples?
+? Does it get better the more people use it?
+? Could it be wrong? What happens when it is?
+look: the apps on a family phone (ask first), the settings screens that say "suggested" or "for you," and the adults you know. Ask someone what software helps them at work.
+example: My email's spam filter. It learned from millions of messages people marked as junk, and it guesses which new ones are junk too. Sometimes it guesses wrong and hides a real message.
+table: At home or on the go | What it guesses ; 10
+table: At work (ask an adult) | What it guesses ; 5
+table: At school | What it guesses ; 5
+!enddig
 
 @item 2d | "AI or Not?"
 @todo play 10 rounds of the "AI or Not?" game with your counselor, decide whether each scenario uses AI, and discuss your answers.
@@ -47,8 +55,18 @@ Your counselor runs the official game. Warm up with the practice version below. 
 
 @item 2e | AI timeline
 @todo create a timeline with five key milestones in the development of AI.
-!html <figure class="fig"><img src="assets/fig/ai-timeline.svg" alt="Timeline of AI milestones from 1950 to 2022" loading="lazy"><figcaption>Pick five of these, or research others, for your own timeline.</figcaption></figure>
-Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a desert race (2005); voice assistants on phones (2011).
+!html <figure class="fig"><img src="assets/fig/ai-timeline-blank.svg" alt="An AI timeline with 1950 filled in and five blank spots" loading="lazy"><figcaption>The first one is done. The rest are yours to find.</figcaption></figure>
+!dig Build your AI timeline
+A timeline is more than a list of dates. For each milestone, find out what happened, and why people still talk about it.
+? What could AI do after this that it couldn't do before?
+? Was it a game, a tool people used, or an idea?
+? Do two sources agree on the year? If not, which one do you trust, and why?
+search: history of artificial intelligence ; AI milestones ; first chatbot
+look: a library book on computers, an encyclopedia, a museum website such as the Computer History Museum. Be careful with AI chatbots here: they sometimes make up dates.
+example: 1950. Alan Turing asks "Can machines think?" and suggests a way to test it. People still use his idea to judge chatbots.
+table: Year | What happened | Why it mattered | Where I found it ; 5
+!enddig
+Stuck for ideas? The hunt below gives you real moments to look up. You find the years.
 !play ai-time
 @src Live Science: turning points in AI | https://www.livescience.com/technology/artificial-intelligence/12-game-changing-moments-in-the-history-of-ai
 
@@ -56,10 +74,18 @@ Other milestones: the first chatbot, ELIZA (1966); self-driving cars finishing a
 
 @item 3a-c | Automation in daily life, work and school
 @todo identify 10 examples of automation in everyday life, 5 in the workplace and 5 that can help at school.
-- **At home and on the go:** dishwasher cycles, automatic doors, sprinkler timers, autopay bills, phone backups, traffic lights, garage door sensors, scheduled thermostats, auto-replies, coffee makers with timers.
-- **Work:** assembly-line robots, automatic payroll, inventory reordering, email routing, packaging machines.
-- **School:** automatic grading of multiple-choice quizzes, attendance systems, homework reminder notifications, bell schedules, library self-checkout.
 Automation follows set rules; AI makes judgments. Many systems combine both.
+!dig Hunt for automation around you
+Automation is a machine or program doing a job by itself, the same way every time, after someone sets it up. Look for anything that starts on its own, on a timer or when something happens.
+? What starts it? A time, a sensor, a button, a message?
+? What job did a person used to do before this?
+? What would go wrong if it stopped working?
+look: your kitchen and laundry room, the street outside, a store checkout, the school office. Ask an adult what parts of their job happen by themselves.
+example: Our porch light. A sensor notices it's getting dark and turns the light on, so nobody has to remember.
+table: At home or on the go | What starts it | What it does ; 10
+table: At work (ask an adult) | What starts it | What it does ; 5
+table: At school | What starts it | What it does ; 5
+!enddig
 
 @item 3d | How automation helps
 @todo explain how automation performs repetitive tasks without a person, and how it reduces errors and saves resources.
@@ -68,25 +94,39 @@ A machine does the same steps the same way every time and doesn't get tired or b
 
 @item 3e | Automation timeline
 @todo create a timeline of five significant milestones in automation.
-| Year | Milestone |
-| 1785 | Oliver Evans builds an automated flour mill |
-| 1804 | Jacquard's loom weaves patterns from punched cards |
-| 1913 | Ford's moving assembly line |
-| 1961 | Unimate, the first industrial robot, works in a car factory |
-| 1968 | The programmable logic controller (PLC) runs factory machines |
-| 2000s | Software robots automate office tasks |
+!dig Build your automation timeline
+Automation is older than you might think. Start back when water wheels and steam engines ran factories, and work up to today.
+? What job did the machine take over? Did it make work safer, faster or cheaper?
+? What happened to the people who used to do that job?
+? Which milestone made the next one possible?
+search: history of automation ; first industrial robot ; who invented the assembly line
+look: a library book on inventions, an encyclopedia, or a museum website such as The Henry Ford. Check each year in a second source.
+example: 1913. Henry Ford's factory starts a moving assembly line. A car that took about 12 hours to build now takes about an hour and a half.
+table: Year | What happened | What it changed for workers | Where I found it ; 5
+!enddig
+Stuck for ideas? The hunt below gives you real moments to look up. You find the years.
+!play ai-autohunt
 @src Aventine: a short history of robotics | https://aventine.org/robotics/history-of-robotics
 @src Control.com: Unimate, the first industrial robot | https://control.com/technical-articles/origin-story-meet-unimate-the-first-industrial-robot/
+@src Barclays: the first cash machine, 1967 | https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50
+@src Wikipedia: centrifugal governor (Watt, 1788) | https://en.wikipedia.org/wiki/Centrifugal_governor
 
 @section 4 | Ethics in AI | Using AI fairly and honestly.
 
 @item 4a | Ethical concerns
 @todo research ethical concerns and responsible use of AI, including bias, privacy and AI decision-making.
-- **Bias:** AI learns from data made by people, so it can copy their unfairness. A hiring AI trained on past hires might favor one group.
-- **Privacy:** AI tools may save what you type. Never enter personal details, passwords or other people's information.
-- **Decision-making:** who's responsible when AI is wrong? Important decisions (medical, legal, school discipline) need a human to check.
-- **Honesty:** turning in AI-written work as your own is cheating. Follow your school's rules and say when you used AI.
-- **Accuracy:** AI can sound confident and still be wrong ("hallucinations"). Check facts against trusted sources.
+!dig Find a real story for each concern
+Find one true news story for each of the three concerns the requirement names. A real case is easier to explain, and it shows you why people worry.
+? **Bias:** who was treated unfairly, and what data taught the AI to do it?
+? **Privacy:** what information did the AI collect or keep, and did people know?
+? **Decision-making:** who got hurt when the AI was wrong, and who was responsible?
+? What rule or change would have stopped it?
+search: AI bias news story ; AI privacy problem ; AI made a mistake who is responsible
+look: news sites for students, a school librarian, or a parent's or guardian's news app. Ask an adult to help you judge whether a site is trustworthy.
+example: Bias. A company found its hiring AI scored women's resumes lower, because it had learned from years of resumes that came mostly from men. The company stopped using it.
+table: Concern | What happened | What would have stopped it | Where I found it ; 3
+!enddig
+@src Euronews (Reuters): Amazon scraps an AI hiring tool that was biased against women, 2018 | https://www.euronews.com/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women
 
 @item 4b | "What Would You Do?"
 @todo play and discuss five rounds of the "What Would You Do?" ethical scenarios with your counselor.
@@ -95,12 +135,16 @@ Practice thinking through situations like these: a friend asks you to use AI to 
 
 @item 4c | Your own AI guidelines
 @todo develop your own ethical guidelines for using AI.
-A starting point you can make your own:
-- I'll use AI to learn and brainstorm, not to do my work for me.
-- I'll say when I used AI.
-- I'll check AI's facts.
-- I won't share private information about myself or others.
-- I won't make AI images or audio of real people without their permission.
+!dig Write your own rules
+These are your rules, so start from your own life: the schoolwork you do, the games and apps you use, the people you know. Your findings from 4a and the scenarios in 4b are good places to look.
+? When would using AI feel like cheating to you? When is it fair help?
+? What should never go into an AI tool?
+? How will you check that what AI tells you is true?
+? What would you want someone to ask before they made a fake picture of you?
+look: your school's rules on AI (ask a teacher), and the Scout Law. Which points fit?
+example: I'll tell my teacher when I used AI on an assignment, because a Scout is trustworthy.
+table: My rule | Why it matters to me | Point of the Scout Law ; 5
+!enddig
 
 @item 4d | The Turing test
 @todo explain the Turing test.
@@ -152,4 +196,10 @@ Project ideas for (a): train an image classifier with Google's free Teachable Ma
 
 @item 8 | Careers in AI and automation
 @todo do ONE: (a) identify three AI or automation careers, research one (training, certification, costs, job outlook, pay, advancement) and discuss whether it interests you; or (b) interview an AI or automation professional about their work, challenges, vision for the future and training, and share what you learned.
-Careers: machine learning engineer, data scientist, robotics engineer, automation technician, AI ethics researcher, AI product manager.
+!dig Find three careers
+? Who makes AI? Who checks it? Who uses it every day at work?
+? What would you study to get there, and how long would it take?
+look: the [Bureau of Labor Statistics Occupational Outlook Handbook](https://www.bls.gov/ooh/) for training, pay and job outlook. A school counselor can help too.
+example: Robotics technician. Builds, programs and repairs factory robots. Many start with a two-year degree.
+table: Career | What they do | Training it needs ; 3
+!enddig
