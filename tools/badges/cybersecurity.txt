@@ -169,12 +169,12 @@ National standards experts at NIST suggest at least 15 characters, a passphrase 
 @todo explain three situations where encryption is used in cybersecurity, what kind is used and why it matters.
 !dig Spot encryption in your day
 Encryption is hiding in plain sight. Hunt for three places it's protecting you, then find out what kind it is.
-? Do you see a padlock or "https" in the browser's address bar? What does it protect?
+? Does the web address start with "https"? Tap the icon beside the address. Does it say the connection is secure? What does that protect?
 ? Does a messaging app tell you your chats are encrypted? Who can read them, and who can't?
 ? Does your phone or computer say its storage is encrypted? What happens if it's lost?
 search: what is TLS encryption ; what does end-to-end encryption mean ; full-disk encryption
 look: the browser's address bar, the first screen of a chat in a messaging app, and the security settings on a phone or computer.
-example: When I signed in to my school account, the address started with https and showed a padlock. That's TLS, and it scrambles my password on the way to the school's site.
+example: When I signed in to my school account, the address started with https, and the icon beside it said the connection was secure. That's TLS, and it scrambles my password on the way to the school's site.
 table: Where I saw it | Kind of encryption | What it protects ; 3
 !enddig
 
