@@ -592,3 +592,14 @@ ar-color: crafts science
 ar-principles: crafts
 ar-focus: crafts
 ar-media: crafts
+
+# Space Exploration
+sp-why: science
+sp-pioneers: science
+sp-parts: science
+sp-safe: science emergency
+sp-flight: science
+sp-orbit: science
+sp-image: science computers
+sp-missions: science
+sp-base: science
